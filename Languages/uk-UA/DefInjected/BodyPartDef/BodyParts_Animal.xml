@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AnimalJaw.label>щелепа</AnimalJaw.label>
+	<Antenna.label>антена</Antenna.label>
+	<Beak.label>дзьоб</Beak.label>
+	<Body.label>тіло</Body.label>
+	<Elytra.label>елітра</Elytra.label>
+	<FrontClaw.label>передній кіготь</FrontClaw.label>
+	<FrontClaw.labelShort>кіготь</FrontClaw.labelShort>
+	<HeadClaw.label>голова кіготь</HeadClaw.label>
+	<HeadWithEarHoles.label>голова</HeadWithEarHoles.label>
+	<Hoof.label>копит</Hoof.label>
+	<Horn.label>ріг</Horn.label>
+	<Hump.label>горб</Hump.label>
+	<InsectHead.label>голова</InsectHead.label>
+	<InsectHeart.label>серце</InsectHeart.label>
+	<InsectLeg.label>нога</InsectLeg.label>
+	<InsectMouth.label>рот</InsectMouth.label>
+	<InsectNostril.label>ніздря</InsectNostril.label>
+	<Jowl.label>щелеп</Jowl.label>
+	<Paw.label>лапа</Paw.label>
+	<Plastron.label>пластрон</Plastron.label>
+	<Pronotum.label>пронотум</Pronotum.label>
+	<RearClaw.label>зад кіготь</RearClaw.label>
+	<RearClaw.labelShort>кіготь</RearClaw.labelShort>
+	<Shell.label>панцир</Shell.label>
+	<SnakeBody.label>тіло</SnakeBody.label>
+	<SnakeHead.label>голова</SnakeHead.label>
+	<SnakeMouth.label>рот</SnakeMouth.label>
+	<Tail.label>хвіст</Tail.label>
+	<Trunk.label>тулуб</Trunk.label>
+	<TurtleBeak.label>дзьоб</TurtleBeak.label>
+	<TurtleShell.label>панцир</TurtleShell.label>
+	<Tusk.label>бивень</Tusk.label>
+</LanguageData>

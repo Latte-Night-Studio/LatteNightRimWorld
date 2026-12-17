@@ -1,0 +1,673 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Confirm>Підтвердити</Confirm>
+	<GoBack>Повернутися</GoBack>
+	<WantToContinue>Ви бажаєте продовжити?</WantToContinue>
+	<OK>Гаразд</OK>
+	<Close>Закрити</Close>
+	<Accept>Прийняти</Accept>
+	<Cancel>Скасувати</Cancel>
+	<Reset>Скинути</Reset>
+	<ResetAll>Скинути все</ResetAll>
+	<Disable>Вимкнути</Disable>
+	<Modify>Змінити</Modify>
+	<ConfirmSettle>Усе одно оселитися тут?</ConfirmSettle>
+	<Add>Додати</Add>
+	<CannotShoot>Неможливо стріляти</CannotShoot>
+	<GameUpdatedToNewVersionInitial>RimWorld оновлено з версії {0} до версії {1}.</GameUpdatedToNewVersionInitial>
+	<GameUpdatedToNewVersionSavesIncompatible>Це може спричинити припинення роботи збережених ігор і модів зі старої версії.</GameUpdatedToNewVersionSavesIncompatible>
+	<GameUpdatedToNewVersionSavesCompatible>Збережені ігри зі старої версії мають бути сумісними, однак деякі моди можуть перестати працювати.</GameUpdatedToNewVersionSavesCompatible>
+	<GameUpdatedToNewVersionNonSteam>Оскільки це копія без DRM, ви можете встановити гру двічі в дві різні папки, щоб мати можливість грати як у старі, так і в нові версії.</GameUpdatedToNewVersionNonSteam>
+	<GameUpdatedToNewVersionSteam>Якщо ви бажаєте продовжити роботу зі старою версією, ви можете ввімкнути функцію «Бета-версії» Steam.\n\n 1. У бібліотеці Steam клацніть правою кнопкою миші RimWorld.\n 2. Натисніть «Властивості».\n 3. Натисніть вкладку «Бета-версії».\n 4. Виберіть потрібну версію зі спадного меню.</GameUpdatedToNewVersionSteam>
+	<GameUpdatedToNewVersionSteamController>Якщо ви бажаєте продовжити роботу зі старою версією, ви можете скористатися функцією «Бета-версії» Steam.</GameUpdatedToNewVersionSteamController>
+	<RecoveredFromErrorsDialogTitle>Відновлено після помилок несумісних або пошкоджених модів</RecoveredFromErrorsDialogTitle>
+	<RecoveredFromErrorsText>Схоже, що деякі з активних модів спричиняли помилки.\n\nВони були несумісні один з одним, розроблено для іншої версії RimWorld або пошкоджено.\n\nУсі моди вимкнено, і їх можна знову активувати в діалоговому вікні модів.</RecoveredFromErrorsText>
+	<ErrorWhileLoadingAssetsTitle>Помилка під час завантаження активів</ErrorWhileLoadingAssetsTitle>
+	<ErrorWhileLoadingAssets>Під час завантаження ігрових ресурсів сталася помилка. Дивіться журнал помилок для отримання додаткової інформації.</ErrorWhileLoadingAssets>
+	<ErrorWhileLoadingAssets_ModsInfo>Гра наразі працює з користувальницькими модами - вони можуть або не можуть викликати ці проблеми.</ErrorWhileLoadingAssets_ModsInfo>
+	<ErrorWhileGeneratingMapTitle>Помилка під час створення карти</ErrorWhileGeneratingMapTitle>
+	<ErrorWhileGeneratingMap>Під час створення нової карти сталася помилка. Для отримання додаткової інформації дивіться журнал помилок.</ErrorWhileGeneratingMap>
+	<ErrorWhileLoadingMapTitle>Помилка під час завантаження карти</ErrorWhileLoadingMapTitle>
+	<ErrorWhileLoadingMap>Під час завантаження карти сталася помилка. Перегляньте журнал помилок для отримання додаткової інформації.</ErrorWhileLoadingMap>
+	<ModsChanged>Список модів змінено. Тепер гра автоматично перезапуститься.</ModsChanged>
+	<FailedToRestart>Під час перезапуску гри сталася помилка. Гра не може повністю вивантажити модифікований код із дезактивованих модів, тому код із дезактивованих модів може все ще бути активним.\n\nРекомендується вийти та перезапустити гру зараз, щоб завантажити всі моди.</FailedToRestart>
+	<Restarting>Перезапуск</Restarting>
+	<SteamClientMissing>Не вдалося ініціалізувати Steam API. Можливі причини:\n\n-Steam не запущено.\n-Запущено ззовні Steam без steam_appid.txt.\n-Запущено з іншими привілеями, ніж у клієнта Steam (наприклад, «як адміністратор»).\n\nУ більшості випадків це вирішить перезавантаження комп’ютера. проблема.\n\nВи можете грати в будь-якому випадку, але статистика Steam не буде записана, а функції Steam будуть недоступні.</SteamClientMissing>
+	<InitializingInterface>Ініціалізація інтерфейсу</InitializingInterface>
+	<UnloadingUnusedAssets>Видалення невикористаних активів</UnloadingUnusedAssets>
+	<LoadingAllActiveMods>Завантаження всіх активних модів</LoadingAllActiveMods>
+	<LoadingDefs>Завантаження дефів</LoadingDefs>
+	<LoadingAssets>Завантаження активів</LoadingAssets>
+	<Initializing>Ініціалізація</Initializing>
+	<LoadingWorld>Завантаження світ</LoadingWorld>
+	<LoadingMap>Завантаження карти</LoadingMap>
+	<InitializingGame>Ініціалізація гри</InitializingGame>
+	<SpawningAllThings>Породження речей</SpawningAllThings>
+	<SpawningColonists>Породження колоністів</SpawningColonists>
+	<SaveGameButton>Зберегти</SaveGameButton>
+	<LoadGameButton>Завантажити</LoadGameButton>
+	<OverwriteButton>Перезаписати</OverwriteButton>
+	<ConfirmDelete>Справді видалити {0}?</ConfirmDelete>
+	<DeleteThisSavegame>Видалити цю збережену гру.</DeleteThisSavegame>
+	<SavedAs>Збережено як {0}.</SavedAs>
+	<NeedAName>Введіть назву.</NeedAName>
+	<LoadingLongEvent>Завантаження</LoadingLongEvent>
+	<SavingLongEvent>Збереження</SavingLongEvent>
+	<PermadeathModeSaveSuffix>(Режим смерті)</PermadeathModeSaveSuffix>
+	<SaveIsFromDifferentGameVersion>Ми використовуємо версію {0}, але збережені дані з {1}, яка є зовсім іншою версією.\n\nСпроба завантажити ці дані, ймовірно, не вдасться працює.</SaveIsFromDifferentGameVersion>
+	<SaveIsFromDifferentGameBuild>Ми працюємо з версією {0}, але збережені дані взято з {1}, що є іншою збіркою.\n\nСпроба завантажити ці дані все одно має спрацювати.</SaveIsFromDifferentGameBuild>
+	<SaveIsFromThisGameBuild>Збережені дані були збережені з нашою версією гри та повинні працювати без проблем.</SaveIsFromThisGameBuild>
+	<SaveIsUnknownFormat>Збережені дані знаходяться в невідомому форматі та майже напевно не завантажаться належним чином.</SaveIsUnknownFormat>
+	<ProblemSavingFile>Є виникла проблема під час збереження файлу {0}:\n\n{1}\n\nДив. журнал помилок для отримання додаткової інформації.</ProblemSavingFile>
+	<LoadAnyway>Завантажити в будь-якому випадку</LoadAnyway>
+	<ChangeLoadedMods>Завантажити список модів зі збереження</ChangeLoadedMods>
+	<MissingMods>Деякі моди недоступні, їх потрібно встановити</MissingMods>
+	<OfficialContent>Офіційна папка модів</OfficialContent>
+	<ContentActive>Активний</ContentActive>
+	<ContentInstalledButNotActive>Встановлено, але неактивно</ContentInstalledButNotActive>
+	<ContentNotInstalled>Не встановлено</ContentNotInstalled>
+	<NamePlayerFactionMessage>Оскільки, схоже, ви будете тут деякий час, {0} вважає, що ви повинні дати назву своїй фракції. Як має називатися ваша фракція?</NamePlayerFactionMessage>
+	<PlayerFactionGainsName>Ваша фракція тепер відома як {0}.</PlayerFactionGainsName>
+	<PlayerFactionNameIsInvalid>Ця назва недійсна.</PlayerFactionNameIsInvalid>
+	<NamePlayerFactionBaseMessage>{0} вважає, що ви повинні дати назву цьому поселенню. Як має називатися місцеве поселення?</NamePlayerFactionBaseMessage>
+	<PlayerFactionBaseGainsName>Ця спільнота тепер відома як {0}.</PlayerFactionBaseGainsName>
+	<PlayerFactionBaseNameIsInvalid>Ця назва недійсна.</PlayerFactionBaseNameIsInvalid>
+	<NamePlayerFactionBaseMessage_NameFactionContinuation>{0} також вважає, що ви повинні дати цьому населеному пункту назву. Як має називатися це місцеве поселення?</NamePlayerFactionBaseMessage_NameFactionContinuation>
+	<PlayerFactionAndBaseGainsName>Ваша фракція тепер відома як {0}, а ця спільнота тепер відома як {1}.</PlayerFactionAndBaseGainsName>
+	<NameIsInvalid>Будь ласка, введіть дійсну назву.</NameIsInvalid>
+	<NameIsInUse>Назва вже використовується.</NameIsInUse>
+	<ZoneGainsName>Тепер зона називається {0}.</ZoneGainsName>
+	<NameInvalid>Вибране ім'я недійсне.</NameInvalid>
+	<PawnGainsName>Псевдонім цієї особи тепер {0}. Назва {PAWN_possessive}: {PAWN_title}.</PawnGainsName>
+	<AnimalGainsName>Ім'я тварини тепер {0}.</AnimalGainsName>
+	<RenamePerson>перейменувати особу</RenamePerson>
+	<Mother>мати</Mother>
+	<Father>батько</Father>
+	<Unknown>невідомо</Unknown>
+	<FirstName>ім'я</FirstName>
+	<NickName>прізвище</NickName>
+	<LastName>прізвище</LastName>
+	<Suggested>пропоноване</Suggested>
+	<ChooseNewWanderers>Вибрати нових мандрівників</ChooseNewWanderers>
+	<VersionMismatch>Невідповідність версій</VersionMismatch>
+	<SaveGameIncompatibleWarningText>Цю гру було збережено з версією гри {0}\nМи використовуємо версію гри {1}\n\nЗавантаження цього збереження може спричинити помилки та збої.</SaveGameIncompatibleWarningText>
+	<WorldFileVersionMismatch>Файл World було згенеровано з версією гри {0}\nМи використовуємо версію гри {1}\n\nЗавантаження цього світу може спричинити помилки та збої. Ймовірно, вам слід створити новий світ з нуля.</WorldFileVersionMismatch>
+	<FileIncompatibleWarning>Цей файл було збережено з версією гри {0}\nМи використовуємо версію гри {1}\n\nЗавантаження цього файлу може спричинити помилки та збої.</FileIncompatibleWarning>
+	<ModsMismatchWarningTitle>Невідповідність модів</ModsMismatchWarningTitle>
+	<ModsMismatchWarningText>Цей файл було збережено з іншим набором активних модів, ніж ті, які ми зараз використовуємо біг. Це може спричинити або не спричинити проблеми, залежно від того, що саме роблять ці моди.</ModsMismatchWarningText>
+	<ModsMismatchOrderChanged>Жодних модів не було додано чи видалено, але порядок вашого списку модів змінився.</ModsMismatchOrderChanged>
+	<ConfirmLoadSaveList>Ви впевнені, що хочете завантажити список модів із цього файлу збереження?</ConfirmLoadSaveList>
+	<ConfirmResolutionChange>Ви змінили налаштування екрана. Нові працюють добре?\n\nАвтоматичне повернення в {0}...</ConfirmResolutionChange>
+	<ResolutionKeep>Зберегти</ResolutionKeep>
+	<ResolutionRevert>Повернути</ResolutionRevert>
+	<ConfirmPermanentlyDisableDevMode>Ви справді хочете назавжди вимкнути режим розробки на цьому комп'ютері?
+
+Ця опція для тих, хто хоче чистої гри без спокуси використовувати інструменти розробки для отримання переваг у звичайній грі.
+
+Режим розробки можна повторно ввімкнути, але для цього доведеться вручну редагувати конфігураційні файли. Вам знадобиться пошукати в Інтернеті, як це зробити.</ConfirmPermanentlyDisableDevMode>
+	<ConfirmResetLearningHelper>Ви впевнені, що хочете скинути помічник у навчанні?\n\nУсі записи про вивчені концепції буде видалено, і система навчатиме всьому з нуля.</ConfirmResetLearningHelper>
+	<RestartAfterImportingLegacyBackstoryTanslations>Передові історії тепер реалізовано як def, і всі попередні переклади попередніх історій імпортовано в def-переклади. Файл {0} було імпортовано та переміщено до {1}. Тепер його можна видалити.\n\nПерезапустіть гру, щоб зміни набули чинності.</RestartAfterImportingLegacyBackstoryTanslations>
+	<SelectedCharactersMustInclude>Має містити саме {SUMMARY}</SelectedCharactersMustInclude>
+	<SelectedCharactersMustBeOfAllowedDevelopmentalStages>Усі колоністи мають бути {0}</SelectedCharactersMustBeOfAllowedDevelopmentalStages>
+	<SelectedCharacterMustBeCapableOf>Принаймні один колоніст має бути здатним до {0}</SelectedCharacterMustBeCapableOf>
+	<MapWinterWarning>Попередження: Ви будете приземлятися взимку. Це може бути важко або майже неможливо вижити. Якщо ви не збираєтеся стикатися з екстремальним випробуванням, виберіть інший сезон.</MapWinterWarning>
+	<MapSizePerformanceWarning>Гра розроблена для гри на картах середнього розміру. Такі розміри забезпечують достатньо місця!\n\nВеликі розміри карти не просто погіршують продуктивність – вони фактично порушують дизайн гри. Штучний інтелект прийматиме дурні рішення, і баланс гри буде різними способами сильно вплинути. Ці розміри включено лише для традиційних і тестових міркувань, будь ласка, не використовуйте їх без конкретної причини.</MapSizePerformanceWarning>
+	<MapSize>Розмір карти</MapSize>
+	<MapSizeDesc>{0}x{0} ({1} комірки)</MapSizeDesc>
+	<MapSizeSmall>Малий</MapSizeSmall>
+	<MapSizeMedium>Середній</MapSizeMedium>
+	<MapSizeLarge>Великий</MapSizeLarge>
+	<MapSizeExtreme>Надзвичайний (тест)</MapSizeExtreme>
+	<MapStartSeason>Початок сезон</MapStartSeason>
+	<MapStartSeasonDefault>Авто</MapStartSeasonDefault>
+	<Notice>Повідомлення</Notice>
+	<Suspended>Призупинено</Suspended>
+	<NotSuspended>Не призупинено</NotSuspended>
+	<SuspendedAllCaps>ПРИЗУПИНЕНО</SuspendedAllCaps>
+	<RepeatCount>Повторити:</RepeatCount>
+	<Forever>Назавжди</Forever>
+	<Details>Деталі</Details>
+	<IngredientSearchRadius>Інгредієнтний радіус</IngredientSearchRadius>
+	<CurrentlyHave>Наразі є</CurrentlyHave>
+	<CountingProducts>Підрахування</CountingProducts>
+	<Infinite>Нескінченно</Infinite>
+	<AllowedSkillRange>Дозволено {0} навичка</AllowedSkillRange>
+	<IncompatibleLower>несумісний</IncompatibleLower>
+	<AnyWorker>Будь-який працівник</AnyWorker>
+	<Unlimited>Необмежений</Unlimited>
+	<RecipeCannotHaveTargetCount>(Цей рецепт не може мати цільову кількість, оскільки він містить кілька або непередбачуваних продуктів.)</RecipeCannotHaveTargetCount>
+	<WorkAmount>Обсяг роботи</WorkAmount>
+	<MinimumSkills>Мінімальні навички:</MinimumSkills>
+	<BillRequires>Потрібно</BillRequires>
+	<BillNutrition>харчування</BillNutrition>
+	<BillRequiresMayVary>Примітка: потрібні інгредієнти невеликого об’єму, наприклад золото {0}x стільки ж.</BillRequiresMayVary>
+	<ThisIsSmallVolume>Це невеликий за обсягом інгредієнт. Це означає, що кожна «одиниця» становить лише 1/{0} стільки ж, скільки інгредієнт звичайного об’єму. Отже, щоб задовольнити ту саму вимогу до інгредієнтів, вам знадобиться {0}x стільки ж, скільки зазвичай.</ThisIsSmallVolume>
+	<UsableIngredients>інгредієнти</UsableIngredients>
+	<BillRepeatTargetCountShort>До {0}</BillRepeatTargetCountShort>
+	<PauseWhenSatisfied>Призупинити, коли задоволені</PauseWhenSatisfied>
+	<UnpauseWhenYouHave>Відновити паузу на</UnpauseWhenYouHave>
+	<Paused>призупинено</Paused>
+	<Unpause>Зновити паузу</Unpause>
+	<IncludeEquipped>Кількість наявних</IncludeEquipped>
+	<IncludeTainted>Кількість зіпсованих</IncludeTainted>
+	<LimitToAllowedStuff>Лише дозволені інгредієнти</LimitToAllowedStuff>
+	<IncludeFromAll>Шукати скрізь</IncludeFromAll>
+	<IncludeSpecific>Шукати в {0}</IncludeSpecific>
+	<StockpilePlural>Запаси</StockpilePlural>
+	<ShelfPlural>Полиці</ShelfPlural>
+	<GroupPlural>Групи</GroupPlural>
+	<Damage>Пошкодження</Damage>
+	<ArmorPenetration>Проникнення броні</ArmorPenetration>
+	<ArmorPenetrationExplanation>Пробивання броні — це кількість броні, яку ця зброя ігноруватиме кожного разу, коли влучатиме в мета.\n\nЯкщо пробиття броні більше, ніж броня цілі, це означає, що ціль не броньована. В іншому випадку пробиття броні віднімається від броні цілі.</ArmorPenetrationExplanation>
+	<BuildingDamageFactor>Коефіцієнт пошкодження будівлі</BuildingDamageFactor>
+	<BuildingDamageFactorExplanation>Пошкодження всіх будівель множиться на це значення.</BuildingDamageFactorExplanation>
+	<BuildingDamageFactorImpassable>Коефіцієнт пошкодження будівлі (непрохідний)</BuildingDamageFactorImpassable>
+	<BuildingDamageFactorImpassableExplanation>Пошкодження всіх непрохідних будівель множиться на це значення.</BuildingDamageFactorImpassableExplanation>
+	<BuildingDamageFactorPassable>Коефіцієнт пошкодження будівлі (прохідний)</BuildingDamageFactorPassable>
+	<BuildingDamageFactorPassableExplanation>Пошкодження всіх будівель, які можна пройти, дорівнює помножити на це значення.</BuildingDamageFactorPassableExplanation>
+	<Accuracy>Точність</Accuracy>
+	<BurstShotCount>Кількість пострілів</BurstShotCount>
+	<WarmupTime>Розминка</WarmupTime>
+	<MeleeWarmupTime>Розминка</MeleeWarmupTime>
+	<RangedWarmupTime>Час прицілювання</RangedWarmupTime>
+	<CooldownTime>Зарядка</CooldownTime>
+	<DisarmedTime>Знято</DisarmedTime>
+	<ChargingTime>Заряджання</ChargingTime>
+	<ChargingNext>Наступне перезарядження (для {1}) через: {0}\nЗаряджання цикл: {2}</ChargingNext>
+	<ShutDown>Вимкнути</ShutDown>
+	<BurstShotFireRate>Швидкість стрільби</BurstShotFireRate>
+	<Range>Дальність</Range>
+	<StoppingPower>Зупинна сила</StoppingPower>
+	<StoppingPowerExplanation>Удари з цієї зброї вразять цілі, сповільнюючи їх рух на кілька секунд.\n\nЦілі з розміром тіла, більшим за зупиняючу силу, не вплинуть.</StoppingPowerExplanation>
+	<DirectHitChance>Пряме влучення шанс</DirectHitChance>
+	<MissRadius>Радіус пропущення</MissRadius>
+	<GrowsWild>Росте диким</GrowsWild>
+	<Harvestable>Придатний для збирання</Harvestable>
+	<LimitedLifespan>Обмежена тривалість</LimitedLifespan>
+	<GrowingTime>Час вирощування</GrowingTime>
+	<HarvestYield>Урожай</HarvestYield>
+	<MinGrowthTemperature>Мінімальна температура росту</MinGrowthTemperature>
+	<MaxGrowthTemperature>Макс. температура росту</MaxGrowthTemperature>
+	<GrowingTimeDesc>Рослини ростуть лише частину дня і лише при освітленні.\n\nЦя статистика вимірює час, який рослині потрібно фактично вирости, щоб досягти повного розміру.\n\nФактичний реальний час вирощування зазвичай буде приблизно вдвічі довшим.\nНизькі температури також уповільнюють ріст рослин.</GrowingTimeDesc>
+	<Days>дні</Days>
+	<MinGrowingSkillToSow>Мінімальні навички вирощування для посіву</MinGrowingSkillToSow>
+	<FertilityRequirement>Вимоги до фертильності</FertilityRequirement>
+	<FertilitySensitivity>Чутливість до фертильності</FertilitySensitivity>
+	<LightRequirement>Потреба в світлі</LightRequirement>
+	<Attributes>Атрибути</Attributes>
+	<LifeSpan>Тривалість експлуатації</LifeSpan>
+	<Nutrition>Харчування</Nutrition>
+	<Joy>Відпочинок</Joy>
+	<FoodQuality>Якість їжі</FoodQuality>
+	<WalkSpeedProperty>Швидкість ходьби</WalkSpeedProperty>
+	<MinFoodQuality>Мін. якість їжі</MinFoodQuality>
+	<Diet>Раціон</Diet>
+	<NutritationEatenPerDay>Денна потреба в харчуванні</NutritationEatenPerDay>
+	<LeatherType>Тип шкіри</LeatherType>
+	<BodySize>Розмір</BodySize>
+	<Growth>Зріст</Growth>
+	<RecruitDifficulty>Складність найму</RecruitDifficulty>
+	<MarketValue>Базова ціна</MarketValue>
+	<Covers>Обкладинки</Covers>
+	<CreatedAt>Створено в</CreatedAt>
+	<Layer>Шар</Layer>
+	<CoverEffectiveness>Ефективність обкладинки</CoverEffectiveness>
+	<CoverEffectivenessExplanation>Наскільки це ефективно, якщо використовувати як обкладинку в перестрілка.\n\nБільші відсотки блокуватимуть більше пострілів.</CoverEffectivenessExplanation>
+	<MedicineXpGainFactor>Коефіцієнт збільшення досвіду</MedicineXpGainFactor>
+	<MoodChange>Зміна настрою</MoodChange>
+	<Wildness>Дикість</Wildness>
+	<WildnessExplanation>Дикіших істот від природи важче приручити, дресирувати та поводитися з ними.</WildnessExplanation>
+	<TrainingDecayInterval>Інтервал затухання тренувань</TrainingDecayInterval>
+	<TamenessWillNotDecay>Прирученість ніколи не занепадає для тварин з дуже низьким рівнем дикість.</TamenessWillNotDecay>
+	<TamenessWillNotDecayFenceBlocked>Приручення ніколи не загниє для тварин, яких можна тримати за парканами.</TamenessWillNotDecayFenceBlocked>
+	<TimeRecordsCategory>Час</TimeRecordsCategory>
+	<MiscRecordsCategory>Різне</MiscRecordsCategory>
+	<Chemical>Хімічні</Chemical>
+	<HighGain>Високий приріст на дозу</HighGain>
+	<HighFallRate>Високий коефіцієнт падіння</HighFallRate>
+	<HighDuration>Висока тривалість на дозу</HighDuration>
+	<ToleranceGain>Збільшення толерантності на дозу</ToleranceGain>
+	<ToleranceFallRate>Швидкість падіння толерантності</ToleranceFallRate>
+	<MinimumToleranceForAddiction>Нова залежність мінімальна толерантність</MinimumToleranceForAddiction>
+	<SafeDoseInterval>Безпечна доза інтервал для дорослих</SafeDoseInterval>
+	<AgeXToY>вік {0}-{1}</AgeXToY>
+	<AgePlus>вік {0}+</AgePlus>
+	<Addictiveness>Новий шанс залежності</Addictiveness>
+	<AddictionSeverityInitial>Початкова тяжкість залежності</AddictionSeverityInitial>
+	<AddictionSeverityPerDose>Ступінь тяжкості залежності на дозу</AddictionSeverityPerDose>
+	<AddictionNeedOffset>Звикання потребує заповнення на дозу</AddictionNeedOffset>
+	<AddictionNeedFallRate>Швидкість зниження потреби залежності</AddictionNeedFallRate>
+	<AddictionNeedDoseInterval>Інтервал між дозами, необхідними для залежності</AddictionNeedDoseInterval>
+	<AddictionRecoveryTime>Час відновлення залежності</AddictionRecoveryTime>
+	<AddictionCost>Вартість залежності</AddictionCost>
+	<RandomODChance>Випадкове передозування</RandomODChance>
+	<AlwaysSafe>Завжди безпечно</AlwaysSafe>
+	<NeverSafe>Ніколи безпечно</NeverSafe>
+	<PerDay>{0} / день</PerDay>
+	<PerHour>{0} / година</PerHour>
+	<XpPerHour>{0} XP / година</XpPerHour>
+	<PackAnimal>В'ючна тварина</PackAnimal>
+	<PackAnimalExplanation>Чи можна використовувати цю тварину для перевезення речей у каравані на великі відстані.</PackAnimalExplanation>
+	<Skill>Навики</Skill>
+	<SurgerySuccessChanceFactor>Коефіцієнт успіху</SurgerySuccessChanceFactor>
+	<SurgeryDeathOnFailChance>Шанс смерті при невдачі</SurgeryDeathOnFailChance>
+	<WorkSpeedStat>Швидкість роботи регулюється</WorkSpeedStat>
+	<EfficiencyStat>Вихід кількість, що регулюється</EfficiencyStat>
+	<SkillRequiredToBuild>{0} необхідні навички</SkillRequiredToBuild>
+	<SkillRequiredToBuildExplanation>Для побудови потрібен цей рівень {0}.</SkillRequiredToBuildExplanation>
+	<NuzzleInterval>Інтервал нюхання</NuzzleInterval>
+	<NuzzleIntervalExplanation>Як часто тварина в середньому нюхатиме дружніх колоністів.\n\nНюсання — це поведінка багатьох видів тварин, коли тварина тисне носом або морда до друга як знак прихильності.\nБільшість людей вважають це милим, і це залишає їх у гарному настрої на деякий час.</NuzzleIntervalExplanation>
+	<HarmedRevengeChance>Шанс помсти за шкоду</HarmedRevengeChance>
+	<HarmedRevengeChanceExplanation>Шанс, коли ця істота атакує, якщо їй завдають шкоди.\n\nЦей шанс збільшується до трьох разів, якщо нападник знаходиться ближче.\n\nЦей шанс застосовується щоразу, коли завдано шкоди. Це означає, що зброя, яка стріляє повільніше та завдає вищої шкоди, з меншою ймовірністю спрацює його під час полювання.</HarmedRevengeChanceExplanation>
+	<TameFailedRevengeChance>Шанс помсти за невдачу приборкання</TameFailedRevengeChance>
+	<TerrainRequirement>Вимоги до місцевості</TerrainRequirement>
+	<Supports>Підтримка</Supports>
+	<TrapArmorPenetration>Проникнення броні пастки</TrapArmorPenetration>
+	<RearmCost>Вартість переозброєння</RearmCost>
+	<RearmCostExplanation>Ресурси, необхідні для переозброєння цієї вежі</RearmCostExplanation>
+	<RearmCostExplanationDifficulty>під впливом труднощів</RearmCostExplanationDifficulty>
+	<ShotsBeforeRearm>Пострілів до перезаряджання</ShotsBeforeRearm>
+	<ShotsBeforeRearmExplanation>Скільки пострілів може зробити ця вежа, перш ніж її доведеться переозброїти.</ShotsBeforeRearmExplanation>
+	<PowerConsumption>Енергоспоживання</PowerConsumption>
+	<Target>Ціль</Target>
+	<AbilityTargetDesc>Типи цілей, проти яких можна використовувати цю здатність.</AbilityTargetDesc>
+	<TargetHuman>людина</TargetHuman>
+	<TargetAnimal>тварина</TargetAnimal>
+	<TargetSelf>себе</TargetSelf>
+	<TargetGround>земля</TargetGround>
+	<ClickToLearnMore>Натисніть, щоб дізнатися більше.</ClickToLearnMore>
+	<ClickToViewFactions>Натисніть, щоб переглянути фракції.</ClickToViewFactions>
+	<MeditationFocuses>типи фокусів медитації</MeditationFocuses>
+	<MeditationFocusesUnlocked>Розблокує типи фокусів медитації</MeditationFocusesUnlocked>
+	<MeditationFocusesPawnDesc>Типи фокусів медитації, які може використовувати ця особа. Під час медитації людина може зосередитися на об’єкті, щоб посилити свою психічну концентрацію, але лише якщо цей об’єкт пропонує тип фокусування, який вона може використовувати. Типи медитації кожної людини визначаються її походженням, рисами характеру, соціальним становищем тощо.</MeditationFocusesPawnDesc>
+	<MeditationFocusesDesc>Типи медитації, зосереджені на цьому об’єкті. Людина, яка медитує, може зосередитися на цьому об’єкті, щоб підвищити свою психічну концентрацію, але лише якщо вона зможе використовувати один із його типів медитації. Кожна людина може використовувати різні типи медитації залежно від свого походження, рис, соціального становища тощо.</MeditationFocusesDesc>
+	<MeditationFocusCanUse>Можна використовувати {0} тип фокусування, оскільки</MeditationFocusCanUse>
+	<MeditationFocusObjects>{0} фокусні об’єкти</MeditationFocusObjects>
+	<MeditationFocusEnabledByTitle>має титул: {TITLE} ({FACTION_name}).</MeditationFocusEnabledByTitle>
+	<MeditationFocusEnabledByChildhood>має дитинство</MeditationFocusEnabledByChildhood>
+	<MeditationFocusEnabledByAdulthood>має доросле життя</MeditationFocusEnabledByAdulthood>
+	<MeditationFocusEnabledByTrait>має характеристика</MeditationFocusEnabledByTrait>
+	<MeditationFocusEnabledByHediff>має стан здоров'я</MeditationFocusEnabledByHediff>
+	<MeditationFocusDisabledByTrait>не має рис</MeditationFocusDisabledByTrait>
+	<EnablesMeditationFocusType>Дозволяє типи фокусування медитації</EnablesMeditationFocusType>
+	<PositiveBuysNegativeSells>Позитивні числа купують.\nПродають від'ємні числа.</PositiveBuysNegativeSells>
+	<BuyPriceDesc>Ціна, яку ви платите, щоб купити це.</BuyPriceDesc>
+	<SellPriceDesc>Ціна, яку ви отримуєте за продаж цього.</SellPriceDesc>
+	<PriceTypeDesc>Для цього товару ця ціна становить {0}.</PriceTypeDesc>
+	<ColonyCount>Скільки цього предмета колонія готова для обміну.\n\nВи можете продавати предмети орбітальним торговцям, лише якщо вони знаходяться поблизу орбітального торгового маяка.</ColonyCount>
+	<TraderCount>Скільки цього предмету торговець має обміняти.</TraderCount>
+	<AcceptButton>Прийняти</AcceptButton>
+	<LoadSelected>Завантажити вибране</LoadSelected>
+	<ResetButton>Скинути</ResetButton>
+	<CancelButton>Скасувати</CancelButton>
+	<CloseButton>Закрити</CloseButton>
+	<YourTradeableSilver>Ваше срібло, яким можна обмінюватися: {0}</YourTradeableSilver>
+	<YourTradeableSilverTip>Ви можете торгувати тільки тим сріблом, яке знаходиться поблизу орбітального торгового маяка, а не під дахом.</YourTradeableSilverTip>
+	<TraderHasNoMore>Трейдер більше не має.</TraderHasNoMore>
+	<ColonyHasNoMore>Більше не можна продавати.</ColonyHasNoMore>
+	<TraderWillNotTrade>Трейдер не бажає це купувати.</TraderWillNotTrade>
+	<Negotiator>Негоціатор</Negotiator>
+	<NegotiatorTradeDialogInfo>Негоціатор: {0} (+{1})</NegotiatorTradeDialogInfo>
+	<NegotiatorTalkingImpaired>Ваш учасник переговорів {1_labelShort} не може нормально говорити через слабке здоров'я.</NegotiatorTalkingImpaired>
+	<NegotiatorHearingImpaired>Ваш учасник переговорів {1_labelShort} не чує належним чином через поганий стан здоров'я.</NegotiatorHearingImpaired>
+	<NegotiatorCapacityImpaired>Це вплине на торгові ціни.\n\nПодумайте про те, щоб скористатися більш здоровим учасником переговорів.</NegotiatorCapacityImpaired>
+	<ConfirmTraderShortFunds>У трейдера недостатньо срібла, щоб повністю покрити цю операцію. Все одно продовжити?</ConfirmTraderShortFunds>
+	<SortBy>Сортувати за</SortBy>
+	<TraderTypePrice>типом торговця</TraderTypePrice>
+	<Selling>продає</Selling>
+	<Buying>купує</Buying>
+	<ItemSellPriceFactor>коефіцієнт ціни продажу товару</ItemSellPriceFactor>
+	<DifficultyLevel>рівень складності</DifficultyLevel>
+	<PostCurve>глобальна крива після обробки</PostCurve>
+	<YourNegotiatorBonus>Ваш бонус учасника переговорів</YourNegotiatorBonus>
+	<TradeWithFactionBaseBonus>Торгівля з базовим бонусом фракції</TradeWithFactionBaseBonus>
+	<JoinsAsSlave>Приєднання як раб</JoinsAsSlave>
+	<JoinsAsColonist>Приєднання як колоніст</JoinsAsColonist>
+	<JoinsAsSlaveDesc>Якщо придбано, ця особа приєднається до вашої колонії як раб.</JoinsAsSlaveDesc>
+	<JoinsAsColonistDesc>Якщо придбано, ця особа приєднається до вашої колонії як колоніст.</JoinsAsColonistDesc>
+	<TradingDrugsBonus>Торгівля наркотиками бонус</TradingDrugsBonus>
+	<minimum>мінімум</minimum>
+	<FinalPrice>Остаточна ціна</FinalPrice>
+	<GiftModeTip>Режим подарунків - пропонувати подарунки {0}.</GiftModeTip>
+	<TradeModeTip>Повернутися до режиму торгівлі.</TradeModeTip>
+	<TradeCaravanRequestDeniedDueTitle>{FACTION_name} не бажає відправляти караван, оскільки {NEGOTIATOR_nameDef} не має потрібного титулу {TITLE}.</TradeCaravanRequestDeniedDueTitle>
+	<OrbitalTradeRequestDeniedDueTitle>{FACTION_name} не бажає готові надіслати орбітального трейдера, оскільки {NEGOTIATOR_nameDef} не має необхідної назви {TITLE}.</OrbitalTradeRequestDeniedDueTitle>
+	<SellableItemsTitle>Речі, які цей трейдер придбає</SellableItemsTitle>
+	<TraderNotVisitedYet>Ніколи не відвідував - запаси невідомі</TraderNotVisitedYet>
+	<TraderRestockedSinceLastVisit>Поповнено після вашого останнього відвідування</TraderRestockedSinceLastVisit>
+	<NextTraderRestock>Наступне поповнення: {0} днів</NextTraderRestock>
+	<PawnsTabShort>Істоти</PawnsTabShort>
+	<SelectCaravanOrigin>Виберіть колонію для відправити караван</SelectCaravanOrigin>
+	<SelectCaravanDesc>Надіслати караван з {0}.</SelectCaravanDesc>
+	<SelectCaravanColonists>Колоністи</SelectCaravanColonists>
+	<FormCaravan>Формувати караван</FormCaravan>
+	<Send>Надіслати</Send>
+	<FormCaravanColonyThingCountTip>Номер, доступний для відправки з караваном.</FormCaravanColonyThingCountTip>
+	<TransporterColonyThingCountTip>Номер, доступний для транспортування.</TransporterColonyThingCountTip>
+	<TransferMapPortalColonyThingCountTip>Номер, доступний для передачі.</TransferMapPortalColonyThingCountTip>
+	<PawnsTab>Люди та тварини</PawnsTab>
+	<ItemsTab>Предмети</ItemsTab>
+	<TravelSupplies>Подорож запаси</TravelSupplies>
+	<CaravanMustHaveAtLeastOneColonist>Ви повинні призначити принаймні одного не збитого колоніста.</CaravanMustHaveAtLeastOneColonist>
+	<CaravanCouldNotFindExitSpot>Вибране місце виходу ({0}) недоступне.</CaravanCouldNotFindExitSpot>
+	<CaravanCouldNotFindPackingSpot>Не вдалося знайти жодного дійсного місця для пакування. Переконайтеся, що вибране місце виходу ({0}) доступне.</CaravanCouldNotFindPackingSpot>
+	<CaravanCouldNotFindReachableExitSpot>Попередження: деякі з призначених колоністів не можуть дістатися до місця виходу ({0}).</CaravanCouldNotFindReachableExitSpot>
+	<CaravanRoamerCannotReachSpots>{1_labelShort} не може досягти місця пакування або місця виходу, коли його веде будь-який із призначених колоністів.</CaravanRoamerCannotReachSpots>
+	<CaravanItemIsUnreachableSingle>Жоден із призначених колоністів не може дістатися до {0}.</CaravanItemIsUnreachableSingle>
+	<CaravanItemIsUnreachableMulti>Жоден із призначених колоністів не може дістатися до {0}x {1}.</CaravanItemIsUnreachableMulti>
+	<TooBigCaravanMassUsage>Караван не може нести стільки.</TooBigCaravanMassUsage>
+	<CaravanMassUsageTooltip>Включає предмети, що переносяться, і споряджені предмети. Перевезення менше максимального дає бонус до швидкості.</CaravanMassUsageTooltip>
+	<CaravanVisibilityTip>Видимість — це те, наскільки легко помітити ваш караван.\n\nЦе збільшує ймовірність того, що ваш караван затримають вороги.\n\nВидимість не впливає на вашу здатність знаходити речі, які ви хочете.\n\nВидимість базується на загальному розмірі тіла всіх людей і тварин у караван.</CaravanVisibilityTip>
+	<DaysWorthOfFood>Дні їжі</DaysWorthOfFood>
+	<DaysWorthOfFoodInfoRot>гнити в {0}</DaysWorthOfFoodInfoRot>
+	<InfiniteDaysWorthOfFoodInfo>Необмежений</InfiniteDaysWorthOfFoodInfo>
+	<DaysWorthOfFoodTooltip>Приблизна кількість днів до того, як принаймні одна людина або тварина залишиться без їжі. У різних видів різний раціон, тому в одних їжа може закінчитися раніше, ніж в інших. Це значення розраховується точніше після вибору маршруту.
+
+На нього впливають:
+  - Поточний інвентар пешки
+  - Тип і кількість перевозимої їжі
+  - Члени каравану та їхній раціон
+  - Швидкість збирання їжі
+  - Чи можуть тварини пастися
+  - Час до псування їжі
+  - Спекотна погода прискорює псування їжі</DaysWorthOfFoodTooltip>
+	<DaysWorthOfFoodTooltip_OnlyFirstWaypoint>(береться до уваги лише перша точка шляху)</DaysWorthOfFoodTooltip_OnlyFirstWaypoint>
+	<DaysWorthOfFoodWarningDialog>У вашому каравані є лише {0} днів їжі, і він швидко зголодніє.</DaysWorthOfFoodWarningDialog>
+	<DaysWorthOfFoodDietWarningDialog>Дієти деяких людей не дозволяють більшу частину їжі у вашому каравані. Якщо вони змушені їсти це через голод, вони стануть нещасними.</DaysWorthOfFoodDietWarningDialog>
+	<DaysWorthOfFoodWarningDialog_NoFood>У вашому каравані немає їжі, і він дуже швидко зголодніє.</DaysWorthOfFoodWarningDialog_NoFood>
+	<ForagedFoodPerDayTip>Середня кількість їжі, яку ваші люди збирають на день. Це значення змінюватиметься, коли ви подорожуватимете біомами з різними показниками видобутку корму.</ForagedFoodPerDayTip>
+	<ForagedFoodPerDay>Курм на день</ForagedFoodPerDay>
+	<CaravanFoodWillRotSoonWarningDialog>Значна частина їжі каравану незабаром згниє.</CaravanFoodWillRotSoonWarningDialog>
+	<CaravanIncapableOfSocial>У вас немає учасників каравану, здатних до дипломатії чи торгівлі.</CaravanIncapableOfSocial>
+	<CaravanAreYouSure>Ви впевнені, що хочете сформувати цей караван?</CaravanAreYouSure>
+	<MessageMustChooseRouteFirst>Спочатку вам потрібно вибрати маршрут для каравану.</MessageMustChooseRouteFirst>
+	<MessageNoValidExitTile>Ваш караван не може залишити територію. Переконайтеся, що принаймні одна сторона доступна.</MessageNoValidExitTile>
+	<ItemWeightTip>Вага цього продукту.</ItemWeightTip>
+	<MarketValueTip>Ринкова вартість</MarketValueTip>
+	<DaysUntilRotTip>Кількість днів, доки цей предмет не почне гнити, залежно від середньої температури в цій місцевості.</DaysUntilRotTip>
+	<ItemNutritionTip>Скільки поживних речовин забезпечує ця їжа.\n\nДля довідки: дорослій людині потрібно {0} харчування на день.</ItemNutritionTip>
+	<AnimalCanGrazeTip>Цей тварина може випасати їжу з навколишнього середовища замість того, щоб їсти принесену їжу. Випас можливий лише в деяких біомах і в деяких температурних діапазонах.</AnimalCanGrazeTip>
+	<NutritionForagedPerDayTip>Денна кількість корму. Фактична кількість видобутого корму також залежить від кормової здатності біома.\n\n{0}</NutritionForagedPerDayTip>
+	<NutritionEatenPerDayTip>Поживність, з'їдена за день. Для довідки, прості страви мають {0} поживність.</NutritionEatenPerDayTip>
+	<CanEat>Можна їсти</CanEat>
+	<Legend>Легенда</Legend>
+	<MassCarriedSimple>Масове перевезення</MassCarriedSimple>
+	<MassCapacity>Маса місткості</MassCapacity>
+	<Mass>Маса</Mass>
+	<CaravanMass>Маса каравану</CaravanMass>
+	<EquipmentAndApparelMass>Маса спорядження та одягу</EquipmentAndApparelMass>
+	<InventoryMass>Інвентарна маса</InventoryMass>
+	<CaravanFormationProcessStarted>Тепер ваші колоністи зберуть предмети та покинуть область.</CaravanFormationProcessStarted>
+	<ReformCaravan>Караван реформ</ReformCaravan>
+	<ColonistsSection>Колоністи</ColonistsSection>
+	<PrisonersSection>В'язні</PrisonersSection>
+	<CaptureSection>Захоплення</CaptureSection>
+	<AnimalsSection>Тварини</AnimalsSection>
+	<ChooseRouteButton>Виберіть маршрут</ChooseRouteButton>
+	<ChangeRouteButton>Змінити маршрут</ChangeRouteButton>
+	<AbandonButton>Покинути</AbandonButton>
+	<CaravanMovementSpeed>Швидкість руху</CaravanMovementSpeed>
+	<TilesPerDay>плитки/день</TilesPerDay>
+	<TilesPerDayImmobile>Немає - надто важко</TilesPerDayImmobile>
+	<TilesPerDayImmobileShort>Немає</TilesPerDayImmobileShort>
+	<CaravanMovementSpeedTip>Швидкість руху залежить від маси, на якій їздять верхи, і складності пересування по місцевості.</CaravanMovementSpeedTip>
+	<AnimalsWillBeAbleToGraze>Тварини зможуть пастися</AnimalsWillBeAbleToGraze>
+	<AnimalsCanGraze>Тварини можуть пастися</AnimalsCanGraze>
+	<PossibleToGrazeFor>(для {0} більше днів)</PossibleToGrazeFor>
+	<PossibleToGrazeForever>(назавжди)</PossibleToGrazeForever>
+	<CantGrazeBecauseOfBiome>({0})</CantGrazeBecauseOfBiome>
+	<CantGrazeBecauseOfTemp>(занадто холодно для {0} більше днів)</CantGrazeBecauseOfTemp>
+	<TotalNutrition>Загальне харчування</TotalNutrition>
+	<CaravanNotMoving>Не рухається</CaravanNotMoving>
+	<ForagedNutritionPerDay>Поживна кількість корму на день</ForagedNutritionPerDay>
+	<FactionType>Тип фракції</FactionType>
+	<TotalBodySize>Загальний розмір тіла</TotalBodySize>
+	<AutomaticallySelectTravelSupplies>Автоматичний вибір транспортних засобів</AutomaticallySelectTravelSupplies>
+	<CaravanAnimalSick>Ця тварина хвора. Він страждає від наступних хвороб</CaravanAnimalSick>
+	<SplitCaravan>Розділити караван</SplitCaravan>
+	<SourceCaravanMustHaveAtLeastOneColonist>Ви повинні залишити принаймні одного не збитого колоніста.</SourceCaravanMustHaveAtLeastOneColonist>
+	<SplitCaravanThingCountTip>Скільки цього предмета караван готовий віддати новому каравану.</SplitCaravanThingCountTip>
+	<ConfirmAttackFriendlyFaction>Ви впевнені, що хочете напасти на {0}?\n\nЦе зробить {1} ворожі до вас, і вони зрештою почнуть набіги на вашу колонію!</ConfirmAttackFriendlyFaction>
+	<LoadTransporters>Завантажити {0}</LoadTransporters>
+	<TooBigTransportersMassUsage>Призначені люди та предмети занадто важкі для транспортних контейнерів.</TooBigTransportersMassUsage>
+	<TooBigTransporterSingleMassUsage>Призначені люди та предмети занадто важкі для човника.</TooBigTransporterSingleMassUsage>
+	<CantSendEmptyTransportPods>Ви не можете надсилати порожні транспортні контейнери.</CantSendEmptyTransportPods>
+	<CantSendEmptyTransporterSingle>Ви не можете надсилати порожні човник.</CantSendEmptyTransporterSingle>
+	<PawnCantReachTransporters>{1_labelShort} не може дістатися до транспортних контейнерів.</PawnCantReachTransporters>
+	<PawnCantReachTransporterSingle>{1_labelShort} не може дістатися до човника.</PawnCantReachTransporterSingle>
+	<TransporterItemIsUnreachableSingle>Немає шляху між транспортними контейнерами та {0}.</TransporterItemIsUnreachableSingle>
+	<TransporterSingleItemIsUnreachableSingle>Немає шляху між човником і {0}.</TransporterSingleItemIsUnreachableSingle>
+	<TransporterItemIsUnreachableMulti>Немає шляху між транспортними контейнерами та {0}x {1}.</TransporterItemIsUnreachableMulti>
+	<TransporterSingleItemIsUnreachableMulti>Немає шляху між човником і {0}x {1}.</TransporterSingleItemIsUnreachableMulti>
+	<TransporterSingleTooManyColonists>Лише {0} максимально дозволено колоністів.</TransporterSingleTooManyColonists>
+	<SocialSkillIs>Соціальні навички: {0}</SocialSkillIs>
+	<ResearchFinished>Дослідження завершено: {0}</ResearchFinished>
+	<ResearchScreen>Екран дослідження</ResearchScreen>
+	<ResearchUnknownProjectRevealed>Досліджуючи {0}, ви виявили дослідницький проект {1}.</ResearchUnknownProjectRevealed>
+	<HistoryUploadMessage>Ви бажаєте завантажити свої записи даних ігрового процесу на сервер RimWorld, щоб допомогти розробникам збалансувати гру? Якщо ви погодитеся, ваші дані завантажуватимуться кожні {0} днів (і в деяких інших рідкісних випадках, наприклад, після закінчення гри). Параметри конфіденційності можна змінити пізніше в меню параметрів.</HistoryUploadMessage>
+	<HistoryUploadMessagePlayerName>Навіть якщо історія надсилається анонімно, ви можете приєднати своє ім’я.</HistoryUploadMessagePlayerName>
+	<HistoryUploadYes>Дозволити завантаження даних гри</HistoryUploadYes>
+	<HistoryUploadNo>Заборонити завантаження даних гри</HistoryUploadNo>
+	<HistoryUploadYesOnce>Завантажувати лише цього разу</HistoryUploadYesOnce>
+	<HistoryUploadNoOnce>Не завантажувати цього разу, запитати мене пізніше</HistoryUploadNoOnce>
+	<AvailablePolicies>Доступні політики</AvailablePolicies>
+	<UnnamedPolicy>Без назви</UnnamedPolicy>
+	<NewPolicy>Нова...</NewPolicy>
+	<InvalidName>Недійсна назва політики</InvalidName>
+	<DeletePolicyTip>Видалити вибрану політику.</DeletePolicyTip>
+	<DuplicatePolicyTip>Створити дублікат вибраної політики.</DuplicatePolicyTip>
+	<RenamePolicyTip>Перейменувати цю політику.</RenamePolicyTip>
+	<DefaultPolicyTip>Зробити цю політику політикою за замовчуванням для нових колоністів.</DefaultPolicyTip>
+	<DeletePolicyConfirm>Ви впевнені, що хочете видалити політику: {0}?</DeletePolicyConfirm>
+	<DeletePolicyConfirmButton>Видалити</DeletePolicyConfirmButton>
+	<NoPolicySelected>Політику не вибрано</NoPolicySelected>
+	<ApparelPolicyTitle>Політика щодо одягу</ApparelPolicyTitle>
+	<ApparelPolicyTip>Створюйте та керуйте шаблонами для контролю того, який одяг можуть носити члени колонії.</ApparelPolicyTip>
+	<ApparelPolicy>Політика щодо одягу</ApparelPolicy>
+	<OutfitInUse>Політика щодо одягу використовується {0}.</OutfitInUse>
+	<DrugPolicyTitle>Політика щодо наркотиків</DrugPolicyTitle>
+	<DrugPolicyTip>Створюйте та керуйте шаблонами для контролю над тим, які препарати дозволено вживати вашим колоністам.</DrugPolicyTip>
+	<DrugPolicy>Політика щодо наркотиків</DrugPolicy>
+	<DrugPolicyInUse>Політика щодо наркотиків використовується {0}.</DrugPolicyInUse>
+	<FoodRestrictionInUse>Обмеження їжі використовується {0}.</FoodRestrictionInUse>
+	<AddDrug>Додати наркотик...</AddDrug>
+	<DrugColumnLabel>Наркотик</DrugColumnLabel>
+	<FrequencyColumnLabel>Частота</FrequencyColumnLabel>
+	<MoodThresholdColumnLabel>Тільки якщо настрій нижче</MoodThresholdColumnLabel>
+	<JoyThresholdColumnLabel>Тільки якщо відпочинок нижче</JoyThresholdColumnLabel>
+	<TakeToInventoryColumnLabel>Зберігати в інвентарі</TakeToInventoryColumnLabel>
+	<NoDrugsBrackets>(без наркотиків)</NoDrugsBrackets>
+	<EveryDay>Щодня</EveryDay>
+	<TimesPerDay>{0} разів на день</TimesPerDay>
+	<EveryDays>Кожен {0} днів</EveryDays>
+	<NoDrugUseRequirement>Будь-який</NoDrugUseRequirement>
+	<DeleteDrugTooltip>Видалити цей препарат.</DeleteDrugTooltip>
+	<DrugNameColumnDesc>Назва препарату.</DrugNameColumnDesc>
+	<FrequencyColumnDesc>Як часто колоністи повинні намагатися приймати цей препарат.</FrequencyColumnDesc>
+	<MoodThresholdColumnDesc>Колоністи прийматимуть цей препарат, лише якщо рівень їхнього настрою нижче цього порогу.</MoodThresholdColumnDesc>
+	<JoyThresholdColumnDesc>Колоністи прийматимуть цей препарат, лише якщо рівень їхнього відпочинку нижче цього порогу.</JoyThresholdColumnDesc>
+	<TakeToInventoryColumnDesc>Кількість препарату для вибору під час збору для споживання, щоб уникнути необхідності кожного разу відвідувати запаси наркотиків.</TakeToInventoryColumnDesc>
+	<DrugUsageTipForAddiction>Для залежностей\n\nВикористовуйте цей препарат, щоб задовольнити вже сформовані потреби в залежності.\n\nНавіть якщо вимкнено, деякі персонажі з певними рисами чи розумовими перервами все одно можуть вживати наркотик.</DrugUsageTipForAddiction>
+	<DrugUsageTipForJoy>Для відпочинку\n\nВикористовуйте цей препарат для відпочинку та соціальних цілей.\n\nНавіть якщо вимкнуто, деякі персонажі зі специфічними рисами чи розумовими перервами все одно можуть вживати наркотик.</DrugUsageTipForJoy>
+	<DrugUsageTipScheduled>За розкладом\n\nВикористовуйте цей препарат за певною схемою, коли виконуються певні умови.</DrugUsageTipScheduled>
+	<FoodPolicyTitle>Продовольча політика</FoodPolicyTitle>
+	<FoodPolicyTip>Створюйте та керуйте шаблонами для контролю того, які продукти можуть їсти члени колонії.</FoodPolicyTip>
+	<FoodPolicy>Харчова політика</FoodPolicy>
+	<AllowFood>Дозволити їжу</AllowFood>
+	<FoodRestrictionLavish>Розкішний</FoodRestrictionLavish>
+	<FoodRestrictionFine>Добре</FoodRestrictionFine>
+	<FoodRestrictionSimple>просто</FoodRestrictionSimple>
+	<FoodRestrictionPaste>Вставити</FoodRestrictionPaste>
+	<FoodRestrictionRaw>Сирий</FoodRestrictionRaw>
+	<FoodRestrictionNothing>нічого</FoodRestrictionNothing>
+	<ReadingPolicyTitle>Політика читання</ReadingPolicyTitle>
+	<ReadingPolicyTip>Створюйте та керуйте шаблонами для керування тим, які книги дозволено читати членам колонії.</ReadingPolicyTip>
+	<ReadingPolicy>Політика читання</ReadingPolicy>
+	<ReadingPolicyInUse>Політика читання використовується.</ReadingPolicyInUse>
+	<AllReadingPolicy>Що завгодно</AllReadingPolicy>
+	<NoneReadingPolicy>Немає</NoneReadingPolicy>
+	<TextbookPolicy>Підручники</TextbookPolicy>
+	<SchematicPolicy>Схеми</SchematicPolicy>
+	<NovelPolicy>Романи</NovelPolicy>
+	<MapPolicy>Карти</MapPolicy>
+	<DefaultMedicineSettings>Параметри ліків за замовчуванням</DefaultMedicineSettings>
+	<DefaultMedicineSettingsDesc>Ці медичні налаштування призначаються істотам, коли вони вперше приєднуються до певної групи. Ви можете вручну призначити параметри окремій особі на вкладці її здоров’я.\n\nПримітка: якщо істота приєднується до нової групи, вона завжди прийматиме налаштування цієї групи, навіть якщо ви раніше призначили їй налаштування.</DefaultMedicineSettingsDesc>
+	<MedGroupDefaults>За замовчуванням</MedGroupDefaults>
+	<MedGroupColonists>Колоністи</MedGroupColonists>
+	<MedGroupColonistsDesc>Вільні члени вашої колонії</MedGroupColonistsDesc>
+	<MedGroupPrisoners>В'язні</MedGroupPrisoners>
+	<MedGroupPrisonersDesc>Ув'язнені у вашій колонії, незалежно від фракції.</MedGroupPrisonersDesc>
+	<MedGroupTamedAnimals>Приручені тварини</MedGroupTamedAnimals>
+	<MedGroupTamedAnimalsDesc>Тварини, яких приручила ваша колонія.</MedGroupTamedAnimalsDesc>
+	<MedGroupFriendlyFaction>Члени дружньої фракції</MedGroupFriendlyFaction>
+	<MedGroupFriendlyFactionDesc>Люди або тварини, які є частиною фракції, яка дружить з вашою фракцією (рівень доброї волі вище 75).</MedGroupFriendlyFactionDesc>
+	<MedGroupNeutralFaction>Члени нейтральної фракції</MedGroupNeutralFaction>
+	<MedGroupNeutralFactionDesc>Люди або тварини, які входять до фракції, нейтральної до вашої фракції (між -75 і 75 доброї волі).</MedGroupNeutralFactionDesc>
+	<MedGroupHostileFaction>Члени ворожої фракції</MedGroupHostileFaction>
+	<MedGroupHostileFactionDesc>Люди або тварини, які є частиною фракції, яка вороже ставиться до вашої фракції (добролюбство нижче -75).</MedGroupHostileFactionDesc>
+	<MedGroupNoFaction>Інші люди</MedGroupNoFaction>
+	<MedGroupNoFactionDesc>Люди, які не є членами жодної фракції.</MedGroupNoFactionDesc>
+	<MedGroupWildlife>Дика природа</MedGroupWildlife>
+	<MedGroupWildlifeDesc>Тварини та інші істоти, які не є членами жодної фракції.</MedGroupWildlifeDesc>
+	<NoGrowerCanPlant>{0} вимагає навичок {1} у вирощуванні для посіву.\n\nЖоден із ваших невбитих виробників не має цього навику, тому ця рослина не буде висіяна.</NoGrowerCanPlant>
+	<ConfirmAbandonHomeWithColonyPawns>Деякі з ваших колоністів або тварин знаходяться в цій області. Ви впевнені, що хочете залишити його?\n\nТакі люди та тварини будуть залишені:\n\n{0}</ConfirmAbandonHomeWithColonyPawns>
+	<ConfirmAbandonHomeNegativeThoughts>Якщо відмовитися від {0}, у таких людей виникнуть такі думки:</ConfirmAbandonHomeNegativeThoughts>
+	<ConfirmAbandonHomeNegativeThoughts_Everyone>Усі:</ConfirmAbandonHomeNegativeThoughts_Everyone>
+	<ConfirmMoveAutoJoinableCaravan>Деякі тварини або в'язні намагаються приєднатися до цього каравану. Якщо ви перемістите його, вони більше не зможуть.\n\nТварини, в'язні та збиті колоністи, які залишилися на карті без жодних незбитих колоністів, вважаються покинутими та можуть бути захоплені ворогами.\n\nВи впевнені, що хочете перемістити свій караван?</ConfirmMoveAutoJoinableCaravan>
+	<ConfirmBanishPawnDialog>Ви дійсно хочете вигнати {1_label}?</ConfirmBanishPawnDialog>
+	<ConfirmBanishPawnDialog_LeftToDie>{1_labelShort}, швидше за все, помре.</ConfirmBanishPawnDialog_LeftToDie>
+	<ConfirmBanishPawnDialog_Items>{1_labelShort} візьме наступні предмети з {1_objective}:</ConfirmBanishPawnDialog_Items>
+	<ConfirmBanishPawnDialog_AllColonistsThoughts>Усі колоністи отримають такі думки:</ConfirmBanishPawnDialog_AllColonistsThoughts>
+	<ConfirmBanishPawnDialog_IndividualThoughts>Вигнання {1_labelShort} змусить наступних людей отримати такі думки:</ConfirmBanishPawnDialog_IndividualThoughts>
+	<ConfirmSendNotCompletelyLoadedLaunchable>Наступне ще потрібно завантажити</ConfirmSendNotCompletelyLoadedLaunchable>
+	<ConfirmSendLaunchAnyway>Усе одно запустити?</ConfirmSendLaunchAnyway>
+	<ConfirmSettleNearFactionBase>Оскільки ця локація знаходиться в межах {0} плиток бази іншої фракції, вони відчують, що ви зазіхаєте на їхню землю, і відносини з цими фракціями погіршуватимуться кожні {1} днів.</ConfirmSettleNearFactionBase>
+	<ConfirmCleanupTranslationFiles>Ви впевнені, що бажаєте очистити всі файли перекладу для мови {0}?\n\nЦе:\n - Додасть заповнювачі для відсутніх перекладів з ключем, перекладів з дефініцією та передісторіями\n - Додасть або оновить коментарі, що містять оригінальний неперекладений текст\n - Перемістить усі переклади з ключем і дефініцією до відповідних файлів XML\n - Застосувати автоматичне форматування до всіх XML-файлів\n - Оновити сумісні назви визначень\n - Вилучити всі існуючі XML-коментарі (крім ін'єкцій із повним списком)\n\nНе-XML-файли не буде видалено або змінено.\n\nНе забудьте перезапустити гру після зміни мовних файлів перед запуском цього інструменту, щоб перезавантажити усі дані.\n\nПерш ніж використовувати цей інструмент, обов’язково створіть резервні копії всіх файлів перекладу.</ConfirmCleanupTranslationFiles>
+	<ConfirmCleanupTranslationFiles_Confirm>Так, у мене є резервна копія</ConfirmCleanupTranslationFiles_Confirm>
+	<TransportersCaravanWillBeImmobile>Караван буде нерухомим, якщо ви запустите його на порожню плитку. Все одно продовжити?</TransportersCaravanWillBeImmobile>
+	<ConfirmCancelMonumentMarker>Ви справді хочете видалити цей маркер пам’ятника?</ConfirmCancelMonumentMarker>
+	<CannotUseAbility>Неможливо використовувати {0}</CannotUseAbility>
+	<AbilityRequiresLOS>Потрібна лінія видимості</AbilityRequiresLOS>
+	<AbilityEntropyGain>Нейронний нагрів</AbilityEntropyGain>
+	<AbilityPsyfocusCost>Вартість психофокусу</AbilityPsyfocusCost>
+	<AbilityDuration>Тривалість ефекту</AbilityDuration>
+	<AbilityEffectRadius>Радіус дії</AbilityEffectRadius>
+	<AbilityCastingTime>Час закидання</AbilityCastingTime>
+	<AbilityCannotHitTarget>Немає лінії видимості</AbilityCannotHitTarget>
+	<AbilityOutOfRange>Ціль поза межами діапазону.</AbilityOutOfRange>
+	<AbilityCannotReachTarget>Не вдається досягти цілі.</AbilityCannotReachTarget>
+	<AbilityNotEnoughFreeSpace>Недостатньо вільного місця.</AbilityNotEnoughFreeSpace>
+	<AbilityOccupiedCells>Потрібно націлюватися на порожню область.</AbilityOccupiedCells>
+	<AbilityUnwalkable>Потрібно націлюватися на зону, по якій можна пройти.</AbilityUnwalkable>
+	<AbilityRoofed>Потрібно націлюватися на відкриту область.</AbilityRoofed>
+	<AbilityCantApplyToMentallyBroken>{0_labelShort} психічно зламаний.</AbilityCantApplyToMentallyBroken>
+	<AbilityCanOnlyApplyToMentallyBroken>{0_labelShort} не психічно зламаний.</AbilityCanOnlyApplyToMentallyBroken>
+	<AbilityCanOnlyApplyToManhunter>{0_labelShort} не божевільний.</AbilityCanOnlyApplyToManhunter>
+	<AbilityCantApplyToScaria>{0_labelShort} має лишай, який можна лікувати лише медикаментозно.</AbilityCantApplyToScaria>
+	<AbilityDoesntWorkOnMentalState>{0} не впливає на психічний стан «{1}».</AbilityDoesntWorkOnMentalState>
+	<AbilityCantApplyNoResistance>{0_labelShort} має нульовий опір.</AbilityCantApplyNoResistance>
+	<AbilityCantApplyDowned>{0_labelShort} є збитий.</AbilityCantApplyDowned>
+	<AbilityCantApplyOnAsexual>Не можна використовувати: {0} є безстатевим.</AbilityCantApplyOnAsexual>
+	<AbilityCannotCastNoHealableInjury>{PAWN_labelShort} не має пошкоджень, які можна вилікувати.</AbilityCannotCastNoHealableInjury>
+	<AbilityCantApplyWrongAttractionGender>{1_labelShort} є неправильною статтю для {0_labelShort}.</AbilityCantApplyWrongAttractionGender>
+	<AbilityCantApplyTooYoung>{0_labelShort} занадто молодий.</AbilityCantApplyTooYoung>
+	<AbilityCantApplyOnBaby>Не можна націлити на дитину.</AbilityCantApplyOnBaby>
+	<PsyfocusCostPerMentalBreakIntensity>Псифокус вартість за інтенсивність розумової перерви</PsyfocusCostPerMentalBreakIntensity>
+	<AbilityAlreadyInspired>{0_labelShort} вже натхненний.</AbilityAlreadyInspired>
+	<AbilityCantGetInspiredNow>{0_labelShort} не може отримати натхнення прямо зараз.</AbilityCantGetInspiredNow>
+	<AbilityMustBeNotSameIdeo>{0_labelShort} має мати іншу ідеолігію, ніж {1_labelShort}.</AbilityMustBeNotSameIdeo>
+	<AbilityMustBeSameIdeo>{0_labelShort} має мати ту саму ідеолігію, що й {1_labelShort}.</AbilityMustBeSameIdeo>
+	<AbilityMustBeSickOrInjured>{0_labelShort} має бути хворим або пораненим.</AbilityMustBeSickOrInjured>
+	<AbilityMustBeSameIdeoCounsel>{0} може бути лише адвокатом {1}s.</AbilityMustBeSameIdeoCounsel>
+	<AbilityMustBeNotGuilty>{0_labelShort} вже вважається винним.</AbilityMustBeNotGuilty>
+	<AbilityMustBeHuman>Повинен бути націлений на людину.</AbilityMustBeHuman>
+	<AbilityMustBeHumanNonWild>Повинен націлитися на недику людину.</AbilityMustBeHumanNonWild>
+	<AbilityMustBeAnimal>Потрібно націлитися на тварина.</AbilityMustBeAnimal>
+	<AbilityCantApplyUnconscious>{0_labelShort} без свідомості.</AbilityCantApplyUnconscious>
+	<AbilityCantApplyAsleep>{0_labelShort} спить.</AbilityCantApplyAsleep>
+	<AbilityWorldTileImpassable>Цю плитку неможливо пройти.</AbilityWorldTileImpassable>
+	<AbilitySkipToRandomAlly>Перейти до випадкового союзника</AbilitySkipToRandomAlly>
+	<AbilitySkipToJoinCaravan>Пропустити, щоб приєднатися до каравану</AbilitySkipToJoinCaravan>
+	<AbilityNeedAllyToSkip>Потрібний союзник біля цілі для навігації</AbilityNeedAllyToSkip>
+	<AbilityNoChunkToSkip>Немає блоків, які можна пропустити.</AbilityNoChunkToSkip>
+	<PsychicLoveInduceIn>Викликати психічна любов у</PsychicLoveInduceIn>
+	<PsychicLoveFor>Психічна любов до</PsychicLoveFor>
+	<FarskipConfirmTeleportingLodger>Якщо ви пропустите {PAWN_labelShort} до іншої карти або каравану, пов’язаний квест не вдасться, а {PAWN_pronoun} негайно піде.\n\nВи справді хочете пропустити далеко {PAWN_labelShort}?</FarskipConfirmTeleportingLodger>
+	<MentalBreakIntensityMinor>мінор</MentalBreakIntensityMinor>
+	<MentalBreakIntensityMajor>великий</MentalBreakIntensityMajor>
+	<MentalBreakIntensityExtreme>екстремальний</MentalBreakIntensityExtreme>
+	<AutoSlaugtherHeaderColLabel>Тварина</AutoSlaugtherHeaderColLabel>
+	<AutoSlaugtherHeaderColCurrent>Поточний</AutoSlaugtherHeaderColCurrent>
+	<AutoSlaugtherHeaderColMax>Макс</AutoSlaugtherHeaderColMax>
+	<AutoSlaugtherHeaderColTotal>Загальний</AutoSlaugtherHeaderColTotal>
+	<AutoSlaugtherHeaderColOther>Інший</AutoSlaugtherHeaderColOther>
+	<AutoSlaugtherTip>Колоністи спочатку забивають невагітних тварин у порядку від найстарших до наймолодших, а потім вагітних тварин від останньої до останньої вагітності.</AutoSlaugtherTip>
+	<AnimalMaleAdult>Самець дорослий</AnimalMaleAdult>
+	<AnimalMaleYoung>Молодняк</AnimalMaleYoung>
+	<AnimalFemaleAdult>Доросла самка</AnimalFemaleAdult>
+	<AnimalFemaleYoung>Молодняк</AnimalFemaleYoung>
+	<AnimalPregnant>Вагітний</AnimalPregnant>
+	<AnimalBonded>Зв'язаний</AnimalBonded>
+	<AllowSlaughter>Забій</AllowSlaughter>
+	<AutoSlaugtherHeaderTooltipLabel>Тварина, яку буде автоматично забито.</AutoSlaugtherHeaderTooltipLabel>
+	<AutoSlaugtherHeaderTooltipCurrentTotal>Поточна кількість тварин у колонії, як самців, так і самок.</AutoSlaugtherHeaderTooltipCurrentTotal>
+	<AutoSlaugtherHeaderTooltipMaxTotal>Максимальна кількість тварин у колонії, як самців, так і самок.\n\nХандлери автоматично заб'є будь-яких додаткових.</AutoSlaugtherHeaderTooltipMaxTotal>
+	<AutoSlaugtherHeaderTooltipCurrentMales>Поточна кількість самців племінного віку в колонії.</AutoSlaugtherHeaderTooltipCurrentMales>
+	<AutoSlaughterHeaderTooltipCurrentMalesYoung>Поточна кількість дитинчат і молодих самців у колонії.</AutoSlaughterHeaderTooltipCurrentMalesYoung>
+	<AutoSlaugtherHeaderTooltipMaxMales>Максимальна кількість самців племінного віку в колонії.\n\nХендлери автоматично заб'ють будь-яких додаткових.</AutoSlaugtherHeaderTooltipMaxMales>
+	<AutoSlaughterHeaderTooltipMaxMalesYoung>Максимальна кількість дитинчат і молодих самців у колонії.\n\nХендлери автоматично заб'ють будь-яких екстра.</AutoSlaughterHeaderTooltipMaxMalesYoung>
+	<AutoSlaugtherHeaderTooltipCurrentFemales>Поточна кількість самок племінного віку в колонії.</AutoSlaugtherHeaderTooltipCurrentFemales>
+	<AutoSlaugtherHeaderTooltipCurrentFemalesYoung>Поточна кількість дитинчат і молодих самок у колонії.</AutoSlaugtherHeaderTooltipCurrentFemalesYoung>
+	<AutoSlaugtherHeaderTooltipMaxFemales>Максимальна кількість самок у колонії.\n\nХендлери автоматично заб'ють будь-яких додаткових.</AutoSlaugtherHeaderTooltipMaxFemales>
+	<AutoSlaughterHeaderTooltipMaxFemalesYoung>Максимальна кількість дитинчат і молодих самок у колонії колонія.\n\nХендлери автоматично заб'ють будь-яких додаткових тварин.</AutoSlaughterHeaderTooltipMaxFemalesYoung>
+	<AutoSlaughterHeaderTooltipCurrentPregnant>Поточна кількість вагітних тварин у колонії.</AutoSlaughterHeaderTooltipCurrentPregnant>
+	<AutoSlaughterHeaderTooltipAllowSlaughterPregnant>Дозволити забивати вагітних тварин разом з іншими самками того самого виду.</AutoSlaughterHeaderTooltipAllowSlaughterPregnant>
+	<AutoSlaughterHeaderTooltipCurrentBonded>Поточна кількість прив'язаних тварин у колонії.</AutoSlaughterHeaderTooltipCurrentBonded>
+	<AutoSlaughterHeaderTooltipAllowSlaughterBonded>Дозволити прив'язаних тварин забиті.</AutoSlaughterHeaderTooltipAllowSlaughterBonded>
+	<AutoSlaughterTooltipSetLimit>Натисніть, щоб установити ліміт кількості тварин.</AutoSlaughterTooltipSetLimit>
+	<RoomRequirementNoBeds>заборонені ліжка</RoomRequirementNoBeds>
+	<RoomRequirementArea>Площа кімнати: {0}плитки</RoomRequirementArea>
+	<RoomRequirementImpressiveness>ефектність кімнати</RoomRequirementImpressiveness>
+	<RoomRequirementAllFloored>усі підлоги</RoomRequirementAllFloored>
+	<RoomRequirementAllBraziersMustBeLit>усі жаровні мають бути освітлені</RoomRequirementAllBraziersMustBeLit>
+	<RoomRequirementAllFineFloored>усі гарні підлоги</RoomRequirementAllFineFloored>
+	<RoomRequirementNoProductionFacilities>заборонено робочі приміщення</RoomRequirementNoProductionFacilities>
+	<RoomRequirementNoAltars>не дозволено вівтарі</RoomRequirementNoAltars>
+	<LifeStageMaxFood>Стій життя максимальний харчовий фактор</LifeStageMaxFood>
+	<ExpandAllCategories>Розгорнути все</ExpandAllCategories>
+	<CollapseAllCategories>Згорнути все</CollapseAllCategories>
+	<TooltipDyeExplanation>Барвник можна виростити з тинкторії або придбати у торговців.</TooltipDyeExplanation>
+	<ZoomRange>Діапазон масштабування {0}</ZoomRange>
+	<ColorTemperature>кольорова температура</ColorTemperature>
+	<ChooseAColor>Виберіть колір</ChooseAColor>
+	<Red>Червоний</Red>
+	<Green>Зелений</Green>
+	<Blue>Синій</Blue>
+	<Hue>Відтінок</Hue>
+	<Saturation>Насиченість</Saturation>
+	<ColorValue>Значення</ColorValue>
+	<Darklight>Темне світло</Darklight>
+	<NotDarklight>Не темне світло</NotDarklight>
+	<CurrentColor>поточний колір</CurrentColor>
+	<OldColor>старий колір</OldColor>
+	<CommandCopyColorLabel>Копіювати колір</CommandCopyColorLabel>
+	<CommandCopyColorDesc>Копіювати поточний колір у буфер обміну.</CommandCopyColorDesc>
+	<CommandPasteColorLabel>Вставити колір</CommandPasteColorLabel>
+	<CommandPasteColorDesc>Замініть колір кольором у буфері обміну.</CommandPasteColorDesc>
+	<ClipboardInvalidColor>Буфер обміну не містить дійсного кольору.</ClipboardInvalidColor>
+	<ColorCopiedSuccessfully>Колір скопійовано в буфер обміну.</ColorCopiedSuccessfully>
+	<ColorPastedSuccessfully>Оновлений колір із буфера обміну.</ColorPastedSuccessfully>
+	<ToggleDarklightOff>Змінити на звичайний світлий</ToggleDarklightOff>
+	<ToggleDarklightOffDesc>Змінити колір світла на звичайний колір.</ToggleDarklightOffDesc>
+	<ToggleDarklightOn>Змінити на темний колір</ToggleDarklightOn>
+	<ToggleDarklightOnDesc>Змінити колір світла на темне світло.</ToggleDarklightOnDesc>
+	<ColorTemperatureTooltip>Виберіть колір, встановивши колірну температуру. Примітка: це впливає лише на візуальний колір, а не на тепловіддачу.</ColorTemperatureTooltip>
+	<CannotShootPawnIsPsychicallyDeaf>{0_labelShort} психічно глухий.</CannotShootPawnIsPsychicallyDeaf>
+	<SearchTheMap>Пошук на поточній карті.</SearchTheMap>
+	<SearchTheMapDesc>Пошук на поточній карті предметів, будівель, людей, тварин, рослин тощо.</SearchTheMapDesc>
+	<SearchTheWorld>Пошук у світі</SearchTheWorld>
+	<SearchTheWorldDesc>Пошук у світі за певними об'єктами, орієнтирами, квестами або поселеннями.</SearchTheWorldDesc>
+	<MapSearchResults>{0} знайдено</MapSearchResults>
+	<MapSearchResultSingular>1 знайдений результат</MapSearchResultSingular>
+	<Searching>Пошук</Searching>
+</LanguageData>

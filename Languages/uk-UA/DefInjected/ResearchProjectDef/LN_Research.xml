@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <LN_StudioCraftsmanship.label>Студійне ремесло</LN_StudioCraftsmanship.label>
-  <LN_StudioCraftsmanship.description>Колоністи вчаться шити, фарбувати та вішати декоративну тканину. Відкриває банер студії.</LN_StudioCraftsmanship.description>
-  <LN_StudioCraftsmanship.descriptionDiscovered>Колоністи вчаться шити, фарбувати та вішати декоративну тканину. Відкриває банер студії.</LN_StudioCraftsmanship.descriptionDiscovered>
-  <LN_BlastingCharges.label>Підривні заряди</LN_BlastingCharges.label>
-  <LN_BlastingCharges.description>Дозволяє будувати підривні заряди — керовані вибухівки, створені, щоб швидко перетворювати камінь на уламки.</LN_BlastingCharges.description>
-  <LN_BlastingCharges.descriptionDiscovered>Дозволяє будувати підривні заряди — керовані вибухівки, створені, щоб швидко перетворювати камінь на уламки.</LN_BlastingCharges.descriptionDiscovered>
-  <LN_MultiStoreyConstruction.label>Багатоповерховість</LN_MultiStoreyConstruction.label>
-  <LN_MultiStoreyConstruction.description>Колоністи вчаться зводити справжні сходи та несні верхні поверхи. Відкриває багатоповерхові сходи, які ведуть на окремі збережені поверхи.</LN_MultiStoreyConstruction.description>
-  <LN_MultiStoreyConstruction.descriptionDiscovered>Колоністи вчаться зводити справжні сходи та несні верхні поверхи. Відкриває багатоповерхові сходи, які ведуть на окремі збережені поверхи.</LN_MultiStoreyConstruction.descriptionDiscovered>
+	<LN_StudioCraftsmanship.label>Студійне ремесло</LN_StudioCraftsmanship.label>
+	<LN_StudioCraftsmanship.description>Колоністи вчаться шити, фарбувати та вішати декоративну тканину. Відкриває студійний банер.</LN_StudioCraftsmanship.description>
+	<LN_StudioCraftsmanship.descriptionDiscovered>Колоністи вчаться шити, фарбувати та вішати декоративну тканину. Відкриває студійний банер.</LN_StudioCraftsmanship.descriptionDiscovered>
+	<LN_MultiStoreyConstruction.label>Багатоповерхове будівництво</LN_MultiStoreyConstruction.label>
+	<LN_MultiStoreyConstruction.description>Колоністи вчаться зводити справжні сходи та несучі верхні поверхи. Відкриває багатоповерхові сходи, які ведуть на справжні поверхи, що зберігаються окремо.</LN_MultiStoreyConstruction.description>
+	<LN_MultiStoreyConstruction.descriptionDiscovered>Колоністи вчаться зводити справжні сходи та несучі верхні поверхи. Відкриває багатоповерхові сходи, які ведуть на справжні поверхи, що зберігаються окремо.</LN_MultiStoreyConstruction.descriptionDiscovered>
+	<LN_BlastingCharges.label>Підривні заряди</LN_BlastingCharges.label>
+	<LN_BlastingCharges.description>Дозволяє будувати підривні заряди — керовану вибухівку, призначену швидко перетворювати камінь на уламки.</LN_BlastingCharges.description>
+	<LN_BlastingCharges.descriptionDiscovered>Дозволяє будувати підривні заряди — керовану вибухівку, призначену швидко перетворювати камінь на уламки.</LN_BlastingCharges.descriptionDiscovered>
 </LanguageData>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AridShrubland.label>засушлива чагарникова місцевість</AridShrubland.label>
+	<AridShrubland.description>Сухий регіон, але недостатньо сухий, щоб стати справжньою пустелею. Відкриті рівнини з травами та кущами змінюються розрізненими гаями дерев. Рослини витривалі, і існує помірна щільність тварин, але орний ґрунт важко знайти.</AridShrubland.description>
+	<Desert.label>пустеля</Desert.label>
+	<Desert.description>Дуже суха територія, де живе мало. Орних земель дуже мало, тваринний світ дуже рідкісний. Пустелі можуть бути гарячими або досить холодними.</Desert.description>
+	<ExtremeDesert.label>екстремальна пустеля</ExtremeDesert.label>
+	<ExtremeDesert.description>Надзвичайно спекотна, суха територія, майже позбавлена ​​всього живого. Жорстока спека та майже повна відсутність орних земель ускладнюють тут виживання.</ExtremeDesert.description>
+	<ExtremeDesert.settleWarning>Спека та майже повна відсутність орних земель ускладнюють виживання тут.</ExtremeDesert.settleWarning>
+</LanguageData>

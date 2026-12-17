@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Chemfuel.label>хімпаливо</Chemfuel.label>
+	<Chemfuel.description>Летка рідка хімічна речовина. Використовується для живлення двигунів і ракет, або для перетворення на реактивне паливо для снарядів, або як запальна зброя.</Chemfuel.description>
+	<ComponentIndustrial.label>компонент</ComponentIndustrial.label>
+	<ComponentIndustrial.description>Різноманітні шестерні, конденсатори, плати, трубки, колеса, датчики, дроти, чіпи, процесори та інші електронні та промислові компоненти. Необхідні для складання складних машин або електроніки.</ComponentIndustrial.description>
+	<ComponentSpacer.label>розширений компонент</ComponentSpacer.label>
+	<ComponentSpacer.description>Передові обчислювальні та енергетично-напрямні машини, мініатюризовані та загартовані для найвимогливіших застосувань.</ComponentSpacer.description>
+	<MedicineHerbal.label>трав'яна медицина</MedicineHerbal.label>
+	<MedicineHerbal.description>Пакет трав’яних сумішей, виготовлених із рослини корінь-цілитель. Вони менш дієві, ніж промислові ліки, але значно кращі за ніщо.</MedicineHerbal.description>
+	<MedicineIndustrial.label>медицина</MedicineIndustrial.label>
+	<MedicineIndustrial.description>Набір медичного обладнання промислової епохи. Він містить основні ліки, інструменти для накладання швів і вправлення кісток, діагностичні пристрої та різні пов'язки та рідини.</MedicineIndustrial.description>
+	<MedicineUltratech.label>медицина світу блискіток</MedicineUltratech.label>
+	<MedicineUltratech.description>Набір передових ультратехнологічних медичних засобів, ймовірно, виготовлений на далекій блискучій планеті. Він містить передові поліформні ліки, нанітні діагностичні та лікувальні помічники, міні-сканер та різні багатоцільові інструменти.</MedicineUltratech.description>
+	<Neutroamine.label>нейтрамін</Neutroamine.label>
+	<Neutroamine.description>Синтетична прекурсорна хімічна речовина. Хоча сама по собі вона марна, багато лікарських засобів потребують нейтроамін як інгредієнт.</Neutroamine.description>
+	<ReinforcedBarrel.label>посилений ствол</ReinforcedBarrel.label>
+	<ReinforcedBarrel.description>Великий ствол для зброї на снарядній основі, як міномети. Щоб витримати високий тиск при пострілі, він спеціально укріплений і не може бути виготовлений у малих масштабах.</ReinforcedBarrel.description>
+</LanguageData>

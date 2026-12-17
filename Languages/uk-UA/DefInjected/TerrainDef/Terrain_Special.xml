@@ -1,5 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/TerrainDefs/Terrain_Special.xml -->
-  <Underwall.label>Під стіною</Underwall.label>
+	<AncientConcrete.label>давній бетон</AncientConcrete.label>
+	<AncientConcrete.description>Підлога з давнього бетону.</AncientConcrete.description>
+	<AncientTile.label>давня плитка</AncientTile.label>
+	<AncientTile.description>давні металеві плитки.</AncientTile.description>
+	<AncientWoodPlankFloor.label>давня дерев'яна підлога</AncientWoodPlankFloor.label>
+	<Underwall.label>під стіною</Underwall.label>
+	<AncientBridge.label>давній міст</AncientBridge.label>
+	<AncientBridge.description>Давній дерев'яний міст. На мостах можна будувати легкі конструкції, але будьте обережні - мости крихкі. Якщо міст впаде, будівлі на ньому також впадуть.</AncientBridge.description>
 </LanguageData>

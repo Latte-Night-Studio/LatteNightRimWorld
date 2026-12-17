@@ -1,4 +1,4 @@
-# Ukrainian translation guide — RimWorld Alpha 4
+# Ukrainian translation guide — RimWorld 1.7
 
 ## Style rules
 
@@ -10,6 +10,7 @@
   - Avoid: `Я голодний` / `Я голодна` unless the source is explicitly gendered.
 - Address the player as `ви` in tutorials/help; use impersonal phrasing in tooltips.
 - Preserve placeholders and markup exactly: `{0}`, `{1}`, `{2}`, `\n`, `<b>...</b>`, `<i>...</i>`, `<color=...>...</color>`.
+- Preserve rule-pack syntax: `[PAWN_nameDef]` references, `symbol->` prefixes and `{TOKEN_gender ? ... : ...}` expressions. Translate only the text inside the branches.
 - Keep numbers, units (`kg`, `°C`), formulas, def names and file paths unchanged.
 - Do not translate real names (Tynan Sylvester, Ludeon Studios), the mod name, or the studio name.
 - Use Ukrainian punctuation: «» for quotes, — for dashes, ’ for the apostrophe.
@@ -52,8 +53,11 @@
 | door | двері | |
 | floor | підлога | |
 | storey | поверх | |
-| upper floor | верхній поверх | |
+| multi-storey | багатоповерховий | |
+| upper storey | верхній поверх | |
+| lower storey | нижній поверх | |
 | stairs | сходи | |
+| pocket map | карта-кишеня | technical map type |
 | terrain | місцевість | |
 | map | карта | |
 | world | світ | |
@@ -61,7 +65,7 @@
 | trade | торгівля | |
 | trader | торговець | |
 | silver | срібло | |
-| metal / steel | метал / сталь | Alpha 4 uses `Metal` |
+| metal / steel | метал / сталь | 1.7 uses `Steel` as a stuff category |
 | wood | дерево | |
 | stone blocks | кам'яні блоки | |
 | rock debris | кам'яні уламки | |
@@ -179,7 +183,9 @@
 
 ## Notes for translators
 
-- Alpha 4 has no grammatical gender metadata. When a sentence needs a past-tense verb for a pawn, rewrite it in the present tense or impersonally.
+- RimWorld 1.7 has grammatical gender metadata in rule packs. Use `{TOKEN_gender ? ... : ...}` when the source does, and keep the condition token unchanged.
+- Prefer gender-neutral wording in ordinary descriptions when the source allows it: «Мені хочеться їсти», «Я відчуваю голод».
 - Keep the original meaning and tone. Do not add jokes or explanations.
-- If a term is not in the glossary, choose a consistent Ukrainian equivalent and mention it in your report.
+- If a term is not in the glossary, choose a consistent Ukrainian equivalent and record it in this file.
 - Validate each output file as XML before finishing.
+- The mod's translation lives in `Languages/uk-UA`. Do not merge it into the official Ukrainian pack: duplicate keyed keys and different folder names can conflict.

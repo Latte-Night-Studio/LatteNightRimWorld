@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!-- Source: Core/Defs/TraderKindDefs/BaseTraderKinds.xml -->
-  <FarmingVessel.label>торговець їжею</FarmingVessel.label>
-  <IndustrialTrader.label>промисловий торговець</IndustrialTrader.label>
-  <CombatSupplier.label>постачальник бойового спорядження</CombatSupplier.label>
-  <SlaveTrader.label>торговець рабами</SlaveTrader.label>
-</LanguageData>

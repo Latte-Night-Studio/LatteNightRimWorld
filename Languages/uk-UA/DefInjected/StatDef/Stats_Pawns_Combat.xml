@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AimingDelayFactor.label>час прицілювання</AimingDelayFactor.label>
+	<AimingDelayFactor.description>Скільки часу потрібно, щоб стріляти після вибору цілі.</AimingDelayFactor.description>
+	<IncomingDamageFactor.label>множник вхідного пошкодження</IncomingDamageFactor.label>
+	<IncomingDamageFactor.description>Множник для всього отриманого шкоди.</IncomingDamageFactor.description>
+	<MeleeArmorPenetration.label>пробивання броні в рукопашному бою</MeleeArmorPenetration.label>
+	<MeleeArmorPenetration.description>Середнє пробивання броні всіх атак у ближньому бою.\n\nЦя характеристика включає поточно використовувану зброю.</MeleeArmorPenetration.description>
+	<MeleeCooldownFactor.label>перезарядка ближнього бою</MeleeCooldownFactor.label>
+	<MeleeCooldownFactor.description>Множник часу, який ця істота витрачає на відновлення після нанесення атаки в ближньому бою.</MeleeCooldownFactor.description>
+	<MeleeDamageFactor.label>коефіцієнт руйнівної шкоди в ближньому бою</MeleeDamageFactor.label>
+	<MeleeDamageFactor.description>Множник на кількість шкоди в рукопашному бою, завданої цією особою.</MeleeDamageFactor.description>
+	<MeleeDodgeChance.label>шанс ухилення в ближньому бою</MeleeDodgeChance.label>
+	<MeleeDodgeChance.description>Можливість уникнути ближнього бою, який інакше влучив би.\n\nПерсонажі не будуть ухилятися під час прицілювання або стрільби з далекобійної зброї.</MeleeDodgeChance.description>
+	<MeleeDPS.label>ближній бій DPS</MeleeDPS.label>
+	<MeleeDPS.description>Середній збиток за секунду в ближньому бою.\n\nЦя характеристика ігнорує захист цілі, такий як ухилення та броня.</MeleeDPS.description>
+	<MeleeHitChance.label>шанс удару в ближньому бою</MeleeHitChance.label>
+	<MeleeHitChance.description>Шанс влучити по цілі в ближньому бою.\n\nЦіль все одно може ухилитися, навіть якщо ми б влучили.</MeleeHitChance.description>
+	<MortarMissRadiusFactor.label>Множник радіусу промаху міномета</MortarMissRadiusFactor.label>
+	<MortarMissRadiusFactor.description>Множник на радіус промаху міномета, що використовується цією особою. Менші числа означають більш точні мінометні снаряди.</MortarMissRadiusFactor.description>
+	<MortarMissRadiusFactor.labelForFullStatList>Множник радіусу промаху міномета</MortarMissRadiusFactor.labelForFullStatList>
+	<PawnTrapSpringChance.label>пастка пружина шанс</PawnTrapSpringChance.label>
+	<PawnTrapSpringChance.description>Шанс спрацювання пастки, про яку персонаж не знає.</PawnTrapSpringChance.description>
+	<RangedCooldownFactor.label>Множник часу перезарядки стрілецької зброї</RangedCooldownFactor.label>
+	<RangedCooldownFactor.description>Множник часу між чергами при використанні стрілецької зброї.</RangedCooldownFactor.description>
+	<ShootingAccuracyFactor_Long.label>Фактор точності (довга відстань)</ShootingAccuracyFactor_Long.label>
+	<ShootingAccuracyFactor_Long.description>Множник точності на відстані 40 клітин або більше.</ShootingAccuracyFactor_Long.description>
+	<ShootingAccuracyFactor_Medium.label>Фактор точності (середня відстань)</ShootingAccuracyFactor_Medium.label>
+	<ShootingAccuracyFactor_Medium.description>Множник точності на відстані 25 клітин.</ShootingAccuracyFactor_Medium.description>
+	<ShootingAccuracyFactor_Short.label>Фактор точності (коротка відстань)</ShootingAccuracyFactor_Short.label>
+	<ShootingAccuracyFactor_Short.description>Множник точності на відстані 12 клітин.</ShootingAccuracyFactor_Short.description>
+	<ShootingAccuracyFactor_Touch.label>Фактор точності (близька відстань)</ShootingAccuracyFactor_Touch.label>
+	<ShootingAccuracyFactor_Touch.description>Множник точності на відстані 3 клітини або менше.</ShootingAccuracyFactor_Touch.description>
+	<ShootingAccuracyPawn.label>точність стрільби</ShootingAccuracyPawn.label>
+	<ShootingAccuracyPawn.description>Базова ймовірність не промахнутися за кожну клітину відстані пострілу.\n\nЙмовірність влучення також залежить від багатьох інших факторів.\n\nПояснення ймовірності влучення для будь-якого пострілу можна побачити, вибравши стрільця та навівши курсор на ціль.</ShootingAccuracyPawn.description>
+	<ShootingAccuracyPawn.labelForFullStatList>точність стрільби (люди)</ShootingAccuracyPawn.labelForFullStatList>
+	<StaggerDurationFactor.label>множник часу коливання</StaggerDurationFactor.label>
+	<StaggerDurationFactor.description>Множник тривалості уповільнення від приголомшення, що виникає під час отримання шкоди.</StaggerDurationFactor.description>
+</LanguageData>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FollowDrafted.headerTip>Слідуй за господарем, поки він призваний.</FollowDrafted.headerTip>
+	<FollowFieldwork.headerTip>Слідуй за господарем, поки майстер займається полем робота (полювання або приручення тварин).</FollowFieldwork.headerTip>
+	<Hunt.headerTip>Позначте тварин, на яких будуть полювати ваші мисливці.\n\nПолюватимуть лише мисливці з відповідною зброєю далекого бою.</Hunt.headerTip>
+	<ReleaseAnimalToWild.headerTip>Відпустити в дику природу</ReleaseAnimalToWild.headerTip>
+	<Slaughter.headerTip>Забій</Slaughter.headerTip>
+	<Sterile.headerTip>Стерилізація</Sterile.headerTip>
+	<Tame.headerTip>Приручити дику тварину.</Tame.headerTip>
+</LanguageData>

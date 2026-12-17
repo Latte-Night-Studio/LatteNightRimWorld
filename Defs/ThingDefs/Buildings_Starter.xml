@@ -1,83 +1,101 @@
-<?xml version="1.0" encoding="utf-8" ?>
-<ThingDefs>
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
 
 	<!--
-		Shared base for every building added by this mod.
-		Alpha 4 uses Name + ParentName for inheritance (no <abstract> chains like modern RimWorld).
+		Shared base for every building added by this mod. Modern RimWorld
+		resolves Name/ParentName across all loaded def files.
 	-->
-	<ThingDef Name="LN_BuildingBase" Abstract="True">
+	<ThingDef Name="LN_BuildingBase" ParentName="BuildingBase" Abstract="True">
 		<category>Building</category>
-		<soundBulletHit>BulletImpactMetal</soundBulletHit>
+		<thingClass>Building</thingClass>
 		<selectable>true</selectable>
 		<drawerType>MapMeshAndRealTime</drawerType>
-		<surfaceNeeded>Light</surfaceNeeded>
-		<constructionEffect>ConstructWood</constructionEffect>
+		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+		<constructEffect>ConstructWood</constructEffect>
 		<repairEffect>Repair</repairEffect>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 	</ThingDef>
 
 
 	<!-- Demo building: a 1x1 decorative banner. -->
 	<ThingDef ParentName="LN_BuildingBase">
 		<defName>LN_StudioBanner</defName>
-		<eType>BuildingComplex</eType>
-		<label>Studio banner</label>
-		<thingClass>Building</thingClass>
-		<texturePath>Things/Building/LN_StudioBanner</texturePath>
-		<altitudeLayer>Waist</altitudeLayer>
-		<overdraw>false</overdraw>
-		<useStandardHealth>true</useStandardHealth>
-		<maxHealth>100</maxHealth>
-		<flammability>1.0</flammability>
+		<label>studio banner</label>
 		<description>A hand-stitched banner bearing the Latte Night Studio mark. A small, cosy decoration that makes any room feel a little more like home.</description>
+		<graphicData>
+			<texPath>Things/Building/LN_StudioBanner</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<useHitPoints>true</useHitPoints>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToBuild>80</WorkToBuild>
+			<Flammability>1</Flammability>
+			<Beauty>6</Beauty>
+			<Mass>3</Mass>
+		</statBases>
 		<size>(1,1)</size>
-		<workToBuild>80</workToBuild>
 		<costList>
-			<li>
-				<thingDef>WoodPlank</thingDef>
-				<count>25</count>
-			</li>
+			<WoodLog>25</WoodLog>
 		</costList>
-		<passability>Impassable</passability>
+		<passability>PassThroughOnly</passability>
+		<pathCost>0</pathCost>
+		<fillPercent>0.05</fillPercent>
 		<castEdgeShadows>true</castEdgeShadows>
-		<staticSunShadowHeight>0.30</staticSunShadowHeight>
-		<researchPrerequisite>LN_StudioCraftsmanship</researchPrerequisite>
-		<designationCategory>Decoration</designationCategory>
+		<staticSunShadowHeight>0.3</staticSunShadowHeight>
+		<researchPrerequisites><li>LN_StudioCraftsmanship</li></researchPrerequisites>
+		<designationCategory>Furniture</designationCategory>
+		<uiOrder>0</uiOrder>
 		<rotatable>false</rotatable>
-		<beauty>NiceTiny</beauty>
+		<building>
+			<paintable>true</paintable>
+		</building>
 	</ThingDef>
 
 
 	<!--
-		True multi-storey stairs.  The building itself only stores the floor
-		chain and level; the C# component in Assemblies/LatteNightStarter.dll
-		saves and loads one map per storey.
+		True multi-storey stairs. The building stores the chain id and storey
+		index; the C# code in Assemblies/LatteNightStarter.dll creates and
+		links one real pocket map per storey.
 	-->
 	<ThingDef ParentName="LN_BuildingBase">
 		<defName>LN_Stairs</defName>
-		<eType>BuildingComplex</eType>
-		<label>Multi-storey stairs</label>
-		<thingClass>Building_LN_Stairs</thingClass>
-		<texturePath>Things/Building/LN_Stairs</texturePath>
-		<altitudeLayer>FloorEmplacement</altitudeLayer>
-		<overdraw>false</overdraw>
-		<useStandardHealth>true</useStandardHealth>
-		<maxHealth>180</maxHealth>
-		<flammability>0.4</flammability>
+		<label>multi-storey stairs</label>
 		<description>Stairs between real storeys. Place them in a building, then order nearby colonists to go up or down. Every storey is a separate map, saved together with the colony.</description>
+		<thingClass>LatteNightStarter.Building_LN_Stairs</thingClass>
+		<graphicData>
+			<texPath>Things/Building/LN_Stairs</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+		<altitudeLayer>FloorEmplacement</altitudeLayer>
+		<useHitPoints>true</useHitPoints>
+		<statBases>
+			<MaxHitPoints>180</MaxHitPoints>
+			<WorkToBuild>120</WorkToBuild>
+			<Flammability>0.4</Flammability>
+			<Mass>8</Mass>
+		</statBases>
 		<size>(1,1)</size>
-		<workToBuild>120</workToBuild>
 		<costList>
-			<li>
-				<thingDef>WoodPlank</thingDef>
-				<count>40</count>
-			</li>
+			<WoodLog>40</WoodLog>
 		</costList>
 		<passability>PassThroughOnly</passability>
+		<pathCost>0</pathCost>
+		<fillPercent>0.15</fillPercent>
 		<castEdgeShadows>true</castEdgeShadows>
 		<staticSunShadowHeight>0.15</staticSunShadowHeight>
-		<researchPrerequisite>LN_MultiStoreyConstruction</researchPrerequisite>
+		<researchPrerequisites><li>LN_MultiStoreyConstruction</li></researchPrerequisites>
 		<designationCategory>Structure</designationCategory>
+		<uiOrder>2050</uiOrder>
 		<rotatable>false</rotatable>
+		<building>
+			<paintable>true</paintable>
+		</building>
 	</ThingDef>
 
-</ThingDefs>
+</Defs>
+
+

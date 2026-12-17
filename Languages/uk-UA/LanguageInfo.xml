@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageInfo>
+  <friendlyNameNative>Українська (Latte Night)</friendlyNameNative>
+  <friendlyNameEnglish>Ukrainian (Latte Night)</friendlyNameEnglish>
+  <canBeTiny>true</canBeTiny>
+  <credits>
+    <li Class="CreditRecord_Role">
+      <roleKey>Переклад</roleKey>
+      <creditee>Latte Night Studio</creditee>
+    </li>
+  </credits>
+</LanguageInfo>

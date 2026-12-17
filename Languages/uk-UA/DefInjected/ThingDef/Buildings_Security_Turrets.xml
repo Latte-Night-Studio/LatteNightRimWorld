@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Artillery_Mortar.label>міномет</Artillery_Mortar.label>
+	<Artillery_Mortar.description>Міномет. Кидає бомби через стіни. Дуже неточний, але дальнобійний.</Artillery_Mortar.description>
+	<Artillery_Mortar.verbs.Verb_Shoot.label>міномет</Artillery_Mortar.verbs.Verb_Shoot.label>
+	<Bullet_AutocannonTurret.label>снаряд автоматичної гармати</Bullet_AutocannonTurret.label>
+	<Bullet_MiniTurret.label>кулемет міні-башти</Bullet_MiniTurret.label>
+	<Bullet_TurretSniper.label>урановий снаряд</Bullet_TurretSniper.label>
+	<Gun_AutocannonTurret.label>автопушка</Gun_AutocannonTurret.label>
+	<Gun_AutocannonTurret.description>Самозарядна крупнокаліберна гармата, призначена для встановлення на башті.</Gun_AutocannonTurret.description>
+	<Gun_AutocannonTurret.verbs.Verb_Shoot.label>автопушка</Gun_AutocannonTurret.verbs.Verb_Shoot.label>
+	<Gun_MiniTurret.label>міні-турельна гармата</Gun_MiniTurret.label>
+	<Gun_MiniTurret.description>Простий автоматичний кулемет, призначений для встановлення на вежу.</Gun_MiniTurret.description>
+	<Gun_MiniTurret.verbs.Verb_Shoot.label>міні-турельна гармата</Gun_MiniTurret.verbs.Verb_Shoot.label>
+	<Gun_RocketswarmLauncher.label>трубка ракетного рою</Gun_RocketswarmLauncher.label>
+	<Gun_RocketswarmLauncher.description>Трубка ракетного рою типу, що зазвичай встановлюється на баштах запуску ракетного рою.</Gun_RocketswarmLauncher.description>
+	<Gun_RocketswarmLauncher.verbs.Verb_Shoot.label>трубка ракетного рою</Gun_RocketswarmLauncher.verbs.Verb_Shoot.label>
+	<Gun_TurretFoam.label>пінний розпилювач</Gun_TurretFoam.label>
+	<Gun_TurretFoam.description>Високощільний пожежний пінний розпилювач, зазвичай встановлений на башті.</Gun_TurretFoam.description>
+	<Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label>пінний розпилювач</Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label>
+	<Gun_TurretSniper.label>урановий снарядний гармат</Gun_TurretSniper.label>
+	<Gun_TurretSniper.description>Самозарядна уранова снарядна гармата, призначена для приєднання до башти.</Gun_TurretSniper.description>
+	<Gun_TurretSniper.verbs.Verb_Shoot.label>урановий снарядний гармат</Gun_TurretSniper.verbs.Verb_Shoot.label>
+	<Proj_Foam.label>піна</Proj_Foam.label>
+	<Proj_Rocket.label>ракета</Proj_Rocket.label>
+	<Turret_Autocannon.label>автогарматна вежа</Turret_Autocannon.label>
+	<Turret_Autocannon.description>Важка автоматична башта. Її снаряди великого калібру завдають значної шкоди на великій відстані, але ствол потребує відновлення після використання. Не може вести вогонь по близьким цілям і може вибухнути при пошкодженні.</Turret_Autocannon.description>
+	<Turret_Autocannon.comps.CompRefuelable.fuelGizmoLabel>Довговічність ствола</Turret_Autocannon.comps.CompRefuelable.fuelGizmoLabel>
+	<Turret_Autocannon.comps.CompRefuelable.fuelLabel>Вистріли до заміни ствола</Turret_Autocannon.comps.CompRefuelable.fuelLabel>
+	<Turret_Autocannon.comps.CompRefuelable.outOfFuelMessage>Потрібен новий ствол</Turret_Autocannon.comps.CompRefuelable.outOfFuelMessage>
+	<Turret_FoamTurret.label>пінна вежа</Turret_FoamTurret.label>
+	<Turret_FoamTurret.description>Активована башта для гасіння пожеж. Башта залишається в стані очікування, поки хтось не наблизиться і не активує її, після чого вона автоматично розпилює великі об'єми пінної речовини на будь-які видимі полум'я.</Turret_FoamTurret.description>
+	<Turret_FoamTurret.comps.CompRefuelable.fuelGizmoLabel>піна</Turret_FoamTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<Turret_FoamTurret.comps.CompRefuelable.fuelLabel>піна</Turret_FoamTurret.comps.CompRefuelable.fuelLabel>
+	<Turret_FoamTurret.comps.CompRefuelable.outOfFuelMessage>Закінчилася піна</Turret_FoamTurret.comps.CompRefuelable.outOfFuelMessage>
+	<Turret_FoamTurret.comps.CompInteractableFoamTurret.jobString>активувати</Turret_FoamTurret.comps.CompInteractableFoamTurret.jobString>
+	<Turret_FoamTurret.comps.CompInteractableFoamTurret.onCooldownString>повернення до нормального тиску</Turret_FoamTurret.comps.CompInteractableFoamTurret.onCooldownString>
+	<Turret_MiniTurret.label>міні-турель</Turret_MiniTurret.label>
+	<Turret_MiniTurret.description>Портативна автоматична турель. Для відновлення її ствола після інтенсивного використання потрібна сталь. Може вибухнути при пошкодженні. Її тупий штучний інтелект не можна контролювати безпосередньо, тому остерігайтеся дружнього вогню.</Turret_MiniTurret.description>
+	<Turret_MiniTurret.comps.CompRefuelable.fuelGizmoLabel>Довговічність ствола</Turret_MiniTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<Turret_MiniTurret.comps.CompRefuelable.fuelLabel>Вистріли до заміни ствола</Turret_MiniTurret.comps.CompRefuelable.fuelLabel>
+	<Turret_MiniTurret.comps.CompRefuelable.outOfFuelMessage>Потрібен новий ствол</Turret_MiniTurret.comps.CompRefuelable.outOfFuelMessage>
+	<Turret_Mortar.label>міномет</Turret_Mortar.label>
+	<Turret_Mortar.description>Мортирна установка з екіпажем, яка запускає всі види снарядів. Хоча вона може завдавати руйнівних пошкоджень, притаманна мортирі неточність робить її більш корисною для атаки великих укріплень, ніж груп ворогів у полі.</Turret_Mortar.description>
+	<Turret_Mortar.comps.CompRefuelable.fuelGizmoLabel>Довговічність ствола</Turret_Mortar.comps.CompRefuelable.fuelGizmoLabel>
+	<Turret_Mortar.comps.CompRefuelable.fuelLabel>Вистріли до заміни ствола</Turret_Mortar.comps.CompRefuelable.fuelLabel>
+	<Turret_Mortar.comps.CompRefuelable.outOfFuelMessage>Потребує нового зміцненого ствола</Turret_Mortar.comps.CompRefuelable.outOfFuelMessage>
+	<Turret_RocketswarmLauncher.label>ракетна тепла пускова установка</Turret_RocketswarmLauncher.label>
+	<Turret_RocketswarmLauncher.description>Аварійний оборонний пусковий пристрій, який випускає одноразовий залп ракет, що покриває велику площу. Башта не стріляє, поки хтось її не активує. Вона дуже ефективна проти великих груп слабших бійців, але менш ефективна проти невеликої кількості броньованих цілей. Після пострілу вона повинна охолонути протягом кількох годин і бути перезавантажена для повторного пострілу.</Turret_RocketswarmLauncher.description>
+	<Turret_RocketswarmLauncher.comps.CompRefuelable.fuelGizmoLabel>Ракети</Turret_RocketswarmLauncher.comps.CompRefuelable.fuelGizmoLabel>
+	<Turret_RocketswarmLauncher.comps.CompRefuelable.fuelLabel>Ракети</Turret_RocketswarmLauncher.comps.CompRefuelable.fuelLabel>
+	<Turret_RocketswarmLauncher.comps.CompRefuelable.outOfFuelMessage>Відсутні ракети</Turret_RocketswarmLauncher.comps.CompRefuelable.outOfFuelMessage>
+	<Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.jobString>активувати</Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.jobString>
+	<Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.onCooldownString>охолодження</Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.onCooldownString>
+	<Turret_Sniper.label>уранових пускових веж</Turret_Sniper.label>
+	<Turret_Sniper.description>Протиброньова башта. Її ультра щільні уранові снаряди можуть пробити важку броню, але після використання потрібно завантажити нові уранові кульки. Вона більш точна на великій відстані і взагалі не може стріляти в упор. Може вибухнути при пошкодженні.</Turret_Sniper.description>
+	<Turret_Sniper.comps.CompRefuelable.fuelGizmoLabel>Уранові стрижні</Turret_Sniper.comps.CompRefuelable.fuelGizmoLabel>
+	<Turret_Sniper.comps.CompRefuelable.fuelLabel>Вистріли до перезарядки</Turret_Sniper.comps.CompRefuelable.fuelLabel>
+	<Turret_Sniper.comps.CompRefuelable.outOfFuelMessage>Ніяких слимаків</Turret_Sniper.comps.CompRefuelable.outOfFuelMessage>
+</LanguageData>

@@ -1,32 +1,94 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-  <GameStartDialog>Ви троє прокидаєтеся у своїх саркофагах тривалого сну від звуку сирен і скреготу розриваного металу. Ви ледве встигаєте дістатися до рятувальних капсул, перш ніж корабель розлітається на шматки.\n\nЧерез деякий час ви приземляєтеся на цьому невідомому прикордонному світі.\n\nКоли уламки розшматованого зорельота падають навколо вас, ви починаєте будувати плани на виживання.</GameStartDialog>
-
-  <Colony>Колонія</Colony>
-  
-  <ChangeLanguageFromMainMenu>Змінити мову можна лише на екрані налаштувань у головному меню.</ChangeLanguageFromMainMenu>
-
-  <AndLower>та</AndLower>
-  <DisabledLower>вимкнено</DisabledLower>
-
-  <CloseButton>Закрити</CloseButton>
-
-
-  <VersionIndicator>Версія {0}</VersionIndicator>
-  <DevelopmentBuildLower>збірка для розробки</DevelopmentBuildLower>
-  <CompiledOn>Скомпільовано {0}</CompiledOn>
-
-	<MeatLabel>М’ясо: {0}</MeatLabel>
-  <MeatDesc>Сира плоть тварини {0}.</MeatDesc>
-
-	<CorpseLabel>Труп: {0}</CorpseLabel>
-	<CorpseDesc>Труп тварини {0}.</CorpseDesc>
-
-
-	<BlueprintLabelExtra> (креслення)</BlueprintLabelExtra>
-  <FrameLabelExtra> (каркас)</FrameLabelExtra>
-  
-  
-  
+	<Autosaving>Автозбереження</Autosaving>
+	<GameStartDialog>Ви троє прокинулися у своєму криптосонні саркофаги під звуки сирен і розрив металу. Ви ледь дістаєтеся до рятувальних капсул, як корабель розривається на частини.\n\nЧерез деякий час ви приземляєтеся в цьому невідомому зовнішньому світі.\n\nКоли навколо вас падають шматки роздробленого корабля, ви починаєте будувати плани, як вижити.</GameStartDialog>
+	<Colony>Колонія</Colony>
+	<ChangeLanguageFromMainMenu>Ви можете змінити мову лише в параметрах у головному меню.</ChangeLanguageFromMainMenu>
+	<AndLower>і</AndLower>
+	<DisabledLower>вимкнено</DisabledLower>
+	<VersionIndicator>Версія {0}</VersionIndicator>
+	<GameVersionIndicator>Версія гри</GameVersionIndicator>
+	<DevelopmentBuildLower>розробка збірки</DevelopmentBuildLower>
+	<CompiledOn>Скомпільовано {0}</CompiledOn>
+	<LoggedIntoSteamAs>Увійшли в Steam як {0}</LoggedIntoSteamAs>
+	<ToCommaListAnd>{0} і {1}</ToCommaListAnd>
+	<ToCommaListOr>{0} або {1}</ToCommaListOr>
+	<Yes>Так</Yes>
+	<No>Ні</No>
+	<NoSubject>Ні {0}</NoSubject>
+	<New>новий</New>
+	<Gender>Стать</Gender>
+	<Sex>Стать</Sex>
+	<min>мін</min>
+	<max>макс</max>
+	<chance>шанс</chance>
+	<context>контекст</context>
+	<multiplier>множник</multiplier>
+	<damage>шкода</damage>
+	<radius>радіус</radius>
+	<expired>термін дії</expired>
+	<durationDays>тривалість (дні)</durationDays>
+	<intervalDays>інтервал (дні)</intervalDays>
+	<delayDays>затримка (дні)</delayDays>
+	<repeat>повторити</repeat>
+	<default>за умовчанням</default>
+	<distance>відстань</distance>
+	<YesUppercase>ТАК</YesUppercase>
+	<NoUppercase>НІ</NoUppercase>
+	<kg>кг</kg>
+	<Day>День</Day>
+	<day>день</day>
+	<Default>За замовчуванням</Default>
+	<Average>Середнє</Average>
+	<Cause>Причина</Cause>
+	<Etc>і т.д.</Etc>
+	<MoneyFormat>${0}</MoneyFormat>
+	<Factors>Фактори</Factors>
+	<Uses>Використання</Uses>
+	<Translation>Переклад</Translation>
+	<minDays>мін(дні)</minDays>
+	<maxDays>макс(дні)</maxDays>
+	<Processing>Обробка</Processing>
+	<Inspect>Перевірка</Inspect>
+	<Edit>Редагувати</Edit>
+	<MeatLabel>{0} м'ясо</MeatLabel>
+	<MeatDesc>Сира м'якоть. Можна готувати в їжу або їсти сирим.</MeatDesc>
+	<MeatInsectDesc>Сира м'якоть. При необхідності можна готувати в страви або навіть їсти сирими. Надзвичайно неапетитний.</MeatInsectDesc>
+	<MeatHumanDesc>Сира м'якоть. Можна готувати в їжу або їсти сирим, хоча більшість людей не любить цю ідею.</MeatHumanDesc>
+	<TechprintLabel>техновідбиток ({PROJECT_label})</TechprintLabel>
+	<TechprintDesc>Це техновідбиток для дослідницького проєкту «{PROJECT_label}».
+\nФізична форма техновідбитків буває різною: від клаптиків паперу з діаграмами до складних самодостатніх навчальних машин. Незалежно від форми, вони відіграють однакову роль. Вони дають вашим дослідникам упевненість, що ідея можлива, і приблизне уявлення про конструкції, які використовують у розвиненіших суспільствах.
+\nВашим дослідникам потрібні базові знання з техновідбитків, щоб знати, з чого почати роботу над певною технологією. Лише після застосування достатньої кількості техновідбитків дослідники зможуть розібратися в деталях того, як використати технологію у ваших конкретних умовах.
+\nЗастосування техновідбитків до задоволеного проєкту заповнює половину залишкового дослідницького прогресу. Крім того, дослідники завжди отримують приріст інтелектуальних навичок, коли застосовують техновідбитки, навіть для вже завершених технологій.</TechprintDesc>
+	<Unlocks>Розблоковує</Unlocks>
+	<CorpseLabel>{0} труп</CorpseLabel>
+	<CorpseDesc>Мертве тіло {0}.</CorpseDesc>
+	<DeadLabel>{1_label} (мертвий)</DeadLabel>
+	<RoughStoneTerrainLabel>грубо {0}</RoughStoneTerrainLabel>
+	<RoughStoneTerrainDesc>Грубий, натуральний {0} ґрунт.</RoughStoneTerrainDesc>
+	<RoughHewnStoneTerrainLabel>чорно оброблений {0}</RoughHewnStoneTerrainLabel>
+	<RoughHewnStoneTerrainDesc>Грубо оброблений натуральний {0} підлога.</RoughHewnStoneTerrainDesc>
+	<SmoothStoneTerrainLabel>гладкий {0}</SmoothStoneTerrainLabel>
+	<SmoothStoneTerrainDesc>Гладкий натуральний {0} поверх.</SmoothStoneTerrainDesc>
+	<BlueprintLabelExtra> (проект)</BlueprintLabelExtra>
+	<FrameLabelExtra> (будівля)</FrameLabelExtra>
+	<FactionUnaffiliated>Неафілійований</FactionUnaffiliated>
+	<StillWishContinue>Усе одно продовжити?</StillWishContinue>
+	<BabyTalk>ба,бах,бу,бух,га,гах,гу,ня,на,нах,ну,ву,ва,вух,ма,мах</BabyTalk>
+	<ThingMadeOfStuffLabel>{0} {1}</ThingMadeOfStuffLabel>
+	<SomeonesRoom>{PAWN_labelShort}'s {1}</SomeonesRoom>
+	<CouplesRoom>{PAWN1_labelShort} і {PAWN2_labelShort} {2}</CouplesRoom>
+	<StatRelatesToCurrentRoom>Важливо для цього типу приміщень.</StatRelatesToCurrentRoom>
+	<DeepResourceRemaining>{COUNT} {RESOURCE_label} тут під землею.</DeepResourceRemaining>
+	<VariousLabel>(різні)</VariousLabel>
+	<ColonistDied>Колоніст помер</ColonistDied>
+	<North>Північ</North>
+	<South>Південь</South>
+	<West>Захід</West>
+	<East>Схід</East>
+	<ApplyingTechprint>застосовує технічний відбиток ({0})</ApplyingTechprint>
+	<VariantOf>варіант</VariantOf>
+	<BornOfParents>народився від {0}</BornOfParents>
+	<ParentsUnknown>невідомі батьки</ParentsUnknown>
+	<Colonist>колоніст</Colonist>
 </LanguageData>

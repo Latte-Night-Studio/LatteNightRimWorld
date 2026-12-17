@@ -1,10 +1,10 @@
-Українська локалізація для RimWorld Alpha 4 (0.4.460).
+Українська локалізація для RimWorld 1.7.
 
 Переклад: Latte Night Studio
 Мова: українська (uk-UA)
 
-Цей пакет перекладає інтерфейс гри, назви й описи ванільних дефів Core,
-а також увесь контент мода Latte Night Starter.
+Перекладено інтерфейс гри, назви й описи дефів Core, а також увесь контент
+мода Latte Night Starter, включно з багатоповерховими сходами.
 
 Термінологія та правила перекладу: docs/uk-translation-glossary.md
-Повідомити про помилку: https://github.com/Latte-Night-Studio/RimWorldA4/issues
+Повідомити про помилку: https://github.com/Latte-Night-Studio/LatteNightRimWorld/issues

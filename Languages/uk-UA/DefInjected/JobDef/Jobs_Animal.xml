@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ExitMapFlying.reportString>втеча.</ExitMapFlying.reportString>
+	<LayEgg.reportString>відкладання яєць.</LayEgg.reportString>
+	<Maintain.reportString>підтримка TargetA.</Maintain.reportString>
+	<Mate.reportString>парування з TargetA.</Mate.reportString>
+	<Nuzzle.reportString>притискання TargetA.</Nuzzle.reportString>
+	<PredatorHunt.reportString>полювання на TargetA.</PredatorHunt.reportString>
+</LanguageData>

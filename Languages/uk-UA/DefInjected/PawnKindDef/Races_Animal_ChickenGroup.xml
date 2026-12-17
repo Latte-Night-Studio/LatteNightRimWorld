@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Chicken.label>курка</Chicken.label>
+	<Chicken.labelFemale>курка</Chicken.labelFemale>
+	<Chicken.labelMale>півень</Chicken.labelMale>
+	<Chicken.lifeStages.chick.label>курка</Chicken.lifeStages.chick.label>
+	<Chicken.lifeStages.cockerel.labelMale>півень</Chicken.lifeStages.cockerel.labelMale>
+	<Duck.label>качка</Duck.label>
+	<Duck.lifeStages.duckling.label>каченя</Duck.lifeStages.duckling.label>
+	<Goose.label>гусак</Goose.label>
+	<Goose.labelPlural>гуси</Goose.labelPlural>
+	<Turkey.label>індичка</Turkey.label>
+</LanguageData>

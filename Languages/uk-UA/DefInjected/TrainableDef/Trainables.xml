@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Haul.label>тягти</Haul.label>
+	<Haul.description>Тварина час від часу випадково переноситиме предмети (хоча її не можна направити переносити конкретні предмети).</Haul.description>
+	<Obedience.label>охоронець</Obedience.label>
+	<Obedience.description>Тварині можна призначити господаря, якого вона буде слідувати і захищати.</Obedience.description>
+	<Release.label>атака</Release.label>
+	<Release.description>Тварину можна відпустити, щоб вона атакувала віддалені цілі замість того, щоб просто охороняти свого господаря.</Release.description>
+	<Rescue.label>рятувати</Rescue.label>
+	<Rescue.description>Тварина врятує поранених союзників і потягне їх у безпечне місце.</Rescue.description>
+	<Tameness.label>ручність</Tameness.label>
+	<Tameness.description>Тварина може навчитися вважати себе членом вашої колонії.</Tameness.description>
+</LanguageData>

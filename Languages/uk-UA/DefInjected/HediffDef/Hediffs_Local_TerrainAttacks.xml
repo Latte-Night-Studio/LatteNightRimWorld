@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<DirtInEyes.label>бруд</DirtInEyes.label>
+	<DirtInEyes.description>Бруд в очах. Це погіршує зір, але може зникнути за кілька хвилин.</DirtInEyes.description>
+	<DirtInEyes.battleStateLabel>осліп</DirtInEyes.battleStateLabel>
+	<DirtInEyes.labelNoun>бруд</DirtInEyes.labelNoun>
+	<GravelInEyes.label>гравій</GravelInEyes.label>
+	<GravelInEyes.description>Галінь в очах. Це погіршує зір, але може зникнути за кілька хвилин.</GravelInEyes.description>
+	<GravelInEyes.battleStateLabel>осліп</GravelInEyes.battleStateLabel>
+	<GravelInEyes.labelNoun>гравій</GravelInEyes.labelNoun>
+	<MudInEyes.label>грязь</MudInEyes.label>
+	<MudInEyes.description>Брязь в очах. Це погіршує зір, але може зникнути за кілька хвилин.</MudInEyes.description>
+	<MudInEyes.battleStateLabel>осліп</MudInEyes.battleStateLabel>
+	<MudInEyes.labelNoun>грязь</MudInEyes.labelNoun>
+	<SandInEyes.label>пісок</SandInEyes.label>
+	<SandInEyes.description>Пісок в очі. Це погіршує зір, але його можна очистити за кілька хвилин.</SandInEyes.description>
+	<SandInEyes.battleStateLabel>осліп</SandInEyes.battleStateLabel>
+	<SandInEyes.labelNoun>пісок</SandInEyes.labelNoun>
+	<WaterInEyes.label>води</WaterInEyes.label>
+	<WaterInEyes.description>Вода в очах. Це погіршує зір, але може зникнути за кілька хвилин.</WaterInEyes.description>
+	<WaterInEyes.battleStateLabel>осліп</WaterInEyes.battleStateLabel>
+	<WaterInEyes.labelNoun>води</WaterInEyes.labelNoun>
+</LanguageData>

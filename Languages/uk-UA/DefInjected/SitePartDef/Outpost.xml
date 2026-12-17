@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Outpost.label>пост</Outpost.label>
+	<Outpost.description>Невеликий охоронюваний пост.</Outpost.description>
+	<Outpost.approachingReportString>Атакувати {0}.</Outpost.approachingReportString>
+	<Outpost.approachOrderString>Атакувати {0}</Outpost.approachOrderString>
+	<Outpost.arrivedLetter>У цій місцевості є ворожий пункт.</Outpost.arrivedLetter>
+</LanguageData>

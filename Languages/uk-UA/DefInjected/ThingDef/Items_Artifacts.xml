@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<PsychicAnimalPulser.label>психічний тваринний імпульсатор</PsychicAnimalPulser.label>
+	<PsychicAnimalPulser.description>Одноразовий широкосмуговий психічний ефектор. Психічний імпульс наповнює нижчі розуми жахливими образами, змушуючи всіх тварин у регіоні впадати в скажену лють, спрямовану на полювання на людей. Тварини, що перебувають під вашим контролем, не будуть уражені.</PsychicAnimalPulser.description>
+	<PsychicAnimalPulser.comps.CompUsable.useLabel>Активувати {0_label}</PsychicAnimalPulser.comps.CompUsable.useLabel>
+	<PsychicSoothePulser.label>психічний заспокійливий імпульсатор</PsychicSoothePulser.label>
+	<PsychicSoothePulser.description>Одноразовий широкосмуговий психічний ефектор. Психічний імпульс викликає само-приємні спотворення сприйняття, тимчасово піднімаючи настрій усім у регіоні.</PsychicSoothePulser.description>
+	<PsychicSoothePulser.comps.CompUsable.useLabel>Активувати {0_label}</PsychicSoothePulser.comps.CompUsable.useLabel>
+</LanguageData>

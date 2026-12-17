@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmokeleafJoint.label>косяк зі смокліфа</SmokeleafJoint.label>
+	<SmokeleafJoint.description>Листя смокелефу, підготовлене у невеликі рулони для куріння. Препарат покращує настрій, але також підвищує апетит, зменшує концентрацію та сповільнює рухи. Використання смокелефу може викликати залежність.\n\nСигарети можна виготовляти на місці ремесла без обладнання, і вони є обов’язковим елементом у багатьох традиційних культурах з низьким рівнем промисловості.</SmokeleafJoint.description>
+	<SmokeleafJoint.ingestible.ingestCommandString>Дим {0}</SmokeleafJoint.ingestible.ingestCommandString>
+	<SmokeleafJoint.ingestible.ingestReportString>Куріння {0}.</SmokeleafJoint.ingestible.ingestReportString>
+	<SmokeleafJoint.ingestible.ingestReportStringEat>Вживання {0}.</SmokeleafJoint.ingestible.ingestReportStringEat>
+</LanguageData>

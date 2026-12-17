@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Event_AbilityUsed.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_definite] використав [ABILITY_label] на [SUBJECT_definite].</li>
+	</Event_AbilityUsed.rulePack.rulesStrings>
+	<Event_ItemUsed.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_definite] використав [ITEM_indefinite] на [SUBJECT_definite].</li>
+	</Event_ItemUsed.rulePack.rulesStrings>
+	<Event_Stun.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[SUBJECT_definite] був [stunned] атакою.</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] був [stunned] атакою [INITIATOR_definite].</li>
+		<li>stunned(p=3)-&gt;приголомшений</li>
+		<li>stunned-&gt;похитнувся</li>
+		<li>stunned-&gt;зачарований</li>
+		<li>stunned-&gt;дезорієнтований</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [staggered].</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [staggered] від атаки.</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [staggered] від атаки [INITIATOR_definite].</li>
+		<li>staggered(p=3)-&gt;похитнувся</li>
+		<li>staggered-&gt;спіткнувся</li>
+		<li>staggered-&gt;хитався</li>
+		<li>staggered-&gt;коливався</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [stumbled] навколо с пошерстеними очима.</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [stumbled] навколо в розгубленості.</li>
+		<li>stumbled(p=3)-&gt;спіткнувся</li>
+		<li>stumbled-&gt;коливався</li>
+		<li>stumbled-&gt;хитався</li>
+		<li>stumbled-&gt;йшов похитуючись</li>
+	</Event_Stun.rulePack.rulesStrings>
+</LanguageData>

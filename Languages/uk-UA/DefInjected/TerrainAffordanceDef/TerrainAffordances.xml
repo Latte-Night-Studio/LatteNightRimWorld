@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bridgeable.label>прохідний</Bridgeable.label>
+	<Diggable.label>копальний</Diggable.label>
+	<GrowSoil.label>здатний до зростання</GrowSoil.label>
+	<Heavy.label>важкий</Heavy.label>
+	<Light.label>світло</Light.label>
+	<Medium.label>середній</Medium.label>
+	<MovingFluid.label>рухаючася вода</MovingFluid.label>
+	<ShallowWater.label>мілка вода</ShallowWater.label>
+	<SmoothableStone.label>згладжуваний</SmoothableStone.label>
+	<Walkable.label>прохідний</Walkable.label>
+	<WaterproofConduitable.label>водонепроникний канал</WaterproofConduitable.label>
+</LanguageData>

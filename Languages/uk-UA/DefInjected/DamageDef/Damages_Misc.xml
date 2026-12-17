@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AcidBurn.label>кислотний опік</AcidBurn.label>
+	<AcidBurn.deathMessage>{0} згорів до смерті.</AcidBurn.deathMessage>
+	<Beam.label>промінь</Beam.label>
+	<Beam.deathMessage>{0} був поранений до смерті.</Beam.deathMessage>
+	<Bomb.label>бомба</Bomb.label>
+	<Bomb.deathMessage>{0} загинув під час вибуху.</Bomb.deathMessage>
+	<BombSuper.label>бомба</BombSuper.label>
+	<BombSuper.deathMessage>{0} загинув під час вибуху.</BombSuper.deathMessage>
+	<Decayed.label>розпався орган</Decayed.label>
+	<Decayed.deathMessage>{0} помер від метаболічних порушень, спричинених розпадом органу.</Decayed.deathMessage>
+	<Deterioration.label>погіршення</Deterioration.label>
+	<Deterioration.deathMessage>{0} загинув.</Deterioration.deathMessage>
+	<Extinguish.label>гасити</Extinguish.label>
+	<Extinguish.deathMessage>{0} загинув.</Extinguish.deathMessage>
+	<Mining.label>видобуток</Mining.label>
+	<Mining.deathMessage>{0} загинув.</Mining.deathMessage>
+	<Nerve.label>нерв</Nerve.label>
+	<Nerve.deathMessage>{0} загинув від нервового шоку.</Nerve.deathMessage>
+	<NerveStun.label>нервове оглушення</NerveStun.label>
+	<NerveStun.deathMessage>{0} загинув.</NerveStun.deathMessage>
+	<Rotting.label>гниття</Rotting.label>
+	<Rotting.deathMessage>{0} загинув.</Rotting.deathMessage>
+	<Smoke.label>дим</Smoke.label>
+	<Smoke.deathMessage>{0} загинув.</Smoke.deathMessage>
+	<Thump.label>удар</Thump.label>
+	<Thump.deathMessage>{0} застрелено.</Thump.deathMessage>
+	<Vaporize.label>випаровування</Vaporize.label>
+	<Vaporize.deathMessage>{0} розвіяно екстремальною спекою.</Vaporize.deathMessage>
+</LanguageData>

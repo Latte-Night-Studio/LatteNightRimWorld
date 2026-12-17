@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BedRestEffectiveness.label>ефективність відпочинку</BedRestEffectiveness.label>
+	<BedRestEffectiveness.description>Як швидко люди, які сплять на цьому, отримують відпочинок.</BedRestEffectiveness.description>
+	<DoorOpenSpeed.label>швидкість відкривання дверей</DoorOpenSpeed.label>
+	<DoorOpenSpeed.description>Швидкість, з якою двері відкриваються без джерела живлення.\n\nПовільні двері уповільнюють всіх, хто їх використовує.</DoorOpenSpeed.description>
+	<ImmunityGainSpeedFactor.label>швидкість приросту імунітету</ImmunityGainSpeedFactor.label>
+	<ImmunityGainSpeedFactor.description>Швидкість приросту імунітету множиться на це значення.</ImmunityGainSpeedFactor.description>
+	<JoyGainFactor.label>розваги</JoyGainFactor.label>
+	<JoyGainFactor.description>Наскільки ефективно цей предмет розважає людей і задовольняє потребу в розвагах.</JoyGainFactor.description>
+	<MedicalTendQualityOffset.label>корекція якості медичної обробки</MedicalTendQualityOffset.label>
+	<MedicalTendQualityOffset.description>Якість медичної обробки коригується цим значенням.</MedicalTendQualityOffset.description>
+	<PowerPlantMaxPowerOuput.label>максимальна потужність</PowerPlantMaxPowerOuput.label>
+	<PowerPlantMaxPowerOuput.description>Максимальна потужність, яку цей генератор може видавати в ідеальних умовах.</PowerPlantMaxPowerOuput.description>
+	<PowerPlantMaxPowerOuput.formatString>{0} W</PowerPlantMaxPowerOuput.formatString>
+	<ResearchSpeedFactor.label>коефіцієнт швидкості дослідження</ResearchSpeedFactor.label>
+	<ResearchSpeedFactor.description>Швидкість, з якою люди проводять дослідження, множиться на це значення.</ResearchSpeedFactor.description>
+	<ResearchSpeedFactor.parts.Room_cleanliness.customLabel>Чистота кімнати</ResearchSpeedFactor.parts.Room_cleanliness.customLabel>
+	<ResearchSpeedFactor.parts.Reading_bonus.customLabel>Бонус за читання</ResearchSpeedFactor.parts.Reading_bonus.customLabel>
+	<RoomReadingBonus.label>бонус за читання</RoomReadingBonus.label>
+	<RoomReadingBonus.description>Надає бонус до швидкості досліджень, досвіду, отриманого від читання, та задоволення від відпочинку, отриманого при читанні у тій самій кімнаті, що й книжкова шафа. Це збільшується при розміщенні більшої кількості та більш якісних книг у книжковій шафі.</RoomReadingBonus.description>
+	<RoomReadingBonus.parts.Reading_bonus.customLabel>Бонус за читання</RoomReadingBonus.parts.Reading_bonus.customLabel>
+	<SurgerySuccessChanceFactor.label>фактор шансу успіху хірургічної операції</SurgerySuccessChanceFactor.label>
+	<SurgerySuccessChanceFactor.description>Множник ймовірності того, що операція буде успішною, якщо її проведено тут.\n\nЙмовірність успіху операції також залежить від багатьох інших факторів, включаючи здібності хірурга та використані ліки.</SurgerySuccessChanceFactor.description>
+	<SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>Чистота кімнати</SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>
+	<TrapMeleeDamage.label>шкода від ближнього бою пастки</TrapMeleeDamage.label>
+	<TrapMeleeDamage.description>Скільки пошкоджень ця пастка завдає в середньому за один удар. Кожна пастка атакує кілька разів.\n\nФактичні пошкодження в конкретному випадку будуть випадково відрізнятися.</TrapMeleeDamage.description>
+	<TrapSpringChance.label>пастка пружина шанс</TrapSpringChance.label>
+	<TrapSpringChance.description>Ймовірність того, що пастка спрацює, коли неуважна істота пройде над нею.</TrapSpringChance.description>
+	<WorkTableEfficiencyFactor.label>коефіцієнт ефективності роботи</WorkTableEfficiencyFactor.label>
+	<WorkTableEfficiencyFactor.description>Ефективність роботи множиться на це значення.</WorkTableEfficiencyFactor.description>
+	<WorkTableWorkSpeedFactor.label>коефіцієнт швидкості роботи</WorkTableWorkSpeedFactor.label>
+	<WorkTableWorkSpeedFactor.description>Швидкість роботи множиться на це значення.</WorkTableWorkSpeedFactor.description>
+	<WorkToBuild.label>працювати, щоб побудувати</WorkToBuild.label>
+	<WorkToBuild.description>Базова кількість роботи, необхідна для побудови структури, коли всі матеріали зібрані.\n\nРобота, необхідна для демонтажу структури, також базується на цьому.</WorkToBuild.description>
+</LanguageData>

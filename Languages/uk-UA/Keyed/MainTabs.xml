@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ManualPriorities>Пріоритети вручну</ManualPriorities>
+	<HigherPriority>вищий пріоритет</HigherPriority>
+	<LowerPriority>нижчий пріоритет</LowerPriority>
+	<RelevantSkills>Відповідні навички: {0}\nСереднє значення відповідних навичок: {1}</RelevantSkills>
+	<ClickToJumpTo>Натисніть, щоб перейти до:</ClickToJumpTo>
+	<CannotDoThisWork>{1_labelShort} неможливо виконувати таку роботу.</CannotDoThisWork>
+	<NoneBrackets>(немає)</NoneBrackets>
+	<IncapableOfWorkTypeBecauseOfCapacities>Цей колоніст не може виконувати жодну роботу цього типу через стан свого здоров'я.</IncapableOfWorkTypeBecauseOfCapacities>
+	<EmergencyWorkMarker>!</EmergencyWorkMarker>
+	<SelectedWorkTypeWithVeryBadSkill>Попередження: середній рівень відповідних навичок дуже низький.</SelectedWorkTypeWithVeryBadSkill>
+	<PriorityOneDoneFirst>Пріоритет 1 виконується першим. Пріоритет 4 виконується останнім.</PriorityOneDoneFirst>
+	<Priority0>Не буде діяти</Priority0>
+	<Priority1>Найвищий пріоритет</Priority1>
+	<Priority2>Високий пріоритет</Priority2>
+	<Priority3>Нормальний пріоритет</Priority3>
+	<Priority4>Низький пріоритет</Priority4>
+	<PawnFactionInfo>{0}\n\nФракція, до якої належить {1_nameDef}.\n\nКлацніть, щоб переглянути фракцію.</PawnFactionInfo>
+	<WorkDisabledByBackstory>Вимкнено через передісторію {0}</WorkDisabledByBackstory>
+	<WorkDisabledByTrait>Вимкнено через рису {0}</WorkDisabledByTrait>
+	<WorkDisabledByQuest>Відключено квестом '{0}'</WorkDisabledByQuest>
+	<Unchangeable>Незмінний</Unchangeable>
+	<ClearForcedApparel>Clr. примусово</ClearForcedApparel>
+	<ApparelForcedLower>примусово</ApparelForcedLower>
+	<ApparelLockedLower>заблоковано</ApparelLockedLower>
+	<ForcedApparel>Примусовий одяг</ForcedApparel>
+	<AssignTabEdit>Редагувати</AssignTabEdit>
+	<ManageApparelPolicies>Керувати політикою щодо одягу</ManageApparelPolicies>
+	<ManageDrugPolicies>Керувати політикою щодо ліків</ManageDrugPolicies>
+	<ManageFoodPolicies>Керувати політикою про харчування</ManageFoodPolicies>
+	<ManageReadingPolicies>Керувати політикою щодо читання</ManageReadingPolicies>
+	<Copy>Копіювати</Copy>
+	<Paste>Вставити</Paste>
+	<AllowedArea>Дозволена зона</AllowedArea>
+	<Master>Майстер</Master>
+	<PregnantIconDesc>Вагітна ({0} / {1})</PregnantIconDesc>
+	<BondedTo>Прив’язаний до</BondedTo>
+	<SterilizeAnimal>Стерилізуйте тварину.</SterilizeAnimal>
+	<AnimalAlreadySterile>Тварина стерильна.</AnimalAlreadySterile>
+	<IsPredator>Ця істота є хижаком. Коли він голодний, він буде полювати на менших істот — можливо, включно з людьми.</IsPredator>
+	<IsInMentalState>Ця істота зараз у психічному стані: {0}</IsInMentalState>
+	<Hostile>Ворожий</Hostile>
+	<Ally>Союзник</Ally>
+	<HostileLower>вороже</HostileLower>
+	<AllyLower>Союзник</AllyLower>
+	<DefeatedLower>переможений</DefeatedLower>
+	<HostileTo>Ворог {0}</HostileTo>
+	<EnemyOf>Ворог: </EnemyOf>
+	<RecentEvents>Останній події</RecentEvents>
+	<OngoingEvents>Поточні події</OngoingEvents>
+	<CurrentGoodwillTip_PermanentEnemy>Ця фракція є постійно ворожою. Вони будуть нападати на ваші поселення та каравани. Відносини з ними ніколи не покращаться ні з яких причин.</CurrentGoodwillTip_PermanentEnemy>
+	<CurrentGoodwillTip_Ally>Ця фракція є союзницькою. Вони надішлють бійців вам на допомогу, коли зможуть. Якщо відносини опустяться нижче {0}, вони стануть нейтральними.</CurrentGoodwillTip_Ally>
+	<CurrentGoodwillTip_Neutral>Ця фракція нейтральна. Вони вільно торгуватимуть і спілкуватимуться з вами. Якщо відносини опустяться нижче {0}, вони стануть ворожими. Якщо відносини піднімуться вище {1}, вони стануть союзниками та почнуть активно працювати, щоб допомогти вам.</CurrentGoodwillTip_Neutral>
+	<CurrentGoodwillTip_Hostile>Ця фракція є ворожою. Вони здійснять набіги на ваші поселення та каравани. Якщо відносини піднімуться вище {0}, вони стануть нейтральними.</CurrentGoodwillTip_Hostile>
+	<Friend>Друг</Friend>
+	<Rival>Суперник</Rival>
+	<Acquaintance>Знайомство</Acquaintance>
+	<Graph>Графік</Graph>
+	<Messages>Повідомлення</Messages>
+	<Statistics>Статистика</Statistics>
+	<SelectGraph>Виберіть графік</SelectGraph>
+	<Last30Days>Останні 30 днів</Last30Days>
+	<Last100Days>Останні 100 днів</Last100Days>
+	<Last300Days>Останні 300 днів</Last300Days>
+	<AllDays>Усі</AllDays>
+	<Value>Значення</Value>
+	<External>Зовнішнє</External>
+	<ShowLetters>Показати літери</ShowLetters>
+	<ShowMessages>Показати повідомлення</ShowMessages>
+	<PinArchivableTip>Закріпити або відкріпити це повідомлення.\n\nНайстаріші незакріплені повідомлення буде автоматично видалено зі списку після досягнення ліміту {0} повідомлень.</PinArchivableTip>
+	<NoMessages>ні повідомлення</NoMessages>
+	<Playtime>Час гри</Playtime>
+	<Storyteller>Оповідач</Storyteller>
+	<ThisMapColonyWealthTotal>Багатство колонії (ця карта)</ThisMapColonyWealthTotal>
+	<ThisMapColonyWealthItems>Багатство колонії (предмети) (ця карта)</ThisMapColonyWealthItems>
+	<ThisMapColonyWealthBuildings>Багатство колонії (будівлі) (ця карта)</ThisMapColonyWealthBuildings>
+	<ThisMapColonyWealthColonistsAndTameAnimals>Багатство колонії (люди та тварини) (ця карта)</ThisMapColonyWealthColonistsAndTameAnimals>
+	<NumThreatBigs>Головні загрози</NumThreatBigs>
+	<NumEnemyRaids>Ворожні рейди</NumEnemyRaids>
+	<ThisMapDamageTaken>Заподіяна шкода (ця карта)</ThisMapDamageTaken>
+	<ColonistsKilled>Колоністи вбиті</ColonistsKilled>
+	<ColonistsLaunched>Колоністи запущені в космос</ColonistsLaunched>
+	<Research>Дослідження</Research>
+	<Study>Вивчіть</Study>
+	<StudyThing>Дослідження {0}</StudyThing>
+	<Unresearched>Недосліджено</Unresearched>
+	<Finished>Завершено</Finished>
+	<InProgress>Виконується</InProgress>
+	<Locked>Заблоковано</Locked>
+	<Prerequisites>Попередні умови</Prerequisites>
+	<ResearchTechprintRequirement>Потрібні технічні відбитки {0} / {1}</ResearchTechprintRequirement>
+	<InsufficientTechprintsApplied>Застосовано недостатньо технічних відбитків ({0} / {1})</InsufficientTechprintsApplied>
+	<PrerequisitesNotCompleted>Переумова(и) не виконано</PrerequisitesNotCompleted>
+	<NoProjectSelected>Немає активних проектів.</NoProjectSelected>
+	<ActiveProjectPlural>Активні проекти</ActiveProjectPlural>
+	<ActiveProject>Активний проект</ActiveProject>
+	<StopResearch>Зупинити дослідження</StopResearch>
+	<MissingRequiredResearchFacilities>Відсутні необхідні дослідницькі центри</MissingRequiredResearchFacilities>
+	<RequiredResearchBench>Потрібний дослідницький стенд</RequiredResearchBench>
+	<RequiredResearchBenchFacilities>Потрібний дослідницький стенд</RequiredResearchBenchFacilities>
+	<ResearchCostComparison>Базова вартість проекту {0} стає для вас {1} через ваш технічний рівень.</ResearchCostComparison>
+	<ResearchTechprintsFromFactions>Техдруки доступні в цих фракціях через торгівлю та квести:</ResearchTechprintsFromFactions>
+	<TechLevelTooLow>Технічний рівень вашої фракції — {0}, але технічний рівень цього проекту — {1}. Швидкість дослідження буде помножена на {2}.</TechLevelTooLow>
+	<UnlockedWith>Розблоковано за допомогою</UnlockedWith>
+	<UnknownResearchDescription>Дослідіть одну або кілька передумов цього проекту, щоб виявити його.</UnknownResearchDescription>
+	<UnknownResearch>невідомо</UnknownResearch>
+	<FactionsTab>Фракції</FactionsTab>
+	<NoFactions>Немає відомих фракцій</NoFactions>
+	<AvailableQuests>Доступно</AvailableQuests>
+	<ActiveQuests>Активний</ActiveQuests>
+	<HistoricalQuests>Історичний</HistoricalQuests>
+	<NoQuestSelected>квест не вибрано</NoQuestSelected>
+	<AppearedDaysAgo>З'явився {0} днів тому</AppearedDaysAgo>
+	<AppearedOn>З'явилося на {0}</AppearedOn>
+	<AcceptedAgo>Прийнято {0} тому</AcceptedAgo>
+	<AcceptedOn>Прийнято {0}</AcceptedOn>
+	<AcceptedAgoBy>Прийнято {0} тому {1}</AcceptedAgoBy>
+	<AcceptedOnBy>Прийнято {0} {1}</AcceptedOnBy>
+	<QuestExpiresIn>Діє до {0}</QuestExpiresIn>
+	<QuestExpiresOn>Діє до {0}</QuestExpiresOn>
+	<QuestAveragePawnMood>Середній настрій гостей (попередній {0}): {1}</QuestAveragePawnMood>
+	<QuestAveragePawnMoodTargets>Середній настрій {0} порівняно з попереднім {1}</QuestAveragePawnMoodTargets>
+	<ShuttleArrivesIn>Шатл прибуває в {0}</ShuttleArrivesIn>
+	<ShuttleArrivesOn>Шатл прибуває в {0}</ShuttleArrivesOn>
+	<ShuttleDepartsIn>Шатл відправляється в {0}</ShuttleDepartsIn>
+	<ShuttleDepartsOn>Шатл відправляється в {0}</ShuttleDepartsOn>
+	<GuestsDepartsIn>Гості відправляються в {0}</GuestsDepartsIn>
+	<GuestsDepartsOn>Гості відправляються {0}</GuestsDepartsOn>
+	<QuestFinishedAgo>Завершено {0} тому</QuestFinishedAgo>
+	<AcceptQuest>Прийняти квест</AcceptQuest>
+	<AcceptWith>Прийняти з {0_labelShort}</AcceptWith>
+	<AcceptQuestFor>Прийняти для</AcceptQuestFor>
+	<AcceptQuestForTip>Натисніть, щоб прийняти цей квест за цю нагороду.</AcceptQuestForTip>
+	<QuestOutcomeInfo_OfferExpired>Пропозиція минув.</QuestOutcomeInfo_OfferExpired>
+	<QuestOutcomeInfo_UnknownOrSuccess>Ви завершили цей квест.</QuestOutcomeInfo_UnknownOrSuccess>
+	<QuestOutcomeInfo_Failed>Ви провалили цей квест.</QuestOutcomeInfo_Failed>
+	<QuestOutcomeInfo_Invalid>Цей квест став недійсним, перш ніж його було прийнято.</QuestOutcomeInfo_Invalid>
+	<JumpToTargetCustom>Перейти до {0}</JumpToTargetCustom>
+	<SelectHiveTargets>Вибрати вулики</SelectHiveTargets>
+	<QuestChallengeRatingTip>Рейтинг виклику. Це загальна оцінка того, наскільки складним буде квест відносно вашої поточної сили. Складніші квести дають більші нагороди.\n\n1: Звичайний\n2: Жорсткий\n3: Екстремальний\n4: Неперевершений</QuestChallengeRatingTip>
+	<QuestAcceptanceRequirementsDescription>Щоб прийняти цей квест, вам потрібні</QuestAcceptanceRequirementsDescription>
+	<QuestBedroomRequirementsUnsatisfied>вільні спальні, які відповідають вимогам щодо назви</QuestBedroomRequirementsUnsatisfied>
+	<QuestBedroomRequirementsUnsatisfiedSingle>безкоштовна спальня, яка відповідає вимогам назви</QuestBedroomRequirementsUnsatisfiedSingle>
+	<QuestThroneRoomRequirementsUnsatisfied>а тронного залу, який задовольняє вимоги {PAWN_definite} титулу {TITLE}</QuestThroneRoomRequirementsUnsatisfied>
+	<QuestNoThroneRoom>призначте трон для {PAWN_definite}</QuestNoThroneRoom>
+	<QuestNoColonistWithTitle>колоніста з титулом {0}</QuestNoColonistWithTitle>
+	<QuestPawnNotOnColonyMap>{PAWN_definite}, щоб він знаходився у вашій рідній колонії</QuestPawnNotOnColonyMap>
+	<QuestRequiresNoDangerOnMap>карта вільна від ворогів фракції дарувальника</QuestRequiresNoDangerOnMap>
+	<QuestRequiresResearch>що {PROJECT_label} було досліджено.</QuestRequiresResearch>
+	<QuestCanNotStartUntilBestowingCeremonyFinished>щоб завершити поточний квест церемонії дарування</QuestCanNotStartUntilBestowingCeremonyFinished>
+	<ChooseRewards>Налаштування нагород</ChooseRewards>
+	<ChooseRewardsDesc>Скажіть іншим фракціям, які види винагород ви хочете отримати в майбутніх квестах. Це не впливає на квести, які вже були запропоновані.</ChooseRewardsDesc>
+	<AcceptRoyalFavor>Прийняти {FACTION_royalFavorLabel}</AcceptRoyalFavor>
+	<AcceptRoyalFavorDesc>Чи бажаєте ви отримати винагороду {FACTION_royalFavorLabel} від {FACTION_name}.\n\nЯкщо це вимкнено, {FACTION_name} запропонує інші типи винагород замість цього.\n\nЦе налаштування впливає лише на нові квести.</AcceptRoyalFavorDesc>
+	<AcceptGoodwill>Прийняти доброзичливість</AcceptGoodwill>
+	<AcceptGoodwillDesc>Чи бажаєте ви отримати винагороду через покращені відносини фракцій з {FACTION_name}.\n\nЯкщо це вимкнено, {FACTION_name} пропонуватиме інші типи замість цього нагороди.\n\nЦе налаштування впливає лише на щойно згенеровані квести.</AcceptGoodwillDesc>
+	<RoyalFavorOn>Наразі ви погоджуєтеся на отримання {FACTION_royalFavorLabel}.</RoyalFavorOn>
+	<RoyalFavorOff>Наразі ви відмовляєтесь від отримання {FACTION_royalFavorLabel}.</RoyalFavorOff>
+	<GoodwillTip>Ваша доброзичливість із {0_name} покращиться на {1}.\n\nПоточний гудвіл: {4} ({5}).\n\nГудвіл вимірює загальні відносини між фракціями. Якщо він падає нижче {2}, фракція стає ворожою та нападає на ваші поселення та каравани. Якщо він підніметься вище {3}, фракція стане вашим союзником і надішле бійців вам на допомогу, коли зможе. В іншому випадку фракція залишається нейтральною та вільно торгуватиме з вами та спілкуватиметься з вами.</GoodwillTip>
+	<PawnQuestReward>{0_labelShort} приєднується</PawnQuestReward>
+	<QuestBetrayalOffer>Пропозиція щодо зради: цілі {0} залишаються</QuestBetrayalOffer>
+	<QuestBetrayalOfferTip>{0} надасть вам винагороду за вбивство всіх членів {1}.</QuestBetrayalOfferTip>
+	<QuestRequiredPlayerWealth>статок колонії становить щонайменше {0}</QuestRequiredPlayerWealth>
+	<QuestAlliedTo>альянс з {0}</QuestAlliedTo>
+	<QuestHostileTo>ворожий до {0}</QuestHostileTo>
+	<QuestNeutralTo>нейтральний до {0}</QuestNeutralTo>
+	<QuestRequiredThingStudied>вивчений {0_labelShort}</QuestRequiredThingStudied>
+	<QuestRequiredLayer>не може прийняти {GERUND} {LAYER}</QuestRequiredLayer>
+	<QuestNotSpace>неможливо прийняти в просторі</QuestNotSpace>
+	<CreatesNeed>Створює потребу</CreatesNeed>
+	<ChangeDefaults>Змінити параметри за замовчуванням...</ChangeDefaults>
+	<ClickToEdit>Натисніть, щоб редагувати</ClickToEdit>
+	<AssignButton>Призначити</AssignButton>
+	<UnassignButton>Скасувати призначення</UnassignButton>
+	<BookMentalBreakChance>Шанс психічного розриву</BookMentalBreakChance>
+	<BookJoyFactor>Коефіцієнт відтворення</BookJoyFactor>
+</LanguageData>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Chicken.label>курка</Chicken.label>
+	<Chicken.description>Найтрадиційніша домашня птаха, курка вирощується заради яєць та м'яса. Вона росте дуже швидко і дуже часто несеться.</Chicken.description>
+	<Chicken.tools.claws.label>кігті</Chicken.tools.claws.label>
+	<Chicken.tools.beak.label>дзьоб</Chicken.tools.beak.label>
+	<Chicken.tools.head.label>голова</Chicken.tools.head.label>
+	<Duck.label>качка</Duck.label>
+	<Duck.description>Дуже поширений вид сільськогосподарської птиці, який також трапляється в дикій природі, качка вирощується заради свого смачного м'яса. Вона росте швидко, але не часто несе яйця.</Duck.description>
+	<Duck.tools.claws.label>кігті</Duck.tools.claws.label>
+	<Duck.tools.beak.label>дзьоб</Duck.tools.beak.label>
+	<Duck.tools.head.label>голова</Duck.tools.head.label>
+	<Goose.label>гусак</Goose.label>
+	<Goose.description>Домашня птахина, яку люди утримують як домашню птицю для її яєць і м’яса. Несеться дуже часто, проте яйця довго висиджуються.</Goose.description>
+	<Goose.tools.claws.label>кігті</Goose.tools.claws.label>
+	<Goose.tools.beak.label>дзьоб</Goose.tools.beak.label>
+	<Goose.tools.head.label>голова</Goose.tools.head.label>
+	<Turkey.label>індичка</Turkey.label>
+	<Turkey.description>Коротака, товста, безкрилка птаха, відома своїм смішним «гоготанням». Вона вже давно одомашнена, але також живе в дикій природі.</Turkey.description>
+	<Turkey.tools.claws.label>кігті</Turkey.tools.claws.label>
+	<Turkey.tools.beak.label>дзьоб</Turkey.tools.beak.label>
+	<Turkey.tools.head.label>голова</Turkey.tools.head.label>
+</LanguageData>

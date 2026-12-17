@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Make_StoneBlocksGranite.label>виготовляти гранітні блоки</Make_StoneBlocksGranite.label>
+	<Make_StoneBlocksGranite.description>Різає граніт</Make_StoneBlocksGranite.description>
+	<Make_StoneBlocksGranite.jobString>Вирізання кам’яних блоків із шматків.</Make_StoneBlocksGranite.jobString>
+	<Make_StoneBlocksLimestone.label>робити вапнякові блоки</Make_StoneBlocksLimestone.label>
+	<Make_StoneBlocksLimestone.description>Розрізати вапнякові шматки на придатні для використання блоки.</Make_StoneBlocksLimestone.description>
+	<Make_StoneBlocksLimestone.jobString>Вирізання кам’яних блоків із шматків.</Make_StoneBlocksLimestone.jobString>
+	<Make_StoneBlocksMarble.label>виготовляти мармурові блоки</Make_StoneBlocksMarble.label>
+	<Make_StoneBlocksMarble.description>Різати мармурові шматки на придатні для використання блоки.</Make_StoneBlocksMarble.description>
+	<Make_StoneBlocksMarble.jobString>Вирізання кам’яних блоків із шматків.</Make_StoneBlocksMarble.jobString>
+	<Make_StoneBlocksSandstone.label>виготовляти блоки з пісковику</Make_StoneBlocksSandstone.label>
+	<Make_StoneBlocksSandstone.description>Різати шматки пісковику на придатні для використання блоки.</Make_StoneBlocksSandstone.description>
+	<Make_StoneBlocksSandstone.jobString>Вирізання кам’яних блоків із шматків.</Make_StoneBlocksSandstone.jobString>
+	<Make_StoneBlocksSlate.label>виготовити сланцеві блоки</Make_StoneBlocksSlate.label>
+	<Make_StoneBlocksSlate.description>Розрізає шматки сланцю на придатні для використання блоки.</Make_StoneBlocksSlate.description>
+	<Make_StoneBlocksSlate.jobString>Вирізання кам’яних блоків із шматків.</Make_StoneBlocksSlate.jobString>
+</LanguageData>

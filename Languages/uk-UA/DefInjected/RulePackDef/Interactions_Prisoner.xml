@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Sentence_RecruitAttemptAccepted.rulePack.rulesStrings>
+		<li>sent-&gt;[RECIPIENT_nameDef] прийняв і приєднався до спільноти [INITIATOR_nameDef].</li>
+	</Sentence_RecruitAttemptAccepted.rulePack.rulesStrings>
+	<Sentence_RecruitAttemptRejected.rulePack.rulesStrings>
+		<li>sent-&gt;[RECIPIENT_nameDef] відмовився.</li>
+	</Sentence_RecruitAttemptRejected.rulePack.rulesStrings>
+</LanguageData>

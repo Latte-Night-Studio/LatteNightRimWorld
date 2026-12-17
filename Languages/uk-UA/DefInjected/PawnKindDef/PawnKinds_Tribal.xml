@@ -1,7 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/PawnKindDefs/PawnKinds_Tribal.xml -->
-  <TribalFighter.label>Боєць</TribalFighter.label>
-  <TribalWarrior.label>Воїн</TribalWarrior.label>
-  <TribalChief.label>Вождь</TribalChief.label>
+	<Tribal_Archer.label>лучник</Tribal_Archer.label>
+	<Tribal_Berserker.label>берсеркер</Tribal_Berserker.label>
+	<Tribal_ChiefMelee.label>берсеркерський вождь</Tribal_ChiefMelee.label>
+	<Tribal_ChiefRanged.label>вождь лучників</Tribal_ChiefRanged.label>
+	<Tribal_HeavyArcher.label>важкий лучник</Tribal_HeavyArcher.label>
+	<Tribal_Hunter.label>мисливець</Tribal_Hunter.label>
+	<Tribal_Penitent.label>пенітент</Tribal_Penitent.label>
+	<Tribal_Trader.label>торговець</Tribal_Trader.label>
+	<Tribal_Warrior.label>воїн</Tribal_Warrior.label>
 </LanguageData>

@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AteInImpressiveDiningRoom.stages.decent_dining_room.label>гідна їдальня</AteInImpressiveDiningRoom.stages.decent_dining_room.label>
+	<AteInImpressiveDiningRoom.stages.decent_dining_room.description>Я їв свою їжу в гідній їдальні.</AteInImpressiveDiningRoom.stages.decent_dining_room.description>
+	<AteInImpressiveDiningRoom.stages.slightly_impressive_dining_room.label>трохи вражаюча їдальня</AteInImpressiveDiningRoom.stages.slightly_impressive_dining_room.label>
+	<AteInImpressiveDiningRoom.stages.slightly_impressive_dining_room.description>Я їв свою їжу в трохи вражаючій їдальні.</AteInImpressiveDiningRoom.stages.slightly_impressive_dining_room.description>
+	<AteInImpressiveDiningRoom.stages.somewhat_impressive_dining_room.label>дещо вражаюча їдальня</AteInImpressiveDiningRoom.stages.somewhat_impressive_dining_room.label>
+	<AteInImpressiveDiningRoom.stages.somewhat_impressive_dining_room.description>Я їв свою їжу у вражаючій їдальні.</AteInImpressiveDiningRoom.stages.somewhat_impressive_dining_room.description>
+	<AteInImpressiveDiningRoom.stages.very_impressive_dining_room.label>дуже вражаюча їдальня</AteInImpressiveDiningRoom.stages.very_impressive_dining_room.label>
+	<AteInImpressiveDiningRoom.stages.very_impressive_dining_room.description>Я їв свою їжу у дуже вражаючій їдальні.</AteInImpressiveDiningRoom.stages.very_impressive_dining_room.description>
+	<AteInImpressiveDiningRoom.stages.extremely_impressive_dining_room.label>надзвичайно вражаюча їдальня</AteInImpressiveDiningRoom.stages.extremely_impressive_dining_room.label>
+	<AteInImpressiveDiningRoom.stages.extremely_impressive_dining_room.description>Я поїв у надзвичайно вражаючій їдальні. Я міг би залишатися там назавжди.</AteInImpressiveDiningRoom.stages.extremely_impressive_dining_room.description>
+	<AteInImpressiveDiningRoom.stages.unbelievably_impressive_dining_room.label>неймовірно вражаюча їдальня</AteInImpressiveDiningRoom.stages.unbelievably_impressive_dining_room.label>
+	<AteInImpressiveDiningRoom.stages.unbelievably_impressive_dining_room.description>Я поїв у неймовірно вражаючій їдальні. Я міг би залишатися там назавжди.</AteInImpressiveDiningRoom.stages.unbelievably_impressive_dining_room.description>
+	<AteInImpressiveDiningRoom.stages.wondrously_impressive_dining_room.label>дивовижно вражаюча їдальня</AteInImpressiveDiningRoom.stages.wondrously_impressive_dining_room.label>
+	<AteInImpressiveDiningRoom.stages.wondrously_impressive_dining_room.description>Я поїв у дивовижній їдальні. Я міг би залишатися там назавжди.</AteInImpressiveDiningRoom.stages.wondrously_impressive_dining_room.description>
+	<JoyActivityInImpressiveRecRoom.stages.decent_rec_room.label>пристойна кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.decent_rec_room.label>
+	<JoyActivityInImpressiveRecRoom.stages.decent_rec_room.description>Мені було весело у пристойній кімнаті відпочинку.</JoyActivityInImpressiveRecRoom.stages.decent_rec_room.description>
+	<JoyActivityInImpressiveRecRoom.stages.slightly_impressive_rec_room.label>трохи вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.slightly_impressive_rec_room.label>
+	<JoyActivityInImpressiveRecRoom.stages.slightly_impressive_rec_room.description>Мені було весело у гарній кімнаті відпочинку.</JoyActivityInImpressiveRecRoom.stages.slightly_impressive_rec_room.description>
+	<JoyActivityInImpressiveRecRoom.stages.somewhat_impressive_rec_room.label>помірно вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.somewhat_impressive_rec_room.label>
+	<JoyActivityInImpressiveRecRoom.stages.somewhat_impressive_rec_room.description>Я чудово провів час у вражаючій кімнаті відпочинку.</JoyActivityInImpressiveRecRoom.stages.somewhat_impressive_rec_room.description>
+	<JoyActivityInImpressiveRecRoom.stages.very_impressive_rec_room.label>дуже вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.very_impressive_rec_room.label>
+	<JoyActivityInImpressiveRecRoom.stages.very_impressive_rec_room.description>Я чудово провів час у дуже вражаючій кімнаті відпочинку.</JoyActivityInImpressiveRecRoom.stages.very_impressive_rec_room.description>
+	<JoyActivityInImpressiveRecRoom.stages.extremely_impressive_rec_room.label>надзвичайно вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.extremely_impressive_rec_room.label>
+	<JoyActivityInImpressiveRecRoom.stages.extremely_impressive_rec_room.description>Я чудово провів час у надзвичайно вражаючій кімнаті відпочинку. Я міг би залишатися там назавжди.</JoyActivityInImpressiveRecRoom.stages.extremely_impressive_rec_room.description>
+	<JoyActivityInImpressiveRecRoom.stages.unbelievably_impressive_rec_room.label>неймовірно вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.unbelievably_impressive_rec_room.label>
+	<JoyActivityInImpressiveRecRoom.stages.unbelievably_impressive_rec_room.description>Я чудово провів час у неймовірно вражаючій кімнаті відпочинку. Я міг би залишатися там назавжди.</JoyActivityInImpressiveRecRoom.stages.unbelievably_impressive_rec_room.description>
+	<JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.label>неймовірно вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.label>
+	<JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.description>Я чудово провів час у чудовій кімнаті відпочинку. Я міг би залишатися там назавжди.</JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.description>
+	<SleptInBarracks.stages.awful_barracks.label>жахливі казарми</SleptInBarracks.stages.awful_barracks.label>
+	<SleptInBarracks.stages.awful_barracks.description>Мені довелося спати в жахливих казармах. Це була не лише жахлива кімната, а й я мусив її ділити!</SleptInBarracks.stages.awful_barracks.description>
+	<SleptInBarracks.stages.dull_barracks.label>нудні казарми</SleptInBarracks.stages.dull_barracks.label>
+	<SleptInBarracks.stages.dull_barracks.description>Мені довелося спати в нудних казармах. Більше того, я мусив ділити її з іншими людьми.</SleptInBarracks.stages.dull_barracks.description>
+	<SleptInBarracks.stages.mediocre_barracks.label>посередні казарми</SleptInBarracks.stages.mediocre_barracks.label>
+	<SleptInBarracks.stages.mediocre_barracks.description>Мені довелося спати в посередній казармі серед інших людей. Мені це справді не подобається.</SleptInBarracks.stages.mediocre_barracks.description>
+	<SleptInBarracks.stages.decent_barracks.label>пристойні казарми</SleptInBarracks.stages.decent_barracks.label>
+	<SleptInBarracks.stages.decent_barracks.description>Я спав у пристойних казармах, але мені дуже не подобається ділити спальне місце.</SleptInBarracks.stages.decent_barracks.description>
+	<SleptInBarracks.stages.slightly_impressive_barracks.label>трохи вражаючі казарми</SleptInBarracks.stages.slightly_impressive_barracks.label>
+	<SleptInBarracks.stages.slightly_impressive_barracks.description>Я спав у досить гарних казармах. Але мені справді не подобається ділити кімнату з іншими.</SleptInBarracks.stages.slightly_impressive_barracks.description>
+	<SleptInBarracks.stages.impressive_barracks.label>вражаючі казарми</SleptInBarracks.stages.impressive_barracks.label>
+	<SleptInBarracks.stages.impressive_barracks.description>Мені довелося спати в вражаючому казармі. Шкода, що довелося ділити його з іншими.</SleptInBarracks.stages.impressive_barracks.description>
+	<SleptInBarracks.stages.very_impressive_barracks.label>дуже вражаючий казарми</SleptInBarracks.stages.very_impressive_barracks.label>
+	<SleptInBarracks.stages.very_impressive_barracks.description>Я спав у дуже вражаючому казармі. Мені навіть не заважає ділити його.</SleptInBarracks.stages.very_impressive_barracks.description>
+	<SleptInBarracks.stages.extremely_impressive_barracks.label>надзвичайно вражаючий казарми</SleptInBarracks.stages.extremely_impressive_barracks.label>
+	<SleptInBarracks.stages.extremely_impressive_barracks.description>Я спав в надзвичайно вражаючому казармі. Мені навіть не заважає ділити його.</SleptInBarracks.stages.extremely_impressive_barracks.description>
+	<SleptInBarracks.stages.unbelievably_impressive_barracks.label>неймовірно вражаючий казарми</SleptInBarracks.stages.unbelievably_impressive_barracks.label>
+	<SleptInBarracks.stages.unbelievably_impressive_barracks.description>Казарма, в якій я спав, була настільки вражаючою, що мені навіть не заважає її ділити.</SleptInBarracks.stages.unbelievably_impressive_barracks.description>
+	<SleptInBarracks.stages.wondrously_impressive_barracks.label>чудово вражаючий казарми</SleptInBarracks.stages.wondrously_impressive_barracks.label>
+	<SleptInBarracks.stages.wondrously_impressive_barracks.description>Я спав у казармі, яка була просто чудова. Навіть ділитися таким місцем приносить мені радість.</SleptInBarracks.stages.wondrously_impressive_barracks.description>
+	<SleptInBedroom.stages.awful_bedroom.label>жахлива спальня</SleptInBedroom.stages.awful_bedroom.label>
+	<SleptInBedroom.stages.awful_bedroom.description>Мені довелося спати в жахливій кімнаті.</SleptInBedroom.stages.awful_bedroom.description>
+	<SleptInBedroom.stages.mediocre_bedroom.label>посередня спальня</SleptInBedroom.stages.mediocre_bedroom.label>
+	<SleptInBedroom.stages.mediocre_bedroom.description>Я спав у посередній кімнаті. Краще ніж інший варіант.</SleptInBedroom.stages.mediocre_bedroom.description>
+	<SleptInBedroom.stages.decent_bedroom.label>гідна спальня</SleptInBedroom.stages.decent_bedroom.label>
+	<SleptInBedroom.stages.decent_bedroom.description>Мені довелося спати в цілком гідній кімнаті.</SleptInBedroom.stages.decent_bedroom.description>
+	<SleptInBedroom.stages.slightly_impressive_bedroom.label>трохи вражаюча спальня</SleptInBedroom.stages.slightly_impressive_bedroom.label>
+	<SleptInBedroom.stages.slightly_impressive_bedroom.description>Мені довелося спати в трохи вражаючій спальнї. Мені це подобається.</SleptInBedroom.stages.slightly_impressive_bedroom.description>
+	<SleptInBedroom.stages.impressive_bedroom.label>вражаюча спальня</SleptInBedroom.stages.impressive_bedroom.label>
+	<SleptInBedroom.stages.impressive_bedroom.description>Я спав у вражаючій спальнї. Це було чудово.</SleptInBedroom.stages.impressive_bedroom.description>
+	<SleptInBedroom.stages.very_impressive_bedroom.label>дуже вражаюча спальня</SleptInBedroom.stages.very_impressive_bedroom.label>
+	<SleptInBedroom.stages.very_impressive_bedroom.description>Я спав у дуже вражаючій спальнї. Мені це подобається.</SleptInBedroom.stages.very_impressive_bedroom.description>
+	<SleptInBedroom.stages.extremely_impressive_bedroom.label>надзвичайно вражаюча спальня</SleptInBedroom.stages.extremely_impressive_bedroom.label>
+	<SleptInBedroom.stages.extremely_impressive_bedroom.description>Я спав у надзвичайно вражаючій спальнї. Це було чудово.</SleptInBedroom.stages.extremely_impressive_bedroom.description>
+	<SleptInBedroom.stages.unbelievably_impressive_bedroom.label>неймовірно вражаюча спальня</SleptInBedroom.stages.unbelievably_impressive_bedroom.label>
+	<SleptInBedroom.stages.unbelievably_impressive_bedroom.description>Я спав у неймовірно вражаючій спальнї. Це було справді приголомшливо.</SleptInBedroom.stages.unbelievably_impressive_bedroom.description>
+	<SleptInBedroom.stages.wondrously_impressive_bedroom.label>чудово вражаюча спальня</SleptInBedroom.stages.wondrously_impressive_bedroom.label>
+	<SleptInBedroom.stages.wondrously_impressive_bedroom.description>Я спав у небесній спальнї. Це було чудово.</SleptInBedroom.stages.wondrously_impressive_bedroom.description>
+</LanguageData>

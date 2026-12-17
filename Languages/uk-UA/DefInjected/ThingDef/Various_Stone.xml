@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BlocksGranite.label>гранітні блоки</BlocksGranite.label>
+	<BlocksGranite.description>Блоки твердого граніту. Граніт — дуже твердий камінь.</BlocksGranite.description>
+	<BlocksGranite.stuffProps.stuffAdjective>граніт</BlocksGranite.stuffProps.stuffAdjective>
+	<BlocksLimestone.label>вапнякові блоки</BlocksLimestone.label>
+	<BlocksLimestone.description>Блоки твердого вапняку.</BlocksLimestone.description>
+	<BlocksLimestone.stuffProps.stuffAdjective>вапняковий</BlocksLimestone.stuffProps.stuffAdjective>
+	<BlocksMarble.label>мармурові блоки</BlocksMarble.label>
+	<BlocksMarble.description>Блоки твердого мармуру. Мармур — це м'який, красивий камінь, відомий тим, що його легко обробляти.</BlocksMarble.description>
+	<BlocksMarble.stuffProps.stuffAdjective>мармур</BlocksMarble.stuffProps.stuffAdjective>
+	<BlocksSandstone.label>блоки пісковику</BlocksSandstone.label>
+	<BlocksSandstone.description>Блоки твердого пісковику. Пісковик — відносно м'яка гірська порода, яка легко кришиться.</BlocksSandstone.description>
+	<BlocksSandstone.stuffProps.stuffAdjective>піщаник</BlocksSandstone.stuffProps.stuffAdjective>
+	<BlocksSlate.label>блоки сланцю</BlocksSlate.label>
+	<BlocksSlate.description>Блоки твердого сланцю. Тьмувата порода, яка легко кришиться.</BlocksSlate.description>
+	<BlocksSlate.stuffProps.stuffAdjective>сланцевий</BlocksSlate.stuffProps.stuffAdjective>
+	<ChunkGranite.label>кусок граніту</ChunkGranite.label>
+	<ChunkGranite.description>Кусок каменю. Може бути порізаний на придатні кам’яні блоки.</ChunkGranite.description>
+	<ChunkLimestone.label>кусок вапняку</ChunkLimestone.label>
+	<ChunkLimestone.description>Кусок каменю. Може бути порізаний на придатні кам’яні блоки.</ChunkLimestone.description>
+	<ChunkMarble.label>кусок мармуру</ChunkMarble.label>
+	<ChunkMarble.description>Кусок каменю. Може бути порізаний на придатні кам’яні блоки.</ChunkMarble.description>
+	<ChunkSandstone.label>кусок пісковику</ChunkSandstone.label>
+	<ChunkSandstone.description>Кусок каменю. Може бути порізаний на придатні кам’яні блоки.</ChunkSandstone.description>
+	<ChunkSlagSteel.label>кусок сталевої шлаки</ChunkSlagSteel.label>
+	<ChunkSlagSteel.description>Кусок сталевої шлаки. Хоча він марний у нинішньому вигляді, його можна переплавити для отримання сталі.</ChunkSlagSteel.description>
+	<ChunkSlate.label>кусок сланцю</ChunkSlate.label>
+	<ChunkSlate.description>Кусок каменю. Може бути порізаний на придатні кам’яні блоки.</ChunkSlate.description>
+	<Granite.label>граніт</Granite.label>
+	<Granite.description>Дуже тверда вулканічна порода.</Granite.description>
+	<Limestone.label>вапняковий</Limestone.label>
+	<Limestone.description>Осадова порода, утворена з уплотнених залишків стародавніх мушель.</Limestone.description>
+	<Marble.label>мармур</Marble.label>
+	<Marble.description>М'яка метаморфічна порода.</Marble.description>
+	<Sandstone.label>піщаник</Sandstone.label>
+	<Sandstone.description>Осадова порода, складена з піщаних частинок, стиснутих разом.</Sandstone.description>
+	<Slate.label>сланцевий</Slate.label>
+	<Slate.description>Темно-кольорова метаморфічна порода. Її тонкі шари є символом сланцевого розщеплення.</Slate.description>
+	<SmoothedGranite.label>гладкий граніт</SmoothedGranite.label>
+	<SmoothedGranite.description>Дуже тверда магматична порода. Блискуча поверхня заповнена мозаїкою з чорних, білих і рожевих плям.</SmoothedGranite.description>
+	<SmoothedLimestone.label>гладкий вапняк</SmoothedLimestone.label>
+	<SmoothedLimestone.description>Осадова порода, утворена з ущільнених залишків давніх морських мушель. Вона світиться ніжно-білим, з легкими візерунками домішок, що знаходяться всередині.</SmoothedLimestone.description>
+	<SmoothedMarble.label>гладкий мармур</SmoothedMarble.label>
+	<SmoothedMarble.description>М'яка метаморфічна порода. Ця напівпрозора порода майже здається світиться власним внутрішнім світлом.</SmoothedMarble.description>
+	<SmoothedSandstone.label>згладжений пісковик</SmoothedSandstone.label>
+	<SmoothedSandstone.description>Осадова порода, що складається з частинок піску, стиснутих разом. Шари піску були відполіровані до рівної, гладкої поверхні.</SmoothedSandstone.description>
+	<SmoothedSlate.label>гладкий сланець</SmoothedSlate.label>
+	<SmoothedSlate.description>Темноколірна метаморфічна порода. Її тонкі шари є символом сланцевого розколу. Внутрішні шари чітко видимі через поліруючу поверхню.</SmoothedSlate.description>
+</LanguageData>

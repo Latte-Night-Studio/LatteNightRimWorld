@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bison.label>бізон</Bison.label>
+	<Bison.labelPlural>бізон</Bison.labelPlural>
+	<Bison.lifeStages.bison_calf.label>теля бізон</Bison.lifeStages.bison_calf.label>
+	<Bison.lifeStages.bison_calf.labelPlural>бізон телят</Bison.lifeStages.bison_calf.labelPlural>
+	<Boomalope.label>бумалопе</Boomalope.label>
+	<Boomalope.lifeStages.boomalope_calf.label>бумалопе теля</Boomalope.lifeStages.boomalope_calf.label>
+	<Boomalope.lifeStages.boomalope_calf.labelPlural>бумалопе теля</Boomalope.lifeStages.boomalope_calf.labelPlural>
+	<Caribou.label>карібу</Caribou.label>
+	<Caribou.labelPlural>карібу</Caribou.labelPlural>
+	<Caribou.lifeStages.caribou_calf.label>карибу теля</Caribou.lifeStages.caribou_calf.label>
+	<Caribou.lifeStages.caribou_calf.labelPlural>карибу телята</Caribou.lifeStages.caribou_calf.labelPlural>
+	<Cow.label>корова</Cow.label>
+	<Cow.labelMale>бик</Cow.labelMale>
+	<Cow.lifeStages.calf.label>теля</Cow.lifeStages.calf.label>
+	<Cow.lifeStages.calf.labelPlural>телята</Cow.lifeStages.calf.labelPlural>
+	<Donkey.label>осел</Donkey.label>
+	<Donkey.lifeStages.donkey_foal.label>лоша осла</Donkey.lifeStages.donkey_foal.label>
+	<Dromedary.label>дромадер</Dromedary.label>
+	<Dromedary.labelPlural>дромадери</Dromedary.labelPlural>
+	<Dromedary.lifeStages.dromedary_calf.label>дромадер теля</Dromedary.lifeStages.dromedary_calf.label>
+	<Dromedary.lifeStages.dromedary_calf.labelPlural>дромадер телят</Dromedary.lifeStages.dromedary_calf.labelPlural>
+	<Elephant.label>слон</Elephant.label>
+	<Elephant.lifeStages.elephant_calf.label>слон теля</Elephant.lifeStages.elephant_calf.label>
+	<Elk.label>лось</Elk.label>
+	<Elk.labelPlural>лось</Elk.labelPlural>
+	<Elk.lifeStages.elk_calf.label>лось теля</Elk.lifeStages.elk_calf.label>
+	<Elk.lifeStages.elk_calf.labelPlural>лося телят</Elk.lifeStages.elk_calf.labelPlural>
+	<Goat.label>коза</Goat.label>
+	<Goat.labelFemale>коза лань</Goat.labelFemale>
+	<Goat.lifeStages.baby_goat.label>козенят</Goat.lifeStages.baby_goat.label>
+	<Horse.label>кінь</Horse.label>
+	<Horse.labelFemale>кобила</Horse.labelFemale>
+	<Horse.labelMale>жеребець</Horse.labelMale>
+	<Horse.lifeStages.foal.label>лоша</Horse.lifeStages.foal.label>
+	<Muffalo.label>муффало</Muffalo.label>
+	<Muffalo.labelPlural>муффало</Muffalo.labelPlural>
+	<Muffalo.lifeStages.muffalo_calf.label>муффало теля</Muffalo.lifeStages.muffalo_calf.label>
+	<Muffalo.lifeStages.muffalo_calf.labelPlural>муффало телята</Muffalo.lifeStages.muffalo_calf.labelPlural>
+	<Rhinoceros.label>носоріг</Rhinoceros.label>
+	<Rhinoceros.labelPlural>носороги</Rhinoceros.labelPlural>
+	<Yak.label>як</Yak.label>
+	<Yak.labelMale>як</Yak.labelMale>
+	<Yak.lifeStages.yak_calf.label>як теля</Yak.lifeStages.yak_calf.label>
+	<Yak.lifeStages.yak_calf.labelPlural>як телята</Yak.lifeStages.yak_calf.labelPlural>
+</LanguageData>

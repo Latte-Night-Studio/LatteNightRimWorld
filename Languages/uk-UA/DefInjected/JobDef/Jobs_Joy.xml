@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BuildSnowman.reportString>збирає сніговика.</BuildSnowman.reportString>
+	<GoForWalk.reportString>їде за ходити.</GoForWalk.reportString>
+	<Meditate.reportString>медитувати.</Meditate.reportString>
+	<Play_Billiards.reportString>грати в більярд.</Play_Billiards.reportString>
+	<Play_Chess.reportString>грати в шахи.</Play_Chess.reportString>
+	<Play_GameOfUr.reportString>грати в Ур.</Play_GameOfUr.reportString>
+	<Play_Hoopstone.reportString>грати в камінь.</Play_Hoopstone.reportString>
+	<Play_Horseshoes.reportString>грати в підкови.</Play_Horseshoes.reportString>
+	<Play_MusicalInstrument.reportString>грати в TargetA.</Play_MusicalInstrument.reportString>
+	<Play_Poker.reportString>грати в покер.</Play_Poker.reportString>
+	<Pray.reportString>молитися.</Pray.reportString>
+	<Skygaze.reportString>дивитися на небо.</Skygaze.reportString>
+	<SocialRelax.reportString>відпочиває у спілкуванні.</SocialRelax.reportString>
+	<UseTelescope.reportString>використовувати телескоп.</UseTelescope.reportString>
+	<ViewArt.reportString>перегляд арт.</ViewArt.reportString>
+	<VisitGrave.reportString>відвідування могили.</VisitGrave.reportString>
+	<VisitSickPawn.reportString>підбадьорення пацієнта TargetA.</VisitSickPawn.reportString>
+	<WatchTelevision.reportString>перегляд телевізора.</WatchTelevision.reportString>
+</LanguageData>

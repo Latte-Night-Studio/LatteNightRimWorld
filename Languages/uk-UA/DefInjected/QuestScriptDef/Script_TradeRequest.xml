@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<TradeRequest.questDescriptionRules.rulesStrings>
+		<li>questDescription-&gt;У сусідньому поселенні, [settlement_label], є спеціальний торговий запит. Вони хотіли б придбати:\n\n [requestedThingCount]x [requestedThing_label] [qualityInfo](вартістю [requestedThingMarketValue_money])\n\nЯкщо ви хочете обмінятися, надішліть караван із запитаними товарами.[travelTime]</li>
+		<li>qualityInfo(requestedThingHasQuality==True,priority=1)-&gt;звичайної+ якості </li>
+		<li>qualityInfo-&gt;</li>
+		<li>travelTime(canCaravan==True,priority=1)-&gt; Приблизний час у дорозі [estimatedTravelTime_duration].</li>
+		<li>travelTime-&gt;</li>
+	</TradeRequest.questDescriptionRules.rulesStrings>
+	<TradeRequest.questNameRules.rulesStrings>
+		<li>questName-&gt;Караван до [settlement_label]</li>
+		<li>questName-&gt;Торгівля з [settlement_label]</li>
+		<li>questName-&gt;Продаю [settlement_label]</li>
+		<li>questName-&gt;Витратні матеріали для [settlement_label]</li>
+		<li>questName-&gt;A [special] [trade]</li>
+		<li>special-&gt;Спеціальний</li>
+		<li>special-&gt;Унікальний</li>
+		<li>special-&gt;Нетрадиційний</li>
+		<li>trade-&gt;Торгівля</li>
+		<li>trade-&gt;Обмін</li>
+		<li>trade-&gt;Угода</li>
+		<li>trade-&gt;Пропозиція</li>
+	</TradeRequest.questNameRules.rulesStrings>
+	<TradeRequest.LetterLabelQuestFailed.slateRef>Квест не вдалося: [resolvedQuestName]</TradeRequest.LetterLabelQuestFailed.slateRef>
+	<TradeRequest.LetterTextQuestFailed.slateRef>[faction_name] став ворожим до вас.</TradeRequest.LetterTextQuestFailed.slateRef>
+	<TradeRequest.LetterLabelFavorReceiver.slateRef>[asker_faction_royalFavorLabel]</TradeRequest.LetterLabelFavorReceiver.slateRef>
+	<TradeRequest.LetterTextFavorReceiver.slateRef>Кому слід зарахувати [asker_faction_royalFavorLabel] за виконання торгового запиту?</TradeRequest.LetterTextFavorReceiver.slateRef>
+</LanguageData>

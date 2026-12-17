@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Combat_DeflectIncludes.rulePack.rulesStrings>
+		<li>scraped_present-&gt;погляд</li>
+		<li>scraped_present-&gt;підстрибування</li>
+		<li>scraped_present-&gt;пасіння</li>
+		<li>scraped_present-&gt;відскок</li>
+		<li>scraped_present-&gt;пропускання</li>
+		<li>scraped_present-&gt;катання на ковзанах</li>
+		<li>scraped_past-&gt;кинув погляд</li>
+		<li>scraped_past-&gt;відскочив</li>
+		<li>scraped_past-&gt;зачепив</li>
+		<li>scraped_past-&gt;вистрелив від стіни</li>
+		<li>scraped_past-&gt;проскочив</li>
+		<li>scraped_past-&gt;ковзав</li>
+	</Combat_DeflectIncludes.rulePack.rulesStrings>
+	<Combat_FailIncludes.rulePack.rulesStrings>
+		<li>action-&gt;[INITIATOR_definite] [tried] до [damaged_inf] [RECIPIENT_definite]</li>
+		<li>action-&gt;[INITIATOR_definite] [tried] до [damaged_inf] [RECIPIENT_definite] з [implement]</li>
+		<li>action-&gt;[INITIATOR_definite] [tried] щоб використати [implement] для [damaged_inf] [RECIPIENT_definite]</li>
+		<li>action-&gt;[INITIATOR_definite] махнув [INITIATOR_possessive] [WEAPON_label] на [RECIPIENT_definite]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite] [verb_genericattack] [towardsat] [RECIPIENT_definite] з [implement]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite] [verb_genericattack] [towardsat] [RECIPIENT_definite]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite] [verb_genericattack] з [implement]</li>
+		<li>towardsat-&gt;до</li>
+		<li>towardsat-&gt;при</li>
+		<li>verb_genericattack-&gt;змахнув</li>
+		<li>verb_genericattack-&gt;махав</li>
+		<li>verb_genericattack-&gt;жорстоко бив</li>
+		<li>tried-&gt;намагався</li>
+		<li>tried-&gt;спробував</li>
+	</Combat_FailIncludes.rulePack.rulesStrings>
+	<Combat_MeleeDamageIncludes.rulePack.rulesStrings>
+		<li>result(p=1)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist]</li>
+		<li>result(p=0.2)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist] і [flavortext_consequence]</li>
+		<li>result(p=0.1)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist] [strikeAdv]</li>
+		<li>strikeAdv-&gt;болісно</li>
+		<li>strikeAdv-&gt;жахливо</li>
+		<li>strikeAdv-&gt;жорстоко</li>
+		<li>strikeAdv-&gt;злісно</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;залишаючи огидну рану</li>
+		<li>flavortext_consequence-&gt;залишаючи жахливу рану</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;завдаючи [RECIPIENT_objective] [wince] [painevent]</li>
+		<li>flavortext_consequence(p=0.2)-&gt;кидаючи [RECIPIENT_objective] з рівноваги</li>
+	</Combat_MeleeDamageIncludes.rulePack.rulesStrings>
+	<Combat_MeleeIncludes.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[action], [result].</li>
+		<li>r_logentry(priority=-10)-&gt;[action].</li>
+		<li>implement(IMPLEMENTOWNER_type==weapon,p=2)-&gt;[INITIATOR_possessive] [WEAPON_label]'s [TOOL_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==weapon,p=1)-&gt;[INITIATOR_possessive] [WEAPON_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==weapon,p=1)-&gt;a [WEAPON_label]'s [TOOL_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==weapon,p=0.5)-&gt;a [WEAPON_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==bodypart,p=2)-&gt;[INITIATOR_possessive] [TOOL_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==hediff,p=2)-&gt;[INITIATOR_possessive] [WEAPON_label]'s [TOOL_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==hediff,p=1)-&gt;[INITIATOR_possessive] [WEAPON_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==hediff,p=1)-&gt;[INITIATOR_possessive] [TOOL_label]</li>
+		<li>targetlist(recipient_part_count==1)-&gt;[recipient_part0_label]</li>
+		<li>targetlist(recipient_part_count==2)-&gt;[recipient_part0_label] і [recipient_part1_label]</li>
+		<li>targetlist(recipient_part_count==3)-&gt;[recipient_part0_label], [recipient_part1_label], і [recipient_part2_label]</li>
+		<li>targetlist-&gt;[recipient_part0_label], [recipient_part1_label], [recipient_part2_label], і [recipient_part3_label]</li>
+		<li>damaged_present(deflected!=True)-&gt;поранення</li>
+		<li>damaged_present(deflected!=True)-&gt;травмування</li>
+		<li>destroyed(p=0.5)-&gt;зруйновано</li>
+		<li>destroyed(p=0.5)-&gt;демонтовано</li>
+		<li>destroyed(p=0.5)-&gt;знищено</li>
+		<li>destroyed(p=0.5)-&gt;спотворено</li>
+		<li>wince(RECIPIENT_flesh==Normal)-&gt;сіпатися</li>
+		<li>wince(RECIPIENT_flesh==Normal)-&gt;гримасувати</li>
+		<li>wince(RECIPIENT_flesh==Normal)-&gt;зіщулитися</li>
+		<li>wince(RECIPIENT_flesh==Normal)-&gt;зіскреготіти</li>
+		<li>wince(RECIPIENT_flesh!=Mechanoid)-&gt;кричати</li>
+		<li>wince(RECIPIENT_flesh!=Mechanoid)-&gt;крикнути</li>
+		<li>wince-&gt;відсахнутися</li>
+		<li>wince-&gt;спіткнутися</li>
+		<li>painstate-&gt;в</li>
+		<li>painstate-&gt;з</li>
+		<li>painstate-&gt;від</li>
+		<li>painevent(RECIPIENT_flesh!=Mechanoid)-&gt;[painstate]біль</li>
+		<li>painevent(RECIPIENT_flesh!=Mechanoid)-&gt;[painstate]мука</li>
+		<li>painevent(RECIPIENT_flesh==Normal)-&gt;з нещастя</li>
+		<li>painevent-&gt;від травми</li>
+		<li>painevent-&gt;від рани</li>
+		<li>to-&gt;до</li>
+		<li>to-&gt;у</li>
+	</Combat_MeleeIncludes.rulePack.rulesStrings>
+	<Combat_SkillIncludes.rulePack.rulesStrings>
+		<li>skillDescMelee-&gt;[wielding] [INITIATOR_possessive] [WEAPON_label] [skillAdv]</li>
+		<li>skillDescMelee-&gt;[using] [implement] [skillAdv]</li>
+		<li>wielding(p=4)-&gt;володіння</li>
+		<li>wielding(p=3)-&gt;використання</li>
+		<li>wielding(p=2)-&gt;обробка</li>
+		<li>wielding-&gt;розмахування</li>
+		<li>wielding-&gt;маніпулювання</li>
+		<li>using(p=4)-&gt;використання</li>
+		<li>using-&gt;керування</li>
+		<li>using-&gt;штовхання</li>
+		<li>using-&gt;застосування</li>
+		<li>using-&gt;рух</li>
+		<li>skillAdv(INITIATOR_skill&lt;=3)-&gt;некомпетентно</li>
+		<li>skillAdv(INITIATOR_skill&lt;=3)-&gt;невміло</li>
+		<li>skillAdv(INITIATOR_skill&lt;=3)-&gt;дикунськи</li>
+		<li>skillAdv(INITIATOR_skill&lt;=3)-&gt;випадково</li>
+		<li>skillAdv(INITIATOR_skill&lt;=3)-&gt;невпевнено</li>
+		<li>skillAdv(INITIATOR_skill&lt;=4)-&gt;незграбно</li>
+		<li>skillAdv(INITIATOR_skill&lt;=4)-&gt;неуклюже</li>
+		<li>skillAdv(INITIATOR_skill&lt;=5)-&gt;з острахом</li>
+		<li>skillAdv(INITIATOR_skill&lt;=5)-&gt;нерішуче</li>
+		<li>skillAdv(INITIATOR_skill&lt;=5)-&gt;безглуздо</li>
+		<li>skillAdv(INITIATOR_skill&lt;=6)-&gt;коливаючись</li>
+		<li>skillAdv(INITIATOR_skill&lt;=6)-&gt;неохоче</li>
+		<li>skillAdv(INITIATOR_skill&lt;=6)-&gt;повільно</li>
+		<li>skillAdv(INITIATOR_skill&lt;=6)-&gt;обережно</li>
+		<li>skillAdv(INITIATOR_skill&lt;=6)-&gt;непрофесійно</li>
+		<li>skillAdv(INITIATOR_skill&lt;=6)-&gt;аматорськи</li>
+		<li>skillAdv(INITIATOR_skill&lt;=6)-&gt;сором’язливо</li>
+		<li>skillAdv(INITIATOR_skill&lt;=8)-&gt;ентузіастично</li>
+		<li>skillAdv(INITIATOR_skill&gt;=6,INITIATOR_skill&lt;=10)-&gt;професійно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=6,INITIATOR_skill&lt;=10)-&gt;компетентно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=8)-&gt;професійно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=8)-&gt;спритно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=8)-&gt;доречно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=8)-&gt;розумно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=8)-&gt;вміло</li>
+		<li>skillAdv(INITIATOR_skill&gt;=8)-&gt;майстерно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=10)-&gt;професійно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=10)-&gt;вдало</li>
+		<li>skillAdv(INITIATOR_skill&gt;=12)-&gt;експертно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=12)-&gt;точно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=14)-&gt;майстерно</li>
+		<li>skillAdv(INITIATOR_skill&gt;=16)-&gt;художньо</li>
+		<li>skillAdv(INITIATOR_skill&gt;=16)-&gt;граціозно</li>
+		<li>skillAdv(INITIATOR_flesh==Mechanoid)-&gt;механічно</li>
+		<li>skillAdv(INITIATOR_flesh==Mechanoid)-&gt;роботизовано</li>
+		<li>skillAdv(INITIATOR_flesh==Mechanoid)-&gt;безпосередньо</li>
+	</Combat_SkillIncludes.rulePack.rulesStrings>
+	<Combat_WoundIncludes.rulePack.rulesStrings>
+		<li>destroyed_targets(recipient_part_destroyed_count==1)-&gt;[recipient_part_destroyed0_label]</li>
+		<li>destroyed_targets(recipient_part_destroyed_count==2)-&gt;[recipient_part_destroyed0_label] та [recipient_part_destroyed1_label]</li>
+		<li>destroyed_targets(recipient_part_destroyed_count==3)-&gt;[recipient_part_destroyed0_label], [recipient_part_destroyed1_label], і [recipient_part_destroyed2_label]</li>
+		<li>destroyed_targets-&gt;[recipient_part_destroyed0_label], [recipient_part_destroyed1_label], [recipient_part_destroyed2_label], і [recipient_part_destroyed3_label]</li>
+		<li>damaged_targets(recipient_part_damaged_count==1)-&gt;[recipient_part_damaged0_label]</li>
+		<li>damaged_targets(recipient_part_damaged_count==2)-&gt;[recipient_part_damaged0_label] та [recipient_part_damaged1_label]</li>
+		<li>damaged_targets(recipient_part_damaged_count==3)-&gt;[recipient_part_damaged0_label], [recipient_part_damaged1_label], і [recipient_part_damaged2_label]</li>
+		<li>damaged_targets-&gt;[recipient_part_damaged0_label], [recipient_part_damaged1_label], [recipient_part_damaged2_label], і [recipient_part_damaged3_label]</li>
+	</Combat_WoundIncludes.rulePack.rulesStrings>
+</LanguageData>

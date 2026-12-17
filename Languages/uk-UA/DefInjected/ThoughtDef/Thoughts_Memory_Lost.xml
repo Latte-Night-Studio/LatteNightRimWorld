@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BondedAnimalLost.stages.bonded_animal_lost.label>прив'язана тварина {0} втрачена</BondedAnimalLost.stages.bonded_animal_lost.label>
+	<BondedAnimalLost.stages.bonded_animal_lost.description>Такий ніжний, унікальний звір. Цей всесвіт зло!</BondedAnimalLost.stages.bonded_animal_lost.description>
+	<BondedAnimalReleased.stages.bonded_animal_released.label>прив'язана тварина {0} випущена</BondedAnimalReleased.stages.bonded_animal_released.label>
+	<BondedAnimalReleased.stages.bonded_animal_released.description>Така ніжна, унікальна тварина. Чому вона повинна була піти?</BondedAnimalReleased.stages.bonded_animal_released.description>
+	<ColonistLost.stages.colonist_lost.label>колоніст втрачений</ColonistLost.stages.colonist_lost.label>
+	<ColonistLost.stages.colonist_lost.description>Ми щойно втратили когось із нашої колонії трагічним чином.</ColonistLost.stages.colonist_lost.description>
+	<MyAuntLost.stages.my_aunt_lost.label>моя тітка {0} втрачена</MyAuntLost.stages.my_aunt_lost.label>
+	<MyAuntLost.stages.my_aunt_lost.description>Моя тітка загубилася. Сподіваюся, що вона колись повернеться до нас.</MyAuntLost.stages.my_aunt_lost.description>
+	<MyBrotherLost.stages.my_brother_lost.label>мій брат {0} втрачений</MyBrotherLost.stages.my_brother_lost.label>
+	<MyBrotherLost.stages.my_brother_lost.description>Мій брат загубився. Сподіваюся, що він колись повернеться до нас.</MyBrotherLost.stages.my_brother_lost.description>
+	<MyCousinLost.stages.my_cousin_lost.label>мій двоюрідний брат/сестра {0} втрачений</MyCousinLost.stages.my_cousin_lost.label>
+	<MyCousinLost.stages.my_cousin_lost.description>Мій двоюрідний брат/сестра загубився.</MyCousinLost.stages.my_cousin_lost.description>
+	<MyDaughterLost.stages.my_daughter_lost.label>моя дочка {0} втрачена</MyDaughterLost.stages.my_daughter_lost.label>
+	<MyDaughterLost.stages.my_daughter_lost.description>Моя дочка загубилася. Сподіваюся, що вона колись повернеться до нас.</MyDaughterLost.stages.my_daughter_lost.description>
+	<MyFatherLost.stages.my_father_lost.label>мій батько {0} загубився</MyFatherLost.stages.my_father_lost.label>
+	<MyFatherLost.stages.my_father_lost.description>Мій батько загубився. Сподіваюся, що він колись повернеться до нас.</MyFatherLost.stages.my_father_lost.description>
+	<MyFianceeLost.stages.my_fiance_lost.label>моя наречена {0} загубилася</MyFianceeLost.stages.my_fiance_lost.label>
+	<MyFianceeLost.stages.my_fiance_lost.description>Моя наречена загубилася. Сподіваюся, що вона колись повернеться до нас.</MyFianceeLost.stages.my_fiance_lost.description>
+	<MyFianceLost.stages.my_fiance_lost.label>мій наречений {0} загубився</MyFianceLost.stages.my_fiance_lost.label>
+	<MyFianceLost.stages.my_fiance_lost.description>Мій наречений загубився. Сподіваюся, що він колись повернеться до нас.</MyFianceLost.stages.my_fiance_lost.description>
+	<MyGrandchildLost.stages.my_grandchild_lost.label>моя онука/мій онук {0} загубився</MyGrandchildLost.stages.my_grandchild_lost.label>
+	<MyGrandchildLost.stages.my_grandchild_lost.description>Мій онук/моя онука загубилася. Сподіваюся, що вони колись повернуться до нас.</MyGrandchildLost.stages.my_grandchild_lost.description>
+	<MyGrandparentLost.stages.my_grandparent_lost.label>мій дідусь/моя бабуся {0} загубився</MyGrandparentLost.stages.my_grandparent_lost.label>
+	<MyGrandparentLost.stages.my_grandparent_lost.description>Мій дідусь/моя бабуся загубилися.</MyGrandparentLost.stages.my_grandparent_lost.description>
+	<MyHalfSiblingLost.stages.my_halfsibling_lost.label>мій напівбрат/моя напівсестра {0} загубився</MyHalfSiblingLost.stages.my_halfsibling_lost.label>
+	<MyHalfSiblingLost.stages.my_halfsibling_lost.description>Мій напівбрат/моя напівсестра загубилися.</MyHalfSiblingLost.stages.my_halfsibling_lost.description>
+	<MyHusbandLost.stages.my_husband_lost.label>мій чоловік {0} загубився</MyHusbandLost.stages.my_husband_lost.label>
+	<MyHusbandLost.stages.my_husband_lost.description>Мій чоловік загубився. Сподіваюся, що він колись повернеться до нас.</MyHusbandLost.stages.my_husband_lost.description>
+	<MyKinLost.stages.my_kin_lost.label>мій родич {0} загубився</MyKinLost.stages.my_kin_lost.label>
+	<MyKinLost.stages.my_kin_lost.description>Мій родич загубився.</MyKinLost.stages.my_kin_lost.description>
+	<MyLoverLost.stages.my_lover_lost.label>мій коханий {0} загубився</MyLoverLost.stages.my_lover_lost.label>
+	<MyLoverLost.stages.my_lover_lost.description>Мій коханий загубився. Сподіваюся, він колись повернеться до нас.</MyLoverLost.stages.my_lover_lost.description>
+	<MyMotherLost.stages.my_mother_lost.label>моєму матері {0} загубилася</MyMotherLost.stages.my_mother_lost.label>
+	<MyMotherLost.stages.my_mother_lost.description>Моя матір загубилася. Сподіваюся, вона колись повернеться до нас.</MyMotherLost.stages.my_mother_lost.description>
+	<MyNephewLost.stages.my_nephew_lost.label>мій племінник {0} загубився</MyNephewLost.stages.my_nephew_lost.label>
+	<MyNephewLost.stages.my_nephew_lost.description>Мій племінник загубився. Сподіваюся, він колись повернеться до нас.</MyNephewLost.stages.my_nephew_lost.description>
+	<MyNieceLost.stages.my_niece_lost.label>моя племінниця {0} загубилася</MyNieceLost.stages.my_niece_lost.label>
+	<MyNieceLost.stages.my_niece_lost.description>Моя племінниця загубилася. Сподіваюся, вона колись повернеться до нас.</MyNieceLost.stages.my_niece_lost.description>
+	<MySisterLost.stages.my_sister_lost.label>моя сестра {0} загубилася</MySisterLost.stages.my_sister_lost.label>
+	<MySisterLost.stages.my_sister_lost.description>Моя сестра загубилася. Сподіваюся, вона колись повернеться до нас.</MySisterLost.stages.my_sister_lost.description>
+	<MySonLost.stages.my_son_lost.label>мій син {0} загубився</MySonLost.stages.my_son_lost.label>
+	<MySonLost.stages.my_son_lost.description>Мій син загубився. Сподіваюся, він колись повернеться до нас.</MySonLost.stages.my_son_lost.description>
+	<MyUncleLost.stages.my_uncle_lost.label>мій дядько {0} загубився</MyUncleLost.stages.my_uncle_lost.label>
+	<MyUncleLost.stages.my_uncle_lost.description>Мій дядько загубився. Сподіваюся, що він колись повернеться до нас.</MyUncleLost.stages.my_uncle_lost.description>
+	<MyWifeLost.stages.my_wife_lost.label>моя дружина {0} загубилася</MyWifeLost.stages.my_wife_lost.label>
+	<MyWifeLost.stages.my_wife_lost.description>Моя дружина загубилася. Сподіваюся, що вона колись повернеться до нас.</MyWifeLost.stages.my_wife_lost.description>
+	<PawnWithBadOpinionLost.stages.my_rival_lost.label>мій суперник {0} загубився</PawnWithBadOpinionLost.stages.my_rival_lost.label>
+	<PawnWithBadOpinionLost.stages.my_rival_lost.description>Нехай їм буде так. Принаймні в цьому світі є справедливість.</PawnWithBadOpinionLost.stages.my_rival_lost.description>
+	<PawnWithGoodOpinionLost.stages.my_friend_lost.label>мій друг {0} загубився</PawnWithGoodOpinionLost.stages.my_friend_lost.label>
+	<PawnWithGoodOpinionLost.stages.my_friend_lost.description>Такий чудовий человек, загубився. Всесвіт стає темнішим з кожним днем.</PawnWithGoodOpinionLost.stages.my_friend_lost.description>
+</LanguageData>

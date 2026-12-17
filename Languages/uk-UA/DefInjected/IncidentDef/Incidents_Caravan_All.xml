@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Ambush.label>засідка</Ambush.label>
+	<Ambush.letterLabel>Караван потрапив у засідку</Ambush.letterLabel>
+	<Ambush.letterText>{0} потрапив у засідку {1} з {2}!</Ambush.letterText>
+	<CaravanDemand.label>платіжна вимога</CaravanDemand.label>
+	<CaravanMeeting.label>караванна зустріч</CaravanMeeting.label>
+	<ManhunterAmbush.label>мисливець на людей із засідки</ManhunterAmbush.label>
+	<ManhunterAmbush.letterLabel>Караван потрапив у засідку (мисливці на людей)</ManhunterAmbush.letterLabel>
+	<ManhunterAmbush.letterText>{0} потрапив у засідку зараженого скаріозом {1}!</ManhunterAmbush.letterText>
+</LanguageData>

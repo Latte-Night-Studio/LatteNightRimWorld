@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ImmediateAttackBreaching.arrivalTextEnemy>Вони атакують негайно.\n\nЦе рейдери мають намір зламати ваші стіни. Вони визначать свій власний шлях до вашої колонії та знищать усе на своєму шляху.</ImmediateAttackBreaching.arrivalTextEnemy>
+	<ImmediateAttackBreaching.arrivalTextFriendly>Вони рухаються, щоб допомогти вам негайно.</ImmediateAttackBreaching.arrivalTextFriendly>
+	<ImmediateAttackBreaching.letterLabelEnemy>Рейд</ImmediateAttackBreaching.letterLabelEnemy>
+	<ImmediateAttackBreaching.letterLabelFriendly>Дружні</ImmediateAttackBreaching.letterLabelFriendly>
+	<ImmediateAttackBreachingSmart.arrivalTextEnemy>Вони атакують негайно.\n\nЦі рейдери мають намір пробити ваші стіни. Вони самі визначатимуть шлях до вашої колонії та знищать усе, що попадеться на їхньому шляху.\n\nОбережно: вони виявляються надзвичайно розумними у своїй тактиці. Вони уникатимуть полів вогню ваших турелей і помітять деякі ваші пастки.</ImmediateAttackBreachingSmart.arrivalTextEnemy>
+	<ImmediateAttackBreachingSmart.arrivalTextFriendly>Вони рухаються, щоб допомогти вам негайно.</ImmediateAttackBreachingSmart.arrivalTextFriendly>
+	<ImmediateAttackBreachingSmart.letterLabelEnemy>Рейд</ImmediateAttackBreachingSmart.letterLabelEnemy>
+	<ImmediateAttackBreachingSmart.letterLabelFriendly>Дружні</ImmediateAttackBreachingSmart.letterLabelFriendly>
+</LanguageData>

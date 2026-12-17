@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Audio.label>аудіо</Audio.label>
+	<Controls.label>керування</Controls.label>
+	<Dev.label>розробка</Dev.label>
+	<Gameplay.label>гра</Gameplay.label>
+	<General.label>загальний</General.label>
+	<Graphics.label>графіка</Graphics.label>
+	<Interface.label>інтерфейс</Interface.label>
+	<Mods.label>параметри мод</Mods.label>
+</LanguageData>

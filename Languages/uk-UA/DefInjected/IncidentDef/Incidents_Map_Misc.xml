@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Alphabeavers.label>альфа-бобри</Alphabeavers.label>
+	<AmbrosiaSprout.label>паросток амброзії</AmbrosiaSprout.label>
+	<AmbrosiaSprout.letterLabel>Паросток амброзії</AmbrosiaSprout.letterLabel>
+	<AmbrosiaSprout.letterText>Поруч проріс гай таємничого куща амброзії! Якщо ви дочекаєтеся, поки рослини виростуть, ви зможете збирати смачні, приємні плоди, які викликають злегка звикання.</AmbrosiaSprout.letterText>
+	<ColdSnap.label>похолодання</ColdSnap.label>
+	<ColdSnap.letterLabel>Похолодання</ColdSnap.letterLabel>
+	<CropBlight.label>фтороз сільськогосподарських культур</CropBlight.label>
+	<FarmAnimalsWanderIn.label>сільськогосподарські тварини блукають у</FarmAnimalsWanderIn.label>
+	<Flashstorm.label>шторм</Flashstorm.label>
+	<Flashstorm.letterLabel>Шторм</Flashstorm.letterLabel>
+	<HeatWave.label>теплова хвиля</HeatWave.label>
+	<HeatWave.letterLabel>Хвиля спеки</HeatWave.letterLabel>
+	<HerdMigration.label>міграція стада</HerdMigration.label>
+	<HerdMigration.letterLabel>Міграція тварин: {0}</HerdMigration.letterLabel>
+	<HerdMigration.letterText>Група {0} проходить через територію.\n\nВони не нападуть, якщо їх не спровокувати.</HerdMigration.letterText>
+	<MeteoriteImpact.label>удар метеорита</MeteoriteImpact.label>
+	<MeteoriteImpact.letterLabel>Метеорит</MeteoriteImpact.letterLabel>
+	<MeteoriteImpact.letterText>Великий метеорит впав на землю в цьому районі. Він залишив після себе шматок {0}.</MeteoriteImpact.letterText>
+	<PsychicDrone.label>екстрасенсорний дрон</PsychicDrone.label>
+	<PsychicSoothe.label>психічне заспокоєння</PsychicSoothe.label>
+	<RansomDemand.label>вимога викупу</RansomDemand.label>
+	<RansomDemand.letterLabel>вимога викупу</RansomDemand.letterLabel>
+	<RefugeePodCrash.label>аварія транспортної капсули</RefugeePodCrash.label>
+	<ResourcePodCrash.label>аварія стручка ресурсу</ResourcePodCrash.label>
+	<SelfTame.label>самоприручення</SelfTame.label>
+	<ShortCircuit.label>коротке замикання</ShortCircuit.label>
+	<ThrumboPasses.label>тримбо проходять</ThrumboPasses.label>
+	<ToxicFallout.label>токсичні опади</ToxicFallout.label>
+	<ToxicFallout.letterLabel>Токсичні опади</ToxicFallout.letterLabel>
+	<VolcanicWinter.label>вулканічна зима</VolcanicWinter.label>
+	<VolcanicWinter.letterLabel>Вулканічна зима</VolcanicWinter.letterLabel>
+	<WandererJoin.label>мандрівник приєднується</WandererJoin.label>
+	<WildManWandersIn.label>дика людина блукає в</WildManWandersIn.label>
+	<WildManWandersIn.letterLabel>{0} блукає в</WildManWandersIn.letterLabel>
+	<WildManWandersIn.letterText>{1}, що живе серед диких тварин, забредла в зону. {PAWN_pronoun} називається {0}.\n\nВи можете спробувати приборкати {PAWN_objective}.</WildManWandersIn.letterText>
+</LanguageData>

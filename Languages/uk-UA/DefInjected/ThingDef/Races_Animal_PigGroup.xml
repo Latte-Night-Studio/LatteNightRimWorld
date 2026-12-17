@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Chinchilla.label>шиншила</Chinchilla.label>
+	<Chinchilla.description>Невеликий, спритний гризун. Його хутро м’якше майже за все у всесвіті, що робить його дуже цінним як торговий товар.</Chinchilla.description>
+	<Chinchilla.tools.left_claw.label>ліва лапа</Chinchilla.tools.left_claw.label>
+	<Chinchilla.tools.left_claw.labelNoLocation>кіготь</Chinchilla.tools.left_claw.labelNoLocation>
+	<Chinchilla.tools.right_claw.label>права лапа</Chinchilla.tools.right_claw.label>
+	<Chinchilla.tools.right_claw.labelNoLocation>кіготь</Chinchilla.tools.right_claw.labelNoLocation>
+	<Chinchilla.tools.head.label>голова</Chinchilla.tools.head.label>
+	<Deer.label>олень</Deer.label>
+	<Deer.description>Середнього розміру травоїдний тварина-вівцепас, яка віддає перевагу жити у змішаних лісах і на рівнинах. Олені дуже швидкі.</Deer.description>
+	<Deer.race.meatLabel>оленина</Deer.race.meatLabel>
+	<Deer.tools.left_hoof.label>ліва копито</Deer.tools.left_hoof.label>
+	<Deer.tools.left_hoof.labelNoLocation>копит</Deer.tools.left_hoof.labelNoLocation>
+	<Deer.tools.right_hoof.label>права копито</Deer.tools.right_hoof.label>
+	<Deer.tools.right_hoof.labelNoLocation>копит</Deer.tools.right_hoof.labelNoLocation>
+	<Deer.tools.teeth.label>зуби</Deer.tools.teeth.label>
+	<Deer.tools.head.label>голова</Deer.tools.head.label>
+	<Gazelle.label>газель</Gazelle.label>
+	<Gazelle.description>Мала, надзвичайно швидка антилопа, відома своїм дивовижно довгим стрибком.</Gazelle.description>
+	<Gazelle.tools.left_hoof.label>ліва копито</Gazelle.tools.left_hoof.label>
+	<Gazelle.tools.left_hoof.labelNoLocation>копит</Gazelle.tools.left_hoof.labelNoLocation>
+	<Gazelle.tools.right_hoof.label>права копито</Gazelle.tools.right_hoof.label>
+	<Gazelle.tools.right_hoof.labelNoLocation>копит</Gazelle.tools.right_hoof.labelNoLocation>
+	<Gazelle.tools.head.label>голова</Gazelle.tools.head.label>
+	<Ibex.label>козерог</Ibex.label>
+	<Ibex.description>Дикий предок домашньої кози. Ібікси живуть на маргінальних територіях, де більшість антилоп не змогли б вижити, споживаючи лишайники та рідкісні гірські рослини. Вони відомі своєю спритністю, стрибаючи по відкритих скелястих обличчях, а також за своїми агресивними атаками штурмом.</Ibex.description>
+	<Ibex.tools.left_hoof.label>ліва копито</Ibex.tools.left_hoof.label>
+	<Ibex.tools.left_hoof.labelNoLocation>копит</Ibex.tools.left_hoof.labelNoLocation>
+	<Ibex.tools.right_hoof.label>права копито</Ibex.tools.right_hoof.label>
+	<Ibex.tools.right_hoof.labelNoLocation>копит</Ibex.tools.right_hoof.labelNoLocation>
+	<Ibex.tools.head.label>голова</Ibex.tools.head.label>
+	<Pig.label>свиня</Pig.label>
+	<Pig.description>Свині були одними з перших тварин, одомашнених людьми. Вони є ефективним джерелом м'яса і легко годуються, оскільки їдять практично все.</Pig.description>
+	<Pig.race.meatLabel>свинина</Pig.race.meatLabel>
+	<Pig.tools.head.label>голова</Pig.tools.head.label>
+	<WildBoar.label>дикий кабан</WildBoar.label>
+	<WildBoar.description>Цей волосатий всеїдний тварина походить від втеклих свиней і еволюціонував для життя в дикій природі.\n\nЙого ікла роблять його кращим бійцем, ніж його одомашнені свинячі родичі. На жаль, він занадто неслухняний, щоб його можна було навчити виконанню найскладніших завдань.</WildBoar.description>
+	<WildBoar.tools.tusk.label>бивень</WildBoar.tools.tusk.label>
+	<WildBoar.tools.head.label>голова</WildBoar.tools.head.label>
+</LanguageData>

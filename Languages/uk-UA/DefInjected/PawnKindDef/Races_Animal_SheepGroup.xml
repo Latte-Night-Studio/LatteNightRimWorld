@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Alpaca.label>альпака</Alpaca.label>
+	<Capybara.label>капібара</Capybara.label>
+	<Megasloth.label>мегас</Megasloth.label>
+	<Sheep.label>вівця</Sheep.label>
+	<Sheep.labelFemale>овечка</Sheep.labelFemale>
+	<Sheep.labelMale>баран</Sheep.labelMale>
+	<Sheep.labelPlural>вівця</Sheep.labelPlural>
+	<Sheep.lifeStages.lamb.label>ягня</Sheep.lifeStages.lamb.label>
+	<Sheep.lifeStages.lamb.labelPlural>ягнята</Sheep.lifeStages.lamb.labelPlural>
+</LanguageData>

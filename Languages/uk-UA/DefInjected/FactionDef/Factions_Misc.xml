@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<OutlanderCivil.label>громадянський союз чужинців</OutlanderCivil.label>
+	<OutlanderCivil.description>Ці люди жили тут десятиліттями чи століттями та втратили більшість технологій, які привели їх у цей світ. Зазвичай вони працюють із простими механізмами та захищаються за допомогою вдосконаленої порохової зброї.\n\nЇх цікавлять практичні питання торгівлі, довіри та виживання.\n\nЦя конкретна група високо цінує громадянську поведінку.</OutlanderCivil.description>
+	<OutlanderCivil.leaderTitle>прем'єр-радник</OutlanderCivil.leaderTitle>
+	<OutlanderCivil.messageDefendersAttacking>{0} з {1} атакують ваш {2}.</OutlanderCivil.messageDefendersAttacking>
+	<OutlanderCivil.pawnSingular>іноземець</OutlanderCivil.pawnSingular>
+	<OutlanderCivil.pawnsPlural>іноземець</OutlanderCivil.pawnsPlural>
+	<OutlanderRough.label>грубий союз іноземців</OutlanderRough.label>
+	<OutlanderRough.description>Ці люди жили тут десятиліттями чи століттями та втратили більшість технологій, які привели їх у цей світ. Зазвичай вони працюють із простими механізмами та захищаються вдосконаленою пороховою зброєю.\n\nЇх хвилюють практичні питання торгівлі, довіри та виживання.\n\nЦя конкретна група має в собі смугу варварства.</OutlanderRough.description>
+	<OutlanderRough.leaderTitle>прем'єр-радник</OutlanderRough.leaderTitle>
+	<OutlanderRough.messageDefendersAttacking>{0} з {1} атакує ваші {2}.</OutlanderRough.messageDefendersAttacking>
+	<OutlanderRough.pawnSingular>іноземець</OutlanderRough.pawnSingular>
+	<OutlanderRough.pawnsPlural>іноземець</OutlanderRough.pawnsPlural>
+	<Pirate.label>піратська банда</Pirate.label>
+	<Pirate.description>Вільна конфедерація піратських банд, які погодилися здебільшого боротися з аутсайдерами, а не воювати один з одним.\n\nПірати не сіють, не будують і рідко торгують. Керуючись культурою крові та честі, яка цінує особисту силу та жорстокість, вони збагачуються, здійснюючи набіги на своїх продуктивніших сусідів і грабуючи їх.\n\nРівень їхніх технологій здебільшого залежить від того, у кого їм вдалося нещодавно вкрасти. Здебільшого вони носять порохову зброю, хоча деякі вважають за краще колоти жертв з близької відстані.</Pirate.description>
+	<Pirate.leaderTitle>бос</Pirate.leaderTitle>
+	<Pirate.messageDefendersAttacking>{0} з {1} атакують ваше {2}.</Pirate.messageDefendersAttacking>
+	<Pirate.pawnSingular>пірат</Pirate.pawnSingular>
+	<Pirate.pawnsPlural>пірати</Pirate.pawnsPlural>
+	<TribeCivil.label>ніжне плем'я</TribeCivil.label>
+	<TribeCivil.description>Ці люди тут дуже давно. Можливо, їхні предки розбилися тут тисячу років тому. Можливо, вони пережили якийсь катаклізм, який знищив тут технічну цивілізацію. У будь-якому випадку, племена — це переважно кочові люди, які живуть за рахунок землі, використовуючи примітивні знаряддя праці та зброю.\n\nНезважаючи на свою очевидну технологічну слабкість, племена можуть бути небезпечними ворогами та цінними друзями через їхні навички ведення низькотехнологічних воєн, їх чисельність і витривалість.\n\nЦе плем'я ведуть щадний спосіб життя, де можуть. Вони досить відкриті для торгівлі та союзів, навіть із чужими народами.</TribeCivil.description>
+	<TribeCivil.leaderTitle>вождь</TribeCivil.leaderTitle>
+	<TribeCivil.messageDefendersAttacking>{0} з {1} атакують вашого {2}.</TribeCivil.messageDefendersAttacking>
+	<TribeCivil.pawnSingular>племен</TribeCivil.pawnSingular>
+	<TribeCivil.pawnsPlural>племен</TribeCivil.pawnsPlural>
+	<TribeRough.label>жорстоке плем'я</TribeRough.label>
+	<TribeRough.description>Ці люди були тут дуже давно. Можливо, їхні предки розбилися тут тисячу років тому. Можливо, вони пережили якийсь катаклізм, який знищив тут технічну цивілізацію. У будь-якому випадку, племена — це переважно кочові люди, які живуть за рахунок землі, використовуючи примітивні знаряддя праці та зброю.\n\nНезважаючи на свою очевидну технологічну слабкість, племена можуть бути небезпечними ворогами та цінними друзями через їхні навички ведення низькотехнологічної війни, їхню чисельність і витривалість.\n\nЦе плем'я цінує войовниче домінування; може бути важко перетворити їх на союзника.</TribeRough.description>
+	<TribeRough.leaderTitle>вождь</TribeRough.leaderTitle>
+	<TribeRough.messageDefendersAttacking>{0} з {1} атакують ваше {2}.</TribeRough.messageDefendersAttacking>
+	<TribeRough.pawnSingular>племен</TribeRough.pawnSingular>
+	<TribeRough.pawnsPlural>племен</TribeRough.pawnsPlural>
+	<TribeSavage.label>дике плем'я</TribeSavage.label>
+	<TribeSavage.description>Ці люди були тут дуже давно. Можливо, їхні предки розбилися тут тисячу років тому. Можливо, вони пережили якийсь катаклізм, який знищив тут технічну цивілізацію. У будь-якому випадку племена — це переважно кочові люди, які живуть за рахунок землі, використовуючи примітивні знаряддя праці та зброю.\n\nНезважаючи на свою очевидну технологічну слабкість, племена можуть бути небезпечними ворогами через свої навички ведення низькотехнологічних війн, їх чисельність і витривалість.\n\nЦим конкретним племенем керує культура крові та честі; ви не зможете вступити з ними в союз!</TribeSavage.description>
+	<TribeSavage.leaderTitle>вождь</TribeSavage.leaderTitle>
+	<TribeSavage.messageDefendersAttacking>{0} з {1} атакують ваш {2}.</TribeSavage.messageDefendersAttacking>
+	<TribeSavage.pawnSingular>племен</TribeSavage.pawnSingular>
+	<TribeSavage.pawnsPlural>племен</TribeSavage.pawnsPlural>
+</LanguageData>

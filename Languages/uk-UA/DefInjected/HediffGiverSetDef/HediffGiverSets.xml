@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Human.hediffGivers.TraumaSavant.letter>Травма головного мозку [PAWN_nameDef] призвела до того, що [PAWN_objective] розвинув дивні здібності, подібні до учених.</Human.hediffGivers.TraumaSavant.letter>
+	<Human.hediffGivers.TraumaSavant.letterLabel>травматичний савант</Human.hediffGivers.TraumaSavant.letterLabel>
+</LanguageData>

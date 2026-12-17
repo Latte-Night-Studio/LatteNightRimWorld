@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AttendedConcert.stages.attended_concert.label>відвідав концерт</AttendedConcert.stages.attended_concert.label>
+	<AttendedConcert.stages.attended_concert.description>Мені сподобалося слухати той виступ.</AttendedConcert.stages.attended_concert.description>
+	<AttendedParty.stages.attended_party.label>відвідана вечірка</AttendedParty.stages.attended_party.label>
+	<AttendedParty.stages.attended_party.description>Я добре провів час на тій вечірці.</AttendedParty.stages.attended_party.description>
+	<AttendedWedding.stages.attended_wedding.label>відвідав весілля</AttendedWedding.stages.attended_wedding.label>
+	<AttendedWedding.stages.attended_wedding.description>Було чудово бачити, як двоє людей об'єднуються, щоб будувати таке майбутнє.</AttendedWedding.stages.attended_wedding.description>
+	<EncouragingSpeech.stages.encouraging_speech.label>надихаюча промова</EncouragingSpeech.stages.encouraging_speech.label>
+	<EncouragingSpeech.stages.encouraging_speech.description>Ця промова змусила мене відчути, що у нас є міцний шлях уперед.</EncouragingSpeech.stages.encouraging_speech.description>
+	<GotMarried.stages.got_married_to.label>одружився з {0}</GotMarried.stages.got_married_to.label>
+	<GotMarried.stages.got_married_to.description>Я одружився! Це так чудово починати нове життя разом!</GotMarried.stages.got_married_to.description>
+	<HeldConcert.stages.held_concert.label>провів концерт</HeldConcert.stages.held_concert.label>
+	<HeldConcert.stages.held_concert.description>Вони мене любили. Вони справді мене любили.</HeldConcert.stages.held_concert.description>
+	<InspirationalSpeech.stages.inspirational_speech.label>надихаюча промова</InspirationalSpeech.stages.inspirational_speech.label>
+	<InspirationalSpeech.stages.inspirational_speech.description>Ця промова була емоційно та інтелектуально зворушливою. Я сповнений мети.</InspirationalSpeech.stages.inspirational_speech.description>
+	<TerribleSpeech.stages.terrible_speech.label>жахлива промова</TerribleSpeech.stages.terrible_speech.label>
+	<TerribleSpeech.stages.terrible_speech.description>Ця промова була жахливою. Вона змусила мене усвідомити, наскільки мало у нас насправді надії.</TerribleSpeech.stages.terrible_speech.description>
+	<UninspiringSpeech.stages.uninspiring_speech.label>недостатньо надихаюча промова</UninspiringSpeech.stages.uninspiring_speech.label>
+	<UninspiringSpeech.stages.uninspiring_speech.description>Ця промова була більше незручна, ніж надихаюча. Якщо це той, кого ми слухаємо, я хвилююся.</UninspiringSpeech.stages.uninspiring_speech.description>
+</LanguageData>

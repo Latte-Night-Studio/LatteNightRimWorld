@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bison.label>бізон</Bison.label>
+	<Bison.description>Великий травоїдний ссавець, що мешкає в саванній пустелі. Приручені досить лагідні, але розлючені швидкі та небезпечні.</Bison.description>
+	<Bison.tools.head.label>голова</Bison.tools.head.label>
+	<Bison.tools.left_hoof.label>ліва копито</Bison.tools.left_hoof.label>
+	<Bison.tools.left_hoof.labelNoLocation>копит</Bison.tools.left_hoof.labelNoLocation>
+	<Bison.tools.right_hoof.label>права копито</Bison.tools.right_hoof.label>
+	<Bison.tools.right_hoof.labelNoLocation>копит</Bison.tools.right_hoof.labelNoLocation>
+	<Boomalope.label>бумалопе</Boomalope.label>
+	<Boomalope.description>Спроектований для виробництва хімікатів, бумало вирощує на спині великий міхур летких хімікатів. Хоча він слабкий і крихкий для свого розміру, інші тварини навчилися уникати його через величезний вибух, який відбувається, коли він помирає. Його можна доїти для виробництва хімпалив - дуже обережно.</Boomalope.description>
+	<Boomalope.tools.head.label>голова</Boomalope.tools.head.label>
+	<Boomalope.tools.left_hoof.label>ліва копито</Boomalope.tools.left_hoof.label>
+	<Boomalope.tools.left_hoof.labelNoLocation>копит</Boomalope.tools.left_hoof.labelNoLocation>
+	<Boomalope.tools.right_hoof.label>права копито</Boomalope.tools.right_hoof.label>
+	<Boomalope.tools.right_hoof.labelNoLocation>копит</Boomalope.tools.right_hoof.labelNoLocation>
+	<Caribou.label>карібу</Caribou.label>
+	<Caribou.description>Великий представник родини оленевих, добре пристосований до життя в холодному кліматі. Карібу можна доїти, але вони відмовляються носити поклажу.</Caribou.description>
+	<Caribou.tools.left_hoof.label>ліва копито</Caribou.tools.left_hoof.label>
+	<Caribou.tools.left_hoof.labelNoLocation>копит</Caribou.tools.left_hoof.labelNoLocation>
+	<Caribou.tools.right_hoof.label>права копито</Caribou.tools.right_hoof.label>
+	<Caribou.tools.right_hoof.labelNoLocation>копит</Caribou.tools.right_hoof.labelNoLocation>
+	<Caribou.tools.head.label>голова</Caribou.tools.head.label>
+	<Cow.label>корова</Cow.label>
+	<Cow.description>Велика одомашнена копитна тварина, корови вирощувалися протягом тисячоліть для отримання великих кількостей молока, м'яса та шкіри. Вони надзвичайно ніжні створіння і ніколи не шукатимуть помсти, незалежно від того, скільки разів їх ображали. Більшість з них настільки пристосовані до життя на фермі, що не можуть вижити в дикій природі.</Cow.description>
+	<Cow.race.meatLabel>яловичина</Cow.race.meatLabel>
+	<Cow.tools.head.label>голова</Cow.tools.head.label>
+	<Cow.tools.left_hoof.label>ліва копито</Cow.tools.left_hoof.label>
+	<Cow.tools.left_hoof.labelNoLocation>копит</Cow.tools.left_hoof.labelNoLocation>
+	<Cow.tools.right_hoof.label>права копито</Cow.tools.right_hoof.label>
+	<Cow.tools.right_hoof.labelNoLocation>копит</Cow.tools.right_hoof.labelNoLocation>
+	<Donkey.label>осел</Donkey.label>
+	<Donkey.description>Невеликий родич коня, одомашнений у давнину для сільськогосподарських робіт. Його кумедний крик одночасно дратує і милує.\n\nКоли в каравані, люди можуть їздити на ослах, щоб збільшити швидкість каравану.</Donkey.description>
+	<Donkey.tools.head.label>голова</Donkey.tools.head.label>
+	<Donkey.tools.left_hoof.label>ліва копито</Donkey.tools.left_hoof.label>
+	<Donkey.tools.left_hoof.labelNoLocation>копит</Donkey.tools.left_hoof.labelNoLocation>
+	<Donkey.tools.right_hoof.label>права копито</Donkey.tools.right_hoof.label>
+	<Donkey.tools.right_hoof.labelNoLocation>копит</Donkey.tools.right_hoof.labelNoLocation>
+	<Dromedary.label>дромадер</Dromedary.label>
+	<Dromedary.description>Великий наземний ссавець, пристосований до посушливих умов. Доместикований з давніх часів, його шкіра надзвичайно добре ізолює від пустельної спеки, а молоко є досить поживним. Його можна використовувати як в’ючну тварину та для верхової їзди, але його стрибкоподібна хода робить його повільнішим для верхової їзди, ніж кінь.\n\nЗавдяки здатності зберігати воду у великих горбах і відновлювати вологу з дихання під час видиху, він може обходитися тижнями без води.\n\nКоли він в каравані, люди можуть їздити на дромадерах, щоб збільшити швидкість каравану.</Dromedary.description>
+	<Dromedary.tools.left_hoof.label>ліва копито</Dromedary.tools.left_hoof.label>
+	<Dromedary.tools.left_hoof.labelNoLocation>копит</Dromedary.tools.left_hoof.labelNoLocation>
+	<Dromedary.tools.right_hoof.label>права копито</Dromedary.tools.right_hoof.label>
+	<Dromedary.tools.right_hoof.labelNoLocation>копит</Dromedary.tools.right_hoof.labelNoLocation>
+	<Dromedary.tools.head.label>голова</Dromedary.tools.head.label>
+	<Elephant.label>слон</Elephant.label>
+	<Elephant.description>Найбільша немодифікована наземна тварина. Слони мають довгий хобот, яким вони маніпулюють об'єктами, та гострі бивні, які використовують для того, щоб пробивати атакуючих. Цінні бивні мертвого слона можна отримати, розбираючи його на частини.\n\nРозумні істоти з складними соціальними взаємовідносинами, слонів можна використовувати як вантажних тварин або навчати виконувати найскладніші завдання. Вони живуть довго і відомі тим, що пам'ятають події та взаємини багатьох десятиліть тому.</Elephant.description>
+	<Elephant.tools.tusk.label>бивень</Elephant.tools.tusk.label>
+	<Elephant.tools.left_foot.label>ліва ступня</Elephant.tools.left_foot.label>
+	<Elephant.tools.left_foot.labelNoLocation>стопа</Elephant.tools.left_foot.labelNoLocation>
+	<Elephant.tools.right_foot.label>права нога</Elephant.tools.right_foot.label>
+	<Elephant.tools.right_foot.labelNoLocation>стопа</Elephant.tools.right_foot.labelNoLocation>
+	<Elephant.tools.head.label>голова</Elephant.tools.head.label>
+	<Elk.label>лось</Elk.label>
+	<Elk.description>Великий представник родини оленевих, добре пристосований до життя в холодному кліматі. Домашніх лосів можна доїти, але вони відмовляються носити поклажу.</Elk.description>
+	<Elk.tools.left_hoof.label>ліва копито</Elk.tools.left_hoof.label>
+	<Elk.tools.left_hoof.labelNoLocation>копит</Elk.tools.left_hoof.labelNoLocation>
+	<Elk.tools.right_hoof.label>права копито</Elk.tools.right_hoof.label>
+	<Elk.tools.right_hoof.labelNoLocation>копит</Elk.tools.right_hoof.labelNoLocation>
+	<Elk.tools.head.label>голова</Elk.tools.head.label>
+	<Goat.label>коза</Goat.label>
+	<Goat.description>Природно допитливі до світу, кози є одними з найдружелюбніших домашніх тварин, вирощених людиною.</Goat.description>
+	<Goat.tools.head.label>голова</Goat.tools.head.label>
+	<Horse.label>кінь</Horse.label>
+	<Horse.description>Великий копитний ссавець з коротким хутром, довгою гривою та довгим хвостом. Коней приручали з давніх-давен.\n\nКоли в каравані, люди можуть їздити на конях, щоб збільшити швидкість каравану.</Horse.description>
+	<Horse.race.meatLabel>кінське м'ясо</Horse.race.meatLabel>
+	<Horse.tools.head.label>голова</Horse.tools.head.label>
+	<Horse.tools.left_hoof.label>ліва копито</Horse.tools.left_hoof.label>
+	<Horse.tools.left_hoof.labelNoLocation>копит</Horse.tools.left_hoof.labelNoLocation>
+	<Horse.tools.right_hoof.label>права копито</Horse.tools.right_hoof.label>
+	<Horse.tools.right_hoof.labelNoLocation>копит</Horse.tools.right_hoof.labelNoLocation>
+	<Muffalo.label>муффало</Muffalo.label>
+	<Muffalo.description>Великий травоїдний стадний звір, що походить від буйволів і адаптований до як холодного, так і теплого середовища. Хоча розлючені муффало смертельно небезпечні, приручені муффало доволі лагідні і можуть використовуватися як тяглові тварини.\n\nНіхто точно не знає, чому вони сині - можливо, це навіть якийсь ранній тест генетичної модифікації, який так і не змінили.</Muffalo.description>
+	<Muffalo.tools.head.label>голова</Muffalo.tools.head.label>
+	<Muffalo.tools.left_hoof.label>ліва копито</Muffalo.tools.left_hoof.label>
+	<Muffalo.tools.left_hoof.labelNoLocation>копит</Muffalo.tools.left_hoof.labelNoLocation>
+	<Muffalo.tools.right_hoof.label>права копито</Muffalo.tools.right_hoof.label>
+	<Muffalo.tools.right_hoof.labelNoLocation>копит</Muffalo.tools.right_hoof.labelNoLocation>
+	<Rhinoceros.label>носоріг</Rhinoceros.label>
+	<Rhinoceros.description>Незважаючи на те, що він травоїдний, цей великий ссавець дуже легко роздратувати. Як тільки він розлючений, його величезна сила і гострий ріг роблять його жорстоким супротивником. У нього більше м'язів в одній нозі, ніж у більшості людей у всьому тілі.</Rhinoceros.description>
+	<Rhinoceros.tools.horn-0.label>ріг</Rhinoceros.tools.horn-0.label>
+	<Rhinoceros.tools.horn-1.label>ріг</Rhinoceros.tools.horn-1.label>
+	<Rhinoceros.tools.head.label>голова</Rhinoceros.tools.head.label>
+	<Yak.label>як</Yak.label>
+	<Yak.description>Як вони є міцною худобою з масивною будовою тіла, короткими, але товстими ногами та округлими роздвоєними копитами, які розставлені, щоб допомагати їм ходити по снігу.</Yak.description>
+	<Yak.race.meatLabel>як яловичина</Yak.race.meatLabel>
+	<Yak.tools.head.label>голова</Yak.tools.head.label>
+	<Yak.tools.left_hoof.label>ліва копито</Yak.tools.left_hoof.label>
+	<Yak.tools.left_hoof.labelNoLocation>копит</Yak.tools.left_hoof.labelNoLocation>
+	<Yak.tools.right_hoof.label>права копито</Yak.tools.right_hoof.label>
+	<Yak.tools.right_hoof.labelNoLocation>копит</Yak.tools.right_hoof.labelNoLocation>
+</LanguageData>

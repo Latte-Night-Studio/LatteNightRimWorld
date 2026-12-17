@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AnimalsSlaughtered.label>забиті тварин</AnimalsSlaughtered.label>
+	<AnimalsSlaughtered.description>Кількість тварин, яких я зарізав.</AnimalsSlaughtered.description>
+	<AnimalsTamed.label>приручені тварин</AnimalsTamed.label>
+	<AnimalsTamed.description>Кількість тварин, яких я приручив.</AnimalsTamed.description>
+	<ArtifactsActivated.label>активовані артефакти</ArtifactsActivated.label>
+	<ArtifactsActivated.description>Кількість артефактів, які я активував.</ArtifactsActivated.description>
+	<BodiesStripped.label>знято тіл</BodiesStripped.label>
+	<BodiesStripped.description>Кількість тіл, які я зняв.</BodiesStripped.description>
+	<CellsMined.label>видобутих клітин</CellsMined.label>
+	<CellsMined.description>Кількість клітин, які я видобув.</CellsMined.description>
+	<ContainersOpened.label>відкритих контейнерів</ContainersOpened.label>
+	<ContainersOpened.description>Кількість контейнерів, які я відкрив.</ContainersOpened.description>
+	<CorpsesBuried.label>похованих трупів</CorpsesBuried.label>
+	<CorpsesBuried.description>Кількість трупів, які я поховав.</CorpsesBuried.description>
+	<DamageDealt.label>завданої шкоди</DamageDealt.label>
+	<DamageDealt.description>Ступінь завданої мною шкоди.</DamageDealt.description>
+	<DamageTaken.label>завдана шкода</DamageTaken.label>
+	<DamageTaken.description>Ступінь завданої мною шкоди.</DamageTaken.description>
+	<FiresExtinguished.label>погашені пожежі</FiresExtinguished.label>
+	<FiresExtinguished.description>Кількість пожеж, які я погасив.</FiresExtinguished.description>
+	<Headshots.label>постріли в голову</Headshots.label>
+	<Headshots.description>Кількість зроблених мною пострілів у голову.</Headshots.description>
+	<Kills.label>вбивства</Kills.label>
+	<Kills.description>Кількість істот, яких я вбив.</Kills.description>
+	<KillsAnimals.label>вбивства (тварин)</KillsAnimals.label>
+	<KillsAnimals.description>Кількість моїх тварин убитий.</KillsAnimals.description>
+	<KillsHumanlikes.label>вбиває (людиноподібних)</KillsHumanlikes.label>
+	<KillsHumanlikes.description>Кількість людиноподібних персонажів, яких я вбив.</KillsHumanlikes.description>
+	<KillsMechanoids.label>вбиває (механоїдів)</KillsMechanoids.label>
+	<KillsMechanoids.description>Кількість механоїдів, яких я вбив.</KillsMechanoids.description>
+	<MealsCooked.label>приготованих страв</MealsCooked.label>
+	<MealsCooked.description>Кількість страв, які я приготував.</MealsCooked.description>
+	<MessesCleaned.label>Прибрані безлади</MessesCleaned.label>
+	<MessesCleaned.description>Кількість безладів, які я прибрав.</MessesCleaned.description>
+	<NutritionEaten.label>харчування з’їдено</NutritionEaten.label>
+	<NutritionEaten.description>Кількість їжі, яку я з’їв.</NutritionEaten.description>
+	<OperationsPerformed.label>виконаних операцій</OperationsPerformed.label>
+	<OperationsPerformed.description>Скільки медичних операцій я виконав.</OperationsPerformed.description>
+	<OperationsReceived.label>отриманих операцій</OperationsReceived.label>
+	<OperationsReceived.description>Скільки разів мені робили медичні операції.</OperationsReceived.description>
+	<PawnsDowned.label>знищених ворогів</PawnsDowned.label>
+	<PawnsDowned.description>Кількість знищених мною істот.</PawnsDowned.description>
+	<PawnsDownedAnimals.label>знищених ворогів (тварин)</PawnsDownedAnimals.label>
+	<PawnsDownedAnimals.description>Кількість тварин, яких я знищив під час полювання чи бою.</PawnsDownedAnimals.description>
+	<PawnsDownedHumanlikes.label>збитих мною ворогів (людиноподібних)</PawnsDownedHumanlikes.label>
+	<PawnsDownedHumanlikes.description>кількість людиноподібних істот, яких я знищив.</PawnsDownedHumanlikes.description>
+	<PawnsDownedMechanoids.label>збитих мною ворогів (механоїдів)</PawnsDownedMechanoids.label>
+	<PawnsDownedMechanoids.description>кількість збитих мною механоїдів.</PawnsDownedMechanoids.description>
+	<PeopleCaptured.label>захоплених людей</PeopleCaptured.label>
+	<PeopleCaptured.description>кількість моїх людей захоплено.</PeopleCaptured.description>
+	<PlantsHarvested.label>зібрані рослин</PlantsHarvested.label>
+	<PlantsHarvested.description>Кількість рослин, які я зібрав.</PlantsHarvested.description>
+	<PlantsSown.label>Висіяні рослин</PlantsSown.label>
+	<PlantsSown.description>Кількість рослин, які я посіяв.</PlantsSown.description>
+	<PrisonersChatted.label>в'язні балакали</PrisonersChatted.label>
+	<PrisonersChatted.description>Скільки разів я спілкувався з в'язнями.</PrisonersChatted.description>
+	<PrisonersRecruited.label>завербованих ув'язнених</PrisonersRecruited.label>
+	<PrisonersRecruited.description>Кількість залучених мною в'язнів.</PrisonersRecruited.description>
+	<ResearchPointsResearched.label>досліджених дослідницьких точок</ResearchPointsResearched.label>
+	<ResearchPointsResearched.description>Кількість досліджених точок, які я дослідив.</ResearchPointsResearched.description>
+	<ShotsFired.label>здійснених пострілів</ShotsFired.label>
+	<ShotsFired.description>Кількість моїх пострілів</ShotsFired.description>
+	<SwitchesFlicked.label>клацання вимикачів</SwitchesFlicked.label>
+	<SwitchesFlicked.description>Кількість перемикачів, якими я клацав.</SwitchesFlicked.description>
+	<ThingsConstructed.label>побудовано речей</ThingsConstructed.label>
+	<ThingsConstructed.description>Кількість створених мною речей.</ThingsConstructed.description>
+	<ThingsCrafted.label>речей, створених</ThingsCrafted.label>
+	<ThingsCrafted.description>Кількість речей, які я створив.</ThingsCrafted.description>
+	<ThingsDeconstructed.label>речей, які я створив</ThingsDeconstructed.label>
+	<ThingsDeconstructed.description>Кількість речей, які я деконструював.</ThingsDeconstructed.description>
+	<ThingsHauled.label>речей, які я перетягнув</ThingsHauled.label>
+	<ThingsHauled.description>Кількість речей, які я перетягнув.</ThingsHauled.description>
+	<ThingsInstalled.label>речей, встановлених</ThingsInstalled.label>
+	<ThingsInstalled.description>Кількість речей, які я маю встановлено.</ThingsInstalled.description>
+	<ThingsRepaired.label>відремонтовано</ThingsRepaired.label>
+	<ThingsRepaired.description>Кількість речей, які я відремонтував.</ThingsRepaired.description>
+	<ThingsUninstalled.label>речей, видалених</ThingsUninstalled.label>
+	<ThingsUninstalled.description>Кількість речей, які я видалив.</ThingsUninstalled.description>
+	<TimesInMentalState.label>разів у психічному стані</TimesInMentalState.label>
+	<TimesInMentalState.description>Скільки разів у мене був психічний розрив.</TimesInMentalState.description>
+	<TimesOnFire.label>разів у вогні</TimesOnFire.label>
+	<TimesOnFire.description>Скільки разів я був у вогні.</TimesOnFire.description>
+	<TimesTendedOther.label>тенденційно</TimesTendedOther.label>
+	<TimesTendedOther.description>Скільки разів Я піклувався про стан здоров’я інших.</TimesTendedOther.description>
+	<TimesTendedTo.label>догляд за станом здоров’я</TimesTendedTo.label>
+	<TimesTendedTo.description>Скільки разів я лікувався за моїми захворюваннями.</TimesTendedTo.description>
+</LanguageData>

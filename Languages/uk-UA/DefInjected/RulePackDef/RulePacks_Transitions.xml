@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Transition_Died.rulePack.rulesStrings>
+		<li>die(SUBJECT_flesh!=Mechanoid,p=2)-&gt;помирати</li>
+		<li>die(SUBJECT_flesh!=Mechanoid)-&gt;загинути</li>
+		<li>die(SUBJECT_flesh!=Mechanoid)-&gt;закінчитися</li>
+		<li>die(SUBJECT_flesh==Mechanoid)-&gt;зачинятися</li>
+		<li>die(SUBJECT_flesh==Mechanoid)-&gt;припинити функціонування</li>
+		<li>die(SUBJECT_flesh==Mechanoid)-&gt;втратити живлення</li>
+		<li>died(SUBJECT_flesh!=Mechanoid,p=2)-&gt;помер</li>
+		<li>died(SUBJECT_flesh!=Mechanoid)-&gt;загинув</li>
+		<li>died(SUBJECT_flesh!=Mechanoid)-&gt;закінчився</li>
+		<li>died(SUBJECT_flesh==Mechanoid)-&gt;зачинено</li>
+		<li>died(SUBJECT_flesh==Mechanoid)-&gt;припинив функціонування</li>
+		<li>died(SUBJECT_flesh==Mechanoid)-&gt;втратило живлення</li>
+	</Transition_Died.rulePack.rulesStrings>
+	<Transition_DiedExplosive.rulePack.rulesStrings>
+		<li>die(p=3)-&gt;вибухати [flavor]</li>
+		<li>die(p=3)-&gt;вибухати [flavorsuffix]</li>
+		<li>die-&gt;детонувати [flavor]</li>
+		<li>die-&gt;детонувати [flavorsuffix]</li>
+		<li>die-&gt;лопатися [flavor]</li>
+		<li>die-&gt;лопатися [flavorsuffix]</li>
+		<li>died(p=3)-&gt;вибухнув [flavor]</li>
+		<li>died-&gt;детонував [flavor]</li>
+		<li>died-&gt;лопнув [flavor]</li>
+		<li>flavor(p=0.2)-&gt;в хімічній [fireball]</li>
+		<li>flavor-&gt;у [Color] [fireball]</li>
+		<li>flavor-&gt;у [AdjectiveLarge] [fireball]</li>
+		<li>flavor(p=4)-&gt;у [fireball]</li>
+		<li>flavor(p=4)-&gt;</li>
+		<li>flavorsuffix-&gt;, розкидаючи [pieces] [everywhere]</li>
+		<li>flavorsuffix(SUBJECT_flesh!=Mechanoid,p=2)-&gt;, розкидаючи [Gore] [everywhere]</li>
+		<li>flavorsuffix(SUBJECT_flesh!=Mechanoid)-&gt;, залишаючи невелику купу [Gore]</li>
+		<li>flavorsuffix-&gt;, залишаючи невеликий кратер</li>
+		<li>flavorsuffix(p=4)-&gt;</li>
+		<li>fireball(p=3)-&gt;вогняна куля</li>
+		<li>fireball-&gt;полум'яна куля</li>
+		<li>fireball-&gt;ударна хвиля</li>
+		<li>fireball-&gt;пожежа</li>
+		<li>pieces-&gt;частини</li>
+		<li>pieces-&gt;фрагменти</li>
+		<li>everywhere-&gt;повсюди</li>
+		<li>everywhere-&gt;далеко і широко</li>
+	</Transition_DiedExplosive.rulePack.rulesStrings>
+	<Transition_DiedInclude.rulePack.rulesStrings>
+		<li>r_logentry(p=1.5)-&gt;[CULPRITHEDIFF_labelNoun] спричинило [SUBJECT_definite] до [die].</li>
+		<li>r_logentry(p=1.5)-&gt;[CULPRITHEDIFF_labelNounPretty] спричинило [SUBJECT_definite] до [die].</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [died] [duetoa] [CULPRITHEDIFF_labelNoun] [flavorsuffix].</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [died] [duetoa] [CULPRITHEDIFF_labelNounPretty] [flavorsuffix].</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [died].</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [died] [flavorsuffix].</li>
+	</Transition_DiedInclude.rulePack.rulesStrings>
+	<Transition_Downed.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[CULPRITHEDIFF_labelNoun] спричинив [SUBJECT_definite] до [collapsemeta].</li>
+		<li>r_logentry-&gt;[CULPRITHEDIFF_labelNounPretty] спричинив [SUBJECT_definite] до [collapsemeta].</li>
+		<li>r_logentry-&gt;[CULPRITHEDIFF_labelNoun] зробив [SUBJECT_definite] [collapsemeta].</li>
+		<li>r_logentry-&gt;[CULPRITHEDIFF_labelNounPretty] зробив [SUBJECT_definite] [collapsemeta].</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [collapsedmeta] [duetoa] [CULPRITHEDIFF_labelNoun].</li>
+		<li>r_logentry-&gt;[SUBJECT_definite] [collapsedmeta] [duetoa] [CULPRITHEDIFF_labelNounPretty].</li>
+		<li>r_logentry(p=0.1)-&gt;[SUBJECT_definite] [collapsedmeta].</li>
+		<li>collapse-&gt;руйнувати</li>
+		<li>collapse-&gt;упасти</li>
+		<li>collapse(SUBJECT_flesh!=Mechanoid)-&gt;скрутити</li>
+		<li>collapse(SUBJECT_flesh==Mechanoid)-&gt;розбити</li>
+		<li>collapse(SUBJECT_flesh==Mechanoid)-&gt;заблокувати</li>
+		<li>collapse(SUBJECT_flesh==Mechanoid)-&gt;втратити основну енергію</li>
+		<li>collapsed-&gt;зруйнувався</li>
+		<li>collapsed-&gt;упав</li>
+		<li>collapsed(SUBJECT_flesh!=Mechanoid)-&gt;зім'явся</li>
+		<li>collapsed(SUBJECT_flesh==Mechanoid)-&gt;розбився</li>
+		<li>collapsed(SUBJECT_flesh==Mechanoid)-&gt;заблокувався</li>
+		<li>collapsed(SUBJECT_flesh==Mechanoid)-&gt;втрачена основна енергія</li>
+		<li>helplessly-&gt;безпорадно</li>
+		<li>helplessly(SUBJECT_flesh!=Mechanoid)-&gt;непритомний</li>
+		<li>helplessly(SUBJECT_flesh!=Mechanoid)-&gt;слабко</li>
+		<li>helplessly(SUBJECT_flesh!=Mechanoid)-&gt;слабенько</li>
+		<li>helplessly(SUBJECT_flesh==Mechanoid)-&gt;неконтрольовано</li>
+		<li>collapsemeta-&gt;[collapse]</li>
+		<li>collapsemeta(p=0.5)-&gt;[collapse] [helplessly]</li>
+		<li>collapsedmeta-&gt;[collapsed]</li>
+		<li>collapsedmeta(p=0.5)-&gt;[collapsed] [helplessly]</li>
+	</Transition_Downed.rulePack.rulesStrings>
+	<Transition_Include.rulePack.rulesStrings>
+		<li>duetoa-&gt;через</li>
+		<li>duetoa(p=0.5)-&gt;внаслідок</li>
+		<li>duetoa(p=0.5)-&gt;завдяки</li>
+	</Transition_Include.rulePack.rulesStrings>
+</LanguageData>

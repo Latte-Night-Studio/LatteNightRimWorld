@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Breakup.label>розпад</Breakup.label>
+	<Breakup.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] попросив [RECIPIENT_nameDef] про перерва.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] попросив [RECIPIENT_nameDef] трохи місця.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] сказав [RECIPIENT_nameDef], що це не працює.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] сказав [RECIPIENT_nameDef], що було б краще побачити інших люди.</li>
+	</Breakup.logRulesInitiator.rulesStrings>
+	<MarriageProposal.label>пропозиція одруження</MarriageProposal.label>
+	<MarriageProposal.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] запропонував шлюб з [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] запропонував довічне зобов'язання з [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] сказав [RECIPIENT_nameDef], що [INITIATOR_pronoun] хоче провести [INITIATOR_possessive] життя з [RECIPIENT_objective].</li>
+	</MarriageProposal.logRulesInitiator.rulesStrings>
+	<RomanceAttempt.label>спроба роману</RomanceAttempt.label>
+	<RomanceAttempt.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [wooed] [RECIPIENT_nameDef] за [wootactic].</li>
+		<li>wooed-&gt;намагався фліртувати з</li>
+		<li>wooed-&gt;фліртував з</li>
+		<li>wooed-&gt;намагався залучити</li>
+		<li>wooed-&gt;намагався завести роман</li>
+		<li>wooed-&gt;намагався залицятися</li>
+		<li>wooed-&gt;залицятися</li>
+		<li>wooed-&gt;переслідувати</li>
+		<li>wooed-&gt;зачаровувати</li>
+		<li>wooed-&gt;залицятися</li>
+		<li>wootactic(p=4)-&gt;[complimenting] [RECIPIENT_possessive] [PersonalCharacteristic]</li>
+		<li>wootactic-&gt;розповідати історію про [TalkTopicAny]</li>
+		<li>wootactic-&gt;розповідати казку про [TalkTopicAny]</li>
+		<li>wootactic-&gt;жартувати про [TalkTopicAny]</li>
+		<li>wootactic-&gt;робити спостереження про [TalkTopicAny]</li>
+		<li>wootactic(p=2)-&gt;[boasting] [INITIATOR_possessive] власний [PersonalCharacteristic]</li>
+		<li>wootactic-&gt;порівняння [RECIPIENT_objective] з [romantic_adj] [romantic_noun]</li>
+		<li>wootactic-&gt;описує [RECIPIENT_objective] як [romantic_adj] [romantic_noun]</li>
+		<li>boasting-&gt;хизуватися</li>
+		<li>boasting-&gt;згадка</li>
+		<li>boasting-&gt;натякає на хороші речі</li>
+		<li>boasting-&gt;перебільшення</li>
+		<li>boasting-&gt;розмова про</li>
+		<li>boasting-&gt;звертаючи увагу</li>
+		<li>complimenting(p=3)-&gt;комплімент</li>
+		<li>complimenting-&gt;тонкий комплімент</li>
+		<li>complimenting-&gt;хвала</li>
+		<li>complimenting-&gt;рекомендація</li>
+		<li>complimenting-&gt;сказати хороші речі про</li>
+		<li>complimenting(p=2)-&gt;грайливо висміює</li>
+		<li>complimenting-&gt;жартівливо тицяючи</li>
+		<li>complimenting-&gt;жартома напівкомплімент</li>
+		<li>complimenting-&gt;підступно запитуючи</li>
+		<li>complimenting-&gt;весело глузує</li>
+		<li>romantic_adj-&gt;гарно</li>
+		<li>romantic_adj-&gt;світиться</li>
+		<li>romantic_adj-&gt;мерехтливий</li>
+		<li>romantic_adj-&gt;небесний</li>
+		<li>romantic_adj-&gt;золотий</li>
+		<li>romantic_adj-&gt;яскраве</li>
+		<li>romantic_adj-&gt;захоплює дух</li>
+		<li>romantic_adj-&gt;чарівний</li>
+		<li>romantic_adj-&gt;сліпуче</li>
+		<li>romantic_adj-&gt;делікатний</li>
+		<li>romantic_adj-&gt;штраф</li>
+		<li>romantic_adj-&gt;чудово</li>
+		<li>romantic_adj-&gt;мило</li>
+		<li>romantic_adj-&gt;чудово</li>
+		<li>romantic_adj(p=3)-&gt;[AdjectiveBadass]</li>
+		<li>romantic_noun-&gt;квітка</li>
+		<li>romantic_noun-&gt;пружина</li>
+		<li>romantic_noun-&gt;річка</li>
+		<li>romantic_noun-&gt;зірочка</li>
+		<li>romantic_noun-&gt;місяць</li>
+		<li>romantic_noun-&gt;нд</li>
+		<li>romantic_noun-&gt;будинок</li>
+		<li>romantic_noun-&gt;полярне сяйво</li>
+		<li>romantic_noun-&gt;[TreeType] дерево</li>
+		<li>romantic_noun(p=2)-&gt;[TerrainFeature]</li>
+		<li>romantic_noun(p=2)-&gt;[NaturalObject]</li>
+	</RomanceAttempt.logRulesInitiator.rulesStrings>
+</LanguageData>

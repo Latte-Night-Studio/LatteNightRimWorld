@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Dark>Темний</Dark>
+	<Lit>Літ</Lit>
+	<LitBrightly>Яскраво освітлений</LitBrightly>
+	<PriceTypeVeryCheap>дуже дешево</PriceTypeVeryCheap>
+	<PriceTypeCheap>дешево</PriceTypeCheap>
+	<PriceTypeNormal>звичайна</PriceTypeNormal>
+	<PriceTypeExpensive>дорого</PriceTypeExpensive>
+	<PriceTypeExorbitant>надмірно</PriceTypeExorbitant>
+	<StoragePriorityUnstored>незберігається</StoragePriorityUnstored>
+	<StoragePriorityLow>низько</StoragePriorityLow>
+	<StoragePriorityNormal>звичайна</StoragePriorityNormal>
+	<StoragePriorityPreferred>бажано</StoragePriorityPreferred>
+	<StoragePriorityImportant>важливо</StoragePriorityImportant>
+	<StoragePriorityCritical>критично</StoragePriorityCritical>
+	<FoodTypeFlags_VegetableOrFruit>овочі</FoodTypeFlags_VegetableOrFruit>
+	<FoodTypeFlags_Meat>сире м'ясо</FoodTypeFlags_Meat>
+	<FoodTypeFlags_Corpse>труп</FoodTypeFlags_Corpse>
+	<FoodTypeFlags_Seed>насіння</FoodTypeFlags_Seed>
+	<FoodTypeFlags_AnimalProduct>продукти тваринного походження</FoodTypeFlags_AnimalProduct>
+	<FoodTypeFlags_Plant>живі рослин</FoodTypeFlags_Plant>
+	<FoodTypeFlags_Tree>живі дерева</FoodTypeFlags_Tree>
+	<FoodTypeFlags_Meal>страви</FoodTypeFlags_Meal>
+	<FoodTypeFlags_Processed>оброблені харчові продукти</FoodTypeFlags_Processed>
+	<FoodTypeFlags_Liquor>лікер</FoodTypeFlags_Liquor>
+	<FoodTypeFlags_Kibble>криблі</FoodTypeFlags_Kibble>
+	<QualityCategory_Awful>жахлива</QualityCategory_Awful>
+	<QualityCategory_Poor>погана</QualityCategory_Poor>
+	<QualityCategory_Normal>звичайна</QualityCategory_Normal>
+	<QualityCategory_Good>добра</QualityCategory_Good>
+	<QualityCategory_Excellent>відмінна</QualityCategory_Excellent>
+	<QualityCategory_Masterwork>майстерна</QualityCategory_Masterwork>
+	<QualityCategory_Legendary>легендарна</QualityCategory_Legendary>
+	<QualityCategoryShort_Awful>жахл.</QualityCategoryShort_Awful>
+	<QualityCategoryShort_Poor>погана</QualityCategoryShort_Poor>
+	<QualityCategoryShort_Normal>зв</QualityCategoryShort_Normal>
+	<QualityCategoryShort_Good>добра</QualityCategoryShort_Good>
+	<QualityCategoryShort_Excellent>від</QualityCategoryShort_Excellent>
+	<QualityCategoryShort_Masterwork>май</QualityCategoryShort_Masterwork>
+	<QualityCategoryShort_Legendary>легенд.</QualityCategoryShort_Legendary>
+	<HungerLevel_Starving>Голодуючи</HungerLevel_Starving>
+	<HungerLevel_UrgentlyHungry>Терміново голодний</HungerLevel_UrgentlyHungry>
+	<HungerLevel_Hungry>Голодний</HungerLevel_Hungry>
+	<HungerLevel_Fed>Ситий</HungerLevel_Fed>
+	<HungerLevel_Exhausted>Виснажений</HungerLevel_Exhausted>
+	<HungerLevel_VeryTired>Дуже втомлений</HungerLevel_VeryTired>
+	<HungerLevel_Tired>Втомлений</HungerLevel_Tired>
+	<HungerLevel_Rested>Відпочив</HungerLevel_Rested>
+	<Hilliness_Flat>рівна</Hilliness_Flat>
+	<Hilliness_SmallHills>невеликі пагорби</Hilliness_SmallHills>
+	<Hilliness_LargeHills>великий пагорби</Hilliness_LargeHills>
+	<Hilliness_Mountainous>гористий</Hilliness_Mountainous>
+	<Hilliness_Impassable>непрохідний</Hilliness_Impassable>
+	<WorkshopInteractStage_CreatingItem>Створення</WorkshopInteractStage_CreatingItem>
+	<WorkshopInteractStage_SubmittingItem>Подання</WorkshopInteractStage_SubmittingItem>
+	<EItemUpdateStatus_k_EItemUpdateStatusInvalid>Недійсний</EItemUpdateStatus_k_EItemUpdateStatusInvalid>
+	<EItemUpdateStatus_k_EItemUpdateStatusPreparingConfig>Підготовка даних конфігурації</EItemUpdateStatus_k_EItemUpdateStatusPreparingConfig>
+	<EItemUpdateStatus_k_EItemUpdateStatusPreparingContent>Підготовка файлів вмісту</EItemUpdateStatus_k_EItemUpdateStatusPreparingContent>
+	<EItemUpdateStatus_k_EItemUpdateStatusUploadingContent>Завантаження вмісту</EItemUpdateStatus_k_EItemUpdateStatusUploadingContent>
+	<EItemUpdateStatus_k_EItemUpdateStatusUploadingPreviewFile>Завантаження файлу попереднього перегляду</EItemUpdateStatus_k_EItemUpdateStatusUploadingPreviewFile>
+	<EItemUpdateStatus_k_EItemUpdateStatusCommittingChanges>Внесення змін</EItemUpdateStatus_k_EItemUpdateStatusCommittingChanges>
+	<ContentSource_OfficialModsFolder>Офіційна папка модів</ContentSource_OfficialModsFolder>
+	<ContentSource_ModsFolder>Локальна папка</ContentSource_ModsFolder>
+	<ContentSource_SteamWorkshop>Майстерня Steam</ContentSource_SteamWorkshop>
+	<MedicalCareCategory_NoCare>без медичної допомоги</MedicalCareCategory_NoCare>
+	<MedicalCareCategory_NoMeds>лікарська допомога, але без ліків</MedicalCareCategory_NoMeds>
+	<MedicalCareCategory_HerbalOrWorse>лікування травами або ще гірше</MedicalCareCategory_HerbalOrWorse>
+	<MedicalCareCategory_NormalOrWorse>індустріально-технологічне лікування або гірше</MedicalCareCategory_NormalOrWorse>
+	<MedicalCareCategory_Best>ліки найвищої якості</MedicalCareCategory_Best>
+	<HostilityResponseMode_Ignore>Ігнорувати</HostilityResponseMode_Ignore>
+	<HostilityResponseMode_Attack>Атака</HostilityResponseMode_Attack>
+	<HostilityResponseMode_Flee>Втеча</HostilityResponseMode_Flee>
+	<HediffGrowthMode_Growing>зростання</HediffGrowthMode_Growing>
+	<HediffGrowthMode_Stable>стабільний</HediffGrowthMode_Stable>
+	<HediffGrowthMode_Remission>ремісія</HediffGrowthMode_Remission>
+	<TechLevel_Animal>тварина</TechLevel_Animal>
+	<TechLevel_Neolithic>неоліт</TechLevel_Neolithic>
+	<TechLevel_Medieval>середньовіччя</TechLevel_Medieval>
+	<TechLevel_Industrial>індустріальний</TechLevel_Industrial>
+	<TechLevel_Spacer>простір</TechLevel_Spacer>
+	<TechLevel_Ultra>ультра</TechLevel_Ultra>
+	<TechLevel_Archotech>архотек</TechLevel_Archotech>
+	<PlayerPawnsArriveMethod_Standing>Стоячи</PlayerPawnsArriveMethod_Standing>
+	<PlayerPawnsArriveMethod_DropPods>Дроп-струнки</PlayerPawnsArriveMethod_DropPods>
+	<PawnGenerationContext_All>усі персонажі</PawnGenerationContext_All>
+	<PawnGenerationContext_PlayerStarter>персонажі гравця</PawnGenerationContext_PlayerStarter>
+	<PawnGenerationContext_NonPlayer>неігрові символи</PawnGenerationContext_NonPlayer>
+	<ScreenShakeIntensity>Інтенсивність тремтіння екрана</ScreenShakeIntensity>
+	<ShowAnimalNames>Показати назви тварин</ShowAnimalNames>
+	<AnimalNameDisplayMode_TameNamed>Приручити (тільки названі)</AnimalNameDisplayMode_TameNamed>
+	<AnimalNameDisplayMode_TameAll>Приручити (усі)</AnimalNameDisplayMode_TameAll>
+	<DotHighlightDisplayMode>Виділення символів</DotHighlightDisplayMode>
+	<DotHighlightDisplayMode_HighlightHostiles>Виділити ворогів</DotHighlightDisplayMode_HighlightHostiles>
+	<DotHighlightDisplayMode_HighlightAll>Виділити все</DotHighlightDisplayMode_HighlightAll>
+	<HighlightStyleMode>Режим підсвічування</HighlightStyleMode>
+	<HighlightStyleMode_Dots>Точки</HighlightStyleMode_Dots>
+	<HighlightStyleMode_Silhouettes>Силуети</HighlightStyleMode_Silhouettes>
+	<VisibleMood>Видимо настрій</VisibleMood>
+	<VisibleMoodDesc>Якщо ввімкнено, відображається візуальний індикатор на портреті персонажа, коли йому загрожує психічний зрив.</VisibleMoodDesc>
+	<ShowMechNames>Показувати імена механізмів гравця</ShowMechNames>
+	<MechNameDisplayMode_WhileDrafted>Під час призову</MechNameDisplayMode_WhileDrafted>
+	<MechNameDisplayMode_Always>завжди</MechNameDisplayMode_Always>
+	<ShowWeaponsUnderPortrait>Зброя під портретом</ShowWeaponsUnderPortrait>
+	<ShowWeaponsUnderPortraitTooltip>Показувати зброю під портретом кожної особи на панелі колоністів у верхній частині екрана</ShowWeaponsUnderPortraitTooltip>
+	<ShowWeapons_Always>завжди</ShowWeapons_Always>
+	<ShowWeapons_WhileDrafted>під час складено</ShowWeapons_WhileDrafted>
+	<Celsius>Цельсія</Celsius>
+	<Fahrenheit>Фаренгейта</Fahrenheit>
+	<Kelvin>Кельвіна</Kelvin>
+	<Direction8Way_North_Short>Пн</Direction8Way_North_Short>
+	<Direction8Way_NorthEast_Short>ПнСх</Direction8Way_NorthEast_Short>
+	<Direction8Way_East_Short>Сх</Direction8Way_East_Short>
+	<Direction8Way_SouthEast_Short>ПдСх</Direction8Way_SouthEast_Short>
+	<Direction8Way_South_Short>Пд</Direction8Way_South_Short>
+	<Direction8Way_SouthWest_Short>ПдЗх</Direction8Way_SouthWest_Short>
+	<Direction8Way_West_Short>Зх</Direction8Way_West_Short>
+	<Direction8Way_NorthWest_Short>ПнЗх</Direction8Way_NorthWest_Short>
+	<DietCategory_NeverEats>Ніколи їсть</DietCategory_NeverEats>
+	<DietCategory_Herbivorous>Травоїдний</DietCategory_Herbivorous>
+	<DietCategory_Dendrovorous>Дендроїдний</DietCategory_Dendrovorous>
+	<DietCategory_Ovivorous>Яйцеїдний</DietCategory_Ovivorous>
+	<DietCategory_Omnivorous>Всеїдний</DietCategory_Omnivorous>
+	<DietCategory_Carnivorous>М'ясоїдний</DietCategory_Carnivorous>
+	<DietCategory_NeverEats_Short>-</DietCategory_NeverEats_Short>
+	<DietCategory_Herbivorous_Short>Р</DietCategory_Herbivorous_Short>
+	<DietCategory_Dendrovorous_Short>Д</DietCategory_Dendrovorous_Short>
+	<DietCategory_Ovivorous_Short>Я</DietCategory_Ovivorous_Short>
+	<DietCategory_Omnivorous_Short>В</DietCategory_Omnivorous_Short>
+	<DietCategory_Carnivorous_Short>М</DietCategory_Carnivorous_Short>
+	<FoodPoisonCause_IncompetentCook>некомпетентний кухар</FoodPoisonCause_IncompetentCook>
+	<FoodPoisonCause_FilthyKitchen>брудна зона приготування</FoodPoisonCause_FilthyKitchen>
+	<FoodPoisonCause_Rotten>тухлий їжа</FoodPoisonCause_Rotten>
+	<FoodPoisonCause_DangerousFoodType>небезпечний тип їжі</FoodPoisonCause_DangerousFoodType>
+	<PsychicDroneLevel_None>немає</PsychicDroneLevel_None>
+	<PsychicDroneLevel_GoodMedium>середній</PsychicDroneLevel_GoodMedium>
+	<PsychicDroneLevel_BadLow>низько</PsychicDroneLevel_BadLow>
+	<PsychicDroneLevel_BadMedium>середній</PsychicDroneLevel_BadMedium>
+	<PsychicDroneLevel_BadHigh>високий</PsychicDroneLevel_BadHigh>
+	<PsychicDroneLevel_BadExtreme>екстремальний</PsychicDroneLevel_BadExtreme>
+	<AutomaticPauseMode_Never>Ніколи</AutomaticPauseMode_Never>
+	<AutomaticPauseMode_MajorThreat>Головні загрози</AutomaticPauseMode_MajorThreat>
+	<AutomaticPauseMode_AnyThreat>Будь-яка загроза</AutomaticPauseMode_AnyThreat>
+	<AutomaticPauseMode_AnyLetter>Будь-який лист</AutomaticPauseMode_AnyLetter>
+	<PainCategory_LowPain>свербить</PainCategory_LowPain>
+	<PainCategory_MediumPain>болить</PainCategory_MediumPain>
+	<PainCategory_HighPain>болить</PainCategory_HighPain>
+	<ExtraFactionType_HomeFaction>домашня фракція</ExtraFactionType_HomeFaction>
+	<ExtraFactionType_HostFaction>віддалений хост фракція</ExtraFactionType_HostFaction>
+	<ExtraFactionType_MiniFaction>група</ExtraFactionType_MiniFaction>
+	<DrugCategory>категорія препаратів</DrugCategory>
+	<DrugCategory_None>немає</DrugCategory_None>
+	<DrugCategory_Medical>медична</DrugCategory_Medical>
+	<DrugCategory_Social>соціальна</DrugCategory_Social>
+	<DrugCategory_Hard>важка</DrugCategory_Hard>
+	<DrugCategory_Any>будь-яка</DrugCategory_Any>
+</LanguageData>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AttackedBuilding.label>атакована будівля</AttackedBuilding.label>
+	<DebugGoodwill.label>налагоджувальна подія</DebugGoodwill.label>
+	<LaborersMissedShuttle.label>робочі пропустили човник</LaborersMissedShuttle.label>
+	<ReachNaturalGoodwill.label>тенденція рухатися до природної доброї волі</ReachNaturalGoodwill.label>
+	<RitualDone.label>ритуал зроблено</RitualDone.label>
+	<ShuttleDestroyed.label>шатл знищено</ShuttleDestroyed.label>
+	<UsedForbiddenThing.label>використав заборонену річ</UsedForbiddenThing.label>
+	<UsedHarmfulAbility.label>використав шкідливу здатність</UsedHarmfulAbility.label>
+</LanguageData>

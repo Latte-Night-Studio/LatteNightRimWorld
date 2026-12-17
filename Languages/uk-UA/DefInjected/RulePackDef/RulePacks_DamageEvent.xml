@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<DamageEvent_Ceiling.rulePack.rulesStrings>
+		<li>damage_source-&gt;те [roof] [collapsed] на</li>
+		<li>roof-&gt;дах</li>
+		<li>roof-&gt;покрівля</li>
+		<li>roof-&gt;стеля</li>
+		<li>collapsed-&gt;зруйнувався</li>
+		<li>collapsed-&gt;пав</li>
+		<li>collapsed-&gt;обвалився</li>
+		<li>damaged_present-&gt;розбиваючи</li>
+		<li>damaged_present-&gt;тупцюючи</li>
+		<li>damaged_present-&gt;ушкоджуючи</li>
+		<li>damaged_present-&gt;різаючи</li>
+		<li>destroyed_present-&gt;розбиваючий</li>
+		<li>destroyed_present-&gt;роздавлюючий</li>
+		<li>destroyed_present-&gt;знищуючий</li>
+		<li>destroyed_present-&gt;аніхілюючий</li>
+		<li>destroyed_present-&gt;ломаючий</li>
+	</DamageEvent_Ceiling.rulePack.rulesStrings>
+	<DamageEvent_Fire.rulePack.rulesStrings>
+		<li>damage_source-&gt;[fire]згорілий</li>
+		<li>fire(p=3)-&gt;вогонь</li>
+		<li>fire(p=3)-&gt;вогонь</li>
+		<li>fire(p=3)-&gt;цей вогонь</li>
+		<li>fire-&gt;жара</li>
+		<li>fire-&gt;великий пожежа</li>
+		<li>fire-&gt;пекло</li>
+		<li>damaged_present-&gt;пекучий</li>
+		<li>damaged_present-&gt;смажачийся</li>
+		<li>damaged_present-&gt;палючий</li>
+		<li>damaged_present-&gt;обпалювання</li>
+		<li>destroyed_present-&gt;підпалювання</li>
+		<li>destroyed_present-&gt;смаження</li>
+		<li>destroyed_present-&gt;готування</li>
+		<li>destroyed_present-&gt;кремування</li>
+	</DamageEvent_Fire.rulePack.rulesStrings>
+	<DamageEvent_Include.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[damage_source] [RECIPIENT_nameDef], [destroyed_present] [RECIPIENT_possessive] [destroyed_targets].</li>
+		<li>r_logentry-&gt;[damage_source] [RECIPIENT_nameDef], [destroyed_present] [RECIPIENT_possessive] [destroyed_targets] і [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
+		<li>r_logentry(recipient_part_destroyed_count==0)-&gt;[damage_source] [RECIPIENT_nameDef], [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
+		<li>r_logentry(p=0.1)-&gt;[damage_source] [RECIPIENT_nameDef].</li>
+	</DamageEvent_Include.rulePack.rulesStrings>
+	<DamageEvent_PowerBeam.rulePack.rulesStrings>
+		<li>damage_source-&gt;§Відкрило[sky]ся на</li>
+		<li>damage_source-&gt;Спрямований промінь неймовірного[power] [damaged_past]</li>
+		<li>damage_source-&gt;Стовп[light] [damaged_past]</li>
+		<li>sky-&gt;небо</li>
+		<li>sky-&gt;хмари</li>
+		<li>sky-&gt;небеса</li>
+		<li>power-&gt;сила</li>
+		<li>power-&gt;енергія</li>
+		<li>power-&gt;тепло</li>
+		<li>light-&gt;світло</li>
+		<li>light-&gt;тепло</li>
+		<li>light-&gt;полум'я</li>
+		<li>light(p=0.2)-&gt;світіння</li>
+	</DamageEvent_PowerBeam.rulePack.rulesStrings>
+	<DamageEvent_Tornado.rulePack.rulesStrings>
+		<li>damage_source-&gt;A [spiraling]торнадо[enveloped]</li>
+		<li>destroyed_present(p=3)-&gt;відірваний</li>
+		<li>spiraling-&gt;закручування</li>
+		<li>spiraling-&gt;крутіння</li>
+		<li>spiraling-&gt;обертання</li>
+		<li>spiraling(p=10)-&gt;</li>
+		<li>enveloped(p=8)-&gt;охоплений</li>
+		<li>enveloped-&gt;поглинений</li>
+		<li>enveloped-&gt;оточений</li>
+	</DamageEvent_Tornado.rulePack.rulesStrings>
+	<DamageEvent_TrapSpike.rulePack.rulesStrings>
+		<li>damage_source-&gt;[spiketrap] заколов</li>
+		<li>damage_source-&gt;[spiketrap] вдарив</li>
+		<li>damage_source-&gt;[spiketrap] кинув у</li>
+		<li>spiketrap(p=3)-&gt;a пастка зі шипами</li>
+		<li>spiketrap(p=3)-&gt; пастка зі шипами</li>
+		<li>spiketrap-&gt;шипи</li>
+		<li>spiketrap-&gt;гостра пастка</li>
+		<li>spiketrap-&gt;колюча пастка</li>
+		<li>damaged_present-&gt;проколювання</li>
+		<li>damaged_present-&gt;проштовхування списом</li>
+		<li>damaged_present-&gt;проникнення</li>
+		<li>damaged_present-&gt;штрикування в</li>
+		<li>destroyed_present-&gt;рватиме на шматки</li>
+		<li>destroyed_present-&gt;різання на клапті</li>
+		<li>destroyed_present-&gt;випотрошування</li>
+		<li>destroyed_present-&gt;вибухає</li>
+	</DamageEvent_TrapSpike.rulePack.rulesStrings>
+</LanguageData>

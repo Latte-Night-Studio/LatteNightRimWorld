@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bite.label>укус</Bite.label>
+	<Bite.deathMessage>{0} був укушений до смерті.</Bite.deathMessage>
+	<Blunt.label>тупий</Blunt.label>
+	<Blunt.deathMessage>{0} був побитий до смерті.</Blunt.deathMessage>
+	<Crush.label>роздавлення</Crush.label>
+	<Crush.deathMessage>{0} був розчавлений до смерть.</Crush.deathMessage>
+	<Cut.label>поріз</Cut.label>
+	<Cut.deathMessage>{0} був порізаний до смерті.</Cut.deathMessage>
+	<Demolish.label>тупий</Demolish.label>
+	<Demolish.deathMessage>{0} був побитий до смерті.</Demolish.deathMessage>
+	<Poke.label>тупий</Poke.label>
+	<Poke.deathMessage>{0} був побитий до смерті.</Poke.deathMessage>
+	<Scratch.label>подряпина</Scratch.label>
+	<Scratch.deathMessage>{0} був роздертий до смерті.</Scratch.deathMessage>
+	<ScratchToxic.label>токсична подряпина</ScratchToxic.label>
+	<ScratchToxic.deathMessage>{0} був побитий до смерті. був розірваний до смерті.</ScratchToxic.deathMessage>
+	<Stab.label>нож</Stab.label>
+	<Stab.deathMessage>{0} заколото.</Stab.deathMessage>
+	<ToxicBite.label>токсичний укус</ToxicBite.label>
+	<ToxicBite.deathMessage>{0} був укушений до смерті.</ToxicBite.deathMessage>
+</LanguageData>

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AbandonedCamp.label>покинутий табір</AbandonedCamp.label>
+	<AbandonedCamp.description>Покинутий табір.</AbandonedCamp.description>
+	<AbandonedSettlement.label>покинуте поселення</AbandonedSettlement.label>
+	<AbandonedSettlement.description>Покинуте поселення.</AbandonedSettlement.description>
+	<AttackedNonPlayerCaravan.label>напад на караван</AttackedNonPlayerCaravan.label>
+	<AttackedNonPlayerCaravan.description>Караван під атакою.</AttackedNonPlayerCaravan.description>
+	<Camp.label>табір</Camp.label>
+	<Camp.description>Караван тимчасово розбив табір тут.</Camp.description>
+	<Caravan.label>караван</Caravan.label>
+	<Caravan.description>Група мандрівних людей.</Caravan.description>
+	<DestroyedSettlement.label>зруйноване поселення</DestroyedSettlement.label>
+	<DestroyedSettlement.description>Зруйноване поселення.</DestroyedSettlement.description>
+	<EscapeShip.label>приземлений корабель</EscapeShip.label>
+	<EscapeShip.description>Місцезнаходження прихованого корабля, який може допомогти вам втекти з планети.</EscapeShip.description>
+	<PeaceTalks.label>мирні переговори</PeaceTalks.label>
+	<PeaceTalks.description>Місце, призначене для мирних переговорів.</PeaceTalks.description>
+	<PocketMap.label>кишенькова карта</PocketMap.label>
+	<RoutePlannerWaypoint.label>точка маршруту</RoutePlannerWaypoint.label>
+	<RoutePlannerWaypoint.description>Тимчасова точка маршруту.</RoutePlannerWaypoint.description>
+	<Settlement.label>поселення</Settlement.label>
+	<Settlement.description>База однієї з фракцій.</Settlement.description>
+	<Site.label>місце</Site.label>
+	<TravellingTransporters.label>транспортні капсули</TravellingTransporters.label>
+	<TravellingTransporters.description>Транспортні капсули у польоті.</TravellingTransporters.description>
+</LanguageData>

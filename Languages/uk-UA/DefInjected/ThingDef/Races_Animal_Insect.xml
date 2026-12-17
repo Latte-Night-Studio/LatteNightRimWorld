@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Megascarab.label>мегаскарабей</Megascarab.label>
+	<Megascarab.description>Великий генетично модифікований жук. Колись належав до робочої касти штучної екосистеми комахоподібних, створеної для боротьби з механоїдними вторгненнями, зараз його часто можна побачити без його смертоносніших комахоподібних родичів. Проте його розмір і твердий панцир роблять його небезпечним під час атаки. Як еусоціальна істота, він не може розмножуватися індивідуально.</Megascarab.description>
+	<Megascarab.tools.mandibles.label>мандибули</Megascarab.tools.mandibles.label>
+	<Megascarab.tools.head.label>голова</Megascarab.tools.head.label>
+	<Megaspider.label>мегаспавук</Megaspider.label>
+	<Megaspider.description>Насправді не павук, мегапавук — це генетично модифікований гігантський комахоподібний, розміром із невеликого ведмедя. Він створений для тяжкої роботи та бою, його товстий хітиновий панцир робить його важким для знищення, а довгі ріжучі клинки роблять його смертельно небезпечним в близькому бою. Однак у відкритій місцевості він досить повільний.</Megaspider.description>
+	<Megaspider.race.meatLabel>м'ясо комах</Megaspider.race.meatLabel>
+	<Megaspider.tools.head_claw.label>голова кіготь</Megaspider.tools.head_claw.label>
+	<Megaspider.tools.head.label>голова</Megaspider.tools.head.label>
+	<Spelopede.label>спелопед</Spelopede.label>
+	<Spelopede.description>Середнього розміру біоінженерований комахоподібний істота розміром із вівцю. Спелопод є середньою кастою в ульї, виконуючи більшість робочих завдань, а також борючись своїми риючими кігтями. Він небезпечний у бою, але повільний на відкритій місцевості.</Spelopede.description>
+	<Spelopede.tools.head_claw.label>голова кіготь</Spelopede.tools.head_claw.label>
+	<Spelopede.tools.head.label>голова</Spelopede.tools.head.label>
+</LanguageData>

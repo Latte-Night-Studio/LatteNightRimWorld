@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
+		<li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] з [asker_faction_name], надіслав нам повідомлення. Очевидно, [siteFaction_pawnsPlural], що базується в сусідньому таборі, здійснювали набіги на їхні каравани. Табір контролюється [siteFaction_name].\n\n[asker_nameDef] просить нас знищити табір, що означає знищення всіх ворогів і башт. [asker_label] говорить, що [sitePart0_description].</li>
+	</OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
+	<OpportunitySite_BanditCamp.questNameRules.rulesStrings>
+		<li>questName-&gt;[bandit] [camp]</li>
+		<li>questName-&gt;[bandit] [camp]</li>
+		<li>questName-&gt;[asker_nameDef] і [camp]</li>
+		<li>camp-&gt;Табір</li>
+		<li>camp-&gt;Форпост</li>
+		<li>camp-&gt;Лігво</li>
+		<li>camp-&gt;Табір</li>
+		<li>bandit-&gt;Бандит</li>
+		<li>bandit-&gt;Рейдер</li>
+		<li>bandit-&gt;Поза законом</li>
+		<li>bandit-&gt;Desperado</li>
+		<li>bandit-&gt;Втікач</li>
+		<li>bandit-&gt;Мародер</li>
+		<li>bandit-&gt;Розбійник</li>
+		<li>bandit-&gt;Бриганд</li>
+	</OpportunitySite_BanditCamp.questNameRules.rulesStrings>
+	<OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>Квест закінчився: [resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>
+	<OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>Бандитський табір зібрався і рушив далі. Термін дії квесту [resolvedQuestName] закінчився.</OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>
+	<OpportunitySite_BanditCamp.LetterLabelQuestFailed.slateRef>Квест не вдалося: [resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestFailed.slateRef>
+	<OpportunitySite_BanditCamp.LetterTextQuestFailed.slateRef>Після розкриття бандитський табір розсіявся. Квест [resolvedQuestName] завершився.</OpportunitySite_BanditCamp.LetterTextQuestFailed.slateRef>
+	<OpportunitySite_BanditCamp.LetterLabelPaymentArrived.slateRef>Оплата прийшла</OpportunitySite_BanditCamp.LetterLabelPaymentArrived.slateRef>
+	<OpportunitySite_BanditCamp.LetterTextPaymentArrived.slateRef>Ви перемогли табір бандитів!\n\nПлатеж від [asker_faction_name] надійшов.</OpportunitySite_BanditCamp.LetterTextPaymentArrived.slateRef>
+	<OpportunitySite_BanditCamp.LetterLabelFavorReceiver.slateRef>[asker_faction_royalFavorLabel]</OpportunitySite_BanditCamp.LetterLabelFavorReceiver.slateRef>
+	<OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>Ці колоністи брали участь у перемозі в квесті [resolvedQuestName]. [asker_definite] хоче знати, хто має отримати [royalFavorReward_amount] [asker_faction_royalFavorLabel] для цієї послуги.</OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>
+</LanguageData>

@@ -1,16 +1,54 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/HairDefs/HairsGeneral.xml -->
-  <Afro.label>Афро</Afro.label>
-  <Bob.label>Каре</Bob.label>
-  <Burgundy.label>Бургунді</Burgundy.label>
-  <Flowy.label>Розпущене</Flowy.label>
-  <Long.label>Довге</Long.label>
-  <Mohawk.label>Ірокез</Mohawk.label>
-  <Mop.label>Патлате</Mop.label>
-  <Pigtails.label>Косички</Pigtails.label>
-  <Shaved.label>Голене</Shaved.label>
-  <Spikes.label>Їжачок</Spikes.label>
-  <Tuft.label>Чубчик</Tuft.label>
-  <Wavy.label>Хвилясте</Wavy.label>
+	<Afro.label>афро</Afro.label>
+	<Bald.label>лисий</Bald.label>
+	<Bob.label>боб</Bob.label>
+	<Bowlcut.label>стрижка</Bowlcut.label>
+	<BraidedKnot.label>плетений вузол</BraidedKnot.label>
+	<Bravo.label>браво</Bravo.label>
+	<BriefPonytail.label>коротко кінський хвіст</BriefPonytail.label>
+	<Burgundy.label>бордовий</Burgundy.label>
+	<Cleopatra.label>клеопатра</Cleopatra.label>
+	<Curly.label>кучерявий</Curly.label>
+	<Cute.label>милий</Cute.label>
+	<Decent.label>пристойний</Decent.label>
+	<Elder.label>старший</Elder.label>
+	<FancyBun.label>модний пучок</FancyBun.label>
+	<Firestarter.label>розпалювач</Firestarter.label>
+	<Flowy.label>текучий</Flowy.label>
+	<Fringe.label>бахрома</Fringe.label>
+	<Frozen.label>заморожений</Frozen.label>
+	<GreasySwoop.label>жирний наліт</GreasySwoop.label>
+	<Junkie.label>наркоманець</Junkie.label>
+	<Keeper.label>охоронець</Keeper.label>
+	<Lackland.label>брак землі</Lackland.label>
+	<Locks.label>замки</Locks.label>
+	<Long.label>довго</Long.label>
+	<Messy.label>безладний</Messy.label>
+	<Mohawk.label>ірокез</Mohawk.label>
+	<Mop.label>швабра</Mop.label>
+	<Pigtails.label>кіски</Pigtails.label>
+	<Ponytails.label>хвостики</Ponytails.label>
+	<Primal.label>первинний</Primal.label>
+	<Princess.label>принцеса</Princess.label>
+	<Randy.label>ренді</Randy.label>
+	<Recruit.label>рекрут</Recruit.label>
+	<Revolt.label>повстання</Revolt.label>
+	<Rockstar.label>рок-зірка</Rockstar.label>
+	<Rookie.label>новобранець</Rookie.label>
+	<Savage.label>дикий</Savage.label>
+	<Scatman.label>скатмен</Scatman.label>
+	<ScorpionTail.label>хвіст скорпіона</ScorpionTail.label>
+	<Scrapper.label>скребок</Scrapper.label>
+	<Senorita.label>сеньйорита</Senorita.label>
+	<Shaved.label>поголений</Shaved.label>
+	<ShaveTopBraid.label>голіть верхню косу</ShaveTopBraid.label>
+	<Snazzy.label>шикарний</Snazzy.label>
+	<Spikes.label>шипи</Spikes.label>
+	<Sticky.label>липкий</Sticky.label>
+	<Topdog.label>головна собака</Topdog.label>
+	<Troubadour.label>трубадур</Troubadour.label>
+	<Tuft.label>пучок</Tuft.label>
+	<Warden.label>наглядач</Warden.label>
+	<Wavy.label>хвилясті</Wavy.label>
 </LanguageData>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<IndefiniteArticle>a</IndefiniteArticle>
+	<DefiniteArticle>в</DefiniteArticle>
+	<IndefiniteForm>{0}</IndefiniteForm>
+	<DefiniteForm>{0}</DefiniteForm>
+	<Proits>його</Proits>
+	<Prohis>його</Prohis>
+	<Proher>її</Proher>
+	<ProitsCap>Його</ProitsCap>
+	<ProhisCap>Його</ProhisCap>
+	<ProherCap>її</ProherCap>
+	<ProitObj>це</ProitObj>
+	<ProhimObj>його</ProhimObj>
+	<ProherObj>її</ProherObj>
+	<ProitObjCap>Це</ProitObjCap>
+	<ProhimObjCap>його</ProhimObjCap>
+	<ProherObjCap>її</ProherObjCap>
+	<Prohe>він</Prohe>
+	<Proshe>вона</Proshe>
+	<Proit>це</Proit>
+	<ProheCap>він</ProheCap>
+	<ProsheCap>вона</ProsheCap>
+	<ProitCap>Це</ProitCap>
+	<ProHeNoun>людина</ProHeNoun>
+	<ProSheNoun>жінка</ProSheNoun>
+	<ProItNoun>людина</ProItNoun>
+	<ClauseSequence2>{0} і {1}.</ClauseSequence2>
+	<ClauseSequence3>{0}. Крім того, {1} і {2}.</ClauseSequence3>
+	<ClauseSequence4>{0} і {1}. Крім того, {2} і {3}.</ClauseSequence4>
+	<ClauseSequence5>{0} і {1}. Крім того, {2} і {3}. Нарешті, {4}.</ClauseSequence5>
+	<ClauseSequence6>{0}. {1} і {2}. Крім того, {3} і {4}. Нарешті, {5}.</ClauseSequence6>
+	<ClauseSequence7>{0} і {1}. {2} і {3}. Крім того, {4} і {5}. Нарешті, {6}.</ClauseSequence7>
+	<ClauseSequence8>{0} і {1}. Крім того, {2} і {3}. {4} і {5}. Нарешті, {6} і {7}.</ClauseSequence8>
+	<XorY>{0} або {1}</XorY>
+</LanguageData>

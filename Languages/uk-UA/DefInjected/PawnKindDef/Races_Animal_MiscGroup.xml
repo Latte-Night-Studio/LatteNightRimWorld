@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Alphabeaver.label>альфа-бобер</Alphabeaver.label>
+	<Cobra.label>кобра</Cobra.label>
+	<Thrumbo.label>тримбо</Thrumbo.label>
+	<Thrumbo.lifeStages.thrumbo_calf.label>теля тримбо</Thrumbo.lifeStages.thrumbo_calf.label>
+	<Thrumbo.lifeStages.thrumbo_calf.labelPlural>телята тримбо</Thrumbo.lifeStages.thrumbo_calf.labelPlural>
+	<Tortoise.label>черепаха</Tortoise.label>
+</LanguageData>

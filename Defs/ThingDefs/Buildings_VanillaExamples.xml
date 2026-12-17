@@ -1,104 +1,113 @@
-<?xml version="1.0" encoding="utf-8" ?>
-<ThingDefs>
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
 
 	<!--
-		Vanilla Alpha 4 examples, ported into this mod with LN_ prefixes so they
-		can coexist with the originals.
-
-		Sources (shipped with Alpha 4):
-		  Mods/RoyalBed/Defs/ThingDefs/TestModBuildings.xml
-		  Mods/BlastingCharges/Defs/ThingDefs/BlastingCharges.xml
-
-		Alpha 4 resolves Name/ParentName only within a single XML file, so this
-		file needs its own copy of the shared building base.
+		Classic vanilla examples, ported into this mod with LN_ prefixes so they
+		can coexist with the originals. The RoyalBed and BlastingCharges sample
+		mods shipped with early RimWorld versions; these are rebuilt for 1.7.
 	-->
-	<ThingDef Name="LN_ExampleBuildingBase" Abstract="True">
+	<ThingDef Name="LN_ExampleBuildingBase" ParentName="BuildingBase" Abstract="True">
 		<category>Building</category>
-		<soundBulletHit>BulletImpactMetal</soundBulletHit>
+		<thingClass>Building</thingClass>
 		<selectable>true</selectable>
 		<drawerType>MapMeshAndRealTime</drawerType>
-		<surfaceNeeded>Light</surfaceNeeded>
-		<constructionEffect>ConstructMetal</constructionEffect>
+		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+		<constructEffect>ConstructMetal</constructEffect>
 		<repairEffect>Repair</repairEffect>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 	</ThingDef>
 
 
 	<!-- Royal bed: a 2x2 luxury bed from the RoyalBed example. -->
-	<ThingDef ParentName="LN_ExampleBuildingBase">
+	<ThingDef ParentName="BedWithQualityBase">
 		<defName>LN_RoyalBed</defName>
-		<eType>Bed</eType>
-		<label>Royal bed</label>
-		<thingClass>Building_Bed</thingClass>
-		<texturePath>Things/Building/LN_RoyalBed</texturePath>
-		<iconMat_ForPrisoner>Things/Building/LN_RoyalBed_ForPrisoner</iconMat_ForPrisoner>
-		<altitudeLayer>Waist</altitudeLayer>
-		<maxHealth>200</maxHealth>
+		<label>royal bed</label>
+		<description>A luxurious bed fit for the highborn. Very comfy and beautiful, it is a work of art in itself. Fits two.</description>
+		<graphicData>
+			<texPath>Things/Building/LN_RoyalBed</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(2.05,2.05)</drawSize>
+			<damageData>
+				<rect>(0,0.05,2,1.95)</rect>
+			</damageData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToBuild>300</WorkToBuild>
+			<Mass>60</Mass>
+			<Flammability>0.4</Flammability>
+			<Beauty>40</Beauty>
+			<BedRestEffectiveness>1</BedRestEffectiveness>
+			<Comfort>0.9</Comfort>
+			<ImmunityGainSpeedFactor>1.07</ImmunityGainSpeedFactor>
+			<SurgerySuccessChanceFactor>1</SurgerySuccessChanceFactor>
+		</statBases>
 		<size>(2,2)</size>
-		<workToBuild>300</workToBuild>
 		<costList>
-			<li>
-				<thingDef>Metal</thingDef>
-				<count>60</count>
-			</li>
+			<Steel>60</Steel>
 		</costList>
-		<bed_HealTickInterval>1900</bed_HealTickInterval>
-		<restEffectiveness>1.0</restEffectiveness>
-		<overdraw>true</overdraw>
-		<beauty>Gorgeous</beauty>
-		<surfaceNeeded>Light</surfaceNeeded>
+		<techLevel>Medieval</techLevel>
 		<fillPercent>0.4</fillPercent>
-		<pathCost>60</pathCost>
-		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
-		<killedLeavings>
-			<li>
-				<thingDef>DebrisSlag</thingDef>
-				<count>2</count>
-			</li>
-		</killedLeavings>
-		<bed_ShowSleeperBody>false</bed_ShowSleeperBody>
+		<pathCost>42</pathCost>
 		<staticSunShadowHeight>0.17</staticSunShadowHeight>
 		<castEdgeShadows>true</castEdgeShadows>
 		<designationCategory>Furniture</designationCategory>
-		<passability>PassThroughOnly</passability>
-		<designationHotKey>R</designationHotKey>
-		<description>A luxurious bed fit for the highborn.</description>
+		<uiOrder>2020</uiOrder>
+		<rotatable>true</rotatable>
+		<building>
+			<bed_showSleeperBody>false</bed_showSleeperBody>
+			<bed_healPerDay>4</bed_healPerDay>
+			<paintable>true</paintable>
+		</building>
 	</ThingDef>
 
 
 	<!-- Blasting charge: a triggered explosive from the BlastingCharges example. -->
 	<ThingDef ParentName="LN_ExampleBuildingBase">
 		<defName>LN_BlastingCharge</defName>
-		<eType>BuildingComplex</eType>
-		<label>Blasting charge</label>
-		<thingClass>Building_BlastingCharge</thingClass>
-		<texturePath>Things/Building/LN_BlastingCharge</texturePath>
-		<altitudeLayer>Waist</altitudeLayer>
-		<passability>PassThroughOnly</passability>
-		<useStandardHealth>true</useStandardHealth>
-		<maxHealth>50</maxHealth>
-		<flammability>1.0</flammability>
-		<selectable>true</selectable>
-		<tickerType>Normal</tickerType>
+		<label>blasting charge</label>
 		<description>Detonates on command. The blast is strong enough to reduce rock to rubble.</description>
+		<thingClass>Building_BlastingCharge</thingClass>
+		<graphicData>
+			<texPath>Things/Building/LN_BlastingCharge</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<pathCost>42</pathCost>
+		<fillPercent>0.3</fillPercent>
+		<useHitPoints>true</useHitPoints>
+		<statBases>
+			<MaxHitPoints>50</MaxHitPoints>
+			<WorkToBuild>30</WorkToBuild>
+			<Flammability>1</Flammability>
+			<Mass>5</Mass>
+		</statBases>
+		<size>(1,1)</size>
+		<costList>
+			<Steel>35</Steel>
+		</costList>
 		<comps>
-			<li>
-				<compClass>CompExplosive</compClass>
+			<li Class="CompProperties_Explosive">
 				<explosiveRadius>3.9</explosiveRadius>
 				<explosiveDamageType>Bomb</explosiveDamageType>
+				<wickTicks>140~150</wickTicks>
 			</li>
 		</comps>
-		<placingDisplayRadius>3.9</placingDisplayRadius>
-		<size>(1,1)</size>
-		<workToBuild>30</workToBuild>
-		<costList>
-			<li>
-				<thingDef>Metal</thingDef>
-				<count>35</count>
-			</li>
-		</costList>
-		<researchPrerequisite>LN_BlastingCharges</researchPrerequisite>
-		<surfaceNeeded>Light</surfaceNeeded>
+		<researchPrerequisites><li>LN_BlastingCharges</li></researchPrerequisites>
 		<designationCategory>Security</designationCategory>
+		<uiOrder>30</uiOrder>
+		<rotatable>false</rotatable>
+		<building>
+			<isInert>true</isInert>
+			<ai_chillDestination>false</ai_chillDestination>
+			<paintable>true</paintable>
+		</building>
 	</ThingDef>
 
-</ThingDefs>
+</Defs>
+
+

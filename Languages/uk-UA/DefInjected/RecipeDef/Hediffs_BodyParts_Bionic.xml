@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<InstallBionicArm.label>встановити біонічну руку</InstallBionicArm.label>
+	<InstallBionicArm.description>Встановити біонічну руку.</InstallBionicArm.description>
+	<InstallBionicArm.jobString>Встановлення біонічної руки.</InstallBionicArm.jobString>
+	<InstallBionicEar.label>встановлення біонічного вуха</InstallBionicEar.label>
+	<InstallBionicEar.description>Встановлення біонічного вуха.</InstallBionicEar.description>
+	<InstallBionicEar.jobString>Встановлення біонічного вуха.</InstallBionicEar.jobString>
+	<InstallBionicEye.label>встановити біонічне око</InstallBionicEye.label>
+	<InstallBionicEye.description>Установити біонічне око.</InstallBionicEye.description>
+	<InstallBionicEye.jobString>Установити біонічне око.</InstallBionicEye.jobString>
+	<InstallBionicHeart.label>Установити біонічне серце</InstallBionicHeart.label>
+	<InstallBionicHeart.description>Установити біонічне серце.</InstallBionicHeart.description>
+	<InstallBionicHeart.jobString>Установити біонічне серце.</InstallBionicHeart.jobString>
+	<InstallBionicJaw.label>Установити біонічну щелепу</InstallBionicJaw.label>
+	<InstallBionicJaw.description>Установити біонічну щелепу.</InstallBionicJaw.description>
+	<InstallBionicJaw.jobString>Установити біонічну щелепу.</InstallBionicJaw.jobString>
+	<InstallBionicLeg.label>встановити біонічну ногу</InstallBionicLeg.label>
+	<InstallBionicLeg.description>Встановлення біонічної ноги.</InstallBionicLeg.description>
+	<InstallBionicLeg.jobString>Встановлення біонічної ноги.</InstallBionicLeg.jobString>
+	<InstallBionicSpine.label>Встановлення біонічного хребта</InstallBionicSpine.label>
+	<InstallBionicSpine.description>Встановлення біонічного хребта.</InstallBionicSpine.description>
+	<InstallBionicSpine.jobString>Встановлення біонічного хребта.</InstallBionicSpine.jobString>
+	<InstallBionicStomach.label>Встановлення біонічного шлунка</InstallBionicStomach.label>
+	<InstallBionicStomach.description>Встановлення біонічного шлунка.</InstallBionicStomach.description>
+	<InstallBionicStomach.jobString>Встановлення біонічного шлунка.</InstallBionicStomach.jobString>
+	<InstallBionicTongue.label>встановлення біонічного язика</InstallBionicTongue.label>
+	<InstallBionicTongue.description>Встановити біонічний язик.</InstallBionicTongue.description>
+	<InstallBionicTongue.jobString>Встановлення біонічного язика.</InstallBionicTongue.jobString>
+	<InstallDeathAcidifier.label>встановлення підкислювача смерті</InstallDeathAcidifier.label>
+	<InstallDeathAcidifier.description>Встановлення підкислювача смерті.</InstallDeathAcidifier.description>
+	<InstallDeathAcidifier.jobString>Встановлення підкислювача смерті.</InstallDeathAcidifier.jobString>
+</LanguageData>

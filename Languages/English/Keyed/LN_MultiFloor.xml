@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LN_StairsGoUp>Go up one storey</LN_StairsGoUp>
+  <LN_StairsGoUpDesc>Move colonists near the stairs (within 8 cells) to the storey above. If that storey does not exist yet, it will be created.</LN_StairsGoUpDesc>
+  <LN_StairsGoDown>Go down one storey</LN_StairsGoDown>
+  <LN_StairsGoDownDesc>Move colonists near the stairs (within 8 cells) to the storey below.</LN_StairsGoDownDesc>
+  <LN_StairsNoPawnsNearby>No free colonists nearby.</LN_StairsNoPawnsNearby>
+  <LN_StairsLowerFloorMissing>The lower storey could not be found. It may have been destroyed.</LN_StairsLowerFloorMissing>
+  <LN_StairsTravelFailed>Could not change storeys.</LN_StairsTravelFailed>
+  <LN_StairsCreatingStorey>Creating storey {0}...</LN_StairsCreatingStorey>
+  <LN_StairsInspectFloor>Storey: {0}</LN_StairsInspectFloor>
+  <LN_FloorArrived>You are on storey {0}.</LN_FloorArrived>
+</LanguageData>

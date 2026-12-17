@@ -23,3 +23,12 @@ Player.log
 
 # Working copy of the English source strings (regenerate with tools/build-translation-source.ps1)
 translation-source/
+
+# Translation pipeline work files (the finished result is committed in Languages/uk-UA)
+translation-work.json
+translation-output.json
+translation-cache.json
+translation-report.json
+translation-batch-debug.json
+translation-qa.txt
+translation-validation.txt

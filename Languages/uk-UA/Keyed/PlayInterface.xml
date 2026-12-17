@@ -1,15 +1,6 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-  <Overview>Огляд</Overview>
-  <OverviewTip>Керуйте пріоритетами робіт і статистикою колонії.</OverviewTip>
-  <ResearchTip>Переглядайте дослідницькі проєкти та обирайте їх.</ResearchTip>
-  <Wiki>Вікі</Wiki>
-  <WikiTip>Відкриває веббраузер із вікі RimWorld, щоб отримати допомогу з грою.</WikiTip>
-  <Menu>Меню</Menu>
-  <MenuTip>Зберігайте гру, завантажуйте її, виходьте з гри або змінюйте налаштування.</MenuTip>
-
-  <Architect>Архітектор</Architect>
-
-
+	<Wiki>Вікі</Wiki>
+	<WikiTip>Відкриває веб-браузер, щоб переглянути вікі RimWorld і отримати допомогу в грі.</WikiTip>
+	<Menu>Меню</Menu>
 </LanguageData>

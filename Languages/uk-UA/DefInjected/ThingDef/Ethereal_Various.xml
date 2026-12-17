@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Blight.label>пошесть</Blight.label>
+	<Explosion.label>вибух</Explosion.label>
+	<PawnFlyer.label>літаючий</PawnFlyer.label>
+	<PawnFlyer_Stun.label>літаючий</PawnFlyer_Stun.label>
+	<PawnGroundSpawner.label>порушений ґрунт</PawnGroundSpawner.label>
+	<RadialTrigger.label>триггер близькості</RadialTrigger.label>
+	<RectTrigger.label>прямокутний триггер</RectTrigger.label>
+	<Tornado.label>торнадо</Tornado.label>
+	<TriggerContainerEmptied.label>триггер контейнера спорожнений</TriggerContainerEmptied.label>
+	<TriggerUnfogged.label>триггер розкритий</TriggerUnfogged.label>
+	<TunnelHiveSpawner.label>тунель</TunnelHiveSpawner.label>
+</LanguageData>

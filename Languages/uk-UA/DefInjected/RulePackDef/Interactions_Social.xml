@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Sentence_SocialFightStarted.rulePack.rulesStrings>
+		<li>sent-&gt;Це розлютило [RECIPIENT_nameDef], і [RECIPIENT_pronoun] почав бійку!</li>
+	</Sentence_SocialFightStarted.rulePack.rulesStrings>
+</LanguageData>

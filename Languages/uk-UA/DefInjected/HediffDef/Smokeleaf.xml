@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmokeleafAddiction.label>залежність від димолисту</SmokeleafAddiction.label>
+	<SmokeleafAddiction.description>Хімічна залежність від димолисту. Тривале вживання димолисту спричинило неврологічну адаптацію на клітинному рівні, тому мозок більше не може нормально функціонувати без препарату.
+
+Без регулярних доз димолисту почнуться симптоми відміни. Однак тривале утримання змусить мозок адаптуватися до нормального стану й подолати залежність.</SmokeleafAddiction.description>
+	<SmokeleafAddiction.stages.withdrawal.label>вилучення</SmokeleafAddiction.stages.withdrawal.label>
+	<SmokeleafHigh.label>камінням на диму</SmokeleafHigh.label>
+	<SmokeleafHigh.description>Активна хімічна речовина Smokeleaf у крові. Створює м'яке відчуття нечіткого благополуччя.</SmokeleafHigh.description>
+	<SmokeleafHigh.labelNoun>димовий лист високий</SmokeleafHigh.labelNoun>
+	<SmokeleafTolerance.label>толерантність до диму</SmokeleafTolerance.label>
+	<SmokeleafTolerance.description>Вироблена толерантність до димолисту. Чим суворішою є ця толерантність, тим більше коптильного листа потрібно, щоб отримати той самий ефект.</SmokeleafTolerance.description>
+	<SmokeleafTolerance.stages.small.label>невеликий</SmokeleafTolerance.stages.small.label>
+	<SmokeleafTolerance.stages.large.label>великий</SmokeleafTolerance.stages.large.label>
+	<SmokeleafTolerance.stages.massive.label>великий</SmokeleafTolerance.stages.massive.label>
+</LanguageData>

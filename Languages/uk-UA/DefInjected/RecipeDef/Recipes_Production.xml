@@ -1,16 +1,40 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/RecipeDefs/Recipes_Production.xml -->
-  <MakeStoneBlocks.label>Виготовити кам’яні блоки</MakeStoneBlocks.label>
-  <MakeStoneBlocks.description>Розрізає кам’яні уламки на придатні кам’яні блоки.</MakeStoneBlocks.description>
-  <MakeStoneBlocks.jobString>Каменярство.</MakeStoneBlocks.jobString>
-  <MakeWoodPlanks_Hand.label>Виготовити дерев’яні дошки</MakeWoodPlanks_Hand.label>
-  <MakeWoodPlanks_Hand.description>Вручну розпилює 10 колод на 25 дерев’яних дощок. Досить повільно.</MakeWoodPlanks_Hand.description>
-  <MakeWoodPlanks_Hand.jobString>Виготовлення дерев’яних дощок.</MakeWoodPlanks_Hand.jobString>
-  <MakeWoodPlanks_Electric.label>Виготовити дерев’яні дошки</MakeWoodPlanks_Electric.label>
-  <MakeWoodPlanks_Electric.description>Розпилює 10 колод на 25 дерев’яних дощок.</MakeWoodPlanks_Electric.description>
-  <MakeWoodPlanks_Electric.jobString>Виготовлення дерев’яних дощок.</MakeWoodPlanks_Electric.jobString>
-  <ExtractMetalFromSlag.label>Видобути метал зі шлаку</ExtractMetalFromSlag.label>
-  <ExtractMetalFromSlag.description>Використовує тепло й потужні електромагніти, щоб відокремити придатний метал від шлакових уламків.</ExtractMetalFromSlag.description>
-  <ExtractMetalFromSlag.jobString>Видобування металу зі шлаку.</ExtractMetalFromSlag.jobString>
+	<DestroyApparel.label>знищення одягу</DestroyApparel.label>
+	<DestroyApparel.description>Використовуйте тепло, щоб знищити непотрібний одяг. Цей процес швидший, ніж плавлення, і працює на неплавких предметах, але не дає ресурсів.</DestroyApparel.description>
+	<DestroyApparel.jobString>Знищення одягу.</DestroyApparel.jobString>
+	<DestroyWeapon.label>знищення зброї</DestroyWeapon.label>
+	<DestroyWeapon.description>Використовуйте тепло, щоб знищити непотрібну зброю. Цей процес швидший, ніж плавка, і працює на неплавких предметах, але не дає ресурсів.</DestroyWeapon.description>
+	<DestroyWeapon.jobString>Знищуюча зброя.</DestroyWeapon.jobString>
+	<ExtractMetalFromSlag.label>виплавляйте метал із шлаку</ExtractMetalFromSlag.label>
+	<ExtractMetalFromSlag.description>Використовуйте тепло та сильні електромагніти, щоб витягти корисний метал із шматків шлаку.</ExtractMetalFromSlag.description>
+	<ExtractMetalFromSlag.jobString>Виплавляйте метал із шлаку.</ExtractMetalFromSlag.jobString>
+	<Make_ChemfuelFromOrganics.label>виготовляйте хімічне паливо з органіки</Make_ChemfuelFromOrganics.label>
+	<Make_ChemfuelFromOrganics.description>Зробіть партію хімічне паливо шляхом вилучення біопалива з органічної сировини.</Make_ChemfuelFromOrganics.description>
+	<Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>вихідна сировина</Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>
+	<Make_ChemfuelFromOrganics.jobString>Очищення хімічного палива з органіки.</Make_ChemfuelFromOrganics.jobString>
+	<Make_ChemfuelFromWood.label>виготовлення хімічного палива з деревини</Make_ChemfuelFromWood.label>
+	<Make_ChemfuelFromWood.description>Створення партії хімічного палива шляхом вилучення та конденсації деревного газу з колод.</Make_ChemfuelFromWood.description>
+	<Make_ChemfuelFromWood.jobString>Очищення хімічного палива з деревини.</Make_ChemfuelFromWood.jobString>
+	<Make_ComponentIndustrial.label>виготовлення компонента</Make_ComponentIndustrial.label>
+	<Make_ComponentIndustrial.description>Виготовлення компонент.</Make_ComponentIndustrial.description>
+	<Make_ComponentIndustrial.jobString>Створення компонента.</Make_ComponentIndustrial.jobString>
+	<Make_ComponentSpacer.label>Створити розширений компонент</Make_ComponentSpacer.label>
+	<Make_ComponentSpacer.description>Створити розширений компонент.</Make_ComponentSpacer.description>
+	<Make_ComponentSpacer.jobString>Створення розширеного компонента.</Make_ComponentSpacer.jobString>
+	<Make_Patchleather.label>Виготовити латну шкіру</Make_Patchleather.label>
+	<Make_Patchleather.description>Поєднуйте різні типи шкіри, щоб створити слабку латну шкіру.</Make_Patchleather.description>
+	<Make_Patchleather.jobString>Виготовити латну шкіру.</Make_Patchleather.jobString>
+	<Make_StoneBlocksAny.label>Створити будь-які кам'яні блоки</Make_StoneBlocksAny.label>
+	<Make_StoneBlocksAny.description>Розрізати шматки каміння на придатні для використання кам’яні блоки.</Make_StoneBlocksAny.description>
+	<Make_StoneBlocksAny.jobString>Вирізання кам’яних блоків із шматків.</Make_StoneBlocksAny.jobString>
+	<SmeltApparel.label>плавлення одягу</SmeltApparel.label>
+	<SmeltApparel.description>Використовуйте тепло та сильні електромагніти, щоб розщепити металевий одяг, наприклад броню, на корисні ресурси.</SmeltApparel.description>
+	<SmeltApparel.jobString>Виплавляти одяг.</SmeltApparel.jobString>
+	<SmeltOrDestroyThing.label>плавити або знищувати речі</SmeltOrDestroyThing.label>
+	<SmeltOrDestroyThing.description>Використовуйте тепло та сильні електромагніти, щоб розщепити металеві предмети, такі як зброя та броня, на корисні ресурси, або знищити їх, якщо вони не піддаються плавленню.</SmeltOrDestroyThing.description>
+	<SmeltOrDestroyThing.jobString>Плавлення/знищення речей.</SmeltOrDestroyThing.jobString>
+	<SmeltWeapon.label>плавити зброю</SmeltWeapon.label>
+	<SmeltWeapon.description>Використовувати тепло та сильні електромагніти, щоб розщеплювати зброю на корисні ресурси.</SmeltWeapon.description>
+	<SmeltWeapon.jobString>Виплавляти зброю.</SmeltWeapon.jobString>
 </LanguageData>

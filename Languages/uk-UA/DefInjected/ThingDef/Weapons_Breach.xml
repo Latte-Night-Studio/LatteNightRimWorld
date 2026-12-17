@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bullet_ThumpCannon.label>бомба типу «туп»</Bullet_ThumpCannon.label>
+	<Gun_ThumpCannon.label>пушка типу «туп»</Gun_ThumpCannon.label>
+	<Gun_ThumpCannon.description>Вибуховий гранатомет для прориву, який використовують механоїди. Він випускає контузійну бомбу, що надзвичайно ефективна проти стін і споруд, але завдає значно менше шкоди малим цілям.</Gun_ThumpCannon.description>
+	<Gun_ThumpCannon.tools.barrel.label>барабан</Gun_ThumpCannon.tools.barrel.label>
+	<Gun_ThumpCannon.verbs.Verb_Shoot.label>пушка типу «туп»</Gun_ThumpCannon.verbs.Verb_Shoot.label>
+</LanguageData>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AlcoholAddiction.label>алкогольна залежність</AlcoholAddiction.label>
+	<AlcoholAddiction.description>Хімічна залежність від алкоголю. Тривала присутність алкоголю спричинила неврологічну адаптацію на клітинному рівні, тому мозок більше не може нормально функціонувати без препарату.\n\nБез регулярних доз алкоголю почнуться симптоми абстиненції. Однак тривале утримання змусить мозок адаптуватися до свого нормального стану, усуваючи залежність.</AlcoholAddiction.description>
+	<AlcoholAddiction.stages.withdrawal.label>вилучення</AlcoholAddiction.stages.withdrawal.label>
+	<AlcoholHigh.label>алкоголь</AlcoholHigh.label>
+	<AlcoholHigh.description>Алкоголь у крові. Це робить людей щасливими, але зменшує здібності.</AlcoholHigh.description>
+	<AlcoholHigh.labelNoun>пияцтво</AlcoholHigh.labelNoun>
+	<AlcoholHigh.stages.warm.label>теплий</AlcoholHigh.stages.warm.label>
+	<AlcoholHigh.stages.tipsy.label>напідпитку</AlcoholHigh.stages.tipsy.label>
+	<AlcoholHigh.stages.drunk.label>п'яний</AlcoholHigh.stages.drunk.label>
+	<AlcoholHigh.stages.hammered.label>забитий</AlcoholHigh.stages.hammered.label>
+	<AlcoholHigh.stages.blackout.label>затемнення</AlcoholHigh.stages.blackout.label>
+	<AlcoholTolerance.label>толерантність до алкоголю</AlcoholTolerance.label>
+	<AlcoholTolerance.description>Сформована толерантність до алкоголю. Чим сильніша ця толерантність, тим більше алкоголю потрібно, щоб отримати той самий ефект.</AlcoholTolerance.description>
+	<AlcoholTolerance.stages.small.label>невеликий</AlcoholTolerance.stages.small.label>
+	<AlcoholTolerance.stages.large.label>великий</AlcoholTolerance.stages.large.label>
+	<AlcoholTolerance.stages.massive.label>великий</AlcoholTolerance.stages.massive.label>
+	<Hangover.label>похмілля</Hangover.label>
+	<Hangover.description>Неприємний відстрочений ефект алкогольного сп'яніння.</Hangover.description>
+	<Hangover.labelNoun>похмілля</Hangover.labelNoun>
+	<Hangover.stages.slight.label>легкий</Hangover.stages.slight.label>
+	<Hangover.stages.strong.label>сильний</Hangover.stages.strong.label>
+	<Hangover.stages.pounding.label>стукання</Hangover.stages.pounding.label>
+</LanguageData>

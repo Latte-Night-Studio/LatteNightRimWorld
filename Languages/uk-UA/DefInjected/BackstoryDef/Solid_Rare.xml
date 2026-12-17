@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<CynapseCustomAdulthood.description>[PAWN_nameDef] майже весь час [PAWN_possessive] проводив у приміщенні, подалі від інших людей. Щоб вижити, [PAWN_pronoun] дресирував і продавав щурів-посланників.</CynapseCustomAdulthood.description>
+	<CynapseCustomAdulthood.title>відлюдник</CynapseCustomAdulthood.title>
+	<CynapseCustomAdulthood.titleFemale>відлюдник</CynapseCustomAdulthood.titleFemale>
+	<CynapseCustomAdulthood.titleShort>відлюдник</CynapseCustomAdulthood.titleShort>
+	<CynapseCustomAdulthood.titleShortFemale>відлюдник</CynapseCustomAdulthood.titleShortFemale>
+	<CynapseCustomChildhood.description>[PAWN_nameDef] витрачав більшу частину часу [PAWN_possessive] на розбирання та повторне збирання електронних пристроїв, щоб зрозуміти, як вони функціонують. [PAWN_nameDef] був настільки зайнятий майструванням [PAWN_possessive], що [PAWN_pronoun] забув розвивати соціальні стосунки з іншими людьми.</CynapseCustomChildhood.description>
+	<CynapseCustomChildhood.title>майстрир</CynapseCustomChildhood.title>
+	<CynapseCustomChildhood.titleFemale>майстрир</CynapseCustomChildhood.titleFemale>
+	<CynapseCustomChildhood.titleShort>майстрир</CynapseCustomChildhood.titleShort>
+	<CynapseCustomChildhood.titleShortFemale>майстрир</CynapseCustomChildhood.titleShortFemale>
+	<FeyCustomAdulthood.description>[PAWN_nameDef] проводив весь час [PAWN_possessive], граючи в настільні рольові ігри як спосіб спілкування з іншими. Гра змінювалася щороку, і іншим гравцям завжди подобалося [PAWN_possessive] створення світу та історії.</FeyCustomAdulthood.description>
+	<FeyCustomAdulthood.title>майстер гри</FeyCustomAdulthood.title>
+	<FeyCustomAdulthood.titleFemale>майстер гри</FeyCustomAdulthood.titleFemale>
+	<FeyCustomAdulthood.titleShort>майстер гри</FeyCustomAdulthood.titleShort>
+	<FeyCustomAdulthood.titleShortFemale>майстер гри</FeyCustomAdulthood.titleShortFemale>
+	<FeyCustomChildhood.description>Рісши в архології урбсвіті, [PAWN_nameDef] відволікався [PAWN_objective]собі, граючи у військові ігри та малюючи мініатюри. Хоча [PAWN_pronoun] ніколи не був дуже хорошим у самій грі, це допомогло зв’язати [PAWN_objective] з іншими.</FeyCustomChildhood.description>
+	<FeyCustomChildhood.title>фанатик бойових ігор</FeyCustomChildhood.title>
+	<FeyCustomChildhood.titleFemale>фанатик бойових ігор</FeyCustomChildhood.titleFemale>
+	<FeyCustomChildhood.titleShort>фанатик бойових ігор</FeyCustomChildhood.titleShort>
+	<FeyCustomChildhood.titleShortFemale>фанатик бойових ігор</FeyCustomChildhood.titleShortFemale>
+	<JoeCustomAdulthood.description>[PAWN_nameDef] був розробником ігор-любителів, який жив у нескінченному циклі незавершених проектів і високих ідей.</JoeCustomAdulthood.description>
+	<JoeCustomAdulthood.title>розробник ігор</JoeCustomAdulthood.title>
+	<JoeCustomAdulthood.titleFemale>розробник ігор</JoeCustomAdulthood.titleFemale>
+	<JoeCustomAdulthood.titleShort>розробник ігор</JoeCustomAdulthood.titleShort>
+	<JoeCustomAdulthood.titleShortFemale>розробник ігор</JoeCustomAdulthood.titleShortFemale>
+	<JoeCustomChildhood.description>[PAWN_nameDef] народився в сім’ї музикантів. Коли настали важкі часи, [PAWN_pronoun] був змушений грати на барабані в мандрівному оркестрі.</JoeCustomChildhood.description>
+	<JoeCustomChildhood.title>барабанщик</JoeCustomChildhood.title>
+	<JoeCustomChildhood.titleFemale>барабанщик</JoeCustomChildhood.titleFemale>
+	<JoeCustomChildhood.titleShort>барабанщик</JoeCustomChildhood.titleShort>
+	<JoeCustomChildhood.titleShortFemale>барабанщик</JoeCustomChildhood.titleShortFemale>
+	<LiamCustomAdulthood.description>[PAWN_nameDef] працював у мирному блискучому світі, розробляючи гіперреалістичне програмне забезпечення для симуляції військових злочинів.</LiamCustomAdulthood.description>
+	<LiamCustomAdulthood.title>розробник симуляторів</LiamCustomAdulthood.title>
+	<LiamCustomAdulthood.titleFemale>розробник симуляторів</LiamCustomAdulthood.titleFemale>
+	<LiamCustomAdulthood.titleShort>розробник симуляцій</LiamCustomAdulthood.titleShort>
+	<LiamCustomAdulthood.titleShortFemale>розробник симуляцій</LiamCustomAdulthood.titleShortFemale>
+	<LiamCustomChildhood.description>Народився та виріс у блискучому світі, [PAWN_nameDef] був одержимий програмним забезпеченням для моделювання. [PAWN_pronoun] провів надто багато часу підключеним до електромережі.</LiamCustomChildhood.description>
+	<LiamCustomChildhood.title>сим-наркоман</LiamCustomChildhood.title>
+	<LiamCustomChildhood.titleFemale>сим-наркоман</LiamCustomChildhood.titleFemale>
+	<LiamCustomChildhood.titleShort>сим-наркоман</LiamCustomChildhood.titleShort>
+	<LiamCustomChildhood.titleShortFemale>сим-наркоман</LiamCustomChildhood.titleShortFemale>
+	<MateCustomAdulthood.description>Після того, як його звільнили міжпланетні мегакорпорації, [PAWN_nameDef] провів кілька років, розчарувавшись і борючись із залежністю від алкоголю.\n\n[PAWN_pronoun] закінчився тим, що їхав на борту космічного вантажного корабля, граючи в побиту гітару та розважаючи команду блюзовими та народними піснями з далекого минулого.</MateCustomAdulthood.description>
+	<MateCustomAdulthood.title>вуличний музика</MateCustomAdulthood.title>
+	<MateCustomAdulthood.titleFemale>вуличний музика</MateCustomAdulthood.titleFemale>
+	<MateCustomAdulthood.titleShort>вуличний музика</MateCustomAdulthood.titleShort>
+	<MateCustomAdulthood.titleShortFemale>вуличний музика</MateCustomAdulthood.titleShortFemale>
+	<MateCustomChildhood.description>[PAWN_nameDef] провів більшу частину [PAWN_possessive] дитинства, мріючи стати відомим художником, який міг би вразити людей своїми творами [PAWN_possessive].</MateCustomChildhood.description>
+	<MateCustomChildhood.title>цікава дитина</MateCustomChildhood.title>
+	<MateCustomChildhood.titleShort>цікава дитина</MateCustomChildhood.titleShort>
+	<NathanCustomAdulthood.description>[PAWN_nameDef] різьблені житлові приміщення та добували корисні копалини зі схилів пагорбів і гір. [PAWN_pronoun] навчився почуватися як вдома, риючи скелі та зміцнюючи стіни печер.</NathanCustomAdulthood.description>
+	<NathanCustomAdulthood.title>копач</NathanCustomAdulthood.title>
+	<NathanCustomAdulthood.titleFemale>копач</NathanCustomAdulthood.titleFemale>
+	<NathanCustomAdulthood.titleShort>копач</NathanCustomAdulthood.titleShort>
+	<NathanCustomAdulthood.titleShortFemale>копач</NathanCustomAdulthood.titleShortFemale>
+	<NathanCustomChildhood.description>[PAWN_nameDef] виріс у великому та складному печерному комплексі, який простягався глибоко в схил гори. [PAWN_pronoun] допомагав дорослим підтримувати та покращувати глибокі печери.</NathanCustomChildhood.description>
+	<NathanCustomChildhood.title>печерна дитина</NathanCustomChildhood.title>
+	<NathanCustomChildhood.titleShort>печерна дитина</NathanCustomChildhood.titleShort>
+	<OskarCustomAdulthood.description>[PAWN_nameDef] розробляв бойові модифікації для фронтових солдатів.\n\nОдної ночі, у кошмарі, [PAWN_nameDef] зіткнувся з усіма чоловіками та жінками, убитими під час роботи [PAWN_possessive]. [PAWN_pronoun] вирішив помандрувати до кінцевих світів і використати навички [PAWN_possessive] назавжди.</OskarCustomAdulthood.description>
+	<OskarCustomAdulthood.title>Дизайнер модів</OskarCustomAdulthood.title>
+	<OskarCustomAdulthood.titleFemale>Дизайнер модів</OskarCustomAdulthood.titleFemale>
+	<OskarCustomAdulthood.titleShort>моддер</OskarCustomAdulthood.titleShort>
+	<OskarCustomChildhood.description>[PAWN_nameDef] народився на темній межі припливно-замкненого урбсвіту. Після сварки батько [PAWN_possessive] продав [PAWN_objective] місцевому окружному лорду як художника-раба.\n\nЗмушений створювати мистецтво або був покараний, [PAWN_pronoun] відступив і не міг налагодити стосунки з іншими.</OskarCustomChildhood.description>
+	<OskarCustomChildhood.title>арт-раб</OskarCustomChildhood.title>
+	<OskarCustomChildhood.titleFemale>арт-раб</OskarCustomChildhood.titleFemale>
+	<OskarCustomChildhood.titleShort>артист</OskarCustomChildhood.titleShort>
+	<OskarCustomChildhood.titleShortFemale>артист</OskarCustomChildhood.titleShortFemale>
+	<TynanCustomAdulthood.description>[PAWN_nameDef] була незалежною грою розробник.\n\nПісля раннього успіху кар'єра [PAWN_possessive] швидко перетворилася на цирк помилкових ідей, невдалих угод і відчайдушних невдалих піар-трюків.</TynanCustomAdulthood.description>
+	<TynanCustomAdulthood.title>розробник ігор</TynanCustomAdulthood.title>
+	<TynanCustomAdulthood.titleFemale>розробник ігор</TynanCustomAdulthood.titleFemale>
+	<TynanCustomAdulthood.titleShort>розробник ігор</TynanCustomAdulthood.titleShort>
+	<TynanCustomAdulthood.titleShortFemale>розробник ігор</TynanCustomAdulthood.titleShortFemale>
+	<TynanCustomChildhood.description>[PAWN_nameDef] дитинство провів, продаючи підроблені сигарети 15-річним. Сигарети часто були повні скошеної трави.</TynanCustomChildhood.description>
+	<TynanCustomChildhood.title>панк</TynanCustomChildhood.title>
+	<TynanCustomChildhood.titleShort>панк</TynanCustomChildhood.titleShort>
+	<WillCustomAdulthood.description>[PAWN_nameDef] створив складні розважальні лабіринти для еліти блискучого світу. Навіть зараз [PAWN_pronoun] не думає ні про що інше.</WillCustomAdulthood.description>
+	<WillCustomAdulthood.title>Творець лабіринтів</WillCustomAdulthood.title>
+	<WillCustomAdulthood.titleFemale>Творець лабіринтів</WillCustomAdulthood.titleFemale>
+	<WillCustomAdulthood.titleShort>Творець лабіринтів</WillCustomAdulthood.titleShort>
+	<WillCustomAdulthood.titleShortFemale>Творець лабіринтів</WillCustomAdulthood.titleShortFemale>
+	<WillCustomChildhood.description>[PAWN_nameDef] виріс у науковому таборі в мертвому світі. Батьки [PAWN_possessive] були астробіологами, які вивчали таємничі лабіринтові утворення під корою планети. [PAWN_pronoun] провів більшу частину свого часу, блукаючи цими тунелями, розмірковуючи, яка потойбічна сутність могла їх створити.</WillCustomChildhood.description>
+	<WillCustomChildhood.title>дитина лабіринту</WillCustomChildhood.title>
+	<WillCustomChildhood.titleShort>дитина лабіринту</WillCustomChildhood.titleShort>
+</LanguageData>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<WandererJoins.questDescriptionRules.rulesStrings>
+		<li>questDescription-&gt;</li>
+	</WandererJoins.questDescriptionRules.rulesStrings>
+	<WandererJoins.questNameRules.rulesStrings>
+		<li>questName-&gt;Wanderer приєднується</li>
+	</WandererJoins.questNameRules.rulesStrings>
+</LanguageData>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Alpaca.label>альпака</Alpaca.label>
+	<Alpaca.description>Середнього розміру копитна тварина, тісно пов'язана з ламою, альпака зазвичай вирощується заради своєї надзвичайно м'якої та теплоізоляційної вовни. Альпак також використовували як тяглових тварин, оскільки вони перевозили вантажі по складних гірських стежках стародавньої Південної Америки.</Alpaca.description>
+	<Alpaca.tools.left_hoof.label>ліва копито</Alpaca.tools.left_hoof.label>
+	<Alpaca.tools.left_hoof.labelNoLocation>копит</Alpaca.tools.left_hoof.labelNoLocation>
+	<Alpaca.tools.right_hoof.label>права копито</Alpaca.tools.right_hoof.label>
+	<Alpaca.tools.right_hoof.labelNoLocation>копит</Alpaca.tools.right_hoof.labelNoLocation>
+	<Alpaca.tools.head.label>голова</Alpaca.tools.head.label>
+	<Capybara.label>капібара</Capybara.label>
+	<Capybara.description>Найбільший природний гризун, капібара добре пристосована до вологих джунглів.</Capybara.description>
+	<Capybara.tools.left_claw.label>ліва лапа</Capybara.tools.left_claw.label>
+	<Capybara.tools.left_claw.labelNoLocation>кіготь</Capybara.tools.left_claw.labelNoLocation>
+	<Capybara.tools.right_claw.label>права лапа</Capybara.tools.right_claw.label>
+	<Capybara.tools.right_claw.labelNoLocation>кіготь</Capybara.tools.right_claw.labelNoLocation>
+	<Capybara.tools.head.label>голова</Capybara.tools.head.label>
+	<Megasloth.label>мегас</Megasloth.label>
+	<Megasloth.description>Гігантський, одинакий травоїдний з двома величезними кігтями для відлякування загроз. Довго вимерлий після того, як його винищили корінні жителі американського континенту Землі, мегаслота пізніше був відновлений за допомогою розвиненого клонування та штучних маток. Його товста шкіра надзвичайно міцна та теплоізоляційна, і з неї виготовляють чудову шкіру для одягу для холодної погоди. Він мирний, якщо його залишити в спокої, але роздере будь-кого, хто потривожить його, своїми гігантськими кігтями.</Megasloth.description>
+	<Megasloth.tools.left_claw.label>ліва лапа</Megasloth.tools.left_claw.label>
+	<Megasloth.tools.left_claw.labelNoLocation>кіготь</Megasloth.tools.left_claw.labelNoLocation>
+	<Megasloth.tools.right_claw.label>права лапа</Megasloth.tools.right_claw.label>
+	<Megasloth.tools.right_claw.labelNoLocation>кіготь</Megasloth.tools.right_claw.labelNoLocation>
+	<Megasloth.tools.head.label>голова</Megasloth.tools.head.label>
+	<Sheep.label>вівця</Sheep.label>
+	<Sheep.description>Вівчарство практикується на більшій частині населених світах, проте лише нещодавно його було впроваджено на окраїнних світах. Домашні вівці є відносно невеликими травоїдними тваринами, зазвичай із жовтуватою вовною та середнього розміру рогами.</Sheep.description>
+	<Sheep.tools.head.label>голова</Sheep.tools.head.label>
+	<Sheep.tools.left_hoof.label>ліва копито</Sheep.tools.left_hoof.label>
+	<Sheep.tools.left_hoof.labelNoLocation>копит</Sheep.tools.left_hoof.labelNoLocation>
+	<Sheep.tools.right_hoof.label>права копито</Sheep.tools.right_hoof.label>
+	<Sheep.tools.right_hoof.labelNoLocation>копит</Sheep.tools.right_hoof.labelNoLocation>
+</LanguageData>

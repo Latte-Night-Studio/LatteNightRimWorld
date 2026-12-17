@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Adaptation.label>відновлення</Adaptation.label>
+	<Adaptation.valueFormat>{0} днів</Adaptation.valueFormat>
+	<ColonistMood.label>настрій</ColonistMood.label>
+	<FreeColonists.label>вільні колоністи</FreeColonists.label>
+	<PopAdaptation.label>поп-відновлення</PopAdaptation.label>
+	<PopAdaptation.valueFormat>{0} днів</PopAdaptation.valueFormat>
+	<PopIntent.label>поп-намір x10</PopIntent.label>
+	<PopIntent.valueFormat>{0} днів</PopIntent.valueFormat>
+	<Prisoners.label>в'язні</Prisoners.label>
+	<ThreatPoints.label>розваги /10</ThreatPoints.label>
+	<ThreatPoints.valueFormat>{0} балів</ThreatPoints.valueFormat>
+	<Wealth_Buildings.label>багатство (будівлі)</Wealth_Buildings.label>
+	<Wealth_Items.label>багатство (предмети)</Wealth_Items.label>
+	<Wealth_Pawns.label>багатство (істоти)</Wealth_Pawns.label>
+	<Wealth_Total.label>багатство (загалом)</Wealth_Total.label>
+</LanguageData>

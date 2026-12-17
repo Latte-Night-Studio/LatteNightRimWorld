@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Barn.label>сарай</Barn.label>
+	<Barracks.label>казарма</Barracks.label>
+	<Bedroom.label>спальня</Bedroom.label>
+	<DiningRoom.label>їдальня кімната</DiningRoom.label>
+	<Hospital.label>лікарня</Hospital.label>
+	<Kitchen.label>кухня</Kitchen.label>
+	<Laboratory.label>лабораторія</Laboratory.label>
+	<None.label>немає</None.label>
+	<PrisonBarracks.label>тюремні бараки</PrisonBarracks.label>
+	<PrisonCell.label>тюремна камера</PrisonCell.label>
+	<RecRoom.label>кімната відпочинку</RecRoom.label>
+	<Room.label>кімната</Room.label>
+	<Storeroom.label>кладова</Storeroom.label>
+	<Tomb.label>гробниця</Tomb.label>
+	<Workshop.label>майстерня</Workshop.label>
+</LanguageData>

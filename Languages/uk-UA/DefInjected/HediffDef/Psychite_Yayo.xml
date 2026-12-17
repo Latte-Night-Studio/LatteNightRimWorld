@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<PsychiteAddiction.label>психічна залежність</PsychiteAddiction.label>
+	<PsychiteAddiction.description>Хімічна залежність від психіки. Довготривала присутність психіки спричинила неврологічну адаптацію на клітинному рівні, тому мозок більше не може нормально функціонувати без препарату.\n\nБез регулярних доз психіки від таких наркотиків, як флейк або яйо, почнуться симптоми відміни. Однак тривале утримання змусить мозок адаптуватися до свого нормального стану, усуваючи залежність.</PsychiteAddiction.description>
+	<PsychiteAddiction.stages.withdrawal.label>вилучення</PsychiteAddiction.stages.withdrawal.label>
+	<PsychiteTolerance.label>психічна толерантність</PsychiteTolerance.label>
+	<PsychiteTolerance.description>Вироблена толерантність до психіки. Чим сильнішою є ця толерантність, тим більше наркотиків на основі психоактивних речовин, таких як яйо або флейк, потрібно, щоб отримати той самий ефект.</PsychiteTolerance.description>
+	<PsychiteTolerance.stages.small.label>невеликий</PsychiteTolerance.stages.small.label>
+	<PsychiteTolerance.stages.large.label>великий</PsychiteTolerance.stages.large.label>
+	<PsychiteTolerance.stages.massive.label>великий</PsychiteTolerance.stages.massive.label>
+	<YayoHigh.label>під дією яйо</YayoHigh.label>
+	<YayoHigh.description>Активне яйо в крові. Створює інтенсивну ейфорію.</YayoHigh.description>
+	<YayoHigh.labelNoun>стан під яйо</YayoHigh.labelNoun>
+</LanguageData>

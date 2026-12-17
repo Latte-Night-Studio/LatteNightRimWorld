@@ -1,0 +1,1296 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AbandonedChild30.description>[PAWN_nameDef] був кмітливим, кумедним дитиною. Одного разу [PAWN_pronoun] заблукав на [PAWN_possessive] заможних батьків і зрештою був втрачений на нібито невикористаному складі руди. Завдяки технології клонування батьки [PAWN_possessive] вирішили, що час на пошуки [PAWN_objective] краще витратити на клонування кращого сина.</AbandonedChild30.description>
+	<AbandonedChild30.title>Покинута дитина</AbandonedChild30.title>
+	<AbandonedChild30.titleShort>Покинута</AbandonedChild30.titleShort>
+	<AbandonedChild30.titleShortFemale>Покинута</AbandonedChild30.titleShortFemale>
+	<AbandonedOrphan61.description>Покинута при народженні, молода [PAWN_nameDef] почала [PAWN_possessive] життя в дитячий притулок.\n\nНегідник і негідник, [PAWN_pronoun] став спритним порушником спокою.</AbandonedOrphan61.description>
+	<AbandonedOrphan61.title>покинута сирота</AbandonedOrphan61.title>
+	<AbandonedOrphan61.titleFemale>покинута сирота</AbandonedOrphan61.titleFemale>
+	<AbandonedOrphan61.titleShort>сирота</AbandonedOrphan61.titleShort>
+	<Abductee43.description>[PAWN_nameDef] був викрадений у молодому віці та змушений виконувати чорну роботу на піратському кораблі.</Abductee43.description>
+	<Abductee43.title>викрадений</Abductee43.title>
+	<Abductee43.titleFemale>викрадений</Abductee43.titleFemale>
+	<Abductee43.titleShort>викрадений</Abductee43.titleShort>
+	<Abductee43.titleShortFemale>викрадений</Abductee43.titleShortFemale>
+	<Abductee7.description>[PAWN_nameDef] був викрадений ксенолюдьми, коли [PAWN_pronoun] був ще дитиною. Вони експериментували на [PAWN_objective], щоб зрозуміти генетичну структуру [PAWN_possessive].\n\nКоли [PAWN_pronoun] підріс, [PAWN_nameDef] виріс трохи занадто великим і сильним для викрадачів [PAWN_possessive] і втік.</Abductee7.description>
+	<Abductee7.title>викрадений</Abductee7.title>
+	<Abductee7.titleFemale>викрадений</Abductee7.titleFemale>
+	<Abductee7.titleShort>викрадений</Abductee7.titleShort>
+	<Abductee7.titleShortFemale>викрадений</Abductee7.titleShortFemale>
+	<AcademyStudent58.description>[PAWN_nameDef] ходив до школи як хороший простір курсант би. [PAWN_pronoun] був дуже високим і був відомий своєю гарною зовнішністю [PAWN_possessive]. \n\nХоча [PAWN_pronoun] хвилювався більше про зачіску [PAWN_possessive], ніж про оцінки [PAWN_possessive], [PAWN_pronoun] все ж якось склав випускні іспити.</AcademyStudent58.description>
+	<AcademyStudent58.title>академія студент</AcademyStudent58.title>
+	<AcademyStudent58.titleFemale>академія студент</AcademyStudent58.titleFemale>
+	<AcademyStudent58.titleShort>студент</AcademyStudent58.titleShort>
+	<AcademyStudent58.titleShortFemale>студент</AcademyStudent58.titleShortFemale>
+	<AccursedChild88.description>[PAWN_nameDef] народився на піку місячного затемнення. Старійшини оголосили [PAWN_objective] дитиною темряви та взяли [PAWN_objective] під свою опіку.\n\n[PAWN_possessive] все дитинство було присвячене вивченню звичаїв і ритуалів людей [PAWN_possessive] - до дня покликання.</AccursedChild88.description>
+	<AccursedChild88.title>проклятий дитина</AccursedChild88.title>
+	<AccursedChild88.titleShort>проклятий</AccursedChild88.titleShort>
+	<AccursedChild88.titleShortFemale>проклятий</AccursedChild88.titleShortFemale>
+	<AdventuringChild30.description>[PAWN_nameDef] був вихований, щоб стати інженером. Роками [PAWN_pronoun] планував сховатися на вантажному кораблі та розпочати нове, більш сповнене пригод життя.\n\nОдного разу вночі, після того як батьки [PAWN_possessive] заснули, [PAWN_pronoun] вдалося пробратися на борт вантажного судна перед тим, як воно вийшло з порту.</AdventuringChild30.description>
+	<AdventuringChild30.title>пригоди дитина</AdventuringChild30.title>
+	<AdventuringChild30.titleShort>авантюрист</AdventuringChild30.titleShort>
+	<AdventuringChild30.titleShortFemale>авантюрист</AdventuringChild30.titleShortFemale>
+	<AdventurousYouth70.description>[PAWN_nameDef] досліджував великий маєток сім'ї [PAWN_possessive], відкриваючи маленькі природні чудеса, приховані в сусідніх катакомбах, річках і печерах.\n\nУ [PAWN_possessive] підлітковому віці [PAWN_nameDef] нажив собі численних ворогів</AdventurousYouth70.description>
+	<AdventurousYouth70.title>авантюрний юнак</AdventurousYouth70.title>
+	<AdventurousYouth70.titleShort>авантюрист</AdventurousYouth70.titleShort>
+	<AdventurousYouth70.titleShortFemale>авантюрист</AdventurousYouth70.titleShortFemale>
+	<AmateurAstronomer77.description>[PAWN_nameDef] захоплювався астрономією. [PAWN_pronoun] проводив години, дивлячись на планети та туманності через телескоп [PAWN_possessive]. \n\n[PAWN_pronoun] приписують відкриття невеликої комети, яка через роки зіткнеться з сусіднім місяцем і порушить там видобуток.</AmateurAstronomer77.description>
+	<AmateurAstronomer77.title>аматор астроном</AmateurAstronomer77.title>
+	<AmateurAstronomer77.titleFemale>аматор астроном</AmateurAstronomer77.titleFemale>
+	<AmateurAstronomer77.titleShort>астроном</AmateurAstronomer77.titleShort>
+	<AmateurAstronomer77.titleShortFemale>астроном</AmateurAstronomer77.titleShortFemale>
+	<AmateurBotanist79.description>Проводячи багато літ, повзаючи крізь бруд, [PAWN_nameDef] виявив, що [PAWN_pronoun] має досить зелений великий палець. Замість того, щоб навчитися готувати їжу, [PAWN_pronoun] виріс, [PAWN_pronoun] просто ріс усе більше і більше.</AmateurBotanist79.description>
+	<AmateurBotanist79.title>ботанік-любитель</AmateurBotanist79.title>
+	<AmateurBotanist79.titleShort>ботанік</AmateurBotanist79.titleShort>
+	<AmateurEngineer3.description>[PAWN_nameDef] виріс у сім'ї військового та інженерного досвіду. [PAWN_pronoun] хотів приєднатися до армії, але батькові [PAWN_possessive] ця ідея не сподобалася, тому інтерес [PAWN_possessive] звернувся до великих літальних апаратів та інженерних робіт. [PAWN_pronoun] таємно сподівався, що одного разу це призведе [PAWN_objective] до галактичних досліджень.</AmateurEngineer3.description>
+	<AmateurEngineer3.title>інженер-любитель</AmateurEngineer3.title>
+	<AmateurEngineer3.titleFemale>інженер-любитель</AmateurEngineer3.titleFemale>
+	<AmateurEngineer3.titleShort>інженер</AmateurEngineer3.titleShort>
+	<AmateurEngineer3.titleShortFemale>інженер</AmateurEngineer3.titleShortFemale>
+	<AngryStudent88.description>[PAWN_nameDef], навчений для [PAWN_possessive], мріє працювати в місцевій раді рідного міста [PAWN_possessive].\n\nЗ причин [PAWN_pronoun] так і не зрозумів, [PAWN_pronoun] безжально знущався з боку однокласників [PAWN_possessive]. [PAWN_pronoun] вирішив придушити лють [PAWN_possessive].</AngryStudent88.description>
+	<AngryStudent88.title>Злий студент</AngryStudent88.title>
+	<AngryStudent88.titleFemale>Злий студент</AngryStudent88.titleFemale>
+	<AngryStudent88.titleShort>студент</AngryStudent88.titleShort>
+	<AngryStudent88.titleShortFemale>студент</AngryStudent88.titleShortFemale>
+	<AnimalCaretaker20.description>Народжений на середньовічній фермі, [PAWN_nameDef] отримав завдання піклуватися про домашніх тварин. [PAWN_pronoun] полюбив їх.\n\nЗ часом [PAWN_pronoun] навчився приборкувати диких тварин. [PAWN_pronoun] мріяв одного разу зустріти трамбо та приручити його.</AnimalCaretaker20.description>
+	<AnimalCaretaker20.title>доглядач за тваринами</AnimalCaretaker20.title>
+	<AnimalCaretaker20.titleFemale>доглядач за тваринами</AnimalCaretaker20.titleFemale>
+	<AnimalCaretaker20.titleShort>доглядач</AnimalCaretaker20.titleShort>
+	<AnimalCaretaker20.titleShortFemale>доглядач</AnimalCaretaker20.titleShortFemale>
+	<AnimalLabTech39.description>[PAWN_nameDef] працював техніком у лабораторії, вивчаючи тварин.\n\n[PAWN_pronoun] витрачав [PAWN_possessive] днів на догляд за тваринами та прибирання за ними. [PAWN_pronoun] мріяв одного разу мати [PAWN_possessive] власну лабораторію.</AnimalLabTech39.description>
+	<AnimalLabTech39.title>лабораторія тварин</AnimalLabTech39.title>
+	<AnimalLabTech39.titleShort>лабораторія</AnimalLabTech39.titleShort>
+	<AntisocialChild83.description>[PAWN_nameDef] не мав типових соціальних навичок і уникав соціальної взаємодії.\n\n[PAWN_pronoun] отримував задоволення лише від постійної роботи. [PAWN_pronoun] особливо не любив спілкуватися з надто творчими або відкритими людьми.</AntisocialChild83.description>
+	<AntisocialChild83.title>асоціальна дитина</AntisocialChild83.title>
+	<AntisocialChild83.titleShort>асоціальна</AntisocialChild83.titleShort>
+	<AntisocialChild83.titleShortFemale>асоціальна</AntisocialChild83.titleShortFemale>
+	<ApocalypseChild23.description>[PAWN_nameDef] провів дитинство [PAWN_possessive] у постапокаліптичному світі. [PAWN_pronoun] боровся за виживання з юних років на планеті, де довіри не існувало.\n\n[PAWN_pronoun] казав усім, що [PAWN_pronoun] не пощастило.</ApocalypseChild23.description>
+	<ApocalypseChild23.title>Дитину апокаліпсису</ApocalypseChild23.title>
+	<ApocalypseChild23.titleShort>апокаліпсису</ApocalypseChild23.titleShort>
+	<ApprenticeOracle83.description>[PAWN_nameDef] було обрано в ранньому віці старійшинами села для збереження священні ритуали Оракула.\n\nНестримно допитлива дитина, [PAWN_nameDef] спричинила релігійну кризу для племені [PAWN_possessive], коли [PAWN_pronoun] випадково клацнув перемикачем, щоб відкрити «гробниці» Богів — криптосонні скриньки, населені декількома дуже заплутаними предки.</ApprenticeOracle83.description>
+	<ApprenticeOracle83.title>учень-оракул</ApprenticeOracle83.title>
+	<ApprenticeOracle83.titleShort>оракул</ApprenticeOracle83.titleShort>
+	<ApprenticeSmith37.description>[PAWN_nameDef] виріс, допомагаючи в [PAWN_possessive] кузні батька.\n\nВони були одними з останніх ковалів на планеті, які використовували традиційні методи ковальства. Вони навіть самі збирають деякі матеріали.\n\nІноді, після роботи, [PAWN_nameDef] вправлявся у використанні кованих мечів [PAWN_pronoun].</ApprenticeSmith37.description>
+	<ApprenticeSmith37.title>учень коваль</ApprenticeSmith37.title>
+	<ApprenticeSmith37.titleFemale>учень коваль</ApprenticeSmith37.titleFemale>
+	<ApprenticeSmith37.titleShort>учень</ApprenticeSmith37.titleShort>
+	<ApprenticeSmith37.titleShortFemale>учень</ApprenticeSmith37.titleShortFemale>
+	<ArtfulDodger78.description>[PAWN_nameDef] виріс в одному з урбсвітів і мусив піклуватися про [PAWN_objective]себе все [PAWN_possessive] життя. [PAWN_pronoun] ніколи нікому не довіряв, покладаючись на переконливість і хитрість [PAWN_possessive], щоб вижити.\n\n[PAWN_pronoun] незабаром навчився володіти вогнепальною зброєю та ножами, а також словами.</ArtfulDodger78.description>
+	<ArtfulDodger78.title>спритний ухильник</ArtfulDodger78.title>
+	<ArtfulDodger78.titleFemale>спритний ухильник</ArtfulDodger78.titleFemale>
+	<ArtfulDodger78.titleShort>ухильник</ArtfulDodger78.titleShort>
+	<ArtfulDodger78.titleShortFemale>ухильник</ArtfulDodger78.titleShortFemale>
+	<ArtisanFarmer23.description>[PAWN_nameDef] виріс на фермі ґліттерсвітній родини [PAWN_possessive]. Вони були однією з останніх ферм на планеті, які надавали перевагу традиційним методам ведення сільського господарства технологіям блискучого світу.</ArtisanFarmer23.description>
+	<ArtisanFarmer23.title>фермер-ремісник</ArtisanFarmer23.title>
+	<ArtisanFarmer23.titleFemale>фермер-ремісник</ArtisanFarmer23.titleFemale>
+	<ArtisanFarmer23.titleShort>фермер</ArtisanFarmer23.titleShort>
+	<ArtisanFarmer23.titleShortFemale>фермер</ArtisanFarmer23.titleShortFemale>
+	<ArtisticWeirdo56.description>[PAWN_nameDef] виріс у будинку поблизу гамірного мегаполісу середнього світу.\n\n[PAWN_pronoun] був талановитим у мистецтві та творчості, але часто поводився дивно, тому мав небагато друзі.</ArtisticWeirdo56.description>
+	<ArtisticWeirdo56.title>художній дивак</ArtisticWeirdo56.title>
+	<ArtisticWeirdo56.titleFemale>художній дивак</ArtisticWeirdo56.titleFemale>
+	<ArtisticWeirdo56.titleShort>дивак</ArtisticWeirdo56.titleShort>
+	<ArtisticWeirdo56.titleShortFemale>дивак</ArtisticWeirdo56.titleShortFemale>
+	<AspergersRebel13.description>[PAWN_nameDef] виріс як повстанець у колись розвиненому зовнішньому світі, зруйнованому війною.\n\n[PAWN_possessive] Синдром Аспергера означав, що [PAWN_pronoun] боровся з соціальними ситуаціями та був нездатним піклуватися, але [PAWN_pronoun] дуже швидко навчився важким навичкам, таким як дослідження та стрільба.</AspergersRebel13.description>
+	<AspergersRebel13.title>повстанець Аспергера</AspergersRebel13.title>
+	<AspergersRebel13.titleFemale>повстанець Аспергера</AspergersRebel13.titleFemale>
+	<AspergersRebel13.titleShort>повстанець</AspergersRebel13.titleShort>
+	<AspergersRebel13.titleShortFemale>повстанець</AspergersRebel13.titleShortFemale>
+	<AspiringEngineer58.description>[PAWN_nameDef] захоплювався гаджетами та штуковинами. [PAWN_pronoun] розбирав і збирав майже все, що [PAWN_pronoun] міг знайти.\n\n[PAWN_pronoun] звик ремонтувати іграшки, які приносили до [PAWN_objective] інші діти, і навіть полагодив кілька пристроїв від [PAWN_possessive] старших.</AspiringEngineer58.description>
+	<AspiringEngineer58.title>Початківець інженер</AspiringEngineer58.title>
+	<AspiringEngineer58.titleFemale>Початківець інженер</AspiringEngineer58.titleFemale>
+	<AspiringEngineer58.titleShort>майстрир</AspiringEngineer58.titleShort>
+	<AspiringEngineer58.titleShortFemale>майстрир</AspiringEngineer58.titleShortFemale>
+	<AspiringPhysicist47.description>Дочка інженер і лікар, молодість [PAWN_nameDef] була інтелектуально насиченою. Відвідавши фізичну лабораторію, [PAWN_pronoun] вирішив, що [PAWN_pronoun] хоче стати квантовим фізиком.\n\nУкушений верблюдом, скинутий конем і переслідуваний собаками, [PAWN_nameDef] розвинув страх перед тваринами.</AspiringPhysicist47.description>
+	<AspiringPhysicist47.title>прагне фізик</AspiringPhysicist47.title>
+	<AspiringPhysicist47.titleShort>студент</AspiringPhysicist47.titleShort>
+	<AspiringPhysicist47.titleShortFemale>студент</AspiringPhysicist47.titleShortFemale>
+	<AspiringPopIdol28.description>[PAWN_nameDef] навчався пісні й танцю, щоб стати наступним великим поп-ідолом. [PAWN_pronoun] виріс під опікою менеджерів компанії.\n\n[PAWN_pronoun] ніколи не знав фізичної праці, але навчився багато нового про музику та соціальний етикет.</AspiringPopIdol28.description>
+	<AspiringPopIdol28.title>податливий поп-ідол</AspiringPopIdol28.title>
+	<AspiringPopIdol28.titleShort>поп-ідол</AspiringPopIdol28.titleShort>
+	<Athlete47.description>[PAWN_nameDef] був професійним спортсменом у ранньому віці. Завдяки навичкам [PAWN_possessive] [PAWN_pronoun] зміг залишити рідний світ [PAWN_possessive] і вступити до університету науки та технологій блискучого світу.\n\nЧерез вимогливий графік і замкнутий характер [PAWN_possessive] [PAWN_pronoun] став соціально неспроможним.</Athlete47.description>
+	<Athlete47.title>спортсмен</Athlete47.title>
+	<Athlete47.titleFemale>спортсмен</Athlete47.titleFemale>
+	<Athlete47.titleShort>спортсмен</Athlete47.titleShort>
+	<Athlete47.titleShortFemale>спортсмен</Athlete47.titleShortFemale>
+	<AwkwardNerd48.description>Завжди зачарований машинами, [PAWN_nameDef] витратив [PAWN_possessive] час на вивчення робототехніки та голографії. [PAWN_pronoun] віддавав перевагу товариству наукових творінь [PAWN_possessive], а не товариству інших людей.</AwkwardNerd48.description>
+	<AwkwardNerd48.title>незграбний ботанік</AwkwardNerd48.title>
+	<AwkwardNerd48.titleFemale>незграбний ботанік</AwkwardNerd48.titleFemale>
+	<AwkwardNerd48.titleShort>ботанік</AwkwardNerd48.titleShort>
+	<AwkwardNerd48.titleShortFemale>ботанік</AwkwardNerd48.titleShortFemale>
+	<BlackjackPlayer76.description>Єдиною корисною навичкою, яку [PAWN_nameDef] отримав у [PAWN_possessive] у важкій військовій школі, був підрахунок карток. [PAWN_pronoun] накопичив багато ворогів, шахраюючи в казино, стаючи дедалі різкішим і жорстокішим із зростанням загрози відплати.\n\nКоли [PAWN_pronoun] нарешті спіймали, вони спалили половину шкіри [PAWN_possessive]. [PAWN_pronoun] більше ніколи не зіткнеться з вогнем чи насильством.</BlackjackPlayer76.description>
+	<BlackjackPlayer76.title>гравець у блекджек</BlackjackPlayer76.title>
+	<BlackjackPlayer76.titleFemale>гравець у блекджек</BlackjackPlayer76.titleFemale>
+	<BlackjackPlayer76.titleShort>гравець</BlackjackPlayer76.titleShort>
+	<BlackjackPlayer76.titleShortFemale>гравець</BlackjackPlayer76.titleShortFemale>
+	<BlacksmithsSon73.description>[PAWN_nameDef] батько володів ковальською майстернею в занедбаному районі старого міста. [PAWN_nameDef] допомагав батькові [PAWN_possessive], коли міг [PAWN_pronoun].\n\nПізніше батько [PAWN_possessive] взяв [PAWN_objective] учнем коваля і виховав [PAWN_objective] як чоловіка. [PAWN_nameDef] також взяв стрілянину як хобі.</BlacksmithsSon73.description>
+	<BlacksmithsSon73.title>Син коваля</BlacksmithsSon73.title>
+	<BlacksmithsSon73.titleFemale>Син коваля</BlacksmithsSon73.titleFemale>
+	<BlacksmithsSon73.titleShort>коваль</BlacksmithsSon73.titleShort>
+	<BlessedChild46.description>[PAWN_nameDef] народився за сприятливих обставин у духовній групі середнього світу й шанувався протягом усього дитинства [PAWN_possessive].\n\n[PAWN_pronoun] навчився піклуватися про бідних і дарувати допомагати вірним з раннього дитинства.</BlessedChild46.description>
+	<BlessedChild46.title>благословенна дитина</BlessedChild46.title>
+	<BlessedChild46.titleShort>благословен</BlessedChild46.titleShort>
+	<BlessedChild46.titleShortFemale>благословен</BlessedChild46.titleShortFemale>
+	<BodyguardTrainee54.description>[PAWN_nameDef] народився в родині відомих охоронців. [PAWN_possessive] матері Олена та Вікторія змушували [PAWN_objective] потрапляти в небезпечні ситуації, навчаючи [PAWN_objective] ставити добробут [PAWN_possessive] клієнта вище за [PAWN_possessive] власний.\n\n[PAWN_nameDef] вивчав багато трав і природних отрут, щоб допомагати [PAWN_objective] не дати клієнтам отруїтися.</BodyguardTrainee54.description>
+	<BodyguardTrainee54.title>стажер-охоронець</BodyguardTrainee54.title>
+	<BodyguardTrainee54.titleFemale>стажер-охоронець</BodyguardTrainee54.titleFemale>
+	<BodyguardTrainee54.titleShort>охоронець</BodyguardTrainee54.titleShort>
+	<BodyguardTrainee54.titleShortFemale>охоронець</BodyguardTrainee54.titleShortFemale>
+	<BoneCollector14.description>Народжений у родині мисливців за багатствами, [PAWN_nameDef] завжди мав пристрасть до давньої історії.\n\nХоча ніколи не був жорстким чи товариським хлопцем, [PAWN_pronoun] любив копатися в історичних підручниках, а також у бруді</BoneCollector14.description>
+	<BoneCollector14.title>збирач кісток</BoneCollector14.title>
+	<BoneCollector14.titleFemale>збирач кісток</BoneCollector14.titleFemale>
+	<BoneCollector14.titleShort>учень</BoneCollector14.titleShort>
+	<BoneCollector14.titleShortFemale>учень</BoneCollector14.titleShortFemale>
+	<Bookworm3.description>[PAWN_nameDef] провів [PAWN_possessive] молодість у бібліотеці, читаючи кожну книгу [PAWN_pronoun] про технічні чудеса космічних подорожей, інженерну винахідливість піонерів-космонавтів і жахливі, але захоплюючі історії про механоїдні війни. [PAWN_pronoun] поклявся, що одного дня [PAWN_pronoun] побачить ці речі для [PAWN_objective]сам.</Bookworm3.description>
+	<Bookworm3.title>книжковий хробак</Bookworm3.title>
+	<Bookworm3.titleFemale>книжковий хробак</Bookworm3.titleFemale>
+	<Bookworm3.titleShort>книжковий хробак</Bookworm3.titleShort>
+	<Bookworm3.titleShortFemale>книжковий хробак</Bookworm3.titleShortFemale>
+	<BoyScout42.description>[PAWN_nameDef] був у загоні бойскаутів у Середньому світі.\n\n[PAWN_pronoun] навчився багатьом навичкам виживання, зокрема як процвітати на свіжому повітрі та як доглядати за основними ранами.</BoyScout42.description>
+	<BoyScout42.title>бойскаут</BoyScout42.title>
+	<BoyScout42.titleFemale>бойскаут</BoyScout42.titleFemale>
+	<BoyScout42.titleShort>скаут</BoyScout42.titleShort>
+	<BoyScout42.titleShortFemale>скаут</BoyScout42.titleShortFemale>
+	<BoySoldier14.description>Війна може ніколи не змінитися, але склад персонажів змінюється.\n\nНароджений у насильницькому урбсвіті, [PAWN_nameDef] з юних років був навчений вести війни з іншими, і став досить гарним у цьому.</BoySoldier14.description>
+	<BoySoldier14.title>хлопець-солдат</BoySoldier14.title>
+	<BoySoldier14.titleFemale>хлопець-солдат</BoySoldier14.titleFemale>
+	<BoySoldier14.titleShort>солдат</BoySoldier14.titleShort>
+	<BoySoldier14.titleShortFemale>солдат</BoySoldier14.titleShortFemale>
+	<BrothelGofer84.description>Народжений у середньому світі з паровим двигуном, охопленому століттям економічної кризи, [PAWN_nameDef] пішов працювати в молодому віці. Чистка, чищення взуття, шиття - [PAWN_pronoun] робив усе. Але [PAWN_pronoun] був найбільш відомий як бордельний балакун, який доставляв усілякі афродизіаки та хімічні речовини в кімнати дівчат.</BrothelGofer84.description>
+	<BrothelGofer84.title>бордельний бордель</BrothelGofer84.title>
+	<BrothelGofer84.titleFemale>бордельний бордель</BrothelGofer84.titleFemale>
+	<BrothelGofer84.titleShort>бордель</BrothelGofer84.titleShort>
+	<BrutalThief59.description>Вироставши в банді, [PAWN_nameDef] пізнав жорстокість вулиць.\n\nЗнаючи, що прояв слабкості може бути фатальним, [PAWN_pronoun] замкнувся [PAWN_objective]відокремився від інших.</BrutalThief59.description>
+	<BrutalThief59.title>жорстокий злодій</BrutalThief59.title>
+	<BrutalThief59.titleFemale>жорстокий злодій</BrutalThief59.titleFemale>
+	<BrutalThief59.titleShort>злодій</BrutalThief59.titleShort>
+	<BrutalThief59.titleShortFemale>злодій</BrutalThief59.titleShortFemale>
+	<BunkerKid41.description>[PAWN_nameDef] ріс у підземному сховищі, чекаючи, поки радіоактивні опади вщухнуть. Багата родина [PAWN_possessive] отримала доступ до розкішного міста-бункеру, а мільярди людей загинули на поверхні.\n\nВирішивши одного разу помститися ненависному ворогу, [PAWN_nameDef] провів більшу частину часу [PAWN_possessive], вправляючись у стрільбі на [PAWN_possessive] приватних тренуваннях об'єкт.</BunkerKid41.description>
+	<BunkerKid41.title>дитина-бункер</BunkerKid41.title>
+	<BunkerKid41.titleShort>дитина-бункер</BunkerKid41.titleShort>
+	<Cadet96.description>Народжений на планеті Новий Китай, батько [PAWN_nameDef] був начальником поліції і надзвичайно суворо стежив за сином [PAWN_possessive].\n\n[PAWN_nameDef] щодня мусив виконувати вправи у військовому стилі та підтримувати кімнату [PAWN_possessive] у бездоганній чистоті, завжди напоготові для огляду. [PAWN_pronoun] почав відчувати огиду до насильства.</Cadet96.description>
+	<Cadet96.title>курсант</Cadet96.title>
+	<Cadet96.titleFemale>курсант</Cadet96.titleFemale>
+	<Cadet96.titleShort>курсант</Cadet96.titleShort>
+	<Cadet96.titleShortFemale>курсант</Cadet96.titleShortFemale>
+	<CaravanChild53.description>[PAWN_nameDef] народився на торговому судні урбсвіту від підприємливої ​​матері та відсутності батька. Народжений чоловіком, [PAWN_pronoun] не любив хлопчачих речей і весь час ліз у речі [PAWN_possessive] матері.\n\nЗрештою [PAWN_pronoun] подорожував з матір'ю [PAWN_possessive] у блискучий світ і витратив [PAWN_possessive] заощадження на тіло [PAWN_pronoun] був щасливий з.</CaravanChild53.description>
+	<CaravanChild53.title>дитиною каравану</CaravanChild53.title>
+	<CaravanChild53.titleShort>дитиною</CaravanChild53.titleShort>
+	<CaravanTraveler6.description>Народившись у сім'ї мандрівного купця, [PAWN_nameDef] отримав наставництво від батька [PAWN_possessive] щодо того, як бути торговцем. [PAWN_pronoun] часто доручали доглядати за в'ючними тваринами. Через [PAWN_possessive] кочовий спосіб життя, [PAWN_pronoun] полював і обмінював [PAWN_possessive] їжу.</CaravanTraveler6.description>
+	<CaravanTraveler6.title>мандрівник каравану</CaravanTraveler6.title>
+	<CaravanTraveler6.titleFemale>мандрівник каравану</CaravanTraveler6.titleFemale>
+	<CaravanTraveler6.titleShort>мандрівник</CaravanTraveler6.titleShort>
+	<CaravanTraveler6.titleShortFemale>мандрівник</CaravanTraveler6.titleShortFemale>
+	<CatHerder4.description>[PAWN_nameDef] допомагав батькові в [PAWN_possessive] бізнесі з розведення котів, спілкувався, пас та годував сотні коти.\n\nКоли [PAWN_pronoun] відмовився прибирати за котами, [PAWN_pronoun] був переведений до наукового відділу розведення.</CatHerder4.description>
+	<CatHerder4.title>пастух котів</CatHerder4.title>
+	<CatHerder4.titleFemale>пастух котів</CatHerder4.titleFemale>
+	<CatHerder4.titleShort>пастух</CatHerder4.titleShort>
+	<CatHerder4.titleShortFemale>пастух</CatHerder4.titleShortFemale>
+	<CaveChild17.description>[PAWN_nameDef] виріс у печері на планеті тундри та був усиновлений мандрівною групою артистів, відомих як тільки як Чарівники. Колись Чарівники були зоряною командою, розповідали [PAWN_objective] дивовижні історії про всесвіт.\n\nОдного разу Чарівники не повернулися зі сміття. Після багатьох років очікування [PAWN_nameDef] вирушив у космос, щоб знайти їх.</CaveChild17.description>
+	<CaveChild17.title>печерна дитина</CaveChild17.title>
+	<CaveChild17.titleShort>печерна дитина</CaveChild17.titleShort>
+	<ChessMaster67.description>[PAWN_nameDef] любила грати в шахи. [PAWN_pronoun] навіть отримав прізвисько [PAWN_nameDef] за деякі хитріші ходи [PAWN_possessive]. \n\n[PAWN_pronoun] ніколи не потрапляв у халепу - здебільшого тому, що [PAWN_pronoun] вмів не бути спійманим.</ChessMaster67.description>
+	<ChessMaster67.title>шахи майстер</ChessMaster67.title>
+	<ChessMaster67.titleFemale>шахи майстер</ChessMaster67.titleFemale>
+	<ChessMaster67.titleShort>шахова голова</ChessMaster67.titleShort>
+	<ChessMaster67.titleShortFemale>шахова голова</ChessMaster67.titleShortFemale>
+	<ChildKnave69.description>[PAWN_nameDef] був лжецем-дитиною короля Лотерика. [PAWN_pronoun] насолоджувався тренуваннями з дерев’яними палицями та залученням інших до ближнього бою. [PAWN_pronoun] швидко пристосувався до розпалу бою та вмів добре розповсюджувати вогонь.\n\n[PAWN_pronoun] добре служив [PAWN_possessive] лорду, доки король не загинув у нещасливому випадку.</ChildKnave69.description>
+	<ChildKnave69.title>дитина-лжец</ChildKnave69.title>
+	<ChildKnave69.titleShort>валець</ChildKnave69.titleShort>
+	<ChildOfDrifters18.description>З тих пір, як [PAWN_pronoun] був дуже маленький, [PAWN_nameDef] ніколи не знав дому за межами батьківського корабля [PAWN_possessive]. Їх кочова звивистість забезпечувала постійну зміну обстановки. [PAWN_possessive] життя часто було небезпечним, але ніколи нудним, і [PAWN_pronoun] успадкував [PAWN_possessive] бажання мандрувати.</ChildOfDrifters18.description>
+	<ChildOfDrifters18.title>дитина дрифтерів</ChildOfDrifters18.title>
+	<ChildOfDrifters18.titleShort>бродяга</ChildOfDrifters18.titleShort>
+	<ChildOfDrifters18.titleShortFemale>бродяга</ChildOfDrifters18.titleShortFemale>
+	<ChildOfGlass61.description>[PAWN_nameDef] виросла під землею на «мармуровій» планеті — пустелі радіоактивного асфальту та токсичних речовин опади.\n\nЩоб вижити на планеті, позбавленій життя, [PAWN_pronoun] мав навчитися вести підземне господарство та боротися, не витрачаючи куль.</ChildOfGlass61.description>
+	<ChildOfGlass61.title>дитина скла</ChildOfGlass61.title>
+	<ChildOfGlass61.titleShort>вижив</ChildOfGlass61.titleShort>
+	<ChildOfGlass61.titleShortFemale>вижив</ChildOfGlass61.titleShortFemale>
+	<ChildProdigy76.description>Після закінчення коледжу у віці дванадцяти років, [PAWN_nameDef] присвятив [PAWN_possessive] життя становленню безсмертний. Однак дослідження [PAWN_possessive] перетнули межу, коли [PAWN_pronoun] спробував модифікувати тіло [PAWN_possessive] за допомогою генної терапії та механічного збільшення. [PAWN_pronoun] був заарештований і засуджений до планети-в’язниці.</ChildProdigy76.description>
+	<ChildProdigy76.title>чудо-дитина</ChildProdigy76.title>
+	<ChildProdigy76.titleShort>вундеркінд</ChildProdigy76.titleShort>
+	<ChildResearcher32.description>Жахливо розумну дитину, [PAWN_nameDef], викрала корпорація блискучого світу та змусила досліджувати технології створення зброї антиматерія.\n\n[PAWN_pronoun] поклявся більше ніколи нічого не винаходити.</ChildResearcher32.description>
+	<ChildResearcher32.title>дослідник дітей</ChildResearcher32.title>
+	<ChildResearcher32.titleFemale>дослідник дітей</ChildResearcher32.titleFemale>
+	<ChildResearcher32.titleShort>дослідник</ChildResearcher32.titleShort>
+	<ChildResearcher32.titleShortFemale>дослідник</ChildResearcher32.titleShortFemale>
+	<ChildScientist30.description>Закінчивши коледж дуже молодим, [PAWN_nameDef] присвятив [PAWN_possessive] життя тому, щоб стати безсмертним. [PAWN_pronoun] був заарештований за спробу генетично модифікувати [PAWN_objective]саме.\n\nВлада звільнила [PAWN_objective] за умови, що [PAWN_pronoun] буде працювати в урядовій лабораторії з технологій космічних кораблів. [PAWN_pronoun] було дозволено продовжувати [PAWN_possessive] особисті дослідження у [PAWN_possessive] вільний час.</ChildScientist30.description>
+	<ChildScientist30.title>дитина-науковець</ChildScientist30.title>
+	<ChildScientist30.titleFemale>дитина-науковець</ChildScientist30.titleFemale>
+	<ChildScientist30.titleShort>науковець</ChildScientist30.titleShort>
+	<ChildScientist30.titleShortFemale>науковець</ChildScientist30.titleShortFemale>
+	<ChildSlave58.description>[PAWN_nameDef] народився в бідній сім'ї на Краєвому світі. [PAWN_possessive] батько продав [PAWN_objective] у рабство в молодому віці. [PAWN_pronoun] торгувався багато разів. Магнат купив [PAWN_objective] і відправив [PAWN_objective] у шахти доглядати за машинами та працювати разом з ними.</ChildSlave58.description>
+	<ChildSlave58.title>Дитина-рабиня</ChildSlave58.title>
+	<ChildSlave58.titleFemale>Дитина-рабиня</ChildSlave58.titleFemale>
+	<ChildSlave58.titleShort>раб</ChildSlave58.titleShort>
+	<ChildSlave58.titleShortFemale>раб</ChildSlave58.titleShortFemale>
+	<ChildSpy84.description>Дітей часто вважають невинними, тому вони є ідеальними шпигунами. [PAWN_nameDef] був навчений мистецтву проникнення та збору інформації, коли [PAWN_pronoun] був зовсім маленьким.\n\n[PAWN_possessive] провів роки в тилу ворога, збираючи інформацію під час жорстокої війни. Протягом цього часу [PAWN_pronoun] мав обмежені можливості для навчання.</ChildSpy84.description>
+	<ChildSpy84.title>дівчинка-шпигун</ChildSpy84.title>
+	<ChildSpy84.titleShort>шпигун</ChildSpy84.titleShort>
+	<ChildSpy84.titleShortFemale>шпигун</ChildSpy84.titleShortFemale>
+	<CircusPerformer37.description>Рісши в цирку, [PAWN_nameDef] дізнався багато цікавого. Більш цікавими, ніж м’ячі, якими жонглювали [PAWN_pronoun], були кишені [PAWN_pronoun], вибрані між виставами.\n\nПомилка з кількома вогнепальними палицями призвела до того, що [PAWN_objective] розвинув смертельний страх перед вогнем.</CircusPerformer37.description>
+	<CircusPerformer37.title>цирковий артист</CircusPerformer37.title>
+	<CircusPerformer37.titleFemale>цирковий артист</CircusPerformer37.titleFemale>
+	<CircusPerformer37.titleShort>артист</CircusPerformer37.titleShort>
+	<CircusPerformer37.titleShortFemale>артист</CircusPerformer37.titleShortFemale>
+	<ClassClown96.description>У надзвичайно конкурентному середовищі [PAWN_possessive] ґліттерсвітній школа, [PAWN_nameDef] завжди пропонував зіграти класного клоуна, щоб розвіяти напругу.\n\n[PAWN_pronoun] через це розвинулося почуття соціального відчаю, а також оцінка художньої сторони комедії.</ClassClown96.description>
+	<ClassClown96.title>класний клоун</ClassClown96.title>
+	<ClassClown96.titleShort>кумедна дитина</ClassClown96.titleShort>
+	<CloneFarmed21.description>Дітей-клонів висаджують у збагачені поживними речовинами утроби та швидко вирощують у симульованому всесвіті. Пізніше їх збирають, іноді для їжі, іноді для органів, іноді для працівників, але вони завжди одноразові.</CloneFarmed21.description>
+	<CloneFarmed21.title>вирощені на клонах</CloneFarmed21.title>
+	<CloneFarmed21.titleFemale>вирощені на клонах</CloneFarmed21.titleFemale>
+	<CloneFarmed21.titleShort>одноразові</CloneFarmed21.titleShort>
+	<CloneFarmed21.titleShortFemale>одноразові</CloneFarmed21.titleShortFemale>
+	<ColiseumCleaner54.description>Під час наслідків «Внутрішньої дестрійської війни» батьки [PAWN_possessive] були захоплені в полон, і [PAWN_pronoun] народився в рабстві. Змушений прибирати колізеї після кривавих боїв за гроші. Дивитися, чекати і вчитися. Колізей був єдиним, що [PAWN_pronoun] коли-небудь знав. Однієї ночі під час прибирання Колізею було вбито сім’ю [PAWN_possessive].</ColiseumCleaner54.description>
+	<ColiseumCleaner54.title>Прибиральник Колізею</ColiseumCleaner54.title>
+	<ColiseumCleaner54.titleFemale>Прибиральник Колізею</ColiseumCleaner54.titleFemale>
+	<ColiseumCleaner54.titleShort>Прибиральник</ColiseumCleaner54.titleShort>
+	<ColiseumCleaner54.titleShortFemale>Прибиральник</ColiseumCleaner54.titleShortFemale>
+	<Colonist22.description>У дитинстві [PAWN_pronoun] був запущений у космос у рамках програми міжзоряної колонізації.</Colonist22.description>
+	<Colonist22.title>колоніст</Colonist22.title>
+	<Colonist22.titleFemale>колоніст</Colonist22.titleFemale>
+	<Colonist22.titleShort>колоніст</Colonist22.titleShort>
+	<Colonist22.titleShortFemale>колоніст</Colonist22.titleShortFemale>
+	<ColonyKid47.description>[PAWN_nameDef] народився в родині двох лікарів у невеликій колонії. Завдяки батькам [PAWN_possessive] [PAWN_pronoun] завжди цікавився наукою та медициною.\n\n[PAWN_nameDef] ніколи не ладнав з іншими дітьми, і в результаті став замкнутим і нетовариським.</ColonyKid47.description>
+	<ColonyKid47.title>колонна дитина</ColonyKid47.title>
+	<ColonyKid47.titleShort>колонна дитина</ColonyKid47.titleShort>
+	<CommonerHeir5.description>[PAWN_nameDef] був вуличним їжаком на феодалії парсвіті.\n\n Після того, як [PAWN_pronoun] спробував вкрасти їжу з палацу, імператор, відчайдушно прагнучи отримати спадкоємця, взяв [PAWN_objective] і підготував [PAWN_objective] наступним у черзі на трон.</CommonerHeir5.description>
+	<CommonerHeir5.title>звичайний спадкоємець</CommonerHeir5.title>
+	<CommonerHeir5.titleFemale>звичайний спадкоємець</CommonerHeir5.titleFemale>
+	<CommonerHeir5.titleShort>спадкоємець</CommonerHeir5.titleShort>
+	<CommonerHeir5.titleShortFemale>спадкоємець</CommonerHeir5.titleShortFemale>
+	<Computer80.description>Як дитина, [PAWN_nameDef] створила складні алгоритми. [PAWN_pronoun] використовувався як "людський комп'ютер" протягом більшої частини дитинства [PAWN_possessive]. Це залишило [PAWN_objective] соціально незграбним і досить худим.\n\n Незважаючи на одиночне ув'язнення, [PAWN_nameDef] розвинув велику уяву, щоб зайняти [PAWN_possessive] час простою.</Computer80.description>
+	<Computer80.title>комп'ютер</Computer80.title>
+	<Computer80.titleShort>комп'ютер</Computer80.titleShort>
+	<ComputerGeek62.description>[PAWN_nameDef] провів більшу частину дитинства [PAWN_possessive] на [PAWN_possessive] комп’ютер, друкуючи, ніколи не знаючи, коли встати й поїсти.\n\n[PAWN_pronoun] мав дуже вузький інтерес: злом протоколів безпеки криптосну.</ComputerGeek62.description>
+	<ComputerGeek62.title>комп’ютерщик</ComputerGeek62.title>
+	<ComputerGeek62.titleFemale>комп’ютерщик</ComputerGeek62.titleFemale>
+	<ComputerGeek62.titleShort>гік</ComputerGeek62.titleShort>
+	<ComputerGeek62.titleShortFemale>гік</ComputerGeek62.titleShortFemale>
+	<ConstructionGrunt84.description>Ріс у [PAWN_possessive] лабораторії батька, [PAWN_nameDef] отримав життя інтелектуальної еліти. [PAWN_pronoun] отримав усе, чого [PAWN_pronoun] бажав, і ціна ніколи не була об'єктом.\n\nОднак [PAWN_nameDef] не брав участі в наданій йому розкоші. Замість цього [PAWN_pronoun] займався більш фізичною та - в очах [PAWN_possessive] батька - роботою нижчого класу.</ConstructionGrunt84.description>
+	<ConstructionGrunt84.title>будівництво</ConstructionGrunt84.title>
+	<ConstructionGrunt84.titleFemale>будівництво</ConstructionGrunt84.titleFemale>
+	<ConstructionGrunt84.titleShort>будівельник</ConstructionGrunt84.titleShort>
+	<ConstructionGrunt84.titleShortFemale>будівельник</ConstructionGrunt84.titleShortFemale>
+	<CoreDilettante33.description>[PAWN_nameDef] провів роки становлення [PAWN_possessive] у блискучому світі в центральному регіоні, де друзі [PAWN_pronoun] і [PAWN_possessive] жили життям пустого задоволення.\n\nКоли [PAWN_pronoun] підріс, [PAWN_pronoun] почав знаходити легке життя невиправданим. [PAWN_pronoun] вирішив шукати складніший шлях.</CoreDilettante33.description>
+	<CoreDilettante33.title>основний дилетант</CoreDilettante33.title>
+	<CoreDilettante33.titleFemale>основний дилетант</CoreDilettante33.titleFemale>
+	<CoreDilettante33.titleShort>дилетант</CoreDilettante33.titleShort>
+	<CoreDilettante33.titleShortFemale>дилетант</CoreDilettante33.titleShortFemale>
+	<CoreworldStudent50.description>Народжений чоловіком на ім'я Алекс, [PAWN_nameDef] не дуже добре поєднувався з іншими хлопцями. У дитинстві [PAWN_pronoun] віддавав перевагу творчим заняттям, таким як створення ювелірних виробів, а не спорту. [PAWN_pronoun] відчув, що [PAWN_pronoun] має неправильний корпус. На щастя, [PAWN_possessive] родина та друзі підтримали [PAWN_possessive] зміну статі; у підлітковому віці [PAWN_pronoun] перенесла операцію, щоб стати жінкою.</CoreworldStudent50.description>
+	<CoreworldStudent50.title>студентка ядросвіту</CoreworldStudent50.title>
+	<CoreworldStudent50.titleFemale>студентка ядросвіту</CoreworldStudent50.titleFemale>
+	<CoreworldStudent50.titleShort>студент</CoreworldStudent50.titleShort>
+	<CoreworldStudent50.titleShortFemale>студент</CoreworldStudent50.titleShortFemale>
+	<CorpBredStudent54.description>[PAWN_nameDef] був створений, щоб стати керівником корпорації з дослідження космосу, яка володіла рідною планетою [PAWN_possessive]. Сім'я [PAWN_possessive] працювала в цій корпорації протягом чотирьох поколінь.\n\nУ п'ять років [PAWN_pronoun] вступив до корпоративної академії, де [PAWN_pronoun] навчився відданості та безжалісності. [PAWN_nameDef] відзначився у пошуку дипломатичних рішень там, де іншим було б потрібне насильство.</CorpBredStudent54.description>
+	<CorpBredStudent54.title>корпоративний студент</CorpBredStudent54.title>
+	<CorpBredStudent54.titleFemale>корпоративний студент</CorpBredStudent54.titleFemale>
+	<CorpBredStudent54.titleShort>студент</CorpBredStudent54.titleShort>
+	<CorpBredStudent54.titleShortFemale>студент</CorpBredStudent54.titleShortFemale>
+	<CorporateSlave22.description>[PAWN_nameDef] виріс у колонії, що належала великій блискучій світовій корпорації. Усі діти мали пристрої віртуальної реальності, прикріплені силою, і їх виховували в жорстокому цифровому світі.\n\nПостійно змушений воювати з іншими заради розваги багатих, збройна гра та тактика стали центром всесвіту [PAWN_nameDef].</CorporateSlave22.description>
+	<CorporateSlave22.title>корпоративний раб</CorporateSlave22.title>
+	<CorporateSlave22.titleFemale>корпоративний раб</CorporateSlave22.titleFemale>
+	<CorporateSlave22.titleShort>солдат</CorporateSlave22.titleShort>
+	<CorporateSlave22.titleShortFemale>солдат</CorporateSlave22.titleShortFemale>
+	<CorpStudent95.description>Де Діон був вирощений, щоб стати виконавчим директором великої космічної торгівлі корпорація, яка володіла рідною планетою [PAWN_possessive]. Сім’я [PAWN_possessive] працювала в цій корпорації протягом семи поколінь.\n\nУ шість років [PAWN_pronoun] почав навчатися в корпоративній академії, де [PAWN_pronoun] став вірним послідовником і безжальним керівником.</CorpStudent95.description>
+	<CorpStudent95.title>корпоративний студент</CorpStudent95.title>
+	<CorpStudent95.titleFemale>корпоративний студент</CorpStudent95.titleFemale>
+	<CorpStudent95.titleShort>студент</CorpStudent95.titleShort>
+	<CorpStudent95.titleShortFemale>студент</CorpStudent95.titleShortFemale>
+	<CountryChild95.description>[PAWN_nameDef] виріс боятися Бога і любити [PAWN_possessive] країну. [PAWN_pronoun] був справжньою дитиною з глухих лісів. [PAWN_pronoun] завжди наполегливо працював, щоб заслужити повагу, а не вимагати її.</CountryChild95.description>
+	<CountryChild95.title>сільська дитина</CountryChild95.title>
+	<CountryChild95.titleShort>живий малюк</CountryChild95.titleShort>
+	<CountryChild95.titleShortFemale>живий малюк</CountryChild95.titleShortFemale>
+	<CowFarmer39.description>[PAWN_nameDef] виріс на межовому світі під тиранією батька [PAWN_possessive], який змушував [PAWN_objective] щодня працювати на фермі. [PAWN_pronoun] мріяв втекти від батька [PAWN_possessive] і досліджувати всесвіт.\n\nОдного дня, коли торговий корабель був над головою, [PAWN_pronoun] сховався серед товарів у пускових капсулах і втік у космос.</CowFarmer39.description>
+	<CowFarmer39.title>корівник</CowFarmer39.title>
+	<CowFarmer39.titleFemale>корівник</CowFarmer39.titleFemale>
+	<CowFarmer39.titleShort>фермер</CowFarmer39.titleShort>
+	<CowFarmer39.titleShortFemale>фермер</CowFarmer39.titleShortFemale>
+	<CrimeBossChild39.description>[PAWN_nameDef] був усиновлений дитина відомого кримінального авторитета. [PAWN_pronoun] навчили всім аспектам сімейного бізнесу, від контрабанди до винахідливих способів убивства.\n\nКоли на сім'ю напали, [PAWN_possessive] батько наказав [PAWN_objective] сховатися в таємному сховищі криптосну.</CrimeBossChild39.description>
+	<CrimeBossChild39.title>дитина злочинного боса</CrimeBossChild39.title>
+	<CrimeBossChild39.titleShort>дитина-злочинець</CrimeBossChild39.titleShort>
+	<CuriousChild33.description>[PAWN_nameDef] більше цікавився системами та моделями світу, а не його мешканцями. [PAWN_possessive] постраждали соціальні навички.\n\n[PAWN_nameDef] зрозумів, що всі речі є частиною цілого, і знищити частину означало б знищити все.</CuriousChild33.description>
+	<CuriousChild33.title>цікава дитина</CuriousChild33.title>
+	<CuriousChild33.titleShort>цікавий</CuriousChild33.titleShort>
+	<CuriousChild33.titleShortFemale>цікавий</CuriousChild33.titleShortFemale>
+	<DataDecoder39.description>Народжений на блискучому світі, [PAWN_nameDef] дуже цікавився процесом документування інформації і швидко став старшим записувачем Гліттерпедії.\n\n[PAWN_pronoun] був ефективним у самонавчанні, але [PAWN_pronoun] не вистачало соціального досвіду.</DataDecoder39.description>
+	<DataDecoder39.title>декодер даних</DataDecoder39.title>
+	<DataDecoder39.titleFemale>декодер даних</DataDecoder39.titleFemale>
+	<DataDecoder39.titleShort>декодер</DataDecoder39.titleShort>
+	<DataDecoder39.titleShortFemale>декодер</DataDecoder39.titleShortFemale>
+	<DedicatedStudent12.description>Дитину багатого фабриканта, [PAWN_nameDef] балували змалку. [PAWN_pronoun] розвинув прихильність до читання та мистецтва, а також відразу до чорних справ.\n\nРеволюція поставила бізнес [PAWN_possessive] батька під державний контроль. Безгрошів’я, [PAWN_nameDef] наполегливо працював, щоб завершити освіту [PAWN_possessive].</DedicatedStudent12.description>
+	<DedicatedStudent12.title>відданий студент</DedicatedStudent12.title>
+	<DedicatedStudent12.titleFemale>відданий студент</DedicatedStudent12.titleFemale>
+	<DedicatedStudent12.titleShort>студент</DedicatedStudent12.titleShort>
+	<DedicatedStudent12.titleShortFemale>студент</DedicatedStudent12.titleShortFemale>
+	<DesertRat47.description>[PAWN_nameDef] народився в племені пустельних аскетів, які блукали нескінченними пустелями.\n\nВони шукали міфічну субстанцію, яка, на їхню думку, могла звільнити їх від невігластва через психоделічного одкровення - і розпочне новий період міжзоряного миру.</DesertRat47.description>
+	<DesertRat47.title>пустельний щур</DesertRat47.title>
+	<DesertRat47.titleShort>пустельний щур</DesertRat47.titleShort>
+	<DiplomatsChild97.description>[PAWN_nameDef] народився в дипломатичній сім'ї.\n\nЧасто подорожуючи, [PAWN_pronoun] навчався вдома і бачив світ переважно через комп'ютер.</DiplomatsChild97.description>
+	<DiplomatsChild97.title>дипломат планета дитини</DiplomatsChild97.title>
+	<DiplomatsChild97.titleShort>дипломат</DiplomatsChild97.titleShort>
+	<DiplomatsChild97.titleShortFemale>дипломат</DiplomatsChild97.titleShortFemale>
+	<DisasterSurvivor29.description>[PAWN_nameDef] зіткнулася з маленьким місяцем. Усе, що [PAWN_pronoun] знав як дім, було знищено, і вся родина [PAWN_possessive] загинула. [PAWN_pronoun] був залишений у руїнах напризволяще про [PAWN_objective]сам.</DisasterSurvivor29.description>
+	<DisasterSurvivor29.title>Того, хто пережив катастрофу</DisasterSurvivor29.title>
+	<DisasterSurvivor29.titleFemale>Того, хто пережив катастрофу</DisasterSurvivor29.titleFemale>
+	<DisasterSurvivor29.titleShort>вижив</DisasterSurvivor29.titleShort>
+	<DisasterSurvivor29.titleShortFemale>вижив</DisasterSurvivor29.titleShortFemale>
+	<DisasterSurvivor65.description>[PAWN_nameDef], було вирвано з корінням, коли мародери напали на сімейну ферму [PAWN_possessive], знищуючи техніку та вбиваючи як робітників, так і звірів.\n\nПісля смерті з усього, що знав [PAWN_pronoun], [PAWN_pronoun] був залишений у руїнах, щоб піклуватися про [PAWN_objective]сам.</DisasterSurvivor65.description>
+	<DisasterSurvivor65.title>Того, хто пережив катастрофу</DisasterSurvivor65.title>
+	<DisasterSurvivor65.titleFemale>Того, хто пережив катастрофу</DisasterSurvivor65.titleFemale>
+	<DisasterSurvivor65.titleShort>вижив</DisasterSurvivor65.titleShort>
+	<DisasterSurvivor65.titleShortFemale>вижив</DisasterSurvivor65.titleShortFemale>
+	<DiscardedYouth93.description>[PAWN_nameDef] виріс ізольовано на сміттєвій планеті. Звалище для навколишніх блискучих світів, це був суворий дім. У дитинстві [PAWN_pronoun] смоктав кран викинутого дозатора живильної пасти для комфорту.\n\nУ цих безвихідних обставинах, незважаючи ні на що, [PAWN_pronoun] вижив - і процвітав.</DiscardedYouth93.description>
+	<DiscardedYouth93.title>викинута молодість</DiscardedYouth93.title>
+	<DiscardedYouth93.titleShort>викинута</DiscardedYouth93.titleShort>
+	<DiscardedYouth93.titleShortFemale>викинута</DiscardedYouth93.titleShortFemale>
+	<DisciplinedFarmer28.description>[PAWN_nameDef] була молодший із двох синів на сімейній фермі, прикордонній ділянці, яка намагалася отримати прибуток. Батько [PAWN_nameDef] дотримувався суворої дисципліни, постійно змушував синів [PAWN_possessive] працювати більше і мовчати. [PAWN_nameDef] спалив [PAWN_possessive] одного разу вручну приготував сніданок і поклявся готувати лише тоді, коли [PAWN_possessive] життя було під загрозою.</DisciplinedFarmer28.description>
+	<DisciplinedFarmer28.title>дисциплінований фермер</DisciplinedFarmer28.title>
+	<DisciplinedFarmer28.titleFemale>дисциплінований фермер</DisciplinedFarmer28.titleFemale>
+	<DisciplinedFarmer28.titleShort>фермер</DisciplinedFarmer28.titleShort>
+	<DisciplinedFarmer28.titleShortFemale>фермер</DisciplinedFarmer28.titleShortFemale>
+	<DisplacedNoble67.description>Перспективи [PAWN_nameDef], народженого в урбсвіті в сім'ї правителя трьох мегаполісів, виглядали непоганими, доки насильницьке повстання не повалило родину [PAWN_possessive]. Exile познайомив [PAWN_nameDef] із важкою роботою та бойовими діями, але деяка вроджена гидливість залишилася.</DisplacedNoble67.description>
+	<DisplacedNoble67.title>переміщений дворян</DisplacedNoble67.title>
+	<DisplacedNoble67.titleFemale>переміщений дворян</DisplacedNoble67.titleFemale>
+	<DisplacedNoble67.titleShort>дворянин</DisplacedNoble67.titleShort>
+	<DisplacedNoble67.titleShortFemale>дворянин</DisplacedNoble67.titleShortFemale>
+	<DreadedBaby56.description>[PAWN_nameDef] був знайдений дитиною в космічному кораблі, що розбився. Відповідно до записів корабля, [PAWN_pronoun] винайшов ядерний пристрій, який живив корабель [PAWN_possessive]. Очевидно, [PAWN_pronoun] також винайшов небо та гамбургер і, як кажуть, став батьком раси смачних золотих кошенят.</DreadedBaby56.description>
+	<DreadedBaby56.title>страшна дитина</DreadedBaby56.title>
+	<DreadedBaby56.titleShort>дитина чувак</DreadedBaby56.titleShort>
+	<DreadedBaby56.titleShortFemale>дитина чувак</DreadedBaby56.titleShortFemale>
+	<Dreamer79.description>[PAWN_nameDef] був експресивною дитиною. [PAWN_pronoun] часто співав і дуже легко заводив друзів, будь то молоді чи старі, чоловіки чи жінки.\n\n[PAWN_pronoun] ненавидів сварки, але коли його розлютили, [PAWN_pronoun] міг бути небезпечним. [PAWN_possessive] загартувався.</Dreamer79.description>
+	<Dreamer79.title>мрійник</Dreamer79.title>
+	<Dreamer79.titleFemale>мрійник</Dreamer79.titleFemale>
+	<Dreamer79.titleShort>мрійник</Dreamer79.titleShort>
+	<Dreamer79.titleShortFemale>мрійник</Dreamer79.titleShortFemale>
+	<Drudge9.description>[PAWN_nameDef] ніколи не був впевнений, що [PAWN_pronoun] хоче зробити з життям [PAWN_possessive]. [PAWN_pronoun] проводив більшу частину часу [PAWN_possessive], виконуючи низькооплачувану роботу та розмірковуючи, яким буде майбутнє [PAWN_possessive]. \n\n[PAWN_pronoun] розважав [PAWN_objective]себе космічними симуляторами та іграми на виживання, мріючи одного дня опинитися десь цікавішим.</Drudge9.description>
+	<Drudge9.title>трудяга</Drudge9.title>
+	<Drudge9.titleShort>трудяга</Drudge9.titleShort>
+	<DrugMule80.description>Вирощений у притулку, [PAWN_nameDef] повернувся до бандитського життя у віці десяти років.\n\n[PAWN_pronoun] використовувався місцевою бандою як наркоман для перевезення «речовини F» через територію конкуруючої банди. [PAWN_pronoun] отримав одну або дві кулі.</DrugMule80.description>
+	<DrugMule80.title>наркотичний мул</DrugMule80.title>
+	<DrugMule80.titleFemale>наркотичний мул</DrugMule80.titleFemale>
+	<DrugMule80.titleShort>мул</DrugMule80.titleShort>
+	<DrugMule80.titleShortFemale>мул</DrugMule80.titleShortFemale>
+	<DustyFarmHand75.description>З того часу, як [PAWN_nameDef] міг ходити, [PAWN_pronoun] допомагав доглядати за тваринами та посівами, які люди [PAWN_possessive] вирощували на своїй посушливій батьківщині.\n\nРобота посилила [PAWN_objective], але залишала мало часу для інтелектуальної діяльності.</DustyFarmHand75.description>
+	<DustyFarmHand75.title>курна ферма рука</DustyFarmHand75.title>
+	<DustyFarmHand75.titleFemale>курна ферма рука</DustyFarmHand75.titleFemale>
+	<DustyFarmHand75.titleShort>фермерська рука</DustyFarmHand75.titleShort>
+	<DustyFarmHand75.titleShortFemale>фермерська рука</DustyFarmHand75.titleShortFemale>
+	<Empath47.description>[PAWN_nameDef] був неймовірно чуйною дитиною, настільки, що [PAWN_pronoun] був повністю перевантажений простими соціальними взаємодіями. Одного разу [PAWN_pronoun] наступив на жука і відчув себе таким винним, що [PAWN_pronoun] плакав цілу годину. \n\n[PAWN_nameDef] одного разу спробував застосувати пістолет, але це вийшло дуже погано, оскільки гучний звук змусив [PAWN_objective] нестримно здригнутися.</Empath47.description>
+	<Empath47.title>емпат</Empath47.title>
+	<Empath47.titleFemale>емпат</Empath47.titleFemale>
+	<Empath47.titleShort>емпат</Empath47.titleShort>
+	<Empath47.titleShortFemale>емпат</Empath47.titleShortFemale>
+	<EnergeticPopIdol61.description>[PAWN_nameDef] виріс у блискучому світі, навчаючись мистецтву рапіри та співу. [PAWN_pronoun] провів кілька років як енергійний підлітковий поп-ідол.\n\nОднак [PAWN_pronoun] вирішив, що музична та модельна індустрії не приділяють [PAWN_objective] достатньо уваги, тому [PAWN_pronoun] пішов.</EnergeticPopIdol61.description>
+	<EnergeticPopIdol61.title>енергійний поп-ідол</EnergeticPopIdol61.title>
+	<EnergeticPopIdol61.titleShort>поп-ідол</EnergeticPopIdol61.titleShort>
+	<ExiledPrince58.description>Член королівської сім’ї [PAWN_nameDef] був вигнаний за ганьбу сім’ї [PAWN_possessive].\n\nЖиваючи на чужині, здебільшого на самоті, [PAWN_pronoun] витрачав більшу частину часу на [PAWN_possessive], будуючи хатини та будинки для проживання. [PAWN_pronoun] знаходив мало часу на день для розваг і втрачав усі [PAWN_possessive] друзі та родина.</ExiledPrince58.description>
+	<ExiledPrince58.title>вигнаний князь</ExiledPrince58.title>
+	<ExiledPrince58.titleFemale>вигнаний князь</ExiledPrince58.titleFemale>
+	<ExiledPrince58.titleShort>принц</ExiledPrince58.titleShort>
+	<ExiledPrince58.titleShortFemale>принц</ExiledPrince58.titleShortFemale>
+	<FactoryDrone58.description>[PAWN_nameDef] виріс у великому фабричному місті в індустріальному світі.\n\nОскільки бідність була нестримною, а їжа була дефіцитом, [PAWN_pronoun] працював за будь-яку зарплату, яку міг отримати [PAWN_pronoun]. Це було нелегке життя, але [PAWN_nameDef] ніколи не цурався важкого робочого дня.</FactoryDrone58.description>
+	<FactoryDrone58.title>заводський дрон</FactoryDrone58.title>
+	<FactoryDrone58.titleFemale>заводський дрон</FactoryDrone58.titleFemale>
+	<FactoryDrone58.titleShort>робітник</FactoryDrone58.titleShort>
+	<FactoryDrone58.titleShortFemale>робітник</FactoryDrone58.titleShortFemale>
+	<FallenProdigy40.description>[PAWN_nameDef] народився в блискучому світі, що занурюється в хаос. Батько [PAWN_possessive] загинув у бою. \n\n[PAWN_pronoun] боровся за стипендію в Академії Утмайор і мав довести [PAWN_possessive] право бути там. Дитина-геній, [PAWN_pronoun] зазнав знущань у благодійних цілях і не міг подружитися з іншими дітьми.</FallenProdigy40.description>
+	<FallenProdigy40.title>занепалий вундеркінд</FallenProdigy40.title>
+	<FallenProdigy40.titleShort>вундеркінд</FallenProdigy40.titleShort>
+	<FarmBoy64.description>[PAWN_nameDef] працював на фермі родини [PAWN_possessive], доглядаючи за тваринами та лікуючи їх, коли вони були поранені. Віддаючи перевагу практичним завданням і прогулянкам на свіжому повітрі, [PAWN_pronoun] уникав більш м’якої роботи, яка могла тримати [PAWN_objective] всередині. \n\n[PAWN_pronoun] подобалася цій самотній роботі, і він намагався триматися подалі від людей і займатися [PAWN_possessive] своїми справами.</FarmBoy64.description>
+	<FarmBoy64.title>фермерський хлопець</FarmBoy64.title>
+	<FarmBoy64.titleShort>фермерський хлопець</FarmBoy64.titleShort>
+	<FarmerBoy88.description>Батьки [PAWN_nameDef] загинули під час пожежі, коли [PAWN_pronoun] було сім років. [PAWN_pronoun] виріс на фермі дядька [PAWN_possessive], орав поля та займався фізичною працею.\n\n[PAWN_pronoun] не міг відповідати на запитання про батьків [PAWN_possessive], тому [PAWN_pronoun] замінив соціальні контакти важкою роботою.</FarmerBoy88.description>
+	<FarmerBoy88.title>хлопчик-фермер</FarmerBoy88.title>
+	<FarmerBoy88.titleShort>фермер</FarmerBoy88.titleShort>
+	<FarmerBoy88.titleShortFemale>фермер</FarmerBoy88.titleShortFemale>
+	<FarmersDaughter81.description>[PAWN_nameDef] виріс на винограднику батьків [PAWN_possessive]. [PAWN_pronoun] провів [PAWN_possessive] молодість, досліджуючи землю та заводячи друзів з різними жуками та комахами.\n\nПочувши історії про всі захоплюючі речі у Всесвіті, [PAWN_pronoun] завжди мріяв вирушити, щоб побачити це на власні очі [PAWN_objective].</FarmersDaughter81.description>
+	<FarmersDaughter81.title>дочка фермера</FarmersDaughter81.title>
+	<FarmersDaughter81.titleShort>фермерська дівчина</FarmersDaughter81.titleShort>
+	<FarmersSon20.description>[PAWN_nameDef] провів більшу частину дитинства [PAWN_possessive], вивчаючи біомне землеробство. У біомі [PAWN_possessive] вони тримали тварин, щоб досліджувати, які з них найкраще впораються в чужому середовищі.\n\nЗавдяки цьому, обмеженням на подорожі та системі нормування кисню, [PAWN_pronoun] рідко зустрічався з кимось із-за меж сім'ї [PAWN_possessive].</FarmersSon20.description>
+	<FarmersSon20.title>фермерський син</FarmersSon20.title>
+	<FarmersSon20.titleFemale>фермерський син</FarmersSon20.titleFemale>
+	<FarmersSon20.titleShort>фермер</FarmersSon20.titleShort>
+	<FarmersSon20.titleShortFemale>фермер</FarmersSon20.titleShortFemale>
+	<FarmHand2.description>[PAWN_nameDef] народився на фермі на межовому світі.\n\nПро все подбало кілька членів ферми, включно з [PAWN_nameDef]. Це допомогло [PAWN_objective] розвинути незалежність, дух і всебічний характер.</FarmHand2.description>
+	<FarmHand2.title>фермерська рука</FarmHand2.title>
+	<FarmHand2.titleFemale>фермерська рука</FarmHand2.titleFemale>
+	<FarmHand2.titleShort>фермерська рука</FarmHand2.titleShort>
+	<FarmHand2.titleShortFemale>фермерська рука</FarmHand2.titleShortFemale>
+	<FarmKid60.description>[PAWN_nameDef] виріс на фермі сім'ї [PAWN_possessive]. [PAWN_pronoun] із задоволенням працював на полях і доглядав за тваринами.</FarmKid60.description>
+	<FarmKid60.title>дитина ферми</FarmKid60.title>
+	<FarmKid60.titleShort>дитина ферми</FarmKid60.titleShort>
+	<FarmKid60.titleShortFemale>дитина ферми</FarmKid60.titleShortFemale>
+	<FarmMechanic1.description>Виріс на планеті фермерів, [PAWN_nameDef] проводив [PAWN_possessive] час, вивчаючи автоматизовану техніку, яка вирощувала та збирала безліч зернових культур.</FarmMechanic1.description>
+	<FarmMechanic1.title>механік ферми</FarmMechanic1.title>
+	<FarmMechanic1.titleShort>механік</FarmMechanic1.titleShort>
+	<FeralChild85.description>[PAWN_nameDef] і Сім'я [PAWN_possessive] жила важким, але заможним життям разом зі своїми колегами-колоністами на віддаленому межовому світі.\n\nОдного дня група механоїдів напала, вбивши всіх, крім [PAWN_nameDef]. Потім [PAWN_pronoun] жив самотньо в пустелі, доки його не знайшла група рейдерів.</FeralChild85.description>
+	<FeralChild85.title>дика дитина</FeralChild85.title>
+	<FeralChild85.titleShort>вижив</FeralChild85.titleShort>
+	<FeralChild85.titleShortFemale>вижив</FeralChild85.titleShortFemale>
+	<FeralChild96.description>Покинутий на планеті тварин як маленька дитина лише з ковдрою з вишитим ім’ям, [PAWN_nameDef] став одним із [PAWN_objective]себе в дику природу.\n\nКоли [PAWN_pronoun] було 13 років, [PAWN_pronoun] зіткнувся з командою дослідників корисних копалин, які «запропонували» [PAWN_objective] покинути планету.</FeralChild96.description>
+	<FeralChild96.title>дика дитина</FeralChild96.title>
+	<FeralChild96.titleShort>дика</FeralChild96.titleShort>
+	<FeralChild96.titleShortFemale>дика</FeralChild96.titleShortFemale>
+	<FeudalFarmBoy0.description>[PAWN_nameDef] був сином середньовічного фермера, і очікувалося, що він піде по стопах [PAWN_possessive]. [PAWN_pronoun] виховувався як добрий, добре навчений фермерський хлопець.\n\n[PAWN_pronoun] жив у незвичайному феодальному королівстві, яке співіснувало з суспільством середнього світу, яке саме по собі було добре відоме своїми генетичними маніпуляціями.</FeudalFarmBoy0.description>
+	<FeudalFarmBoy0.title>феодальний фермерський хлопчик</FeudalFarmBoy0.title>
+	<FeudalFarmBoy0.titleShort>раб</FeudalFarmBoy0.titleShort>
+	<FeudalFarmBoy0.titleShortFemale>раб</FeudalFarmBoy0.titleShortFemale>
+	<FeudalLordling56.description>[PAWN_nameDef] виріс у феодальному світі, який була частиною багатопланетної імперії. Як син верховного лорда, [PAWN_pronoun] користувався багатьма привілеями.\n\n[PAWN_pronoun] навчився маневрувати як на політичному ландшафті, так і в ближньому бою.</FeudalLordling56.description>
+	<FeudalLordling56.title>феодал</FeudalLordling56.title>
+	<FeudalLordling56.titleShort>вельможа</FeudalLordling56.titleShort>
+	<FireScarredChild1.description>[PAWN_nameDef] був активною дитиною, яка прожила безперешкодне дитинство до [PAWN_pronoun] впав у вогонь і отримав жахливі опіки рук і рук [PAWN_possessive]. Хоча шрами зблідли, [PAWN_pronoun] не може перебувати в безпосередній близькості від вогню.</FireScarredChild1.description>
+	<FireScarredChild1.title>Дитина зі шрамами від пожежі</FireScarredChild1.title>
+	<FireScarredChild1.titleShort>зашрамована</FireScarredChild1.titleShort>
+	<FireScarredChild1.titleShortFemale>зашрамована</FireScarredChild1.titleShortFemale>
+	<ForestChild83.description>Коли [PAWN_pronoun] був немовлям, мати [PAWN_nameDef] збожеволіла і залишила [PAWN_objective] у ліси.\n\nВирощений дикими людьми, [PAWN_nameDef] був відомий тим, що любив і вбивав тварин.</ForestChild83.description>
+	<ForestChild83.title>лісова дитина</ForestChild83.title>
+	<ForestChild83.titleShort>лісова дитина</ForestChild83.titleShort>
+	<ForestChild83.titleShortFemale>лісова дитина</ForestChild83.titleShortFemale>
+	<FoundryApprentice76.description>[PAWN_nameDef] виріс учнем на ливарних цехах промислового світу. Цей досвід дав [PAWN_objective] навички обробки металу та сильні м’язи, але загальмував [PAWN_possessive] мистецький розвиток.</FoundryApprentice76.description>
+	<FoundryApprentice76.title>учень ливарника</FoundryApprentice76.title>
+	<FoundryApprentice76.titleFemale>учень ливарника</FoundryApprentice76.titleFemale>
+	<FoundryApprentice76.titleShort>ливарник</FoundryApprentice76.titleShort>
+	<FoundryApprentice76.titleShortFemale>ливарник</FoundryApprentice76.titleShortFemale>
+	<Freethinker38.description>[PAWN_nameDef] виріс у токсичному світі з тиранічними лідерами. У той час як решта населення займалася експортом наркотиків з планети, [PAWN_pronoun] приєднався до повстанського ополчення.\n\nПісля провалу ризикованої операції проти режиму [PAWN_pronoun] втік з планети, залишившись живим, погрожуючи взаємним знищенням за допомогою антиматерії, що зламує планети. бомба.</Freethinker38.description>
+	<Freethinker38.title>вільнодумець</Freethinker38.title>
+	<Freethinker38.titleFemale>вільнодумець</Freethinker38.titleFemale>
+	<Freethinker38.titleShort>мислитель</Freethinker38.titleShort>
+	<Freethinker38.titleShortFemale>мислитель</Freethinker38.titleShortFemale>
+	<FrontierMarshal54.description>[PAWN_nameDef] успадкував почуття обов'язку від [PAWN_possessive] батька та розпочав кар'єру правоохоронця на [PAWN_possessive] прикордонній батьківщині.\n\n[PAWN_pronoun] намагався з честю підтримувати закон, але корупція та жадібність місцевих урядовців часто знеохочували його.</FrontierMarshal54.description>
+	<FrontierMarshal54.title>прикордонний маршал</FrontierMarshal54.title>
+	<FrontierMarshal54.titleShort>маршал</FrontierMarshal54.titleShort>
+	<GalacticPage37.description>[PAWN_nameDef] служив верховному адміралу космічного флоту. [PAWN_pronoun] навчився судити, включно з етикетом і майстерністю мовлення.\n\nУ [PAWN_possessive] феодальному суспільстві вважалося великою честю служити людині такого престижу.</GalacticPage37.description>
+	<GalacticPage37.title>галактична сторінка</GalacticPage37.title>
+	<GalacticPage37.titleShort>сторінка</GalacticPage37.titleShort>
+	<GameFanatic86.description>[PAWN_nameDef] був фанатичним гравцем, який навчився виживати у віртуальному просторі реальні ігри.\n\nОдного разу, коли він намагався довести навички [PAWN_possessive] у реальному світі, [PAWN_pronoun] був викрадений вченим-криміналістом і експериментував з ним. [PAWN_pronoun] втік, але досвід залишився з ним.</GameFanatic86.description>
+	<GameFanatic86.title>фанатик ігор</GameFanatic86.title>
+	<GameFanatic86.titleFemale>фанатик ігор</GameFanatic86.titleFemale>
+	<GameFanatic86.titleShort>гравець</GameFanatic86.titleShort>
+	<GameFanatic86.titleShortFemale>гравець</GameFanatic86.titleShortFemale>
+	<GangMember16.description>[PAWN_nameDef] ріс без батьків. [PAWN_possessive] все життя провів на самоті, борючись за виживання на вулицях.\n\nНезалежно від того, наскільки важко було виживати, [PAWN_pronoun] ніколи не здавався.</GangMember16.description>
+	<GangMember16.title>член банди</GangMember16.title>
+	<GangMember16.titleShort>дитина банди</GangMember16.titleShort>
+	<GangMember83.description>[PAWN_nameDef] виріс бездомним у міському світі. [PAWN_pronoun] був змушений боротися і боротися за все, що зробило [PAWN_objective] жорстким і безжалісним задовго до повноліття.\n\n[PAWN_nameDef] залишився б на тих вулицях, якби [PAWN_pronoun] не був поранений у перестрілці, а тіло [PAWN_possessive] було конфісковане для використання одним із світових правлячі корпорації міста.</GangMember83.description>
+	<GangMember83.title>член банди</GangMember83.title>
+	<GangMember83.titleShort>бандир</GangMember83.titleShort>
+	<GlitterworldKid85.description>[PAWN_nameDef], донька впливового учасника блискучого світу та його створеної за допомогою генної інженерії «ідеальної половинки», виросла, навчившись натиратися вершками, хоча [PAWN_pronoun] завжди віддавала перевагу особистому простору [PAWN_possessive], читанню книжок і роботі з технікою.</GlitterworldKid85.description>
+	<GlitterworldKid85.title>дитина Сяйвосвіту</GlitterworldKid85.title>
+	<GlitterworldKid85.titleShort>дитина Сяйвосвіту</GlitterworldKid85.titleShort>
+	<GlitterworldNerd20.description>[PAWN_nameDef] любив технології з дня народження [PAWN_pronoun]. [PAWN_pronoun] мав напарника-механоїда, якого [PAWN_pronoun] намагався змінити. \n\n[PAWN_possessive] одержимість технологіями означала, що [PAWN_pronoun] ніколи не цінував мистецтва чи культури.</GlitterworldNerd20.description>
+	<GlitterworldNerd20.title>ґліттерсвітня ботанічка</GlitterworldNerd20.title>
+	<GlitterworldNerd20.titleFemale>ґліттерсвітня ботанічка</GlitterworldNerd20.titleFemale>
+	<GlitterworldNerd20.titleShort>ботанік</GlitterworldNerd20.titleShort>
+	<GlitterworldNerd20.titleShortFemale>ботанік</GlitterworldNerd20.titleShortFemale>
+	<GlitterworldRoyal24.description>[PAWN_nameDef] виріс у блискучому королівському домі. [PAWN_pronoun] змалку готували до шлюбу з королівською родиною іншої планети. \n\nНа жаль, криві зуби [PAWN_possessive] зробили [PAWN_objective] небажаним для залицяльників, тому [PAWN_pronoun] став озлобленим і образливим.</GlitterworldRoyal24.description>
+	<GlitterworldRoyal24.title>вельможа Сяйвосвіту</GlitterworldRoyal24.title>
+	<GlitterworldRoyal24.titleFemale>вельможа Сяйвосвіту</GlitterworldRoyal24.titleFemale>
+	<GlitterworldRoyal24.titleShort>роялті</GlitterworldRoyal24.titleShort>
+	<GlitterworldRoyal24.titleShortFemale>роялті</GlitterworldRoyal24.titleShortFemale>
+	<GNomeSculptor34.description>[PAWN_nameDef] було розроблено в лабораторії в рамках проекту G-nome. [PAWN_pronoun] при народженні було закладено енциклопедичні знання з усіх аспектів ксенобіології.\n\nВчені G-nome прозвали [PAWN_objective] [PAWN_nameDef] і зайняли [PAWN_objective] скульптурою. [PAWN_pronoun] розвинув любов до ліплення гномів та аксесуарів для них.</GNomeSculptor34.description>
+	<GNomeSculptor34.title>г-ном скульптора</GNomeSculptor34.title>
+	<GNomeSculptor34.titleFemale>г-ном скульптора</GNomeSculptor34.titleFemale>
+	<GNomeSculptor34.titleShort>скульптор</GNomeSculptor34.titleShort>
+	<GNomeSculptor34.titleShortFemale>скульптор</GNomeSculptor34.titleShortFemale>
+	<GunKid30.description>[PAWN_nameDef] ніколи не давав легкого виростання в урбсвіті. Щодня була боротьба, забруднення, голод і банди старших дітей.\n\nУ маленькому просторі [PAWN_pronoun] мав [PAWN_objective]самооволодіння, [PAWN_pronoun] вивчав [PAWN_possessive] пристрасть - зброю, тактику бою та історію війни.</GunKid30.description>
+	<GunKid30.title>пістолет дитина</GunKid30.title>
+	<GunKid30.titleShort>пістолет дитина</GunKid30.titleShort>
+	<GunKid30.titleShortFemale>пістолет дитина</GunKid30.titleShortFemale>
+	<Gymnast48.description>[PAWN_nameDef] був професійним гімнастом у ранньому віці. Завдяки навичкам [PAWN_possessive] [PAWN_pronoun] зміг вступити до блискучого університету.\n\nЧерез відсутність можливостей кар'єри в гімнастиці [PAWN_pronoun] залишив університет без роботи та з величезними боргами.</Gymnast48.description>
+	<Gymnast48.title>гімнастка</Gymnast48.title>
+	<Gymnast48.titleFemale>гімнастка</Gymnast48.titleFemale>
+	<Gymnast48.titleShort>гімнастка</Gymnast48.titleShort>
+	<Gymnast48.titleShortFemale>гімнастка</Gymnast48.titleShortFemale>
+	<HackerKid98.description>Народжений у світі високих технологій, [PAWN_nameDef] навчився зламувати комп’ютери в молодому віці. \n\nВитрачаючи багато годин на самотужки, [PAWN_objective] дуже добре спілкувався з машинами, але дуже погано ставився до людей.</HackerKid98.description>
+	<HackerKid98.title>дитина-хакер</HackerKid98.title>
+	<HackerKid98.titleShort>хакер</HackerKid98.titleShort>
+	<HackerKid98.titleShortFemale>хакер</HackerKid98.titleShortFemale>
+	<HackerProdigy84.description>[PAWN_nameDef] виховувався як єдина дитина заможних хірургів. Після того, як на нього змусили погодитися на навчання в медицині, [PAWN_pronoun] огризнувся. [PAWN_pronoun] захопив спадщину [PAWN_possessive] і пішов у підпілля, щоб навчитися використовувати комп'ютерні мережі. [PAWN_pronoun] швидко став одним із найстрашніших хакерів на рідній планеті [PAWN_possessive].</HackerProdigy84.description>
+	<HackerProdigy84.title>вундеркінд хакера</HackerProdigy84.title>
+	<HackerProdigy84.titleFemale>вундеркінд хакера</HackerProdigy84.titleFemale>
+	<HackerProdigy84.titleShort>хакер</HackerProdigy84.titleShort>
+	<HackerProdigy84.titleShortFemale>хакер</HackerProdigy84.titleShortFemale>
+	<HeadjackAddict4.description>[PAWN_nameDef], підключений до комп’ютера через головний роз’єм протягом кількох днів поспіль, виявив, що [PAWN_pronoun] віддає перевагу комп’ютерам, ніж людям чи домашнім тваринам.</HeadjackAddict4.description>
+	<HeadjackAddict4.title>головний наркоман</HeadjackAddict4.title>
+	<HeadjackAddict4.titleFemale>головний наркоман</HeadjackAddict4.titleFemale>
+	<HeadjackAddict4.titleShort>хедджекер</HeadjackAddict4.titleShort>
+	<HeadjackAddict4.titleShortFemale>хедджекер</HeadjackAddict4.titleShortFemale>
+	<HelpDeskWorker31.description>Через прихильність [PAWN_possessive] до технологій і бажання допомагати іншим, [PAWN_nameDef] скористався нагодою влаштуватися на роботу в службу підтримки.\n\nНа жаль, душевні наслідки роботи тривали довше, ніж ентузіазм [PAWN_possessive].</HelpDeskWorker31.description>
+	<HelpDeskWorker31.title>працівник довідкової служби</HelpDeskWorker31.title>
+	<HelpDeskWorker31.titleFemale>працівник довідкової служби</HelpDeskWorker31.titleFemale>
+	<HelpDeskWorker31.titleShort>довідкова служба</HelpDeskWorker31.titleShort>
+	<HelpDeskWorker31.titleShortFemale>довідкова служба</HelpDeskWorker31.titleShortFemale>
+	<HexCellArtist91.description>[PAWN_nameDef] виготовляв скульптури з відпрацьованих шестигранних комірок і продавав їх місцевому музею на їжу.\n\nПісля того, як популярність [PAWN_possessive] зросла, до [PAWN_pronoun] звернувся пірат і викрав його. Пірат тримав у полоні [PAWN_objective] і змушував [PAWN_objective] створювати скульптури для продажу.</HexCellArtist91.description>
+	<HexCellArtist91.title>мисткиня гекс-камер</HexCellArtist91.title>
+	<HexCellArtist91.titleFemale>мисткиня гекс-камер</HexCellArtist91.titleFemale>
+	<HexCellArtist91.titleShort>артист</HexCellArtist91.titleShort>
+	<HexCellArtist91.titleShortFemale>артист</HexCellArtist91.titleShortFemale>
+	<HighBaroness37.description>[PAWN_nameDef] народився як королівська особа низького рангу у великій імператорській родині. \n\n[PAWN_pronoun] був призначений керувати рідною планетою [PAWN_possessive] з раннього дитинства, і на цій посаді отримав важливі політичні та культурні навички.</HighBaroness37.description>
+	<HighBaroness37.title>висока баронеса</HighBaroness37.title>
+	<HighBaroness37.titleFemale>висока баронеса</HighBaroness37.titleFemale>
+	<HighBaroness37.titleShort>дворянин</HighBaroness37.titleShort>
+	<HighBaroness37.titleShortFemale>дворянин</HighBaroness37.titleShortFemale>
+	<HillbillyProdigy60.description>[PAWN_nameDef], народжений у холодному світі, населеному в основному ксенолюдьми з хутром, ріс під звуки барних бійок і перестрілок. Хоча дитинство [PAWN_possessive] пройшло, граючи на банджо та працюючи механіком, [PAWN_possessive] ненормальний інтелект змусив [PAWN_objective] бажати чогось більшого; [PAWN_pronoun] вступив до медичного училища в молодому віці.</HillbillyProdigy60.description>
+	<HillbillyProdigy60.title>вундеркінд горця</HillbillyProdigy60.title>
+	<HillbillyProdigy60.titleShort>горщик</HillbillyProdigy60.titleShort>
+	<HillbillyProdigy60.titleShortFemale>горщик</HillbillyProdigy60.titleShortFemale>
+	<HistoryStudent12.description>У дитинстві [PAWN_nameDef] вивчав багато мистецьких форм, включаючи музику та написання романів. Коли [PAWN_pronoun] подорослішав, [PAWN_pronoun] почав вивчати легенди з рідного світу [PAWN_possessive] - легенди про ящероподібних істот у центрі фольклору культури [PAWN_possessive].</HistoryStudent12.description>
+	<HistoryStudent12.title>студент історії</HistoryStudent12.title>
+	<HistoryStudent12.titleFemale>студент історії</HistoryStudent12.titleFemale>
+	<HistoryStudent12.titleShort>студент</HistoryStudent12.titleShort>
+	<HistoryStudent12.titleShortFemale>студент</HistoryStudent12.titleShortFemale>
+	<HunterScavenger64.description>[PAWN_nameDef] народився в родині рейдерів у багнистих місцевостях Вінни, вижив, збираючи їжу та ресурси з сусідніх поселень разом із бандою [PAWN_possessive]. [PAWN_pronoun] був найлютішим із групи.</HunterScavenger64.description>
+	<HunterScavenger64.title>мисливець падальщик</HunterScavenger64.title>
+	<HunterScavenger64.titleFemale>мисливець падальщик</HunterScavenger64.titleFemale>
+	<HunterScavenger64.titleShort>сміттяр</HunterScavenger64.titleShort>
+	<HunterScavenger64.titleShortFemale>сміттяр</HunterScavenger64.titleShortFemale>
+	<IcePlanetChild95.description>[PAWN_nameDef], який виріс на замерзлих пустощах океану, мав товаришів лише за тваринами та кількома запеклими моряками.\n\nВідсутність соціальної взаємодії змусила [PAWN_objective] зацікавитися інженерією, але [PAWN_pronoun] ніколи не відчував особливої ​​прихильності до людей.</IcePlanetChild95.description>
+	<IcePlanetChild95.title>крижана планета дитина</IcePlanetChild95.title>
+	<IcePlanetChild95.titleShort>крижана дитина</IcePlanetChild95.titleShort>
+	<IceworldSurvivor75.description>[PAWN_nameDef] народився на крижаному світі. Виживання залежало від того, щоб залишатися разом і будувати нічого.\n\n[PAWN_pronoun] звикли до холоду. [PAWN_pronoun] ніколи не звик мати справу з тими дивними зеленими істотами, які називаються рослинами.</IceworldSurvivor75.description>
+	<IceworldSurvivor75.title>вижив у крижаному світі</IceworldSurvivor75.title>
+	<IceworldSurvivor75.titleShort>народжений у льоду</IceworldSurvivor75.titleShort>
+	<IdealisticCadet64.description>Вихований на військових традиціях предків [PAWN_possessive], [PAWN_nameDef] змалку вчили, що [PAWN_pronoun] буде великим лідером і героєм [PAWN_possessive] сім'я.\n\n[PAWN_pronoun] відмінно навчався в [PAWN_possessive] і закінчив академію з відзнакою.</IdealisticCadet64.description>
+	<IdealisticCadet64.title>ідеалістичний курсант</IdealisticCadet64.title>
+	<IdealisticCadet64.titleFemale>ідеалістичний курсант</IdealisticCadet64.titleFemale>
+	<IdealisticCadet64.titleShort>курсант</IdealisticCadet64.titleShort>
+	<IdealisticCadet64.titleShortFemale>курсант</IdealisticCadet64.titleShortFemale>
+	<ImperialStudent49.description>[PAWN_nameDef] навчався в імперському середньому світі, де зброя була заборонена, а вивчення самозахисту заохочувалося. Відносна безпека дозволила [PAWN_objective] зосередитися на [PAWN_possessive] ботанічних дослідженнях.</ImperialStudent49.description>
+	<ImperialStudent49.title>імперський студент</ImperialStudent49.title>
+	<ImperialStudent49.titleFemale>імперський студент</ImperialStudent49.titleFemale>
+	<ImperialStudent49.titleShort>студент</ImperialStudent49.titleShort>
+	<ImperialStudent49.titleShortFemale>студент</ImperialStudent49.titleShortFemale>
+	<IndworldUrchin73.description>[PAWN_nameDef] виріс на вулицях світу на ранніх стадіях промислової революції. [PAWN_pronoun] провів [PAWN_possessive] дні, крадучи, жебракуючи та возячись із викинутими машинними відходами, завжди в пошуках способу врятуватися від бідності.</IndworldUrchin73.description>
+	<IndworldUrchin73.title>індустріальний їжак</IndworldUrchin73.title>
+	<IndworldUrchin73.titleFemale>індустріальний їжак</IndworldUrchin73.titleFemale>
+	<IndworldUrchin73.titleShort>безпритульний</IndworldUrchin73.titleShort>
+	<IndworldUrchin73.titleShortFemale>безпритульний</IndworldUrchin73.titleShortFemale>
+	<Infantry99.description>[PAWN_nameDef] виріс у світі, охопленому війною.\n\nУ ранньому віці, [PAWN_pronoun] показали, як використовувати зброю та жорстокість, щоб створити волю [PAWN_possessive]. Пізніше [PAWN_pronoun] відзначився [PAWN_objective] тим, що вчиняв звірства з більшим ентузіазмом, ніж будь-хто інший.</Infantry99.description>
+	<Infantry99.title>піхота</Infantry99.title>
+	<Infantry99.titleShort>піхота</Infantry99.titleShort>
+	<JoywireAddict76.description>Заможні батьки [PAWN_nameDef] забезпечували [PAWN_pronoun] усе, чого [PAWN_pronoun] коли-небудь хотів. Відкривши джойвайри, [PAWN_pronoun] став одержимим. Коли батьки [PAWN_possessive] зрозуміли, що сталося, вони відірвали [PAWN_objective].\n\nБезтурботний і часто жорстокий, [PAWN_pronoun] шукав [PAWN_possessive] наступну дозу джойвайру будь-якими засобами.</JoywireAddict76.description>
+	<JoywireAddict76.title>залежний від джойвайра</JoywireAddict76.title>
+	<JoywireAddict76.titleFemale>залежний від джойвайра</JoywireAddict76.titleFemale>
+	<JoywireAddict76.titleShort>залежний</JoywireAddict76.titleShort>
+	<JoywireAddict76.titleShortFemale>залежний</JoywireAddict76.titleShortFemale>
+	<JungleKid35.description>[PAWN_nameDef] був покинутий як новонароджений і виріс серед тварин [PAWN_possessive] густих джунглів рідного світу.\n\nКоли [PAWN_pronoun] був підлітком, мандрівний лікар знайшов [PAWN_objective] пораненим біля дороги, шипіння і нявкання. [PAWN_pronoun] врятував [PAWN_objective] і взяв [PAWN_objective] учнем.</JungleKid35.description>
+	<JungleKid35.title>кід джунглів</JungleKid35.title>
+	<JungleKid35.titleShort>кід джунглів</JungleKid35.titleShort>
+	<JunkyardMechanic51.description>Залишений померти в молодому віці, [PAWN_nameDef] був врятований старим, який керував звалищем міського світу. Старий змушував [PAWN_nameDef] виконувати небезпечну, вимогливу роботу.\n\n[PAWN_nameDef] добре звик до машин, але [PAWN_pronoun] виріс майже без іншого досвіду.</JunkyardMechanic51.description>
+	<JunkyardMechanic51.title>механік на звалищі</JunkyardMechanic51.title>
+	<JunkyardMechanic51.titleShort>механік</JunkyardMechanic51.titleShort>
+	<KidScientist53.description>Народжений у впливовій родині, [PAWN_nameDef] отримав найкращу освіту, яку можна було купити за гроші. Інтелект [PAWN_possessive] незабаром виявився вищим за багатьох. Однак брак [PAWN_possessive] співпереживання швидко поставив [PAWN_objective] в протиріччя з [PAWN_possessive] вчителями та [PAWN_possessive] батьками.</KidScientist53.description>
+	<KidScientist53.title>дитячий вчений</KidScientist53.title>
+	<KidScientist53.titleShort>науковець</KidScientist53.titleShort>
+	<KidScientist53.titleShortFemale>науковець</KidScientist53.titleShortFemale>
+	<Killer41.description>[PAWN_nameDef] був кровожерною дитиною. Селяни вважали, що [PAWN_objective] є продуктом зміїного демона та людини.\n\nПодивившись, як [PAWN_possessive] людський батько зрадив і вбив [PAWN_possessive] матір, [PAWN_pronoun] захотів побачити, скільки ще людей [PAWN_pronoun] може потрапити в [PAWN_possessive] руки.</Killer41.description>
+	<Killer41.title>вбивця</Killer41.title>
+	<Killer41.titleShort>вбивця</Killer41.titleShort>
+	<LabGrownChild22.description>[PAWN_nameDef] народився в лабораторії як частина альтруїстичної, але невдалої спроби створити новий клас людей.\n\n[PAWN_possessive] дитинство було наповнене книгами та індивідуальним навчанням. [PAWN_pronoun] був незграбним, сором'язливим і наївним щодо справжньої природи людства.</LabGrownChild22.description>
+	<LabGrownChild22.title>вирощена в лабораторії</LabGrownChild22.title>
+	<LabGrownChild22.titleShort>вирощена в лабораторії</LabGrownChild22.titleShort>
+	<LabGrownChild22.titleShortFemale>вирощена в лабораторії</LabGrownChild22.titleShortFemale>
+	<LaborCampOrphan91.description>[PAWN_nameDef] втратив [PAWN_possessive] батьків у результаті нещасного випадку на виробництві та виріс у трудовому таборі для сиріт. Наглядачі табору нещадно працювали над своїми підопічними, але принаймні [PAWN_pronoun] був одягнений і нагодований.</LaborCampOrphan91.description>
+	<LaborCampOrphan91.title>сирота у трудовому таборі</LaborCampOrphan91.title>
+	<LaborCampOrphan91.titleShort>сирота</LaborCampOrphan91.titleShort>
+	<LogicalChild2.description>[PAWN_pronoun] віддавав перевагу логічній діяльності, як-от комп’ютери, і був абсолютно марним у мистецтві.\n\nБудучи незграбним у соціальних ситуаціях, [PAWN_possessive] друзів було небагато, але закрити.</LogicalChild2.description>
+	<LogicalChild2.title>логічна дитина</LogicalChild2.title>
+	<LogicalChild2.titleShort>логічна дитина</LogicalChild2.titleShort>
+	<MadScientist47.description>[PAWN_nameDef] виріс нещасним на рівнинах краю світу. [PAWN_pronoun] знайшов у собі сили боротися під керівництвом вчень старого, зламаного вченого.\n\n[PAWN_pronoun] швидко навчився грати зі страхами людей і отримав прізвисько «божевільний вчений».</MadScientist47.description>
+	<MadScientist47.title>божевільний вчений</MadScientist47.title>
+	<MadScientist47.titleFemale>божевільний вчений</MadScientist47.titleFemale>
+	<MadScientist47.titleShort>науковець</MadScientist47.titleShort>
+	<MadScientist47.titleShortFemale>науковець</MadScientist47.titleShortFemale>
+	<MarineCadet73.description>[PAWN_nameDef] був у планетарному морському курсанті програма.\n\n[PAWN_pronoun] був вигнаний за те, що стріляв в офіцера. Так і не було встановлено, чи був це нещасний випадок.</MarineCadet73.description>
+	<MarineCadet73.title>курсант морської піхоти</MarineCadet73.title>
+	<MarineCadet73.titleFemale>курсант морської піхоти</MarineCadet73.titleFemale>
+	<MarineCadet73.titleShort>курсант</MarineCadet73.titleShort>
+	<MarineCadet73.titleShortFemale>курсант</MarineCadet73.titleShortFemale>
+	<MechanoidHacker93.description>Єдиний син шановного винахідника-механоїда, [PAWN_nameDef], мав доступ до матеріалів для руйнування та модифікації творінь батька [PAWN_possessive].\n\n[PAWN_pronoun] використовував наркотики, щоб підвищити продуктивність [PAWN_possessive]. На жаль, побічні ефекти включали постійне марення механізації, що обмежувало [PAWN_possessive] соціальне життя.</MechanoidHacker93.description>
+	<MechanoidHacker93.title>механоїдний хакер</MechanoidHacker93.title>
+	<MechanoidHacker93.titleFemale>механоїдний хакер</MechanoidHacker93.titleFemale>
+	<MechanoidHacker93.titleShort>меххакер</MechanoidHacker93.titleShort>
+	<MechanoidHacker93.titleShortFemale>меххакер</MechanoidHacker93.titleShortFemale>
+	<MechanoidNerd10.description>[PAWN_nameDef] виріс у урбсвіті як єдина дитина пари дизайнерів механоїдів.\nВони заохочували інтерес [PAWN_possessive] до машин. Згодом [PAWN_pronoun] став одержимий створенням [PAWN_possessive] самостійно.\n\nНа жаль, це також призвело до того, що [PAWN_objective] був самотнім, оскільки [PAWN_pronoun] віддавав перевагу технічним книгам друзям.</MechanoidNerd10.description>
+	<MechanoidNerd10.title>фанат механоїдів</MechanoidNerd10.title>
+	<MechanoidNerd10.titleShort>механорд</MechanoidNerd10.titleShort>
+	<MechanoidNerd10.titleShortFemale>механорд</MechanoidNerd10.titleShortFemale>
+	<MedicalHelper27.description>[PAWN_nameDef] мандрував між світами з [PAWN_possessive] родиною. Мати [PAWN_nameDef], відомий лікар, часто читала лекції з корпусу їх модернізованого вантажно-медичного корабля.\n\nІноді сім'я брала на себе важку довгострокову медичну роботу з особливо нужденними пацієнтами, і [PAWN_nameDef] допомагав, де міг [PAWN_pronoun].</MedicalHelper27.description>
+	<MedicalHelper27.title>медичний помічник</MedicalHelper27.title>
+	<MedicalHelper27.titleFemale>медичний помічник</MedicalHelper27.titleFemale>
+	<MedicalHelper27.titleShort>медичний помічник</MedicalHelper27.titleShort>
+	<MedicalHelper27.titleShortFemale>медичний помічник</MedicalHelper27.titleShortFemale>
+	<MedicalStudent38.description>Народжений у довгій лінії лікарів, [PAWN_nameDef] навчався в усіх галузях медицини, від трав’яних мазей до сучасних синтетичних ліків. [PAWN_pronoun] також сприйняв здорову зневагу до роботи нижчого класу.</MedicalStudent38.description>
+	<MedicalStudent38.title>медик</MedicalStudent38.title>
+	<MedicalStudent38.titleFemale>медик</MedicalStudent38.titleFemale>
+	<MedicalStudent38.titleShort>студент</MedicalStudent38.titleShort>
+	<MedicalStudent38.titleShortFemale>студент</MedicalStudent38.titleShortFemale>
+	<MedicalStudent96.description>[PAWN_nameDef] виріс у блискучому світі в родині лікарів і вирішив підтримувати традицію.\n\n[PAWN_pronoun] було мало друзів, але дуже ладнало з братами і сестрами [PAWN_possessive] добре.</MedicalStudent96.description>
+	<MedicalStudent96.title>медик</MedicalStudent96.title>
+	<MedicalStudent96.titleFemale>медик</MedicalStudent96.titleFemale>
+	<MedicalStudent96.titleShort>студент</MedicalStudent96.titleShort>
+	<MedicalStudent96.titleShortFemale>студент</MedicalStudent96.titleShortFemale>
+	<MedievalNomad12.description>Народжений у сім’ї кочівників у феодальному суспільстві, [PAWN_nameDef] був навчений мистецтву володіння мовою, спритності рук, верховій їзді.\n\n [PAWN_pronoun] завжди бігав по табору, виконуючи випадкові роботи, щоб допомогти [PAWN_possessive] великій родині.</MedievalNomad12.description>
+	<MedievalNomad12.title>середньовіччя кочівник</MedievalNomad12.title>
+	<MedievalNomad12.titleFemale>середньовіччя кочівник</MedievalNomad12.titleFemale>
+	<MedievalNomad12.titleShort>кочівник</MedievalNomad12.titleShort>
+	<MedievalNomad12.titleShortFemale>кочівник</MedievalNomad12.titleShortFemale>
+	<MedievalPlower14.description>[PAWN_nameDef] жив на планеті, де правили королі та королеви, мало зважаючи на селян під ними. Сім'я [PAWN_possessive] володіла великою фермою, але король забирав більшу частину виробленої нею їжі. Це призвело до того, що сім’я [PAWN_nameDef] була бідною та не могла заплатити за освіту [PAWN_possessive]. Натомість [PAWN_pronoun] мусив обробляти поля з батьками [PAWN_possessive], і він ніколи не мав часу на практику творчості.</MedievalPlower14.description>
+	<MedievalPlower14.title>середньовічний орач</MedievalPlower14.title>
+	<MedievalPlower14.titleFemale>середньовічний орач</MedievalPlower14.titleFemale>
+	<MedievalPlower14.titleShort>орач</MedievalPlower14.titleShort>
+	<MedievalPlower14.titleShortFemale>орач</MedievalPlower14.titleShortFemale>
+	<MedievalSlave50.description>Народжений у рабстві, [PAWN_nameDef] ніколи не знав батьків [PAWN_possessive]. [PAWN_pronoun] зрештою втік від господарів [PAWN_possessive] і сів на військово-вантажний корабель, де [PAWN_pronoun] був примушений до військової служби.</MedievalSlave50.description>
+	<MedievalSlave50.title>середньовічний раб</MedievalSlave50.title>
+	<MedievalSlave50.titleFemale>середньовічний раб</MedievalSlave50.titleFemale>
+	<MedievalSlave50.titleShort>раб</MedievalSlave50.titleShort>
+	<MedievalSlave50.titleShortFemale>раб</MedievalSlave50.titleShortFemale>
+	<MedievalSquire5.description>[PAWN_nameDef] виріс на середньовічній планеті як лицар у навчанні. [PAWN_pronoun] навчався безпосередньо під керівництвом королівського військового радника протягом більшості [PAWN_possessive] молоді та навчився битися мечем і щитом.</MedievalSquire5.description>
+	<MedievalSquire5.title>середньовічний сквайр</MedievalSquire5.title>
+	<MedievalSquire5.titleShort>сквайр</MedievalSquire5.titleShort>
+	<MedievalThief74.description>[PAWN_nameDef] виріс бідним і голодним на середньовічній планеті, навчившись захищатися [PAWN_objective]сам.\n\nСпочатку [PAWN_pronoun] брав лише те, що потрібно [PAWN_pronoun]. Тоді [PAWN_pronoun] навчився брати те, що хотів [PAWN_pronoun].</MedievalThief74.description>
+	<MedievalThief74.title>середньовічний злодій</MedievalThief74.title>
+	<MedievalThief74.titleFemale>середньовічний злодій</MedievalThief74.titleFemale>
+	<MedievalThief74.titleShort>злодій</MedievalThief74.titleShort>
+	<MedievalThief74.titleShortFemale>злодій</MedievalThief74.titleShortFemale>
+	<MercenaryRecruit18.description>Народжений у довгій лінії найманців з іншого світу, [PAWN_nameDef] виріс у жвавому торговому центрі. У молодому віці [PAWN_pronoun] був завербований до однієї з бригад найманців.</MercenaryRecruit18.description>
+	<MercenaryRecruit18.title>найманець</MercenaryRecruit18.title>
+	<MercenaryRecruit18.titleShort>рекрут</MercenaryRecruit18.titleShort>
+	<MercenaryRecruit36.description>Походив із довгої лінії найманців, [PAWN_nameDef] виріс у жвавому торговому центрі.\n\n[PAWN_possessive] інтерес до іноземні товари на ринку часто відволікали [PAWN_objective] від [PAWN_possessive] домашніх справ і навчання.</MercenaryRecruit36.description>
+	<MercenaryRecruit36.title>найманець</MercenaryRecruit36.title>
+	<MercenaryRecruit36.titleShort>найманець</MercenaryRecruit36.titleShort>
+	<MercenaryRecruit36.titleShortFemale>найманець</MercenaryRecruit36.titleShortFemale>
+	<MidworldCadet83.description>Виріс у високотехнологічному середньому світі з процвітаючою індустрією космічного транзиту, [PAWN_nameDef] хотів піти до зірок і жити серед зростаючого класу космонавтів.\n\n[PAWN_pronoun] відзначився в [PAWN_possessive] навчався та отримав вступ до [PAWN_possessive] найпрестижнішої у світі військово-морської академії.</MidworldCadet83.description>
+	<MidworldCadet83.title>Кадет середнього світу</MidworldCadet83.title>
+	<MidworldCadet83.titleFemale>Кадет середнього світу</MidworldCadet83.titleFemale>
+	<MidworldCadet83.titleShort>курсант</MidworldCadet83.titleShort>
+	<MidworldCadet83.titleShortFemale>курсант</MidworldCadet83.titleShortFemale>
+	<MidworldGeek18.description>[PAWN_nameDef] виріс у тихому передмісті. [PAWN_pronoun] ніколи не був майстром соціальної взаємодії, але [PAWN_possessive] інтерес до комп’ютерів переріс у справжній талант у ранньому віці.</MidworldGeek18.description>
+	<MidworldGeek18.title>виродок середнього світу</MidworldGeek18.title>
+	<MidworldGeek18.titleFemale>виродок середнього світу</MidworldGeek18.titleFemale>
+	<MidworldGeek18.titleShort>гік</MidworldGeek18.titleShort>
+	<MidworldGeek18.titleShortFemale>гік</MidworldGeek18.titleShortFemale>
+	<MidworldLoner80.description>[PAWN_nameDef] народився в мирному, неважливому середньому світі.\n\nУ той час як [PAWN_pronoun] мав кілька друзі, [PAWN_pronoun] вважав за краще проводити [PAWN_possessive] час на самоті, возячись на автоциклі [PAWN_possessive] під час прослуховування мережевих трансляцій або цокаючи на пластикових солдатів із новою гвинтівкою [PAWN_pronoun], яку щойно зібрав.</MidworldLoner80.description>
+	<MidworldLoner80.title>Самотник середнього світу</MidworldLoner80.title>
+	<MidworldLoner80.titleFemale>Самотник середнього світу</MidworldLoner80.titleFemale>
+	<MidworldLoner80.titleShort>Самотник</MidworldLoner80.titleShort>
+	<MidworldLoner80.titleShortFemale>Самотник</MidworldLoner80.titleShortFemale>
+	<MidworldSketcher71.description>[PAWN_nameDef] народився в любляча, але бідна сім’я.\n\n[PAWN_pronoun] виявив, що [PAWN_pronoun] мав художній талант, який [PAWN_pronoun] успадкував від [PAWN_possessive] батька. [PAWN_possessive] мати навчила [PAWN_objective] переваг наполегливої ​​праці та цілеспрямованості. Коли [PAWN_pronoun] подорослішав, [PAWN_nameDef] захопився технологіями та військовою історією.</MidworldSketcher71.description>
+	<MidworldSketcher71.title>художник середнього світу</MidworldSketcher71.title>
+	<MidworldSketcher71.titleFemale>художник середнього світу</MidworldSketcher71.titleFemale>
+	<MidworldSketcher71.titleShort>художник</MidworldSketcher71.titleShort>
+	<MidworldSketcher71.titleShortFemale>художник</MidworldSketcher71.titleShortFemale>
+	<MilitantChild49.description>[PAWN_nameDef] родина військових змусила [PAWN_objective] навчатися рукопашному бою та боротьбі тактика.\n\nУ свій час [PAWN_possessive] [PAWN_pronoun] створив невеликі винаходи. Це загострило розум [PAWN_possessive].</MilitantChild49.description>
+	<MilitantChild49.title>Войовнича дитина</MilitantChild49.title>
+	<MilitantChild49.titleShort>солдат</MilitantChild49.titleShort>
+	<MilitantChild49.titleShortFemale>солдат</MilitantChild49.titleShortFemale>
+	<MilitaryCadet16.description>Осиротівши в дитинстві, [PAWN_nameDef] був відправлений до таємної військової школи в суворому мертвому світі.\n\nШвидко навчившись володіти вогнепальною зброєю та навчатися виживанню, [PAWN_pronoun] закінчив навчання з відзнакою, перейшовши на керівну посаду в таємних операціях.</MilitaryCadet16.description>
+	<MilitaryCadet16.title>військовий курсант</MilitaryCadet16.title>
+	<MilitaryCadet16.titleFemale>військовий курсант</MilitaryCadet16.titleFemale>
+	<MilitaryCadet16.titleShort>курсант</MilitaryCadet16.titleShort>
+	<MilitaryCadet16.titleShortFemale>курсант</MilitaryCadet16.titleShortFemale>
+	<MilitaryChild82.description>[PAWN_nameDef] виріс у родині з багатим військовим досвідом. Підлітки [PAWN_possessive] проходили в подорожах від системи до системи, куди б не були направлені батьки [PAWN_possessive].\n\nДотримуючись традиції сім'ї [PAWN_possessive], [PAWN_pronoun] вступив на військову службу якомога раніше.</MilitaryChild82.description>
+	<MilitaryChild82.title>військові дитина</MilitaryChild82.title>
+	<MilitaryChild82.titleShort>військовий</MilitaryChild82.titleShort>
+	<MilitaryChild82.titleShortFemale>військовий</MilitaryChild82.titleShortFemale>
+	<MilitaryRecruit49.description>[PAWN_nameDef] народився в середньому світі, де панувала інтенсивна мілітаристська диктатура.\n\nЗ юних років [PAWN_pronoun] навчали бути хорошим солдатом. Вони навчили [PAWN_objective], як користуватися пістолетом і як битися холодною зброєю.</MilitaryRecruit49.description>
+	<MilitaryRecruit49.title>військовий новобранець</MilitaryRecruit49.title>
+	<MilitaryRecruit49.titleShort>рекрут</MilitaryRecruit49.titleShort>
+	<MilitaryTrainee20.description>[PAWN_nameDef] виховувався на військовій базі в системі Ксенноа. [PAWN_pronoun] піддавався багатьом різним видам напруженої діяльності та став сильним у ранньому віці. [PAWN_pronoun] також навчився вести переговори, медичну та військову тактику.</MilitaryTrainee20.description>
+	<MilitaryTrainee20.title>військовий стажер</MilitaryTrainee20.title>
+	<MilitaryTrainee20.titleFemale>військовий стажер</MilitaryTrainee20.titleFemale>
+	<MilitaryTrainee20.titleShort>стажер</MilitaryTrainee20.titleShort>
+	<MilitaryTrainee20.titleShortFemale>стажер</MilitaryTrainee20.titleShortFemale>
+	<MonkeyChild67.description>Коли [PAWN_pronoun] був немовлям, батьки [PAWN_nameDef] продали свою дитину загону мавп. Мало що відомо про життя [PAWN_possessive] серед приматів.</MonkeyChild67.description>
+	<MonkeyChild67.title>Мавпяче дитя</MonkeyChild67.title>
+	<MonkeyChild67.titleShort>Мавпяче козеня</MonkeyChild67.titleShort>
+	<MusicalKid14.description>[PAWN_nameDef] народилося з майже чарівним голосом. [PAWN_pronoun] навчився співати в дитинстві. Голос [PAWN_possessive] також мав особливий тембр, який заспокоював усіх, хто його слухав.</MusicalKid14.description>
+	<MusicalKid14.title>Музична дитина</MusicalKid14.title>
+	<MusicalKid14.titleShort>Музична дитина</MusicalKid14.titleShort>
+	<MusicalKid14.titleShortFemale>Музична дитина</MusicalKid14.titleShortFemale>
+	<MusicIdol50.description>[PAWN_nameDef] був єдиною дитиною могутнього президента компанії. Гарна зовнішність [PAWN_possessive] привела до кар’єри музичного кумира.\n\nКоли [PAWN_possessive] померла мати, [PAWN_nameDef] не витримав самотності [PAWN_possessive] батька і став його сексуальним супутником.</MusicIdol50.description>
+	<MusicIdol50.title>музичний кумир</MusicIdol50.title>
+	<MusicIdol50.titleShort>музичний кумир</MusicIdol50.titleShort>
+	<Naturalist14.description>[PAWN_nameDef] виріс на глухій планеті з мінімальною освітою. [PAWN_pronoun] мусив полювати та вирощувати їжу, щоб вижити. \n\n[PAWN_possessive] будинок сім'ї часто піддавався набігам у пошуках їжі падальщиками. Це зробило [PAWN_nameDef] дуже підозрілим і повільно довіряв тим, кого [PAWN_pronoun] не знає.</Naturalist14.description>
+	<Naturalist14.title>натураліст</Naturalist14.title>
+	<Naturalist14.titleFemale>натураліст</Naturalist14.titleFemale>
+	<Naturalist14.titleShort>натураліст</Naturalist14.titleShort>
+	<Naturalist14.titleShortFemale>натураліст</Naturalist14.titleShortFemale>
+	<NavyPathfinder53.description>[PAWN_nameDef] був вихований і навчений групою військових дослідників, присвячених прокладанню шляхів через глибокий космос і на віддалених планетах.</NavyPathfinder53.description>
+	<NavyPathfinder53.title>флотська слідопитиня</NavyPathfinder53.title>
+	<NavyPathfinder53.titleFemale>флотська слідопитиня</NavyPathfinder53.titleFemale>
+	<NavyPathfinder53.titleShort>першопроходець</NavyPathfinder53.titleShort>
+	<NavyPathfinder53.titleShortFemale>першопроходець</NavyPathfinder53.titleShortFemale>
+	<Nerd92.description>[PAWN_nameDef] цікавився всім. У той час як інші діти грали в передмісті свого індустріального міста, [PAWN_nameDef] читав кожну книгу, яку [PAWN_pronoun] міг знайти про технології, роботів і зброю – все, що виглядало найкрутішим.\n\n[PAWN_possessive] сильний французький акцент не давав [PAWN_objective] знайти справжніх друзів.</Nerd92.description>
+	<Nerd92.title>ботанік</Nerd92.title>
+	<Nerd92.titleFemale>ботанік</Nerd92.titleFemale>
+	<Nerd92.titleShort>ботанік</Nerd92.titleShort>
+	<Nerd92.titleShortFemale>ботанік</Nerd92.titleShortFemale>
+	<NewAgeDuelist27.description>[PAWN_nameDef] був зачарований з боєм. Батьки [PAWN_possessive] часто подорожували, тож [PAWN_pronoun] міг спробувати багато різних стилів бою, від джиу-дзюцу 76-ї хвилі до сумнозвісного карате в стилі «урбсвіту».\n\nВвічлива дитина, більшість бійців приймала прохання [PAWN_possessive] про тренування, але часто пересувалися, не закінчивши навчання. [PAWN_objective] ледачий.</NewAgeDuelist27.description>
+	<NewAgeDuelist27.title>дуелянт нового віку</NewAgeDuelist27.title>
+	<NewAgeDuelist27.titleFemale>дуелянт нового віку</NewAgeDuelist27.titleFemale>
+	<NewAgeDuelist27.titleShort>дуелянт</NewAgeDuelist27.titleShort>
+	<NewAgeDuelist27.titleShortFemale>дуелянт</NewAgeDuelist27.titleShortFemale>
+	<NobleWard61.description>[PAWN_nameDef] був усиновлений відомою дворянською сім'єю після того, як мати [PAWN_possessive] залишила його на порозі.\n\n[PAWN_pronoun] швидко дізнався таємниці, які переходили між дворянами, як дешеве вино - світів за межами [PAWN_possessive] власні, мови, культури та технології, як нові, так і старі.</NobleWard61.description>
+	<NobleWard61.title>Шляхетна палата</NobleWard61.title>
+	<NobleWard61.titleFemale>Шляхетна палата</NobleWard61.titleFemale>
+	<NobleWard61.titleShort>варда</NobleWard61.titleShort>
+	<NobleWard61.titleShortFemale>варда</NobleWard61.titleShortFemale>
+	<OfficerCadet25.description>З юних років [PAWN_nameDef] навчався бути лідером чоловіків. [PAWN_pronoun] вступив до Оборонного коледжу Вану, коли [PAWN_pronoun] був хлопчиком і навчився володіти цілою низкою зброї та технік виживання.</OfficerCadet25.description>
+	<OfficerCadet25.title>Офіцер-курсант</OfficerCadet25.title>
+	<OfficerCadet25.titleFemale>Офіцер-курсант</OfficerCadet25.titleFemale>
+	<OfficerCadet25.titleShort>курсант</OfficerCadet25.titleShort>
+	<OfficerCadet25.titleShortFemale>курсант</OfficerCadet25.titleShortFemale>
+	<OffworldRecruit91.description>[PAWN_nameDef] зростає в позапланетному закладі з вирощування солдатів від самого народження. З раннього віку [PAWN_pronoun] опановує тактику ближнього бою, агресію та виживання на далеких планетах.
+
+[PAWN_nameDef] належить до найкращих, тож зрештою потрапляє до корпусу орбітальних штурмовиків.</OffworldRecruit91.description>
+	<OffworldRecruit91.title>рекрут поза світом</OffworldRecruit91.title>
+	<OffworldRecruit91.titleShort>рекрут</OffworldRecruit91.titleShort>
+	<OldMoneyHeir46.description>[PAWN_nameDef] ріс захищеною та розпещеною дитиною в одному з численних маєтків [PAWN_possessive] промисловця-старих грошей сім’я.\n\nВідвідуючи елітну приватну школу, [PAWN_nameDef] здобув широку освіту в галузі мистецтв і наук, але ніколи не бачив жахів реального світу.</OldMoneyHeir46.description>
+	<OldMoneyHeir46.title>Спадкоємець старих грошей</OldMoneyHeir46.title>
+	<OldMoneyHeir46.titleFemale>Спадкоємець старих грошей</OldMoneyHeir46.titleFemale>
+	<OldMoneyHeir46.titleShort>Спадкоємець</OldMoneyHeir46.titleShort>
+	<OldMoneyHeir46.titleShortFemale>Спадкоємець</OldMoneyHeir46.titleShortFemale>
+	<OptimisticChild30.description>[PAWN_nameDef] був благословенний люблячими батьками та приємним життям у середній світовій практиці. [PAWN_pronoun] був оптимістичною та товариською дитиною, яка любила заводити друзів і слухати їхні історії. [PAWN_possessive] уява вирує з ідеями та запитаннями.</OptimisticChild30.description>
+	<OptimisticChild30.title>оптимістична дитина</OptimisticChild30.title>
+	<OptimisticChild30.titleShort>оптиміст</OptimisticChild30.titleShort>
+	<OptimisticChild30.titleShortFemale>оптиміст</OptimisticChild30.titleShortFemale>
+	<Orphan11.description>Народжений у борделі в суворому світі, [PAWN_nameDef] насправді ніколи не мав дитинства. [PAWN_pronoun] виконував випадкову роботу, щоб вижити, і віддалився від інших.</Orphan11.description>
+	<Orphan11.title>сирота</Orphan11.title>
+	<Orphan11.titleShort>сирота</Orphan11.titleShort>
+	<Orphan15.description>[PAWN_nameDef], народжений на дальній космічній станції, залишився сиротою в ранньому віці. У притулку [PAWN_pronoun] заступався за слабших дітей і відбивався від хуліганів.</Orphan15.description>
+	<Orphan15.title>сирота</Orphan15.title>
+	<Orphan15.titleShort>сирота</Orphan15.titleShort>
+	<Orphan25.description>Залишившись один у світі без батьків, [PAWN_nameDef] докладав усіх зусиль, щоб [PAWN_pronoun] адаптувався.\n\nПовинний піклуватися як про [PAWN_objective]себе, так і про молодших дітей у притулку. притулок, [PAWN_pronoun] дізнався багато нового про людей і як з ними взаємодіяти.</Orphan25.description>
+	<Orphan25.title>сирота</Orphan25.title>
+	<Orphan25.titleShort>сирота</Orphan25.titleShort>
+	<OrphanedAcrobat84.description>Народившись тихою сиротою міського світу, [PAWN_nameDef] запросили приєднатися до мандрівного цирку. [PAWN_possessive] малий розмір і спостережливий характер допомогли [PAWN_nameDef] стати відомим акробатом.\n\nНа жаль, [PAWN_possessive] насильницькі тенденції привели [PAWN_possessive] до раннього завершення акробатичної кар'єри.</OrphanedAcrobat84.description>
+	<OrphanedAcrobat84.title>осиротіла акробатка</OrphanedAcrobat84.title>
+	<OrphanedAcrobat84.titleFemale>осиротіла акробатка</OrphanedAcrobat84.titleFemale>
+	<OrphanedAcrobat84.titleShort>акробат</OrphanedAcrobat84.titleShort>
+	<OrphanedAcrobat84.titleShortFemale>акробат</OrphanedAcrobat84.titleShortFemale>
+	<OrphanOfWar60.description>[PAWN_nameDef] рано втратив [PAWN_possessive] сім'ю та дім. Життя [PAWN_possessive] стало емоційно порожнім, але [PAWN_possessive] хворобливі спогади змусили [PAWN_objective] вижити.\n\n[PAWN_pronoun] влаштувався на кілька робіт, але так і не отримав більше, ніж базову освіту.</OrphanOfWar60.description>
+	<OrphanOfWar60.title>Сирота війни</OrphanOfWar60.title>
+	<OrphanOfWar60.titleShort>сирота</OrphanOfWar60.titleShort>
+	<Pampered87.description>Народжений у декадентському блискучому світі, [PAWN_nameDef] дарували всі дорогі іграшки.\n\nЦей розпещений спосіб життя змусив [PAWN_objective] пропустити багато основних уроків життя. [PAWN_pronoun] розвинув особливу огиду до приготування їжі та завжди наказував персоналу виконувати кухонну роботу.</Pampered87.description>
+	<Pampered87.title>розпещений</Pampered87.title>
+	<Pampered87.titleFemale>розпещений</Pampered87.titleFemale>
+	<Pampered87.titleShort>розпещений</Pampered87.titleShort>
+	<Pampered87.titleShortFemale>розпещений</Pampered87.titleShortFemale>
+	<PetKeeper7.description>[PAWN_nameDef] провів більшу частину дитинства [PAWN_possessive], доглядаючи за тваринами, яких [PAWN_pronoun] купив або врятував.\n\n[PAWN_pronoun] бачив красу в природних речах більше, ніж виготовляв об’єкти та обрав компанію тварин [PAWN_possessive], а не товаришів однолітків [PAWN_possessive].</PetKeeper7.description>
+	<PetKeeper7.title>охоронець домашніх тварин</PetKeeper7.title>
+	<PetKeeper7.titleFemale>охоронець домашніх тварин</PetKeeper7.titleFemale>
+	<PetKeeper7.titleShort>охоронець домашніх тварин</PetKeeper7.titleShort>
+	<PetKeeper7.titleShortFemale>охоронець домашніх тварин</PetKeeper7.titleShortFemale>
+	<Philosopher82.description>[PAWN_nameDef] був студентом блискучого світу. [PAWN_pronoun] було важко в школі, оскільки інші діти вважали [PAWN_objective] досить дивним.\n\n[PAWN_pronoun] завжди тримався на відстані від цих подій, постійно дивуючись багатьом цікавим і незручним способам життя.</Philosopher82.description>
+	<Philosopher82.title>філософ</Philosopher82.title>
+	<Philosopher82.titleFemale>філософ</Philosopher82.titleFemale>
+	<Philosopher82.titleShort>мислитель</Philosopher82.titleShort>
+	<Philosopher82.titleShortFemale>мислитель</Philosopher82.titleShortFemale>
+	<Pickpocket61.description>У молодому віці [PAWN_nameDef] був свідком [PAWN_possessive] вбивство батьків. Не маючи вказівок, [PAWN_pronoun] змушений був піклуватися про [PAWN_objective]сам. Приєднавшись до невеликої групи невдач, [PAWN_pronoun] робив усе, що було необхідно, щоб вижити.</Pickpocket61.description>
+	<Pickpocket61.title>кишеньковий злодій</Pickpocket61.title>
+	<Pickpocket61.titleFemale>кишеньковий злодій</Pickpocket61.titleFemale>
+	<Pickpocket61.titleShort>злодій</Pickpocket61.titleShort>
+	<Pickpocket61.titleShortFemale>злодій</Pickpocket61.titleShortFemale>
+	<Pickpocket82.description>Осиротілий і покинутий на бурхливих вулицях забрудненого, багатолюдного рідного світу [PAWN_possessive], [PAWN_nameDef] вижив завдяки спритним рукам і швидкоплинним ступням. Народжений злодій і шахрай, [PAWN_pronoun] рано став відомим, керуючи сумнозвісною жорстокою бандою їжаків «Doomben Rats».</Pickpocket82.description>
+	<Pickpocket82.title>кишеньковий злодій</Pickpocket82.title>
+	<Pickpocket82.titleFemale>кишеньковий злодій</Pickpocket82.titleFemale>
+	<Pickpocket82.titleShort>кишеньковий злодій</Pickpocket82.titleShort>
+	<Pickpocket82.titleShortFemale>кишеньковий злодій</Pickpocket82.titleShortFemale>
+	<PilotFan16.description>[PAWN_nameDef] Батько був пілотом зоряного винищувача, і [PAWN_pronoun] завжди обожнював старого.\n\nЗ юних років, [PAWN_pronoun] збирав пам’ятні речі пілотів і вивчав книги пілотів, готуючись приєднатися до флоту далекого космосу та піти стопами батька [PAWN_possessive].</PilotFan16.description>
+	<PilotFan16.title>фанат пілота</PilotFan16.title>
+	<PilotFan16.titleFemale>фанат пілота</PilotFan16.titleFemale>
+	<PilotFan16.titleShort>фанат пілота</PilotFan16.titleShort>
+	<PilotFan16.titleShortFemale>фанат пілота</PilotFan16.titleShortFemale>
+	<PitGladiator19.description>[PAWN_nameDef] був поневолений у дитинстві і змушений битися з істотами та іншими людьми на підземних аренах.\n\n[PAWN_pronoun] виявив здатності до цього виду спорту і зрештою викупив власну свободу. Проте час [PAWN_possessive] на аренах ніколи не давав [PAWN_objective] великого інтелектуального стимулу.</PitGladiator19.description>
+	<PitGladiator19.title>ямний гладіатор</PitGladiator19.title>
+	<PitGladiator19.titleFemale>ямний гладіатор</PitGladiator19.titleFemale>
+	<PitGladiator19.titleShort>гладіатор</PitGladiator19.titleShort>
+	<PitGladiator19.titleShortFemale>гладіатор</PitGladiator19.titleShortFemale>
+	<PizzaLover94.description>[PAWN_nameDef] дуже любив піцу бумрат. [PAWN_pronoun] рідко їв щось інше, мав погане самопочуття та низький рівень поглинання кисню.\n\n[PAWN_pronoun] любив шмагати черепа випадкових істот, щоб побачити, що всередині.</PizzaLover94.description>
+	<PizzaLover94.title>любитель піци</PizzaLover94.title>
+	<PizzaLover94.titleFemale>любитель піци</PizzaLover94.titleFemale>
+	<PizzaLover94.titleShort>дітина піци</PizzaLover94.titleShort>
+	<PlagueChild44.description>Народжений у світі, зруйнованому чуми, обоє батьків [PAWN_nameDef] були лікарями. \n\n[PAWN_nameDef] був вихований у зворотному карантині, під клятвою Гіппократа. [PAWN_pronoun] практично не спілкувався. Однак [PAWN_pronoun] отримав великий медичний досвід, допомагаючи в лікуванні.</PlagueChild44.description>
+	<PlagueChild44.title>чумна дитина</PlagueChild44.title>
+	<PlagueChild44.titleShort>дитиною</PlagueChild44.titleShort>
+	<PlagueProdigy12.description>[PAWN_nameDef] дитинство обірвалося, коли таємнича чума вразила рідний світ [PAWN_possessive].\n\n[PAWN_pronoun] спостерігав, як помирають друзі [PAWN_possessive], і [PAWN_possessive] співчуття до людства померло разом з ними. Натомість з’явилася нова жага до знань.</PlagueProdigy12.description>
+	<PlagueProdigy12.title>вундеркінд чуми</PlagueProdigy12.title>
+	<PlagueProdigy12.titleShort>вундеркінд</PlagueProdigy12.titleShort>
+	<PlagueSurvivor39.description>[PAWN_nameDef] спостерігав, як таємнича чума поширювалася містом [PAWN_possessive], вбиваючи [PAWN_possessive] сім’ю та друзів.\n\n[PAWN_pronoun] навчився деяких ліків, спостерігаючи за чумними лікарями, але психічно був</PlagueSurvivor39.description>
+	<PlagueSurvivor39.title>пережив чуму</PlagueSurvivor39.title>
+	<PlagueSurvivor39.titleShort>вижив</PlagueSurvivor39.titleShort>
+	<PlagueSurvivor39.titleShortFemale>вижив</PlagueSurvivor39.titleShortFemale>
+	<PoorKid18.description>Покинутий [PAWN_possessive] батьками, [PAWN_nameDef] навчився виживати [PAWN_objective] самотужки ще до того, як [PAWN_pronoun] виповнилося десять років.</PoorKid18.description>
+	<PoorKid18.title>бідна дитина</PoorKid18.title>
+	<PoorKid18.titleShort>бідна дитина</PoorKid18.titleShort>
+	<PowerMadScholar30.description>«Знання — це сила». Ці слова викликали щось всередині [PAWN_nameDef] і сформували основний драйв [PAWN_possessive]. Коли [PAWN_pronoun] не був похований у бібліотеках, він розбирав речі, щоб на власні очі побачити, як вони працюють, не звертаючи уваги на межу між механічним і органічним.</PowerMadScholar30.description>
+	<PowerMadScholar30.title>божевільний учений</PowerMadScholar30.title>
+	<PowerMadScholar30.titleFemale>божевільний учений</PowerMadScholar30.titleFemale>
+	<PowerMadScholar30.titleShort>вчений</PowerMadScholar30.titleShort>
+	<PowerMadScholar30.titleShortFemale>вчений</PowerMadScholar30.titleShortFemale>
+	<PrivilegedChild86.description>[PAWN_nameDef], народжений у родині вищого класу, виріс із усіма найкращими речами — найкращою освітою, найкращими соціальними контактами та, звичайно, найкращими технологіями, які тільки можна купити за гроші.\n\nНа жаль, життя в такому занепаді призвело [PAWN_nameDef] доволі розпещеного, коли справа дійшла до праці.</PrivilegedChild86.description>
+	<PrivilegedChild86.title>привілейований дитина</PrivilegedChild86.title>
+	<PrivilegedChild86.titleShort>привілейований</PrivilegedChild86.titleShort>
+	<PrivilegedChild86.titleShortFemale>привілейований</PrivilegedChild86.titleShortFemale>
+	<PrivilegedProdigy70.description>[PAWN_nameDef] був визнаний обдарованим на початку [PAWN_possessive] блискучого світового виховання. На щастя, сім’я [PAWN_possessive] мала можливість виховати цей геній через передову освіту. Навчання [PAWN_possessive] включало науку, лідерство та мистецтво.</PrivilegedProdigy70.description>
+	<PrivilegedProdigy70.title>привілейований вундеркінд</PrivilegedProdigy70.title>
+	<PrivilegedProdigy70.titleShort>вундеркінд</PrivilegedProdigy70.titleShort>
+	<ProdigalStudent67.description>[PAWN_nameDef] був вірним учнем і був присвячений тому, щоб дізнатися все, що [PAWN_pronoun] міг дізнатися про людство та його творіння.\n\nХоча [PAWN_pronoun] уникали як ботаніка, [PAWN_pronoun] не заперечував. [PAWN_pronoun] сподівався на світле майбутнє.</ProdigalStudent67.description>
+	<ProdigalStudent67.title>марнотратний студент</ProdigalStudent67.title>
+	<ProdigalStudent67.titleFemale>марнотратний студент</ProdigalStudent67.titleFemale>
+	<ProdigalStudent67.titleShort>студент</ProdigalStudent67.titleShort>
+	<ProdigalStudent67.titleShortFemale>студент</ProdigalStudent67.titleShortFemale>
+	<ProfessionalGamer76.description>[PAWN_nameDef] був одержимий відеоіграми, оскільки руки [PAWN_possessive] були достатньо великими, щоб утримувати джойстик.\n\n[PAWN_pronoun] досяг середніх результатів у кількох місцевих турнірах під час 16-бітної ери. Ніхто не помітив, коли [PAWN_pronoun] рано пішов на пенсію в [PAWN_possessive] підлітковому віці.</ProfessionalGamer76.description>
+	<ProfessionalGamer76.title>професійний геймер</ProfessionalGamer76.title>
+	<ProfessionalGamer76.titleFemale>професійний геймер</ProfessionalGamer76.titleFemale>
+	<ProfessionalGamer76.titleShort>професійний геймер</ProfessionalGamer76.titleShort>
+	<ProfessionalGamer76.titleShortFemale>професійний геймер</ProfessionalGamer76.titleShortFemale>
+	<ProjectSubject99.description>[PAWN_nameDef] був обраний урядовими агентами для таємничого «Frame Project».\n\nЧерез блокування пам'яті, проте, [PAWN_pronoun] дуже мало пам'ятає про цей проект або його справжню програму - лише те, що було небагато тих, хто вижив.</ProjectSubject99.description>
+	<ProjectSubject99.title>тема проекту</ProjectSubject99.title>
+	<ProjectSubject99.titleShort>суб'єкт</ProjectSubject99.titleShort>
+	<PsychologyStudent15.description>[PAWN_nameDef] досліджував нові релігії та традиції та часто мріяв про далекі зірки. \n\n[PAWN_possessive] сни спонукали [PAWN_objective] запитати, що ховається за вогнями в небі.</PsychologyStudent15.description>
+	<PsychologyStudent15.title>студент психології</PsychologyStudent15.title>
+	<PsychologyStudent15.titleFemale>студент психології</PsychologyStudent15.titleFemale>
+	<PsychologyStudent15.titleShort>студент</PsychologyStudent15.titleShort>
+	<PsychologyStudent15.titleShortFemale>студент</PsychologyStudent15.titleShortFemale>
+	<Punk30.description>[PAWN_nameDef] провів [PAWN_possessive] дитинство, продаючи підроблені сигарети 15-річним підліткам. Сигарети часто були повні скошеної трави.</Punk30.description>
+	<Punk30.title>панк</Punk30.title>
+	<Punk30.titleShort>панк</Punk30.titleShort>
+	<PyroAssistant82.description>У індустріальному світі [PAWN_nameDef] рано зрозумів, що якщо [PAWN_pronoun] хоче їсти, [PAWN_pronoun] повинен працювати. Отже, робота [PAWN_pronoun] виконана. Діти поміщаються туди, де дорослі не можуть, і там, де був родом [PAWN_pronoun], закони безпеки були досить гнучкими.\n\n[PAWN_pronoun] завжди був трохи піроманом, і йому заборонили відвідувати кухню після прикрого випадку.</PyroAssistant82.description>
+	<PyroAssistant82.title>помічниця піроманія</PyroAssistant82.title>
+	<PyroAssistant82.titleFemale>помічниця піроманія</PyroAssistant82.titleFemale>
+	<PyroAssistant82.titleShort>помічник</PyroAssistant82.titleShort>
+	<PyroAssistant82.titleShortFemale>помічник</PyroAssistant82.titleShortFemale>
+	<QuietNerd97.description>[PAWN_nameDef] був вихований люблячими батьками в середньому світі. Замість того, щоб гратися з іншими дітьми, [PAWN_pronoun] жадібно читав книжки.\n\n[PAWN_pronoun] не був особливо жорстким і важко виношував фізичну працю.</QuietNerd97.description>
+	<QuietNerd97.title>тихий ботан</QuietNerd97.title>
+	<QuietNerd97.titleFemale>тихий ботан</QuietNerd97.titleFemale>
+	<QuietNerd97.titleShort>ботанік</QuietNerd97.titleShort>
+	<QuietNerd97.titleShortFemale>ботанік</QuietNerd97.titleShortFemale>
+	<RangerChild57.description>[PAWN_nameDef] виріс у лісі. [PAWN_possessive] батько навчив [PAWN_objective] полювати та жити за рахунок землі, щоб [PAWN_pronoun] міг жити без потреби в інших, коли батько помре.\n\nЗвиклий до фізичної праці та з інтуїтивним розумом, [PAWN_nameDef] міг вижити тижнями на самоті.</RangerChild57.description>
+	<RangerChild57.title>рейнджер дитина</RangerChild57.title>
+	<RangerChild57.titleShort>дитина-рейнджер</RangerChild57.titleShort>
+	<RebelChild8.description>[PAWN_nameDef] народився за авторитарного правління. Незважаючи на сильні утиски з боку родини та громади, [PAWN_pronoun] ніколи не полишав боротьбу за [PAWN_possessive] гідність і свободу [PAWN_possessive]. \n\n[PAWN_pronoun] часто потрапляв у безвихідні ситуації, коли навіть сім'я намагалася тероризувати [PAWN_objective] до пристойності. [PAWN_pronoun] навчився нікому не довіряти.</RebelChild8.description>
+	<RebelChild8.title>дитина-бунтівник</RebelChild8.title>
+	<RebelChild8.titleShort>повстанець</RebelChild8.titleShort>
+	<RebelChild8.titleShortFemale>повстанець</RebelChild8.titleShortFemale>
+	<RebelliousStudent74.description>[PAWN_nameDef] мала шанс отримати освіту, але [PAWN_pronoun] повстав проти несправедливості, яку бачив [PAWN_pronoun], і був виключений з трьох шкіл. Це залишило у [PAWN_objective] відчуття цілісності, але брак соціальних навичок. \n\n [PAWN_nameDef] прагнув самореалізації. [PAWN_pronoun] провів [PAWN_possessive] дні, медитуючи та відпрацьовуючи катану та бойові прийоми штату.</RebelliousStudent74.description>
+	<RebelliousStudent74.title>бунтівний студент</RebelliousStudent74.title>
+	<RebelliousStudent74.titleFemale>бунтівний студент</RebelliousStudent74.titleFemale>
+	<RebelliousStudent74.titleShort>студент</RebelliousStudent74.titleShort>
+	<RebelliousStudent74.titleShortFemale>студент</RebelliousStudent74.titleShortFemale>
+	<RebelSlave14.description>[PAWN_nameDef] народився в корпоративному рабстві та виріс для виконання чорних завдань за мінімальну платню. [PAWN_pronoun] був просто ще одним гвинтиком у машині. \n\n[PAWN_nameDef] знайшов свободу [PAWN_possessive], приєднавшись до повстанської організації, метою якої було звільнитися від своїх корпоративних господарів.</RebelSlave14.description>
+	<RebelSlave14.title>повстанський раб</RebelSlave14.title>
+	<RebelSlave14.titleFemale>повстанський раб</RebelSlave14.titleFemale>
+	<RebelSlave14.titleShort>повстанець</RebelSlave14.titleShort>
+	<RebelSlave14.titleShortFemale>повстанець</RebelSlave14.titleShortFemale>
+	<RebelStudent14.description>[PAWN_nameDef] виріс у скромній, але привілейованій сім'ї, яка заохочувала [PAWN_objective] грати в шахи та стріляти в таскіт у молодого хлопця вік.\n\nЯк нудьгуючий учень, [PAWN_pronoun] знаходив задоволення в тому, щоб кидати виклик вчителям [PAWN_possessive] щодо суперечностей між офіційними цінностями [PAWN_possessive] планети та політикою їхнього уряду.</RebelStudent14.description>
+	<RebelStudent14.title>студент-повстанець</RebelStudent14.title>
+	<RebelStudent14.titleFemale>студент-повстанець</RebelStudent14.titleFemale>
+	<RebelStudent14.titleShort>студент</RebelStudent14.titleShort>
+	<RebelStudent14.titleShortFemale>студент</RebelStudent14.titleShortFemale>
+	<RebelWriter82.description>Рано [PAWN_nameDef] розвинув талант писати. Невдовзі [PAWN_pronoun] почав писати популярний онлайн-журнал — анонімно, щоб приховати вік [PAWN_possessive] — на різноманітні теми від біоетики до політичної теорії та ксеносоціології.</RebelWriter82.description>
+	<RebelWriter82.title>автор-повстанець</RebelWriter82.title>
+	<RebelWriter82.titleFemale>автор-повстанець</RebelWriter82.titleFemale>
+	<RebelWriter82.titleShort>письменник</RebelWriter82.titleShort>
+	<RebelWriter82.titleShortFemale>письменник</RebelWriter82.titleShortFemale>
+	<ReclusiveProdigy96.description>Зростання в квітучому блискучому світі дало [PAWN_nameDef] шанс повністю присвятити [PAWN_objective]себе [PAWN_possessive] вивченню.\n\nВиявляючи великий інтерес до генетичної модифікації та нейронної аугментації з раннього віку, [PAWN_pronoun] не мав часу (чи бажання) для звичайне дитинство.</ReclusiveProdigy96.description>
+	<ReclusiveProdigy96.title>самітне диво</ReclusiveProdigy96.title>
+	<ReclusiveProdigy96.titleShort>вундеркінд</ReclusiveProdigy96.titleShort>
+	<ReEducatedYouth23.description>[PAWN_nameDef] жило в середньому світі, де уряд піклувався про молодь. \n\n[PAWN_pronoun] був одним із багатьох дітей, яких відібрали у батьків і примусово навчали за новими освітніми програмами.</ReEducatedYouth23.description>
+	<ReEducatedYouth23.title>Перевихована молодь</ReEducatedYouth23.title>
+	<ReEducatedYouth23.titleShort>перевихована</ReEducatedYouth23.titleShort>
+	<ReEducatedYouth23.titleShortFemale>перевихована</ReEducatedYouth23.titleShortFemale>
+	<RichBoy9.description>[PAWN_nameDef] виросла в середньому світі з люблячими батьками, милим домашнім улюбленцем і купою грошей - але ні друзі.\n\n[PAWN_pronoun] батько [PAWN_possessive] завжди казав, що «ці селяни просто хочуть ваших грошей». Таким чином, [PAWN_pronoun] проводив більшу частину часу [PAWN_possessive] на самоті або в боротьбі з іншими дітьми.</RichBoy9.description>
+	<RichBoy9.title>Багатий хлопчик</RichBoy9.title>
+	<RichBoy9.titleFemale>Багатий хлопчик</RichBoy9.titleFemale>
+	<RichBoy9.titleShort>Багатий хлопчик</RichBoy9.titleShort>
+	<RichBoy9.titleShortFemale>Багатий хлопчик</RichBoy9.titleShortFemale>
+	<RitualChild20.description>Плем’я [PAWN_nameDef], яке народилося з особливою міткою на [PAWN_possessive] шиї, вирішило принести [PAWN_objective] в жертву в кривавому ритуалі. Вони залишили [PAWN_objective] у лісі помирати. Зграя арктичних вовків знайшла [PAWN_objective] й прийняла до себе.\n\nЗ часом [PAWN_pronoun] навчився виготовляти знаряддя для полювання разом зі зграєю.</RitualChild20.description>
+	<RitualChild20.title>ритуальна дитина</RitualChild20.title>
+	<RitualChild20.titleShort>жертва</RitualChild20.titleShort>
+	<Scavenger62.description>[PAWN_nameDef] виріс в одному з небагатьох міст, що залишилися у світі, зруйнованому ядерною зброєю війни.\n\n[PAWN_pronoun] навчився виживати за рахунок [PAWN_possessive] у цій постапокаліптичній пустелі, шукаючи технології та запаси.</Scavenger62.description>
+	<Scavenger62.title>сміттяр</Scavenger62.title>
+	<Scavenger62.titleFemale>сміттяр</Scavenger62.titleFemale>
+	<Scavenger62.titleShort>сміттяр</Scavenger62.titleShort>
+	<Scavenger62.titleShortFemale>сміттяр</Scavenger62.titleShortFemale>
+	<SchoolyardOutcast11.description>[PAWN_nameDef] мав скромне, але належне виховання. Незважаючи на хороше сімейне походження та велику підтримку, [PAWN_pronoun] важко знаходив друзів і часто зазнавав знущань. [PAWN_pronoun] навчився працювати або гратися сам і уникав спілкування, щоб уникнути конфлікту.\n\nЯкщо конфлікт виникав, [PAWN_nameDef] мстився жорстоко.</SchoolyardOutcast11.description>
+	<SchoolyardOutcast11.title>зігнанець шкільного двору</SchoolyardOutcast11.title>
+	<SchoolyardOutcast11.titleFemale>зігнанець шкільного двору</SchoolyardOutcast11.titleFemale>
+	<SchoolyardOutcast11.titleShort>ізгой</SchoolyardOutcast11.titleShort>
+	<SchoolyardOutcast11.titleShortFemale>ізгой</SchoolyardOutcast11.titleShortFemale>
+	<ScienceProdigy65.description>[PAWN_nameDef] був кращим у [PAWN_possessive] класі з хімії, фізика, екзобіологія, астрономія та опера.\n\nПрикрий нещасний випадок у лабораторії залишив [PAWN_objective] смертельний страх вогню.</ScienceProdigy65.description>
+	<ScienceProdigy65.title>вундеркінд науки</ScienceProdigy65.title>
+	<ScienceProdigy65.titleShort>вундеркінд</ScienceProdigy65.titleShort>
+	<Scout6.description>[PAWN_nameDef] любив бути на природі. Батьки [PAWN_possessive] зарахували [PAWN_objective] до програми, яка навчала військовим навичкам скаутингу. [PAWN_pronoun] процвітав, коли [PAWN_pronoun] залишився один у пустелі.\n\nНа жаль, [PAWN_nameDef] не навчився основних технологічних навичок, які сприймаються багатьма іншими як належне.</Scout6.description>
+	<Scout6.title>скаут</Scout6.title>
+	<Scout6.titleFemale>скаут</Scout6.titleFemale>
+	<Scout6.titleShort>скаут</Scout6.titleShort>
+	<Scout6.titleShortFemale>скаут</Scout6.titleShortFemale>
+	<Scrounger25.description>[PAWN_nameDef] пірнав у кургани сміття в пошуках цінностей і речей Інтерес.\n\n[PAWN_pronoun] ніколи не турбував сморід або небезпеки, через які [PAWN_objective] міг бути пораненим тижнями.</Scrounger25.description>
+	<Scrounger25.title>збирач</Scrounger25.title>
+	<Scrounger25.titleFemale>збирач</Scrounger25.titleFemale>
+	<Scrounger25.titleShort>збирач</Scrounger25.titleShort>
+	<Scrounger25.titleShortFemale>збирач</Scrounger25.titleShortFemale>
+	<SentimentalChild55.description>[PAWN_nameDef] був гарною дитиною. Коли у когось виникала проблема, [PAWN_pronoun] намагався її виправити. Але, будучи дитиною, [PAWN_pronoun] не завжди вдавалося. Це ранило [PAWN_possessive] чутливу душу.\n\n[PAWN_pronoun] мріяв бути солдатом, який бореться з рейдерами та інопланетянами.</SentimentalChild55.description>
+	<SentimentalChild55.title>сентиментальна дитина</SentimentalChild55.title>
+	<SentimentalChild55.titleShort>гарний хлопець</SentimentalChild55.titleShort>
+	<ShipChild46.description>[PAWN_nameDef] сім'я була космічними торговцями. Одного разу криптоблок [PAWN_nameDef] став несправним під час транспортування. [PAWN_pronoun] довелося роками не спати на кораблі, поки інший спав. \n\n[PAWN_pronoun] заповнив [PAWN_possessive] дні, створюючи чудові вигадки з корабельного вантажу, але [PAWN_pronoun] не навчився багатьох основних навичок планетарного життя.</ShipChild46.description>
+	<ShipChild46.title>корабль дитина</ShipChild46.title>
+	<ShipChild46.titleShort>корабль дитина</ShipChild46.titleShort>
+	<ShipTechnician0.description>[PAWN_nameDef] був учнем техніка на торгових кораблях, що курсували між станціями та планетами домашньої системи [PAWN_possessive]. На цій роботі [PAWN_pronoun] навчився лагодити та вдосконалювати багато машин.\n\nІноді кораблю [PAWN_possessive] призначали короткі дослідницькі прогулянки в небезпечні регіони космосу.</ShipTechnician0.description>
+	<ShipTechnician0.title>корабельний технік</ShipTechnician0.title>
+	<ShipTechnician0.titleShort>технік</ShipTechnician0.titleShort>
+	<ShootingComa59.description>[PAWN_nameDef] впав у кому в молодому віці і роками мріяв про зйомки. Коли [PAWN_pronoun] прокинувся, [PAWN_pronoun] був марний у більшості завдань, але [PAWN_pronoun] міг досить добре цілитися.</ShootingComa59.description>
+	<ShootingComa59.title>кома</ShootingComa59.title>
+	<ShootingComa59.titleShort>кома дитини</ShootingComa59.titleShort>
+	<ShunnedGirl30.description>Фрея народилася в маленькій бідній сім'ї. Її безжально знущалися, били і ненавиділи. Коли вона виросла, вона зацікавилася зброєю. Зазвичай вона вчилася за книгами, але час від часу вдавалося потренуватися з реальними предметами. Пізніше Фрейя виявила в собі талант до мистецтва й почала вчитися малювати та малювати.</ShunnedGirl30.description>
+	<ShunnedGirl30.title>цуралася дівчинки</ShunnedGirl30.title>
+	<ShunnedGirl30.titleShort>цуралася</ShunnedGirl30.titleShort>
+	<ShunnedGirl30.titleShortFemale>цуралася</ShunnedGirl30.titleShortFemale>
+	<SicklyLiar3.description>Нерідкі випадки, коли хворобливу дитину відкидають. Незвичайним є те, що ця дитина вижила і навіть процвітала з таким слабким тілом.\n\nВикористовуючи [PAWN_possessive] кмітливість і срібний язик, [PAWN_nameDef] зміг вибратися майже з будь-якої ситуації - здебільшого ціною інших навколо нього.</SicklyLiar3.description>
+	<SicklyLiar3.title>хворий брехун</SicklyLiar3.title>
+	<SicklyLiar3.titleFemale>хворий брехун</SicklyLiar3.titleFemale>
+	<SicklyLiar3.titleShort>брехун</SicklyLiar3.titleShort>
+	<SicklyLiar3.titleShortFemale>брехун</SicklyLiar3.titleShortFemale>
+	<SlaveFarmer99.description>Покинуту маленькою дівчинкою [PAWN_nameDef] знайшов фермер. Будучи сам безплідним [PAWN_objective], фермер тримав [PAWN_objective] як раба. Постійні побиття залишили [PAWN_objective] у шрамах і він не міг впоратися з насильством. Через багато років [PAWN_pronoun] втік.</SlaveFarmer99.description>
+	<SlaveFarmer99.title>Раб-фермер</SlaveFarmer99.title>
+	<SlaveFarmer99.titleFemale>Раб-фермер</SlaveFarmer99.titleFemale>
+	<SlaveFarmer99.titleShort>раб</SlaveFarmer99.titleShort>
+	<SlaveFarmer99.titleShortFemale>раб</SlaveFarmer99.titleShortFemale>
+	<SmallTownKid41.description>[PAWN_nameDef] виріс в ізольованому селі середнього світу, оточеному оптиками та сільською місцевістю.\n\n[PAWN_possessive] батьки навчили [PAWN_objective] широкому спектру корисних домашніх навичок, але дитинство залишилося мирним і безпечним [PAWN_objective] із слабким розумінням складніших частин життя.</SmallTownKid41.description>
+	<SmallTownKid41.title>Дитина з маленького міста</SmallTownKid41.title>
+	<SmallTownKid41.titleShort>Дитя з міста</SmallTownKid41.titleShort>
+	<SocialPariah3.description>[PAWN_nameDef]сім'я ніколи не вписувалася. Вони були диваками, які не могли відповідати своєму регламентованому суспільству. Через це їх змусили впасти в криптосон і відправили в різні світи, щоб ніколи більше не бачити один одного.</SocialPariah3.description>
+	<SocialPariah3.title>соціальний ізгой</SocialPariah3.title>
+	<SocialPariah3.titleFemale>соціальний ізгой</SocialPariah3.titleFemale>
+	<SocialPariah3.titleShort>пария</SocialPariah3.titleShort>
+	<SocialPariah3.titleShortFemale>пария</SocialPariah3.titleShortFemale>
+	<SoldierExperiment50.description>[PAWN_nameDef] виріс, вважаючи, що [PAWN_pronoun] був нормальною, хоча й трохи захищеною дитиною.\n\nНасправді, [PAWN_pronoun] був частиною складний експеримент. Дослідники кондиціонували [PAWN_objective] за допомогою соціальних взаємодій та ін’єкцій механіту, щоб спробувати створити елітного солдата.</SoldierExperiment50.description>
+	<SoldierExperiment50.title>солдатський експеримент</SoldierExperiment50.title>
+	<SoldierExperiment50.titleFemale>солдатський експеримент</SoldierExperiment50.titleFemale>
+	<SoldierExperiment50.titleShort>експеримент</SoldierExperiment50.titleShort>
+	<SoleSurvivor63.description>[PAWN_nameDef]. Усе плем’я було знищено загадковою хворобою.\n\nЗнайдений один і усиновлений іншою групою, [PAWN_pronoun] ніколи не зближувався з іншими членами племені. [PAWN_pronoun] вважав за краще триматися подалі від нового дому [PAWN_possessive], блукаючи лісами та доглядаючи за тваринами.</SoleSurvivor63.description>
+	<SoleSurvivor63.title>єдиний вижив</SoleSurvivor63.title>
+	<SoleSurvivor63.titleFemale>єдиний вижив</SoleSurvivor63.titleFemale>
+	<SoleSurvivor63.titleShort>вижив</SoleSurvivor63.titleShort>
+	<SoleSurvivor63.titleShortFemale>вижив</SoleSurvivor63.titleShortFemale>
+	<SonOfAHuntress75.description>У горах планети Тікондерога [PAWN_nameDef] виростила матір із племені [PAWN_possessive]. Вона навчила [PAWN_objective] навичкам виживання — ловити пастки, вистежувати, стріляти, знімати шкіру, готувати їжу та лікувати.\n\n[PAWN_possessive] батько залишив стару затворну рушницю, і [PAWN_nameDef] практикувався з нею при кожній нагоді [PAWN_pronoun].</SonOfAHuntress75.description>
+	<SonOfAHuntress75.title>син мисливиця</SonOfAHuntress75.title>
+	<SonOfAHuntress75.titleShort>мисливець</SonOfAHuntress75.titleShort>
+	<SonOfAHuntress75.titleShortFemale>мисливець</SonOfAHuntress75.titleShortFemale>
+	<SpaceCadet77.description>Зростання на сільській фермі залишає мало можливостей для хвилювання та пригод, тому, коли Королівський флот розпочав програму вербування на [PAWN_possessive] рідній планеті, [PAWN_nameDef] кинув [PAWN_possessive] мотику та підводу худоби, щоб взятися за зброю для корона.\n\n[PAWN_pronoun] служив на міжпланетному супер-есмінці HMS Thunder-Child.</SpaceCadet77.description>
+	<SpaceCadet77.title>космічний курсант</SpaceCadet77.title>
+	<SpaceCadet77.titleFemale>космічний курсант</SpaceCadet77.titleFemale>
+	<SpaceCadet77.titleShort>курсант</SpaceCadet77.titleShort>
+	<SpaceCadet77.titleShortFemale>курсант</SpaceCadet77.titleShortFemale>
+	<SpaceFanboy22.description>[PAWN_nameDef] мріяв про космічні подорожі. [PAWN_pronoun] побудував [PAWN_possessive] власний удаваний космічний корабель зі старої поліцейської будки та відправився побачити великого невідомого.</SpaceFanboy22.description>
+	<SpaceFanboy22.title>космічний фанат</SpaceFanboy22.title>
+	<SpaceFanboy22.titleFemale>космічний фанат</SpaceFanboy22.titleFemale>
+	<SpaceFanboy22.titleShort>фанбой</SpaceFanboy22.titleShort>
+	<SpaceFanboy22.titleShortFemale>фанбой</SpaceFanboy22.titleShortFemale>
+	<SpaceNerd97.description>[PAWN_nameDef] просто хотів бути крутим, як улюблений супергерой [PAWN_possessive] Всемогутній. [PAWN_pronoun] мріяв відправитися в космічні пригоди та досліджувати нові світи. [PAWN_pronoun] також мріяв про шоколад... космічний шоколад.</SpaceNerd97.description>
+	<SpaceNerd97.title>Космічний ботанік</SpaceNerd97.title>
+	<SpaceNerd97.titleFemale>Космічний ботанік</SpaceNerd97.titleFemale>
+	<SpaceNerd97.titleShort>Космічний ботанік</SpaceNerd97.titleShort>
+	<SpaceNerd97.titleShortFemale>Космічний ботанік</SpaceNerd97.titleShortFemale>
+	<SpacerOrphan77.description>Народжений серед зірок у родині космонавтів, [PAWN_nameDef] був єдиним, хто вижив, коли корабель сім’ї [PAWN_possessive] було знищено.\n\n[PAWN_pronoun] був змушений шукати шлях до вижити й шукати радості знайомства з іншою родиною.</SpacerOrphan77.description>
+	<SpacerOrphan77.title>спейсер-сирота</SpacerOrphan77.title>
+	<SpacerOrphan77.titleFemale>спейсер-сирота</SpacerOrphan77.titleFemale>
+	<SpacerOrphan77.titleShort>сирота</SpacerOrphan77.titleShort>
+	<SpaceSmuggler6.description>[PAWN_nameDef] батьки використовували [PAWN_objective], щоб допомагати перевозити контрабанду між скупченням світів.\n\nЗавдяки маленькому розміру [PAWN_possessive] [PAWN_nameDef] став дуже досвідчений у виконанні місій батьків [PAWN_possessive], навчанні зброї, переговорах і, головне, контрабанді.</SpaceSmuggler6.description>
+	<SpaceSmuggler6.title>космічний контрабандист</SpaceSmuggler6.title>
+	<SpaceSmuggler6.titleFemale>космічний контрабандист</SpaceSmuggler6.titleFemale>
+	<SpaceSmuggler6.titleShort>контрабандист</SpaceSmuggler6.titleShort>
+	<SpaceSmuggler6.titleShortFemale>контрабандист</SpaceSmuggler6.titleShortFemale>
+	<SpaceyachtPilot89.description>[PAWN_nameDef] переправляв заможних бізнесменів і політиків у [PAWN_possessive] рідний світ і назад.\n\n Свідки глибин гедонізму ці люди спустилися до зміненого [PAWN_objective] способами, незрозумілими навіть [PAWN_pronoun].</SpaceyachtPilot89.description>
+	<SpaceyachtPilot89.title>Пілот космічної яхти</SpaceyachtPilot89.title>
+	<SpaceyachtPilot89.titleShort>пілот</SpaceyachtPilot89.titleShort>
+	<SpeederRacer71.description>[PAWN_nameDef] був сином вирощувача папороті у високих лісах Халдерії.\n\n[PAWN_pronoun] знайшов [PAWN_possessive] своє перше кохання в швидкісних гонках, вдираючись і виходячи з масивних навісів і чудових краєвидів рідного світу [PAWN_possessive]. Похмурий злочинний світ перегонів також змусив [PAWN_objective] навчитися захищати [PAWN_objective]себе швидким словом або швидшим пострілом.</SpeederRacer71.description>
+	<SpeederRacer71.title>спідер-гонщик</SpeederRacer71.title>
+	<SpeederRacer71.titleFemale>спідер-гонщик</SpeederRacer71.titleFemale>
+	<SpeederRacer71.titleShort>гонщик</SpeederRacer71.titleShort>
+	<SpeederRacer71.titleShortFemale>гонщик</SpeederRacer71.titleShortFemale>
+	<SpoiledBrat59.description>Народжений у багатій родині, [PAWN_nameDef] отримав усе, і він ніколи не розвинув елементарної трудової етики чи основ незалежності особистість.\n\n[PAWN_pronoun] мав стати одним із найкращих лікарів у світі.</SpoiledBrat59.description>
+	<SpoiledBrat59.title>розпещений брат</SpoiledBrat59.title>
+	<SpoiledBrat59.titleShort>брат</SpoiledBrat59.titleShort>
+	<SpoiledBrat59.titleShortFemale>брат</SpoiledBrat59.titleShortFemale>
+	<SpoiledChild33.description>[PAWN_nameDef] ріс дитиною працьовитого начальника колонії. У цій посаді батьки [PAWN_possessive] забороняли більшість ручних і небезпечних завдань, але на ободі всі повинні бруднити руки.</SpoiledChild33.description>
+	<SpoiledChild33.title>розпещена дитина</SpoiledChild33.title>
+	<SpoiledChild33.titleShort>зіпсована</SpoiledChild33.titleShort>
+	<SpoiledChild33.titleShortFemale>зіпсована</SpoiledChild33.titleShortFemale>
+	<SpoiledChild80.description>[PAWN_nameDef] був дитиною працьовитого космічного інженера. [PAWN_possessive] батьки забороняли більшість ручних і небезпечних завдань, тому [PAWN_pronoun] натомість вивчав мистецтво та музику. \n\n[PAWN_pronoun] любив тварин, але [PAWN_possessive] батьки ніколи не дозволяли [PAWN_objective] мати домашнього улюбленця, хоча [PAWN_pronoun] часто грався з чужими домашніми тваринами.</SpoiledChild80.description>
+	<SpoiledChild80.title>розпещена дитина</SpoiledChild80.title>
+	<SpoiledChild80.titleShort>зіпсована</SpoiledChild80.titleShort>
+	<SpoiledChild80.titleShortFemale>зіпсована</SpoiledChild80.titleShortFemale>
+	<Stableboy49.description>[PAWN_nameDef] був конюхом на середньовічній планеті, який ледь не щодня винищував гній, щоб заробити на [PAWN_possessive].\n\nНа той час, коли [PAWN_pronoun] виходив із дитинства, [PAWN_nameDef] накопичив достатньо грошей, щоб заплатити космічному торговцю, щоб той вивіз [PAWN_objective] за межі світу.</Stableboy49.description>
+	<Stableboy49.title>конюший</Stableboy49.title>
+	<Stableboy49.titleShort>конюший</Stableboy49.titleShort>
+	<StarforceCadet79.description>[PAWN_nameFull], який виріс на Амен-Ті, блискучій світовій столиці Зоряної Імперії, мав легке дитинство.\n\nУ дитинстві [PAWN_nameDef] вирішив, що приєднання до Зоряної сили стане [PAWN_possessive] способом відплати Імперії.</StarforceCadet79.description>
+	<StarforceCadet79.title>курсант Starforce</StarforceCadet79.title>
+	<StarforceCadet79.titleFemale>курсант Starforce</StarforceCadet79.titleFemale>
+	<StarforceCadet79.titleShort>курсант</StarforceCadet79.titleShort>
+	<StarforceCadet79.titleShortFemale>курсант</StarforceCadet79.titleShortFemale>
+	<StarSquire9.description>Народжений у середньовічному світі, [PAWN_nameDef] першим спогадом дивився на нічне небо. \n\nЗ тих пір [PAWN_pronoun] мріяв стати лицарем серед заповнених зірками небес. [PAWN_possessive] фокус на цьому баченні залишив [PAWN_objective] дещо цілеспрямованим.</StarSquire9.description>
+	<StarSquire9.title>зірковий сквайр</StarSquire9.title>
+	<StarSquire9.titleShort>сквайр</StarSquire9.titleShort>
+	<StationWhelp94.description>[PAWN_nameDef] провів дитинство [PAWN_possessive] як безгрошівна сирота, живучи на космічній станції. [PAWN_pronoun] зумів підкопати, виконуючи брудну роботу та крадіжку. [PAWN_pronoun] став настільки жорстоким через погане поводження з [PAWN_possessive] «покращими», що [PAWN_pronoun] був вигнаний зі станції, просто щоб його підібрали космічні пірати.</StationWhelp94.description>
+	<StationWhelp94.title>станційний щеня</StationWhelp94.title>
+	<StationWhelp94.titleShort>щеня</StationWhelp94.titleShort>
+	<SteamworldTinker38.description>У нетрях парового світу [PAWN_nameDef] захопився машинами та пристосуваннями. [PAWN_pronoun] виявив, що [PAWN_pronoun] віддає перевагу їхній компанії, ніж компанії інших людей. \n\n[PAWN_possessive] дивовижна спритність заробила [PAWN_objective] постійний потік кишенькових грошей, а [PAWN_pronoun] витратив кожну копійку на запасні частини та інструменти для гри.</SteamworldTinker38.description>
+	<SteamworldTinker38.title>майстер парового світу</SteamworldTinker38.title>
+	<SteamworldTinker38.titleFemale>майстер парового світу</SteamworldTinker38.titleFemale>
+	<SteamworldTinker38.titleShort>возитися</SteamworldTinker38.titleShort>
+	<SteamworldTinker38.titleShortFemale>возитися</SteamworldTinker38.titleShortFemale>
+	<StewardsAssisant28.description>Стюард на середньовічних торговельних кораблях, [PAWN_nameDef], [PAWN_possessive] підлітком багато мандрував рідним світом [PAWN_possessive]. \n\nПостійні накази капітана [PAWN_possessive], однак, сприяли зухвалому характеру, а також загальному розчаруванню будь-чим [PAWN_pronoun] вважається зайнятою роботою.</StewardsAssisant28.description>
+	<StewardsAssisant28.title>Помічник стюарда</StewardsAssisant28.title>
+	<StewardsAssisant28.titleFemale>Помічник стюарда</StewardsAssisant28.titleFemale>
+	<StewardsAssisant28.titleShort>Стюард</StewardsAssisant28.titleShort>
+	<StewardsAssisant28.titleShortFemale>Стюард</StewardsAssisant28.titleShortFemale>
+	<Straggler71.description>Незважаючи на благословення батьківською любов’ю, [PAWN_nameDef] майже не знав батьків [PAWN_possessive]. \n\n[PAWN_pronoun] часто залишався напризволяще [PAWN_possessive], що означало більше часу, присвяченого дослідженню інтересів [PAWN_possessive]... і потраплянню в неприємності.</Straggler71.description>
+	<Straggler71.title>відстаючий</Straggler71.title>
+	<Straggler71.titleFemale>відстаючий</Straggler71.titleFemale>
+	<Straggler71.titleShort>відстаючий</Straggler71.titleShort>
+	<Straggler71.titleShortFemale>відстаючий</Straggler71.titleShortFemale>
+	<StreetChild4.description>Мати-наркоманка [PAWN_nameDef] померла, залишивши [PAWN_objective] сиротою в ранньому віці. Щоб залишитися в живих, [PAWN_pronoun] вдавався до крадіжок, а при необхідності й до проституції. Коли [PAWN_nameDef] спіймали на крадіжці з церкви, жриця побачила поранену, але розумну дитину, і взяла [PAWN_objective], щоб дати [PAWN_objective] другий шанс на життя.</StreetChild4.description>
+	<StreetChild4.title>вулична дитина</StreetChild4.title>
+	<StreetChild4.titleShort>вулиця</StreetChild4.titleShort>
+	<StreetChild4.titleShortFemale>вулиця</StreetChild4.titleShortFemale>
+	<StreetKid19.description>Єдиним другом [PAWN_nameDef] [PAWN_possessive] був пес на ім'я Рест, який виріс на вулицях і полях краю світу. Пара проскочила, знайшовши стільки їжі, щоб вижити.\n\nКоли [PAWN_pronoun] було 13 років, злочинна група взяла [PAWN_objective] під своє крило.</StreetKid19.description>
+	<StreetKid19.title>вулична дитина</StreetKid19.title>
+	<StreetKid19.titleShort>вулична дитина</StreetKid19.titleShort>
+	<StreetPeddler66.description>[PAWN_nameDef], який виріс у індустріальному середовищі, де пограбування та пограбування не були рідкістю, допомагав родині [PAWN_possessive], виготовляючи маленькі дрібнички та новинки для продажу перехожим.\n\n[PAWN_pronoun] рано зрозумів, що [PAWN_pronoun] не завжди знав, але хто [PAWN_pronoun] знав, що заведе [PAWN_objective] далеко в житті.</StreetPeddler66.description>
+	<StreetPeddler66.title>вуличний розносник</StreetPeddler66.title>
+	<StreetPeddler66.titleFemale>вуличний розносник</StreetPeddler66.titleFemale>
+	<StreetPeddler66.titleShort>розносник</StreetPeddler66.titleShort>
+	<StreetPeddler66.titleShortFemale>розносник</StreetPeddler66.titleShortFemale>
+	<StreetUrchin45.description>[PAWN_nameDef], народжений у бідній сім’ї, був хворобливою дитиною, яка так і не розвинула силу братів і сестер [PAWN_possessive]. \n\n[PAWN_possessive] батьки, не в змозі забезпечувати [PAWN_objective], а деякі [PAWN_pronoun] не могли платити [PAWN_possessive] самостійно, кинули [PAWN_objective] до вул. [PAWN_pronoun] важко й швидко навчився виживати будь-якими необхідними засобами.</StreetUrchin45.description>
+	<StreetUrchin45.title>вуличний їжак</StreetUrchin45.title>
+	<StreetUrchin45.titleShort>вуличний щур</StreetUrchin45.titleShort>
+	<StreetUrchin53.description>[PAWN_nameDef], народжений у бідній сім’ї в урбсвіті, був покинутий на вулиці в молодому віці.\n\n[PAWN_pronoun] навчився красти та вбивати, щоб виживати на безжальних вулицях, отримавши навички рукопашного бою та дистанційного бою. У житті [PAWN_possessive] було мало часу на розмови.</StreetUrchin53.description>
+	<StreetUrchin53.title>вуличний їжак</StreetUrchin53.title>
+	<StreetUrchin53.titleShort>безпритульний</StreetUrchin53.titleShort>
+	<StreetUrchin74.description>Після втечі з дому [PAWN_nameDef] змушений був жити на вулиці. \n\n[PAWN_pronoun] швидко виріс і рано дізнався, що [PAWN_pronoun] повинен був придумати, як обдурити людей, щоб вони зв’язувалися з [PAWN_objective].</StreetUrchin74.description>
+	<StreetUrchin74.title>вуличний їжак</StreetUrchin74.title>
+	<StreetUrchin74.titleShort>шахрай</StreetUrchin74.titleShort>
+	<StreetUrchin74.titleShortFemale>шахрай</StreetUrchin74.titleShortFemale>
+	<Student65.description>[PAWN_nameDef] вивчав хімію та квантову механіку для розваги. \n\n[PAWN_pronoun] дуже добре переконував інших виконувати [PAWN_possessive] фізичну роботу, і поставив собі за мету у житті уникати фізичної праці.</Student65.description>
+	<Student65.title>студент</Student65.title>
+	<Student65.titleFemale>студент</Student65.titleFemale>
+	<Student65.titleShort>студент</Student65.titleShort>
+	<Student65.titleShortFemale>студент</Student65.titleShortFemale>
+	<StudentEngineer34.description>Геніальна дитина, [PAWN_nameDef], пройшла спеціальну навчальну програму, яка охоплювала аерокосмічну війну та техніку.\n\nОдного разу [PAWN_pronoun] спробував подружитися з білкою, подарувавши їй браслет. Білка кусала [PAWN_objective], за що [PAWN_objective] отримав прізвисько «Білка {PAWN_gender ? хлопчик : дівчина}».\n\n[PAWN_nameDef] прийшов до переконання, що робота, пов’язана з фізичною працею, нижче [PAWN_objective].</StudentEngineer34.description>
+	<StudentEngineer34.title>студент інженер</StudentEngineer34.title>
+	<StudentEngineer34.titleFemale>студент інженер</StudentEngineer34.titleFemale>
+	<StudentEngineer34.titleShort>інженер</StudentEngineer34.titleShort>
+	<StudentEngineer34.titleShortFemale>інженер</StudentEngineer34.titleShortFemale>
+	<StudentSocialite89.description>[PAWN_nameDef] вивчав політику в елітній школі для соціально обдарованих студентів на Kalthas IV.\n\nХоча [PAWN_pronoun] від природи вмів читати та маніпулювати людьми, [PAWN_pronoun] не знаходив у цьому радості. [PAWN_pronoun] залишив академію за кілька років до випуску.</StudentSocialite89.description>
+	<StudentSocialite89.title>студентська світська левиця</StudentSocialite89.title>
+	<StudentSocialite89.titleFemale>студентська світська левиця</StudentSocialite89.titleFemale>
+	<StudentSocialite89.titleShort>соціальна левиця</StudentSocialite89.titleShort>
+	<StudentSocialite89.titleShortFemale>соціальна левиця</StudentSocialite89.titleShortFemale>
+	<SuperSoldier99.description>[PAWN_nameDef] Уряд запустив експериментальну програму розвитку суперсолдатів. Вони викрали тисячі немовлят, навчили їхній розум наркотиками та машинами та навчили їх боротися.\n\nБільшість немовлят померло, але [PAWN_nameDef] ні. [PAWN_pronoun] убив [PAWN_possessive] першу людину у віці шести років і невдовзі воював у польових операціях.</SuperSoldier99.description>
+	<SuperSoldier99.title>суперсолдат</SuperSoldier99.title>
+	<SuperSoldier99.titleFemale>суперсолдат</SuperSoldier99.titleFemale>
+	<SuperSoldier99.titleShort>солдат</SuperSoldier99.titleShort>
+	<SuperSoldier99.titleShortFemale>солдат</SuperSoldier99.titleShortFemale>
+	<TechEnthusiast28.description>[PAWN_nameDef] мав усі новітні гаджети в дитинстві. [PAWN_pronoun] весь час [PAWN_possessive] проводив, граючи в ігри з ШІ замість інших дітей. [PAWN_pronoun] завжди почувався ніяково в оточенні нових людей.</TechEnthusiast28.description>
+	<TechEnthusiast28.title>технічний ентузіаст</TechEnthusiast28.title>
+	<TechEnthusiast28.titleFemale>технічний ентузіаст</TechEnthusiast28.titleFemale>
+	<TechEnthusiast28.titleShort>технічний ботанік</TechEnthusiast28.titleShort>
+	<TechEnthusiast28.titleShortFemale>технічний ботанік</TechEnthusiast28.titleShortFemale>
+	<TechHead8.description>Стоячи на корпусі корабля з [PAWN_possessive] батьком у костюмі EVA дитячого розміру, [PAWN_nameDef] змалку любив космос.\n\n[PAWN_pronoun] був поставлений у програмі цивільних наук. Прикидаючись батьком [PAWN_possessive], [PAWN_pronoun] витрачав час на [PAWN_possessive], доглядаючи за рослинами в брудній кімнаті [PAWN_possessive]. [PAWN_possessive] псевдонім отримав за любов [PAWN_possessive] до гуртків.</TechHead8.description>
+	<TechHead8.title>техноголовий</TechHead8.title>
+	<TechHead8.titleShort>техноголовий</TechHead8.titleShort>
+	<TechnicalKid1.description>[PAWN_nameDef] не любив нічого більше, ніж забути про світ навколо [PAWN_objective] і зосередитися на поточному завданні.</TechnicalKid1.description>
+	<TechnicalKid1.title>Дитина-технік</TechnicalKid1.title>
+	<TechnicalKid1.titleShort>Дитина-технік</TechnicalKid1.titleShort>
+	<TechScholar75.description>[PAWN_nameDef] крутився навколо групи місцевих луддитів фермерів на [PAWN_possessive] середнього світу. Вони допомагали [PAWN_objective] щоденно вправлятися у стрільбі та передавали деякі основні навички землеробства. Вони також навчили [PAWN_nameDef], як зосередитися на наполегливій роботі руками, а не відволікатися на фальшиві ідеї та розумні машини.</TechScholar75.description>
+	<TechScholar75.title>дитина ферми</TechScholar75.title>
+	<TechScholar75.titleShort>дитина ферми</TechScholar75.titleShort>
+	<TechScholar75.titleShortFemale>дитина ферми</TechScholar75.titleShortFemale>
+	<TestSubject82.description>Тестовий №11,529,914 експерименту №56,048 провів дитинство [PAWN_possessive] в білих кімнатах, виконуючи розумові та фізичні вправи. тести.\n\n[PAWN_possessive] єдиним супутником був голос, який називав себе Матір'ю. Мати винагороджувала успіх похвалою, а невдачу суворим покаранням.</TestSubject82.description>
+	<TestSubject82.title>піддослідний</TestSubject82.title>
+	<TestSubject82.titleFemale>піддослідний</TestSubject82.titleFemale>
+	<TestSubject82.titleShort>суб'єкт</TestSubject82.titleShort>
+	<TestSubject82.titleShortFemale>суб'єкт</TestSubject82.titleShortFemale>
+	<Tinkerer11.description>[PAWN_nameDef] витрачав [PAWN_possessive] вільний час, створюючи речі з [PAWN_possessive] уяви з металобрухту та викинутої техніки.
+
+[PAWN_pronoun] створював простих роботів і маленькі інструменти як для розваги, так і для користі.</Tinkerer11.description>
+	<Tinkerer11.title>майстрир</Tinkerer11.title>
+	<Tinkerer11.titleFemale>майстрир</Tinkerer11.titleFemale>
+	<Tinkerer11.titleShort>майстрир</Tinkerer11.titleShort>
+	<Tinkerer11.titleShortFemale>майстрир</Tinkerer11.titleShortFemale>
+	<Tinkerer79.description>[PAWN_nameDef] виріс на звалищі планети - смітнику інших планет у системі. [PAWN_pronoun] навчився створювати нові машини з мертвих частин старих. З кількома друзями [PAWN_pronoun] зрештою втік на врятованому та відремонтованому кораблі.</Tinkerer79.description>
+	<Tinkerer79.title>майстрир</Tinkerer79.title>
+	<Tinkerer79.titleFemale>майстрир</Tinkerer79.titleFemale>
+	<Tinkerer79.titleShort>майстрир</Tinkerer79.titleShort>
+	<Tinkerer79.titleShortFemale>майстрир</Tinkerer79.titleShortFemale>
+	<ToxicChild96.description>Виріс на промисловій планеті, [PAWN_nameDef] почав працювати на хімічному заводі у віці шести років. Роки впливу промислових токсинів залишили [PAWN_objective] психічні шрами.\n\n[PAWN_pronoun] зрештою підірвав об'єкт і втік з планети на викраденому вантажному кораблі.</ToxicChild96.description>
+	<ToxicChild96.title>токсична дитина</ToxicChild96.title>
+	<ToxicChild96.titleShort>токсичний</ToxicChild96.titleShort>
+	<ToxicChild96.titleShortFemale>токсичний</ToxicChild96.titleShortFemale>
+	<TradersChild62.description>[PAWN_nameDef] виріс у сім'ї кочових торговців, створивши живучи за рахунок продажу та купівлі товарів у багатьох світах.\n\n[PAWN_nameDef] вивчав звичаї та методи торгівлі багатьох культур, беручи участь у [PAWN_possessive] бізнесі батьків.</TradersChild62.description>
+	<TradersChild62.title>дитина торговців</TradersChild62.title>
+	<TradersChild62.titleShort>торговець</TradersChild62.titleShort>
+	<TradersChild62.titleShortFemale>торговець</TradersChild62.titleShortFemale>
+	<TragicLoner87.description>[PAWN_nameDef] потрапила в травматичний нещасний випадок, який призвів до вбивства [PAWN_objective] [PAWN_possessive] має власну сім’ю.\n\nВигнаний із суспільства, [PAWN_pronoun] залишився лише з [PAWN_possessive] тваринами-компаньйонами та кількома підручниками інженерії, щоб скласти компанію [PAWN_objective].</TragicLoner87.description>
+	<TragicLoner87.title>трагічний самотник</TragicLoner87.title>
+	<TragicLoner87.titleFemale>трагічний самотник</TragicLoner87.titleFemale>
+	<TragicLoner87.titleShort>Самотник</TragicLoner87.titleShort>
+	<TragicLoner87.titleShortFemale>Самотник</TragicLoner87.titleShortFemale>
+	<TraineeAlchemist64.description>[PAWN_nameDef] виріс у середньовічному світі. [PAWN_pronoun] вивчав основи алхімії та медицини в одній із небагатьох монастирських шкіл на планеті [PAWN_possessive].</TraineeAlchemist64.description>
+	<TraineeAlchemist64.title>стажер-алхімік</TraineeAlchemist64.title>
+	<TraineeAlchemist64.titleShort>алхімік</TraineeAlchemist64.titleShort>
+	<TransferStudent10.description>Дитину середнього світу, заможні батьки [PAWN_nameDef] відправили [PAWN_objective] до сусіднього блискучого світу, щоб отримати кращий освіта.\n\n[PAWN_nameDef] був талановитим студентом. Однак через багатство сім’ї [PAWN_possessive], [PAWN_pronoun] ніколи не доводилося виконувати дурну працю.</TransferStudent10.description>
+	<TransferStudent10.title>переведений студент</TransferStudent10.title>
+	<TransferStudent10.titleFemale>переведений студент</TransferStudent10.titleFemale>
+	<TransferStudent10.titleShort>студент</TransferStudent10.titleShort>
+	<TransferStudent10.titleShortFemale>студент</TransferStudent10.titleShortFemale>
+	<TraumatizedYouth87.description>[PAWN_nameDef] жив у приємному середньому світі.\n\n[PAWN_possessive] мати-пуристка тіла захворіла на хворобу серця. У відчаї батько [PAWN_nameDef] викрадав невинних людей і збирав їхні серця. Батько [PAWN_nameDef] був заарештований, але на дитині залишилися шрами від пережитого.</TraumatizedYouth87.description>
+	<TraumatizedYouth87.title>травмований молодий</TraumatizedYouth87.title>
+	<TraumatizedYouth87.titleShort>травма</TraumatizedYouth87.titleShort>
+	<TraumatizedYouth87.titleShortFemale>травма</TraumatizedYouth87.titleShortFemale>
+	<TribalThunderer45.description>Багато років тому плем'я [PAWN_nameDef] натрапило на покинуте сховище зброї. Вважаючи зброю священним даром, шаман вибирав дитину, народжену за забобонних обставин, і призначав їй честь народити дитину для захисту села. [PAWN_nameDef] - така дитина.</TribalThunderer45.description>
+	<TribalThunderer45.title>племінний громоверж</TribalThunderer45.title>
+	<TribalThunderer45.titleShort>громовержець</TribalThunderer45.titleShort>
+	<TurtleHerder41.description>Родина [PAWN_nameDef], яка народилася в сім’ї поселенців, мала улюблене стадо черепах, які захищали їх, поглинаючи постріли від рейдерів.\n\nУ молодому віці [PAWN_pronoun] довірили черепах. [PAWN_pronoun] розводив їх, вдало - теж вдало. Масивні стада черепах поглинули всі джерела їжі та знищили місцеву екосистему.</TurtleHerder41.description>
+	<TurtleHerder41.title>пастух черепах</TurtleHerder41.title>
+	<TurtleHerder41.titleFemale>пастух черепах</TurtleHerder41.titleFemale>
+	<TurtleHerder41.titleShort>пастух</TurtleHerder41.titleShort>
+	<TurtleHerder41.titleShortFemale>пастух</TurtleHerder41.titleShortFemale>
+	<UpperUrbworlder12.description>[PAWN_nameDef] провів привілейоване дитинство у великому міському світі. Живучи в квартирі, розташованій далеко над густою бідністю міста, [PAWN_pronoun] проводив більшу частину часу [PAWN_possessive], читаючи або малюючи міський пейзаж, який [PAWN_pronoun] бачив крізь вікно [PAWN_possessive].</UpperUrbworlder12.description>
+	<UpperUrbworlder12.title>верхній урбсвіт</UpperUrbworlder12.title>
+	<UpperUrbworlder12.titleFemale>верхній урбсвіт</UpperUrbworlder12.titleFemale>
+	<UpperUrbworlder12.titleShort>високий урбер</UpperUrbworlder12.titleShort>
+	<UpperUrbworlder12.titleShortFemale>високий урбер</UpperUrbworlder12.titleShortFemale>
+	<UrbworldArmyBrat84.description>[PAWN_nameDef] виріс на військовій базі урбсвіту. [PAWN_pronoun] був надто молодий, щоб воювати, але [PAWN_pronoun] навчився робити [PAWN_objective]корисним іншим чином.\n\n[PAWN_pronoun] знайомився зі зброєю та військовим обладнанням, але ніколи не мав справжнього контакту зі світом природи.</UrbworldArmyBrat84.description>
+	<UrbworldArmyBrat84.title>дитина військових міського світу</UrbworldArmyBrat84.title>
+	<UrbworldArmyBrat84.titleShort>дитина військових</UrbworldArmyBrat84.titleShort>
+	<UrbworldChild56.description>[PAWN_nameDef] мав ізольоване виховання в урбсвіті. [PAWN_possessive] ненависть до висоти часто змушувала [PAWN_objective] залишатися вдома, і [PAWN_objective] робив дитиною-інтровертом.\n\nКоли [PAWN_pronoun] все-таки виходив на подіуми міста, [PAWN_pronoun] любив грати в військові ігри, навчившись різноманітних симуляторів зброя.</UrbworldChild56.description>
+	<UrbworldChild56.title>дитина міського світу</UrbworldChild56.title>
+	<UrbworldChild56.titleShort>урбдитина</UrbworldChild56.titleShort>
+	<UrbworldCriminal6.description>Народжений у поганих обставинах у перенаселеному міському світі, [PAWN_nameDef] звернувся до дрібних злочинів, щоб уникнути голоду та переохолодження.\n\nПограбування та вбивства були щоденною діяльністю для [PAWN_objective]. [PAWN_nameDef] дізнався, що вижити означає перемогти.</UrbworldCriminal6.description>
+	<UrbworldCriminal6.title>урбсвітовий злочинець</UrbworldCriminal6.title>
+	<UrbworldCriminal6.titleFemale>урбсвітовий злочинець</UrbworldCriminal6.titleFemale>
+	<UrbworldCriminal6.titleShort>кримінальний</UrbworldCriminal6.titleShort>
+	<UrbworldCriminal6.titleShortFemale>кримінальний</UrbworldCriminal6.titleShortFemale>
+	<UrbworldHooligan12.description>[PAWN_nameDef] виріс у небезпечному міському світі. [PAWN_pronoun] швидко навчився отримувати щоденну їжу [PAWN_possessive] - злочином. Такі засоби майже не залишали місця для приготування їжі та вирощування.</UrbworldHooligan12.description>
+	<UrbworldHooligan12.title>хуліган міського світу</UrbworldHooligan12.title>
+	<UrbworldHooligan12.titleFemale>хуліган міського світу</UrbworldHooligan12.titleFemale>
+	<UrbworldHooligan12.titleShort>хуліган</UrbworldHooligan12.titleShort>
+	<UrbworldHooligan12.titleShortFemale>хуліган</UrbworldHooligan12.titleShortFemale>
+	<UrbworldUrchin6.description>[PAWN_nameDef] народився в найтемніших нетрях [PAWN_possessive] міського рідного світу. Знехтуваний матір’ю [PAWN_possessive], [PAWN_pronoun] навчився виживати за рахунок [PAWN_possessive], борючись за кожен шматочок їжі, який побачив [PAWN_pronoun].\n\nЗрештою, коли таланти [PAWN_possessive] перевищили таланти [PAWN_possessive], [PAWN_pronoun] піднявся з глибини на поверхню вулиць і залишив [PAWN_possessive] матір.</UrbworldUrchin6.description>
+	<UrbworldUrchin6.title>безпритульний міського світу</UrbworldUrchin6.title>
+	<UrbworldUrchin6.titleShort>безпритульний</UrbworldUrchin6.titleShort>
+	<UrbworldUrchin90.description>Покинутий серед брудних бетонних шпилів, [PAWN_nameDef] ніколи не знав батьків [PAWN_possessive]. [PAWN_pronoun] ніколи не отримував формальної освіти і часто вдавався до чорної праці в обмін на їжу. Іноді [PAWN_pronoun] брехав, обманював і крав, щоб вижити.</UrbworldUrchin90.description>
+	<UrbworldUrchin90.title>безпритульний міського світу</UrbworldUrchin90.title>
+	<UrbworldUrchin90.titleShort>безпритульний</UrbworldUrchin90.titleShort>
+	<VatgrownAssassin20.description>[PAWN_nameDef] став не людиною, а холодним вбивцею. [PAWN_pronoun] був біоінженерно розроблений вченими та навчений як вбивця. [PAWN_pronoun] був вирощений, щоб не мати емоцій, почуттів і не піклуватися про те, хто живе, а хто помирає.</VatgrownAssassin20.description>
+	<VatgrownAssassin20.title>ват, вирощений убивця</VatgrownAssassin20.title>
+	<VatgrownAssassin20.titleFemale>ват, вирощений убивця</VatgrownAssassin20.titleFemale>
+	<VatgrownAssassin20.titleShort>клон</VatgrownAssassin20.titleShort>
+	<VatgrownMedic53.description>Вирощений на бойового медика, [PAWN_nameDef] був навчений володіти вогнепальною зброєю, а також медициною. [PAWN_possessive] улюбленою фразою, коли зустрічали пораненого солдата, було: «Життя чи смерть?» Більшість обрала життя.</VatgrownMedic53.description>
+	<VatgrownMedic53.title>вирощена в чані медикиня</VatgrownMedic53.title>
+	<VatgrownMedic53.titleFemale>вирощена в чані медикиня</VatgrownMedic53.titleFemale>
+	<VatgrownMedic53.titleShort>медик</VatgrownMedic53.titleShort>
+	<VatgrownMedic53.titleShortFemale>медик</VatgrownMedic53.titleShortFemale>
+	<VatgrownScientist91.description>[PAWN_nameDef] виріс до досконалого вченого з розумом, ідеально налаштованим на фізику та хімію.\n\n[PAWN_possessive] творці використовували [PAWN_objective] як навчальний посібник із дизайну розуму, сподіваючись, що [PAWN_pronoun] буде зрештою стануть великим розумом і продовжуватимуть свої дослідження.</VatgrownScientist91.description>
+	<VatgrownScientist91.title>вирощена в чані науковиця</VatgrownScientist91.title>
+	<VatgrownScientist91.titleFemale>вирощена в чані науковиця</VatgrownScientist91.titleFemale>
+	<VatgrownScientist91.titleShort>науковець</VatgrownScientist91.titleShort>
+	<VatgrownScientist91.titleShortFemale>науковець</VatgrownScientist91.titleShortFemale>
+	<VatgrownSlavegirl8.description>[PAWN_nameDef] був вирощений як раб у незаконній лабораторії урбсвіту. У дитинстві [PAWN_pronoun] навчили лише готувати, прибирати та обслуговувати господарів [PAWN_possessive]. Більшу частину дитинства [PAWN_possessive] [PAWN_pronoun] не знав нічого іншого.</VatgrownSlavegirl8.description>
+	<VatgrownSlavegirl8.title>вирощена в чані рабиня</VatgrownSlavegirl8.title>
+	<VatgrownSlavegirl8.titleFemale>вирощена в чані рабиня</VatgrownSlavegirl8.titleFemale>
+	<VatgrownSlavegirl8.titleShort>рабиня</VatgrownSlavegirl8.titleShort>
+	<VatgrownSlavegirl8.titleShortFemale>рабиня</VatgrownSlavegirl8.titleShortFemale>
+	<VideoGamer16.description>[PAWN_nameDef] виросла в середньому світі, здебільшого замкнена в кімнаті [PAWN_possessive], граючи у відеоігри. [PAWN_pronoun] був сердечним і глибоко любив тварин. \n\nКоли [PAWN_pronoun] підріс, [PAWN_pronoun] звернувся до наркотиків, щоб покращити [PAWN_possessive] реальність. У ці важкі часи [PAWN_pronoun] знайшов пристрасть і притулок у тренажерному залі.</VideoGamer16.description>
+	<VideoGamer16.title>відеоігор</VideoGamer16.title>
+	<VideoGamer16.titleFemale>відеоігор</VideoGamer16.titleFemale>
+	<VideoGamer16.titleShort>гравець</VideoGamer16.titleShort>
+	<VideoGamer16.titleShortFemale>гравець</VideoGamer16.titleShortFemale>
+	<VideoGamer55.description>[PAWN_nameDef] виріс у блискучому світі. Усе, що хотів [PAWN_pronoun], прийшло до нього. У школі [PAWN_pronoun] був соціальним метеликом. Вдома [PAWN_pronoun] проводив [PAWN_possessive] час, шукаючи найновіші гаджети та граючи в улюблені відеоігри [PAWN_possessive]. Хобі</VideoGamer55.description>
+	<VideoGamer55.title>відеоігор</VideoGamer55.title>
+	<VideoGamer55.titleFemale>відеоігор</VideoGamer55.titleFemale>
+	<VideoGamer55.titleShort>гравець</VideoGamer55.titleShort>
+	<VideoGamer55.titleShortFemale>гравець</VideoGamer55.titleShortFemale>
+	<VidtubeStar98.description>[PAWN_nameDef] було створення відео для популярного сервісу обміну відео Vidtube. [PAWN_pronoun] робив усе, починаючи від оглядів відеоігор і закінчуючи посібниками з приготування пасти.\n\n[PAWN_pronoun] отримав більше мільйона підписників.</VidtubeStar98.description>
+	<VidtubeStar98.title>зірка відтьюбу</VidtubeStar98.title>
+	<VidtubeStar98.titleShort>відеоблогер</VidtubeStar98.titleShort>
+	<VidtubeStar98.titleShortFemale>відеоблогер</VidtubeStar98.titleShortFemale>
+	<VoyagerChild94.description>[PAWN_nameDef] виріс на дослідницькому кораблі та провів більшу частину дитинства [PAWN_possessive], подорожуючи через пустоти.\n\nНаближаючись до таємничого планетоїда, корабель отримав серйозні пошкодження. [PAWN_possessive] наступний спогад – корабель, який прямує з орбіти, повністю відремонтований. [PAWN_pronoun] незабаром розвинув неприродний дар для технологічних досліджень.</VoyagerChild94.description>
+	<VoyagerChild94.title>дитина-мандрівник</VoyagerChild94.title>
+	<VoyagerChild94.titleShort>мандрівник</VoyagerChild94.titleShort>
+	<VoyagerChild94.titleShortFemale>мандрівник</VoyagerChild94.titleShortFemale>
+	<VRAddict29.description>[PAWN_nameDef] був головою віртуальної реальності — тим, хто назавжди підключений до віртуального ігрового всесвіту спинномозковою пробкою [PAWN_possessive]. [PAWN_pronoun] виконував щоденні завдання [PAWN_possessive], ледь усвідомлюючи фізичну реальність навколо себе. Через це [PAWN_objective] майже не міг спілкуватися.</VRAddict29.description>
+	<VRAddict29.title>VR наркоман</VRAddict29.title>
+	<VRAddict29.titleFemale>VR наркоман</VRAddict29.titleFemale>
+	<VRAddict29.titleShort>VR наркоман</VRAddict29.titleShort>
+	<VRAddict29.titleShortFemale>VR наркоман</VRAddict29.titleShortFemale>
+	<WarChild24.description>[PAWN_nameDef] батьків призвали на громадянську війну. Зростаючи в оточенні битв і смерті, [PAWN_pronoun] добре звик до трагедій. Однак експресивна сторона [PAWN_possessive] так і не розвинулася.</WarChild24.description>
+	<WarChild24.title>дитя війни</WarChild24.title>
+	<WarChild24.titleShort>дитя війни</WarChild24.titleShort>
+	<WarRefugee96.description>На рідній планеті [PAWN_nameDef] почалася війна.\n\nЗібравши стільки їжі та речей, скільки вдалося, батько [PAWN_nameDef] і [PAWN_possessive] викрав корабель і втік у простір.</WarRefugee96.description>
+	<WarRefugee96.title>біженець війни</WarRefugee96.title>
+	<WarRefugee96.titleFemale>біженець війни</WarRefugee96.titleFemale>
+	<WarRefugee96.titleShort>біженець</WarRefugee96.titleShort>
+	<WarRefugee96.titleShortFemale>біженець</WarRefugee96.titleShortFemale>
+	<WastelandWanderer81.description>Народжений у заможній родині в пустельному світі, [PAWN_nameDef] був вигнаний після того, як найманий нападаючий загін зруйнував дім предків [PAWN_possessive].\n\nХлопчику вдалося сховатися в каналі охолодження під сімейною віллою [PAWN_possessive]. Поклявшись помститися вбивцям і тим, хто їх найняв, [PAWN_nameDef] самотужки вирушив у пустку.</WastelandWanderer81.description>
+	<WastelandWanderer81.title>мандрівник пустки</WastelandWanderer81.title>
+	<WastelandWanderer81.titleFemale>мандрівник пустки</WastelandWanderer81.titleFemale>
+	<WastelandWanderer81.titleShort>мандрівник</WastelandWanderer81.titleShort>
+	<WastelandWanderer81.titleShortFemale>мандрівник</WastelandWanderer81.titleShortFemale>
+	<WealthyStudent59.description>[PAWN_nameDef] народився в багатому блискучому світі. [PAWN_pronoun] навчався в Каспійській школі інженерії та досяг успіхів у математиці та комп’ютерному програмуванні. \n\n[PAWN_nameDef] ріс у чистому, стерильному середовищі. [PAWN_pronoun] ніколи не бачив ферми чи худоби.</WealthyStudent59.description>
+	<WealthyStudent59.title>багатий студент</WealthyStudent59.title>
+	<WealthyStudent59.titleFemale>багатий студент</WealthyStudent59.titleFemale>
+	<WealthyStudent59.titleShort>студент</WealthyStudent59.titleShort>
+	<WealthyStudent59.titleShortFemale>студент</WealthyStudent59.titleShortFemale>
+	<WildChild5.description>[PAWN_nameDef] був покинутий у токсичному світі, зарослому ворожими рослинами. [PAWN_pronoun] рано звик до холодного опіку самотності.\n\n[PAWN_pronoun] навчився битися, але їв [PAWN_possessive] їжу сирою та необробленою.</WildChild5.description>
+	<WildChild5.title>дика дитина</WildChild5.title>
+	<WildChild5.titleShort>дика дитина</WildChild5.titleShort>
+	<WildChild5.titleShortFemale>дика дитина</WildChild5.titleShortFemale>
+	<Winerunner8.description>Покинута [PAWN_possessive] батьками, [PAWN_nameDef] була вихована монахами монастиря Ново Мостейро дош Жеронімуш на Арацені VI.\n\nМонахи навчали [PAWN_objective] дисципліні та наполегливій праці. Натомість [PAWN_pronoun] ходив у місто і «добивав» екзотичні вина для нічних дегустацій монахів.</Winerunner8.description>
+	<Winerunner8.title>виноторговець</Winerunner8.title>
+	<Winerunner8.titleFemale>виноторговець</Winerunner8.titleFemale>
+	<Winerunner8.titleShort>виноторговець</Winerunner8.titleShort>
+	<Winerunner8.titleShortFemale>виноторговець</Winerunner8.titleShortFemale>
+	<WolfPackMember26.description>[PAWN_nameDef] був відкинутий сім'єю [PAWN_possessive]. Вихований вовками, [PAWN_pronoun] бігав, полював і захищав зграю [PAWN_possessive].\n\n[PAWN_pronoun] навчився ефективно битися за допомогою зубів і пазурів. [PAWN_pronoun] також навчився жорстоко ефективним первинним мисливським стратегіям.</WolfPackMember26.description>
+	<WolfPackMember26.title>член вовчої зграї</WolfPackMember26.title>
+	<WolfPackMember26.titleShort>дика</WolfPackMember26.titleShort>
+	<WolfPackMember26.titleShortFemale>дика</WolfPackMember26.titleShortFemale>
+	<WorkCampSlave37.description>[PAWN_nameDef] виріс як раб у особливо поганій дворянській родині в середньовічному світі. \n\nХоча [PAWN_pronoun] не отримав формальної освіти, суворий трудовий режим зміцнив тіло [PAWN_possessive].</WorkCampSlave37.description>
+	<WorkCampSlave37.title>Раб у трудовому таборі</WorkCampSlave37.title>
+	<WorkCampSlave37.titleFemale>Раб у трудовому таборі</WorkCampSlave37.titleFemale>
+	<WorkCampSlave37.titleShort>раб</WorkCampSlave37.titleShort>
+	<WorkCampSlave37.titleShortFemale>раб</WorkCampSlave37.titleShortFemale>
+	<WorldSlider42.description>[PAWN_nameDef] був вихований бандою злочинців, що стрибає по всьому світу. [PAWN_pronoun] навчився не залишати доказів присутності [PAWN_possessive], якщо групі довелося піти поспішно. [PAWN_pronoun] також дізнався про медицину та рукопашний бій від [PAWN_possessive] колег-злочинців.</WorldSlider42.description>
+	<WorldSlider42.title>світовий слайдер</WorldSlider42.title>
+	<WorldSlider42.titleFemale>світовий слайдер</WorldSlider42.titleFemale>
+	<WorldSlider42.titleShort>слайдер</WorldSlider42.titleShort>
+	<WorldSlider42.titleShortFemale>слайдер</WorldSlider42.titleShortFemale>
+	<YoungMaster23.description>Народжений двома медиками, [PAWN_nameDef] прагнув влади. Високий інтелект і харизма [PAWN_possessive] допомогли [PAWN_objective] завоювати повагу однолітків [PAWN_possessive]. \n\nВирішивши, що найкращий спосіб отримати владу — це піднятися до лав імперської армії, [PAWN_pronoun] приєднався в наймолодшому віці.</YoungMaster23.description>
+	<YoungMaster23.title>молода пані</YoungMaster23.title>
+	<YoungMaster23.titleFemale>молода пані</YoungMaster23.titleFemale>
+	<YoungMaster23.titleShort>майстер</YoungMaster23.titleShort>
+	<YoungMaster23.titleShortFemale>майстер</YoungMaster23.titleShortFemale>
+	<YoungPirate71.description>[PAWN_nameDef] народився у піратів у брудній металевій кімнаті, що пахла моторним маслом.\n\n[PAWN_pronoun] ніколи нічого не навчали, але [PAWN_pronoun] все ж навчився способам виживання, обміну та бою.</YoungPirate71.description>
+	<YoungPirate71.title>молодий пірат</YoungPirate71.title>
+	<YoungPirate71.titleFemale>молодий пірат</YoungPirate71.titleFemale>
+	<YoungPirate71.titleShort>пірат</YoungPirate71.titleShort>
+	<YoungPirate71.titleShortFemale>пірат</YoungPirate71.titleShortFemale>
+	<YoungPsychologist58.description>[PAWN_nameDef] народився і виріс у бідному середньому світі, на передньому пасажирському сидінні в кабіні матері [PAWN_possessive].\n\nЦілий день спостерігаючи за пішоходами та слухаючи пасажирів таксі, [PAWN_pronoun] незабаром став дуже вправним у визначенні чиєїсь справжньої мета.</YoungPsychologist58.description>
+	<YoungPsychologist58.title>молодий психолог</YoungPsychologist58.title>
+	<YoungPsychologist58.titleFemale>молодий психолог</YoungPsychologist58.titleFemale>
+	<YoungPsychologist58.titleShort>псих</YoungPsychologist58.titleShort>
+	<YoungPsychologist58.titleShortFemale>псих</YoungPsychologist58.titleShortFemale>
+	<YouthDelinquent30.description>[PAWN_nameDef] був єдиною дитиною знаменитих сомельє. Батьки [PAWN_possessive] очікували, що [PAWN_objective] займеться сімейною професією, але після третього потрапляння [PAWN_possessive] до центру ув’язнення для неповнолітніх ця кар’єра стала малоймовірною.\n\nПід час ув’язнення [PAWN_nameDef] навчився виготовляти гомілки та зацікавився орнітологія.</YouthDelinquent30.description>
+	<YouthDelinquent30.title>молодий злочинець</YouthDelinquent30.title>
+	<YouthDelinquent30.titleFemale>молодий злочинець</YouthDelinquent30.titleFemale>
+	<YouthDelinquent30.titleShort>правопорушник</YouthDelinquent30.titleShort>
+	<YouthDelinquent30.titleShortFemale>правопорушник</YouthDelinquent30.titleShortFemale>
+	<YouthSoldier99.description>Народжений у довгій лінії солдатів, [PAWN_nameDef] приєднався до програми військової підготовки.\n\n[PAWN_pronoun] видатний у фізичній підготовці та навіть склав більшість інтелектуальних іспитів. Хоча [PAWN_pronoun] ніколи не був особливо кмітливим або спритним, [PAWN_nameDef] засвоїв ціну важкої праці та страждань.</YouthSoldier99.description>
+	<YouthSoldier99.title>молодий солдат</YouthSoldier99.title>
+	<YouthSoldier99.titleFemale>молодий солдат</YouthSoldier99.titleFemale>
+	<YouthSoldier99.titleShort>солдат</YouthSoldier99.titleShort>
+	<YouthSoldier99.titleShortFemale>солдат</YouthSoldier99.titleShortFemale>
+</LanguageData>

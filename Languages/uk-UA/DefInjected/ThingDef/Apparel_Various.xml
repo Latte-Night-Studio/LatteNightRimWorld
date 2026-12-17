@@ -1,11 +1,33 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Apparel_Various.xml -->
-  <Apparel_BasicShirt.label>Футболка</Apparel_BasicShirt.label>
-  <Apparel_CollarShirt.label>Сорочка на ґудзиках</Apparel_CollarShirt.label>
-  <Apparel_Duster.label>Пильовик</Apparel_Duster.label>
-  <Apparel_Jacket.label>Куртка</Apparel_Jacket.label>
-  <Apparel_VestPlate.label>Бронежилет</Apparel_VestPlate.label>
-  <Apparel_PowerArmor.label>Силова броня</Apparel_PowerArmor.label>
-  <Apparel_TribalA.label>Племінний одяг</Apparel_TribalA.label>
+	<Apparel_ArmorRecon.label>розвідувальної броні</Apparel_ArmorRecon.label>
+	<Apparel_ArmorRecon.description>Костюм легкої частково підсиленої броні, призначений для забезпечення швидкого руху. Легкі плетені пластини з плостилю блокують атаки, не обмежуючи рухливість, а нейро-меметичні помічники в нижній частині тіла дозволяють людині носити броню й легко рухатися.\n\nПодібна броня часто використовується імперськими розвідувальними військами та поліцією світу-блиску.</Apparel_ArmorRecon.description>
+	<Apparel_BasicShirt.label>Футболка</Apparel_BasicShirt.label>
+	<Apparel_BasicShirt.description>Проста футболка.</Apparel_BasicShirt.description>
+	<Apparel_Cape.label>плащ</Apparel_Cape.label>
+	<Apparel_Cape.description>Довгий плащ елегантного дизайну. Він висить з одного боку тулуба.</Apparel_Cape.description>
+	<Apparel_CollarShirt.label>сорочка на ґудзиках</Apparel_CollarShirt.label>
+	<Apparel_CollarShirt.description>Приємна на вигляд сорочка з комірцем і ґудзиками.</Apparel_CollarShirt.description>
+	<Apparel_Duster.label>пилосос</Apparel_Duster.label>
+	<Apparel_Duster.description>Довге пальто-дустер для захисту від сонця та пилу на вулиці.</Apparel_Duster.description>
+	<Apparel_FlakJacket.label>бронежилет</Apparel_FlakJacket.label>
+	<Apparel_FlakJacket.description>Міцна тканинна куртка з вшитими броньованими пластинами. Хоча вона і не така ефективна, як суцільна броня, вона забезпечує надійний захист від усіх видів атак, залишаючись при цьому досить зручною.</Apparel_FlakJacket.description>
+	<Apparel_FlakPants.label>шанцеві штани</Apparel_FlakPants.label>
+	<Apparel_FlakPants.description>Штани з пришитими броньованими пластинами. Хоча вони не настільки ефективні, як суцільна броня, вони забезпечують надійний захист від різних атак, залишаючись досить зручними.</Apparel_FlakPants.description>
+	<Apparel_FlakVest.label>бронежилет</Apparel_FlakVest.label>
+	<Apparel_FlakVest.description>Жилет з вставленими на грудях і спині броньованими пластинами. Хоча він досить ефективно відбиває постріли та ножові удари по грудях, він нічого не робить для захисту кінцівок.</Apparel_FlakVest.description>
+	<Apparel_Jacket.label>куртка</Apparel_Jacket.label>
+	<Apparel_Jacket.description>Міцна куртка, щоб уникнути подряпин і синців та щоб зігрітися в прохолодну погоду.</Apparel_Jacket.description>
+	<Apparel_Pants.label>штани</Apparel_Pants.label>
+	<Apparel_Pants.description>Простий набір штанів.</Apparel_Pants.description>
+	<Apparel_Parka.label>парка</Apparel_Parka.label>
+	<Apparel_Parka.description>Парка, щоб залишатися в теплі навіть у найхолоднішу погоду.</Apparel_Parka.description>
+	<Apparel_PlateArmor.label>пластина броня</Apparel_PlateArmor.label>
+	<Apparel_PlateArmor.description>Накладені один на одного суцільні броньовані пластини, що покривають усе тіло від шиї до ніг.</Apparel_PlateArmor.description>
+	<Apparel_PowerArmor.label>морська броня</Apparel_PowerArmor.label>
+	<Apparel_PowerArmor.description>Костюм силової броні. Шаруваті пластилеві плетені пластини дуже ефективні у відбитті атак, з небагатьма уразливими ділянками в суглобах. Нейро-меметичні асистори дозволяють людині носити броню і при цьому рухатися легко.\n\nПодібна броня часто використовується космічними маринцями для швидких вторгнень.</Apparel_PowerArmor.description>
+	<Apparel_Robe.label>халат</Apparel_Robe.label>
+	<Apparel_Robe.description>Довга, струмлива роба без капюшона.</Apparel_Robe.description>
+	<Apparel_TribalA.label>племінний одяг</Apparel_TribalA.label>
+	<Apparel_TribalA.description>Покривало для всього тіла, виготовлене за допомогою неолітичних інструментів. Хоча воно може виглядати примітивно, воно ефективно зберігає тепло користувача.</Apparel_TribalA.description>
 </LanguageData>

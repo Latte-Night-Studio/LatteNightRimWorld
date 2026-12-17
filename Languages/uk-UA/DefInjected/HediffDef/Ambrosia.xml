@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AmbrosiaAddiction.label>амброзія залежність</AmbrosiaAddiction.label>
+	<AmbrosiaAddiction.description>Хімічна залежність від амброзії. Довготривала присутність амброзії спричинила неврологічну адаптацію на клітинному рівні, тому мозок більше не може нормально функціонувати без препарату.\n\nБез регулярних доз амброзії почнуться симптоми відміни. Однак тривале утримання змусить мозок адаптуватися до нормального стану, усуваючи залежність.</AmbrosiaAddiction.description>
+	<AmbrosiaAddiction.stages.withdrawal.label>вилучення</AmbrosiaAddiction.stages.withdrawal.label>
+	<AmbrosiaHigh.label>тепло амброзії</AmbrosiaHigh.label>
+	<AmbrosiaHigh.description>Хімічні речовини амброзії в крові. Піднімає настрій.</AmbrosiaHigh.description>
+	<AmbrosiaTolerance.label>Стійкість до амброзії</AmbrosiaTolerance.label>
+	<AmbrosiaTolerance.description>Вбудована толерантність до амброзії. Чим суворішою є ця толерантність, тим більше амброзії потрібно, щоб отримати той самий ефект.</AmbrosiaTolerance.description>
+	<AmbrosiaTolerance.stages.small.label>невеликий</AmbrosiaTolerance.stages.small.label>
+	<AmbrosiaTolerance.stages.large.label>великий</AmbrosiaTolerance.stages.large.label>
+	<AmbrosiaTolerance.stages.massive.label>великий</AmbrosiaTolerance.stages.massive.label>
+</LanguageData>

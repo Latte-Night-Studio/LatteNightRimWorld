@@ -1,82 +1,152 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  
-  <DesignatorCancel>Скасувати</DesignatorCancel>
-  <DesignatorCancelDesc>Скасувати позначки будівництва, видобутку, перенесення, збирання врожаю та всі інші.</DesignatorCancelDesc>
-
-  <DesignatorCutPlants>Зрізати рослини</DesignatorCutPlants>
-  <DesignatorCutPlantsDesc>Позначити рослини для зрізання й знищення. Рослину буде повністю видалено, а всю наявну їжу зібрано.</DesignatorCutPlantsDesc>
-
-  <DesignatorDeconstruct>Розібрати</DesignatorDeconstruct>
-  <DesignatorDeconstructDesc>Розібрати будівлі та повернути частину їхніх ресурсів.</DesignatorDeconstructDesc>
-
-  <DesignatorHarvestFood>Зібрати їжу</DesignatorHarvestFood>
-  <DesignatorHarvestFoodDesc>Позначити рослини для збирання їжі. Їжу збиратимуть з рослини в міру можливості, але сама рослина залишиться.</DesignatorHarvestFoodDesc>
-
-  <DesignatorHarvestWood>Зрубати дерева</DesignatorHarvestWood>
-  <DesignatorHarvestWoodDesc>Позначити дерева, які треба зрубати, щоб отримати дерево.</DesignatorHarvestWoodDesc>
-
-  <DesignatorHaulThings>Перенести речі</DesignatorHaulThings>
-  <DesignatorHaulThingsDesc>Позначити уламки та інші предмети для перенесення до звалищ. Не потрібно для таких речей, як їжа чи трупи, — їх завжди можна перенести.</DesignatorHaulThingsDesc>
-  <NothingToHaulHere>Тут немає чого переносити.</NothingToHaulHere>
-  <MustHaulHaulables>Можна позначати лише речі для ручного перенесення (як-от уламки).</MustHaulHaulables>
-
-  <DesignatorHunt>Полювати</DesignatorHunt>
-  <DesignatorHuntDesc>Позначити тварин, на яких полюватимуть ваші мисливці.</DesignatorHuntDesc>
-
-  <DesignatorMine>Видобувати</DesignatorMine>
-  <DesignatorMineDesc>Позначити ділянки породи для видобутку.</DesignatorMineDesc>
-
-  <DesignatorPlan>План</DesignatorPlan>
-  <DesignatorPlanDesc>Розмістити позначки планування. Вони нічого не роблять — лише допомагають планувати майбутні розширення.</DesignatorPlanDesc>
-
-  <DesignatorPlanRemove>Прибрати плани</DesignatorPlanRemove>
-  <DesignatorPlanRemoveDesc>Прибрати позначки планування.</DesignatorPlanRemoveDesc>
-
-  <DesignatorHomeRegionAdd>Додати домашній регіон</DesignatorHomeRegionAdd>
-  <DesignatorHomeRegionAddDesc>Колоністи ремонтуватимуть будівлі, прибиратимуть підлогу та гаситимуть пожежі лише в домашньому регіоні.</DesignatorHomeRegionAddDesc>
-
-  <DesignatorHomeRegionRemove>Прибрати домашній регіон</DesignatorHomeRegionRemove>
-  <DesignatorHomeRegionRemoveDesc>Прибирає домашній регіон. Колоністи більше не прибиратимуть, не ремонтуватимуть і не гаситимуть пожежі тут.</DesignatorHomeRegionRemoveDesc>
-
-  <DesignatorRegionNoRoofAdd>Створити регіон без даху</DesignatorRegionNoRoofAdd>
-  <DesignatorRegionNoRoofAddDesc>Створити регіон, де не з’являтимуться дахи. Колоністи також розбиратимуть наявні дахи.</DesignatorRegionNoRoofAddDesc>
-
-  <DesignatorRegionNoRoofRemove>Прибрати регіон без даху</DesignatorRegionNoRoofRemove>
-  <DesignatorRegionNoRoofRemoveDesc>Прибрати регіон без даху. Тут з’являтимуться дахи, а наявні дахи не розбиратимуть.</DesignatorRegionNoRoofRemoveDesc>
-
-  <DesignatorGrowingZoneDesc>Створити зону, де ваші колоністи намагатимуться вирощувати певний вид рослин.</DesignatorGrowingZoneDesc>
-
-  <DesignatorZoneCreateStorageResourcesDesc>Створити склад, де ваші колоністи зберігатимуть ресурси.\nЦей інструмент також може розширити будь-який наявний склад.</DesignatorZoneCreateStorageResourcesDesc>
-
-  <DesignatorZoneCreateStorageDumpingDesc>Створити звалище, де ваші колоністи складатимуть мотлох.\nЦей інструмент також може розширити будь-яке наявне звалище.</DesignatorZoneCreateStorageDumpingDesc>
-
-
-  <DesignatorZoneDelete>Видалити зони</DesignatorZoneDelete>
-  <DesignatorZoneDeleteDesc>Видалити зони, як-от склади чи зони вирощування.</DesignatorZoneDeleteDesc>
-  
-  
-  
-  <!-- placement of blueprints -->
-  <TooCloseToMapEdge>Занадто близько до краю карти.</TooCloseToMapEdge>
-  <OutOfBounds>Поза межами.</OutOfBounds>
-  <CannotPlaceInUndiscovered>Не можна розміщувати в недосліджених ділянках.</CannotPlaceInUndiscovered>
-  <InteractionSpotBlocked>Місце взаємодії заблоковано.</InteractionSpotBlocked>
-  <InteractionSpotWillBeBlocked>Місце взаємодії буде заблоковано.</InteractionSpotWillBeBlocked>
-  <WouldBlockInteractionSpot>{0} заблокує місце взаємодії для {1}.</WouldBlockInteractionSpot>
-  <TerrainIsAlready>Тут уже {0}.</TerrainIsAlready>
-  <IdenticalThingExists>Тут уже є така сама річ.</IdenticalThingExists>
-  <IdenticalBlueprintExists>Тут уже є таке саме креслення.</IdenticalBlueprintExists>
-  <TerrainCannotSupport>Місцевість тут не витримає цього.</TerrainCannotSupport>
-  <SpaceAlreadyOccupied>Місце вже зайняте.</SpaceAlreadyOccupied>
-
-  <!-- placement of zones -->
-  <ExpandOrCreateZone>Розширити {0} або\nстворити {1}</ExpandOrCreateZone>
-  <CreateNewZone>Створити {0}</CreateNewZone>
-  
-  
-  <!-- desc helpers -->
-  <TransmitsPower>Передає енергію</TransmitsPower>
-
-
+	<DesignatorCancel>Скасувати</DesignatorCancel>
+	<DesignatorCancelDesc>Скасувати призначені для будівництва, видобутку, транспортування, збирання та всі інші позначення.</DesignatorCancelDesc>
+	<DesignatorCutPlants>Зрізати рослини</DesignatorCutPlants>
+	<DesignatorCutPlantsDesc>Позначає рослини, які потрібно зрізати та знищити. Рослину буде повністю видалено, а будь-яку їжу чи ресурси буде зібрано.</DesignatorCutPlantsDesc>
+	<DesignatorDeconstruct>Деконструювати</DesignatorDeconstruct>
+	<DesignatorDeconstructDesc>Деконструювати це та відновити частину його ресурсів.</DesignatorDeconstructDesc>
+	<DesignatorDeconstructConduit>Деконструювати канал</DesignatorDeconstructConduit>
+	<DesignatorDeconstructConduitDesc>Деконструювати електропроводи та відновити частину їхніх ресурсів.</DesignatorDeconstructConduitDesc>
+	<DesignatorUninstall>Видалити</DesignatorUninstall>
+	<DesignatorUninstallDesc>Видалити це, щоб його можна було перемістити, продати або встановити в іншому місці.</DesignatorUninstallDesc>
+	<DesignatorExtractTree>Витягнути дерево</DesignatorExtractTree>
+	<DesignatorExtractTreeDesc>Витягнути це дерево, зберігаючи його живим, щоб його можна було пересадити десь в іншому місці.</DesignatorExtractTreeDesc>
+	<DesignatorHarvest>Жнива</DesignatorHarvest>
+	<DesignatorHarvestDesc>Позначає рослини, які збираються для їжі чи інших продуктів.</DesignatorHarvestDesc>
+	<DesignatorHarvestWood>Розрубати дрова</DesignatorHarvestWood>
+	<DesignatorHarvestWoodDesc>Позначає дерева, які потрібно зрубати на дрова.</DesignatorHarvestWoodDesc>
+	<DesignatorHaulThings>Таскати предмети</DesignatorHaulThings>
+	<DesignatorHaulThingsDesc>Позначати шматки каміння та інші предмети, які потрібно транспортувати на звалища. Не потрібно для таких речей, як їжа чи трупи, які завжди можна тягнути.</DesignatorHaulThingsDesc>
+	<MustHaulHaulables>Може позначати лише ті речі, які можна тягти, але не завжди тягнути (наприклад, уламки каміння).</MustHaulHaulables>
+	<DesignatorHunt>Полювання</DesignatorHunt>
+	<DesignatorHuntDesc>Позначайте тварин, на яких полюватимуть ваші мисливці.\n\nЛише мисливці з відповідною зброєю далекого бою. полювання.</DesignatorHuntDesc>
+	<DesignatorMine>Шахта</DesignatorMine>
+	<DesignatorMineDesc>Позначення ділянок породи, які потрібно видобути.</DesignatorMineDesc>
+	<DesignatorMineVein>Шахтна жила</DesignatorMineVein>
+	<DesignatorMineVeinDesc>Позначення ділянки породи, яку потрібно видобути. Колоністи продовжуватимуть видобування, доки не буде видобуто всю пов’язану породу одного типу.</DesignatorMineVeinDesc>
+	<DesignatorSmoothSurface>Гладка поверхня</DesignatorSmoothSurface>
+	<DesignatorSmoothSurfaceDesc>Позначте нерівну кам’яну місцевість і стіни, які потрібно згладити.</DesignatorSmoothSurfaceDesc>
+	<DesignatorSmoothWalls>Гладкі стіни</DesignatorSmoothWalls>
+	<DesignatorSmoothWallsDesc>Позначте нерівні кам’яні стіни, які потрібно згладити.</DesignatorSmoothWallsDesc>
+	<DesignatorSmoothFloors>Гладка місцевість</DesignatorSmoothFloors>
+	<DesignatorSmoothFloorsDesc>Позначте нерівну кам’яну місцевість, яку потрібно згладити згладжений.</DesignatorSmoothFloorsDesc>
+	<DesignatorPlan>План</DesignatorPlan>
+	<DesignatorPlanDesc>Розмістити планувальні позначення. Вони не роблять нічого, окрім допомоги у плануванні майбутніх розширень.\n\nКлацніть правою кнопкою миші, щоб приховати або відобразити всі зони планування.</DesignatorPlanDesc>
+	<DesignatorPlanRemove>Видалити плани</DesignatorPlanRemove>
+	<DesignatorPlanRemoveDesc>Видалити позначки планування.</DesignatorPlanRemoveDesc>
+	<DesignatorForbid>Заборонити</DesignatorForbid>
+	<DesignatorForbidDesc>Позначити елементи як заборонені. Колоністи не зможуть взаємодіяти з визначеними предметами.</DesignatorForbidDesc>
+	<DesignatorUnforbid>Дозволити</DesignatorUnforbid>
+	<DesignatorUnforbidDesc>Позначити елементи як незаборонені. Колоністи зможуть взаємодіяти з визначеними предметами.</DesignatorUnforbidDesc>
+	<DesignatorAreaHomeExpand>Розширити домашню територію</DesignatorAreaHomeExpand>
+	<DesignatorAreaHomeExpandDesc>Колоністи ремонтуватимуть будівлі, чистити підлогу та гасити пожежі лише в домашній зоні.</DesignatorAreaHomeExpandDesc>
+	<DesignatorAreaHomeClear>Очистити домашню територію</DesignatorAreaHomeClear>
+	<DesignatorAreaHomeClearDesc>Видаляє домашню територію. Колоністи більше не очищатимуть, ремонтуватимуть чи гасити тут вогні.</DesignatorAreaHomeClearDesc>
+	<DesignatorAreaBuildRoofExpand>Будувати зону даху</DesignatorAreaBuildRoofExpand>
+	<DesignatorAreaBuildRoofExpandDesc>Колоністи будуватимуть дахи в цій області.</DesignatorAreaBuildRoofExpandDesc>
+	<DesignatorAreaNoRoofExpand>Видалити зону даху</DesignatorAreaNoRoofExpand>
+	<DesignatorAreaNoRoofExpandDesc>Колоністи знімуть дахи в цій області (за винятком верхньої гори, яку неможливо видалити).</DesignatorAreaNoRoofExpandDesc>
+	<DesignatorAreaIgnoreRoofExpand>Ігнорувати зону даху</DesignatorAreaIgnoreRoofExpand>
+	<DesignatorAreaIgnoreRoofExpandDesc>Колоністи ігноруватимуть дахи в цій області.</DesignatorAreaIgnoreRoofExpandDesc>
+	<DesignatorAreaSnowClearExpand>Зона прибирання снігу</DesignatorAreaSnowClearExpand>
+	<DesignatorAreaSnowClearExpandDesc>Створити зону, від якої колоністи намагатимуться триматися подалі. сніг.</DesignatorAreaSnowClearExpandDesc>
+	<DesignatorAreaSnowClearClear>Очистити зону прибирання снігу</DesignatorAreaSnowClearClear>
+	<DesignatorAreaSnowClearClearDesc>Видаляє зону прибирання снігу. Колоністи більше не намагатимуться тримати цю територію чистою від снігу.</DesignatorAreaSnowClearClearDesc>
+	<DesignatorExpandAreaAllowed>Розширити дозволену територію</DesignatorExpandAreaAllowed>
+	<DesignatorExpandAreaAllowedDesc>Розширити дозволену територію.\n\nДозволені зони — це визначені території, які ви можете призначити колоністам. Колоністи не погоджуватимуться на роботу та не виконуватимуть свої потреби за межами дозволеної території.</DesignatorExpandAreaAllowedDesc>
+	<DesignatorClearAreaAllowed>Очистити дозволену область</DesignatorClearAreaAllowed>
+	<DesignatorClearAreaAllowedDesc>Очистити клітинки з дозволеної області.\n\nДозволена область — це визначені області, які ви можете призначити колоністам. Колоністи не погоджуватимуться на роботу чи задовольнятимуть свої потреби за межами дозволеної території.</DesignatorClearAreaAllowedDesc>
+	<ManageAreas>Керувати областями...</ManageAreas>
+	<ManageAutoSlaughter>Керувати автоматичним забоєм...</ManageAutoSlaughter>
+	<DesignatorGrowingZoneDesc>Створити зону, де ваші колоністи намагатимуться виростити певний вид рослин.</DesignatorGrowingZoneDesc>
+	<DesignatorZoneCreateStorageResourcesDesc>Створити запас, де ваші колоністи зберігатимуть ресурси.\nЦей інструмент також може розширити будь-який наявний запас.</DesignatorZoneCreateStorageResourcesDesc>
+	<DesignatorZoneCreateStorageDumpingDesc>Створити запас де ваші колоністи зберігатимуть сміття.\nЦей інструмент також може розширити будь-які наявні запаси.</DesignatorZoneCreateStorageDumpingDesc>
+	<DesignatorZoneDelete>Зменшити зони</DesignatorZoneDelete>
+	<DesignatorZoneDeleteSingular>Зменшити зони</DesignatorZoneDeleteSingular>
+	<DesignatorZoneDeleteDesc>Видалити зони, як-от зони запасів або зони вирощування.</DesignatorZoneDeleteDesc>
+	<DesignatorZoneExpand>Розширити зону</DesignatorZoneExpand>
+	<DesignatorClaim>Заявка</DesignatorClaim>
+	<DesignatorClaimDesc>Вимагати нейтральні структури для колонії, включаючи стародавні руїни та покинуті облогові бази. Заявлені споруди можуть ремонтувати та підтримувати ваші колоністи.</DesignatorClaimDesc>
+	<DesignatorRemoveFloor>Зніміть підлогу</DesignatorRemoveFloor>
+	<DesignatorRemoveFloorDesc>Зніміть підлогу, щоб побачити місцевість під ними.</DesignatorRemoveFloorDesc>
+	<DesignatorRemoveBridge>Видаліть міст</DesignatorRemoveBridge>
+	<DesignatorRemoveBridgeDesc>Знесіть мости, щоб повернути часткові ресурси.</DesignatorRemoveBridgeDesc>
+	<DesignatorStrip>Зніміть</DesignatorStrip>
+	<DesignatorStripDesc>Зніміть одяг з трупів і поранений.</DesignatorStripDesc>
+	<DesignatorOpen>Відкрити</DesignatorOpen>
+	<DesignatorOpenDesc>Відкрити контейнери.</DesignatorOpenDesc>
+	<DesignatorEjectFuel>Викинути паливо</DesignatorEjectFuel>
+	<DesignatorEjectFuelDesc>Викинути все паливо, що міститься, на землю.</DesignatorEjectFuelDesc>
+	<DesignatorSlaughter>Забій</DesignatorSlaughter>
+	<DesignatorSlaughterDesc>Зарізати приручену тварину.</DesignatorSlaughterDesc>
+	<DesignatorTame>Приручити</DesignatorTame>
+	<DesignatorTameDesc>Приручити дику тварину.</DesignatorTameDesc>
+	<CantTameScaria>Тварин, заражених скарією, не можна приручати.</CantTameScaria>
+	<DesignatorReleaseAnimalToWild>Відпустити в дику природу</DesignatorReleaseAnimalToWild>
+	<DesignatorReleaseAnimalToWildDesc>Випустіть тварину назад у дику природу.</DesignatorReleaseAnimalToWildDesc>
+	<DesignatorStudy>Вивчіть</DesignatorStudy>
+	<DesignatorStudyDesc>Вивчіть цей об'єкт, щоб дізнатися більше про нього.</DesignatorStudyDesc>
+	<DesignatorPaintBuilding>Пофарбуйте будівлю...</DesignatorPaintBuilding>
+	<DesignatorPaintBuildingDesc>Позначте стіни та будівлі, які потрібно пофарбувати, використовуючи барвник із рослини красильної, яку ви можете виростити. Можна пофарбувати лише певні будівлі.</DesignatorPaintBuildingDesc>
+	<DesignatorPaintFloor>Пофарбувати підлогу...</DesignatorPaintFloor>
+	<DesignatorPaintFloorDesc>Позначити підлоги, які потрібно пофарбувати, використовуючи фарбу з рослини красильної, яку ви можете виростити. Можна фарбувати лише певні підлоги.</DesignatorPaintFloorDesc>
+	<DesignatorRemovePaint>Видалити фарбу</DesignatorRemovePaint>
+	<DesignatorRemovePaintDesc>Видалити фарбу зі стін, будівель і підлоги.</DesignatorRemovePaintDesc>
+	<DesignatorRemoveFloorPaint>Видалити фарбу для підлоги</DesignatorRemoveFloorPaint>
+	<DesignatorRemoveFloorPaintDesc>Видалити фарбу з підлоги.</DesignatorRemoveFloorPaintDesc>
+	<Paint>Фарба</Paint>
+	<Color>Колір</Color>
+	<DesignatorEyedropper>Панель кольорів</DesignatorEyedropper>
+	<GrabExistingColor>Захопити наявний колір</GrabExistingColor>
+	<DesignatorEyeDropperDesc_Paint>Захопити колір із існуючої будівлі.</DesignatorEyeDropperDesc_Paint>
+	<DesignatorEyeDropperDesc_Carpet>Захопити колір із існуючого килима.</DesignatorEyeDropperDesc_Carpet>
+	<SelectAPaintedBuilding>Виберіть намальовану будівлю.</SelectAPaintedBuilding>
+	<SelectColoredFloor>Виберіть кольоровий килим.</SelectColoredFloor>
+	<Grab>Захопіть</Grab>
+	<GrabbedColor>Захоплений колір</GrabbedColor>
+	<DesignatorExpandPlan>Розгорніть план</DesignatorExpandPlan>
+	<NewPlan>Новий план</NewPlan>
+	<DesignatorPlanShrinkSingular>Згорніть план</DesignatorPlanShrinkSingular>
+	<DesignatorPlanShrinkDesc>Видалити плани.</DesignatorPlanShrinkDesc>
+	<UnchosenStuff>Невибраний матеріал</UnchosenStuff>
+	<TooCloseToMapEdge>Занадто близько до краю карти.</TooCloseToMapEdge>
+	<OutOfBounds>Поза</OutOfBounds>
+	<CannotPlaceInUndiscovered>Неможливо розмістити в невиявлених областях.</CannotPlaceInUndiscovered>
+	<InteractionSpotBlocked>Точка взаємодії заблокована {1_labelShort}.</InteractionSpotBlocked>
+	<InteractionSpotOutOfBounds>Точка взаємодії поза межами.</InteractionSpotOutOfBounds>
+	<InteractionSpotWillBeBlocked>Точка взаємодії буде заблокована {1_labelShort}.</InteractionSpotWillBeBlocked>
+	<WouldBlockInteractionSpot>{0} заблокує взаємодію {1} місце.</WouldBlockInteractionSpot>
+	<TerrainIsAlready>Тут уже є місцевість {0}.</TerrainIsAlready>
+	<FoundationAlreadyExists>Тут уже є фундамент.</FoundationAlreadyExists>
+	<TerrainUnremovable>Існуючу місцевість тут не можна видалити.</TerrainUnremovable>
+	<SurfaceBeingSmoothed>Поверхня вже розмічена для згладжування.</SurfaceBeingSmoothed>
+	<IdenticalThingExists>Тут уже існує ідентична річ.</IdenticalThingExists>
+	<IdenticalBlueprintExists>Тут уже існує ідентична схема.</IdenticalBlueprintExists>
+	<TerrainCannotSupport>{0_label} не можна будувати на цій місцевості.</TerrainCannotSupport>
+	<TerrainCannotSupport_TerrainAffordance>{0_label} вимагає місцевості, яка підтримує: {1_label}</TerrainCannotSupport_TerrainAffordance>
+	<TerrainCannotSupport_TerrainAffordanceFromStuff>{0_label} (якщо складається з {2_label}) вимагає місцевості, яка підтримує: {1_label}</TerrainCannotSupport_TerrainAffordanceFromStuff>
+	<SpaceAlreadyOccupied>Уже зайнятий простір.</SpaceAlreadyOccupied>
+	<SpaceBeingSmoothed>Простір згладжується.</SpaceBeingSmoothed>
+	<TerrainMustBeRemovable>Має націлюватися на знімний поверх.</TerrainMustBeRemovable>
+	<MustBeOnMovingWater>Водяне колесо має бути на воді, що рухається.</MustBeOnMovingWater>
+	<InteractionSpotWillOverlap>Точка взаємодії перекриватиметься з точкою взаємодії {1_labelShort}.</InteractionSpotWillOverlap>
+	<InteractionSpotOverlaps>Точка взаємодії накладається на точку взаємодії {1_labelShort}.</InteractionSpotOverlaps>
+	<CannotPlaceMonumentOver>Неможливо розмістити монумент над: {0}.</CannotPlaceMonumentOver>
+	<CannotPlaceMonumentOnTerrain>Неможливо побудувати на: {0}.</CannotPlaceMonumentOnTerrain>
+	<MonumentOverlapsBuilding>Не можна розмістити пам'ятник над: {0}.</MonumentOverlapsBuilding>
+	<MonumentAdjacentToBuilding>Пам'ятник не можна розмістити поруч із: {0}.</MonumentAdjacentToBuilding>
+	<CannotBePlantedHere>Не можна посадити тут</CannotBePlantedHere>
+	<ExpandOrCreateZone>Розгорнути {0} або\nСтворити новий {1}</ExpandOrCreateZone>
+	<CreateNewZone>Створити новий {0}</CreateNewZone>
+	<ExpandOrCreatePlan>Розгорніть {0} або\nСтворити новий план</ExpandOrCreatePlan>
+	<CreateNewPlan>Створити новий план</CreateNewPlan>
+	<TransmitsPower>Передає потужність</TransmitsPower>
+	<ConstructionNeeded>Потрібна конструкція</ConstructionNeeded>
+	<NoColonistWithSkillTip>Жоден із ваших {0} не має цієї навички.</NoColonistWithSkillTip>
+	<SkillNeededForConstructing>{0} потрібен</SkillNeededForConstructing>
+	<NoColonistWithAllSkillsForConstructing>Ніхто з ваших {0} має всі необхідні навички.</NoColonistWithAllSkillsForConstructing>
+	<AllColonistsWithSkillHaveDisabledConstructingTip>Усі ваші {0}, які мають цю навичку, не призначені для {1}.</AllColonistsWithSkillHaveDisabledConstructingTip>
+	<DesignatorExtractSkull>Видобути череп</DesignatorExtractSkull>
+	<DesignatorExtractSkullDesc>Витягнути череп з трупа.</DesignatorExtractSkullDesc>
 </LanguageData>

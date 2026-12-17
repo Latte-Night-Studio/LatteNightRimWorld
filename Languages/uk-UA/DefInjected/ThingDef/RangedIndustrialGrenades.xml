@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Proj_GrenadeEMP.label>ЕМП граната</Proj_GrenadeEMP.label>
+	<Proj_GrenadeFrag.label>осколкова граната</Proj_GrenadeFrag.label>
+	<Proj_GrenadeMolotov.label>коктейль Молотова</Proj_GrenadeMolotov.label>
+	<Weapon_GrenadeEMP.label>Електромагнітні гранати</Weapon_GrenadeEMP.label>
+	<Weapon_GrenadeEMP.description>Електромагнітні імпульсні гранати, шкідливі для електронного обладнання.</Weapon_GrenadeEMP.description>
+	<Weapon_GrenadeEMP.verbs.throw_EMP_grenade.label>кинути ЕМП-гранату</Weapon_GrenadeEMP.verbs.throw_EMP_grenade.label>
+	<Weapon_GrenadeFrag.label>осколкові гранати</Weapon_GrenadeFrag.label>
+	<Weapon_GrenadeFrag.description>Старомодні осколкові гранати. Їх можна кинути на коротку відстань, де вони вибухнуть, завдаючи шкоди всьому та всім поруч.</Weapon_GrenadeFrag.description>
+	<Weapon_GrenadeFrag.verbs.throw_frag_grenade.label>кинути осколкову гранату</Weapon_GrenadeFrag.verbs.throw_frag_grenade.label>
+	<Weapon_GrenadeMolotov.label>коктейлі Молотова</Weapon_GrenadeMolotov.label>
+	<Weapon_GrenadeMolotov.description>Скляні пляшки, наповнені легкозаймистою рідиною, з палаючою тканиною у шийці. Улюблена зброя хуліганів і відчайдушних воїнів від краю до краю.</Weapon_GrenadeMolotov.description>
+	<Weapon_GrenadeMolotov.verbs.throw_molotov.label>кинути молотов</Weapon_GrenadeMolotov.verbs.throw_molotov.label>
+</LanguageData>

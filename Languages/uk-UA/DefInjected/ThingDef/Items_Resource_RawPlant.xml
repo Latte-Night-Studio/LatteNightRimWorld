@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Hay.label>сіно</Hay.label>
+	<Hay.description>Багаті на поживні речовини трави та пагони, зібрані та спресовані для зберігання. Сіно є гарним кормом для тварин, але непридатне для людей.</Hay.description>
+	<PsychoidLeaves.label>психоїдне листя</PsychoidLeaves.label>
+	<PsychoidLeaves.description>Сирі зрізані листя психоїдної рослини. Можна переробити в різні форми стимулюючого препарату психіт.</PsychoidLeaves.description>
+	<RawAgave.label>плід агави</RawAgave.label>
+	<RawAgave.description>Сирий плід агави.</RawAgave.description>
+	<RawBerries.label>ягоди</RawBerries.label>
+	<RawBerries.description>Різноманітні ягоди. Приємно їсти навіть у сирому вигляді.</RawBerries.description>
+	<RawCorn.label>кукурудза</RawCorn.label>
+	<RawCorn.description>Сира кукурудза.</RawCorn.description>
+	<RawFungus.label>сирий гриб</RawFungus.label>
+	<RawFungus.description>Сирий гриб.</RawFungus.description>
+	<RawHops.label>хміль</RawHops.label>
+	<RawHops.description>Сирий хміль. Ароматична та консервуюча добавка, необхідна для варіння пива.</RawHops.description>
+	<RawPotatoes.label>картопля</RawPotatoes.label>
+	<RawPotatoes.description>Сира картопля.</RawPotatoes.description>
+	<RawRice.label>рис</RawRice.label>
+	<RawRice.description>Сирий рис.</RawRice.description>
+	<SmokeleafLeaves.label>листя тютюнового листа</SmokeleafLeaves.label>
+	<SmokeleafLeaves.description>Сирі нарізані листя рослини тютюнового листа. Можна скручувати в курильні джойнти на робочому місці.</SmokeleafLeaves.description>
+</LanguageData>

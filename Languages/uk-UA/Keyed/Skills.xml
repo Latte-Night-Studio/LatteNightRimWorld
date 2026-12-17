@@ -1,40 +1,42 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-  <Level>Рівень</Level>
-  <ProgressToNextLevel>Поступ до наступного рівня</ProgressToNextLevel>
-  <Passion>Захоплення</Passion>
-  <PassionNone>Немає (засвоює ×{0})</PassionNone>
-  <PassionMinor>Цікавиться (засвоює ×{0})</PassionMinor>
-  <PassionMajor>Палає (засвоює ×{0})</PassionMajor>
-  <EffectsAtLevel>Ефекти на рівні {0}</EffectsAtLevel>
-  
-  
-  
-  <Skill0>Не здатний</Skill0>
-  <Skill1>Некомпетентний</Skill1>
-  <Skill2>Базове усвідомлення</Skill2>
-  <Skill3>Базове знайомство</Skill3>
-  <Skill4>Аматор</Skill4>
-  <Skill5>Сильний аматор</Skill5>
-  <Skill6>Практик</Skill6>
-  <Skill7>Досвідчений практик</Skill7>
-  <Skill8>Професіонал</Skill8>
-  <Skill9>Досвідчений професіонал</Skill9>
-  <Skill10>Експерт</Skill10>
-  <Skill11>Сильний експерт</Skill11>
-  <Skill12>Дуже сильний експерт</Skill12>
-  <Skill13>Майстер</Skill13>
-  <Skill14>Сильний майстер</Skill14>
-  <Skill15>Майстер планетарного рівня</Skill15>
-  <Skill16>Майстер системного рівня</Skill16>
-  <Skill17>Шанований майстер</Skill17>
-  <Skill18>Візіонер</Skill18>
-  <Skill19>Легендарний</Skill19>
-  <Skill20>Богоподібний</Skill20>
-
-
-  
-  
-  
+	<Level>Рівень</Level>
+	<SkillLevel>рівень навичок</SkillLevel>
+	<ProgressToNextLevel>Перехід до наступного вивченого рівня</ProgressToNextLevel>
+	<Experience>Досвід</Experience>
+	<Passion>Пристрасть</Passion>
+	<PassionNone>Без пристрасті</PassionNone>
+	<PassionMinor>Пристрасть</PassionMinor>
+	<PassionMajor>Палаюча пристрасть</PassionMajor>
+	<LearningSpeed>Швидкість навчання</LearningSpeed>
+	<LearnedMaxToday>Макс. навчений сьогодні ({0}/{1}, подальше навчання помножено на {2})</LearnedMaxToday>
+	<ChildrenLearn>Діти засвоюють навички, спостерігаючи за роботою дорослих і проводячи уроки за партою.</ChildrenLearn>
+	<EffectsAtLevel>Ефекти на рівні {0}</EffectsAtLevel>
+	<SkillMax>МАКС</SkillMax>
+	<LearnedLevel>Рівень вивчення</LearnedLevel>
+	<NegativeLevelAdjustedToZero>Негативний рівень скоригований відповідно до нуль.</NegativeLevelAdjustedToZero>
+	<LevelCappedAtMax>Рівень обмежений {0}.</LevelCappedAtMax>
+	<GeneLabelWithDesc>{GENE_label} ген</GeneLabelWithDesc>
+	<TraitLabelWithDesc>{TRAITLABEL} ознака</TraitLabelWithDesc>
+	<Skill0>Мало чув про це</Skill0>
+	<Skill1>Зовсім початківець</Skill1>
+	<Skill2>Початківець</Skill2>
+	<Skill3>Базове знайомство</Skill3>
+	<Skill4>Деяке знайомство</Skill4>
+	<Skill5>Значимий фамільярність</Skill5>
+	<Skill6>Здібний аматор</Skill6>
+	<Skill7>Слабкий професіонал</Skill7>
+	<Skill8>Працездатний професіонал</Skill8>
+	<Skill9>Надійний професіонал</Skill9>
+	<Skill10>Кваліфікований професіонал</Skill10>
+	<Skill11>Дуже кваліфікований професіонал</Skill11>
+	<Skill12>Експерт</Skill12>
+	<Skill13>Сильний експерт</Skill13>
+	<Skill14>Майстер</Skill14>
+	<Skill15>Сильний майстер</Skill15>
+	<Skill16>Відомий майстер</Skill16>
+	<Skill17>Регіональний майстер</Skill17>
+	<Skill18>Відомий майстер на планеті</Skill18>
+	<Skill19>Провідний майстер на планеті</Skill19>
+	<Skill20>Легендарний майстер</Skill20>
 </LanguageData>

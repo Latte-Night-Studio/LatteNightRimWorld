@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ApocalypseSurvivor23.description>[PAWN_nameDef] народився під час заворушень на [PAWN_possessive] рідному світі, оскільки зміна клімату загрожувала масовим голодом і повенями. У міру зростання [PAWN_pronoun] ситуація погіршувалася - мільярди загинули, а мирні держави поринули в анархію. Батьки [PAWN_nameDef] і [PAWN_possessive] робили все можливе, щоб вижити.</ApocalypseSurvivor23.description>
+	<ApocalypseSurvivor23.title>пережив апокаліпсис</ApocalypseSurvivor23.title>
+	<ApocalypseSurvivor23.titleShort>вижив</ApocalypseSurvivor23.titleShort>
+	<ApocalypseSurvivor23.titleShortFemale>вижив</ApocalypseSurvivor23.titleShortFemale>
+	<CaveworldTender26.description>[PAWN_nameDef] виріс у печерному комплексі глибоко під поверхнею негостинного світу. [PAWN_pronoun] працював разом з іншими дітьми, доглядаючи за посівами грибів племені.</CaveworldTender26.description>
+	<CaveworldTender26.title>доглядач печерного світу</CaveworldTender26.title>
+	<CaveworldTender26.titleFemale>доглядач печерного світу</CaveworldTender26.titleFemale>
+	<CaveworldTender26.titleShort>печерна дитина</CaveworldTender26.titleShort>
+	<CaveworldTunneler48.description>[PAWN_nameDef] працював копачем у величезному підземному комплексі печер.\n\n[PAWN_pronoun] настільки добре знає камінь, що [PAWN_pronoun] може майже орієнтуватися в печерах за допомогою запаху.</CaveworldTunneler48.description>
+	<CaveworldTunneler48.title>тунельник печерного світу</CaveworldTunneler48.title>
+	<CaveworldTunneler48.titleFemale>тунельник печерного світу</CaveworldTunneler48.titleFemale>
+	<CaveworldTunneler48.titleShort>тунелер</CaveworldTunneler48.titleShort>
+	<CaveworldTunneler48.titleShortFemale>тунелер</CaveworldTunneler48.titleShortFemale>
+	<IndustrialOrphan13.description>[PAWN_nameDef] ніколи не знав [PAWN_possessive] батьків. [PAWN_possessive] найдавніші спогади були про каторгу в шахтах і робітних будинках індустріального світу [PAWN_possessive].\n\nЧерез це [PAWN_pronoun] так і не отримав належної освіти.</IndustrialOrphan13.description>
+	<IndustrialOrphan13.title>промисловий сирота</IndustrialOrphan13.title>
+	<IndustrialOrphan13.titleShort>сирота</IndustrialOrphan13.titleShort>
+	<Scout44.description>Народжений адміністраторами окраїнного світу колонії, [PAWN_nameDef] був зарахований до молодіжної програми, яка навчала навичкам військового скаутингу.\n\n[PAWN_pronoun] навчився виживати в пустелі, підкорятися і не ставити питань.</Scout44.description>
+	<Scout44.title>скаут</Scout44.title>
+	<Scout44.titleFemale>скаут</Scout44.titleFemale>
+	<Scout44.titleShort>скаут</Scout44.titleShort>
+	<Scout44.titleShortFemale>скаут</Scout44.titleShortFemale>
+	<ShelterChild50.description>[PAWN_nameDef] виріс у притулку глибоко під токсичним світом. [PAWN_pronoun] отримав всебічну освіту, але не мав можливості займатися фізичною працею.</ShelterChild50.description>
+	<ShelterChild50.title>притулок для дитини</ShelterChild50.title>
+	<ShelterChild50.titleShort>притулок для дитини</ShelterChild50.titleShort>
+	<TestSubject15.description>У найбільш корумпованих міських світах вчені без морального компасу чинять невимовні звірства в ім’я дослідження. [PAWN_nameDef] зберігали наодинці в закритому приміщенні від народження та піддавали різноманітним поведінковим експериментам, намагаючись перетворити [PAWN_objective] на ідеального суперсолдата.</TestSubject15.description>
+	<TestSubject15.title>піддослідний</TestSubject15.title>
+	<TestSubject15.titleFemale>піддослідний</TestSubject15.titleFemale>
+	<TestSubject15.titleShort>тестований</TestSubject15.titleShort>
+	<TestSubject15.titleShortFemale>тестований</TestSubject15.titleShortFemale>
+	<UrbworldUrchin61.description>Urbworlds - стародавні та глибокі індустріальні міські пейзажі, наповнені людяністю та отрутою. [PAWN_nameDef] виріс у темних, небажаних куточках такого місця. [PAWN_pronoun] доводилося боротися за кожен шматочок їжі.</UrbworldUrchin61.description>
+	<UrbworldUrchin61.title>безпритульний міського світу</UrbworldUrchin61.title>
+	<UrbworldUrchin61.titleShort>безпритульний</UrbworldUrchin61.titleShort>
+	<WreckageExplorer93.description>[PAWN_nameDef] мав завдання стежити за стадами родини [PAWN_possessive], але [PAWN_possessive] часто ухилявся від обов’язків, щоб досліджувати розбиті військові кораблі, розкидані навколо планета.</WreckageExplorer93.description>
+	<WreckageExplorer93.title>дослідник уламків</WreckageExplorer93.title>
+	<WreckageExplorer93.titleFemale>дослідник уламків</WreckageExplorer93.titleFemale>
+	<WreckageExplorer93.titleShort>дослідник</WreckageExplorer93.titleShort>
+	<WreckageExplorer93.titleShortFemale>дослідник</WreckageExplorer93.titleShortFemale>
+</LanguageData>

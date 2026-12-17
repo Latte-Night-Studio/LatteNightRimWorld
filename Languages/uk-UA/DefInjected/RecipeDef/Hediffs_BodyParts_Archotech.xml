@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<InstallArchotechArm.label>встановити архотехнічну руку</InstallArchotechArm.label>
+	<InstallArchotechArm.description>Встановити архотехнічну руку.</InstallArchotechArm.description>
+	<InstallArchotechArm.jobString>Встановлення архотехнічної руки.</InstallArchotechArm.jobString>
+	<InstallArchotechEye.label>встановити архотехнічне око</InstallArchotechEye.label>
+	<InstallArchotechEye.description>Встановити архотехнічне око.</InstallArchotechEye.description>
+	<InstallArchotechEye.jobString>Встановлення архотехнічного ока.</InstallArchotechEye.jobString>
+	<InstallArchotechLeg.label>встановити архотехнічну ногу</InstallArchotechLeg.label>
+	<InstallArchotechLeg.description>Встановити архотехнічну ногу.</InstallArchotechLeg.description>
+	<InstallArchotechLeg.jobString>Встановлення архотехнічної ноги.</InstallArchotechLeg.jobString>
+</LanguageData>

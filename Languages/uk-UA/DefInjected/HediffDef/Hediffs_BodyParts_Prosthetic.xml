@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<CochlearImplant.label>кохлеарний імплантат</CochlearImplant.label>
+	<CochlearImplant.description>Встановлений кохлеарний імплантат. Зовнішній мікрофон передає звуковий сигнал на електроди, намотані навколо слухових нервів внутрішнього вуха. Електроди стимулюють нерви відповідно до звуку, створюючи відчуття слуху. Це не так добре, як природне вухо, але це набагато краще, ніж бути глухим.</CochlearImplant.description>
+	<CochlearImplant.labelNoun>кохлеарний імплантат</CochlearImplant.labelNoun>
+	<Joywire.label>джойвайр</Joywire.label>
+	<Joywire.description>Встановлений імплант джойвайру. Він різко покращує настрій користувача, але ковдра щастя притуплює всі інші почуття.</Joywire.description>
+	<Joywire.labelNoun>джойвайр</Joywire.labelNoun>
+	<Painstopper.label>боляче</Painstopper.label>
+	<Painstopper.description>Встановлений імплантат. Хоча це дозволяє користувачеві досягти більшого, виявляється, що біль має мету. Коли ви цього не відчуваєте, ви можете дуже легко поранитися.</Painstopper.description>
+	<Painstopper.labelNoun>аболюючий кіготь</Painstopper.labelNoun>
+	<PowerClaw.label>силовий кіготь</PowerClaw.label>
+	<PowerClaw.description>Встановлений силовий кіготь, що складається з механічної руки з кігтем-гачком на кожному пальці. Він ріже глибоко, і він досить сильний, щоб розтрощити череп, як рука розчавлює яйце. Кігті можна втягнути, що робить його таким же корисним, як і звичайна рука для небойових завдань, однак його загальна незручність дещо уповільнює рух.</PowerClaw.description>
+	<PowerClaw.comps.HediffComp_VerbGiver.tools.claw.label>кіготь</PowerClaw.comps.HediffComp_VerbGiver.tools.claw.label>
+	<PowerClaw.labelNoun>силовий кіготь</PowerClaw.labelNoun>
+	<SimpleProstheticArm.label>протез рук</SimpleProstheticArm.label>
+	<SimpleProstheticArm.description>Встановлений протез руки. Хоча йому не вистачає нейронного інтерфейсу, його складне розташування внутрішніх суглобів дозволяє йому досить переконливо імітувати природний рух. Проте вона поступається справжній руці.</SimpleProstheticArm.description>
+	<SimpleProstheticArm.comps.HediffComp_VerbGiver.tools.fist.label>кулак</SimpleProstheticArm.comps.HediffComp_VerbGiver.tools.fist.label>
+	<SimpleProstheticArm.labelNoun>протез руки</SimpleProstheticArm.labelNoun>
+	<SimpleProstheticHeart.label>протез серця</SimpleProstheticHeart.label>
+	<SimpleProstheticHeart.description>Встановлений протез серця. Він містить електричний двигун, який плавно перекачує кров по тілу. Користувачі часто повідомляють про втому, але це краще, ніж альтернатива.</SimpleProstheticHeart.description>
+	<SimpleProstheticHeart.labelNoun>протез серця</SimpleProstheticHeart.labelNoun>
+	<SimpleProstheticLeg.label>протез ноги</SimpleProstheticLeg.label>
+	<SimpleProstheticLeg.description>Установлений протез ноги. Хоча йому не вистачає нейронного інтерфейсу, його складне розташування внутрішніх суглобів дозволяє йому досить переконливо імітувати природний рух. Проте вона поступається справжній нозі.</SimpleProstheticLeg.description>
+	<SimpleProstheticLeg.labelNoun>протезна нога</SimpleProstheticLeg.labelNoun>
+</LanguageData>

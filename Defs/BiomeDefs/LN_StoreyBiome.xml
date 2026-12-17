@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!--
+		Biome used only by generated upper storeys. It inherits the temperate
+		forest data so terrain, weather and temperature defaults are valid, but
+		it has no wild plants, animals or extra gen steps: an upper storey is a
+		copy of the ground floor, not a freshly generated outdoor map.
+	-->
+	<BiomeDef ParentName="TemperateForest">
+		<defName>LN_StoreyBiome</defName>
+		<label>storey</label>
+		<description>An upper storey of a building.</description>
+		<generatesNaturally>false</generatesNaturally>
+		<canAutoChoose>false</canAutoChoose>
+		<canBuildBase>false</canBuildBase>
+		<isBackgroundBiome>true</isBackgroundBiome>
+		<animalDensity>0</animalDensity>
+		<plantDensity>0</plantDensity>
+		<forageability>0</forageability>
+		<maxFishPopulation>0</maxFishPopulation>
+		<wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto>
+		<allowPollution>false</allowPollution>
+		<extraGenSteps Inherit="False" />
+		<preventGenSteps Inherit="False" />
+		<wildPlants Inherit="False" />
+		<wildAnimals Inherit="False" />
+		<pollutionWildAnimals Inherit="False" />
+		<coastalWildAnimals Inherit="False" />
+	</BiomeDef>
+
+</Defs>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Heatstroke.label>тепловий удар</Heatstroke.label>
+	<Heatstroke.description>Загальне порушення функціонування організму, спричинене надмірним впливом тепла та сонця. У потерпілого паморочиться голова, з’являється слабкість і сплутаність свідомості. Одужання відбувається швидко після перебування в прохолодному місці, але якщо вплив тепла продовжується, тепловий удар посилюється аж до смерті.</Heatstroke.description>
+	<Heatstroke.stages.initial-0.label>початковий</Heatstroke.stages.initial-0.label>
+	<Heatstroke.stages.initial-1.label>початковий</Heatstroke.stages.initial-1.label>
+	<Heatstroke.stages.minor.label>мінор</Heatstroke.stages.minor.label>
+	<Heatstroke.stages.serious.label>серйозний</Heatstroke.stages.serious.label>
+	<Heatstroke.stages.extreme.label>екстремальний</Heatstroke.stages.extreme.label>
+	<Hypothermia.label>гіпотермія</Hypothermia.label>
+	<Hypothermia.description>Небезпечно низька температура тіла. Якщо не зігрітися повторно, гіпотермія посилюється і закінчується смертю. Одужання відбувається швидко, якщо потерпілого повторно зігріти. Уникайте гіпотермії, надягаючи теплий одяг у холодному середовищі.</Hypothermia.description>
+	<Hypothermia.stages.shivering-0.label>тремтіння</Hypothermia.stages.shivering-0.label>
+	<Hypothermia.stages.shivering-1.label>тремтіння</Hypothermia.stages.shivering-1.label>
+	<Hypothermia.stages.minor.label>мінор</Hypothermia.stages.minor.label>
+	<Hypothermia.stages.serious.label>серйозний</Hypothermia.stages.serious.label>
+	<Hypothermia.stages.extreme.label>екстремальний</Hypothermia.stages.extreme.label>
+	<HypothermicSlowdown.label>гіпотермічне сповільнення</HypothermicSlowdown.label>
+	<HypothermicSlowdown.description>Особливий біологічний стан, який використовують деякі істоти, щоб пережити сильний холод. Замість того, щоб намагатися залишатися теплим, хімія тіла істоти адаптується, щоб запобігти внутрішньому замерзанню, незважаючи на дуже низьку температуру. Тілесні функції сповільнюються, а здібності знижуються, але холод не завдає остаточної шкоди. Деякі біологи називають це формою сплячки.</HypothermicSlowdown.description>
+	<HypothermicSlowdown.stages.minor-0.label>мінор</HypothermicSlowdown.stages.minor-0.label>
+	<HypothermicSlowdown.stages.minor-1.label>мінор</HypothermicSlowdown.stages.minor-1.label>
+	<HypothermicSlowdown.stages.moderate.label>помірний</HypothermicSlowdown.stages.moderate.label>
+	<HypothermicSlowdown.stages.serious.label>серйозний</HypothermicSlowdown.stages.serious.label>
+	<HypothermicSlowdown.stages.extreme.label>екстремальний</HypothermicSlowdown.stages.extreme.label>
+</LanguageData>

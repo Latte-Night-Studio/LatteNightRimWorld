@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Plant_Alocasia.label>алоказія</Plant_Alocasia.label>
+	<Plant_Alocasia.description>Тропічна рослина. Її надзвичайно широкі листки є загальновизнаним символом тропічних лісів.</Plant_Alocasia.description>
+	<Plant_Clivia.label>клівія</Plant_Clivia.label>
+	<Plant_Clivia.description>Незвичайна рослина з високими гарними квітами. Дехто називає її 'кущова лілія'.</Plant_Clivia.description>
+	<Plant_Rafflesia.label>гігантська раффлесія</Plant_Rafflesia.label>
+	<Plant_Rafflesia.description>Рідкісна, гігантська квітка, яку можна знайти глибоко в паруючих джунглях. Можна було б подумати, що гігантська квітка буде гарною, але ця виглядає і пахне як гниюча плоть.</Plant_Rafflesia.description>
+	<Plant_ShrubLow.label>низькі кущі</Plant_ShrubLow.label>
+	<Plant_ShrubLow.description>Різні низькі кущі з широкими листками. Вони ростуть колоніями і сповільнюють пересування.</Plant_ShrubLow.description>
+	<Plant_TreeBamboo.label>бамбукове дерево</Plant_TreeBamboo.label>
+	<Plant_TreeBamboo.description>Швидкоростуча деревоподібна рослина, що росте густими заростями. З бамбука можна збирати матеріал, схожий на деревину. Сама рослина не є гарною.</Plant_TreeBamboo.description>
+	<Plant_TreeCecropia.label>цекропія</Plant_TreeCecropia.label>
+	<Plant_TreeCecropia.description>Одне з найпоширеніших дерев тропічного лісу. Цекропія росте дуже швидко, але дає мало корисної деревини.</Plant_TreeCecropia.description>
+	<Plant_TreePalm.label>пальма</Plant_TreePalm.label>
+	<Plant_TreePalm.description>Тропічне дерево з високим, оголеним стовбуром, увінчаним грою дуже широкого листя. На жаль, цей сорт не дає їстівних кокосів.</Plant_TreePalm.description>
+	<Plant_TreeTeak.label>текове дерево</Plant_TreeTeak.label>
+	<Plant_TreeTeak.description>Надзвичайно міцне твердолистяне дерево, яке росте в теплих кліматах. Оскільки деревина тіка надзвичайно довговічна та водостійка, її використовували для формування кіля дерев'яних вітрильних кораблів у давнину.</Plant_TreeTeak.description>
+</LanguageData>

@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AirConditioning.label>кондиціонування повітря</AirConditioning.label>
+	<AirConditioning.description>Створіть охолоджувачі, щоб людям було комфортно в жарку погоду, або побудуйте морозильні камери для зберігання швидкопсувних продуктів товари.</AirConditioning.description>
+	<AirConditioning.generalRules.rulesStrings>
+		<li>subject-&gt;кондиціонування повітря</li>
+		<li>subject_story-&gt;відвідав найжаркіше місто на планеті</li>
+		<li>subject_story-&gt;працював на крижаних шапках, у міжзоряному складі, який зберігався поблизу абсолютного нуля</li>
+		<li>subject_story-&gt;дізнався все про кондиціонери та морозильні камери, а потім повернувся головна</li>
+		<li>subject_gerund-&gt;будівельні кондиціонери</li>
+	</AirConditioning.generalRules.rulesStrings>
+	<Autodoors.label>автодвері</Autodoors.label>
+	<Autodoors.description>Створюйте автоматичні двері, які автоматично відчиняються, коли хтось наближається, не сповільнюючи нікого.</Autodoors.description>
+	<Autodoors.generalRules.rulesStrings>
+		<li>subject-&gt;автодвері</li>
+		<li>subject-&gt;автоматичні двері</li>
+		<li>subject_story-&gt;був найнятий робототехнічною охоронною фірмою, відкривши двері до кар'єри тестувальника автоматизації</li>
+		<li>subject_story-&gt;прототипів унікальних моделей autodoors</li>
+		<li>subject_story-&gt;дуже наполегливо працювали над тим, щоб двері видавали задовільне «шипіння», коли вони відкривалися або закривалися</li>
+		<li>subject_gerund-&gt;складання автодверей</li>
+	</Autodoors.generalRules.rulesStrings>
+	<Batteries.label>акумулятор</Batteries.label>
+	<Batteries.description>Створюйте батареї для зберігання електрика.</Batteries.description>
+	<Batteries.generalRules.rulesStrings>
+		<li>subject-&gt;батареї</li>
+		<li>subject_story-&gt;виявив, що кислотне озеро на свинцевих берегах світу смерті працює як природна батарея</li>
+		<li>subject_story-&gt;відповідає за підтримку життєзабезпечення, якщо колонія втрачає електроенергію</li>
+		<li>subject_story-&gt;працює в світах сміття, ремонт машин і батарей</li>
+		<li>subject_gerund-&gt;створення батарей</li>
+	</Batteries.generalRules.rulesStrings>
+	<BiofuelRefining.label>переробка біопалива</BiofuelRefining.label>
+	<BiofuelRefining.description>Створюйте нафтопереробні заводи для виготовлення біопалива з біологічних речовин, таких як деревина або продукти харчування.</BiofuelRefining.description>
+	<BiofuelRefining.generalRules.rulesStrings>
+		<li>subject-&gt;біопаливо</li>
+		<li>subject_story-&gt;опинився в пастці, коли корабель-генератор втратив електроенергію. [ANYPAWN_pronoun] використовував [ANYPAWN_possessive] знання переробки, щоб перетворити людські останки на біопаливо та перезапустити двигуни</li>
+		<li>subject_story-&gt;використовував автоматизовані біопереробні заводи, щоб розпочати довгий процес тераформування в льодовому світі</li>
+		<li>subject_story-&gt;запустив спиртовий завод для виробництва самогону, але, зрозумівши, що його не можна пити, продав його як chemfuel замість цього</li>
+		<li>subject_gerund-&gt;переробка біопалива</li>
+	</BiofuelRefining.generalRules.rulesStrings>
+	<BlowbackOperation.label>операція з зворотним ударом</BlowbackOperation.label>
+	<BlowbackOperation.description>Створюйте малопотужну зброю з зворотним ходом, як-от автопістолети та пістолети-кулемети.</BlowbackOperation.description>
+	<BlowbackOperation.generalRules.rulesStrings>
+		<li>subject-&gt;пістолети</li>
+		<li>subject-&gt;зворотний пістолет вогнепальна зброя</li>
+		<li>subject_story-&gt;використовував пістолети-кулемети в окопних боях, які охопили планету</li>
+		<li>subject_story-&gt;продавав малопотужні автопістолети правоохоронним органам на орбітах</li>
+		<li>subject_story-&gt;розробляв пістолети з зворотним ходом для короткозорих військовозобов'язані</li>
+		<li>subject_gerund-&gt;виготовлення вогнепальної зброї</li>
+	</BlowbackOperation.generalRules.rulesStrings>
+	<ColoredLights.label>вдосконалені ліхтарі</ColoredLights.label>
+	<ColoredLights.description>Створюйте потужні зовнішні ліхтарі. Крім того, налаштуйте колір електричного освітлення та зменшіть споживання електроенергії вдвічі. Це не впливає на сонячні лампи.</ColoredLights.description>
+	<ColoredLights.generalRules.rulesStrings>
+		<li>subject-&gt;вдосконалене освітлення</li>
+		<li>subject_story-&gt;встановив прожектори навколо багатьох охоронних периметрів світу в'язниць</li>
+		<li>subject_story-&gt;переконався, що темна сторона планети була добре освітлена</li>
+		<li>subject_story-&gt;перейшов на проведення концертів для міжзоряних трубадури, які спеціалізуються на керуванні величезними освітлювальними установками корабля</li>
+		<li>subject_gerund-&gt;створення передових освітлювальних приладів</li>
+	</ColoredLights.generalRules.rulesStrings>
+	<Electricity.label>електрика</Electricity.label>
+	<Electricity.description>Використовуйте силу електрики для сотні різних завдань.</Electricity.description>
+	<Electricity.discoveredLetterText>Ваша колонія використовувала силу, яку сторонні називають "електрикою". Він має потенціал змінити кожен аспект способу життя ваших людей.\n\nТепер ви розблокували вкладку «Потужність» у меню «Архітектор», за допомогою якої ви можете будувати електрогенератори, електропроводи та інші механізми для керування цією новою силою. Вкладка «Потужність» також відображає електричну мережу, яка з’єднує електричні генератори та прилади.</Electricity.discoveredLetterText>
+	<Electricity.discoveredLetterTitle>Про: Електрика</Electricity.discoveredLetterTitle>
+	<Electricity.generalRules.rulesStrings>
+		<li>subject-&gt;електрика</li>
+		<li>subject_story-&gt;був вражений світлом і вирішив використовувати його</li>
+		<li>subject_story-&gt;створив перший генератор і лампочку в середньовічному світі</li>
+		<li>subject_story-&gt;був страчений у феодальному світі за богохульство створення світло</li>
+		<li>subject_gerund-&gt;використання електрики</li>
+	</Electricity.generalRules.rulesStrings>
+	<Firefoam.label>піна</Firefoam.label>
+	<Firefoam.description>Створюйте піноутворювачі, автоматичні протипожежні пристрої, які поширюють вогнезахисну піну у відповідь на проникнення вогню.</Firefoam.description>
+	<Firefoam.generalRules.rulesStrings>
+		<li>subject-&gt;піноутворювачі</li>
+		<li>subject-&gt;пожежна безпека пристрої</li>
+		<li>subject_story-&gt;очолив агентство, яке пропагує пожежну безпеку для всього населення</li>
+		<li>subject_story-&gt;став пожежним</li>
+		<li>subject_story-&gt;був врятований попперами, коли масляна пожежа вийшла з-під контролю</li>
+		<li>subject_gerund-&gt;складання піни поппери</li>
+		<li>subject_gerund-&gt;придушення вогню за допомогою попперів</li>
+	</Firefoam.generalRules.rulesStrings>
+	<FlakArmor.label>флакова броня</FlakArmor.label>
+	<FlakArmor.description>Створення одягу з вшитою металевою бронею для захисту від куль і вибухів. Ця важка броня злегка уповільнює рух.</FlakArmor.description>
+	<FlakArmor.generalRules.rulesStrings>
+		<li>subject-&gt;знищена броня</li>
+		<li>subject_story-&gt;постачав зенітну броню ополченцям, які керували містами</li>
+		<li>subject_story-&gt;навчився вшивати металеві пластини в одяг, щоб захистити родичів від мандрівних банд</li>
+		<li>subject_story-&gt;вижив гвинтівкова куля завдяки металевій пластині, вшитій у нагрудну кишеню</li>
+		<li>subject_gerund-&gt;виготовлення зенітної броні</li>
+	</FlakArmor.generalRules.rulesStrings>
+	<FoamTurret.label>пінна вежа</FoamTurret.label>
+	<FoamTurret.description>Створення вежі, яку можна активувати для розпилення вогнегасної піни.</FoamTurret.description>
+	<FoamTurret.generalRules.rulesStrings>
+		<li>subject-&gt;пінні вежі</li>
+		<li>subject-&gt;придушення вогню вежі</li>
+		<li>subject_story-&gt;перероблені гарматні вежі, щоб гасити пожежі, а не створювати їх</li>
+		<li>subject_story-&gt;інтегровані датчики тепла та пінопластові ежектори в стандартне шасі вежі</li>
+		<li>subject_story-&gt;отримали похвалу після встановлення дешевих пінопластових веж у громадських місцях і врятували багато живе</li>
+		<li>subject_gerund-&gt;будівництво турелей для гасіння вогню</li>
+		<li>subject_gerund-&gt;гасіння пожеж за допомогою турелей</li>
+	</FoamTurret.generalRules.rulesStrings>
+	<GasOperation.label>газова робота</GasOperation.label>
+	<GasOperation.description>Створення потужних гармат, таких як ланцюгові дробовики, LMG та важкі SMG.</GasOperation.description>
+	<GasOperation.generalRules.rulesStrings>
+		<li>subject-&gt;важкі зброя</li>
+		<li>subject-&gt;великопотужна вогнепальна зброя</li>
+		<li>subject_story-&gt;оснастив загони спеціальної зброї гвардії тирана легкими кулеметами</li>
+		<li>subject_story-&gt;забезпечив кілька планетарних армій важкою вогнепальною зброєю</li>
+		<li>subject_story-&gt;розробив нові типи потужної гармати, відомий і сьогодні</li>
+		<li>subject_gerund-&gt;виготовлення важкої вогнепальної зброї</li>
+	</GasOperation.generalRules.rulesStrings>
+	<GeothermalPower.label>геотермальна енергетика</GeothermalPower.label>
+	<GeothermalPower.description>Будуйте геотермальні електростанції на вершині парових гейзерів для безперебійного живлення.</GeothermalPower.description>
+	<GeothermalPower.generalRules.rulesStrings>
+		<li>subject-&gt;геотермальна енергетика</li>
+		<li>subject_story-&gt;вивчав енергетику пари та створював геотермальні станції по всьому регіону</li>
+		<li>subject_story-&gt;використовував енергію сплячого вулкана для живлення місцевої мережі</li>
+		<li>subject_story-&gt;сперечався з місцевим населенням, яке хотіло зберегти мальовничі гейзери, а не використовувати їх для енергія</li>
+		<li>subject_gerund-&gt;використання геотермальної енергії</li>
+		<li>subject_gerund-&gt;будівництво геотермальних електростанцій</li>
+	</GeothermalPower.generalRules.rulesStrings>
+	<Gunsmithing.label>зброярство</Gunsmithing.label>
+	<Gunsmithing.description>Виготовлення простих ручних рушниць, таких як револьвери, помпові рушниці, болтові рушниці та запальні установки.</Gunsmithing.description>
+	<Gunsmithing.generalRules.rulesStrings>
+		<li>subject-&gt;простий вогнепальна зброя</li>
+		<li>subject_story-&gt;створив унікальний 12-зарядний револьвер і вигравав перестрілку за перестрілкою</li>
+		<li>subject_story-&gt;спеціалізувався на простому виготовленні зброї, постачаючи мисливцям дробовики та гвинтівки</li>
+		<li>subject_story-&gt;ставши зброярем, досягнувши слави по всьому світу сектор</li>
+		<li>subject_gerund-&gt;зброярство</li>
+		<li>subject_gerund-&gt;виготовлення вогнепальної зброї</li>
+	</Gunsmithing.generalRules.rulesStrings>
+	<GunTurrets.label>гарматні вежі</GunTurrets.label>
+	<GunTurrets.description>Виготовляйте прості автоматичні гарматні вежі.</GunTurrets.description>
+	<GunTurrets.generalRules.rulesStrings>
+		<li>subject-&gt;гарматні вежі</li>
+		<li>subject_story-&gt;працював над процедурами ШІ, щоб дозволити гарматним турелям ідентифікувати друзів і вороги</li>
+		<li>subject_story-&gt;розробив модульну кобуру гарматної вежі, здатну приймати будь-який тип зброї</li>
+		<li>subject_story-&gt;виводив з ладу башти противника дистанційно, перш ніж очолити атаку</li>
+		<li>subject_gerund-&gt;конструював автоматизовані гарматні турелі</li>
+	</GunTurrets.generalRules.rulesStrings>
+	<Hydroponics.label>гідропоніка</Hydroponics.label>
+	<Hydroponics.description>Будувати гідропонні басейни для швидкого вирощувати культури в приміщенні незалежно від рельєфу чи погоди на вулиці.</Hydroponics.description>
+	<Hydroponics.generalRules.rulesStrings>
+		<li>subject-&gt;гідропоніка</li>
+		<li>subject_story-&gt;приєднався до екіпажу корабля покоління в якості спеціаліста з рослинництва</li>
+		<li>subject_story-&gt;створив установку гідропоніки, щоб годувати голодних</li>
+		<li>subject_story-&gt;мандрував, навчаючи штучне вирощування рослин для нових колоністів</li>
+		<li>subject_gerund-&gt;будівництво гідропоніки</li>
+		<li>subject_gerund-&gt;вирощування рослин у приміщенні</li>
+	</Hydroponics.generalRules.rulesStrings>
+	<IEDs.label>СВП</IEDs.label>
+	<IEDs.description>Створюйте імпровізовані пастки з будь-яких мінометних снарядів.</IEDs.description>
+	<IEDs.generalRules.rulesStrings>
+		<li>subject-&gt;саморобні вибухові пастки</li>
+		<li>subject_story-&gt;знезброєні снаряди, що залишилися під час війни, відправляючи їх на нову лінію фронту як міни</li>
+		<li>subject_story-&gt;потрапляли під мінометний вогонь, виживаючи лише завдяки створенню пасток із багатьох невдалих снарядів противника</li>
+		<li>subject_story-&gt;захищав права невеликих поселень, де боєприпаси, що не вибухнули, були постійною небезпекою</li>
+		<li>subject_gerund-&gt;виготовлення імпровізовані вибухові пастки</li>
+	</IEDs.generalRules.rulesStrings>
+	<Machining.label>обробка</Machining.label>
+	<Machining.description>Створюйте обробні столи для створення рушниць, гранат, зенітної броні та подрібнення мертвих механоїдів для отримання ресурсів.</Machining.description>
+	<Machining.generalRules.rulesStrings>
+		<li>subject-&gt;обробка</li>
+		<li>subject_story-&gt;збирав останки мертвих механоїдів і подрібнював їх для отримання ресурсів</li>
+		<li>subject_story-&gt;тихенько побудував арсенал саморобної зброї в підвалі заміського будинку</li>
+		<li>subject_story-&gt;побудував обробні столи для багатьох зброярів, незважаючи на те, що був пацифістом</li>
+		<li>subject_gerund-&gt;будівництво обробного обладнання</li>
+		<li>subject_gerund-&gt;обробка</li>
+	</Machining.generalRules.rulesStrings>
+	<Mortars.label>міномети</Mortars.label>
+	<Mortars.description>Будувати міномети, які можуть метати снаряди на великі відстані – навіть через стіни.</Mortars.description>
+	<Mortars.generalRules.rulesStrings>
+		<li>subject-&gt;артилерія</li>
+		<li>subject-&gt;міномети</li>
+		<li>subject_story-&gt;зіграла важливу роль в облозі оранжереї, яка повалила міську раду</li>
+		<li>subject_story-&gt;розробив складану, легку мінометну трубу для місцевих поліція</li>
+		<li>subject_story-&gt;зносила численні занедбані будівлі здалеку за допомогою вибухових снарядів</li>
+		<li>subject_gerund-&gt;виготовляючи міномети</li>
+		<li>subject_gerund-&gt;створюючи просту артилерію</li>
+	</Mortars.generalRules.rulesStrings>
+	<NutrientPaste.label>поживну пасту</NutrientPaste.label>
+	<NutrientPaste.description>Створюйте дозатори поживної пасти, які ефективно виготовляють їстівну їжу з сирої поживної речовини вихідної сировини, хоча взагалі не потребує праці.</NutrientPaste.description>
+	<NutrientPaste.generalRules.rulesStrings>
+		<li>subject-&gt;поживна паста</li>
+		<li>subject_story-&gt;працював у фабричній їдальні та винайшов поживну пасту, щоб уникнути будь-якої праці</li>
+		<li>subject_story-&gt;втратив [ANYPAWN_possessive] смак через хворобу, тому винайшов дешеву поживну речовину без смаку paste</li>
+		<li>subject_story-&gt;пропагує переробку всіх органічних речовин у поживну пасту, навіть трупів</li>
+		<li>subject_gerund-&gt;створення дозаторів поживних паст</li>
+	</NutrientPaste.generalRules.rulesStrings>
+	<PackagedSurvivalMeal.label>упакована їжа для виживання</PackagedSurvivalMeal.label>
+	<PackagedSurvivalMeal.description>Виготовляйте упаковану їжу для виживання, яка ніколи не псується. Чудово підходить для подорожей.</PackagedSurvivalMeal.description>
+	<PackagedSurvivalMeal.generalRules.rulesStrings>
+		<li>subject-&gt;запаковані страви для виживання</li>
+		<li>subject-&gt;нешвидкопсувні продукти</li>
+		<li>subject_story-&gt; знав, що коли сталася катастрофа, було достатньо упакованих страв, щоб вижити до прибуття рятувальників</li>
+		<li>subject_story-&gt;створив соціальну кухню, яка жертвувала на виживання їжа для всіх вихідних суден</li>
+		<li>subject_story-&gt;віднайшли страви для виживання в горах, яким було сотні років</li>
+		<li>subject_gerund-&gt;приготування їжі для виживання</li>
+	</PackagedSurvivalMeal.generalRules.rulesStrings>
+	<Prosthetics.label>протезування</Prosthetics.label>
+	<Prosthetics.description>Створення недорогих протезів для частин тіла, щоб замінити втрачені кінцівки. Для прикріплення потрібен кваліфікований лікар.</Prosthetics.description>
+	<Prosthetics.generalRules.rulesStrings>
+		<li>subject-&gt;протез</li>
+		<li>subject_story-&gt;замінив кінцівку на протез, щоб показати, наскільки це легко</li>
+		<li>subject_story-&gt;відкрив клініку протезування</li>
+		<li>subject_story-&gt;розпочав виготовлення штучних кінцівок на замовлення для багато ветеранів війни в цьому районі</li>
+		<li>subject_gerund-&gt;виготовлення протезів</li>
+	</Prosthetics.generalRules.rulesStrings>
+	<SmokepopBelt.label>пакетів із димовою шапочкою</SmokepopBelt.label>
+	<SmokepopBelt.description>Створюйте пакети з димовою шапочкою, які дозволяють власнику розгортати захисну димову завісу.</SmokepopBelt.description>
+	<SmokepopBelt.generalRules.rulesStrings>
+		<li>subject-&gt;димова завіса</li>
+		<li>subject_story-&gt;працював вантажником оркестрів, використовуючи димову шапочку для спеціальних ефектів</li>
+		<li>subject_story-&gt;встановив захисний периметр диму навколо місцевих міст, щоб утримати дику природу</li>
+		<li>subject_story-&gt;використовував пакети диму для навчання нових пожежників, без небезпеки реальної пожежі</li>
+		<li>subject_gerund-&gt;створення димових пакетів</li>
+		<li>subject_gerund-&gt;встановлення димових завіс</li>
+	</SmokepopBelt.generalRules.rulesStrings>
+	<SolarPanels.label>сонячні панелі</SolarPanels.label>
+	<SolarPanels.description>Створення сонячних панелей для виробництва електроенергії.</SolarPanels.description>
+	<SolarPanels.generalRules.rulesStrings>
+		<li>subject-&gt;сонячні панелі</li>
+		<li>subject-&gt;сонячна енергія</li>
+		<li>subject_story-&gt;створено багатоспектральна сонячна ферма</li>
+		<li>subject_story-&gt;вивчення способів максимізації відсотка вловленої сонячної енергії</li>
+		<li>subject_story-&gt;залишене на сонячному дайвері, щоб побачити проліт фотосфери зірки</li>
+		<li>subject_gerund-&gt;будівництво сонячних панелей</li>
+	</SolarPanels.generalRules.rulesStrings>
+	<SterileMaterials.label>стерильні матеріали</SterileMaterials.label>
+	<SterileMaterials.description>Створюйте стерильні плитки для створення чистих приміщень для безпечніше та ефективніше лікування, дослідження та приготування їжі.</SterileMaterials.description>
+	<SterileMaterials.generalRules.rulesStrings>
+		<li>subject-&gt;стерильні поверхні</li>
+		<li>subject_story-&gt;запобігли багатьом смертям, наполягаючи на ефективній, послідовній стерилізації всього обладнання</li>
+		<li>subject_story-&gt;започаткували кухню з гранулами, яка, як відомо, унікальна для системи, не містить їжі отруєння</li>
+		<li>subject_story-&gt;заснувала фабрику декоративної плитки з медичним обладнанням і стерильною плиткою</li>
+		<li>subject_gerund-&gt;стерилізація поверхонь</li>
+		<li>subject_gerund-&gt;створення стерилізованих поверхонь</li>
+	</SterileMaterials.generalRules.rulesStrings>
+	<TubeTelevision.label>лампове телебачення</TubeTelevision.label>
+	<TubeTelevision.description>Виробництво лампових телевізорів для відпочинку дивитися.</TubeTelevision.description>
+	<TubeTelevision.generalRules.rulesStrings>
+		<li>subject-&gt;лампові телевізори</li>
+		<li>subject_story-&gt;розробив штучний ретро-телевізор, який міг сприймати міжзоряні сигнали</li>
+		<li>subject_story-&gt;перейшов на мовлення, виробляючи програми лише для архаїчних лампових телевізорів</li>
+		<li>subject_story-&gt;забезпечив, щоб усі знали про небезпеку електронно-променеві трубки</li>
+		<li>subject_gerund-&gt;виробництво лампових телевізорів</li>
+	</TubeTelevision.generalRules.rulesStrings>
+	<WatermillGenerator.label>генератор водяних млин</WatermillGenerator.label>
+	<WatermillGenerator.description>Створюйте генератори водяних млинів на річках, щоб генерувати постійну подачу електроенергії.</WatermillGenerator.description>
+	<WatermillGenerator.generalRules.rulesStrings>
+		<li>subject-&gt;генератори водяних млинів</li>
+		<li>subject_story-&gt;спостерігав, як гілочки та листя тягнуть за течією, і уявляв енергію там</li>
+		<li>subject_story-&gt;підключив кабель до стародавнього борошномельного млина у феодальному світі</li>
+		<li>subject_story-&gt;виставив гребний пароплав на береги світу руїн і перетворив його на водяний млин</li>
+		<li>subject_gerund-&gt;генератори водяних млинів</li>
+	</WatermillGenerator.generalRules.rulesStrings>
+</LanguageData>

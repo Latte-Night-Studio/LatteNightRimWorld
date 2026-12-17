@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Cougar.label>пума</Cougar.label>
+	<Lynx.label>рись</Lynx.label>
+	<Lynx.labelPlural>рись</Lynx.labelPlural>
+	<Lynx.lifeStages.lynx_kitten.label>рись кошеня</Lynx.lifeStages.lynx_kitten.label>
+	<Panther.label>пантера</Panther.label>
+</LanguageData>

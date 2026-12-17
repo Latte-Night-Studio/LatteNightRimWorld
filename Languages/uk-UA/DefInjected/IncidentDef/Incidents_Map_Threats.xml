@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AnimalInsanityMass.label>масове божевілля тварин</AnimalInsanityMass.label>
+	<AnimalInsanitySingle.label>божевілля окремої тварини</AnimalInsanitySingle.label>
+	<DeepDrillInfestation.label>глибоке зараження свердлом</DeepDrillInfestation.label>
+	<DeepDrillInfestation.letterLabel>Занадто глибоко: Infestation</DeepDrillInfestation.letterLabel>
+	<DeepDrillInfestation.letterText>Вібрації від ваших глибоких бурів розлютили деяких підземних комах. Тепер вони прокладають тунелі вгору, щоб помститися!\n\nБережіться – комахи розгнівані й спробують знищити вашу базу.</DeepDrillInfestation.letterText>
+	<DefoliatorShipPartCrash.label>Збій частини корабля (дефоліатор)</DefoliatorShipPartCrash.label>
+	<DefoliatorShipPartCrash.letterLabel>Корабель-дефоліатор</DefoliatorShipPartCrash.letterLabel>
+	<DefoliatorShipPartCrash.letterText>Великий уламок стародавнього корабля розбився поблизу.\n\nЙого таємничий вплив вб'є всі рослини в колі, що розширюється навколо нього.\n\nЗнищіть його якомога швидше. Але будьте обережні – він, ймовірно, захищатиметься.</DefoliatorShipPartCrash.letterText>
+	<Infestation.label>зараження</Infestation.label>
+	<Infestation.letterLabel>зараження</Infestation.letterLabel>
+	<Infestation.letterText>Велетенські комахи прямують до вас у тунелях! Вони прорвуться за кілька секунд і засадять вулики.\n\nВулики породять більше комах і більше вуликів.\n\nЯкщо ви не хочете, щоб комахи заразили всю територію, знищіть вулики. Але будьте обережні — жуки захищатимуть їхній дім.</Infestation.letterText>
+	<ManhunterPack.label>зграя мисливців</ManhunterPack.label>
+	<PsychicEmanatorShipPartCrash.label>крах частини корабля (екстрасенс)</PsychicEmanatorShipPartCrash.label>
+	<PsychicEmanatorShipPartCrash.letterLabel>Психічний корабель</PsychicEmanatorShipPartCrash.letterLabel>
+	<PsychicEmanatorShipPartCrash.letterText>Поруч розбився великий шматок стародавнього корабля.\n\nВаші колоністи відчувають це в глибині свого розуму, закликаючи до невимовних вчинків. Він повинен мати на борту персону машини зі здатністю психічної проекції. І ця особа не є дружньою.\n\nЗнищіть її якомога швидше. Але будьте обережні - він, ймовірно, захищатиметься.</PsychicEmanatorShipPartCrash.letterText>
+	<RaidEnemy.label>набіг ворога</RaidEnemy.label>
+</LanguageData>

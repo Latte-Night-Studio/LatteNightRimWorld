@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Alzheimers.label>Хвороба Альцгеймера</Alzheimers.label>
+	<Alzheimers.description>Захворювання мозку, зазвичай пов'язане зі старінням. Хвороба Альцгеймера спричиняє прогресуюче погіршення здатності мислити та запам’ятовувати. Відомо, що пацієнти забувають про близьких родичів і іноді розгублено тиняються.</Alzheimers.description>
+	<Alzheimers.stages.minor-0.label>мінор</Alzheimers.stages.minor-0.label>
+	<Alzheimers.stages.minor-1.label>мінор</Alzheimers.stages.minor-1.label>
+	<Alzheimers.stages.major-0.label>великий</Alzheimers.stages.major-0.label>
+	<Alzheimers.stages.major-1.label>великий</Alzheimers.stages.major-1.label>
+	<Asthma.label>астма</Asthma.label>
+	<Asthma.description>Довготривале запальне захворювання дихальних шляхів у легенях. Це вимагає регулярного догляду, щоб запобігти симптомам.</Asthma.description>
+	<Asthma.stages.minor.label>мінор</Asthma.stages.minor.label>
+	<Asthma.stages.major-0.label>великий</Asthma.stages.major-0.label>
+	<Asthma.stages.major-1.label>великий</Asthma.stages.major-1.label>
+	<BadBack.label>погана спина</BadBack.label>
+	<BadBack.description>Деградація хребта та навколишньої мускулатури. Це ускладнює рух і плавне згинання.</BadBack.description>
+	<BadBack.labelNoun>погана спина</BadBack.labelNoun>
+	<Blindness.label>сліпота</Blindness.label>
+	<Blindness.description>Повна втрата зору.</Blindness.description>
+	<Carcinoma.label>карцинома</Carcinoma.label>
+	<Carcinoma.description>Грудка ракової тканини. Без лікування карцинома з часом буде рости, спричиняючи погіршення симптомів і зрештою смерть пацієнта.\n\nКваліфікований лікар може вирізати карциному. Некваліфікований лікар може просто ампутувати частину тіла, яка містить карциному.</Carcinoma.description>
+	<Carcinoma.labelNoun>карцинома</Carcinoma.labelNoun>
+	<Carcinoma.stages.minor-0.label>мінор</Carcinoma.stages.minor-0.label>
+	<Carcinoma.stages.minor-1.label>мінор</Carcinoma.stages.minor-1.label>
+	<Carcinoma.stages.major-0.label>великий</Carcinoma.stages.major-0.label>
+	<Carcinoma.stages.major-1.label>великий</Carcinoma.stages.major-1.label>
+	<Carcinoma.stages.extreme-0.label>екстремальний</Carcinoma.stages.extreme-0.label>
+	<Carcinoma.stages.extreme-1.label>екстремальний</Carcinoma.stages.extreme-1.label>
+	<Cataract.label>катаракта</Cataract.label>
+	<Cataract.description>Молочне помутніння в оці. Катаракта погіршує зір.</Cataract.description>
+	<Cataract.labelNoun>катаракта</Cataract.labelNoun>
+	<Dementia.label>деменція</Dementia.label>
+	<Dementia.description>Порушення нервової системи, що спричиняє дефіцит здатності мислити та запам'ятовувати. Деменція має різні причини, зокрема старіння, певні захворювання та токсини.</Dementia.description>
+	<Frail.label>слабкість</Frail.label>
+	<Frail.description>Загальна втрата м'язів і щільності кісток.</Frail.description>
+	<Frail.labelNoun>слабкість</Frail.labelNoun>
+	<HearingLoss.label>втрата слуху</HearingLoss.label>
+	<HearingLoss.description>Неможливість почути тихі звуки через деградацію волоскових клітин у вушній раковині.</HearingLoss.description>
+	<HeartArteryBlockage.label>закупорка артерії</HeartArteryBlockage.label>
+	<HeartArteryBlockage.description>Закупорка однієї з критичних артерій у серце. Закупорка серцевих артерій випадково викликає серцеві напади.</HeartArteryBlockage.description>
+	<HeartArteryBlockage.labelNoun>закупорка артерії</HeartArteryBlockage.labelNoun>
+	<HeartArteryBlockage.stages.minor-0.label>мінор</HeartArteryBlockage.stages.minor-0.label>
+	<HeartArteryBlockage.stages.minor-1.label>мінор</HeartArteryBlockage.stages.minor-1.label>
+	<HeartArteryBlockage.stages.major-0.label>великий</HeartArteryBlockage.stages.major-0.label>
+	<HeartArteryBlockage.stages.major-1.label>великий</HeartArteryBlockage.stages.major-1.label>
+	<HeartArteryBlockage.stages.extreme.label>екстремальний</HeartArteryBlockage.stages.extreme.label>
+	<OrganDecay.label>розпад органу</OrganDecay.label>
+	<OrganDecay.description>Невиліковне дегенеративне захворювання, що вражає один орган. Причина може бути бактеріальною або вірусною. Здається, що хвороба вражає випадково з невідомого природного резервуару; він не передається безпосередньо між людьми.\n\nЦей орган повільно втрачає функцію, перш ніж повністю загине. Замініть його біонічним або природним органом.</OrganDecay.description>
+	<OrganDecay.comps.HediffComp_DestroyOrgan.messageText>{PAWN_labelShort} {1} був зруйнований розпадом органу.</OrganDecay.comps.HediffComp_DestroyOrgan.messageText>
+	<OrganDecay.stages.minor.label>мінор</OrganDecay.stages.minor.label>
+	<OrganDecay.stages.moderate.label>помірний</OrganDecay.stages.moderate.label>
+	<OrganDecay.stages.severe.label>важкий</OrganDecay.stages.severe.label>
+	<OrganDecay.stages.extreme.label>екстремальний</OrganDecay.stages.extreme.label>
+</LanguageData>

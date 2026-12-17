@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<WorldCameraMovement.label>Рух камери огляду світу</WorldCameraMovement.label>
+	<WorldCameraMovement.helpText>Збільшення за допомогою КОЛЕСА МИШІ або клавіш {Key:MapZoom_In} і {Key:MapZoom_Out}.\n\nПанорамування за допомогою клавіш {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right} або СЕРЕДНІМ КЛАЦАННЯМ і ПЕРЕТЕГНУВАННЯМ.</WorldCameraMovement.helpText>
+	<WorldCameraMovement.helpTextController>Збільшення за допомогою {Key:MapZoom_In} і {Key:MapZoom_Out}.\n\nПереміщення за допомогою D-пада або сенсорного екрана.</WorldCameraMovement.helpTextController>
+</LanguageData>

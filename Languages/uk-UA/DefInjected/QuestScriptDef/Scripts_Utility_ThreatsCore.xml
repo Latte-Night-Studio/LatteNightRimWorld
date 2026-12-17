@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Util_GenerateSite.root.singleSitePartRules.slateRef>
+		<li>root(priority=1,sitePart==ClimateAdjuster)-&gt;є (*Threat)машина регулювання клімату (/Threat), яка змінює регіональну температуру на [temperatureOffset]</li>
+		<li>root(priority=1,sitePart==PsychicDroner)-&gt;там є (*Threat)психічний дрон (/Threat), налаштований на стать [affectedGender]</li>
+		<li>root(priority=1,sitePart==PsychicSuppressor)-&gt;є (*Threat)машина психічного придушення (/Threat), налаштована на стать [affectedGender]</li>
+		<li>root(priority=1,sitePart==WeatherController)-&gt;є (*Threat)машина контролю погоди (/Threat), яка змушує погоду в усьому регіоні [weather_label]</li>
+		<li>root(priority=1,sitePart==SmokeSpewer)-&gt;існує (*Threat)машина для викиду диму(/Threat) відригує дим над усім регіоном</li>
+		<li>root(priority=1,sitePart==SunBlocker)-&gt;є (*Threat) сонцезахисна машина (/Threat), яка затіняє весь регіон</li>
+		<li>root(priority=1,sitePart==EMIDynamo)-&gt;там є (*Threat) динамо-машина EMI (/Threat), яка може вимикати електричні пристрої в усьому регіоні</li>
+		<li>root(priority=1,sitePart==ToxicSpewer)-&gt;є (*Threat) токсична машина (/Threat), яка отруює весь регіон</li>
+		<li>root(priority=1,sitePart==RaidSource)-&gt;є військовий плацдарм, який охороняє (*Threat)[enemiesCount] [enemiesLabel](/Threat), яка здійснюватиме рейди на вас щоразу [mtbDays]</li>
+		<li>root(priority=1,sitePart==Outpost)-&gt;на ділянці є ворожий форпост, який охороняє (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li>
+		<li>root(priority=1,sitePart==BanditCamp)-&gt;на місці є табір бандитів, який охороняє (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li>
+		<li>root(priority=1,sitePart==Manhunters,count==1)-&gt;(*Threat)полювання на людей [kindLabel](/Threat) блукає неподалік</li>
+		<li>root(priority=1,sitePart==Manhunters,count&gt;1)-&gt;(*Threat)[count] полювання на людей [kindLabel](/Threat) блукають неподалік</li>
+		<li>root(priority=1,sitePart==SleepingMechanoids,count==1)-&gt;(*Threat)механоїд(/Threat) спить поруч</li>
+		<li>root(priority=1,sitePart==SleepingMechanoids,count&gt;1)-&gt;(*Threat)[count] механоїди(/Threat) сплять поруч</li>
+		<li>root(priority=1,sitePart==Turrets)-&gt;(*Threat)[threatsInfo](/Threat) захистити сайт</li>
+		<li>root(priority=1,sitePart==AmbushEdge)-&gt;(*Threat) ворожі сили (/Threat) чекають, щоб влаштувати засідку на будь-кого, хто наблизиться</li>
+		<li>root(priority=1,sitePart==AmbushHidden)-&gt;(*Threat) ворожі сили (/Threat) чекають, щоб влаштувати засідку на будь-кого, хто наблизиться</li>
+		<li>root(priority=1,sitePart==MechCluster)-&gt;існує (*Threat) скупчення ворожих механоїдних структур (/Threat)</li>
+		<li>root(priority=1,sitePart==PossibleUnknownThreatMarker)-&gt;може існувати (*Threat)невідома загроза(/Threat)</li>
+		<li>root-&gt;є [label]</li>
+	</Util_GenerateSite.root.singleSitePartRules.slateRef>
+	<Util_MechCluster.questDescriptionRules.rulesStrings>
+		<li>threatDescription-&gt;механічний кластер приземлиться на [map_definite], що містить:\n\n[allThreats]</li>
+	</Util_MechCluster.questDescriptionRules.rulesStrings>
+	<Util_Raid.questDescriptionRules.rulesStrings>
+		<li>threatDescription-&gt;[enemyFaction_pawnsPlural] з [enemyFaction_name] буде атакувати ви. Їхня група складається з:\n\n[raidPawnKinds]\n\n[raidArrivalModeInfo]</li>
+	</Util_Raid.questDescriptionRules.rulesStrings>
+	<Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>
+		<li>pawnKindsParagraph(raidCount==1)-&gt;Група [enemyFaction_pawnsPlural] складається з: \n\n[raid0/raidPawnKinds]\n\n[raid0/raidArrivalModeInfo]</li>
+		<li>pawnKindsParagraph(raidCount==2)-&gt;Перша група [enemyFaction_pawnsPlural] складається з: \n\n[raid0/raidPawnKinds]\n\nНевдовзі з'явиться друга подібна за розміром група.</li>
+		<li>pawnKindsParagraph(raidCount==3)-&gt;Перша група [enemyFaction_pawnsPlural] складається з: \n\n[raid0/raidPawnKinds]\n\nНевдовзі з'являться дві групи однакового розміру.</li>
+		<li>pawnKindsParagraph(raidCount&gt;=4)-&gt;Перша група [enemyFaction_pawnsPlural] складається з: \n\n[raid0/raidPawnKinds]\n\n[raidCountMinusOne] групи подібного розміру з'являться незабаром.</li>
+		<li>numGroupsOf(raidCount==1)-&gt;</li>
+		<li>numGroupsOf(raidCount==2)-&gt;дві групи</li>
+		<li>numGroupsOf(raidCount==3)-&gt;три групи</li>
+		<li>numGroupsOf(raidCount&gt;=4)-&gt;[raidCount] групи</li>
+	</Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>
+</LanguageData>

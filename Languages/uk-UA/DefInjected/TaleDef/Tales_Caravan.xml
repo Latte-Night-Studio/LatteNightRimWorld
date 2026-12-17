@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<CaravanAmbushDefeated.label>Засідка на караван розбита</CaravanAmbushDefeated.label>
+	<CaravanAmbushDefeated.rulePack.rulesStrings>
+		<li>tale_noun-&gt;успішний захист каравану [PAWN_nameDef]</li>
+		<li>tale_noun-&gt;караван [PAWN_nameDef] відбиває засідку</li>
+		<li>image-&gt;[PAWN_nameFull] організовує опір, поки [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] захищаючись тримає [Weapon], поки [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] відплачує [PAWN_possessive] [Weapon], поки [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] стоїть так високо, як будівля, поки [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] носить вираз [AdjectiveBadass], поки [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] носить вираз [AdjectiveAngsty], поки [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;стримуючи натискуючу орду</li>
+		<li>circumstance_phrase-&gt;крутячися навколо возів</li>
+		<li>circumstance_phrase-&gt;ревучи від перемоги</li>
+		<li>circumstance_phrase-&gt;розмахуючи [Weapon]s</li>
+		<li>circumstance_phrase-&gt;покритий [Gore]</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy]s просувається, розмахуючи [Weapon]s.</li>
+		<li>desc_sentence-&gt;Великий [Enemy] просувається, розмахуючи [Weapon].</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy]s просувається з поглядом [AdjectiveBadass] в очах.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy]s просувається з поглядом [AdjectiveAngsty] в очах.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]s просувається з сяючими [Color] очима.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]s просувається, покритий [Gore].</li>
+		<li>desc_sentence-&gt;Ґрунт покритий [Gore].</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s тікають з території.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]s тікають з території.</li>
+	</CaravanAmbushDefeated.rulePack.rulesStrings>
+	<CaravanAssaultSuccessful.label>атака каравану успішна</CaravanAssaultSuccessful.label>
+	<CaravanAssaultSuccessful.rulePack.rulesStrings>
+		<li>tale_noun-&gt;[PAWN_nameDef] караван перемагає ворожу фортецю</li>
+		<li>image-&gt;[PAWN_nameFull] біжить до [Enemy], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] тримає [Weapon], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] розмахуючи [Weapon], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] стоїть заввишки як будівля, [circumstance_group]</li>
+		<li>circumstance_phrase-&gt; носить [AdjectiveBadass] погляд у [PAWN_possessive] очах</li>
+		<li>circumstance_phrase-&gt; носить [AdjectiveAngsty] погляд у [PAWN_possessive] очах</li>
+		<li>circumstance_phrase-&gt; реве від перемоги</li>
+		<li>circumstance_phrase-&gt; вкритий [Gore]</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] тремтять від нападу.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] тікають із зони.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] помітно поранені.</li>
+		<li>desc_sentence-&gt; [Community] горить у далині.</li>
+		<li>desc_sentence-&gt; [Community] димить у далині.</li>
+		<li>desc_sentence-&gt; Земля вкритa [Gore].</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]тікають з району.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]тікають з району.</li>
+	</CaravanAssaultSuccessful.rulePack.rulesStrings>
+	<CaravanFled.label>караван втік</CaravanFled.label>
+	<CaravanFled.rulePack.rulesStrings>
+		<li>tale_noun-&gt;[PAWN_nameDef]'s караван, тікаючи від небезпеки</li>
+		<li>tale_noun-&gt;[PAWN_nameDef]'s караван, уникаючи небезпеки</li>
+		<li>tale_noun-&gt;[PAWN_nameDef]'s караван ледь уникає небезпеки</li>
+		<li>tale_noun-&gt;[PAWN_nameDef]'s караван, який проганяють вороги</li>
+		<li>image-&gt;[PAWN_nameFull] шалено бігає [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] біжить [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] сховавшись за [TerrainFeature], ховаючись [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] веде бій, відступаючи [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] повільно відходить [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;як [Quantity_adjphrase] [Enemy] переслідують</li>
+		<li>circumstance_phrase-&gt;поки [Quantity_adjphrase] [Enemy] шукають</li>
+		<li>circumstance_phrase-&gt;з [Quantity_adjphrase] [Enemy]</li>
+		<li>circumstance_phrase-&gt;від [Quantity_adjphrase] ворога [Animal]s</li>
+		<li>circumstance_phrase-&gt;від [AdjectiveLarge] [Enemy]</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] переслідувачі розмахує [Weapon]s.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] переслідувачі оповиті [Color] димом.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] переслідувачі мають [AdjectiveAngsty] вирази обличчя.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] переслідувачі розмахує [Weapon]s.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] пітніє.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] задихається.</li>
+	</CaravanFled.rulePack.rulesStrings>
+	<CaravanFormed.label>караван сформований</CaravanFormed.label>
+	<CaravanFormed.rulePack.rulesStrings>
+		<li>tale_noun-&gt;[PAWN_nameDef] вирушає на пригоди</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] формування каравану</li>
+		<li>image-&gt;[PAWN_nameFull] йде рішучим кроком [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] дивиться на горизонт [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] пакує припаси для подорожі [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] планує подорож [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;і оснащені для бою</li>
+		<li>circumstance_phrase-&gt;і оснащені для виживання</li>
+		<li>circumstance_phrase-&gt;і оснащені для дослідження</li>
+		<li>circumstance_phrase-&gt;з захопленим поглядом у [PAWN_possessive] очах</li>
+		<li>circumstance_phrase-&gt;з [AdjectiveAny] поглядом у [PAWN_possessive] очах</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [ally] спостерігають за приготуваннями.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [ally] допомагають з приготуваннями.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] відступають від сцени.</li>
+		<li>desc_sentence-&gt;[TerrainFeature] видимий у далині.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] спостерігають здалеку.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] мирно бродять.</li>
+	</CaravanFormed.rulePack.rulesStrings>
+	<CaravanRemoteMining.label>караван віддаленого видобутку</CaravanRemoteMining.label>
+	<CaravanRemoteMining.rulePack.rulesStrings>
+		<li>tale_noun-&gt;[PAWN_nameDef] караван [MATERIAL_label] видобуває багату жилу в чужій землі</li>
+		<li>image-&gt;[PAWN_nameFull] працюючи над [MATERIAL_label] стіною з гірничими інструментами, [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] тримає шматок [MATERIAL_label], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] спираючись на стіну [MATERIAL_label], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] координує команду з розкопок біля багатої жилки [MATERIAL_label], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] ретельно оглядає багату жилку [MATERIAL_label], [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;сильно потіє</li>
+		<li>circumstance_phrase-&gt;має [AdjectiveFriendly] вираз</li>
+		<li>circumstance_phrase-&gt;гордо посміхається</li>
+		<li>circumstance_phrase-&gt;задоволений вираз на [PAWN_possessive] обличчі</li>
+		<li>circumstance_phrase-&gt;обережно оглядається навколо на предмет небезпеки</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [ally] допомагає.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] бродять територією.</li>
+		<li>desc_sentence-&gt;На задньому фоні є тимчасове укриття.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] дальші жилки видніються вдалині.</li>
+		<li>desc_sentence-&gt;Удалині видніється [TerrainFeature].</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] потний та брудний від роботи.</li>
+	</CaravanRemoteMining.rulePack.rulesStrings>
+</LanguageData>

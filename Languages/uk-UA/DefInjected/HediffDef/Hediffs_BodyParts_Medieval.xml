@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Denture.label>протез</Denture.label>
+	<Denture.description>встановлений протез. Дозволяє виконувати деякі основні функції, як-от прийом їжі та розмова.</Denture.description>
+	<Denture.labelNoun>звубний протез</Denture.labelNoun>
+	<PegLeg.label>кількова ніжка</PegLeg.label>
+	<PegLeg.description>Встановлена ​​ніжка-кільчатка. Дозволяє користувачеві знову ходити, хоча й не дуже добре.</PegLeg.description>
+	<PegLeg.labelNoun>кілочок</PegLeg.labelNoun>
+	<WoodenFoot.label>дерев'яна ніжка</WoodenFoot.label>
+	<WoodenFoot.description>Встановлена ​​дерев'яна ніжка. Відновлює деяку стабільність користувача, але без дрібної моторики.</WoodenFoot.description>
+	<WoodenFoot.labelNoun>а дерев'яна нога</WoodenFoot.labelNoun>
+	<WoodenHand.label>дерев'яна рука</WoodenHand.label>
+	<WoodenHand.description>Встановлена ​​дерев'яна рука. Краще, ніж кукса, але не набагато.</WoodenHand.description>
+	<WoodenHand.labelNoun>а дерев'яна рука</WoodenHand.labelNoun>
+</LanguageData>

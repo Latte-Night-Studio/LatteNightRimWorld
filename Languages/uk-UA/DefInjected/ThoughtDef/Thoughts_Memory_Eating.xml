@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AteCorpse.stages.ate_corpse.label>з'їв труп</AteCorpse.stages.ate_corpse.label>
+	<AteCorpse.stages.ate_corpse.description>Мені довелося їсти плоть мертвої істоти, навіть не розрізавши її і не приготувавши.</AteCorpse.stages.ate_corpse.description>
+	<AteFineMeal.stages.ate_fine_meal.label>з'їв смачну страву</AteFineMeal.stages.ate_fine_meal.label>
+	<AteFineMeal.stages.ate_fine_meal.description>Я з'їв справді смачну страву. Смачно!</AteFineMeal.stages.ate_fine_meal.description>
+	<AteHumanlikeMeatAsIngredient.stages.cooked_cannibalism.label>готування канібалізм</AteHumanlikeMeatAsIngredient.stages.cooked_cannibalism.label>
+	<AteHumanlikeMeatAsIngredient.stages.cooked_cannibalism.description>Я з’їв їжу, приготовану з м’яса іншої людини. Це жахливо.</AteHumanlikeMeatAsIngredient.stages.cooked_cannibalism.description>
+	<AteHumanlikeMeatAsIngredientCannibal.stages.cooked_cannibalism.label>готування канібалізм</AteHumanlikeMeatAsIngredientCannibal.stages.cooked_cannibalism.label>
+	<AteHumanlikeMeatAsIngredientCannibal.stages.cooked_cannibalism.description>Я з’їв страву, приготовлену з м’яса іншої людини. Так приємно. Якби ж у мене були боби фава та гарне к'янті.</AteHumanlikeMeatAsIngredientCannibal.stages.cooked_cannibalism.description>
+	<AteHumanlikeMeatDirect.stages.raw_cannibalism.label>сирий канібалізм</AteHumanlikeMeatDirect.stages.raw_cannibalism.label>
+	<AteHumanlikeMeatDirect.stages.raw_cannibalism.description>Я їв плоть іншої людини, сире, як тварина. Це кошмар.</AteHumanlikeMeatDirect.stages.raw_cannibalism.description>
+	<AteHumanlikeMeatDirectCannibal.stages.raw_cannibalism.label>сирий канібалізм</AteHumanlikeMeatDirectCannibal.stages.raw_cannibalism.label>
+	<AteHumanlikeMeatDirectCannibal.stages.raw_cannibalism.description>Я їв плоть іншої людини, сирою, як тварина. Це було таке... соковите.</AteHumanlikeMeatDirectCannibal.stages.raw_cannibalism.description>
+	<AteInsectMeatAsIngredient.stages.ate_cooked_insect_meat.label>з'їв приготоване м'ясо комах</AteInsectMeatAsIngredient.stages.ate_cooked_insect_meat.label>
+	<AteInsectMeatAsIngredient.stages.ate_cooked_insect_meat.description>Я з'їв страву, приготовлену з сірого, слизького м'яса комах. Приправа частково могла приховати смак, але там були залози та порожнини з рідиною, які я не можу ідентифікувати.</AteInsectMeatAsIngredient.stages.ate_cooked_insect_meat.description>
+	<AteInsectMeatDirect.stages.ate_insect_meat.label>їв м'ясо комах</AteInsectMeatDirect.stages.ate_insect_meat.label>
+	<AteInsectMeatDirect.stages.ate_insect_meat.description>Я з'їв трохи сірої, слизької комахоїдної м'ясної їжі. Це було, можливо, найогидніше, що я коли-небудь пробував.</AteInsectMeatDirect.stages.ate_insect_meat.description>
+	<AteKibble.stages.ate_kibble.label>з’їв корм</AteKibble.stages.ate_kibble.label>
+	<AteKibble.stages.ate_kibble.description>Мені довелося їсти корм для тварин. Наче я більше не можу бути людиною.</AteKibble.stages.ate_kibble.description>
+	<AteLavishMeal.stages.ate_lavish_meal.label>з’їв розкішну їжу</AteLavishMeal.stages.ate_lavish_meal.label>
+	<AteLavishMeal.stages.ate_lavish_meal.description>Ця розкішна їжа була дивовижною. Вона живила моє тіло і мою душу.</AteLavishMeal.stages.ate_lavish_meal.description>
+	<AteRawFood.stages.ate_raw_food.label>їв сирі продукти</AteRawFood.stages.ate_raw_food.label>
+	<AteRawFood.stages.ate_raw_food.description>Мені довелося їсти сиру їжу. Ми повинні готувати таку їжу перед тим, як її їсти. Ми не тварини.</AteRawFood.stages.ate_raw_food.description>
+	<AteRottenFood.stages.ate_rotten_food.label>з’їв гнилу їжу</AteRottenFood.stages.ate_rotten_food.label>
+	<AteRottenFood.stages.ate_rotten_food.description>Я з'їв відразу якусь огидну, гнилу їжу. Вона розтоплювалася у моїй роті - але не в хорошому сенсі.</AteRottenFood.stages.ate_rotten_food.description>
+</LanguageData>

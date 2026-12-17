@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Plant_Astragalus.label>астрагал</Plant_Astragalus.label>
+	<Plant_Astragalus.description>Невелика багаторічна дика квітка, яка росте в альпійському кліматі.</Plant_Astragalus.description>
+	<Plant_Berry.label>ягідний кущ</Plant_Berry.label>
+	<Plant_Berry.description>Кущиста дикоросла рослина, яка дає смачні ягоди. Ягоди можна готувати, але вони також смачні навіть у сирому вигляді.</Plant_Berry.description>
+	<Plant_Dandelion.label>кульбаби</Plant_Dandelion.label>
+	<Plant_Dandelion.description>Незвичайно маленька жовта квітка, яка росте великими кущами. Хоча її часто вважають бур'яном, квітучі кульбаби досить гарні.</Plant_Dandelion.description>
+	<Plant_Moss.label>мох</Plant_Moss.label>
+	<Plant_Moss.description>Дикий мох, який росте лопатями в зонах з низьким освітленням та прохолодними температурами. Мох росте повільно, але дуже стійкий до морозу.</Plant_Moss.description>
+	<Plant_TreeBirch.label>береза</Plant_TreeBirch.label>
+	<Plant_TreeBirch.description>Дерево помірного біому, відоме своєю тонкою білою корою, схожою на папір.</Plant_TreeBirch.description>
+	<Plant_TreeOak.label>дуб</Plant_TreeOak.label>
+	<Plant_TreeOak.description>Дерево твердих порід. Дуби ростуть довго, але їхня деревина настільки міцна, що «дуб» використовується як метафора сили в багатьох культурах.</Plant_TreeOak.description>
+	<Plant_TreePine.label>сосна</Plant_TreePine.label>
+	<Plant_TreePine.description>Велика хвойна рослина, вкрита колючими шишками. Вона росте у характерній конічній формі.</Plant_TreePine.description>
+	<Plant_TreePoplar.label>тополя</Plant_TreePoplar.label>
+	<Plant_TreePoplar.description>Дерево з м'якою деревиною, яке дуже швидко росте. На жаль, його деревина слабка, тому вона дає менше корисного матеріалу, ніж тверді дерева.</Plant_TreePoplar.description>
+</LanguageData>

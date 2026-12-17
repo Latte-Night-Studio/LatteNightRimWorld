@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Human.label>людина</Human.label>
+	<Human.corePart.parts.left_lung.customLabel>ліва легеня</Human.corePart.parts.left_lung.customLabel>
+	<Human.corePart.parts.right_lung.customLabel>права легеня</Human.corePart.parts.right_lung.customLabel>
+	<Human.corePart.parts.left_kidney.customLabel>ліва нирка</Human.corePart.parts.left_kidney.customLabel>
+	<Human.corePart.parts.right_kidney.customLabel>права нирка</Human.corePart.parts.right_kidney.customLabel>
+	<Human.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>ліве око</Human.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+	<Human.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>праве око</Human.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+	<Human.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>ліва вухо</Human.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>
+	<Human.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>праве вухо</Human.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>
+	<Human.corePart.parts.left_shoulder.customLabel>ліве плече</Human.corePart.parts.left_shoulder.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_clavicle.customLabel>ліва ключиця</Human.corePart.parts.left_shoulder.parts.left_clavicle.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.customLabel>ліва рука</Human.corePart.parts.left_shoulder.parts.left_arm.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_humerus.customLabel>ліва плечова кістка</Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_humerus.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_radius.customLabel>ліва променева кістка</Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_radius.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>ліва рука</Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>лівий мізинець</Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_ring_finger.customLabel>лівий безіменний палець</Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_ring_finger.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>лівий середній палець</Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>лівий вказівний палець</Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+	<Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>лівий великий палець</Human.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+	<Human.corePart.parts.right_shoulder.customLabel>праве плече</Human.corePart.parts.right_shoulder.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_clavicle.customLabel>права ключиця</Human.corePart.parts.right_shoulder.parts.right_clavicle.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.customLabel>правий рука</Human.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_humerus.customLabel>права плечова кістка</Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_humerus.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_radius.customLabel>права променева кістка</Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_radius.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>права рука</Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>правий мізинець</Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_ring_finger.customLabel>правий безіменний палець</Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_ring_finger.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>правий середній палець</Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>правий вказівний палець</Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+	<Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>правий великий палець</Human.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+	<Human.corePart.parts.left_leg.customLabel>ліва нога</Human.corePart.parts.left_leg.customLabel>
+	<Human.corePart.parts.left_leg.parts.left_femur.customLabel>ліва стегнова</Human.corePart.parts.left_leg.parts.left_femur.customLabel>
+	<Human.corePart.parts.left_leg.parts.left_tibia.customLabel>ліва гомілка</Human.corePart.parts.left_leg.parts.left_tibia.customLabel>
+	<Human.corePart.parts.left_leg.parts.left_foot.customLabel>ліва ступня</Human.corePart.parts.left_leg.parts.left_foot.customLabel>
+	<Human.corePart.parts.left_leg.parts.left_foot.parts.left_little_toe.customLabel>лівий мізинець</Human.corePart.parts.left_leg.parts.left_foot.parts.left_little_toe.customLabel>
+	<Human.corePart.parts.left_leg.parts.left_foot.parts.left_fourth_toe.customLabel>лівий четвертий палець</Human.corePart.parts.left_leg.parts.left_foot.parts.left_fourth_toe.customLabel>
+	<Human.corePart.parts.left_leg.parts.left_foot.parts.left_middle_toe.customLabel>лівий середній палець</Human.corePart.parts.left_leg.parts.left_foot.parts.left_middle_toe.customLabel>
+	<Human.corePart.parts.left_leg.parts.left_foot.parts.left_second_toe.customLabel>лівий другий палець</Human.corePart.parts.left_leg.parts.left_foot.parts.left_second_toe.customLabel>
+	<Human.corePart.parts.left_leg.parts.left_foot.parts.left_big_toe.customLabel>лівий великий палець</Human.corePart.parts.left_leg.parts.left_foot.parts.left_big_toe.customLabel>
+	<Human.corePart.parts.right_leg.customLabel>права нога</Human.corePart.parts.right_leg.customLabel>
+	<Human.corePart.parts.right_leg.parts.right_femur.customLabel>права стегнова кістка</Human.corePart.parts.right_leg.parts.right_femur.customLabel>
+	<Human.corePart.parts.right_leg.parts.right_tibia.customLabel>права гомілка</Human.corePart.parts.right_leg.parts.right_tibia.customLabel>
+	<Human.corePart.parts.right_leg.parts.right_foot.customLabel>права нога</Human.corePart.parts.right_leg.parts.right_foot.customLabel>
+	<Human.corePart.parts.right_leg.parts.right_foot.parts.right_little_toe.customLabel>правий мізинець</Human.corePart.parts.right_leg.parts.right_foot.parts.right_little_toe.customLabel>
+	<Human.corePart.parts.right_leg.parts.right_foot.parts.right_fourth_toe.customLabel>правий четвертий палець</Human.corePart.parts.right_leg.parts.right_foot.parts.right_fourth_toe.customLabel>
+	<Human.corePart.parts.right_leg.parts.right_foot.parts.right_middle_toe.customLabel>правий середній палець</Human.corePart.parts.right_leg.parts.right_foot.parts.right_middle_toe.customLabel>
+	<Human.corePart.parts.right_leg.parts.right_foot.parts.right_second_toe.customLabel>правий другий палець</Human.corePart.parts.right_leg.parts.right_foot.parts.right_second_toe.customLabel>
+	<Human.corePart.parts.right_leg.parts.right_foot.parts.right_big_toe.customLabel>правий великий палець</Human.corePart.parts.right_leg.parts.right_foot.parts.right_big_toe.customLabel>
+</LanguageData>

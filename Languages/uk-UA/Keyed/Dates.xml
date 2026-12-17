@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ClockTime>Час</ClockTime>
+	<ClockDate>Дата</ClockDate>
+	<ClockYear>Рік</ClockYear>
+	<DateReadoutTip>Днів, що минули з моменту вашого прибуття: {0}\nПоточний квадрум: {4}\nМісцевий сезон: {2}\n\nРік ділиться на 4 квадруми по {3} днів кожен. Квадруми скрізь однакові, тоді як пори року різні в різних місцях.\n\nМісцеві пори року для кожного квадрума:\n{5}</DateReadoutTip>
+	<FullDate>{0} з {1}, {2}</FullDate>
+	<ShortDate>{0} {1} {2}</ShortDate>
+	<MonthYearDate>{0}, {1}</MonthYearDate>
+	<DateReadout>{0} з {1}, {2}</DateReadout>
+	<SeasonFullDate>{0} з {1}</SeasonFullDate>
+	<WholeYear>Цілий рік</WholeYear>
+</LanguageData>

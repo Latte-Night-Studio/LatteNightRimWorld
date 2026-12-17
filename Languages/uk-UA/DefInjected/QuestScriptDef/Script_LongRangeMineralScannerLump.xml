@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<LongRangeMineralScannerLump.questDescriptionRules.rulesStrings>
+		<li>questDescription-&gt;Використовуючи ваш далекобійний сканер корисних копалин, [worker_definite] знайшов неподалік шматок [targetMineable_label].\n\nНа жаль, він не триватиме довго — інші видобуватимуть його першими в [timeoutTicks_duration], якщо ми не робіть.[lumpThreatDescription]</li>
+	</LongRangeMineralScannerLump.questDescriptionRules.rulesStrings>
+	<LongRangeMineralScannerLump.questNameRules.rulesStrings>
+		<li>questName-&gt;[lump] з [targetMineableThing_label]</li>
+		<li>questName-&gt;[targetMineableThing_label] [lump]</li>
+		<li>questName-&gt;[targetMineableThing_label] [lump]</li>
+		<li>questName-&gt;[adj] [targetMineableThing_label]</li>
+		<li>questName-&gt;[targetMineableThing_label] [discovered]</li>
+		<li>lump-&gt;ком</li>
+		<li>lump-&gt;купа</li>
+		<li>lump-&gt;депозит</li>
+		<li>lump-&gt;шов</li>
+		<li>lump-&gt;кусок</li>
+		<li>lump-&gt;ворс</li>
+		<li>adj-&gt;віддалений</li>
+		<li>adj-&gt;далеко</li>
+		<li>adj-&gt;невідомо</li>
+		<li>adj-&gt;скановано</li>
+		<li>discovered-&gt;знайти ред</li>
+		<li>discovered-&gt;виявлено</li>
+		<li>discovered-&gt;знайдено</li>
+		<li>discovered-&gt;скановано</li>
+	</LongRangeMineralScannerLump.questNameRules.rulesStrings>
+	<LongRangeMineralScannerLump.LetterLabelQuestExpired.slateRef>квест термін дії минув: [resolvedQuestName]</LongRangeMineralScannerLump.LetterLabelQuestExpired.slateRef>
+	<LongRangeMineralScannerLump.LetterTextQuestExpired.slateRef>Інші видобули частину [targetMineable_label]. Термін дії квесту [resolvedQuestName] минув.</LongRangeMineralScannerLump.LetterTextQuestExpired.slateRef>
+</LanguageData>

@@ -1,23 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/TerrainDefs/Terrain_Floors.xml -->
-  <WoodPlankFloor.label>Дерев’яна підлога</WoodPlankFloor.label>
-  <WoodPlankFloor.description>Підлога з дерев’яних дощок. Робить приміщення затишним і домашнім.</WoodPlankFloor.description>
-  <MetalTile.label>Металева плитка</MetalTile.label>
-  <MetalTile.description>Металева плитка, що надає приміщенню вигляду космічного корабля.</MetalTile.description>
-  <PavedTile.label>Мощена плитка</PavedTile.label>
-  <PavedTile.description>Практична бетонна плитка. Нею швидко ходити, але вона не дуже гарна.</PavedTile.description>
-  <StoneTile.label>Кам’яна плитка</StoneTile.label>
-  <StoneTile.description>Міцна кам’яна плитка, що створює відчуття замку.</StoneTile.description>
-  <CarpetRed.label>Червоний килим</CarpetRed.label>
-  <CarpetRed.description>Пухнастий килим чарівного рожевого відтінку.</CarpetRed.description>
-  <CarpetGreen.label>Зелений килим</CarpetGreen.label>
-  <CarpetGreen.description>Зелений килим, що створює відчуття природи.</CarpetGreen.description>
-  <CarpetBlue.label>Синій килим</CarpetBlue.label>
-  <CarpetBlue.description>Пухнастий килим холодного синього кольору, що пестить ноги.</CarpetBlue.description>
-  <Concrete.label>Бетон</Concrete.label>
-  <Concrete.description>Швидкозастигаючий бетон. По ньому швидко ходити, але він досить потворний. Щоб залити його, потрібно мати змогу викопати ґрунт.</Concrete.description>
-  <SmoothStone.label>Гладкий камінь</SmoothStone.label>
-  <SmoothStone.description>Відшліфований природний камінь. По ньому швидко ходити, і він милує око.</SmoothStone.description>
-  <RoughHewnRock.label>Грубо тесаний камінь</RoughHewnRock.label>
+	<Concrete.label>бетон</Concrete.label>
+	<Concrete.description>Шорсткий бетон. Він дешевий і швидкий у будівництві, але також досить непривабливий.</Concrete.description>
+	<GoldTile.label>золота плитка</GoldTile.label>
+	<GoldTile.description>Для надмірної розкоші нічого не зрівняється із золотими плитками. Вони надзвичайно дорогі і надзвичайно красиві, і люди будуть вважати вас надзвичайно снобом, якщо ви дійсно на них живете.</GoldTile.description>
+	<MetalTile.label>сталева плитка</MetalTile.label>
+	<MetalTile.description>Стальні плитки для вигляду космічного корабля. Їх легко чистити, і вони отримують бонус до чистоти при використанні в медичних умовах.</MetalTile.description>
+	<PavedTile.label>брукована плитка</PavedTile.label>
+	<PavedTile.description>Бетонні плитки. Дешеві, але нейтрального вигляду та повільно встановлюються.</PavedTile.description>
+	<SilverTile.label>срібна плитка</SilverTile.label>
+	<SilverTile.description>Для футуристичного, але королівського вигляду срібні плитки ідеально підходять для розкішних кімнат. Легко чистяться та дають бонус до чистоти.</SilverTile.description>
+	<SterileTile.label>стерильна плитка</SterileTile.label>
+	<SterileTile.description>Стерильні плитки зі спеціальними властивостями, що підвищують чистоту. Надчисті кімнати покращують результати в лікарнях та наукових лабораторіях. Цю плитку дуже повільно будувати, але швидко чистити.</SterileTile.description>
+	<StrawMatting.label>солом'яне покриття</StrawMatting.label>
+	<StrawMatting.description>Грубе солом'яне покриття для використання в тваринницьких приміщеннях. Дешеве та майже не забруднюється.</StrawMatting.description>
+	<WoodPlankFloor.label>дерев'яна підлога</WoodPlankFloor.label>
+	<WoodPlankFloor.description>Дерев'яна підлогова дошка для теплої, затишної атмосфери. Хоча її легко укладати, вона також дуже легко запалюється.</WoodPlankFloor.description>
 </LanguageData>

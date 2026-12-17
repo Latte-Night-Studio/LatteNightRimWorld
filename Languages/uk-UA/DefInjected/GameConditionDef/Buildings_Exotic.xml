@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<PsychicDroner.label>психічний дрон</PsychicDroner.label>
+	<PsychicDroner.description>Психічний дрон, налаштований на стать {0} зводить {0}s з розуму.</PsychicDroner.description>
+	<PsychicDroner.letterText>Психічний дрон почав впливати на цей регіон.</PsychicDroner.letterText>
+</LanguageData>

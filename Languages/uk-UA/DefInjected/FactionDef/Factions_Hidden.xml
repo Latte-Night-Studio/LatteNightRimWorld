@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Ancients.label>нейтральні стародавні</Ancients.label>
+	<Ancients.fixedName>Стародавні</Ancients.fixedName>
+	<Ancients.leaderTitle>керівник</Ancients.leaderTitle>
+	<Ancients.messageDefendersAttacking>Стародавні солдати атакують.</Ancients.messageDefendersAttacking>
+	<Ancients.pawnSingular>давні</Ancients.pawnSingular>
+	<Ancients.pawnsPlural>давні</Ancients.pawnsPlural>
+	<AncientsHostile.label>ворожі стародавні</AncientsHostile.label>
+	<AncientsHostile.fixedName>Стародавні</AncientsHostile.fixedName>
+	<AncientsHostile.leaderTitle>керівник</AncientsHostile.leaderTitle>
+	<AncientsHostile.messageDefendersAttacking>Стародавні солдати атакують.</AncientsHostile.messageDefendersAttacking>
+	<AncientsHostile.pawnSingular>давні</AncientsHostile.pawnSingular>
+	<AncientsHostile.pawnsPlural>давні</AncientsHostile.pawnsPlural>
+	<Insect.label>генедія комах</Insect.label>
+	<Insect.description>Ці гігантські комахоподібні істоти живуть під землею та риються, щоб атакувати, коли їх приваблює шум або сигнали феромонів. Родом із планети Сорн міжзоряним підприємцям вдалося захопити, генетично модифікувати та виростити колонії комах для використання їх як зброю. Незрозуміло, хто помістив комах Сорна на цю планету, але вони тут і такі ж небезпечні, як ніколи.</Insect.description>
+	<Insect.fixedName>Сорн Дженлайн</Insect.fixedName>
+	<Insect.leaderTitle>керівник</Insect.leaderTitle>
+	<Insect.messageDefendersAttacking>{0} з {1} атакують ваші {2}.</Insect.messageDefendersAttacking>
+	<Insect.pawnSingular>комах</Insect.pawnSingular>
+	<Insect.pawnsPlural>комах</Insect.pawnsPlural>
+	<Mechanoid.label>механоїдний вулик</Mechanoid.label>
+	<Mechanoid.description>Машини-вбивці невідомого походження. Заховані в стародавніх структурах, під курганами пилу або на дні океану, механоїди можуть самопідтримуватися тисячі років. Ця група механізмів здається об’єднаною за призначенням, але недостатньо скоординованою в дії. Хоча місцеві вчені вважають, що це автономна зброя, що залишилася від давньої війни, племінні легенди описують їх як демонічних слуг сплячого бога.</Mechanoid.description>
+	<Mechanoid.leaderTitle>керівник</Mechanoid.leaderTitle>
+	<Mechanoid.messageDefendersAttacking>{0} з {1} атакують ваш {2}.</Mechanoid.messageDefendersAttacking>
+	<Mechanoid.pawnSingular>механоїд</Mechanoid.pawnSingular>
+	<Mechanoid.pawnsPlural>механоїди</Mechanoid.pawnsPlural>
+</LanguageData>

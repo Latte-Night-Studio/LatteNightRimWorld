@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!-- Source: Core/Defs/ResearchProjectDefs/FertilizerPumpProject.xml -->
-  <FertilizerPump.label>Насос добрива</FertilizerPump.label>
-  <FertilizerPump.description>Дозволяє будувати насоси добрива, які будь-де створюють ґрунт, придатний для вирощування.</FertilizerPump.description>
-  <FertilizerPump.descriptionDiscovered>Дозволяє будувати насоси добрива, які будь-де створюють ґрунт, придатний для вирощування.</FertilizerPump.descriptionDiscovered>
-</LanguageData>

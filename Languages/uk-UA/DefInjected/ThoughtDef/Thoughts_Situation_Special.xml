@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Aurora.stages.beautiful_aurora.label>гарна аврора</Aurora.stages.beautiful_aurora.label>
+	<Aurora.stages.beautiful_aurora.description>Вид приголомшливий.</Aurora.stages.beautiful_aurora.description>
+	<ColonistLeftUnburied.stages.colonist_left_unburied.label>колоніст залишений без поховання</ColonistLeftUnburied.stages.colonist_left_unburied.label>
+	<ColonistLeftUnburied.stages.colonist_left_unburied.description>Хтось із нас помер, і ми просто залишаємо їх лежати на відкритому повітрі. Ніхто не повинен бути залишеним так. Люди заслуговують на гідний похорон.</ColonistLeftUnburied.stages.colonist_left_unburied.description>
+	<DoingPassionateWork.stages.minor_passion_for_my_work.label>незначна пристрасть до моєї роботи</DoingPassionateWork.stages.minor_passion_for_my_work.label>
+	<DoingPassionateWork.stages.minor_passion_for_my_work.description>Мені подобається моя робота.</DoingPassionateWork.stages.minor_passion_for_my_work.description>
+	<DoingPassionateWork.stages.burning_passion_for_my_work.label>палаюча пристрасть до моєї роботи</DoingPassionateWork.stages.burning_passion_for_my_work.label>
+	<DoingPassionateWork.stages.burning_passion_for_my_work.description>Я люблю свою роботу. Я міг би робити це весь день, щодня.</DoingPassionateWork.stages.burning_passion_for_my_work.description>
+	<Joywire.stages.joywire.label>джойвайр</Joywire.stages.joywire.label>
+	<Joywire.stages.joywire.description>Це відчуття неймовірне.</Joywire.stages.joywire.description>
+	<MissingTongue.stages.missing_tongue.label>відсутній язик</MissingTongue.stages.missing_tongue.label>
+	<MissingTongue.stages.missing_tongue.description>У мене відсутній язик. Надзвичайно розчаровує не мати змоги говорити!</MissingTongue.stages.missing_tongue.description>
+	<Naked.stages.naked.label>голий</Naked.stages.naked.label>
+	<Naked.stages.naked.description>Я голий. Це принизливо.</Naked.stages.naked.description>
+	<Pain.stages.minor_pain.label>незначний біль</Pain.stages.minor_pain.label>
+	<Pain.stages.minor_pain.description>Оу... Це боляче.</Pain.stages.minor_pain.description>
+	<Pain.stages.serious_pain.label>сильний біль</Pain.stages.serious_pain.label>
+	<Pain.stages.serious_pain.description>Угггг... Коли це закінчиться?</Pain.stages.serious_pain.description>
+	<Pain.stages.intense_pain.label>сильний біль</Pain.stages.intense_pain.label>
+	<Pain.stages.intense_pain.description>Зупиніть це... зупиніть це... зупиніть це...</Pain.stages.intense_pain.description>
+	<Pain.stages.mindshattering_pain.label>розриваючий розум біль</Pain.stages.mindshattering_pain.label>
+	<Pain.stages.mindshattering_pain.description>АААААА!</Pain.stages.mindshattering_pain.description>
+	<PsychicDrone.stages.psychic_soothe.label>психічне заспокоєння</PsychicDrone.stages.psychic_soothe.label>
+	<PsychicDrone.stages.psychic_soothe.description>Це як заспокійливий голос у глибині мого розуму, що заспокоює мене, втихомирює мої нерви.</PsychicDrone.stages.psychic_soothe.description>
+	<PsychicDrone.stages.low_psychic_drone.label>низькочастотний психічний дрон</PsychicDrone.stages.low_psychic_drone.label>
+	<PsychicDrone.stages.low_psychic_drone.description>Це як подряпина в глибині мого розуму. Голос, що шепоче. Я можу розібрати лише кілька слів, і вони мені не подобаються.</PsychicDrone.stages.low_psychic_drone.description>
+	<PsychicDrone.stages.moderate_psychic_drone.label>помірний психічний дрон</PsychicDrone.stages.moderate_psychic_drone.label>
+	<PsychicDrone.stages.moderate_psychic_drone.description>Мені здається, що хтось завжди знаходиться поза межами зору і розмовляє зі мною. Голос змінюється, але повідомлення залишається тим самим. Мені начебто потрібно завдавати болю людям. Зроби так, щоб це зникло!</PsychicDrone.stages.moderate_psychic_drone.description>
+	<PsychicDrone.stages.high_psychic_drone.label>високий психічний дрон</PsychicDrone.stages.high_psychic_drone.label>
+	<PsychicDrone.stages.high_psychic_drone.description>Голос нестерпно гучний. Важко зосередитися. Я ловлю себе на тому, що відповідаю йому, кричу на нього. Але він все продовжує кричати!</PsychicDrone.stages.high_psychic_drone.description>
+	<PsychicDrone.stages.extreme_psychic_drone.label>екстремальний психічний дрон</PsychicDrone.stages.extreme_psychic_drone.label>
+	<PsychicDrone.stages.extreme_psychic_drone.description>Моє серце калатає, і я потію. Все, про що я можу думати, це біль і страждання та усі ці вороги навколо мене. Вони мій кошмар, мій кошмар, мій кошмар...</PsychicDrone.stages.extreme_psychic_drone.description>
+	<PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>психічний випромінювач заспокоює</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>
+	<PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>Психічний емінатор змушує мене відчувати себе дивно, але також дуже розслаблено.</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>
+	<RotStink.stages.rot_stink.label>сморід гниття</RotStink.stages.rot_stink.label>
+	<RotStink.stages.rot_stink.description>Гнилий сморід вторгається в мої ніздрі і прилипає до моєї шкіри. Мені стає погано.</RotStink.stages.rot_stink.description>
+	<RotStink.stages.awful_rot_stink.label>жахливий запах гнилі</RotStink.stages.awful_rot_stink.label>
+	<RotStink.stages.awful_rot_stink.description>Смердінь гниття така сильна, що мені майже здається, ніби я в ній пливу. Я ледве можу дихати цією гидотою!</RotStink.stages.awful_rot_stink.description>
+	<RotStinkLingering.stages.rot_stink_lingering.label>гнильний сморід, що затримується</RotStinkLingering.stages.rot_stink_lingering.label>
+	<RotStinkLingering.stages.rot_stink_lingering.description>Той гнильний сморід був жахливий - і відчувається, що він досі налип до мене.</RotStinkLingering.stages.rot_stink_lingering.description>
+	<SharedBed.stages.sharing_bed.label>ділитися ліжком</SharedBed.stages.sharing_bed.label>
+	<SharedBed.stages.sharing_bed.description>Мені доводиться ділитися ліжком з кимось, з ким я особливо не хочу це робити.</SharedBed.stages.sharing_bed.description>
+	<ToxicFallout.stages.toxic_fallout.label>токсичні опади</ToxicFallout.stages.toxic_fallout.label>
+	<ToxicFallout.stages.toxic_fallout.description>Хворобливо жовті токсичні лусочки кружляють навколо мене, як сніг. Повітря пали мою шкіру, горло і легені в кожному місці, куди доторкається.</ToxicFallout.stages.toxic_fallout.description>
+</LanguageData>

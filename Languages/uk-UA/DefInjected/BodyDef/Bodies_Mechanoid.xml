@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Lancer.label>лансер</Lancer.label>
+	<Lancer.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>датчик лівого зору</Lancer.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+	<Lancer.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>датчик правого зору</Lancer.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+	<Lancer.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>сенсор лівого слуху</Lancer.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+	<Lancer.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>датчик слуху</Lancer.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+	<Lancer.corePart.parts.left_mechanical_shoulder.customLabel>ліве механічне плече</Lancer.corePart.parts.left_mechanical_shoulder.customLabel>
+	<Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>ліва рука</Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>
+	<Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>ліва рука</Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>
+	<Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>лівий мізинець</Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+	<Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>лівий середній палець</Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+	<Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>лівий вказівний палець</Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+	<Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>лівий великий палець</Lancer.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+	<Lancer.corePart.parts.right_mechanical_shoulder.customLabel>праве механічне плече</Lancer.corePart.parts.right_mechanical_shoulder.customLabel>
+	<Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>правий рука</Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>
+	<Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>права рука</Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>
+	<Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>правий мізинець</Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+	<Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>правий середній палець</Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+	<Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>правий вказівний палець</Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+	<Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>правий великий палець</Lancer.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+	<Lancer.corePart.parts.left_leg.customLabel>ліва нога</Lancer.corePart.parts.left_leg.customLabel>
+	<Lancer.corePart.parts.left_leg.parts.left_foot.customLabel>ліва ступня</Lancer.corePart.parts.left_leg.parts.left_foot.customLabel>
+	<Lancer.corePart.parts.right_leg.customLabel>права нога</Lancer.corePart.parts.right_leg.customLabel>
+	<Lancer.corePart.parts.right_leg.parts.right_foot.customLabel>права нога</Lancer.corePart.parts.right_leg.parts.right_foot.customLabel>
+	<MechanicalCentipede.label>механічна сороконіжка</MechanicalCentipede.label>
+	<MechanicalCentipede.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>датчик лівого зору</MechanicalCentipede.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+	<MechanicalCentipede.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>датчик правого зору</MechanicalCentipede.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+	<MechanicalCentipede.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>сенсор лівого слуху</MechanicalCentipede.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+	<MechanicalCentipede.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>датчик слуху</MechanicalCentipede.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+	<MechanicalTermite.label>механічний терміт</MechanicalTermite.label>
+	<MechanicalTermite.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>датчик лівого зору</MechanicalTermite.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+	<MechanicalTermite.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>датчик правого зору</MechanicalTermite.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+	<MechanicalTermite.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>сенсор лівого слуху</MechanicalTermite.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+	<MechanicalTermite.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>датчик слуху</MechanicalTermite.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+	<Pikeman.label>пікінг</Pikeman.label>
+	<Pikeman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>датчик лівого зору</Pikeman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+	<Pikeman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>датчик правого зору</Pikeman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+	<Pikeman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>сенсор лівого слуху</Pikeman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+	<Pikeman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>датчик слуху</Pikeman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+	<Pikeman.corePart.parts.front_left_leg.customLabel>передня ліва нога</Pikeman.corePart.parts.front_left_leg.customLabel>
+	<Pikeman.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>передня ліва нога</Pikeman.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+	<Pikeman.corePart.parts.front_right_leg.customLabel>передня права нога</Pikeman.corePart.parts.front_right_leg.customLabel>
+	<Pikeman.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>передня права нога</Pikeman.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
+	<Pikeman.corePart.parts.rear_left_leg.customLabel>задня ліва нога</Pikeman.corePart.parts.rear_left_leg.customLabel>
+	<Pikeman.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>задня ліва нога</Pikeman.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+	<Pikeman.corePart.parts.rear_right_leg.customLabel>задня права нога</Pikeman.corePart.parts.rear_right_leg.customLabel>
+	<Pikeman.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>задня права нога</Pikeman.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
+	<Scyther.label>коса</Scyther.label>
+	<Scyther.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>датчик лівого зору</Scyther.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+	<Scyther.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>датчик правого зору</Scyther.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+	<Scyther.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>сенсор лівого слуху</Scyther.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+	<Scyther.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>датчик слуху</Scyther.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+	<Scyther.corePart.parts.left_shoulder.customLabel>ліве плече</Scyther.corePart.parts.left_shoulder.customLabel>
+	<Scyther.corePart.parts.left_shoulder.parts.left_arm.customLabel>ліва рука</Scyther.corePart.parts.left_shoulder.parts.left_arm.customLabel>
+	<Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_blade.customLabel>ліве лезо</Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_blade.customLabel>
+	<Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>ліва рука</Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>
+	<Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>лівий мізинець</Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+	<Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>лівий середній палець</Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+	<Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>лівий вказівний палець</Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+	<Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>лівий великий палець</Scyther.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+	<Scyther.corePart.parts.right_shoulder.customLabel>праве плече</Scyther.corePart.parts.right_shoulder.customLabel>
+	<Scyther.corePart.parts.right_shoulder.parts.right_arm.customLabel>правий рука</Scyther.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+	<Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_blade.customLabel>праве лезо</Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_blade.customLabel>
+	<Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>права рука</Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>
+	<Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>правий мізинець</Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+	<Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>правий середній палець</Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+	<Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>правий вказівний палець</Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+	<Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>правий великий палець</Scyther.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+	<Scyther.corePart.parts.left_leg.customLabel>ліва нога</Scyther.corePart.parts.left_leg.customLabel>
+	<Scyther.corePart.parts.left_leg.parts.left_foot.customLabel>ліва ступня</Scyther.corePart.parts.left_leg.parts.left_foot.customLabel>
+	<Scyther.corePart.parts.right_leg.customLabel>права нога</Scyther.corePart.parts.right_leg.customLabel>
+	<Scyther.corePart.parts.right_leg.parts.right_foot.customLabel>права нога</Scyther.corePart.parts.right_leg.parts.right_foot.customLabel>
+</LanguageData>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<StuffPower_Armor_Blunt.label>Броня - Дробляча</StuffPower_Armor_Blunt.label>
+	<StuffPower_Armor_Blunt.description>Броня від тупого ушкодження, такого як удари палицею, падіння каменів і вибухи.</StuffPower_Armor_Blunt.description>
+	<StuffPower_Armor_Blunt.labelForFullStatList>Броня - Дробляча (матеріальний фактор)</StuffPower_Armor_Blunt.labelForFullStatList>
+	<StuffPower_Armor_Heat.label>Броня - Тепло</StuffPower_Armor_Heat.label>
+	<StuffPower_Armor_Heat.description>Броня від пошкоджень, пов’язаних з температурою, таких як опіки.</StuffPower_Armor_Heat.description>
+	<StuffPower_Armor_Heat.labelForFullStatList>Броня - Тепло (матеріальний фактор)</StuffPower_Armor_Heat.labelForFullStatList>
+	<StuffPower_Armor_Sharp.label>Броня - Гостра</StuffPower_Armor_Sharp.label>
+	<StuffPower_Armor_Sharp.description>Броня від гострих ушкоджень, таких як кулі, удари ножем та укуси тварин.</StuffPower_Armor_Sharp.description>
+	<StuffPower_Armor_Sharp.labelForFullStatList>Броня - Гостра (матеріальний фактор)</StuffPower_Armor_Sharp.labelForFullStatList>
+	<StuffPower_Insulation_Cold.label>Утеплення - Холод</StuffPower_Insulation_Cold.label>
+	<StuffPower_Insulation_Cold.description>Наскільки одяг, виготовлений з цього матеріалу, покращує мінімальну комфортну температуру носія при носінні.</StuffPower_Insulation_Cold.description>
+	<StuffPower_Insulation_Cold.labelForFullStatList>Ізоляція - холод (фактор матеріалу)</StuffPower_Insulation_Cold.labelForFullStatList>
+	<StuffPower_Insulation_Heat.label>Утеплення - Тепло</StuffPower_Insulation_Heat.label>
+	<StuffPower_Insulation_Heat.description>Наскільки одяг, виготовлений з цього матеріалу, покращує максимальну комфортну температуру носія при носінні.</StuffPower_Insulation_Heat.description>
+	<StuffPower_Insulation_Heat.labelForFullStatList>Ізоляція - тепло (фактор матеріалу)</StuffPower_Insulation_Heat.labelForFullStatList>
+</LanguageData>

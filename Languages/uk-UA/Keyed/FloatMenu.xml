@@ -1,70 +1,293 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-	<CallOnRadio>Викликати {0}</CallOnRadio>
-	<CannotUseSolarFlare>Неможливо використати (сонячний спалах)</CannotUseSolarFlare>
-	<CannotUseNoPower>Неможливо використати (немає енергії)</CannotUseNoPower>
-	<CannotUseNoPath>Неможливо використати (немає шляху)</CannotUseNoPath>
-	
-  <FireAt>Стріляти по {0}</FireAt>
-
-  <OutOfRange>поза межами досяжності</OutOfRange>
-  <CannotHitTarget>не може влучити в ціль</CannotHitTarget>
-  <CannotFight>{0} не може битися</CannotFight>
-
-  
-  
-  <MeleeAttack>Атакувати в ближньому бою {0}</MeleeAttack>
-  <MeleeAttackToDeath>Атакувати в ближньому бою {0} до смерті</MeleeAttackToDeath>
-  <NoPath>немає шляху</NoPath>
-
+	<CallOnRadio>Дзвінок {0}</CallOnRadio>
+	<CannotUseReason>Неможливо використовувати: {0}</CannotUseReason>
+	<CannotUseSolarFlare>Не можна використовувати: EMP</CannotUseSolarFlare>
+	<CannotUseNoPower>Не можна використовувати: Немає живлення</CannotUseNoPower>
+	<CannotUseNoPath>Не можна використовувати: Немає шляху</CannotUseNoPath>
+	<CannotUseReserved>Не можна використовувати: Зарезервовано</CannotUseReserved>
+	<CannotUseFull>Не можна використовувати: Повний</CannotUseFull>
+	<LeaderUnavailable>лідер {1_labelShort} недоступний</LeaderUnavailable>
+	<LeaderUnavailableNoLeader>лідер недоступний</LeaderUnavailableNoLeader>
+	<NotAllowed>Не дозволено</NotAllowed>
+	<Attack>Атака {1_labelShort}</Attack>
+	<FireAt>Вогонь по {1_labelShort}</FireAt>
+	<Remove>Видалити</Remove>
+	<OutOfRange>поза зоною дії</OutOfRange>
+	<TooClose>надто близько</TooClose>
+	<CannotHitTarget>Не вдається вразити ціль</CannotHitTarget>
+	<IsIncapableOfViolenceLower>{1_labelShort} нездатний до насильства</IsIncapableOfViolenceLower>
+	<IncapableOfViolenceLower>нездатний до насильства</IncapableOfViolenceLower>
+	<IsIncapableOfShootingLower>{0_labelShort} не вміє стріляти</IsIncapableOfShootingLower>
+	<IsNotDraftedLower>не мобілізований</IsNotDraftedLower>
+	<CannotOrderNonControlledLower>не можна наказувати персонажам, якими ви не керуєте</CannotOrderNonControlledLower>
+	<CannotAttack>не може атакувати</CannotAttack>
+	<CannotAttackSelf>не може атакувати себе</CannotAttackSelf>
+	<CannotAttackSameFactionMember>не може атакувати союзника фракції</CannotAttackSameFactionMember>
+	<IncapableOfFirefighting>Не здатний гасити вогонь.</IncapableOfFirefighting>
+	<OrderManThing>Керувати: {1_labelShort}</OrderManThing>
+	<MeleeAttack>Атака в ближньому бою: {1_labelShort}</MeleeAttack>
+	<MeleeAttackToDeath>Атака ближнього бою {1_labelShort} до смерті</MeleeAttackToDeath>
+	<NoPath>без шляху</NoPath>
+	<Burying>поховання</Burying>
+	<DesignatedFor>призначено для {0}</DesignatedFor>
 	<ForbiddenLower>заборонено</ForbiddenLower>
-	<SociallyImproperLower>соціально неприйнятно</SociallyImproperLower>
+	<ForbiddenOutsideAllowedAreaLower>за межами дозволеної зони</ForbiddenOutsideAllowedAreaLower>
+	<NotInHomeArea>не в домашній зоні</NotInHomeArea>
 	<BurningLower>горить</BurningLower>
-	<NoEmptyPlaceLower>немає вільного місця, налаштованого для зберігання</NoEmptyPlaceLower>
-	<AlreadyFilledLower>уже достатньо заповнено</AlreadyFilledLower>
-	
-	
-  <CannotGoNoPath>Неможливо пройти сюди (немає шляху)</CannotGoNoPath>
-  <GoHere>Іти сюди</GoHere>
-  
-  <Arrest>Заарештувати {0}</Arrest>
-  <CannotArrest>Неможливо заарештувати</CannotArrest>
-
-  <Capture>Захопити {0}</Capture>
-  <CannotCapture>Неможливо захопити</CannotCapture>
-
-  <Rescue>Урятувати {0}</Rescue>
-  <CannotRescue>Неможливо врятувати</CannotRescue>
-
-  <NoPrisonerBed>Немає доступного закритого ліжка, позначеного для в’язнів.</NoPrisonerBed>
-  <NoNonPrisonerBed>Немає доступного придатного ліжка, не призначеного для в’язнів.</NoNonPrisonerBed>
-  <Reserved>Зарезервовано кимось іншим.</Reserved>
-  <ReservedBy>Зарезервовано: {0}.</ReservedBy>
-  <IsReservedBy>{0} зарезервовано ({1}).</IsReservedBy>
-
-
-  <Equip>Екіпірувати {0}</Equip>
-  <CannotEquip>Неможливо екіпірувати {0}</CannotEquip>
-
-  <Deposit>Покласти {0} у {1}</Deposit>
-  <CannotDeposit>Неможливо покласти {0} у {1}</CannotDeposit>
-
-  <Drop>Викинути {0}</Drop>
-
-  <!-- e.g. Cannot VERB OBJECT, Cannot repair wall, Cannot haul metal, etc.-->
-  <CannotGenericWork>Неможливо {0} {1}</CannotGenericWork>
-
-  <!-- e.g. Already GERUND OBJECt, Already repairing wall, already hauling metal, etc-->
-  <CannotGenericAlreadyAm>Уже {0} {1}</CannotGenericAlreadyAm>
-
-  <CannotPrioritizeIsNotA>Неможливо надати пріоритет ({0} не є {1})</CannotPrioritizeIsNotA>
-
-  <CannotPrioritizeResearch>Неможливо надати пріоритет (дослідження — довготривале завдання)</CannotPrioritizeResearch>
-
-  <CannotPrioritizeForbidden>Неможливо надати пріоритет ({0} заборонено)</CannotPrioritizeForbidden>
-
-  <!-- e.g. Prioritize GERUND OBJECT, Prioritize repairing wall, prioritize hauling metal, etc-->
-  <PrioritizeGeneric>Надати пріоритет: {0} {1}</PrioritizeGeneric>
-  
+	<NoEmptyPlaceLower>немає вільного, доступного місця, налаштованого для зберігання це</NoEmptyPlaceLower>
+	<NoMergeTarget>немає стека для об’єднання в</NoMergeTarget>
+	<AlreadyFilledLower>вже достатньо заповнений</AlreadyFilledLower>
+	<MissingMaterials>відсутній {0}</MissingMaterials>
+	<NoMedicineMatchingCategory>Немає ліків для обмеження '{CATEGORY}'.</NoMedicineMatchingCategory>
+	<UnderRequiredSkill>під необхідним навиком {0}</UnderRequiredSkill>
+	<UnderAllowedSkill>під дозволеним навиком {0}</UnderAllowedSkill>
+	<AboveAllowedSkill>вище дозволених навичок {0}</AboveAllowedSkill>
+	<NoReachableOutsideCell>недосяжний за межами клітини</NoReachableOutsideCell>
+	<CannotExitMap>неможливо вийти з карти</CannotExitMap>
+	<MissingRequiredSkillLevel>відсутній необхідний рівень навичок</MissingRequiredSkillLevel>
+	<AnimalInteractedTooRecently>тварина надто недавно взаємодіяла</AnimalInteractedTooRecently>
+	<PrisonerInteractedTooRecently>занадто нещодавно взаємодіяла</PrisonerInteractedTooRecently>
+	<NoUsableFood>немає придатної їжі</NoUsableFood>
+	<NoFood>недостатньо їжі</NoFood>
+	<NoFoodMatchingRestrictions>немає обмежень на відповідність їжі</NoFoodMatchingRestrictions>
+	<NoIngredient>Немає {0_label}</NoIngredient>
+	<FoodBelowTitleRequirements>нижче вимог {0}</FoodBelowTitleRequirements>
+	<AnimalsSkillTooLow>навички тварин занадто низькі - потрібно {0}</AnimalsSkillTooLow>
+	<CantInteractAnimalDowned>тварина збита</CantInteractAnimalDowned>
+	<CantInteractAnimalAsleep>тварина спить</CantInteractAnimalAsleep>
+	<CantInteractAnimalBusy>тварина зайнята</CantInteractAnimalBusy>
+	<CantRopeAnimalNoUsableReachablePens>доступні загони</CantRopeAnimalNoUsableReachablePens>
+	<CantRopeAnimalNoEnclosedPens>недоступні загони</CantRopeAnimalNoEnclosedPens>
+	<CantRopeAnimalNoAllowedPens>заборонені ручки</CantRopeAnimalNoAllowedPens>
+	<CantRopeAnimalNoReachablePens>немає доступних ручок</CantRopeAnimalNoReachablePens>
+	<CantRopeAnimalCantTouch>не можна торкнутися</CantRopeAnimalCantTouch>
+	<CantRopeAnimalNoSpace>немає місця в ручці</CantRopeAnimalNoSpace>
+	<CantRopeAnimalMentalState>{0_labelShort} знаходиться в стані {1}</CantRopeAnimalMentalState>
+	<CantRopeAnimalAlreadyInBestPen>вже в найкращому пері</CantRopeAnimalAlreadyInBestPen>
+	<SkillTooLowForConstruction>{0} навички занадто низькі</SkillTooLowForConstruction>
+	<NoComponentsToRepair>потрібні компоненти</NoComponentsToRepair>
+	<NoFuelToRefuel>потрібні {0}</NoFuelToRefuel>
+	<NoWort>потрібні сусло</NoWort>
+	<TheOnlyAvailableFoodIsInStorageOfHigherPriority>доступна їжа знаходиться в складі вищого пріоритету</TheOnlyAvailableFoodIsInStorageOfHigherPriority>
+	<NoFoodToFillHopper>немає відповідної їжі</NoFoodToFillHopper>
+	<SelfTendDisabled>самообслуговування вимкнено</SelfTendDisabled>
+	<ReservedForPrisoners>зарезервовано для в'язнів</ReservedForPrisoners>
+	<CannotReach>неможливо дістатися</CannotReach>
+	<NotSurgeryReady>не готовий до операції</NotSurgeryReady>
+	<SkillDisabled>навички нездатні</SkillDisabled>
+	<CantSowCavePlantBecauseOfLight>надто яскраво</CantSowCavePlantBecauseOfLight>
+	<CantSowCavePlantBecauseUnroofed>без даху</CantSowCavePlantBecauseUnroofed>
+	<IncapableOfDeconstruction>нездатні деконструкція</IncapableOfDeconstruction>
+	<IncapableOfMining>неможливість видобутку</IncapableOfMining>
+	<TreeMarkedForExtraction>дерево, позначене для видобутку</TreeMarkedForExtraction>
+	<AngersFaction>фракція гніву</AngersFaction>
+	<InstallImplantNoBodyPart>немає частини тіла</InstallImplantNoBodyPart>
+	<InstallImplantNotAllowedForNonColonists>не колоніст</InstallImplantNotAllowedForNonColonists>
+	<InstallImplantAlreadyInstalled>уже встановлено</InstallImplantAlreadyInstalled>
+	<InstallImplantHediffRequired>потрібен наявний {0}</InstallImplantHediffRequired>
+	<InstallImplantAlreadyMaxLevel>максимальний рівень</InstallImplantAlreadyMaxLevel>
+	<InstallImplantMinLevel>потрібен мінімальний рівень {0}</InstallImplantMinLevel>
+	<InstallImplantPsychicallyDeaf>психічно глухий</InstallImplantPsychicallyDeaf>
+	<UpgradeImplant>Оновлення {0} до рівня {1}</UpgradeImplant>
+	<SurgeryViolationFellowFactionMember>порушення фракції союзник</SurgeryViolationFellowFactionMember>
+	<BeingCarriedBy>Несе {0_labelShort}</BeingCarriedBy>
+	<ContainerFull>повний</ContainerFull>
+	<AlreadyAssigned>вже призначено</AlreadyAssigned>
+	<ConsumeThing>Спожити {1_labelShort}</ConsumeThing>
+	<CannotGoNoPath>Не можна пройти сюди: немає шляху</CannotGoNoPath>
+	<GoHere>Йти сюди</GoHere>
+	<CleanRoom>Очистити {0}</CleanRoom>
+	<Arrest>Арештувати {0}</Arrest>
+	<TryToArrest>Спробувати заарештувати {1_labelShort} ({2} шанс)</TryToArrest>
+	<CannotArrest>Неможливо заарештувати</CannotArrest>
+	<ArrestChance>{0}можливість арешту</ArrestChance>
+	<Capture>Захоплення {1_labelShort}</Capture>
+	<CaptureLower>захоплення {0_labelShort}</CaptureLower>
+	<CannotCapture>Неможливо захопити</CannotCapture>
+	<Unrecruitable>непохитно лояльний</Unrecruitable>
+	<UnrecruitableNoFaction>не</UnrecruitableNoFaction>
+	<TransferEntity>Перевести {0_label}</TransferEntity>
+	<Rescue>Порятунок {1_labelShort}</Rescue>
+	<PutSomewhereSafe>Покласти {1_labelShort} десь у безпечному місці</PutSomewhereSafe>
+	<TakingToBed>Віднести {0_labelShort} до ліжка</TakingToBed>
+	<CannotRescue>Не врятувати</CannotRescue>
+	<CannotRescuePawn>Не вдається врятувати {PAWN_labelShort}</CannotRescuePawn>
+	<CarryToCryptosleepCasket>Перенести {1_labelShort} до скриньки для криптосну</CarryToCryptosleepCasket>
+	<CannotCarryToCryptosleepCasket>Не можна перенести до скриньки для криптосну</CannotCarryToCryptosleepCasket>
+	<CarryToShuttle>Перенести {0_labelShort} до човника</CarryToShuttle>
+	<NoCryptosleepCasket>Немає доступної скриньки для криптосону.</NoCryptosleepCasket>
+	<CryptosleepCasketGuestsNotAllowed>Тимчасові члени фракції заборонені.</CryptosleepCasketGuestsNotAllowed>
+	<CryptosleepCasketGuestPrisonersNotAllowed>Прийняті в'язні заборонені дозволено.</CryptosleepCasketGuestPrisonersNotAllowed>
+	<CryptosleepCasketOccupied>Вже зайнято</CryptosleepCasketOccupied>
+	<NoPrisonerBed>Немає доступного, незарезервованого, закритого ліжка для ув'язнених із позначкою безпечної температури.</NoPrisonerBed>
+	<NoPrisonerBedShort>Немає доступного ліжка для в'язнів.</NoPrisonerBedShort>
+	<NoNonPrisonerBed>Немає доступного, незарезервованого ліжка для нев’язнів із безпечною температурою.</NoNonPrisonerBed>
+	<NoAnimalBed>Немає доступного, незарезервованого ліжка для тварин із безпечною температурою.</NoAnimalBed>
+	<NoItemReservedOrReachable>Немає доступного, незабороненого, незарезервованого {0}</NoItemReservedOrReachable>
+	<NoItemReserved>Немає незаборонених, незарезервованих {0}</NoItemReserved>
+	<Reserved>Зарезервовано кимось іншим.</Reserved>
+	<ReservedBy>Зарезервовано {1_labelShort}</ReservedBy>
+	<IsReservedBy>{0} зарезервований {1}.</IsReservedBy>
+	<TooHeavy>Занадто важкий</TooHeavy>
+	<SameFaction>{0_labelShort} належить до тієї ж фракції.</SameFaction>
+	<Incapable>нездатний</Incapable>
+	<IncapableOfCapacity>нездатний {0}</IncapableOfCapacity>
+	<MustHaveHediff>Потрібно мати {0_label}</MustHaveHediff>
+	<MinSkill>мін навичка</MinSkill>
+	<Equip>Одягати {0}</Equip>
+	<EquipWarningBrawler>(бешкетник буде незадоволений)</EquipWarningBrawler>
+	<CannotEquip>Не можна екіпірувати {0}</CannotEquip>
+	<CannotManThing>Не можна керувати {1_labelShort}</CannotManThing>
+	<ForceWear>Примусово носити {1_labelShort}</ForceWear>
+	<ForceTargetToWear>Примусово носити ціль {1_labelShort}...</ForceTargetToWear>
+	<CannotWear>Неможливо одягнути {1_label}</CannotWear>
+	<CannotForceTargetToWear>Неможливо змусити ціль одягнути {1_label}</CannotForceTargetToWear>
+	<ForceEquipApparel>Примусово спорядити {1_labelShort}</ForceEquipApparel>
+	<ForceTargetToEquipApparel>Змусити ціль спорядити {1_labelShort}...</ForceTargetToEquipApparel>
+	<CannotEquipApparel>Не можна спорядити {1_label}</CannotEquipApparel>
+	<CannotForceTargetToEquipApparel>Неможливо змусити ціль спорядити {1_label}</CannotForceTargetToEquipApparel>
+	<CannotWearBecauseOfMissingBodyParts>відсутні частини тіла</CannotWearBecauseOfMissingBodyParts>
+	<Reload>Перезавантажити {GEAR_labelShort} з {AMMO_label}</Reload>
+	<ReloadFull>Повний</ReloadFull>
+	<ReloadNotEnough>Занадто мало</ReloadNotEnough>
+	<ReloadCannotCarryEnough>Не вдається нести достатньо {AMMO_label} для перезавантаження 1 заряд.</ReloadCannotCarryEnough>
+	<CannotPickUp>Не можу забрати {1_labelShort}</CannotPickUp>
+	<CannotPickUpAll>Не можу забрати {1_label} (усі)</CannotPickUpAll>
+	<PickUpOne>Забрати {1_labelShort} x1</PickUpOne>
+	<PickUpAll>Забрати {1_label} (усі)</PickUpAll>
+	<PickUpSome>Забрати {1_labelShort}...</PickUpSome>
+	<PickUpCount>Забрати {1_labelShort} x{{0}}</PickUpCount>
+	<CannotPickUpSome>Не вдається забрати {1_labelShort}</CannotPickUpSome>
+	<MaxPickUpAllowed>{0} {1} дозволено</MaxPickUpAllowed>
+	<CannotGiveToPackAnimal>Не вдається завантажити {1_label} на в'ючну тварину</CannotGiveToPackAnimal>
+	<CannotGiveToPackAnimalAll>Не вдається завантажити {1_label} (усі) на в'ючну тварину</CannotGiveToPackAnimalAll>
+	<GiveToPackAnimal>Завантажити {1_label} на в’ючну тварину</GiveToPackAnimal>
+	<GiveToPackAnimalAll>Завантажити {1_label} (все) на в’ючну тварину</GiveToPackAnimalAll>
+	<GiveToPackAnimalSome>Завантажити {1_labelShort} на в’ючну тварину...</GiveToPackAnimalSome>
+	<GiveToPackAnimalCount>Завантажити {1_labelShort} x{{0}} на в’ючну тварину</GiveToPackAnimalCount>
+	<CannotLoadIntoCaravan>Неможливо завантажити {1_label} у караван</CannotLoadIntoCaravan>
+	<CannotLoadIntoCaravanAll>Неможливо завантажити {1_label} (все) в караван</CannotLoadIntoCaravanAll>
+	<LoadIntoCaravan>Завантажити {1_label} в караван</LoadIntoCaravan>
+	<LoadIntoCaravanAll>Завантажити {1_label} (все) в караван</LoadIntoCaravanAll>
+	<LoadIntoCaravanSome>Завантажити {1_labelShort} в караван...</LoadIntoCaravanSome>
+	<LoadIntoCaravanCount>Завантажити {1_labelShort} x{{0}}</LoadIntoCaravanCount>
+	<OverweightLower>надмірна вага</OverweightLower>
+	<CannotCarryToExit>Не можна нести {1_labelShort} і покинути зону</CannotCarryToExit>
+	<CarryToExit>Винести {1_labelShort} і залишити зону</CarryToExit>
+	<CarryToExitAndCapture>Захопити {1_labelShort} і залишити зону</CarryToExitAndCapture>
+	<Strip>Зняти {1_labelShort}</Strip>
+	<CannotStrip>Не можна зняти {1_labelShort}</CannotStrip>
+	<CannotDrop>Неможливо викинути {1_labelShort}</CannotDrop>
+	<Carry>Переносити {0_labelShort}</Carry>
+	<CannotCarry>Неможливо переносити {0_labelShort}</CannotCarry>
+	<CarriedPawnHostile>вороже</CarriedPawnHostile>
+	<QuestRelated>тимчасового члена фракції</QuestRelated>
+	<QuestRelated_Outfit>Не можна змінити одяг на тимчасових членів фракції</QuestRelated_Outfit>
+	<WouldReplaceLockedApparel>замінить заблокований одяг</WouldReplaceLockedApparel>
+	<CannotPlaceIn>Неможливо розмістити {0_label} в {1_label}</CannotPlaceIn>
+	<PlaceIn>Розмістити {0_label} в {1_label}</PlaceIn>
+	<SelfDestructHere>Самознищення тут</SelfDestructHere>
+	<Drop>Викинути {1_labelShort}</Drop>
+	<UseMedicalBed>Відпочити, поки не вилікується</UseMedicalBed>
+	<NotInjured>не поранено</NotInjured>
+	<NoDoctor>ні лікар</NoDoctor>
+	<NotForSlaves>медичне ліжко не для рабів</NotForSlaves>
+	<MedicalCareDisabled>Медичне обслуговування вимкнено</MedicalCareDisabled>
+	<SomeoneElseSleeping>зайнято {0}</SomeoneElseSleeping>
+	<TradeWith>Торгівля з {0}</TradeWith>
+	<DismissTrader>Звільнити трейдера</DismissTrader>
+	<CannotTrade>Не можна торгувати</CannotTrade>
+	<TraderDismissed>Трейдера звільнено</TraderDismissed>
+	<Open>Відкрити {0_label}</Open>
+	<CannotOpen>Не можна відкрити {0_label}</CannotOpen>
+	<EnterMap>Введіть {0}</EnterMap>
+	<VisitSettlement>Відвідайте {0}</VisitSettlement>
+	<VisitPeaceTalks>Відвідайте {0}</VisitPeaceTalks>
+	<VisitEscapeShip>Відвідайте {0}</VisitEscapeShip>
+	<AttackSettlement>Атака {0}</AttackSettlement>
+	<ApproachSite>Наближення {0}</ApproachSite>
+	<ApproachingSite>Наближення {0}.</ApproachingSite>
+	<OfferGifts>Пропонуйте подарунки</OfferGifts>
+	<TradeWithSettlement>Торгівля за допомогою {0}</TradeWithSettlement>
+	<EnterCryptosleepCasket>Увійти в скриньку криптосну</EnterCryptosleepCasket>
+	<OpenCryptosleepCasket>Відкрити скриньку сну</OpenCryptosleepCasket>
+	<EnterShuttle>Сісти в шаттл</EnterShuttle>
+	<CannotGenericWork>Неможливо {0} {1}</CannotGenericWork>
+	<CannotGenericWorkCustom>Неможливо {0}</CannotGenericWorkCustom>
+	<CannotMissingHealthActivities>Неможливо {0}</CannotMissingHealthActivities>
+	<CannotGenericAlreadyAm>Вже {0} {2_labelShort}</CannotGenericAlreadyAm>
+	<CannotGenericAlreadyAmCustom>Вже {0}</CannotGenericAlreadyAmCustom>
+	<CannotPrioritizeWorkTypeDisabled>Ніколи не буде {0}</CannotPrioritizeWorkTypeDisabled>
+	<MissingTitleAbility>немає необхідної назви</MissingTitleAbility>
+	<CannotPrioritizeWorkGiverDisabled>Ніколи не буде {0}</CannotPrioritizeWorkGiverDisabled>
+	<WillNever>ніколи не буде {0}</WillNever>
+	<CannotPrioritizeNotAssignedToWorkType>Не призначено {0}</CannotPrioritizeNotAssignedToWorkType>
+	<NotAssigned>не призначено</NotAssigned>
+	<NotAssignedToWorkType>не призначено {0}</NotAssignedToWorkType>
+	<CannotPrioritizeResearch>Дослідження є довгостроковим завданням</CannotPrioritizeResearch>
+	<CannotPrioritizeForbidden>{1_label} заборонено</CannotPrioritizeForbidden>
+	<CannotPrioritizeCellForbidden>Неможливо встановити пріоритет: Заборонено</CannotPrioritizeCellForbidden>
+	<CannotPrioritizeForbiddenOutsideAllowedArea>Поза межами дозволено область</CannotPrioritizeForbiddenOutsideAllowedArea>
+	<CannotPrioritizeBurying>Неможливо встановити пріоритет для закопування</CannotPrioritizeBurying>
+	<PrioritizeGeneric>Приоритизувати {0} {1}</PrioritizeGeneric>
+	<PrioritizeGenericSimple>Пріоритезувати {0}</PrioritizeGenericSimple>
+	<LaunchTo>Запустити до {LOCATION_label}</LaunchTo>
+	<LaunchToConfirmation>Ви впевнені, що хочете запустити?</LaunchToConfirmation>
+	<DropAtEdge>Дроп на краю</DropAtEdge>
+	<DropInCenter>Дроп в центр</DropInCenter>
+	<AttackShuttle>Атака {0}</AttackShuttle>
+	<AttackAndDropAtEdge>Атака {0}: Падіння на краю</AttackAndDropAtEdge>
+	<AttackAndDropInCenter>Атака {0}: Падіння в центр</AttackAndDropInCenter>
+	<VomitingLower>блювота</VomitingLower>
+	<NotInterruptibleLower>не переривається</NotInterruptibleLower>
+	<AddWaypoint>Додайте сюди нову маршрутну точку</AddWaypoint>
+	<RemoveWaypoint>Видалити цю маршрутну точку</RemoveWaypoint>
+	<RemoveAllDesignations>Скасувати всі позначення</RemoveAllDesignations>
+	<DesignateAll>Позначити всі</DesignateAll>
+	<CountToDesignate>{0}що постраждали</CountToDesignate>
+	<ForbidAllItems>Заборонити всі предмети</ForbidAllItems>
+	<UnforbidAllItems>Скасувати заборону для всіх предметів</UnforbidAllItems>
+	<LandInExistingMap>Збільшити масштаб і вибрати місце посадки в {0}</LandInExistingMap>
+	<TransportPodsContentsWillBeLost>Вміст буде втрачено</TransportPodsContentsWillBeLost>
+	<FormCaravanHere>Сформувати тут караван</FormCaravanHere>
+	<GiveToCaravan>Передати {0}</GiveToCaravan>
+	<GiveGiftViaTransportPods>Подаруйте {0} ({1})</GiveGiftViaTransportPods>
+	<NotPartOfLaunchGroup>Не входить до групи запуску</NotPartOfLaunchGroup>
+	<FreePrisoner>Звільнити в'язня</FreePrisoner>
+	<OfferHelp>Запропонувати допомогу</OfferHelp>
+	<ApplyTechprint>застосувати {0}</ApplyTechprint>
+	<EnterCooldownBlocksEntering>Занадто небезпечно</EnterCooldownBlocksEntering>
+	<NoCommsTarget>Немає кого дзвонити</NoCommsTarget>
+	<Invoke>Викликати {0}</Invoke>
+	<CannotInvoke>Неможливо викликати {0}</CannotInvoke>
+	<Power>потужність</Power>
+	<AlreadyInvoked>уже викликано</AlreadyInvoked>
+	<Tend>Тенд {0}</Tend>
+	<CannotTend>Неможливо скористатися {0}</CannotTend>
+	<TendingNotRequired>{0} не вимагає обслуговування</TendingNotRequired>
+	<WithoutMedicine>без медицина</WithoutMedicine>
+	<RepairThing>Ремонт {0}</RepairThing>
+	<CannotRepair>Неможливо відремонтувати {0}</CannotRepair>
+	<CannotEnter>Неможливо зайти</CannotEnter>
+	<CannotEnterPortal>Неможливо зайти {0}</CannotEnterPortal>
+	<PortalClosed>закрито</PortalClosed>
+	<CannotRomance>Неможливо романтика {0}</CannotRomance>
+	<CanRomance>Романтика {0}</CanRomance>
+	<WarningFoodDisliked>неприємна їжа</WarningFoodDisliked>
+	<FoodNotSuitable>Невідповідна їжа</FoodNotSuitable>
+	<DrugNotSuitable>Невідповідний препарат</DrugNotSuitable>
+	<AssignReading>Призначити читання...</AssignReading>
+	<AssignReadNow>Прочитати {0}</AssignReadNow>
+	<AssignCannotReadNow>Не вдається прочитати {0}</AssignCannotReadNow>
+	<ExtinguishFiresNearby>Пріоритет гасіння пожеж</ExtinguishFiresNearby>
+	<AlreadyAnalyzed>вже проаналізовано</AlreadyAnalyzed>
+	<NoResearchBench>немає доступних, незарезервованих дослідницьких стендів</NoResearchBench>
+	<Hack>Злам {0}</Hack>
+	<HackDesc>Виберіть колоніста, щоб зламати це.</HackDesc>
+	<CannotHack>Неможливо зламати {0}</CannotHack>
+	<LockedOut>Заблоковано</LockedOut>
+	<AlreadyHacked>Уже зламано</AlreadyHacked>
+	<IncapableOfHacking>Неможливо зламати</IncapableOfHacking>
+	<ToDropSupplies>Скинути припаси</ToDropSupplies>
 </LanguageData>

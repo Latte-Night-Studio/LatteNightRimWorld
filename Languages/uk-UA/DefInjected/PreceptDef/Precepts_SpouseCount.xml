@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SpouseCount_Female_MaxOne.label>лише одна</SpouseCount_Female_MaxOne.label>
+	<SpouseCount_Female_MaxOne.description>Жінки можуть мати лише одного чоловіка.</SpouseCount_Female_MaxOne.description>
+	<SpouseCount_Male_MaxOne.label>лише одна</SpouseCount_Male_MaxOne.label>
+	<SpouseCount_Male_MaxOne.description>Чоловіки можуть мати тільки одну дружину.</SpouseCount_Male_MaxOne.description>
+</LanguageData>

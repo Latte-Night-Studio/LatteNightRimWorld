@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Art.description>Створювати красиві твори мистецтва з сирих матеріалів.</Art.description>
+	<Art.gerundLabel>мистецтво</Art.gerundLabel>
+	<Art.labelShort>мистецтво</Art.labelShort>
+	<Art.pawnLabel>Художник</Art.pawnLabel>
+	<Art.verb>Займатися мистецтвом у</Art.verb>
+	<BasicWorker.description>Нескладні та легкі завдання. Випускати ув'язнених і перемикати важелі на машинах.</BasicWorker.description>
+	<BasicWorker.gerundLabel>базові завдання</BasicWorker.gerundLabel>
+	<BasicWorker.labelShort>базовий</BasicWorker.labelShort>
+	<BasicWorker.pawnLabel>Робітник</BasicWorker.pawnLabel>
+	<BasicWorker.verb>Займатися</BasicWorker.verb>
+	<Cleaning.description>Прибрати сніг і очистити підлогу в домашній зоні.</Cleaning.description>
+	<Cleaning.gerundLabel>прибирання</Cleaning.gerundLabel>
+	<Cleaning.labelShort>чистий</Cleaning.labelShort>
+	<Cleaning.pawnLabel>Прибиральник</Cleaning.pawnLabel>
+	<Cleaning.verb>Чистий</Cleaning.verb>
+	<Construction.description>Будуйте те, що ви визначили, і ремонтуйте пошкоджені або зруйновані будівлі.</Construction.description>
+	<Construction.gerundLabel>будівництво</Construction.gerundLabel>
+	<Construction.labelShort>будувати</Construction.labelShort>
+	<Construction.pawnLabel>Конструктор</Construction.pawnLabel>
+	<Construction.verb>Конструювати</Construction.verb>
+	<Cooking.description>Готувати їжу та обробляти м’ясо.</Cooking.description>
+	<Cooking.gerundLabel>приготування</Cooking.gerundLabel>
+	<Cooking.labelShort>кухар</Cooking.labelShort>
+	<Cooking.pawnLabel>Готувати</Cooking.pawnLabel>
+	<Cooking.verb>Готувати</Cooking.verb>
+	<Crafting.description>Виконуйте загальні низькокваліфіковані роботи на робочих місцях. Це включає різку каменю, плавку металу та інше.</Crafting.description>
+	<Crafting.gerundLabel>ремесло</Crafting.gerundLabel>
+	<Crafting.labelShort>ремесло</Crafting.labelShort>
+	<Crafting.pawnLabel>Ремісник</Crafting.pawnLabel>
+	<Crafting.verb>Майстерно працювати</Crafting.verb>
+	<Doctor.description>Лікуйте хворих, приносіть їм їжу, підтримуйте їх морально та виконуйте призначені операції. Лікарі піклуватимуться як про колоністів, так і про ув'язнених.</Doctor.description>
+	<Doctor.gerundLabel>лікування</Doctor.gerundLabel>
+	<Doctor.labelShort>лікар</Doctor.labelShort>
+	<Doctor.pawnLabel>Лікар</Doctor.pawnLabel>
+	<Doctor.verb>Догляд за</Doctor.verb>
+	<Firefighter.description>Гасити пожежі в колонії.</Firefighter.description>
+	<Firefighter.gerundLabel>пожежне</Firefighter.gerundLabel>
+	<Firefighter.labelShort>гасіння пожеж</Firefighter.labelShort>
+	<Firefighter.pawnLabel>Пожежник</Firefighter.pawnLabel>
+	<Firefighter.verb>Гасити</Firefighter.verb>
+	<Growing.description>Саджати насіння, збирати врожай та збирати дикі рослини.</Growing.description>
+	<Growing.gerundLabel>зростання</Growing.gerundLabel>
+	<Growing.labelShort>вирощування</Growing.labelShort>
+	<Growing.pawnLabel>Фермер</Growing.pawnLabel>
+	<Growing.verb>Вирощувати</Growing.verb>
+	<Handling.description>Приручати, тренувати, збирати ресурси та забивати тварин.</Handling.description>
+	<Handling.gerundLabel>обробка</Handling.gerundLabel>
+	<Handling.labelShort>ручка</Handling.labelShort>
+	<Handling.pawnLabel>Оброблювач</Handling.pawnLabel>
+	<Handling.verb>Обробляти</Handling.verb>
+	<Hauling.description>Переносити речі туди, де вони потрібні.</Hauling.description>
+	<Hauling.gerundLabel>перевезення</Hauling.gerundLabel>
+	<Hauling.labelShort>тягти</Hauling.labelShort>
+	<Hauling.pawnLabel>Перевізник</Hauling.pawnLabel>
+	<Hauling.verb>Полювання</Hauling.verb>
+	<Hunting.description>Убийте тварин, які призначені для полювання.</Hunting.description>
+	<Hunting.gerundLabel>полювання</Hunting.gerundLabel>
+	<Hunting.labelShort>полювати</Hunting.labelShort>
+	<Hunting.pawnLabel>Мисливець</Hunting.pawnLabel>
+	<Hunting.verb>Полювання</Hunting.verb>
+	<Mining.description>Копання та буріння.</Mining.description>
+	<Mining.gerundLabel>видобуток</Mining.gerundLabel>
+	<Mining.labelShort>міна</Mining.labelShort>
+	<Mining.pawnLabel>Шахтар</Mining.pawnLabel>
+	<Mining.verb>Шахта</Mining.verb>
+	<Patient.description>Йдіть на медичне ліжко для лікування, якщо у вас є стан, що безпосередньо загрожує життю.</Patient.description>
+	<Patient.gerundLabel>пацієнт</Patient.gerundLabel>
+	<Patient.labelShort>пацієнт</Patient.labelShort>
+	<Patient.pawnLabel>Пацієнт</Patient.pawnLabel>
+	<Patient.verb>Станьте пацієнтом</Patient.verb>
+	<PatientBedRest.description>Відпочивайте в ліжку, щоб відновитися від медичних проблем, що не загрожують негайно життю.</PatientBedRest.description>
+	<PatientBedRest.gerundLabel>відпочинок у ліжку</PatientBedRest.gerundLabel>
+	<PatientBedRest.labelShort>ліжковий режим</PatientBedRest.labelShort>
+	<PatientBedRest.pawnLabel>Той, хто відпочиває в ліжку</PatientBedRest.pawnLabel>
+	<PatientBedRest.verb>Станьте пацієнтом</PatientBedRest.verb>
+	<PlantCutting.description>Ріжте або збирайте рослини за призначенням.</PlantCutting.description>
+	<PlantCutting.gerundLabel>різання рослин</PlantCutting.gerundLabel>
+	<PlantCutting.labelShort>різати рослину</PlantCutting.labelShort>
+	<PlantCutting.pawnLabel>Різак рослин</PlantCutting.pawnLabel>
+	<PlantCutting.verb>Різати</PlantCutting.verb>
+	<Research.description>Виконувати науково-дослідну роботу.</Research.description>
+	<Research.gerundLabel>дослідження</Research.gerundLabel>
+	<Research.labelShort>дослідження</Research.labelShort>
+	<Research.pawnLabel>Дослідник</Research.pawnLabel>
+	<Research.verb>Досліджувати у</Research.verb>
+	<Smithing.description>Створювати зброю та інструменти з сировини, або як коваля, або за допомогою механічної обробки.</Smithing.description>
+	<Smithing.gerundLabel>ковальство</Smithing.gerundLabel>
+	<Smithing.labelShort>коваль</Smithing.labelShort>
+	<Smithing.pawnLabel>Коваль</Smithing.pawnLabel>
+	<Smithing.verb>Кувати у</Smithing.verb>
+	<Tailoring.description>Створювати одяг з сировини.</Tailoring.description>
+	<Tailoring.gerundLabel>шиття</Tailoring.gerundLabel>
+	<Tailoring.labelShort>кравець</Tailoring.labelShort>
+	<Tailoring.pawnLabel>Кравець</Tailoring.pawnLabel>
+	<Tailoring.verb>Шити у</Tailoring.verb>
+	<Warden.description>Керувати, годувати, спілкуватися та вербувати ув'язнених.</Warden.description>
+	<Warden.gerundLabel>нагляд за в'язнями</Warden.gerundLabel>
+	<Warden.labelShort>наглядач</Warden.labelShort>
+	<Warden.pawnLabel>Начальник в'язниці</Warden.pawnLabel>
+	<Warden.verb>Обробляти</Warden.verb>
+</LanguageData>

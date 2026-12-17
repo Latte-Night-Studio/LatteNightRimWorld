@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <LN_StudioBanner.label>Банер студії</LN_StudioBanner.label>
-  <LN_StudioBanner.description>Вручну зшитий банер із емблемою Latte Night Studio. Маленька затишна прикраса, яка робить будь-яку кімнату трохи більше схожою на домівку.</LN_StudioBanner.description>
-  <LN_RoyalBed.label>Королівське ліжко</LN_RoyalBed.label>
-  <LN_RoyalBed.description>Розкішне ліжко, гідне високонароджених.</LN_RoyalBed.description>
-  <LN_BlastingCharge.label>Підривний заряд</LN_BlastingCharge.label>
-  <LN_BlastingCharge.description>Підривається за командою. Вибух достатньо потужний, щоб перетворити камінь на уламки.</LN_BlastingCharge.description>
-  <LN_Stairs.label>Багатоповерхові сходи</LN_Stairs.label>
-  <LN_Stairs.description>Справжні сходи між поверхами. Розмістіть їх у будівлі та накажіть колоністам поблизу піднятися чи спуститися. Кожен поверх — окрема карта, яка зберігається разом із колонією.</LN_Stairs.description>
+	<LN_StudioBanner.label>Студійний банер</LN_StudioBanner.label>
+	<LN_StudioBanner.description>Банер, пошитий вручну, зі знаком Latte Night Studio. Маленька затишна прикраса, яка робить будь-яку кімнату трохи домашнішою.</LN_StudioBanner.description>
+	<LN_Stairs.label>багатоповерхові сходи</LN_Stairs.label>
+	<LN_Stairs.description>Сходи між справжніми поверхами. Розмістіть їх у будівлі, а потім накажіть колоністам поблизу піднятися чи спуститися. Кожен поверх — окрема карта, яка зберігається разом із колонією.</LN_Stairs.description>
+	<LN_RoyalBed.label>Королівське ліжко</LN_RoyalBed.label>
+	<LN_RoyalBed.description>Розкішне ліжко для високонароджених. Дуже зручне й красиве, справжній витвір мистецтва. Розраховане на двох.</LN_RoyalBed.description>
+	<LN_BlastingCharge.label>Підривний заряд</LN_BlastingCharge.label>
+	<LN_BlastingCharge.description>Вибухає за командою. Вибух достатньо сильний, щоб перетворити камінь на уламки.</LN_BlastingCharge.description>
 </LanguageData>

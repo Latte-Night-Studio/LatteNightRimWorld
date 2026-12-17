@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<OrbitalTargeterBombardment.label>пристрій наведення орбітальної бомбардування</OrbitalTargeterBombardment.label>
+	<OrbitalTargeterBombardment.description>Стародавній пристрій наведення для системи орбітального бомбардування. Цей блок визначає ціль і передає координати мережі супутників, які потім обстрілюють цільову область кінетичними ударниками. Цей блок був перепрограмований для прийому неавторизованих користувачів, але як тільки його використано, мережа виявить вторгнення і назавжди розірве зв'язок.</OrbitalTargeterBombardment.description>
+	<OrbitalTargeterBombardment.comps.CompApparelReloadable.chargeNoun>заряд</OrbitalTargeterBombardment.comps.CompApparelReloadable.chargeNoun>
+	<OrbitalTargeterBombardment.comps.CompApparelReloadable.cooldownGerund>перезарядка</OrbitalTargeterBombardment.comps.CompApparelReloadable.cooldownGerund>
+	<OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>пристрій наведення орбітальної бомбардування</OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>
+	<OrbitalTargeterPowerBeam.label>орбітальний променевий націлювач</OrbitalTargeterPowerBeam.label>
+	<OrbitalTargeterPowerBeam.description>Стародавній пристрій наведення для мережі супутників збору енергії. Як тільки він націлений на мету, він спрямовує стародавні супутники почати передавати енергію вниз у величезному стовпі електромагнітної енергії. Цю енергію можна безпечно збирати у гігантській абсорбуючій тарілці. Оскільки у вас немає абсорбуючої тарілки, ви будете націлювати її на ворогів, і в цей момент стовп енергії перетворить місцевість на тисячеградусне пекло. Це триватиме до тих пір, поки супутники не виявлять небезпечне наведення, не вимкнуться самі та остаточно не деактивують пристрій наведення.</OrbitalTargeterPowerBeam.description>
+	<OrbitalTargeterPowerBeam.comps.CompApparelReloadable.chargeNoun>заряд</OrbitalTargeterPowerBeam.comps.CompApparelReloadable.chargeNoun>
+	<OrbitalTargeterPowerBeam.comps.CompApparelReloadable.cooldownGerund>перезарядка</OrbitalTargeterPowerBeam.comps.CompApparelReloadable.cooldownGerund>
+	<OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>орбітальний променевий націлювач</OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>
+	<TornadoGenerator.label>генератор торнадо</TornadoGenerator.label>
+	<TornadoGenerator.description>Старовинний блок керування для мережі супутників контролю погоди. Цей пристрій має деякі обхідні засоби безпеки; він здатний викликати масштабні порушення повітряних потоків, що призведе до утворення торнадо у вибраному місці. Метеосистема виявить несанкціоноване втручання і заблокує пристрій після використання, але торнадо витратить свою енергію звичайним чином.</TornadoGenerator.description>
+	<TornadoGenerator.comps.CompApparelReloadable.chargeNoun>заряд</TornadoGenerator.comps.CompApparelReloadable.chargeNoun>
+	<TornadoGenerator.comps.CompApparelReloadable.cooldownGerund>перезарядка</TornadoGenerator.comps.CompApparelReloadable.cooldownGerund>
+	<TornadoGenerator.verbs.Verb_Spawn.label>генератор торнадо</TornadoGenerator.verbs.Verb_Spawn.label>
+</LanguageData>

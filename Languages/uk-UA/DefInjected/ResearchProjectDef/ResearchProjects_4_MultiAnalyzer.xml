@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AdvancedFabrication.label>розширене виготовлення</AdvancedFabrication.label>
+	<AdvancedFabrication.description>Виготовлення передових компонентів зі стандартних компонентів та інших матеріалів.</AdvancedFabrication.description>
+	<AdvancedFabrication.generalRules.rulesStrings>
+		<li>subject-&gt;розширений компонент виготовлення</li>
+		<li>subject_story-&gt;обміняв передові компоненти відчайдушним римським світам</li>
+		<li>subject_story-&gt;дізнався секретів виготовлення передових компонентів і помер, не розкривши їх</li>
+		<li>subject_story-&gt;відмовився від надзвичайних витрат на виготовлення передових компонентів і вибрав простіший lifestyle</li>
+		<li>subject_gerund-&gt;виготовлення передових компонентів</li>
+	</AdvancedFabrication.generalRules.rulesStrings>
+	<Bionics.label>біонічні заміни</Bionics.label>
+	<Bionics.description>Створіть високотехнологічні біонічні частини тіла для заміни втрачених кінцівок і очей. Для прикріплення потрібен кваліфікований лікар.</Bionics.description>
+	<Bionics.generalRules.rulesStrings>
+		<li>subject-&gt;біонічний протез</li>
+		<li>subject_story-&gt;працював переважно зі спотвореними солдатами, створюючи індивідуальні біонічні елементи обличчя, щоб вони могли повернутися до своїх близьких</li>
+		<li>subject_story-&gt;вивчав уповільнені відео людських рухів для кращого створення біоніки prosthetics</li>
+		<li>subject_story-&gt;був добровільний імплантатор різних прототипів біоніки, що в кінцевому підсумку стало більше машиною, ніж людиною</li>
+		<li>subject_gerund-&gt;конструюванням біонічних протезів</li>
+		<li>subject_gerund-&gt;використанням біонічних частин тіла</li>
+	</Bionics.generalRules.rulesStrings>
+	<ChargedShot.label>зброї з імпульсним зарядом</ChargedShot.label>
+	<ChargedShot.description>Створення зброї, яка стріляє імпульсним зарядом боєприпаси для додаткової шкоди. Зауважте, що для цього також потрібні вдосконалені компоненти.</ChargedShot.description>
+	<ChargedShot.generalRules.rulesStrings>
+		<li>subject-&gt;імпульсні боєприпаси</li>
+		<li>subject_story-&gt;вивчав монорейки блискучого світу та модифікував технологію для зброї</li>
+		<li>subject_story-&gt;вбив механічного повзуна, вдаривши його зарядним списом</li>
+		<li>subject_story-&gt;навчився наповнювати гвинтівку боєприпаси зі збереженим зарядом, що значно збільшує їх летальність</li>
+		<li>subject_gerund-&gt;створення імпульсних боєприпасів</li>
+		<li>subject_gerund-&gt;використання імпульсних боєприпасів</li>
+	</ChargedShot.generalRules.rulesStrings>
+	<Cryptosleep.label>криптосну</Cryptosleep.label>
+	<Cryptosleep.description>Створіть криптосон-скриньки, які можуть переводити живих істот у стан невизначеної підвішеності анімація.</Cryptosleep.description>
+	<Cryptosleep.generalRules.rulesStrings>
+		<li>subject-&gt;криптосон</li>
+		<li>subject_story-&gt;призначений для випробування прототипу скриньки криптосону і прокинувся через одне покоління</li>
+		<li>subject_story-&gt;засудив найгіршого злочинця системи до невизначеного криптосну замість смерті</li>
+		<li>subject_story-&gt;використав криптосонна капсула для підвішування невиліковно хворих, щоб вони могли бачити своїх дітей, коли вони виростуть</li>
+		<li>subject_gerund-&gt;створення криптосонних скриньок</li>
+		<li>subject_gerund-&gt;викликання криптосну</li>
+	</Cryptosleep.generalRules.rulesStrings>
+	<Fabrication.label>виготовлення</Fabrication.label>
+	<Fabrication.description>Створюйте виробничі стенди, придатні для високотехнологічних проектів, починаючи від складання компонентів і закінчуючи конструюванням силової броні.</Fabrication.description>
+	<Fabrication.discoveredLetterText>Тепер у вас є технологія для створення виробничого стенду, але для початку для цього також потрібні деякі вдосконалені компоненти. Ви можете збирати вдосконалені компоненти кількома способами:\n\n -Усі поселення чужинців продають вдосконалені компоненти. Надішліть караван, щоб купити щось.\n -Деякі приїжджі торговці продають вдосконалені компоненти. Запросіть або зачекайте на них.\n -Деякі квести винагороджуються розширеними компонентами.</Fabrication.discoveredLetterText>
+	<Fabrication.discoveredLetterTitle>Про: отримання розширених компонентів</Fabrication.discoveredLetterTitle>
+	<Fabrication.generalRules.rulesStrings>
+		<li>subject-&gt;високотехнологічні виробничі лави</li>
+		<li>subject_story-&gt;провів багато років, створюючи передові компоненти, щоб зробити виробничі лавки для більш досконалих компоненти</li>
+		<li>subject_story-&gt;продавали все, щоб побудувати єдину виробничу лаву</li>
+		<li>subject_story-&gt;створювали технологічні дива, яким здичавілі селяни поклонялися як чарівним</li>
+		<li>subject_gerund-&gt;створення високотехнологічних проектів</li>
+		<li>subject_gerund-&gt;створення високотехнологічного виробництва станції</li>
+	</Fabrication.generalRules.rulesStrings>
+	<MultiAnalyzer.label>мультианалізатор</MultiAnalyzer.label>
+	<MultiAnalyzer.description>Створюйте мультианалізатори, які збільшують швидкість дослідження та дозволяють дослідницькі проекти вищого рівня.</MultiAnalyzer.description>
+	<MultiAnalyzer.generalRules.rulesStrings>
+		<li>subject-&gt;мультианаліз</li>
+		<li>subject_story-&gt;автоматизована дослідницька лабораторія</li>
+		<li>subject_story-&gt;розкрила трансспектральні секрети всесвіт</li>
+		<li>subject_story-&gt;допомогла ідентифікувати нові стабільні ізотопи</li>
+		<li>subject_gerund-&gt;створення мультианалізаторів</li>
+	</MultiAnalyzer.generalRules.rulesStrings>
+	<PoweredArmor.label>морська броня</PoweredArmor.label>
+	<PoweredArmor.description>Створити морську броню, універсальний бронекостюм, що використовується високотехнологічними ударними військами. Зауважте, що для цього також потрібні вдосконалені компоненти.</PoweredArmor.description>
+	<PoweredArmor.generalRules.rulesStrings>
+		<li>subject-&gt;морська броня</li>
+		<li>subject_story-&gt;була використана ударними військами для підтримки своєї броні</li>
+		<li>subject_story-&gt;тестували броню, проходячи без зброї через вороже дике село, не отримавши жодної подряпини</li>
+		<li>subject_story-&gt;передбачав броню як захист від ворожої погоди на планеті, але він також добре спрацював проти піратів</li>
+		<li>subject_gerund-&gt;створення броні для ударних військ</li>
+		<li>subject_gerund-&gt;створення броні для морської піхоти</li>
+		<li>subject_gerund-&gt;створення вдосконаленої броні загального використання</li>
+	</PoweredArmor.generalRules.rulesStrings>
+	<ReconArmor.label>розвідувальної броні</ReconArmor.label>
+	<ReconArmor.description>Craft розвідувальної броні, використаний легкий бронекостюм скаутськими військами, які потребують захисту під час руху. Зауважте, що для цього також потрібні вдосконалені компоненти.</ReconArmor.description>
+	<ReconArmor.generalRules.rulesStrings>
+		<li>subject-&gt;розвідувальна броня</li>
+		<li>subject_story-&gt;очолювала розвідників повстанців проти імперських сил, доки їх не захопили</li>
+		<li>subject_story-&gt;створила силову броню, легку та достатньо пружну, щоб користувачі молотів могли зблизитися з ворогом</li>
+		<li>subject_story-&gt;заплановано розвідувальна броня більше для мисливців, ніж для солдатів. Він добре продавався, незважаючи на</li>
+		<li>subject_gerund-&gt;виготовлення розвідувальної броні</li>
+		<li>subject_gerund-&gt;зменшення ваги броні</li>
+	</ReconArmor.generalRules.rulesStrings>
+	<RocketswarmLauncher.label>ракетна тепла пускова установка</RocketswarmLauncher.label>
+	<RocketswarmLauncher.description>Виготовляйте ракетно-теплі пускові установки, одноразові вежі, які можуть спустошити широку територію в ключовий момент бою.</RocketswarmLauncher.description>
+	<RocketswarmLauncher.generalRules.rulesStrings>
+		<li>subject-&gt;ракета вежі</li>
+		<li>subject_story-&gt;свідчили про використання ракетно-теплих пускових установок проти цивільних цілей</li>
+		<li>subject_story-&gt;сконструйовані захисні споруди для останнього відбою, включаючи пастки та пускові установки, на випадок, якщо населеному пункту колись виникне загроза</li>
+		<li>subject_story-&gt;почали зі створення примітивних ракет для польоту в космос, але високий відсоток відмов призвів до того, що їх було перепрофільовано як зброю</li>
+		<li>subject_gerund-&gt;створення ракетних турелей</li>
+	</RocketswarmLauncher.generalRules.rulesStrings>
+	<SniperTurret.label>уранових пускових веж</SniperTurret.label>
+	<SniperTurret.description>Виготовте бронепробивну уранову вежу. Він стріляє урановими снарядами, які розривають пласталь, як папір, але менш ефективний на близькій відстані.</SniperTurret.description>
+	<SniperTurret.generalRules.rulesStrings>
+		<li>subject-&gt;снайперські вежі</li>
+		<li>subject_story-&gt;керував очищенням після війни, збираючи відпрацьовані радіоактивні уранові снаряди з лінії фронту</li>
+		<li>subject_story-&gt;бачив, як вежа стріляла прямо крізь штурмовий механоїд і потребувала зрозуміти, як</li>
+		<li>subject_story-&gt;досліджував вплив щільності боєприпасів на броню</li>
+		<li>subject_gerund-&gt;створення снайперських веж</li>
+	</SniperTurret.generalRules.rulesStrings>
+	<VitalsMonitor.label>монітор життєво важливих показників</VitalsMonitor.label>
+	<VitalsMonitor.description>Створюйте монітори життєво важливих показників, які покращують медичні результати, якщо їх розміщувати поруч із лікарняними ліжками.</VitalsMonitor.description>
+	<VitalsMonitor.generalRules.rulesStrings>
+		<li>subject-&gt;життєво важливі показники моніторинг</li>
+		<li>subject_story-&gt;боровся в переповненій лікарні та пообіцяв працювати заради змін</li>
+		<li>subject_story-&gt;доглядав за тим, хто пережив скляний світ</li>
+		<li>subject_story-&gt;віддалено стежив за ізолятором, надсилаючи механоїдів для лікування</li>
+		<li>subject_gerund-&gt;моніторинг життєво важливих знаки</li>
+		<li>subject_gerund-&gt;побудова моніторів життєво важливих показників</li>
+	</VitalsMonitor.generalRules.rulesStrings>
+</LanguageData>

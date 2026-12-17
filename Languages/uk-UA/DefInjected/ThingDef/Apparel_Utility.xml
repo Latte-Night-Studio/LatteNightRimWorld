@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Apparel_PsychicInsanityLance.label>психічна копія божевілля</Apparel_PsychicInsanityLance.label>
+	<Apparel_PsychicInsanityLance.description>Психічний ефектор обмеженого використання. Він переповнює розум цілі жахливими спотвореннями сприйняття, вганяючи їх у стан берсерку. Існує ризик пошкодження мозку. Має велику дальність, але потребує прямої видимості.</Apparel_PsychicInsanityLance.description>
+	<Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>заряд</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>
+	<Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>перезарядка</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>
+	<Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.label>психічна копія божевілля</Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.label>
+	<Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.invalidTargetPawn>психічне божевілля імунне</Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.invalidTargetPawn>
+	<Apparel_PsychicShockLance.label>психічний шоковий спис</Apparel_PsychicShockLance.label>
+	<Apparel_PsychicShockLance.description>Психічний ефектор обмеженого використання. Він шокує розум цілі хаотичними образами, блокуючи послідовне сприйняття та занурюючи її в стан психічного шоку. Існує ризик пошкодження мозку. Має велику дальність, але вимагає прямої видимості.</Apparel_PsychicShockLance.description>
+	<Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>заряд</Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>
+	<Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>перезарядка</Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>
+	<Apparel_PsychicShockLance.verbs.psychic_shock_lance.label>психічний шоковий спис</Apparel_PsychicShockLance.verbs.psychic_shock_lance.label>
+	<Apparel_PsychicShockLance.verbs.psychic_shock_lance.invalidTargetPawn>психічний шок імунітет</Apparel_PsychicShockLance.verbs.psychic_shock_lance.invalidTargetPawn>
+</LanguageData>

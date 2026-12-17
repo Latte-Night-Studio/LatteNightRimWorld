@@ -1,16 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Buildings_Structure.xml -->
-  <DoorPowered.label>Автоматичні двері</DoorPowered.label>
-  <DoorPowered.description>Розділяють кімнати. Автоматичне відчинення дозволяє проходити крізь двері без уповільнення.</DoorPowered.description>
-  <DoorWood.label>Дерев’яні двері</DoorWood.label>
-  <DoorWood.description>Розділяють кімнати. Їх треба відчиняти й зачиняти вручну, що уповільнює людей.</DoorWood.description>
-  <WallLog.label>Стіна з колод</WallLog.label>
-  <WallLog.description>Стіна зі складених колод. Міцна й дуже швидко будується, але горюча та потребує багато колод.</WallLog.description>
-  <WallWood.label>Дерев’яна стіна</WallWood.label>
-  <WallWood.description>Стіна з дерев’яних дощок із вбудованим проводом енергії. Дешева й швидко будується.</WallWood.description>
-  <WallMetal.label>Металева стіна</WallMetal.label>
-  <WallMetal.description>Металева стіна з вбудованим проводом енергії. Міцна, але дорога й повільно будується.</WallMetal.description>
-  <WallStone.label>Кам’яна стіна</WallStone.label>
-  <WallStone.description>Кам’яна стіна. Може стояти віками. Не горить і не передає енергію.</WallStone.description>
+	<AnimalFlap.label>тваринна заслінка</AnimalFlap.label>
+	<AnimalFlap.description>Дверний проріз, прикрашений товстими накладними смугами тканини або шкіри. Він дозволяє тваринам проходити, водночас зберігаючи тепло. Тваринні завіси зазвичай використовуються як двері сараїв, щоб забезпечити укриття для сну для утримуваних тварин.</AnimalFlap.description>
+	<Autodoor.label>автодвері</Autodoor.label>
+	<Autodoor.description>Ділить кімнати. Електропривод дозволяє людям проходити через двері, не уповільнюючись.</Autodoor.description>
+	<Column.label>колонка</Column.label>
+	<Column.description>Стовп, здатний підтримувати дах. Не заважає огляду або руху і виглядає досить приємно.</Column.description>
+	<Door.label>двері</Door.label>
+	<Door.description>Ділить кімнати. Прості двері потрібно відкривати вручну, що сповільнює людей. Швидкість сповільнення залежить від того, з чого зроблені двері.</Door.description>
+	<Fence.label>паркан</Fence.label>
+	<Fence.description>Паркан, зроблений із стовпів, з'єднаних поперечинами, використовується для будівництва загонів для певних видів тварин. Деякі види тварин можуть проходити через паркани. Хижаки не полюють на істот по той бік паркану, але все одно можуть блукати всередині.</Fence.description>
+	<FenceGate.label>ворота паркану</FenceGate.label>
+	<FenceGate.description>Прості ворота, зроблені з стовпів і поперечин. Вони блокують деяких тварин, як паркан. Доглядачі можуть вести тварин всередину та назовні загороди через ці ворота.</FenceGate.description>
+	<OrnateDoor.label>розкішні двері</OrnateDoor.label>
+	<OrnateDoor.description>Ділить кімнати. Складно вирізані двері, прикрашені золотом. Ці великі, важкі двері потребують суміжних стін для функціонування.</OrnateDoor.description>
+	<Wall.label>стіна</Wall.label>
+	<Wall.description>Непрохідна стіна. Здатна підтримувати дах.</Wall.description>
 </LanguageData>

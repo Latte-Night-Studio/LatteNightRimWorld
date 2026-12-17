@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AbandonedChild23.description>[PAWN_nameDef] народився хворим. Вважаючи, що [PAWN_pronoun] лише обтяжить плем'я, батьки [PAWN_possessive] піддали [PAWN_objective] стихії. Якось [PAWN_pronoun] вижив.</AbandonedChild23.description>
+	<AbandonedChild23.title>Покинута дитина</AbandonedChild23.title>
+	<AbandonedChild23.titleShort>Покинута</AbandonedChild23.titleShort>
+	<AbandonedChild23.titleShortFemale>Покинута</AbandonedChild23.titleShortFemale>
+	<Bookworm19.description>Замість спілкування з іншими дітьми, [PAWN_nameDef] волів загубитися в літературі. [PAWN_pronoun] навчив [PAWN_objective]сам читати в ранньому дитинстві за допомогою книг, куплених у перехожих торговців.</Bookworm19.description>
+	<Bookworm19.title>книжковий хробак</Bookworm19.title>
+	<Bookworm19.titleFemale>книжковий хробак</Bookworm19.titleFemale>
+	<Bookworm19.titleShort>книжковий хробак</Bookworm19.titleShort>
+	<Bookworm19.titleShortFemale>книжковий хробак</Bookworm19.titleShortFemale>
+	<BuddingArtist44.description>[PAWN_nameDef] мав хист до мистецтва. Торговці та колекціонери з багатьох різних товариств прагнули купити твори [PAWN_possessive].</BuddingArtist44.description>
+	<BuddingArtist44.title>початківець художник</BuddingArtist44.title>
+	<BuddingArtist44.titleFemale>початківець художник</BuddingArtist44.titleFemale>
+	<BuddingArtist44.titleShort>артист</BuddingArtist44.titleShort>
+	<BuddingArtist44.titleShortFemale>артист</BuddingArtist44.titleShortFemale>
+	<Bully70.description>[PAWN_nameDef] мучив інших дітей заради розваги. Щоб зайняти [PAWN_objective], старійшина призначив [PAWN_objective] до мисливської групи в ранньому віці.</Bully70.description>
+	<Bully70.title>задира</Bully70.title>
+	<Bully70.titleFemale>задира</Bully70.titleFemale>
+	<Bully70.titleShort>задира</Bully70.titleShort>
+	<Bully70.titleShortFemale>задира</Bully70.titleShortFemale>
+	<CaveChild30.description>[PAWN_nameDef] виріс у великому та складному печерному комплексі, який простягався глибоко в схил гори. [PAWN_pronoun] допомагав дорослим підтримувати та покращувати глибокі печери.</CaveChild30.description>
+	<CaveChild30.title>печерна дитина</CaveChild30.title>
+	<CaveChild30.titleShort>печерна дитина</CaveChild30.titleShort>
+	<CrashBaby32.description>У дитинстві [PAWN_nameDef] був єдиним, хто вижив після смертельної аварії космічного корабля. Плем’я, що проходило повз, виявило [PAWN_objective] серед уламків і взяло [PAWN_objective].</CrashBaby32.description>
+	<CrashBaby32.title>дитина катастрофи</CrashBaby32.title>
+	<CrashBaby32.titleShort>дитина катастрофи</CrashBaby32.titleShort>
+	<FireKeeper44.description>[PAWN_nameDef] відповідав за підтримку вогню племені. [PAWN_pronoun] поставився до цієї відповідальності дуже серйозно.</FireKeeper44.description>
+	<FireKeeper44.title>охоронець вогню</FireKeeper44.title>
+	<FireKeeper44.titleFemale>охоронець вогню</FireKeeper44.titleFemale>
+	<FireKeeper44.titleShort>охоронець</FireKeeper44.titleShort>
+	<FireKeeper44.titleShortFemale>охоронець</FireKeeper44.titleShortFemale>
+	<Herder19.description>[PAWN_nameDef] доглядав стада муйволів, оберігаючи їх від хижаків і лікуючи хворих тварин. Це була тиха робота, але [PAWN_pronoun] любив бути подалі від людей.</Herder19.description>
+	<Herder19.title>пастух</Herder19.title>
+	<Herder19.titleFemale>пастух</Herder19.titleFemale>
+	<Herder19.titleShort>пастух</Herder19.titleShort>
+	<Herder19.titleShortFemale>пастух</Herder19.titleShortFemale>
+	<Hideaway7.description>[PAWN_nameDef] занадто опікуючі батьки заохочували [PAWN_objective] залишатися вдома майже щодня. Хоча [PAWN_pronoun] мав багато часу для читання та захоплень рукоділлям, [PAWN_pronoun] ніколи не розвинув нормальних соціальних навичок.</Hideaway7.description>
+	<Hideaway7.title>схованка</Hideaway7.title>
+	<Hideaway7.titleFemale>схованка</Hideaway7.titleFemale>
+	<Hideaway7.titleShort>схованка</Hideaway7.titleShort>
+	<Hideaway7.titleShortFemale>схованка</Hideaway7.titleShortFemale>
+	<ReclusiveChild81.description>[PAWN_nameDef] не навчився говорити, поки [PAWN_pronoun] не виповнилося майже п'ять років. Навіть тоді [PAWN_pronoun] вважав за краще триматися [PAWN_objective]самостійно.\n\nНа жаль доглядачів [PAWN_possessive], [PAWN_pronoun] мав звичку тинятися тижнями жити в пустелі.</ReclusiveChild81.description>
+	<ReclusiveChild81.title>самітник дитина</ReclusiveChild81.title>
+	<ReclusiveChild81.titleShort>самітник</ReclusiveChild81.titleShort>
+	<ReclusiveChild81.titleShortFemale>самітник</ReclusiveChild81.titleShortFemale>
+	<Scavenger22.description>[PAWN_nameDef] провів [PAWN_possessive] дитинство, рятуючись від важкої роботи, щоб піти копати уламки та руїни в пошуках скарбів. [PAWN_possessive] природна цікавість створила [PAWN_objective] багато неприємностей, але він також приніс багато цікавих знахідок. Усе плем'я</Scavenger22.description>
+	<Scavenger22.title>сміттяр</Scavenger22.title>
+	<Scavenger22.titleFemale>сміттяр</Scavenger22.titleFemale>
+	<Scavenger22.titleShort>сміттяр</Scavenger22.titleShort>
+	<Scavenger22.titleShortFemale>сміттяр</Scavenger22.titleShortFemale>
+	<SoleSurvivor21.description>[PAWN_nameDef] було знищено під час набігу. Хоча [PAWN_pronoun] був усиновлений іншою групою, [PAWN_pronoun] був емоційно вражений і вважав за краще залишатися біля дому, готувати їжу та доглядати за посівами.</SoleSurvivor21.description>
+	<SoleSurvivor21.title>єдиний вижив</SoleSurvivor21.title>
+	<SoleSurvivor21.titleFemale>єдиний вижив</SoleSurvivor21.titleFemale>
+	<SoleSurvivor21.titleShort>вижив</SoleSurvivor21.titleShort>
+	<SoleSurvivor21.titleShortFemale>вижив</SoleSurvivor21.titleShortFemale>
+	<TribeChild40.description>[PAWN_nameDef] виріс у племені, бігаючи по селу, пересуваючись зі стадами муффало, вивчаючи основні навички від [PAWN_possessive] батьки.\n\n[PAWN_pronoun] ніколи не навчився читати і ніколи не бачив машини, яка не була стародавніми руїнами.</TribeChild40.description>
+	<TribeChild40.title>племенна дитина</TribeChild40.title>
+	<TribeChild40.titleShort>племінний</TribeChild40.titleShort>
+	<TribeChild40.titleShortFemale>племінний</TribeChild40.titleShortFemale>
+	<VengefulChild43.description>У дитинстві [PAWN_nameDef] повернувся в село [PAWN_possessive] і виявив, що його знищили бандити. [PAWN_pronoun] поклявся помститися нападникам і розпочав жорстоке буйство через пустелю.</VengefulChild43.description>
+	<VengefulChild43.title>мстива дитина</VengefulChild43.title>
+	<VengefulChild43.titleShort>мстивий</VengefulChild43.titleShort>
+	<VengefulChild43.titleShortFemale>мстивий</VengefulChild43.titleShortFemale>
+</LanguageData>

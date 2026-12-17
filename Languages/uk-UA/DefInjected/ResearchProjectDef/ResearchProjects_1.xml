@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Brewing.label>варіння пива</Brewing.label>
+	<Brewing.description>Побудуйте пивоварню та бродильні чани, щоб перетворити хміль на смачне, смачне пиво.</Brewing.description>
+	<Brewing.generalRules.rulesStrings>
+		<li>subject-&gt;пивоваріння</li>
+		<li>subject_story-&gt;зварив унікальний стаут, який став відомим у всій системі</li>
+		<li>subject_story-&gt;відійшов у відставку, щоб керувати громадським закладом у тваринному світі</li>
+		<li>subject_story-&gt;спеціалізується на методах бродіння з контрольованим кліматом</li>
+		<li>subject_gerund-&gt;конструювання пивоварні</li>
+		<li>subject_gerund-&gt;варіння пива</li>
+	</Brewing.generalRules.rulesStrings>
+	<CarpetMaking.label>виробництво килимів</CarpetMaking.label>
+	<CarpetMaking.description>Ткати красиві килими з тканини.</CarpetMaking.description>
+	<CarpetMaking.generalRules.rulesStrings>
+		<li>subject-&gt;виготовлення килимів</li>
+		<li>subject_story-&gt;навчився ткати килими з волосся, бо далекий імператор</li>
+		<li>subject_story-&gt;залишився позаду неперевершена колекція килимів і гобеленів</li>
+		<li>subject_story-&gt;оселилася на середньовічному місяці, де по-справжньому цінувалося ремесло килимарства</li>
+		<li>subject_gerund-&gt;ткацтво килимів</li>
+	</CarpetMaking.generalRules.rulesStrings>
+	<Cocoa.label>какао</Cocoa.label>
+	<Cocoa.description>Сійте какао-дерева, щоб створити власний смачний шоколад. Вживання шоколаду задовольняє потребу у відпочинку, а також є цінним товаром для торгівлі.</Cocoa.description>
+	<Cocoa.generalRules.rulesStrings>
+		<li>subject-&gt;какао</li>
+		<li>subject-&gt;шоколад</li>
+		<li>subject_story-&gt;був одержимий шоколадом і його потрібно було стримувати</li>
+		<li>subject_story-&gt;вивчав процес бродіння какао для дипломної роботи</li>
+		<li>subject_story-&gt;створити найкращий магазин шоколаду в секторі</li>
+		<li>subject_gerund-&gt;виробництво шоколаду</li>
+		<li>subject_gerund-&gt;вирощування какао</li>
+	</Cocoa.generalRules.rulesStrings>
+	<ComplexClothing.label>складний одяг</ComplexClothing.label>
+	<ComplexClothing.description>Пошиття складного одягу, як-от штани, ковбойки та ковбойки капелюхи.</ComplexClothing.description>
+	<ComplexClothing.generalRules.rulesStrings>
+		<li>subject-&gt;складне пошиття</li>
+		<li>subject_story-&gt;зшитий міцний одяг для міських жителів урбсвіту</li>
+		<li>subject_story-&gt;відпочивали б, шиючи та розповідаючи історії сільським дітям</li>
+		<li>subject_story-&gt;навчалися створювати одяг, який можна носити в [ANYPAWN_possessive] грандіозні виступи трупи</li>
+		<li>subject_gerund-&gt;пошиття складного одягу</li>
+	</ComplexClothing.generalRules.rulesStrings>
+	<ComplexFurniture.label>складні меблі</ComplexFurniture.label>
+	<ComplexFurniture.description>Створюйте складні меблі, такі як ліжка, столики, обідні стільці, крісла, комоди, шафи для інструментів, більярдні та покерні столи, вентиляційні отвори, саркофаги та більше.</ComplexFurniture.description>
+	<ComplexFurniture.generalRules.rulesStrings>
+		<li>subject-&gt;теслярство</li>
+		<li>subject_story-&gt;вивчав різьблення по дереву у майстра-теслі</li>
+		<li>subject_story-&gt;самотужно побудував місто зі зрубів</li>
+		<li>subject_story-&gt;заснував фабрику, продаючи високоякісні меблі перехожим трейдери</li>
+		<li>subject_gerund-&gt;будівництво складних меблів</li>
+	</ComplexFurniture.generalRules.rulesStrings>
+	<Devilstrand.label>девільське пасмо</Devilstrand.label>
+	<Devilstrand.description>Рослинний девільський пасмо, повільно зростаючий гриб, який дає винятково міцне, термостійке рослинне волокно.</Devilstrand.description>
+	<Devilstrand.generalRules.rulesStrings>
+		<li>subject-&gt;вирощування девільського пасма</li>
+		<li>subject_story-&gt;використовується дияволове пасмо як природне протипожежна смуга</li>
+		<li>subject_story-&gt;легко встановила методи культивування дияволового пасма</li>
+		<li>subject_story-&gt;захопилася грибами та стала самопроголошеною принцесою королівства [ANYPAWN_possessive]</li>
+		<li>subject_gerund-&gt;культивування диявольського пасма</li>
+	</Devilstrand.generalRules.rulesStrings>
+	<DrugProduction.label>виробництво наркотиків</DrugProduction.label>
+	<DrugProduction.description>Створіть нарколабораторію для основних синтез ліків. Для створення конкретних ліків потрібні подальші дослідження.</DrugProduction.description>
+	<DrugProduction.generalRules.rulesStrings>
+		<li>subject-&gt;Виробництво ліків</li>
+		<li>subject-&gt;Синтез ліків</li>
+		<li>subject_story-&gt;працював в астероїдній лабораторії на краю населеного космосу</li>
+		<li>subject_story-&gt;навчився виготовляти ліки з перероблених хімікатів, що призвело до багатьох років, проведених у в’язниця</li>
+		<li>subject_story-&gt;працював хіміком, але згодом почав продавати нелегальні наркотики</li>
+		<li>subject_gerund-&gt;створювати лабораторії наркотиків</li>
+		<li>subject_gerund-&gt;виробляти ліки</li>
+	</DrugProduction.generalRules.rulesStrings>
+	<GoJuiceProduction.label>виробництво го-соку</GoJuiceProduction.label>
+	<GoJuiceProduction.description>Виробляти го-джус, синтетичний препарат для підвищення бойових якостей, який покращує здатність стрільби, ближнього бою та рухів, а також притуплює біль.</GoJuiceProduction.description>
+	<GoJuiceProduction.generalRules.rulesStrings>
+		<li>subject-&gt;виробництво go-juice</li>
+		<li>subject_story-&gt;був виключений за прийом go-juice під час командних спортивних матчів</li>
+		<li>subject_story-&gt;виявлено, що go-juice значно підвищив продуктивність на шахтах і лісозаводах</li>
+		<li>subject_story-&gt;ніколи пішов на місію без го-джусу чи джаггернаута в кишені</li>
+		<li>subject_gerund-&gt;синтез го-джусу</li>
+	</GoJuiceProduction.generalRules.rulesStrings>
+	<Greatbow.label>великий лук</Greatbow.label>
+	<Greatbow.description>Створення великих луків для вбивства ворогів на великій відстані.</Greatbow.description>
+	<Greatbow.generalRules.rulesStrings>
+		<li>subject-&gt;великі луки</li>
+		<li>subject_story-&gt;випустив стрілу прямо крізь залізний шолом феодальний король</li>
+		<li>subject_story-&gt;полював на муффало заради їхнього хутра у здичавілому світі</li>
+		<li>subject_story-&gt;жив самотньо в зеленому лісі, град стріл вітав кожного, хто наближався на милю від краю</li>
+		<li>subject_gerund-&gt;виготовляв великі луки</li>
+	</Greatbow.generalRules.rulesStrings>
+	<LongBlades.label>довгі леза</LongBlades.label>
+	<LongBlades.description>Виготовляв довгі мечі та списи.</LongBlades.description>
+	<LongBlades.generalRules.rulesStrings>
+		<li>subject-&gt;середньовічна зброя</li>
+		<li>subject_story-&gt;їхав разом із П'ятою легкою кавалерією Бетадюка, коли вони завойовували сектор</li>
+		<li>subject_story-&gt;був поневолений як зброяр під ареною на планеті залізного віку</li>
+		<li>subject_story-&gt;навчав гопліти у світі війни, щоб використовувати доступ до своєї зброї</li>
+		<li>subject_gerund-&gt;ковальство середньовічної зброї</li>
+	</LongBlades.generalRules.rulesStrings>
+	<PassiveCooler.label>пасивний охолоджувач</PassiveCooler.label>
+	<PassiveCooler.description>Створюйте пасивні охолоджувачі для охолодження приміщень без використання електрики.</PassiveCooler.description>
+	<PassiveCooler.generalRules.rulesStrings>
+		<li>subject-&gt;випаровування</li>
+		<li>subject-&gt;пасивний охолоджувачі</li>
+		<li>subject_story-&gt;переїхав у спекотний тропічний світ і розробив унікальні методи збереження прохолоди</li>
+		<li>subject_story-&gt;досліджував примітивні методи охолодження приміщень у комфорті бібліотек основного світу</li>
+		<li>subject_story-&gt;помітив, що на берегах океанічної планети прохолодніше там, де бризкає море осіли</li>
+		<li>subject_gerund-&gt;створення пасивних охолоджувачів</li>
+	</PassiveCooler.generalRules.rulesStrings>
+	<Pemmican.label>пеммікан</Pemmican.label>
+	<Pemmican.description>Зробіть пеммікан, консервовану суміш м’яса та рослинних речовин, яка не псується протягом тривалого часу. Чудово підходить для подорожей.</Pemmican.description>
+	<Pemmican.generalRules.rulesStrings>
+		<li>subject-&gt;виробництво пемміканів</li>
+		<li>subject_story-&gt;опанував виробництво пемміканів під час тривалого паломництва до Шпиля планети</li>
+		<li>subject_story-&gt;вижив виключно завдяки пемміканам, коли пасажирський лайнер розбився на скляному світі</li>
+		<li>subject_story-&gt;навчав виробництво пеммікана для диких племен</li>
+		<li>subject_gerund-&gt;створення пеммікана</li>
+	</Pemmican.generalRules.rulesStrings>
+	<PenoxycylineProduction.label>виробництво пеноксициліну</PenoxycylineProduction.label>
+	<PenoxycylineProduction.description>Виробництво пеноксициліну, препарату для профілактики хвороб, який блокує чуму, малярію тощо до їх початку.</PenoxycylineProduction.description>
+	<PenoxycylineProduction.generalRules.rulesStrings>
+		<li>subject-&gt;виробництво пеноксициліну</li>
+		<li>subject_story-&gt;прочитав Об'єднаним Планетам про профілактична медицина</li>
+		<li>subject_story-&gt;був вигнаний з Доун-Фоллз як шарлатан за продаж ліків, які «нічого не роблять»</li>
+		<li>subject_story-&gt;запобігли поширенню спалаху малярії через ретельне дозування пеноксициліну</li>
+		<li>subject_gerund-&gt;синтез пеноксициліну</li>
+	</PenoxycylineProduction.generalRules.rulesStrings>
+	<PlateArmor.label>пластина броня</PlateArmor.label>
+	<PlateArmor.description>Ковальські костюми з пластинчастої броні з металу або дерева. Цей важкий обладунок помітно уповільнює рух, але захищає дуже ефективно.</PlateArmor.description>
+	<PlateArmor.generalRules.rulesStrings>
+		<li>subject-&gt;пластинчатий обладунок</li>
+		<li>subject_story-&gt;виготовлений обладунок із металобрухту, коли влада оточила [ANYPAWN_possessive] сімейну халупу</li>
+		<li>subject_story-&gt;став відомий як Зелений Сміт, коли на дерев'яних обладунках виріс мох armor</li>
+		<li>subject_story-&gt;поклав початок першому колективу зброярів у urbworld</li>
+		<li>subject_gerund-&gt;ковальській пластинчастій броні</li>
+	</PlateArmor.generalRules.rulesStrings>
+	<PsychiteRefining.label>очистці психіту</PsychiteRefining.label>
+	<PsychiteRefining.description>Переробити листя психоїду на флейк і яйо, різні форми ейфоричного психотропного наркотику.</PsychiteRefining.description>
+	<PsychiteRefining.generalRules.rulesStrings>
+		<li>subject-&gt;психіт виробництво</li>
+		<li>subject_story-&gt;використовував [ANYPAWN_possessive] роботу в університеті як прикриття для [ANYPAWN_possessive] торгівлі наркотиками</li>
+		<li>subject_story-&gt;заснував комуну, де низькі дози пластівців домішували в їжу</li>
+		<li>subject_story-&gt;проводив кампанію за легалізацію яйо на сусідньому urbworld</li>
+		<li>subject_gerund-&gt;рафінуючий психіт</li>
+	</PsychiteRefining.generalRules.rulesStrings>
+	<PsychoidBrewing.label>психоїдне пивоваріння</PsychoidBrewing.label>
+	<PsychoidBrewing.description>Приготуйте з листя психоїду легкий чай, який викликає ейфорію та звикання, біля багаття чи плити.</PsychoidBrewing.description>
+	<PsychoidBrewing.generalRules.rulesStrings>
+		<li>subject-&gt;психоїд</li>
+		<li>subject_story-&gt;приєднався до недовготривалого комуна психоїдів у культовому світі</li>
+		<li>subject_story-&gt;експериментувала з психоїдами, щоб допомогти травмованим солдатам</li>
+		<li>subject_story-&gt;легалізувала психоїдів для масового виробництва в кількох основних світах, коли [ANYPAWN_pronoun] мав на це владу</li>
+		<li>subject_gerund-&gt;назрівання психоїдів</li>
+	</PsychoidBrewing.generalRules.rulesStrings>
+	<RecurveBow.label>повторне лук</RecurveBow.label>
+	<RecurveBow.description>Створіть загнутий лук, ефективну та недорогу зброю далекого бою.</RecurveBow.description>
+	<RecurveBow.generalRules.rulesStrings>
+		<li>subject-&gt;bowyery</li>
+		<li>subject-&gt;виготовлення лука</li>
+		<li>subject_story-&gt;стежив за скаженим бумалопом протягом чотирьох днів, перш ніж убити його однією стрілою</li>
+		<li>subject_story-&gt;оселився біля тисового лісу, щоб отримати ідеальні матеріали для луків</li>
+		<li>subject_story-&gt;виростив дітей колонії як мисливців-збирачів, кожен з яких був майстром стрільця</li>
+		<li>subject_gerund-&gt;майстрування лук</li>
+	</RecurveBow.generalRules.rulesStrings>
+	<Smithing.label>ковальство</Smithing.label>
+	<Smithing.description>Будуйте кузні для виготовлення металевої зброї, наприклад ножів, гладіусів і булав. Обробляйте метал у чисту, красиву плитку для підлоги.</Smithing.description>
+	<Smithing.generalRules.rulesStrings>
+		<li>subject-&gt;ковальство</li>
+		<li>subject_story-&gt;оселився в середньовічному селі та опанував просте ремесло з металу</li>
+		<li>subject_story-&gt;будував блискучі світові кузні для реконструкції епохи Відродження гільдії</li>
+		<li>subject_gerund-&gt;ковальство</li>
+	</Smithing.generalRules.rulesStrings>
+	<Stonecutting.label>різання каменю</Stonecutting.label>
+	<Stonecutting.description>Розрізати шматки каменю на кам'яні блоки для використання в будівництві. Побудуйте красиві кам’яні плиткові підлоги або потворні бетонні доріжки.</Stonecutting.description>
+	<Stonecutting.generalRules.rulesStrings>
+		<li>subject-&gt;мурування</li>
+		<li>subject_story-&gt;був першим у лінії проектувальників храмів, усі з тими самими іменами</li>
+		<li>subject_story-&gt;розробив унікальну техніку для різання найтвердішої породи за допомогою основних інструментів</li>
+		<li>subject_story-&gt;викладення плиткою весь палац віце-короля в середньовічному світі</li>
+		<li>subject_gerund-&gt;різання каменю</li>
+		<li>subject_gerund-&gt;різання каменю</li>
+	</Stonecutting.generalRules.rulesStrings>
+	<TreeSowing.label>посів дерев</TreeSowing.label>
+	<TreeSowing.description>Посійте природні дерева місцевого біома на своїх полях.</TreeSowing.description>
+	<TreeSowing.generalRules.rulesStrings>
+		<li>subject-&gt;дерева посів</li>
+		<li>subject_story-&gt;розмножував дерева на давно мертвому планетоїді, намагаючись повернути життя</li>
+		<li>subject_story-&gt;опублікував статтю про підтримку природних екосистем</li>
+		<li>subject_story-&gt;працював у розпліднику дерев над тваринним світом</li>
+		<li>subject_gerund-&gt;посів дерев</li>
+	</TreeSowing.generalRules.rulesStrings>
+	<WakeUpProduction.label>пробудження виробництво</WakeUpProduction.label>
+	<WakeUpProduction.description>Синтезуйте wake-up, препарат для підвищення продуктивності, який замінює потребу уві сні.</WakeUpProduction.description>
+	<WakeUpProduction.generalRules.rulesStrings>
+		<li>subject-&gt;wake-up production</li>
+		<li>subject_story-&gt;намагався подолати кофеїнову залежність, приймаючи wake-up</li>
+		<li>subject_story-&gt;нарколептики та сомнамбули з ретельно визначеним часом пробуджувальні дози</li>
+		<li>subject_story-&gt;перемістили всіх на темну сторону астероїда та використовували пробудження для підтримки своїх біоритмів</li>
+		<li>subject_gerund-&gt;синтез пробудження</li>
+	</WakeUpProduction.generalRules.rulesStrings>
+</LanguageData>

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Leather_Bear.label>ведмежа шкура</Leather_Bear.label>
+	<Leather_Bear.description>Міцна пухнаста шкіра ведмедя. Порівняно з більшістю шкіри, вона значно міцніша і трохи краще регулює температуру в будь-яких умовах.</Leather_Bear.description>
+	<Leather_Bird.label>пташина шкура</Leather_Bird.label>
+	<Leather_Bird.description>Засмагла, висушена, зішкріблена шкіра птаха. Вона досить делікатна. Без пір'я вона забезпечує мало захисту від спеки або холоду.</Leather_Bird.description>
+	<Leather_Bluefur.label>синє хутро</Leather_Bluefur.label>
+	<Leather_Bluefur.description>М'яка шкура муффало. Впізнавана за характерним блакитним відтінком. Добре регулює температуру в холодному кліматі.</Leather_Bluefur.description>
+	<Leather_Camel.label>верблюжа шкіра</Leather_Camel.label>
+	<Leather_Camel.description>Загоріла, висушена, обчищена шкіра верблюда. Добре регулює температуру в спекотному кліматі.</Leather_Camel.description>
+	<Leather_Chinchilla.label>хутро шиншили</Leather_Chinchilla.label>
+	<Leather_Chinchilla.description>Вистрелена, висушена, обчищена шкіра шиншили. Відома як надзвичайно розкішне та теплоізолююче хутро, вона є винятково цінною.</Leather_Chinchilla.description>
+	<Leather_Dog.label>собача шкіра</Leather_Dog.label>
+	<Leather_Dog.description>Вистрілена, висушена, зішкріблена шкіра. Добрий традиційний матеріал для виготовлення одягу та сумок.</Leather_Dog.description>
+	<Leather_Elephant.label>шкіра слона</Leather_Elephant.label>
+	<Leather_Elephant.description>Загартована, висушена, зішкрібана шкіра слона. Хоча вона досить міцна, вона погано ізолює.</Leather_Elephant.description>
+	<Leather_Fox.label>лисиця</Leather_Fox.label>
+	<Leather_Fox.description>Шкура лисиці. Вона добре захищає від холоду і досить розкішна, за неї можна отримати високу ціну.</Leather_Fox.description>
+	<Leather_GuineaPig.label>шкіра морської свинки</Leather_GuineaPig.label>
+	<Leather_GuineaPig.description>Шматки хутра морської свинки. Воно делікатне, але розкішне.</Leather_GuineaPig.description>
+	<Leather_Heavy.label>важке хутро</Leather_Heavy.label>
+	<Leather_Heavy.description>Товста шкіра, покрита довгим, грубим шаром хутра. Зібрана з великої, витривалої тварини. Ця товста шкіра добре ізолює та захищає.</Leather_Heavy.description>
+	<Leather_Human.label>людська шкіра</Leather_Human.label>
+	<Leather_Human.description>Загоріла, висушена, обчищена людська шкіра. Більшість людей вважають цей матеріал жахливим. Дехто знаходить його захоплюючим. Хоча це пристойна шкіра, вона не захищає і не утеплює особливо добре.</Leather_Human.description>
+	<Leather_Light.label>легка шкіра</Leather_Light.label>
+	<Leather_Light.description>Легка, тонка шкіра. Ймовірно, здобута від невеликої тварини. Не така захисна, як товстіша шкіра.</Leather_Light.description>
+	<Leather_Lizard.label>шкіра ящірки</Leather_Lizard.label>
+	<Leather_Lizard.description>Загоріла шкіра холоднокровної рептилії. Шкіра ящірки досить міцна, але зовсім не зберігає тепло.</Leather_Lizard.description>
+	<Leather_Panthera.label>хутро пантери</Leather_Panthera.label>
+	<Leather_Panthera.description>М'яка пухнаста шкіра, зібрана з великої кішки. Важко пробивається і добре утеплює від тепла.</Leather_Panthera.description>
+	<Leather_Patch.label>заплаткова шкіра</Leather_Patch.label>
+	<Leather_Patch.description>Слабка тканина, створена шляхом розрізання та зшивання різних видів шкіри. Незалежно від того, який вид шкіри використовується для її створення, нерегулярні шви клаптової шкіри роблять її менш міцною та менш теплоізоляційною, ніж будь-яка цілісна шкіра.</Leather_Patch.description>
+	<Leather_Pig.label>свиняча шкіра</Leather_Pig.label>
+	<Leather_Pig.description>Загоріла, висушена, обчищена свиняча шкіра. Хоча це й пристойна шкіра, вона не забезпечує особливого захисту та теплоізоляції.</Leather_Pig.description>
+	<Leather_Plain.label>проста шкіра</Leather_Plain.label>
+	<Leather_Plain.description>Вистрілена, висушена, зішкріблена шкіра. Добрий традиційний матеріал для виготовлення одягу та сумок.</Leather_Plain.description>
+	<Leather_Rhinoceros.label>шкіра носорога</Leather_Rhinoceros.label>
+	<Leather_Rhinoceros.description>Загартована, висушена, обчищена шкіра носорога. Вона надзвичайно міцна в бою, але мало захищає від погодних умов.</Leather_Rhinoceros.description>
+	<Leather_Thrumbo.label>тримбо</Leather_Thrumbo.label>
+	<Leather_Thrumbo.description>Хутро тримбо. Розкішне та надзвичайно міцне. Використовується для найякісніших виробів завдяки своїй теплоізоляції та міцності.</Leather_Thrumbo.description>
+	<Leather_Wolf.label>вовча шкіра</Leather_Wolf.label>
+	<Leather_Wolf.description>М'яка хутряна шкіра, здобута від створіння, подібного до вовка. Її важко проколоти і вона добре захищає від холоду.</Leather_Wolf.description>
+</LanguageData>

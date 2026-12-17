@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MoodOffsetDepressive.stages.depressive.label>депресивний</MoodOffsetDepressive.stages.depressive.label>
+	<MoodOffsetDepressive.stages.depressive.description>Природне покарання за рису 'депресивний'.</MoodOffsetDepressive.stages.depressive.description>
+	<MoodOffsetOptimist.stages.optimist.label>оптиміст</MoodOffsetOptimist.stages.optimist.label>
+	<MoodOffsetOptimist.stages.optimist.description>Природний бонус від характеристики 'оптиміст'.</MoodOffsetOptimist.stages.optimist.description>
+	<MoodOffsetPessimist.stages.pessimist.label>песиміст</MoodOffsetPessimist.stages.pessimist.label>
+	<MoodOffsetPessimist.stages.pessimist.description>Природний штраф від характеристики 'песиміст'.</MoodOffsetPessimist.stages.pessimist.description>
+	<MoodOffsetSanguine.stages.sanguine.label>сангвінік</MoodOffsetSanguine.stages.sanguine.label>
+	<MoodOffsetSanguine.stages.sanguine.description>Природний бонус від характеристики 'сангвінік'.</MoodOffsetSanguine.stages.sanguine.description>
+	<MoodOffsetTorturedArtist.stages.Tortured_artist.label>мучений художник</MoodOffsetTorturedArtist.stages.Tortured_artist.label>
+	<MoodOffsetTorturedArtist.stages.Tortured_artist.description>Природний штраф від характеристики 'мучений художник'.</MoodOffsetTorturedArtist.stages.Tortured_artist.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ExecutionCut.label>поріз</ExecutionCut.label>
+	<ExecutionCut.deathMessage>{0} був страчений</ExecutionCut.deathMessage>
+	<SurgicalCut.label>хірургічний поріз</SurgicalCut.label>
+	<SurgicalCut.deathMessage>{0} помер під час операції.</SurgicalCut.deathMessage>
+</LanguageData>

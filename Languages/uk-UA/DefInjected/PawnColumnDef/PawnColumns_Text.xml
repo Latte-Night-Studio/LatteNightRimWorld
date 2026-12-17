@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ManhunterOnDamageChance.headerTip>Шанс, коли ця істота атакує, якщо їй завдано шкоди.\n\nЦей шанс збільшується до трьох разів, якщо нападник ближче.\n\nЦей шанс застосовується кожного разу, коли отримується пошкодження. Це означає, що зброя, яка стріляє повільніше та завдає більшої шкоди, з меншою ймовірністю спрацює його під час полювання.</ManhunterOnDamageChance.headerTip>
+	<ManhunterOnTameFailChance.headerTip>Імовірність того, що ця істота атакує, коли приборкувач намагається її приборкати, але не вдається.</ManhunterOnTameFailChance.headerTip>
+</LanguageData>

@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<TabBills>Рахунки</TabBills>
+	<TabGrowing>Зростання</TabGrowing>
+	<TabCharacter>Біо</TabCharacter>
+	<TabTraining>Навчання</TabTraining>
+	<TabPrisoner>В'язень</TabPrisoner>
+	<TabGuest>Гість</TabGuest>
+	<TabGear>Спорядження</TabGear>
+	<TabNeeds>Потреби</TabNeeds>
+	<TabStorage>Зберігання</TabStorage>
+	<TabShells>Снаряди</TabShells>
+	<TabHealth>Здоров'я</TabHealth>
+	<TabRace>Раса</TabRace>
+	<TabBasics>Основні відомості</TabBasics>
+	<TabStats>Статистика</TabStats>
+	<TabRecords>Записи</TabRecords>
+	<TabArt>Мистецтво</TabArt>
+	<TabSocial>Соціальні</TabSocial>
+	<TabLog>Журнал</TabLog>
+	<TabPenAnimals>Тварини</TabPenAnimals>
+	<TabPenFood>Їжа</TabPenFood>
+	<TabPenAutoCut>Автовирізати</TabPenAutoCut>
+	<TabFormingCaravan>Караван</TabFormingCaravan>
+	<TabTransporterContents>Зміст</TabTransporterContents>
+	<TabMapPortalContents>Подорож</TabMapPortalContents>
+	<TabCasketContents>Зміст</TabCasketContents>
+	<TabBookContents>Деталі</TabBookContents>
+	<TabStudyNotesContents>Вивчіть</TabStudyNotesContents>
+	<TabWindTurbineAutoCut>Автовирізати</TabWindTurbineAutoCut>
+	<AddBill>Додати рахунок</AddBill>
+	<RecipeRequiresSkills>Рецепт {0} вимагає навичок, наведених нижче. Жоден із ваших колоністів не має цих навичок, тому ніхто не зробить цей рахунок.</RecipeRequiresSkills>
+	<MinimumSkill>Мінальний навик</MinimumSkill>
+	<SuspendedCaps>ПРИЗУПИНЕНО</SuspendedCaps>
+	<BoundWorkerIs>Робітник: {1_labelShort}</BoundWorkerIs>
+	<PlantVerb>Рослина</PlantVerb>
+	<ClipboardBillNotAvailableHere>Скопійований рахунок не можна вставити сюди</ClipboardBillNotAvailableHere>
+	<ReorderBillUpTip>Перемістити вгору</ReorderBillUpTip>
+	<ReorderBillDownTip>Перемістити вниз</ReorderBillDownTip>
+	<DeleteBillTip>Видалити</DeleteBillTip>
+	<CopyBillTip>Копіювати в буфер обміну</CopyBillTip>
+	<SuspendBillTip>Призупинити</SuspendBillTip>
+	<PasteBillTip>Вставити</PasteBillTip>
+	<PasteBillTip_LimitReached>не можна додати більше</PasteBillTip_LimitReached>
+	<FinishesIn>Завершення в</FinishesIn>
+	<RecruitmentResistance>Опір</RecruitmentResistance>
+	<RecruitmentResistanceDesc>Скільки сумнівів у цього в'язня щодо приєднання до вашої фракції. Коли це досягне нуля, їх можна завербувати.</RecruitmentResistanceDesc>
+	<RecruitmentResistanceFromPawnKind>{0} базовий опір</RecruitmentResistanceFromPawnKind>
+	<PrisonerReleasePotentialRelationGains>Посилення відносин після звільнення</PrisonerReleasePotentialRelationGains>
+	<PrisonerReleaseRelationGainsDesc>Добра воля фракції, яку ви отримаєте від фракції в'язня, якщо ви його звільните. На це впливає особистість, здоров’я та психічний стан ув’язненого.</PrisonerReleaseRelationGainsDesc>
+	<PrisonBreakMTBDays>Інтервал втечі з в’язниці</PrisonBreakMTBDays>
+	<PrisonBreakMTBDaysDescription>Середня кількість днів неспання між втечами. Це залежить від настрою, рухливості, кількості дверей із в’язниці та часу, який пройшов після останньої втечі з в’язниці.\n\nЗверніть увагу, що це не включає час, проведений уві сні.</PrisonBreakMTBDaysDescription>
+	<Never>Ніколи</Never>
+	<NotWhileAsleep>Не під час сну</NotWhileAsleep>
+	<CurrentlyPrisonBreaking>Втеча зараз</CurrentlyPrisonBreaking>
+	<FactorForDoorCount>Кількість дверей</FactorForDoorCount>
+	<FactorForMovement>Переміщення</FactorForMovement>
+	<SlavePrice>Ціна раба</SlavePrice>
+	<SlavePriceDescription>Базова ринкова вартість цього раба якщо продати.</SlavePriceDescription>
+	<GetsFood>Отримує їжу</GetsFood>
+	<DoctorsCare>Догляд лікарів</DoctorsCare>
+	<GetsMedicine>Отримує ліки</GetsMedicine>
+	<ShouldTryToRecruit>Спроба завербувати</ShouldTryToRecruit>
+	<ConsideredGuilty>Вважається винним (закінчується в {0})</ConsideredGuilty>
+	<ConsideredGuiltyNoTimer>Вважається винним</ConsideredGuiltyNoTimer>
+	<LastRecruitment>Зменшення останнього опору</LastRecruitment>
+	<LastRecruitmentDescription>Наскільки опір {0_nameDef} було зменшено на {1}, коли {0_pronoun} був востаннє завербований.</LastRecruitmentDescription>
+	<OpinionOfRecruiter>Думка вербувальника</OpinionOfRecruiter>
+	<RecruiterNegotiationAbility>Здатність вербувальника вести переговори</RecruiterNegotiationAbility>
+	<NonRecruitable>Непохитна відданість</NonRecruitable>
+	<NonRecruitableTip>Цей ув'язнений настільки непохитно відданий своєму дому, що повністю відмовляється бути вербованим.</NonRecruitableTip>
+	<MedicineQualityDescriptionPrisoner>Який тип цьому в’язню можна дати ліки.</MedicineQualityDescriptionPrisoner>
+	<MoveSpeed>Швидкість пересування</MoveSpeed>
+	<Efficiency>Ефективність</Efficiency>
+	<PartEfficiency>Ефективність частини</PartEfficiency>
+	<BodyPartEfficiency>Ефективність частини тіла</BodyPartEfficiency>
+	<MissingBodyPart>Зникне</MissingBodyPart>
+	<DestroyedBodyPart>Знищено</DestroyedBodyPart>
+	<ShatteredBodyPart>Роздроблено</ShatteredBodyPart>
+	<RemovedBodyPart>Видалено</RemovedBodyPart>
+	<Healthy>Здоровий</Healthy>
+	<InPain>Біль</InPain>
+	<PainLevel>Біль</PainLevel>
+	<Injured>Поранений</Injured>
+	<UntendedInjury>невиліковна травма</UntendedInjury>
+	<NoHealthConditions>без стану здоров'я</NoHealthConditions>
+	<WholeBody>Все тіло</WholeBody>
+	<DataProcessing>Обробка даних</DataProcessing>
+	<Communication>Зв'язок</Communication>
+	<Affects>Вплив</Affects>
+	<BleedingRate>Кровотеча</BleedingRate>
+	<TimeToDeath>смерть у {0}</TimeToDeath>
+	<WontBleedOutSoon>без безпосередньої небезпеки</WontBleedOutSoon>
+	<HealthOverview>Огляд</HealthOverview>
+	<MedicalOperationsShort>Операції</MedicalOperationsShort>
+	<MedicalOperationsMechanoidsShort>Модифікації</MedicalOperationsMechanoidsShort>
+	<MedicalOperations>Медичні операції</MedicalOperations>
+	<Amputate>ампутація</Amputate>
+	<HarvestOrgan>збір</HarvestOrgan>
+	<RemoveOrgan>видалити</RemoveOrgan>
+	<MemoryLower>пам'ять</MemoryLower>
+	<SocialInteractionsLower>соціальні взаємодії</SocialInteractionsLower>
+	<HungerRate>Рівень голоду</HungerRate>
+	<FoodConsumption>Їжа споживання</FoodConsumption>
+	<Tiredness>Втома</Tiredness>
+	<PainFactor>Біль</PainFactor>
+	<PreventsInfection>Запобігає інфекції</PreventsInfection>
+	<AllowSelfTend>Дозволити самообслуговування</AllowSelfTend>
+	<AllowSelfTendTip>{0} з увімкненим самообслуговуванням автоматично доглядати за собою на місці за {1} нормальної ефективності.</AllowSelfTendTip>
+	<DeathIn>смерть у {0}</DeathIn>
+	<AllowMedicine>Дозволити ліки</AllowMedicine>
+	<MedicineQualityDescription>Які ліки можна призначати цьому особа.</MedicineQualityDescription>
+	<FoodRestrictionDescription>Який тип їжі можна давати цій людині.</FoodRestrictionDescription>
+	<None>Немає</None>
+	<VeryPoor>Дуже погано</VeryPoor>
+	<Poor>Погано</Poor>
+	<Weakened>Ослаблений</Weakened>
+	<GoodCondition>Гаразд</GoodCondition>
+	<Enhanced>Покращений</Enhanced>
+	<SeriouslyImpaired>Серйозні порушення</SeriouslyImpaired>
+	<Impaired>Порушення</Impaired>
+	<SlightlyImpaired>Незначні порушення</SlightlyImpaired>
+	<NoPain>Немає</NoPain>
+	<LittlePain>Мало</LittlePain>
+	<MediumPain>Середній</MediumPain>
+	<SeverePain>Важко</SeverePain>
+	<ExtremePain>Надзвичайно</ExtremePain>
+	<Trainability>Можливість для навчання</Trainability>
+	<CannotTrainNotSmartEnough>Потрібна {0} здатність до навчання.</CannotTrainNotSmartEnough>
+	<CannotTrainTooSmall>{0} занадто малий, щоб навчити цьому.</CannotTrainTooSmall>
+	<TrainingNeedsPrerequisite>Потрібна передумова: {0}</TrainingNeedsPrerequisite>
+	<Kidnapped>Викрадено</Kidnapped>
+	<Lent>Надано {FACTION_name}, повертається в {1}</Lent>
+	<Missing>Відсутній</Missing>
+	<Slave>раб</Slave>
+	<FactionLeader>Лідер фракції</FactionLeader>
+	<OpinionOf>Думка {0}</OpinionOf>
+	<SomeonesOpinionOfMe>{0}думка про мене</SomeonesOpinionOfMe>
+	<IAmDead>Я мертв</IAmDead>
+	<IAmPsychopath>Я психопат</IAmPsychopath>
+	<OverallArmor>Загалом броня</OverallArmor>
+	<MassCarried>Маса, що переноситься: {0} / {1} кг</MassCarried>
+	<ComfyTemperatureRange>Діапазон комфортних температур</ComfyTemperatureRange>
+	<ArmorBlunt>Тупий</ArmorBlunt>
+	<ArmorSharp>Гострий</ArmorSharp>
+	<ArmorHeat>Тепло</ArmorHeat>
+	<ShowAll>Показати все</ShowAll>
+	<ShowCombat>Показати бойові дії</ShowCombat>
+	<ShowSocial>Показати соціальні</ShowSocial>
+	<NoRecentEntries>немає останніх записів</NoRecentEntries>
+	<CopyLogTip>Скопіювати журнал до буфер обміну.</CopyLogTip>
+	<FormingCaravanStatus_GatheringAnimals>Збір тварин</FormingCaravanStatus_GatheringAnimals>
+	<FormingCaravanStatus_GatheringAnimals_Pause>Збір тварин (очікування)</FormingCaravanStatus_GatheringAnimals_Pause>
+	<FormingCaravanStatus_GatheringItems>Збір предметів</FormingCaravanStatus_GatheringItems>
+	<FormingCaravanStatus_GatheringItems_Pause>Збір предметів (очікування)</FormingCaravanStatus_GatheringItems_Pause>
+	<FormingCaravanStatus_GatheringDownedPawns>Збір збитих людей</FormingCaravanStatus_GatheringDownedPawns>
+	<FormingCaravanStatus_GatheringDownedPawns_Pause>Збір збитих людей (очікування)</FormingCaravanStatus_GatheringDownedPawns_Pause>
+	<FormingCaravanStatus_Leaving>Відхід</FormingCaravanStatus_Leaving>
+	<FormingCaravanStatus_Leaving_Pause>Відхід (очікування)</FormingCaravanStatus_Leaving_Pause>
+	<FormingCaravanStatus_Waiting>Очікування</FormingCaravanStatus_Waiting>
+	<CaravanMembers>Учасники</CaravanMembers>
+	<CaravanAnimals>Тварини</CaravanAnimals>
+	<ItemsToLoad>Завантажити</ItemsToLoad>
+	<LoadedItems>Завантажено</LoadedItems>
+	<PackAnimalsCountLower>вьючні тварини</PackAnimalsCountLower>
+	<InMentalStateCountLower>психічно зламаний</InMentalStateCountLower>
+	<RemoveSliderText>Видалити {{0}}x {0}</RemoveSliderText>
+	<ContainedItems>Включені предмети</ContainedItems>
+	<ConfirmRemoveItemDialog>Ви справді хочете видалити {0}?</ConfirmRemoveItemDialog>
+	<DismissQuest>Відхилити цей квест і перемістити його на вкладку історії.\n\nКвест можна скасувати в будь-який час. Його дія та термін придатності діятимуть у звичайному режимі. Ви не отримуватимете сповіщень про відхилені квести.</DismissQuest>
+	<UnDismissQuest>Скасувати цей квест.\n\nКвест буде повернено на доступну або активну вкладку, а сповіщення буде знову ввімкнено.</UnDismissQuest>
+	<QuestDismissed>Цей квест тут, тому що його відхилено.\n\nВи можете скасувати його, доки не закінчується.</QuestDismissed>
+	<DeleteQuest>Видалити цей квест і видалити його зі списку квестів назавжди.</DeleteQuest>
+	<PenFoodTab_NotEnclosed>додайте маркер ручки, щоб обчислити інформацію про їжу</PenFoodTab_NotEnclosed>
+	<PenFoodTab_StockpileTotal>Поживність у запасах</PenFoodTab_StockpileTotal>
+	<PenFoodTab_StockpileTotalDescription>Загальна поживність запасів їжі в загоні.</PenFoodTab_StockpileTotalDescription>
+	<PenFoodTab_StockpileEmptyDays>Дні до виснаження запасів</PenFoodTab_StockpileEmptyDays>
+	<PenFoodTab_StockpileEmptyDaysDescription>Споживання поживних речовин перевищує швидкість росту поживних речовин у цьому загоні. Тварини зрештою з’їдять всю накопичену їжу та помруть від голоду.</PenFoodTab_StockpileEmptyDaysDescription>
+	<PenFoodTab_AnimalType>Тип тварин</PenFoodTab_AnimalType>
+	<PenFoodTab_Count>Кількувати</PenFoodTab_Count>
+	<PenFoodTab_CurrentDay>Сьогодні</PenFoodTab_CurrentDay>
+	<PenFoodTab_Nutrition_Unit>харчування</PenFoodTab_Nutrition_Unit>
+	<PenFoodTab_NutritionPerDay_Unit>за день</PenFoodTab_NutritionPerDay_Unit>
+	<PenFoodTab_AddAnimal>Примусово виставляти тварину...</PenFoodTab_AddAnimal>
+	<PenFoodTab_NaturalNutritionGrowthRate>Зростання поживних речовин</PenFoodTab_NaturalNutritionGrowthRate>
+	<PenFoodTab_GrowthPerSeason>Зростання за сезон</PenFoodTab_GrowthPerSeason>
+	<PenFoodTab_TotalNutritionConsumptionRate>Споживання поживних речовин</PenFoodTab_TotalNutritionConsumptionRate>
+	<PenFoodTab_NaturalNutritionGrowthRateDescription>Середня поживна норма, яку забезпечують їстівні рослини в цьому загоні.</PenFoodTab_NaturalNutritionGrowthRateDescription>
+	<PenFoodTab_NutritionConsumptionDescription>Поживна речовина необхідні тваринам, які зараз перебувають у цьому загоні.\n\nЩоб отримати більше їжі, розширте загін, щоб охопити більше диких рослин, або доставте до загону запаси їжі, як-от сінник.</PenFoodTab_NutritionConsumptionDescription>
+	<PenFoodTab_NaturalNutritionGrowthRateSeasonal>Примітка: Швидкість росту рослин змінюється залежно від пори року, погоди, крадіжок дикими тваринами та інших факторів. Ці розрахунки є приблизними.</PenFoodTab_NaturalNutritionGrowthRateSeasonal>
+	<PenFoodTab_NutritionConsumedPerDay_ColumLabel>Загальне споживання</PenFoodTab_NutritionConsumedPerDay_ColumLabel>
+	<PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>Загальне харчування, яке споживатиметься щодня кожним типом тварин у цьому загоні.</PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>
+	<PenFoodTab_NutritionConsumedPerDay>Денне споживання на {ANIMALDEF_label}</PenFoodTab_NutritionConsumedPerDay>
+	<PenFoodTab_NutritionConsumedEachAnimalLabel>кожен {CONSUMEDAMOUNT}</PenFoodTab_NutritionConsumedEachAnimalLabel>
+	<PenFoodTab_AnimalTypeAnimalCapacity>Кількість, яка може підтримуватися без інших тварин у загоні</PenFoodTab_AnimalTypeAnimalCapacity>
+	<PenFoodTab_EdibleNow>Їстівні зараз</PenFoodTab_EdibleNow>
+	<PenAutoCut_EnabledCheckbox>Автоматично зрізати рослини в ручці</PenAutoCut_EnabledCheckbox>
+	<PenAutoCut_EnabledCheckboxTip>Автоматично позначати певні неїстівні рослини для зрізання. Це звільняє місце для росту їстівних рослин, які потім можуть їсти ваші тварини.\n\nЦе автоматичне позначення відбувається періодично та стосується лише певних рослин.\n\nЦе працює, лише якщо загін закритий.</PenAutoCut_EnabledCheckboxTip>
+	<AutocutUnenclosedPen>Загон не зачинений</AutocutUnenclosedPen>
+	<AutocutUnenclosedPenTip>Загон зараз не зачинений, тому автоматичне вирізання не буде відбуваються.</AutocutUnenclosedPenTip>
+	<WindTurbineAutoCut_EnabledCheckbox>Заводи з автоматичного блокування</WindTurbineAutoCut_EnabledCheckbox>
+	<StudyNotesTab_StudyProgress>Прогрес дослідження</StudyNotesTab_StudyProgress>
+	<StudyNotesTab_StudyProgressOngoing>Триває</StudyNotesTab_StudyProgressOngoing>
+	<StudyNotesTab_StudyProgressCompleted>Завершено</StudyNotesTab_StudyProgressCompleted>
+	<StudyNotesTab_ToggleStudy>Перемкнути дослідження</StudyNotesTab_ToggleStudy>
+	<StudyNotesTab_NoDiscoveries>Поки що немає відкриттів</StudyNotesTab_NoDiscoveries>
+</LanguageData>

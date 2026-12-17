@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AttemptRecruit.label>рекрут</AttemptRecruit.label>
+	<AttemptRecruit.description>Наглядачі спробують завербувати в'язня. Якщо в'язень усе ще чинить опір, наглядачі поговорять з ними, щоб зменшити його.</AttemptRecruit.description>
+	<Execution.label>виконувати</Execution.label>
+	<Execution.description>Наглядач страчує в'язня на місці, розрізаючи. Це може вплинути на настрій інших ув'язнених і колоністів.</Execution.description>
+	<MaintainOnly.label>лише підтримувати</MaintainOnly.label>
+	<MaintainOnly.description>Просто нагодуйте в’язня та забезпечте його базові потреби, не вдаючись до будь-якої іншої взаємодії.</MaintainOnly.description>
+	<ReduceResistance.label>тільки зменшити опір</ReduceResistance.label>
+	<ReduceResistance.description>Якщо в'язень усе ще чинить опір, наглядачі поговорять з ними, щоб зменшити його. Жодних спроб вербувати не буде.</ReduceResistance.description>
+	<Release.label>реліз</Release.label>
+	<Release.description>Наглядач відпустить в'язня.</Release.description>
+</LanguageData>

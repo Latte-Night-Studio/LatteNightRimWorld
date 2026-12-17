@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BerserkMechanoid.label>судження про агресію скрембль</BerserkMechanoid.label>
+	<BerserkMechanoid.baseInspectLine>судження про агресію скрембловані</BerserkMechanoid.baseInspectLine>
+	<CocoonDisturbed.label>кокон потривожено</CocoonDisturbed.label>
+	<CocoonDisturbed.baseInspectLine>Розлючений: кокон потривожено</CocoonDisturbed.baseInspectLine>
+	<Manhunter.label>людожер</Manhunter.label>
+	<Manhunter.baseInspectLine>Божевілля: людожер</Manhunter.baseInspectLine>
+	<Manhunter.beginLetter>{0} став людожером!</Manhunter.beginLetter>
+	<Manhunter.recoveryMessage>{0} більше не полює на людей.</Manhunter.recoveryMessage>
+	<ManhunterPermanent.label>людожер</ManhunterPermanent.label>
+	<ManhunterPermanent.baseInspectLine>Божевілля: людожер</ManhunterPermanent.baseInspectLine>
+	<ManhunterPermanent.beginLetter>{0} став людожером!</ManhunterPermanent.beginLetter>
+	<ManhunterPermanent.recoveryMessage>{0} більше не полює на людей.</ManhunterPermanent.recoveryMessage>
+	<PanicFlee.label>панічна втеча</PanicFlee.label>
+	<PanicFlee.baseInspectLine>Психічний стан: втеча в паніці</PanicFlee.baseInspectLine>
+	<PanicFlee.beginLetter>{0} означає втечу в паніці.</PanicFlee.beginLetter>
+	<PanicFlee.beginLetterLabel>втікати</PanicFlee.beginLetterLabel>
+	<PanicFlee.recoveryMessage>{0} більше не втікає в паніка.</PanicFlee.recoveryMessage>
+	<Roaming.label>роумінг</Roaming.label>
+	<Roaming.baseInspectLine>Психічний стан: Роумінг</Roaming.baseInspectLine>
+	<SocialFighting.label>соціальна сварка</SocialFighting.label>
+	<SocialFighting.baseInspectLine>Психічний стан: Соціальна сварка</SocialFighting.baseInspectLine>
+	<WanderConfused.label>спантеличене блукання</WanderConfused.label>
+	<WanderConfused.baseInspectLine>Психічний стан: збентежене і блукає</WanderConfused.baseInspectLine>
+	<WanderConfused.beginLetter>{0} зламався і блукає збентежений.</WanderConfused.beginLetter>
+	<WanderConfused.beginLetterLabel>збентеження</WanderConfused.beginLetterLabel>
+	<WanderConfused.recoveryMessage>{0} більше не збентежений.</WanderConfused.recoveryMessage>
+</LanguageData>

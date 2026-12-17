@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<DebugBad.stages.debug_bad_thought.label>відлагодити погану думку</DebugBad.stages.debug_bad_thought.label>
+	<DebugBad.stages.debug_bad_thought.description>Тестова думка для налагодження.</DebugBad.stages.debug_bad_thought.description>
+	<DebugGood.stages.debug_good_thought.label>відлагодити хорошу думку</DebugGood.stages.debug_good_thought.label>
+	<DebugGood.stages.debug_good_thought.description>Тестова думка для налагодження.</DebugGood.stages.debug_good_thought.description>
+</LanguageData>

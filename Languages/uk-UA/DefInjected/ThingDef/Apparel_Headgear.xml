@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Apparel_AdvancedHelmet.label>шолом протиповітряної оборони</Apparel_AdvancedHelmet.label>
+	<Apparel_AdvancedHelmet.description>Легкий бойовий шолом з складним дизайном, посилений пласт-сталлю. Не ефективний проти тупої зброї.</Apparel_AdvancedHelmet.description>
+	<Apparel_ArmorHelmetRecon.label>шолом розвідника</Apparel_ArmorHelmetRecon.label>
+	<Apparel_ArmorHelmetRecon.description>Високотехнологічний броньований шолом з вбудованим комп’ютером стану та захисною пластеєвою пластиною.\n\nБроня такого типу часто використовується імперськими розвідувальними загонами або поліцією з блискучих світів.</Apparel_ArmorHelmetRecon.description>
+	<Apparel_BowlerHat.label>кобила</Apparel_BowlerHat.label>
+	<Apparel_BowlerHat.description>Приваблива капелюх, який створює трохи міський, люблячий гроші стиль. Покращує соціальний вплив.</Apparel_BowlerHat.description>
+	<Apparel_ClothMask.label>маска для обличчя</Apparel_ClothMask.label>
+	<Apparel_ClothMask.description>Шматок тканини, який покриває рот і ніс носія кількома шарами текстилю. Він надзвичайно ефективний у зменшенні впливу екологічних токсинів.</Apparel_ClothMask.description>
+	<Apparel_CowboyHat.label>ковбойський капелюх</Apparel_CowboyHat.label>
+	<Apparel_CowboyHat.description>Стильний та водночас міцний, цей капелюх захищає від сонця та дощу - і додає кожному, хто його носить, трохи додаткового шарму. Це найважливіша частина традиційного західного вбрання.</Apparel_CowboyHat.description>
+	<Apparel_HatHood.label>капюшон</Apparel_HatHood.label>
+	<Apparel_HatHood.description>Наметний капюшон, який покриває голову та вуха.</Apparel_HatHood.description>
+	<Apparel_PowerArmorHelmet.label>морський шолом</Apparel_PowerArmorHelmet.label>
+	<Apparel_PowerArmorHelmet.description>Морський броньовий шолом з вбудованим комп'ютером стану та багатошаровими пластоплетеними пластинами.\n\nБроня такого типу часто використовується морськими піхотинцями для швидких вторгнень у космосі.</Apparel_PowerArmorHelmet.description>
+	<Apparel_PsychicFoilHelmet.label>шолом проти психічних впливів</Apparel_PsychicFoilHelmet.label>
+	<Apparel_PsychicFoilHelmet.description>Тонкий шолом, що містить тонко налаштовані листи психічно-поглинаючої фольги. Зменшує вплив психічних хвиль.</Apparel_PsychicFoilHelmet.description>
+	<Apparel_SimpleHelmet.label>простий шолом</Apparel_SimpleHelmet.label>
+	<Apparel_SimpleHelmet.description>Простий шолом, який забезпечує помірний захист від колючих атак. Не ефективний проти тупої зброї.</Apparel_SimpleHelmet.description>
+	<Apparel_TribalHeaddress.label>племінний головний убір</Apparel_TribalHeaddress.label>
+	<Apparel_TribalHeaddress.description>Елегантний традиційний одяг, часто з релігійним значенням. Покращує соціальний вплив.</Apparel_TribalHeaddress.description>
+	<Apparel_Tuque.label>шапка</Apparel_Tuque.label>
+	<Apparel_Tuque.description>М'яка, товста шапка. Чудово підходить для того, щоб зігрітися взимку.</Apparel_Tuque.description>
+	<Apparel_WarMask.label>військова маска</Apparel_WarMask.label>
+	<Apparel_WarMask.description>Мистецьки лякаюча військова маска. Вона приховує обличчя носія і робить його більш впевненим.</Apparel_WarMask.description>
+	<Apparel_WarVeil.label>вуаль</Apparel_WarVeil.label>
+	<Apparel_WarVeil.description>Шматок тканини, який закриває обличчя носія.</Apparel_WarVeil.description>
+</LanguageData>

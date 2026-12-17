@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bite.label>укус</Bite.label>
+	<Blunt.label>тупий</Blunt.label>
+	<Cut.label>поріз</Cut.label>
+	<Demolish.label>зруйнувати</Demolish.label>
+	<KickMaterialInEyes.label>штовхати матеріал в очі</KickMaterialInEyes.label>
+	<Poke.label>тикати</Poke.label>
+	<Scratch.label>подряпина</Scratch.label>
+	<ScratchToxic.label>токсична подряпина</ScratchToxic.label>
+	<Stab.label>нож</Stab.label>
+	<ToxicBite.label>токсичний укус</ToxicBite.label>
+</LanguageData>

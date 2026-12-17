@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AnimalAdult.label>дорослий</AnimalAdult.label>
+	<AnimalBaby.label>дитина</AnimalBaby.label>
+	<AnimalBabyTiny.label>дитина</AnimalBabyTiny.label>
+	<AnimalJuvenile.label>молодший</AnimalJuvenile.label>
+	<EusocialInsectAdult.label>дорослий</EusocialInsectAdult.label>
+	<EusocialInsectJuvenile.label>незрілий</EusocialInsectJuvenile.label>
+	<EusocialInsectLarva.label>личинка</EusocialInsectLarva.label>
+	<HumanlikeAdult.label>дорослий</HumanlikeAdult.label>
+	<HumanlikeBaby.label>дитина</HumanlikeBaby.label>
+	<HumanlikeBaby.customMoodTipString>Настрій показує, наскільки хтось щасливий або напружений. Діти зі зниженим настроєм частіше плачуть, тоді як діти з піднесеним настроєм частіше хихікають.</HumanlikeBaby.customMoodTipString>
+	<HumanlikeChild.label>дитиною</HumanlikeChild.label>
+	<HumanlikeTeenager.label>підліток</HumanlikeTeenager.label>
+	<HumanlikeTeenager.adjective>підліток</HumanlikeTeenager.adjective>
+	<MechanoidFullyFormed.label>повністю сформований</MechanoidFullyFormed.label>
+</LanguageData>

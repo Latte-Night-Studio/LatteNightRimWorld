@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GlobalUtility.rulePack.rulesFiles>
+		<li>RomanNumeral-&gt;Слова/Різне/Числа_МаліРимські</li>
+		<li>Direction-&gt;Слова/Прикметники/СторониСвіту</li>
+		<li>Letter-&gt;ЧастиниСлів/ВеликіЛітери</li>
+		<li>SylE-&gt;ЧастиниСлів/Складові_Англійські</li>
+		<li>SylG-&gt;ЧастиниСлів/Складові_Галісійські</li>
+		<li>SylB-&gt;ЧастиниСлів/Складові_Візантійські</li>
+		<li>SylP-&gt;ЧастиниСлів/Складові_Свинячі</li>
+		<li>Color-&gt;Слова/Іменники/Кольори</li>
+		<li>ColorBadass-&gt;Слова/Іменники/Кольори_Круті</li>
+		<li>Vegetable-&gt;Слова/Іменники/Овочі</li>
+		<li>Game-&gt;Слова/Іменники/Ігри</li>
+		<li>Animal-&gt;Слова/Іменники/Тварини</li>
+		<li>AnimalBadass-&gt;Слова/Іменники/Тварини_Круті</li>
+		<li>AnimalGroup-&gt;Слова/Іменники/ГрупиТварин</li>
+		<li>Weapon-&gt;Слова/Іменники/Зброя</li>
+		<li>TerrainFeature-&gt;Слова/Іменники/Рельєф</li>
+		<li>NaturalObject-&gt;Слова/Іменники/ПриродніОб'єкти</li>
+		<li>TreeType-&gt;Слова/Іменники/ВидиДерев</li>
+		<li>PersonJob-&gt;Слова/Іменники/Люди_Професії</li>
+		<li>PersonFamily-&gt;Слова/Іменники/Люди_Сім'я</li>
+		<li>PersonAlly-&gt;Слова/Іменники/Люди_Союзники</li>
+		<li>PersonBadass-&gt;Слова/Іменники/Люди_Круті</li>
+		<li>Enemy-&gt;Слова/Іменники/Вороги</li>
+		<li>Apparel-&gt;Слова/Іменники/Одяг</li>
+		<li>Gore-&gt;Слова/Іменники/Кровопролиття</li>
+		<li>Mechanoid-&gt;Слова/Іменники/Механоїд</li>
+		<li>ConceptPositive-&gt;Слова/Іменники/Позитивні_Концепції</li>
+		<li>ConceptBadass-&gt;Слова/Іменники/Круті_Концепції</li>
+		<li>ConceptAngsty-&gt;Слова/Іменники/Тривожні_Концепції</li>
+		<li>Community-&gt;Слова/Іменники/Спільноти</li>
+		<li>BodyPart-&gt;Слова/Іменники/Частини_Тіла</li>
+		<li>AdjectiveLarge-&gt;Слова/Прикметники/Великі</li>
+		<li>AdjectiveBadass-&gt;Слова/Прикметники/Круті</li>
+		<li>AdjectiveAngsty-&gt;Слова/Прикметники/Тривожні</li>
+		<li>AdjectiveFriendly-&gt;Слова/Прикметники/Дружні</li>
+		<li>AdjectiveNatural-&gt;Слова/Прикметники/Природні</li>
+		<li>VerbFriendly-&gt;Слова/Дієслова/Дружні</li>
+		<li>PersonalCharacteristic-&gt;Слова/Іменники/Особистісні_Характеристики</li>
+	</GlobalUtility.rulePack.rulesFiles>
+	<GlobalUtility.rulePack.rulesStrings>
+		<li>Trans-&gt;з</li>
+		<li>Trans-&gt;для</li>
+		<li>Trans-&gt;за</li>
+		<li>Trans-&gt;з</li>
+		<li>Character(p=6)-&gt;[PersonJob]</li>
+		<li>Character(p=4)-&gt;[Animal]</li>
+		<li>Character(p=3)-&gt;[Enemy]</li>
+		<li>Character-&gt;[Mechanoid]</li>
+		<li>Quantity_adjphrase-&gt;два</li>
+		<li>Quantity_adjphrase-&gt;три</li>
+		<li>Quantity_adjphrase-&gt;чотири</li>
+		<li>Quantity_adjphrase-&gt;п’ять</li>
+		<li>Quantity_adjphrase-&gt;шість</li>
+		<li>Quantity_adjphrase-&gt;сім</li>
+		<li>Quantity_adjphrase-&gt;вісім</li>
+		<li>Quantity_adjphrase-&gt;дев’ять</li>
+		<li>Quantity_adjphrase-&gt;десять</li>
+		<li>Quantity_adjphrase-&gt;кілька</li>
+		<li>Quantity_adjphrase-&gt;група</li>
+		<li>Quantity_adjphrase-&gt;велика група</li>
+		<li>Quantity_adjphrase-&gt;дюжина</li>
+		<li>Quantity_adjphrase-&gt;сотні</li>
+		<li>Quantity_adjphrase-&gt;тисяча</li>
+		<li>Quantity_adjphrase-&gt;тисячі</li>
+		<li>Shape-&gt;трикутник</li>
+		<li>Shape-&gt;квадрат</li>
+		<li>Shape-&gt;прямокутник</li>
+		<li>Shape-&gt;конус</li>
+		<li>Shape-&gt;лінія</li>
+		<li>Shape-&gt;серце</li>
+		<li>Shape-&gt;зірка</li>
+		<li>Shape-&gt;коло</li>
+		<li>Shape-&gt;еліпс</li>
+		<li>AdjectiveAny-&gt;[AdjectiveBadass]</li>
+		<li>AdjectiveAny-&gt;[AdjectiveAngsty]</li>
+		<li>AdjectiveAny-&gt;[AdjectiveFriendly]</li>
+		<li>AdjectiveAny-&gt;[AdjectiveNatural]</li>
+		<li>ConceptAny-&gt;[ConceptPositive]</li>
+		<li>ConceptAny-&gt;[ConceptBadass]</li>
+		<li>ConceptAny-&gt;[ConceptAngsty]</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;геніталії</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;пубічне волосся</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;волосся на тілі</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;звички у туалеті</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;сексуальна спритність</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;сексуальні вподобання</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;сексуальний досвід</li>
+	</GlobalUtility.rulePack.rulesStrings>
+	<TalkTopicsUtility.rulePack.rulesStrings>
+		<li>TalkTopicAny-&gt;[TalkTopicLight]</li>
+		<li>TalkTopicAny-&gt;[TalkTopicHeavy]</li>
+		<li>TalkTopicHeavy-&gt;[talktopicheavyfile]</li>
+		<li>TalkTopicHeavy(p=0.08)-&gt;зв'язок між [talktopicheavyfile] і [talktopicheavyfile]</li>
+		<li>TalkTopicHeavy(p=0.08)-&gt;зв'язок між [talktopicheavyfile] і [talktopicheavyfile]</li>
+		<li>TalkTopicHeavy(p=0.08)-&gt;взаємини між [talktopicheavyfile] і [talktopicheavyfile]</li>
+		<li>TalkTopicLight(p=25)-&gt;[talktopiclightfile]</li>
+		<li>TalkTopicLight-&gt;[Vegetable]s</li>
+		<li>TalkTopicLight-&gt;їсти [Vegetable]s</li>
+		<li>TalkTopicLight-&gt;готувати з [Vegetable]s</li>
+		<li>TalkTopicLight-&gt;[Game]</li>
+		<li>TalkTopicLight-&gt;грати [Game]</li>
+		<li>TalkTopicLight-&gt;практикувати [Game]</li>
+		<li>TalkTopicLight-&gt;вчитися [Game]</li>
+		<li>TalkTopicLight-&gt;[Animal]s</li>
+		<li>TalkTopicLight-&gt;тренування [Animal]s</li>
+		<li>TalkTopicLight-&gt;приручення [Animal]s</li>
+		<li>TalkTopicLight-&gt;бої [Animal]s</li>
+		<li>TalkTopicLight-&gt;божевільний [Animal]s</li>
+		<li>TalkTopicLight-&gt;[Weapon]s</li>
+		<li>TalkTopicLight-&gt;використання [Weapon]s</li>
+		<li>TalkTopicLight-&gt;практика з [Weapon]s</li>
+		<li>TalkTopicLight-&gt;[TerrainFeature]s</li>
+		<li>TalkTopicLight-&gt;[NaturalObject]s</li>
+		<li>TalkTopicLight-&gt;[TreeType] дерева</li>
+		<li>TalkTopicLight-&gt;[PersonJob]s</li>
+		<li>TalkTopicLight-&gt;дружній [PersonJob]s</li>
+		<li>TalkTopicLight-&gt;ворожий [PersonJob]s</li>
+		<li>TalkTopicLight-&gt;[Enemy]s</li>
+		<li>TalkTopicLight-&gt;бійка [Enemy]s</li>
+		<li>TalkTopicLight-&gt;[Apparel]s</li>
+		<li>TalkTopicLight-&gt;носіння [Apparel]s</li>
+		<li>TalkTopicLight-&gt;виготовлення [Apparel]s</li>
+		<li>talktopicheavyfile(p=0.15)-&gt;секс</li>
+		<li>talktopicheavyfile(p=0.15)-&gt;спокушання</li>
+		<li>talktopicheavyfile(p=0.15)-&gt;тваринна сексуальність</li>
+		<li>talktopicheavyfile(p=0.15)-&gt;сексуальні фетиші</li>
+	</TalkTopicsUtility.rulePack.rulesStrings>
+</LanguageData>

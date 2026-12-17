@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AttackedMember.label>напав на учасника</AttackedMember.label>
+	<FriendlyExitedMapTended.label>піклувався про учасника</FriendlyExitedMapTended.label>
+	<GuiltyPrisonerDied.label>винний в'язень помер</GuiltyPrisonerDied.label>
+	<InnocentPrisonerDied.label>невинний в'язень помер</InnocentPrisonerDied.label>
+	<MemberCaptured.label>учасник полонений</MemberCaptured.label>
+	<MemberCrushed.label>учасник розчавлений</MemberCrushed.label>
+	<MemberExitedMapHealthy.label>учасник вийшов з карти здоровий</MemberExitedMapHealthy.label>
+	<MemberKilled.label>учасника вбито</MemberKilled.label>
+	<MemberNeutrallyDied.label>учасника помер</MemberNeutrallyDied.label>
+	<MemberSold.label>учасника продано</MemberSold.label>
+	<MemberStripped.label>учасника роздягли</MemberStripped.label>
+	<PerformedHarmfulSurgery.label>шкідлива операція на учаснику</PerformedHarmfulSurgery.label>
+	<PrisonerDied.label>в'язень помер</PrisonerDied.label>
+	<UsedHarmfulItem.label>постраждалий учасник</UsedHarmfulItem.label>
+	<XenogermAbsorbed.label>Ксенобактер члена поглинено</XenogermAbsorbed.label>
+</LanguageData>

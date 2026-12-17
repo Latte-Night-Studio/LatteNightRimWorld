@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Age.label>вік</Age.label>
+	<AllowedArea.label>дозволена зона</AllowedArea.label>
+	<AllowedAreaWide.label>дозволена зона</AllowedAreaWide.label>
+	<Carry.label>носити</Carry.label>
+	<DrugPolicy.label>політика щодо ліків</DrugPolicy.label>
+	<FoodRestriction.label>політика щодо харчування</FoodRestriction.label>
+	<HostilityResponse.headerTip>Реакція на ворожість</HostilityResponse.headerTip>
+	<Label.label>назва</Label.label>
+	<Label.headerTip>Назва</Label.headerTip>
+	<LabelShortWithIcon.label>назва</LabelShortWithIcon.label>
+	<LabelShortWithIcon.headerTip>Назва</LabelShortWithIcon.headerTip>
+	<LabelWithIcon.label>назва</LabelWithIcon.label>
+	<LabelWithIcon.headerTip>Назва</LabelWithIcon.headerTip>
+	<Master.label>майстер</Master.label>
+	<MedicalCare.headerTip>Медичне обслуговування</MedicalCare.headerTip>
+	<Outfit.label>політика щодо одягу</Outfit.label>
+	<Reading.label>політика щодо читання</Reading.label>
+</LanguageData>

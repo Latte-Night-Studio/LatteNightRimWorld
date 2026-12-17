@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AcidBurn.label>кислотний опік</AcidBurn.label>
+	<AcidBurn.description>Кислотний опік.</AcidBurn.description>
+	<AcidBurn.comps.HediffComp_GetsPermanent.permanentLabel>Кислотний опіковий шрам</AcidBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+	<AcidBurn.injuryProps.destroyedLabel>Розчинений</AcidBurn.injuryProps.destroyedLabel>
+	<AcidBurn.labelNoun>ан кислотний опік</AcidBurn.labelNoun>
+	<AcidBurn.labelNounPretty>{0} в {1}</AcidBurn.labelNounPretty>
+	<AcidBurn.injuryProps.destroyedOutLabel>Розчинений</AcidBurn.injuryProps.destroyedOutLabel>
+	<BeamWound.label>променевий опік</BeamWound.label>
+	<BeamWound.description>Променевий опік.</BeamWound.description>
+	<BeamWound.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>постійна променева травма</BeamWound.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>
+	<BeamWound.comps.HediffComp_GetsPermanent.permanentLabel>стара променева рана</BeamWound.comps.HediffComp_GetsPermanent.permanentLabel>
+	<BeamWound.injuryProps.destroyedLabel>Згоріло</BeamWound.injuryProps.destroyedLabel>
+	<BeamWound.injuryProps.destroyedOutLabel>Згоріло</BeamWound.injuryProps.destroyedOutLabel>
+	<BeamWound.labelNoun>променевий опік</BeamWound.labelNoun>
+	<BeamWound.labelNounPretty>{0} в {1}</BeamWound.labelNounPretty>
+	<Bite.label>укус</Bite.label>
+	<Bite.description>Рана від укусу.</Bite.description>
+	<Bite.comps.HediffComp_GetsPermanent.permanentLabel>шрам від укусу</Bite.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Bite.injuryProps.destroyedLabel>Відкушений</Bite.injuryProps.destroyedLabel>
+	<Bite.injuryProps.destroyedOutLabel>Викушений</Bite.injuryProps.destroyedOutLabel>
+	<Bite.labelNoun>рана від укусу</Bite.labelNoun>
+	<Bite.labelNounPretty>{0} в {1}</Bite.labelNounPretty>
+	<Bruise.label>синяк</Bruise.label>
+	<Bruise.description>Синяк.</Bruise.description>
+	<Bruise.labelNoun>синяк</Bruise.labelNoun>
+	<Bruise.labelNounPretty>{0} в {1}</Bruise.labelNounPretty>
+	<Bruise.injuryProps.destroyedLabel>Знищено</Bruise.injuryProps.destroyedLabel>
+	<Burn.label>спалювати</Burn.label>
+	<Burn.description>Опік.</Burn.description>
+	<Burn.comps.HediffComp_GetsPermanent.permanentLabel>опіковий шрам</Burn.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Burn.injuryProps.destroyedLabel>Згоріло</Burn.injuryProps.destroyedLabel>
+	<Burn.injuryProps.destroyedOutLabel>Згоріло</Burn.injuryProps.destroyedOutLabel>
+	<Burn.labelNoun>опік</Burn.labelNoun>
+	<Burn.labelNounPretty>{0} в {1}</Burn.labelNounPretty>
+	<ChemicalBurn.label>хімічний опік</ChemicalBurn.label>
+	<ChemicalBurn.description>Хімічний опік.</ChemicalBurn.description>
+	<ChemicalBurn.comps.HediffComp_GetsPermanent.permanentLabel>рубець від хімічного опіку</ChemicalBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+	<ChemicalBurn.injuryProps.destroyedLabel>Згорів (хімічний)</ChemicalBurn.injuryProps.destroyedLabel>
+	<ChemicalBurn.injuryProps.destroyedOutLabel>Вигорів (хімічний)</ChemicalBurn.injuryProps.destroyedOutLabel>
+	<ChemicalBurn.labelNoun>хімічний опік</ChemicalBurn.labelNoun>
+	<ChemicalBurn.labelNounPretty>{0} в {1}</ChemicalBurn.labelNounPretty>
+	<Crack.label>тріщина</Crack.label>
+	<Crack.description>Тріщина.</Crack.description>
+	<Crack.comps.HediffComp_GetsPermanent.permanentLabel>постійна тріщина</Crack.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Crack.labelNoun>тріщина</Crack.labelNoun>
+	<Crack.labelNounPretty>{0} в {1}</Crack.labelNounPretty>
+	<Crack.injuryProps.destroyedLabel>Роздроблено</Crack.injuryProps.destroyedLabel>
+	<Crush.label>роздавлення</Crush.label>
+	<Crush.description>Розтрощена рана.</Crush.description>
+	<Crush.comps.HediffComp_GetsPermanent.permanentLabel>розколотий шрам</Crush.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Crush.labelNoun>розтрощена рана</Crush.labelNoun>
+	<Crush.labelNounPretty>{0} в {1}</Crush.labelNounPretty>
+	<Crush.injuryProps.destroyedLabel>Роздроблена</Crush.injuryProps.destroyedLabel>
+	<Cut.label>поріз</Cut.label>
+	<Cut.description>Поріз.</Cut.description>
+	<Cut.comps.HediffComp_GetsPermanent.permanentLabel>різаний шрам</Cut.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Cut.injuryProps.destroyedLabel>Поріз вимкнено</Cut.injuryProps.destroyedLabel>
+	<Cut.injuryProps.destroyedOutLabel>Вирізати</Cut.injuryProps.destroyedOutLabel>
+	<Cut.labelNoun>поріз</Cut.labelNoun>
+	<Cut.labelNounPretty>{0} у {1}</Cut.labelNounPretty>
+	<Decayed.label>розпався орган</Decayed.label>
+	<Decayed.description>Цей орган повністю розпався.</Decayed.description>
+	<Decayed.labelNoun>розпався орган</Decayed.labelNoun>
+	<Decayed.labelNounPretty>розпався {1}</Decayed.labelNounPretty>
+	<Decayed.injuryProps.destroyedLabel>Розпався</Decayed.injuryProps.destroyedLabel>
+	<ElectricalBurn.label>електричний опік</ElectricalBurn.label>
+	<ElectricalBurn.description>Опік електричним струмом.</ElectricalBurn.description>
+	<ElectricalBurn.comps.HediffComp_GetsPermanent.permanentLabel>шрам від електричного опіку</ElectricalBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+	<ElectricalBurn.injuryProps.destroyedLabel>Згоріло</ElectricalBurn.injuryProps.destroyedLabel>
+	<ElectricalBurn.injuryProps.destroyedOutLabel>Згоріло</ElectricalBurn.injuryProps.destroyedOutLabel>
+	<ElectricalBurn.labelNoun>опік електричним струмом</ElectricalBurn.labelNoun>
+	<ElectricalBurn.labelNounPretty>{0} в {1}</ElectricalBurn.labelNounPretty>
+	<ExecutionCut.label>поріз</ExecutionCut.label>
+	<ExecutionCut.description>Поріз, зроблений під час виконання.</ExecutionCut.description>
+	<ExecutionCut.injuryProps.destroyedLabel>Поріз вимкнено</ExecutionCut.injuryProps.destroyedLabel>
+	<ExecutionCut.injuryProps.destroyedOutLabel>Вирізати</ExecutionCut.injuryProps.destroyedOutLabel>
+	<ExecutionCut.labelNoun>поріз</ExecutionCut.labelNoun>
+	<ExecutionCut.labelNounPretty>{0} в {1}</ExecutionCut.labelNounPretty>
+	<Frostbite.label>обмороження</Frostbite.label>
+	<Frostbite.description>Заморожена тканина, викликана впливом холоду без належного захисту. Обмороження є дуже болісним, і обморожені частини тіла часто втрачаються.</Frostbite.description>
+	<Frostbite.comps.HediffComp_GetsPermanent.permanentLabel>шрам від обмороження</Frostbite.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Frostbite.injuryProps.destroyedLabel>Втрачено через обмороження</Frostbite.injuryProps.destroyedLabel>
+	<Frostbite.labelNounPretty>{0} у {1}</Frostbite.labelNounPretty>
+	<Gunshot.label>вогнепальне</Gunshot.label>
+	<Gunshot.description>Вогнепальне поранення.</Gunshot.description>
+	<Gunshot.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>постійне вогнепальне ушкодження</Gunshot.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>
+	<Gunshot.comps.HediffComp_GetsPermanent.permanentLabel>старе постріл</Gunshot.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Gunshot.injuryProps.destroyedLabel>Відстріл</Gunshot.injuryProps.destroyedLabel>
+	<Gunshot.injuryProps.destroyedOutLabel>Вистріл</Gunshot.injuryProps.destroyedOutLabel>
+	<Gunshot.labelNoun>вогнепальне поранення</Gunshot.labelNoun>
+	<Gunshot.labelNounPretty>{0} в {1}</Gunshot.labelNounPretty>
+	<Misc.label>поранення</Misc.label>
+	<Misc.description>Інші травми.</Misc.description>
+	<Misc.comps.HediffComp_GetsPermanent.permanentLabel>шрам</Misc.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Misc.labelNoun>травма</Misc.labelNoun>
+	<Misc.labelNounPretty>{0} в {1}</Misc.labelNounPretty>
+	<Misc.injuryProps.destroyedLabel>Знищено</Misc.injuryProps.destroyedLabel>
+	<MissingBodyPart.label>відсутня частина тіла</MissingBodyPart.label>
+	<MissingBodyPart.description>Частина тіла відсутня повністю.</MissingBodyPart.description>
+	<MissingBodyPart.labelNoun>відсутня частина тіла</MissingBodyPart.labelNoun>
+	<MissingBodyPart.labelNounPretty>відсутня {1}</MissingBodyPart.labelNounPretty>
+	<Scratch.label>подряпина</Scratch.label>
+	<Scratch.description>Подряпина або розрив.</Scratch.description>
+	<Scratch.comps.HediffComp_GetsPermanent.permanentLabel>подряпина шрам</Scratch.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Scratch.injuryProps.destroyedLabel>Відірвано</Scratch.injuryProps.destroyedLabel>
+	<Scratch.injuryProps.destroyedOutLabel>Вирвано</Scratch.injuryProps.destroyedOutLabel>
+	<Scratch.labelNoun>подряпина</Scratch.labelNoun>
+	<Scratch.labelNounPretty>{0} в {1}</Scratch.labelNounPretty>
+	<Shredded.label>подрібнений</Shredded.label>
+	<Shredded.description>Частина тіла була подрібнена та розірвана.</Shredded.description>
+	<Shredded.comps.HediffComp_GetsPermanent.permanentLabel>подрібнений шрам</Shredded.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Shredded.injuryProps.destroyedLabel>Відірвано</Shredded.injuryProps.destroyedLabel>
+	<Shredded.injuryProps.destroyedOutLabel>Вирвано</Shredded.injuryProps.destroyedOutLabel>
+	<Shredded.labelNoun>подрібнена рана</Shredded.labelNoun>
+	<Shredded.labelNounPretty>{0} в {1}</Shredded.labelNounPretty>
+	<Stab.label>нож</Stab.label>
+	<Stab.description>Ножова рана.</Stab.description>
+	<Stab.comps.HediffComp_GetsPermanent.permanentLabel>ножовий шрам</Stab.comps.HediffComp_GetsPermanent.permanentLabel>
+	<Stab.injuryProps.destroyedLabel>Поріз вимкнено</Stab.injuryProps.destroyedLabel>
+	<Stab.injuryProps.destroyedOutLabel>Вирізати</Stab.injuryProps.destroyedOutLabel>
+	<Stab.labelNoun>ножова рана</Stab.labelNoun>
+	<Stab.labelNounPretty>{0} в {1}</Stab.labelNounPretty>
+	<SurgicalCut.label>хірургічний поріз</SurgicalCut.label>
+	<SurgicalCut.description>Поріз, зроблений під час операції.</SurgicalCut.description>
+	<SurgicalCut.comps.HediffComp_GetsPermanent.permanentLabel>хірургічний шрам</SurgicalCut.comps.HediffComp_GetsPermanent.permanentLabel>
+	<SurgicalCut.labelNoun>хірургічний поріз</SurgicalCut.labelNoun>
+	<SurgicalCut.labelNounPretty>{0} в {1}</SurgicalCut.labelNounPretty>
+</LanguageData>

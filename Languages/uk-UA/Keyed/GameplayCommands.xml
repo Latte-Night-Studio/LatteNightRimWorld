@@ -1,48 +1,304 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-	<CommandForbiddenDesc>Заборонено — колоністи не взаємодіятимуть із цим.</CommandForbiddenDesc>
-	<CommandNotForbiddenDesc>Не заборонено — колоністи можуть взаємодіяти з цим.</CommandNotForbiddenDesc>
-
-  <CommandTogglePowerDesc>Увімкнути або вимкнути живлення.</CommandTogglePowerDesc>
-  <CommandTogglePowerLabel>Перемкнути живлення</CommandTogglePowerLabel>
-
-  <CommandGatherSpotToggleLabel>Місце збору</CommandGatherSpotToggleLabel>
-  <CommandGatherSpotToggleDescActive>Активно — колоністи збиратимуться навколо цього об’єкта.</CommandGatherSpotToggleDescActive>
-  <CommandGatherSpotToggleDescInactive>Неактивно — колоністи не збиратимуться навколо цього об’єкта.</CommandGatherSpotToggleDescInactive>
-  
-  
-  
-  <CommandDraftLabel>Мобілізувати</CommandDraftLabel>
-  <CommandUndraftLabel>Демобілізувати</CommandUndraftLabel>
-  <CommandToggleDraftDesc>Перемкнути бойову мобілізацію.\n\nМобілізовані виконують накази й воюють. Вони не працюють, не їдять і не відпочивають.</CommandToggleDraftDesc>
-  <IsIncapped>{0} не може діяти.</IsIncapped>
-
-  <CommandCancelConstructionLabel>Скасувати</CommandCancelConstructionLabel>
-  <CommandCancelConstructionDesc>Скасувати це будівництво.</CommandCancelConstructionDesc>
-
-  <CommandBedSetForPrisonersLabel>Призначити для в’язнів</CommandBedSetForPrisonersLabel>
-  <CommandBedSetForPrisonersDesc> Призначити ліжка в цій кімнаті для в’язнів.</CommandBedSetForPrisonersDesc>
-  <CommandBedSetForColonistsLabel>Призначити для колоністів</CommandBedSetForColonistsLabel>
-  <CommandBedSetForColonistsDesc> Призначити ліжка в цій кімнаті для колоністів.</CommandBedSetForColonistsDesc>
-  <TurningOnPrisonerBedWarning>Увімкнення режиму для в’язнів впливає на всю кімнату (адже в’язні й колоністи не можуть спати в одній кімнаті).\n\nЦі люди втратять свої ліжка:</TurningOnPrisonerBedWarning>
-  <TurningOffPrisonerBedWarning>Вимкнення режиму для в’язнів впливає на всю кімнату (адже в’язні й колоністи не можуть спати в одній кімнаті).\n\nЦі люди втратять свої ліжка:</TurningOffPrisonerBedWarning>
-  <AreYouSure>Ви впевнені, що хочете це зробити?</AreYouSure>
-
-  
-  
-  <CommandDetonateDesc>Почати відлік до вибуху.</CommandDetonateDesc>
-  <CommandDetonateLabel>Підірвати</CommandDetonateLabel>
-
-  <CommandRenameZoneDesc>Перейменувати цю зону.</CommandRenameZoneDesc>
-  <CommandRenameZoneLabel>Перейменувати</CommandRenameZoneLabel>
-
-  <CommandHideZoneDesc>Сховати або показати цю зону.</CommandHideZoneDesc>
-  <CommandHideZoneLabel>Сховати</CommandHideZoneLabel>
-  <CommandUnhideZoneLabel>Показати</CommandUnhideZoneLabel>
-
-  <CommandDeleteZoneDesc>Видалити цю зону.</CommandDeleteZoneDesc>
-  <CommandDeleteZoneLabel>Видалити</CommandDeleteZoneLabel>
-  
-  
+	<CommandForbid>Заборонити</CommandForbid>
+	<CommandAllow>Дозволити</CommandAllow>
+	<CommandForbiddenDesc>Заборонено: вашим колоністам заборонено взаємодіяти з цим. Клацніть, щоб дозволити.</CommandForbiddenDesc>
+	<CommandNotForbiddenDesc>Дозволено: Вашим колоністам дозволено взаємодіяти з цим. Клацніть, щоб заборонити.</CommandNotForbiddenDesc>
+	<CommandTogglePowerLabel>Увімкнути живлення</CommandTogglePowerLabel>
+	<CommandTogglePowerDesc>Увімкнути живлення.</CommandTogglePowerDesc>
+	<CommandDesignateTogglePowerLabel>Призначити перемикання живлення</CommandDesignateTogglePowerLabel>
+	<CommandDesignateTogglePowerDesc>Призначити цю річ для перемикання живлення. Незабаром прийде колоніст, щоб натиснути перемикач.</CommandDesignateTogglePowerDesc>
+	<CommandTryReconnectLabel>Повторне підключення</CommandTryReconnectLabel>
+	<CommandTryReconnectDesc>Спробуйте підключитися до іншої мережі живлення в межах мого радіусу підключення. Це корисно, якщо я підключений до мережі без електроживлення, але поблизу є мережа з електроживленням.</CommandTryReconnectDesc>
+	<CommandGatherSpotToggleLabel>Місце збору</CommandGatherSpotToggleLabel>
+	<CommandGatherSpotToggleDescActive>Активно - колоністи збиратимуться навколо цього об'єкта.</CommandGatherSpotToggleDescActive>
+	<CommandGatherSpotToggleDescInactive>Неактивно - колоністи не збиратимуться навколо цього об'єкта.</CommandGatherSpotToggleDescInactive>
+	<CommandDraftLabel>Черновик</CommandDraftLabel>
+	<CommandUndraftLabel>Непроект</CommandUndraftLabel>
+	<CommandToggleDraftDesc>Переключити військовий призов.\n\nПризвано люди виконують накази і воюють. Вони не будуть працювати, їсти чи відпочивати.</CommandToggleDraftDesc>
+	<IsIncapped>{1_labelShort} не може ходити.</IsIncapped>
+	<ParticipatingInRitual>{0_labelShort} бере участь у {1}.</ParticipatingInRitual>
+	<CommandFireAtWillLabel>Вогонь за бажанням</CommandFireAtWillLabel>
+	<CommandFireAtWillDesc>Вимикати вогонь за бажанням.\n\nЯкщо цей персонаж вимкнено, цей персонаж не буде автоматично стріляти по дальній цілі. Не впливає на рукопашний бій.</CommandFireAtWillDesc>
+	<CommandClearPrioritizedWork>Очистити пріоритетну роботу</CommandClearPrioritizedWork>
+	<CommandClearPrioritizedWorkDesc>Очистити будь-яку пріоритетну роботу, яку ви призначили. Персонаж повернеться до своїх звичайних самостійних дій.</CommandClearPrioritizedWorkDesc>
+	<CommandCancelConstructionLabel>Скасувати</CommandCancelConstructionLabel>
+	<CommandCancelConstructionDesc>Скасувати цю конструкцію.</CommandCancelConstructionDesc>
+	<CommandGetOutOfBedLabel>Встати з ліжка</CommandGetOutOfBedLabel>
+	<CommandGetOutOfBedDesc>Встати з поточного ліжка.</CommandGetOutOfBedDesc>
+	<CommandThingSetOwnerLabel>Установити власника</CommandThingSetOwnerLabel>
+	<CommandBedSetOwnerDesc>Призначити це ліжко у власність певного {0}.</CommandBedSetOwnerDesc>
+	<CommandThroneSetOwnerDesc>Призначити цей трон у власність певного колоніста.</CommandThroneSetOwnerDesc>
+	<CommandMeditationSpotSetOwnerDesc>Призначити це місце для медитації, яке буде належати певному колоністу.</CommandMeditationSpotSetOwnerDesc>
+	<CommandGraveAssignColonistLabel>Призначити колоніста</CommandGraveAssignColonistLabel>
+	<CommandGraveAssignColonistDesc>Призначити цю могилу належати певному колоністу.</CommandGraveAssignColonistDesc>
+	<BuildingAssign>Призначити</BuildingAssign>
+	<BuildingReassign>Перепризначити</BuildingReassign>
+	<BuildingUnassign>Скасувати призначення</BuildingUnassign>
+	<CommandBedSetForPrisonersLabel>Для в’язнів</CommandBedSetForPrisonersLabel>
+	<CommandBedSetForPrisonersDesc>Чи мають ув’язнені використовувати ліжка в цій кімнаті.</CommandBedSetForPrisonersDesc>
+	<CommandBedSetForPrisonersFailOutdoors>Для ув’язнених можуть бути встановлені ліжка лише в закритих приміщеннях.</CommandBedSetForPrisonersFailOutdoors>
+	<CommandBedSetAsMedicalLabel>Медичне</CommandBedSetAsMedicalLabel>
+	<CommandBedSetAsMedicalDesc>Чи це ліжко призначене для медичного використання.</CommandBedSetAsMedicalDesc>
+	<TurningOnPrisonerBedWarning>Увімкнення режиму ув’язненого впливає на всю кімнату (оскільки в’язні та колоністи не можуть спати в одному місці). кімната).\n\nЦі люди втратять право власності на свої ліжка:</TurningOnPrisonerBedWarning>
+	<TurningOffPrisonerBedWarning>Вимкнення режиму ув'язненого впливає на всю кімнату (оскільки в'язні та колоністи не можуть спати в одній кімнаті).\n\nЦі люди втратять право власності на свої ліжка:</TurningOffPrisonerBedWarning>
+	<AreYouSure>Ви впевнені, що хочете це зробити?</AreYouSure>
+	<ChangingOwnerTypeBedWarning>Зміна використання ліжка впливає на все (оскільки в’язні, раби та колоністи не можуть спати в одній кімнаті).\n\nЦі люди втратять право власності на свої ліжка:</ChangingOwnerTypeBedWarning>
+	<CommandDetonateLabel>Детонувати</CommandDetonateLabel>
+	<CommandDetonateDesc>Почати зворотний відлік до детонації.</CommandDetonateDesc>
+	<CommandHideLabel>Сховати</CommandHideLabel>
+	<CommandUnhideLabel>Показати</CommandUnhideLabel>
+	<CommandHidePlanDesc>Змінити цей план видимість.\n\nНатисніть правою кнопкою миші, щоб приховати або відобразити всі зони.</CommandHidePlanDesc>
+	<CommandHideZoneDesc>Приховати/показати цю зону.\n\nНатиснути правою кнопкою миші, щоб приховати або відобразити всі зони.</CommandHideZoneDesc>
+	<ShowAllZones>Показати всі зони</ShowAllZones>
+	<HideAllZones>Приховати всі зони</HideAllZones>
+	<ShowAllZoneTypes>Показати всі {0} зон</ShowAllZoneTypes>
+	<HideAllZoneTypes>Приховати всі {0} зон</HideAllZoneTypes>
+	<Planning>планування</Planning>
+	<CommandChangeColorPlanLabel>Змінити колір</CommandChangeColorPlanLabel>
+	<CommandChangeColorPlanDesc>Змінити колір цього плану.</CommandChangeColorPlanDesc>
+	<CommandDeletePlanLabel>Видалити</CommandDeletePlanLabel>
+	<CommandDeletePlanDesc>Видалити цей план.</CommandDeletePlanDesc>
+	<CommandCopyPlanLabel>Копіювати</CommandCopyPlanLabel>
+	<CommandCopyPlanDesc>Копіювати цей план.</CommandCopyPlanDesc>
+	<CommandCopyPlanSelectionLabel>Копіювати виділення...</CommandCopyPlanSelectionLabel>
+	<CommandCopyPlanSelectionDesc>Копіювати всі плани в межах вибраної області.</CommandCopyPlanSelectionDesc>
+	<CommandCopyPlanSelectionMouse>Вибрати область для скопіювати</CommandCopyPlanSelectionMouse>
+	<CommandCopyPlanSelectionPasteMouse>Вставити вибрану область</CommandCopyPlanSelectionPasteMouse>
+	<CommandDeleteZoneLabel>Видалити</CommandDeleteZoneLabel>
+	<CommandDeleteZoneDesc>Видалити цю зону.</CommandDeleteZoneDesc>
+	<CommandCopyZoneSettingsLabel>Копіювати налаштування</CommandCopyZoneSettingsLabel>
+	<CommandCopyZoneSettingsDesc>Скопіювати налаштування цього сховища в буфер обміну, щоб ви могли вставити їх в іншу зону.</CommandCopyZoneSettingsDesc>
+	<CommandPasteZoneSettingsLabel>Вставити налаштування</CommandPasteZoneSettingsLabel>
+	<CommandPasteZoneSettingsDesc>Замінити налаштування цього сховища тими, що були раніше скопійовані в буфер обміну.</CommandPasteZoneSettingsDesc>
+	<CommandAllowSow>Дозволити посів</CommandAllowSow>
+	<CommandAllowSowDesc>Якщо вимкнено, колоністи ніколи не сіятимуть нових рослин у цій зоні. Вони все одно будуть збирати врожай.</CommandAllowSowDesc>
+	<CommandAllowCut>Дозволити зрізання</CommandAllowCut>
+	<CommandAllowCutDesc>Якщо вимкнено, колоністи ніколи не будуть зрізати рослини в цій зоні. Вони продовжуватимуть висівати нові рослини на місцях, які вже порожні, і збиратимуть рослини, які відповідають типу рослин зони вирощування.</CommandAllowCutDesc>
+	<CommandSelectStoredThing>Виберіть {0_label}</CommandSelectStoredThing>
+	<CommandSelectStoredThingDesc>Виберіть елемент, що зберігається тут.</CommandSelectStoredThingDesc>
+	<CommandSetForceAttackTarget>Установити примусову ціль</CommandSetForceAttackTarget>
+	<CommandSetForceAttackTargetDesc>Встановлює ціль, яку ця вежа повинна атакувати безперервно, доки це можливо.</CommandSetForceAttackTargetDesc>
+	<CommandStopForceAttack>Зупинити примусову атаку</CommandStopForceAttack>
+	<CommandStopForceAttackDesc>Зупиняє примусову атаку та дозволяє вежі вести вогонь, як вона хоче.</CommandStopForceAttackDesc>
+	<CommandStopAttackFailNotForceAttacking>Наразі не атакує примусово.</CommandStopAttackFailNotForceAttacking>
+	<CommandExtractShell>Витягти снаряд</CommandExtractShell>
+	<CommandExtractShellDesc>Вивантажує поточний снаряд, щоб його можна було замінити іншим боєприпаси.</CommandExtractShellDesc>
+	<MessageTargetBeyondMaximumRange>Ціль за межами максимальної дальності.</MessageTargetBeyondMaximumRange>
+	<MessageTargetBelowMinimumRange>Ціль нижче мінімальної дальності.</MessageTargetBelowMinimumRange>
+	<MessageTurretWontFireBecauseHoldFire>Попередження: міномет не стрілятиме, тому що він налаштований на «Не вогонь».</MessageTurretWontFireBecauseHoldFire>
+	<CommandShipLaunch>Запуск корабля</CommandShipLaunch>
+	<CommandShipLaunchDesc>Почати послідовність запуску корабля з поточною конфігурацією.</CommandShipLaunchDesc>
+	<CommandShipLaunchReport>Показати звіт про запуск</CommandShipLaunchReport>
+	<CommandShipLaunchReportDesc>Показати звіт про готовність до запуску корабля можливість.</CommandShipLaunchReportDesc>
+	<CommandShipStartup>Запустити корабель</CommandShipStartup>
+	<CommandShipStartupDesc>Пробудити компоненти корабля, що перебувають у сплячому режимі.</CommandShipStartupDesc>
+	<CommandPodEject>Викинути сплячий</CommandPodEject>
+	<CommandPodEjectDesc>Пробудити криптосплячий і викинути їх.</CommandPodEjectDesc>
+	<CommandPodEjectFailEmpty>Ніхто не містить.</CommandPodEjectFailEmpty>
+	<CommandToggleDoorForbid>Прохід заборонено</CommandToggleDoorForbid>
+	<CommandToggleDoorForbidDesc>Коли двері заборонені, колоністи та союзники не пройдуть через них. Це не впливає на те, як вороги чи тварини взаємодіють із дверима.</CommandToggleDoorForbidDesc>
+	<CommandToggleDoorHoldOpen>Тримати відкритими</CommandToggleDoorHoldOpen>
+	<CommandToggleDoorHoldOpenDesc>Коли активовано, ваші колоністи не зачинятимуть двері після проходу.</CommandToggleDoorHoldOpenDesc>
+	<CommandResetTemp>Скинути</CommandResetTemp>
+	<CommandResetTempDesc>Скинути цільову температуру до кімнатної.</CommandResetTempDesc>
+	<CommandRaiseTempDesc>Підвищити цільову температуру.</CommandRaiseTempDesc>
+	<CommandLowerTempDesc>Знизити цільову температуру.</CommandLowerTempDesc>
+	<CommandInstall>Встановити</CommandInstall>
+	<CommandInstallDesc>Цей предмет наразі упаковано для зберігання та транспортування. Використовуйте цю команду, щоб установити цей елемент у остаточному місці.</CommandInstallDesc>
+	<CommandReinstall>Переінсталювати в...</CommandReinstall>
+	<CommandReinstallDesc>Призначити цей елемент для видалення та повторного встановлення в іншому місці.</CommandReinstallDesc>
+	<CommandReplant>Пересадити</CommandReplant>
+	<CommandReplantDesc>Це дерево наразі запаковано для зберігання та транспортування. Скористайтеся цією командою, щоб пересадити його в новому місці.</CommandReplantDesc>
+	<CommandMakeBeaconStockpileDesc>Створіть запас навколо цієї будівлі, який точно відповідає формі радіуса запуску маяка.</CommandMakeBeaconStockpileDesc>
+	<CommandMakeBeaconStockpileLabel>Створити запас</CommandMakeBeaconStockpileLabel>
+	<CommandSunLampMakeGrowingZoneDesc>Створіть зону зростання навколо цієї будівлі, яка точно відповідає формі радіуса світла лампи.</CommandSunLampMakeGrowingZoneDesc>
+	<CommandSunLampMakeGrowingZoneLabel>Створити зону зростання</CommandSunLampMakeGrowingZoneLabel>
+	<CommandAutoRearm>Автоматичне переозброєння</CommandAutoRearm>
+	<CommandAutoRearmDesc>Якщо це ввімкнено, це пастку буде автоматично замінено після того, як вона пружинить.</CommandAutoRearmDesc>
+	<CommandAutoRebuild_Building>Автоматичне відновлення</CommandAutoRebuild_Building>
+	<CommandAutoRebuild_BuildingDesc>Якщо це ввімкнено, {BUILDING_definite} буде автоматично замінено після детонації.</CommandAutoRebuild_BuildingDesc>
+	<CommandReleaseAnimalsLabel>Тварини атакують</CommandReleaseAnimalsLabel>
+	<CommandReleaseAnimalsDesc>Поки це ввімкнено, опановані тварини відправляються атакувати віддалені цілі. Поки його вимкнено, вони залишаються поруч і охороняють господаря.</CommandReleaseAnimalsDesc>
+	<CommandReleaseAnimalsFail_NoAnimals>Немає доступних тварин.</CommandReleaseAnimalsFail_NoAnimals>
+	<CommandSquadAttack>Атака</CommandSquadAttack>
+	<CommandSquadAttackDesc>Наказ вибраним колоністам атакувати визначену ціль.</CommandSquadAttackDesc>
+	<CommandMeleeAttack>Атака ближнього бою</CommandMeleeAttack>
+	<CommandMeleeAttackDesc>Наказ вибраним колоністам атакувати визначену ціль, використовуючи лише кулаки та зброю ближнього бою.</CommandMeleeAttackDesc>
+	<CommandHoldFire>Тримати вогонь</CommandHoldFire>
+	<CommandHoldFireDesc>Припинити будь-які поточні атаки.</CommandHoldFireDesc>
+	<CommandReload_NoCharges>Не залишилося {CHARGENOUN_plural}.</CommandReload_NoCharges>
+	<CommandReload_Cooldown>{COOLDOWNGERUND} для {TIME}.</CommandReload_Cooldown>
+	<CommandReload_NoAmmo>Потрібно перезавантажити за допомогою {COUNT} {AMMO_label}.</CommandReload_NoAmmo>
+	<CommandSelectPlantToGrowMulti>Виберіть рослину для вирощування</CommandSelectPlantToGrowMulti>
+	<CommandSelectPlantToGrow>Рослина: {0}</CommandSelectPlantToGrow>
+	<CommandSelectPlantToGrowDesc>Визначте, яку рослину слід тут висіяти.</CommandSelectPlantToGrowDesc>
+	<CommandSelectMineralToScanFor>Налаштовано на</CommandSelectMineralToScanFor>
+	<CommandSelectMineralToScanForDesc>Виберіть тип мінералу для пошуку.</CommandSelectMineralToScanForDesc>
+	<CommandBuildCopy>Створіть копію</CommandBuildCopy>
+	<CommandBuildCopyDesc>Створіть копію цієї будівлі.</CommandBuildCopyDesc>
+	<CommandFormCaravan>Формувати караван</CommandFormCaravan>
+	<CommandFormCaravanDesc>Сформуйте групу колоністів, які зможуть подорожувати до нових територій. Колоністи зберуть усі призначені запаси та супроводжуючих тварин, покинуть свою поточну територію та чекатимуть подальших наказів.</CommandFormCaravanDesc>
+	<CommandFormCaravanDescAtSpot>Це місце використовуватиметься як місце зустрічі для каравану. Перед від'їздом сюди привезуть усі товари та тварин.</CommandFormCaravanDescAtSpot>
+	<CommandReformCaravan>Караван реформ</CommandReformCaravan>
+	<CommandReformCaravanDesc>Реформуйте групу колоністів. Колоністи залишать свою поточну територію та чекатимуть подальших наказів.</CommandReformCaravanDesc>
+	<CommandReformCaravanFailHostilePawns>У цій зоні все ще є вороги.</CommandReformCaravanFailHostilePawns>
+	<CommandSendCaravan>Надіслати караван</CommandSendCaravan>
+	<CommandSendCaravanMultiple>Надіслати караван...</CommandSendCaravanMultiple>
+	<CommandSendCaravanDesc>Надіслати караван до цього пункту призначення з вибраної колонії, яка може досягти цього місця.</CommandSendCaravanDesc>
+	<CommandSendCaravanCantReach>У ваших поселень немає шляху до цього місця.</CommandSendCaravanCantReach>
+	<CommandSplitCaravan>Розділити</CommandSplitCaravan>
+	<CommandSplitCaravanDesc>Розділити цей караван на два. Пізніше каравани можна знову об’єднати в один, якщо вони розташовані близько один до одного.</CommandSplitCaravanDesc>
+	<CommandMergeCaravans>Об’єднати</CommandMergeCaravans>
+	<CommandMergeCaravansDesc>Об’єднати вибрані каравани.</CommandMergeCaravansDesc>
+	<CommandMergeCaravansFailCaravansNotSelected>Вибрати всі каравани, які потрібно об’єднати. Каравани мають бути близько один до одного.</CommandMergeCaravansFailCaravansNotSelected>
+	<CommandJoinCaravan>Приєднатися</CommandJoinCaravan>
+	<CommandSettle>Поселитися</CommandSettle>
+	<CommandSettleDesc>Поселитися в цій зоні. Ваші колоністи увійдуть у цю територію, і ви зможете розпочати будівництво нового дому.</CommandSettleDesc>
+	<CommandSettleFailAlreadyHaveBase>Ваша фракція може мати лише одну базу.</CommandSettleFailAlreadyHaveBase>
+	<CommandSettleFailReachedMaximumNumberOfBases>Досягнуто максимальної кількості колоній.</CommandSettleFailReachedMaximumNumberOfBases>
+	<CommandSettleFailNoColonists>Там немає нікого, хто б претендував на територію.</CommandSettleFailNoColonists>
+	<CommandSettleFailEnemies>У цій області є вороги.</CommandSettleFailEnemies>
+	<CommandSettleFailGeneric>Не можна тут оселитися.</CommandSettleFailGeneric>
+	<CommandCamp>Табір</CommandCamp>
+	<CommandCampDesc>Встановіть тимчасовий табір, який можна швидко покинути.</CommandCampDesc>
+	<CommandCampFailExistingWorldObject>Тут не можна розбити табір.</CommandCampFailExistingWorldObject>
+	<CommandAbandonHome>Покинути</CommandAbandonHome>
+	<CommandAbandonHomeDesc>Покинути цю територію. Місцевість стане недоступною, і ви не зможете повернутися сюди більше ніколи. Після того, як ви залишите свій дім, ви зможете наказати одному з ваших караванів оселитися в новій місцевості.</CommandAbandonHomeDesc>
+	<CommandAbandonHomeFailAllColonistsThere>Усі ваші колоністи там.</CommandAbandonHomeFailAllColonistsThere>
+	<CommandCancelFormingCaravan>Скасувати формування каравану</CommandCancelFormingCaravan>
+	<CommandCancelFormingCaravanDesc>Припинити процес формування каравану.</CommandCancelFormingCaravanDesc>
+	<CommandRemoveFromCaravan>Видалити з каравану</CommandRemoveFromCaravan>
+	<CommandRemoveFromCaravanDesc>Видалити цю людину або тварину з каравану.</CommandRemoveFromCaravanDesc>
+	<CommandAddToCaravan>Додати до караван</CommandAddToCaravan>
+	<CommandAddToCaravanDesc>Додайте цю людину або тварину до каравану, що формується.</CommandAddToCaravanDesc>
+	<CommandForceCaravanDepart>Примусово відправити караван</CommandForceCaravanDepart>
+	<CommandForceCaravanDepartDesc>Примусити караван негайно відправитися лише з навантаженими речами. Будь-хто, хто не зможе подорожувати, буде залишений.</CommandForceCaravanDepartDesc>
+	<ConfirmForceDepartIntro>Ви впевнені, що хочете піти?</ConfirmForceDepartIntro>
+	<ConfirmForceDepartItemsStillLoading>Наступні предмети все ще завантажуються та будуть залишені:</ConfirmForceDepartItemsStillLoading>
+	<ConfirmForceDepartPawnsNotLeaving>Наведені нижче люди не будуть частиною каравану:</ConfirmForceDepartPawnsNotLeaving>
+	<ConfirmForceDepartItemsOnPawnsNotLeaving>Наведені нижче предмети завантажуються на істот, які не будуть частиною каравану та залишаться позаду:</ConfirmForceDepartItemsOnPawnsNotLeaving>
+	<CommandShowMap>Наблизити</CommandShowMap>
+	<CommandShowMapDesc>Збільште масштаб цієї області.</CommandShowMapDesc>
+	<CommandTrade>Торгівля</CommandTrade>
+	<CommandTradeDesc>Торгівля з цією фракцією.</CommandTradeDesc>
+	<CommandTradeFailNoNegotiator>Немає жодного свідомого та здібного учасника переговорів.</CommandTradeFailNoNegotiator>
+	<CommandTradeFailNeedPermit>Ніхто з ваших людей не має необхідного дозволу фракції: {0}</CommandTradeFailNeedPermit>
+	<CommandOfferGifts>Пропонуйте подарунки</CommandOfferGifts>
+	<CommandOfferGiftsDesc>Пропонуйте подарунки цій фракції.</CommandOfferGiftsDesc>
+	<CommandFulfillTradeOffer>Виконайте торгову пропозицію</CommandFulfillTradeOffer>
+	<CommandFulfillTradeOfferDesc>Виконайте запит на товари та отримайте свою винагороду.</CommandFulfillTradeOfferDesc>
+	<CommandFulfillTradeOfferFailInsufficient>Ваш караван повинен мати {0}, щоб виконати цю торгову пропозицію.</CommandFulfillTradeOfferFailInsufficient>
+	<CommandFulfillTradeOfferConfirm>Надати {0}?</CommandFulfillTradeOfferConfirm>
+	<CommandTakeOff>Зняти</CommandTakeOff>
+	<CommandTakeOffDesc>Сісти на борт корабля та втекти з планети.</CommandTakeOffDesc>
+	<CommandTakeOffConfirmation>Ви впевнені, що хочете запустити корабель?\n\nКожен у цій зоні втече з планети. Усі інші залишаться позаду.</CommandTakeOffConfirmation>
+	<CommandSetTargetFuelLevel>Установити цільовий рівень палива</CommandSetTargetFuelLevel>
+	<CommandSetTargetFuelLevelDesc>Установити цільовий рівень палива. Колоністи намагатимуться заправити його до цільового рівня пального.</CommandSetTargetFuelLevelDesc>
+	<CommandToggleAllowAutoRefuel>Увімкнути автоматичну заправку</CommandToggleAllowAutoRefuel>
+	<CommandToggleAllowAutoRefuelDesc>Це визначає, чи будуть колоністи автоматично заправляти це паливо. Якщо ввімкнено, колоністи заповнюватимуть це до {0}.\n\nАвтоматична дозаправка наразі {ONOFF}.</CommandToggleAllowAutoRefuelDesc>
+	<CommandToggleAllowAutoRefuelDescMult>Це визначає, чи колоністи автоматично заправлятимуть ці будівлі.\n\nАвтоматична заправка наразі {ONOFF}.</CommandToggleAllowAutoRefuelDescMult>
+	<CommandCancelLoad>Скасувати завантаження</CommandCancelLoad>
+	<CommandCancelLoadDesc>Скасувати завантаження цього з людьми або елементами та вилучити все, що вже завантажено.</CommandCancelLoadDesc>
+	<CommandUnload>Вивантажити все</CommandUnload>
+	<CommandUnloadDesc>Вилучити весь вміст з {0}.</CommandUnloadDesc>
+	<CommandLaunchGroup>Запустити</CommandLaunchGroup>
+	<CommandLaunchGroupDesc>Злітайте та летіть до пункту призначення.</CommandLaunchGroupDesc>
+	<CommandLaunchGroupFailNotLoaded>Потрібно спочатку завантажити.</CommandLaunchGroupFailNotLoaded>
+	<CommandLaunchGroupFailNotConnectedToFuelingPort>Деякі транспортні капсули в цій групі завантаження не під’єднані до порту заправки.</CommandLaunchGroupFailNotConnectedToFuelingPort>
+	<CommandLaunchGroupFailUnderRoof>Запуск блокує дах.</CommandLaunchGroupFailUnderRoof>
+	<CommandLaunchGroupFailNoFuel>Недостатньо палива для запуску.</CommandLaunchGroupFailNoFuel>
+	<CommandLaunchGroupFailOverMassCapacity>Надмір маси.</CommandLaunchGroupFailOverMassCapacity>
+	<CommandLaunchGroupCooldown>На охолодженні.</CommandLaunchGroupCooldown>
+	<MassUsageString>{0} / {1} kg</MassUsageString>
+	<CommandLoadTransporter>Завантажити групу запуску {0}</CommandLoadTransporter>
+	<CommandLoadTransporterDesc>Визначає вибраний транспортер(и) як групу запуску. Відкриває діалогове вікно завантаження, щоб ви могли вирішити, кого і що слід завантажити всередину.</CommandLoadTransporterDesc>
+	<CommandLoadTransporterFailNotConnectedToFuelingPort>Транспортна капсула не під’єднана до паливного порту.</CommandLoadTransporterFailNotConnectedToFuelingPort>
+	<CommandLoadTransporterFailNoFuel>Пункт запуску капсули не має палива.</CommandLoadTransporterFailNoFuel>
+	<CommandLoadTransporterSingle>Завантажити</CommandLoadTransporterSingle>
+	<CommandLoadTransporterSingleDesc>Відкриває діалогове вікно завантаження, щоб ви могли вирішити, кого та що слід завантажити всередину.</CommandLoadTransporterSingleDesc>
+	<CommandSetToLoadTransporter>Установити на завантаження</CommandSetToLoadTransporter>
+	<CommandSetToLoadTransporterDesc>Відкриває діалогове вікно завантаження, щоб ви могли вирішити, кого та що слід завантажити всередину.</CommandSetToLoadTransporterDesc>
+	<CommandAutoloadTransporters>Автозавантаження</CommandAutoloadTransporters>
+	<CommandAutoloadTransportersDesc>Увімкнути автоматичне завантаження всіх необхідних вантажів, щойно вони стануть доступно.</CommandAutoloadTransportersDesc>
+	<CommandSelectPreviousTransporter>Виберіть попередній у групі запуску</CommandSelectPreviousTransporter>
+	<CommandSelectPreviousTransporterDesc>Виберіть попередній транспортний блок у цій групі запуску.</CommandSelectPreviousTransporterDesc>
+	<CommandSelectAllTransporters>Виберіть групу запуску</CommandSelectAllTransporters>
+	<CommandSelectAllTransportersDesc>Виберіть усі транспортні блоки в цій групі запуску.</CommandSelectAllTransportersDesc>
+	<CommandSelectNextTransporter>Виберіть наступний у групі запуску</CommandSelectNextTransporter>
+	<CommandSelectNextTransporterDesc>Виберіть наступний транспортний блок у цій групі запуску.</CommandSelectNextTransporterDesc>
+	<CommandDesignateOpenCloseVentLabel>Призначте відкритий/закрити</CommandDesignateOpenCloseVentLabel>
+	<CommandDesignateOpenCloseVentDesc>Призначте цей отвір для відкриття або закриття. Незабаром прибуде колоніст, щоб виконати завдання.</CommandDesignateOpenCloseVentDesc>
+	<CommandRemoveWaypointLabel>Видалити</CommandRemoveWaypointLabel>
+	<CommandRemoveWaypointDesc>Видалити цю точку маршруту.</CommandRemoveWaypointDesc>
+	<CommandPauseCaravan>Відпочинок</CommandPauseCaravan>
+	<CommandToggleCaravanPauseDesc>Почати відпочинок. Це має такі переваги:\n\n - Люди можуть взаємодіяти соціально\n - Здобувати їжу в {0} рази швидше\n - Видимість, помножена на {1}</CommandToggleCaravanPauseDesc>
+	<CommandShowSellableItems>Показати, що купує</CommandShowSellableItems>
+	<CommandShowSellableItemsDesc>Показати все, що цей трейдер хоче купити.</CommandShowSellableItemsDesc>
+	<CommandAttackSettlement>Атака</CommandAttackSettlement>
+	<CommandAttackSettlementDesc>Атакуйте це поселення.</CommandAttackSettlementDesc>
+	<CommandSendShuttle>Надіслати</CommandSendShuttle>
+	<CommandSendShuttleDesc>Ініціюйте зліт і нехай човник летить до місця призначення.</CommandSendShuttleDesc>
+	<CommandSendShuttleFailUnderRoof>Шаттл знаходиться під дахом.</CommandSendShuttleFailUnderRoof>
+	<CommandSendShuttleFailMissingRequiredThing>Деякі необхідні предмети або люди відсутні.</CommandSendShuttleFailMissingRequiredThing>
+	<CommandShuttleDismiss>Відхилити</CommandShuttleDismiss>
+	<CommandShuttleDismissDesc>Вивантажте весь вміст і відправте човник геть.</CommandShuttleDismissDesc>
+	<CommandPlaceBlueprints>Розмістіть креслення</CommandPlaceBlueprints>
+	<CommandPlaceBlueprintsDesc>Розмістіть усі необхідні креслення, де це можливо.</CommandPlaceBlueprintsDesc>
+	<CommandPlaceBlueprintsSpecific>Розмістіть {0} креслення</CommandPlaceBlueprintsSpecific>
+	<CommandPlaceBlueprintsSpecificDesc>Розмістіть усі {0} креслення, де це можливо.</CommandPlaceBlueprintsSpecificDesc>
+	<CommandCancelMonumentMarker>Скасувати</CommandCancelMonumentMarker>
+	<CommandCancelMonumentMarkerDesc>Назавжди видаліть цей маркер пам'ятника.</CommandCancelMonumentMarkerDesc>
+	<CommandViewQuest>Переглянути квест: {0}</CommandViewQuest>
+	<CommandViewQuestDesc>Переглянути цей квест у вкладці квестів.</CommandViewQuestDesc>
+	<CommandOpenLinkedQuest>Відкрити пов’язаний квест</CommandOpenLinkedQuest>
+	<CommandOpenLinkedQuestDesc>Відкрити пов’язаний квест у вкладці квестів.</CommandOpenLinkedQuestDesc>
+	<CommandDropPawn>Викинути {0_nameDef}</CommandDropPawn>
+	<CommandDropPawnDesc>Викинути людину, яку несуть.</CommandDropPawnDesc>
+	<CommandSelectCarriedPawn>Виберіть {0_nameDef}</CommandSelectCarriedPawn>
+	<CommandSelectCarriedPawnDesc>Виберіть істоту</CommandSelectCarriedPawnDesc>
+	<CommandSelectCarriedThing>Виберіть {0_label}</CommandSelectCarriedThing>
+	<CommandSelectCarriedThingDesc>Виберіть перенесений предмет.</CommandSelectCarriedThingDesc>
+	<CommandSelectContainerThing>Виберіть {0_label}</CommandSelectContainerThing>
+	<CommandSelectContainerThingDesc>Виберіть вміст, що містить предмет.</CommandSelectContainerThingDesc>
+	<CommandSelectCarryingPawn>Виберіть {0_nameDef}</CommandSelectCarryingPawn>
+	<CommandSelectCarryingPawnDesc>Виберіть істоту, що несе.</CommandSelectCarryingPawnDesc>
+	<CommandSelectContainedPawn>Виберіть {0_nameDef}</CommandSelectContainedPawn>
+	<CommandSelectContainedPawnDesc>Виберіть істоту, що міститься.</CommandSelectContainedPawnDesc>
+	<CommandSelectContainedThing>Виберіть {0_label}</CommandSelectContainedThing>
+	<CommandSelectContainedThingDesc>Виберіть предмет, що міститься.</CommandSelectContainedThingDesc>
+	<TakeDrug>Прийняти наркотик...</TakeDrug>
+	<TakeDrugDesc>Виберіть ліки з інвентарю, щоб негайно проковтнути.</TakeDrugDesc>
+	<BuildThing>Збірка {0}</BuildThing>
+	<CommandLeaveRitual>Покинути {RITUAL_label}</CommandLeaveRitual>
+	<CommandLeaveRitualDesc>Припинити участь у {RITUAL_labelDef}. Подія триватиме, доки в ній буде принаймні один учасник.</CommandLeaveRitualDesc>
+	<CommandLeaveLastParticipant>Це останній учасник у {RITUAL_labelDef}.</CommandLeaveLastParticipant>
+	<CommandCancelRitual>Скасувати {RITUAL_label}</CommandCancelRitual>
+	<CommandCancelRitualDesc>Негайно завершити {RITUAL_labelDef}. Ви можете перезапустити подію пізніше.</CommandCancelRitualDesc>
+	<CommandCancelRitualConfirm>Ви впевнені, що бажаєте скасувати {RITUAL_labelDef}?</CommandCancelRitualConfirm>
+	<LinkStorageSettings>Пов’язати налаштування</LinkStorageSettings>
+	<LinkStorageSettingsDesc>Зв’язати налаштування сховища для кількох вибраних будівель, щоб вони мали спільні параметри сховища.\n\nГрупа розпочнеться з налаштуваннями того, що ви вибрали спочатку.</LinkStorageSettingsDesc>
+	<LinkStorageDisabledSelectTwo>Ви повинні вибрати дві або більше будівель, щоб зв’язати їхні налаштування сховища.</LinkStorageDisabledSelectTwo>
+	<AlreadyLinked>Уже пов’язано.</AlreadyLinked>
+	<UnlinkStorageSettings>Від’єднати налаштування</UnlinkStorageSettings>
+	<UnlinkStorageSettingsDesc>Від’єднайте це від налаштувань сховища інших будівель, щоб його налаштування можна було встановити незалежно.</UnlinkStorageSettingsDesc>
+	<LinkedStorageSettings>Налаштування пов’язаного сховища</LinkedStorageSettings>
+	<OneBuilding>1 будівля</OneBuilding>
+	<NumBuildings>{0}будівлі</NumBuildings>
+	<StoresThings>Магазини</StoresThings>
+	<SelectAllLinked>Вибрати всі пов’язані</SelectAllLinked>
+	<SelectAllLinkedDesc>Вибрати всі пов’язані з цим будівлі сховища.</SelectAllLinkedDesc>
+	<CommandDisabledUnconscious>{0_labelShort} знаходиться без свідомості.</CommandDisabledUnconscious>
+	<CommandToggleStudy>Перемкнути дослідження</CommandToggleStudy>
+	<CommandToggleStudyDesc>Визначає, чи будуть охоронці автоматично вивчати це. Заборонене ніколи не вивчатиметься.</CommandToggleStudyDesc>
+	<CommandNoUsesLeft>Не залишилося використань.</CommandNoUsesLeft>
+	<CommandViewPocketMapLabel>Переглянути {0}</CommandViewPocketMapLabel>
+	<CommandViewPocketMapDesc>Перегляньте підключену карту {0}.</CommandViewPocketMapDesc>
+	<CommandViewSurface>Оглядова поверхня</CommandViewSurface>
+	<CommandViewSurfaceDesc>Перегляньте карту підключеної поверхні.</CommandViewSurfaceDesc>
+	<AutoBuildTransportPod>Автомобільний транспортний контейнер</AutoBuildTransportPod>
+	<AutoBuildTransportPodDesc>Якщо ввімкнено, ваші колоністи автоматично створюватимуть нову транспортну капсулу, коли це можливо.</AutoBuildTransportPodDesc>
+	<HackGizmo>Хак...</HackGizmo>
+	<CannotChooseHacker>Неможливо зламати</CannotChooseHacker>
+	<CommandChooseHacker>Виберіть хакера</CommandChooseHacker>
 </LanguageData>

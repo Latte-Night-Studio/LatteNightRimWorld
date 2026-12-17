@@ -1,218 +1,203 @@
 # Latte Night Starter
 
-Стартовий каркас моду для **RimWorld Alpha 4 (0.4.460)**.
+Стартовий мод для **RimWorld 1.7 (1.7.5028)** зі справжніми багатоповерховими будівлями та повною українською локалізацією.
 
-Це не просто порожня папка: у репозиторії вже є робочий приклад предмета, дослідження, текстури, локалізація та скрипти пакування. Усе зроблено під старий формат Def-файлів Alpha 4, який помітно відрізняється від сучасного RimWorld.
+- **Мод:** Latte Night Starter
+- **Папка:** `LatteNightStarter`
+- **packageId:** `LatteNightStudio.LatteNightStarter`
+- **Автор:** Latte Night Studio
+- **Репозиторій:** https://github.com/Latte-Night-Studio/LatteNightRimWorld
 
-Мод також містить **повну українську локалізацію** гри, контент ванільних прикладів **RoyalBed** і **BlastingCharges**, перенесений під префіксом `LN_`, та **справжні багатоповерхові будівлі** на окремих картах.
+## Що це
 
-## Що вже працює
+Невеликий, але повністю робочий каркас моду: приклад будівлі, дослідження, текстури, C#-реалізація поверхів, повний український переклад, скрипти збірки та перевірки. Його можна використовувати як основу для власного моду або як готовий демонстраційний контент.
 
-- **Multi-storey stairs** — справжні сходи між поверхами. Кожен поверх — окрема карта, яка зберігається разом із колонією.
-- **Multi-storey construction** — дослідження, яке відкриває багатоповерхові сходи.
-- **Studio banner** — декоративна будівля 1×1 (25 дерева, трохи краси).
-- **Studio craftsmanship** — дослідження, яке відкриває банер.
-- **Royal bed** — розкішне ліжко 2×2 із ванільного прикладу RoyalBed.
-- **Blasting charge** — керована вибухівка із ванільного прикладу BlastingCharges.
-- **Blasting charges** — дослідження, яке відкриває підривний заряд.
-- Текстури, `Preview.png` для списку модів і C#-реалізація поверхів.
-- Локалізація через `Languages/en-US/DefInjected` та повний український переклад у `Languages/uk-UA`.
-- Скрипти `tools/build.ps1`, `tools/package.ps1`, `tools/install.ps1`, `tools/make-textures.ps1`.
+Мод не замінює ванільні дефи й не залежить від інших модів. Усі власні дефи мають префікс `LN_`.
 
-## Встановлення
+## Можливості
 
-1. Завантажте останній zip зі сторінки [Releases](https://github.com/Latte-Night-Studio/RimWorldA4/releases).
-2. Розпакуйте його в папку `Mods` гри, наприклад:
-   `C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\`
-   Після розпакування має бути `Mods\LatteNightStarter\About\About.xml`.
-3. Запустіть гру → `Options` → `Mods` → увімкніть **Latte Night Starter**.
-4. Щоб увімкнути українську, зайдіть у `Options` → `Language` (вибір мови) і виберіть **uk-UA**. Мова з'являється в списку, доки мод активний.
-5. Сходи з'являться в категорії `Structure` після дослідження **Multi-storey construction**.
-   Банер — у категорії `Decoration` після дослідження **Studio craftsmanship**.
-   Royal bed — у `Furniture`, підривний заряд — у `Security` після дослідження **Blasting charges**.
-   Для швидкої перевірки увімкніть dev mode і дослідіть їх миттєво.
-
-> Якщо папки `Mods` немає — створіть її поруч із `RimWorldWin.exe`.
+- **Справжні багатоповерхові сходи** (`LN_Stairs`) — кожен поверх є окремою картою-кишенею, яка зберігається разом із колонією.
+- **Багатоповерхове будівництво** — дослідження, яке відкриває сходи.
+- **Студійний банер** — декоративна будівля 1×1.
+- **Студійне ремесло** — дослідження банера.
+- **Королівське ліжко** — приклад RoyalBed, перенесений під іменем `LN_RoyalBed`.
+- **Підривний заряд** — приклад BlastingCharges, перенесений під іменем `LN_BlastingCharge`.
+- **Підривні заряди** — дослідження, яке відкриває заряд.
+- **Повна українська локалізація** для інтерфейсу, дефів Core і всього контенту мода.
 
 ## Справжні поверхи
 
-1. Дослідіть **Multi-storey construction** і поставте **багатоповерхові сходи** всередині будівлі.
+1. Дослідіть **Багатоповерхове будівництво** і поставте **багатоповерхові сходи** всередині будівлі.
 2. Виберіть сходи. У нижній панелі з'являться команди **«Піднятися на поверх вище»** і, на верхніх поверхах, **«Спуститися на поверх нижче»**.
-3. Наказ стосується всіх вільних колоністів у радіусі 8 клітинок від сходів. Решта залишається на своєму поверсі.
-4. Перший підйом створює новий поверх із копії поточної карти: зберігаються місцевість, дахи, стіни та двері, а меблі, предмети, рослини й інші істоти залишаються внизу.
-5. Кожен поверх зберігається окремо у `Saves\LN_Floors\<ланцюг>\f<номер>.rim`, поруч лежить `meta.txt` із журналом змін. Файли поверхів не показуються у звичайному списку збережень.
+3. Наказ переміщує всіх вільних колоністів у радіусі 8 клітинок від сходів. Решта залишається на своєму поверсі.
+4. Перший підйом створює новий поверх. Він копіює з нижньої карти місцевість, фундаменти, фарбу, дахи, стіни, двері та природний камінь. Меблі, предмети, рослини й істоти не копіюються.
+5. Кожен поверх — це окрема карта-кишеня (`PocketMapParent`) усередині збереження. Після завантаження сходи знаходять свій поверх за ланцюгом і номером, а не за іменами файлів.
+6. Сходи, побудовані на верхньому поверсі, автоматично приєднуються до ланцюга цього поверху. Можна будувати скільки завгодно поверхів вище.
 
 Важливо:
 
-- Багатоповерховість експериментальна: перед важливою грою зробіть резервну копію збереження.
-- У Alpha 4 одночасно ticking тільки одна карта. Колоністи й об'єкти на неактивному поверсі завмирають, доки ви не повернетеся.
-- Сходи на верхньому поверсі автоматично належать тому самому ланцюгу поверхів. Нові сходи, побудовані на поверсі, продовжують цей ланцюг.
-- Не видаляйте й не перейменовуйте теку `Saves\LN_Floors` під час гри: саме там лежать усі поверхи.
-- Якщо зберегти гру, перебуваючи на верхньому поверсі, звичайний файл збереження теж міститиме цей поверх і запам'ятає його ланцюг та номер. Після завантаження такого збереження сходи одразу працюватимуть у правильному ланцюгу; канонічними файлами поверхів залишаються `f0.rim`, `f1.rim` тощо.
-
-## Структура
-
-```
-About/
-  About.xml              # назва, автор, targetVersion
-  Preview.png            # прев'ю в списку модів
-Defs/
-  ThingDefs/             # будівлі, предмети, рослини...
-  ResearchProjectDefs/   # дослідження
-Textures/
-  Things/Building/       # 128 px на клітинку
-Languages/
-  en-US/DefInjected/     # підміна текстів для en-US
-  uk-UA/                 # повна українська локалізація
-Source/
-  LatteNightStarter/     # C#-реалізація поверхів
-docs/
-  uk-translation-glossary.md  # глосарій і правила перекладу
-Assemblies/              # LatteNightStarter.dll (компілюється з Source)
-tools/
-  build.ps1              # компілює Source у Assemblies/LatteNightStarter.dll
-  package.ps1            # збирає dist/LatteNightStarter-vX.Y.Z.zip
-  install.ps1            # копіює мод у папку Mods
-  make-textures.ps1      # перегенеровує текстури й Preview.png
-  build-translation-source.ps1  # витягує англійські рядки Core для перекладу
-  validate-translation.ps1      # перевіряє uk-UA на пропуски, плейсхолдери й теги
-  validate-mod.ps1              # перевіряє XML, defName, ParentName, текстури, дослідження
-```
+- Багатоповерховість експериментальна. Перед важливою грою зробіть резервну копію збереження.
+- Верхній поверх копіює всю площу нижньої карти, а не лише кімнату навколо сходів. Це зроблено навмисно: так поверх завжди має коректні межі, дахи та несучі стіни.
+- Не видаляйте карту-кишеню через dev-інструменти, якщо на ній є колоністи.
+- Збереження Alpha 4 несумісні з 1.7: старі поверхи зберігалися в окремих файлах `Saves/LN_Floors`, а нові — всередині збереження.
 
 ## Українська локалізація
 
 Папка `Languages/uk-UA` перекладає:
 
-- усі рядки інтерфейсу (`Keyed/*.xml`);
-- назви й описи ванільних дефів Core (`DefInjected/<DefType>/*.xml`);
+- усі рядки інтерфейсу Core (`Keyed/*.xml`);
+- назви й описи дефів Core (`DefInjected/<DefType>/*.xml`);
 - контент цього моду та перенесених прикладів.
 
-Alpha 4 не має вбудованої української, тому мова з'являється у списку лише тоді, коли мод увімкнено. Після вибору `uk-UA` перезапустіть гру.
+Переклад створено з нуля з англійського джерела. Англійські рядки Core беруться з `Data/Core/Languages/English/Keyed`, а англійські коментарі до дефів — з офіційного українського мовного пакета. Значення офіційного перекладу не використовуються: лише структура ключів і англійські коментарі `<!-- EN: ... -->`.
 
-Переклад звіряється з англійським джерелом, яке можна відновити з установленої гри:
+Мова має назву **Українська (Latte Night)**, щоб не плутати її з офіційним українським пакетом, якщо він теж установлений.
+
+Увімкнення:
+
+1. `Options` → `Language` → виберіть **Українська (Latte Night)**.
+2. Перезапустіть гру, якщо мова не застосувалася одразу.
+
+Конвеєр перекладу:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tools/build-translation-source.ps1
+# 1. Витягти англійське джерело (потрібен розпакований офіційний український пакет)
+powershell -ExecutionPolicy Bypass -File tools/build-translation-source.ps1 `
+  -OfficialTarDir "C:\path\to\uk_official"
+
+# 2. Перекласти (кеш дозволяє продовжити після переривання)
+node tools/translate.mjs
+
+# 3. Зібрати Languages/uk-UA
+node tools/emit-translation.mjs
+
+# 4. Перевірити ключі, плейсхолдери, теги й російські літери
 powershell -ExecutionPolicy Bypass -File tools/validate-translation.ps1
+
+# 5. Переглянути рядки, що лишилися англійськими (необов'язково)
+node tools/translation-qa.mjs --all
 ```
 
-Валідатор перевіряє наявність кожного ключа, порожні значення, збіг плейсхолдерів `{0}`, `{1}`, літеральних `\n`, вкладених тегів, а також ловить російські літери `ы`, `э`, `ё`, `ъ`.
+Керовані виправлення для складних рядків лежать у `tools/translation-overrides.json` (за англійським текстом) і `tools/translation-key-overrides.json` (за конкретним ключем, зокрема для коротких позначень). Їх застосовує і перекладач, і `emit-translation.mjs`.
 
-Правила стилю й глосарій — у репозиторії: `docs/uk-translation-glossary.md`. Якщо змінюєте англійський текст дефа, обов'язково оновіть відповідний ключ у `uk-UA`.
+Правила стилю й глосарій: `docs/uk-translation-glossary.md`.
 
-## Ванільні приклади
+## Встановлення
 
-У `Defs/ThingDefs/Buildings_VanillaExamples.xml` та `Defs/ResearchProjectDefs/Research_VanillaExamples.xml` перенесено контент двох прикладів, які постачаються з Alpha 4:
+1. Завантажте останній zip зі сторінки [Releases](https://github.com/Latte-Night-Studio/LatteNightRimWorld/releases).
+2. Розпакуйте його в папку `Mods` гри:
+   `C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\`
+   Після розпакування має бути `Mods\LatteNightStarter\About\About.xml`.
+3. Запустіть гру → `Options` → `Mods` → увімкніть **Latte Night Starter**.
+4. Виберіть українську мову в `Options` → `Language`.
 
-| Оригінал | У цьому моді |
-|---|---|
-| `Mods/RoyalBed` — Royal bed | `LN_RoyalBed` |
-| `Mods/BlastingCharges` — Blasting charge | `LN_BlastingCharge` |
-| `Mods/BlastingCharges` — Blasting charges (дослідження) | `LN_BlastingCharges` |
-
-Префікс `LN_` обрано, щоб не конфліктувати з оригінальними `defName`, якщо обидва моди ввімкнено одночасно. Текстури Royal bed узято з прикладу Ludeon Studios; credits — нижче.
-
-## Як додати свій предмет
-
-1. Додайте свій `ThingDef` у `Defs/ThingDefs/Buildings_Starter.xml` поруч із `LN_BuildingBase`. Alpha 4 шукає `ParentName` лише в межах одного XML-файлу, тому батьківський деф має бути в тому самому файлі.
-2. Додайте `ThingDef` з унікальним `defName` (префікс `LN_` — гарна звичка).
-3. Покладіть текстуру в `Textures/...` і вкажіть шлях у `<texturePath>` **без** `Textures/` та **без** `.png`.
-4. Перезапустіть гру.
-
-Мінімальний приклад:
-
-```xml
-<?xml version="1.0" encoding="utf-8" ?>
-<ThingDefs>
-  <ThingDef ParentName="LN_BuildingBase">
-    <defName>LN_MyThing</defName>
-    <eType>BuildingComplex</eType>
-    <label>My thing</label>
-    <thingClass>Building</thingClass>
-    <texturePath>Things/Building/LN_MyThing</texturePath>
-    <altitudeLayer>Waist</altitudeLayer>
-    <useStandardHealth>true</useStandardHealth>
-    <maxHealth>100</maxHealth>
-    <size>(1,1)</size>
-    <workToBuild>60</workToBuild>
-    <costList>
-      <li><thingDef>WoodPlank</thingDef><count>10</count></li>
-    </costList>
-    <passability>Impassable</passability>
-    <designationCategory>Decoration</designationCategory>
-    <rotatable>false</rotatable>
-  </ThingDef>
-</ThingDefs>
-```
-
-## Особливості Alpha 4
-
-| Що | Як |
-|---|---|
-| Наслідування | `Name="Base"` + `ParentName="Base"` |
-| Розмір | `<size>(1,1)</size>` — рядок із дужками |
-| Клас | `<thingClass>Building</thingClass>` — коротке ім'я класу |
-| Текстура | `<texturePath>Things/Building/Foo</texturePath>` |
-| Дослідження | `<researchPrerequisite>LN_MyResearch</researchPrerequisite>` |
-| Локалізація | `Languages/en-US/DefInjected/ThingDef/Foo.xml` |
-| Версія | `<targetVersion>Alpha 4</targetVersion>` |
-
-Дрібниці:
-
-- Поля XML регістронезалежні (`label`/`Label`), але краще триматися одного стилю.
-- Текстури будівель — 128×128 px на клітинку (2×2 = 256×256).
-- `beauty`: `Neutral`, `NiceTiny`, `Gorgeous`, `UglyTiny`, `Ugly`, `Horrifying`.
-- Щоб прибрати дослідження, видаліть рядок `<researchPrerequisite>`.
-
-## Пакування
+Локальне встановлення з репозиторію:
 
 ```powershell
+powershell -ExecutionPolicy Bypass -File tools/build.ps1
 powershell -ExecutionPolicy Bypass -File tools/package.ps1
+powershell -ExecutionPolicy Bypass -File tools/install.ps1 -Enable
 ```
 
-Результат: `dist/LatteNightStarter-v0.3.1.zip` з папкою `LatteNightStarter/` всередині — саме те, що треба розпакувати в `Mods`.
+Скрипт `install.ps1` сам шукає Steam-бібліотеку; шлях можна передати вручну:
 
-Перед пакуванням зберіть DLL:
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/install.ps1 `
+  -RimWorldPath "D:\Steam\steamapps\common\RimWorld" -Enable
+```
+
+## Збірка з джерел
+
+Потрібні:
+
+- RimWorld 1.7.5028 або новіший;
+- .NET 10 SDK;
+- PowerShell 5.1 або новіший.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools/build.ps1
 ```
 
-Встановити локально:
+Скрипт компілює `Source/LatteNightStarter/LatteNightStarter.csproj` у `Assemblies/LatteNightStarter.dll`. Проєкт посилається на `Assembly-CSharp.dll`, `RimWorld.dll`, `Waylith.dll` та `UnityStubs.dll` з кореня гри.
+
+Перевірки:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tools/install.ps1
+powershell -ExecutionPolicy Bypass -File tools/validate-mod.ps1
+powershell -ExecutionPolicy Bypass -File tools/validate-translation.ps1
 ```
 
-Скрипт сам шукає Steam-бібліотеку; шлях можна передати вручну:
+Пакування:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tools/install.ps1 -RimWorldPath "D:\Steam\steamapps\common\RimWorld"
+powershell -ExecutionPolicy Bypass -File tools/package.ps1 -Version 1.0.0
 ```
 
-## Перейменування моду
+Результат: `dist/LatteNightStarter-v1.0.0.zip` з папкою `LatteNightStarter/` всередині.
 
-1. Змініть `<name>` в `About/About.xml`.
-2. Змініть `$ModName` у `tools/package.ps1` та `tools/install.ps1`.
-3. За бажанням перейменуйте префікс `LN_` у def-файлах. Він має бути унікальним, щоб не конфліктувати з іншими модами.
+Публікація на GitHub (потрібен токен у `GITHUB_TOKEN` або збережений git credential для github.com):
 
-## C#
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/publish-release.ps1 -Version 1.0.0
+```
 
-Alpha 4 працює на .NET 3.5 / Unity 4. Реалізація поверхів лежить у `Source/LatteNightStarter/LN_MultiFloor.cs`; збирається скриптом `tools/build.ps1` у `Assemblies/LatteNightStarter.dll`. Скрипт посилається на `Assembly-CSharp.dll` та `UnityEngine.dll` з `RimWorldWin_Data\Managed\`. Деталі — в `Assemblies/README.md`.
+## Структура
 
-Як це працює в Alpha 4:
+```
+About/
+  About.xml                 # назва, автор, packageId, supportedVersions
+  Preview.png               # прев'ю в списку модів
+Defs/
+  BiomeDefs/                # LN_StoreyBiome
+  MapGeneration/            # LN_StoreyMapGenerator
+  ResearchProjectDefs/      # дослідження
+  ThingDefs/                # будівлі
+Textures/
+  Things/Building/          # текстури будівель
+  UI/Commands/              # іконки команд сходів
+Languages/
+  English/                  # англійські Keyed/DefInjected для моду
+  uk-UA/                    # повна українська локалізація
+Source/
+  LatteNightStarter/        # C#-реалізація поверхів
+Assemblies/                 # LatteNightStarter.dll
+docs/
+  uk-translation-glossary.md
+tools/
+  build.ps1
+  package.ps1
+  install.ps1
+  validate-mod.ps1
+  validate-translation.ps1
+  build-translation-source.ps1
+  translate.mjs
+  emit-translation.mjs
+  translation-qa.mjs
+  translation-overrides.json
+  translation-key-overrides.json
+  publish-release.ps1
+```
 
-- Сходи зберігають `floorChainId` і `floorLevel` через `Scribe_Values`.
-- `LN_MultiFloorMapComponent` викликається на кожній новій карті; він готує новий поверх, повертає колоністів і визначає поточний ланцюг.
-- Перехід зберігає поточну карту через `MapSaver.SaveToFile`, виставляє `MapInitParams.mapToLoad` і викликає `Application.LoadLevel("Gameplay")`.
-- Колоністи тимчасово утримуються в статичному списку (він переживає перезавантаження рівня), а після завантаження повертаються через `GenSpawn.Spawn`.
+## C# і сумісність
+
+Реалізація лежить у `Source/LatteNightStarter/LN_MultiFloor.cs`:
+
+- `Building_LN_Stairs` зберігає `chainId` і `level` через `Scribe_Values`;
+- `LN_MultiFloorMapComponent` позначає карту-кишеню як поверх;
+- `LN_MultiFloor.TryTravel` створює або знаходить потрібну карту й переносить колоністів через `SkipUtility.SkipTo`;
+- `LN_StoreyMapGenerator` має один порожній `GenStep`; копіювання виконується в `extraInitBeforeContentGen`, коли карта вже має компоненти;
+- `LN_StoreyBiome` не spawnить дику природу на верхньому поверсі.
+
+Мод розрахований на **RimWorld 1.7** і не підтримує Alpha 4. Стара лінія Alpha 4 закінчилася версією 0.3.1 і збережена в архіві.
 
 ## Автори та подяки
 
-- **Latte Night Studio** — код, текстури банера, переклад.
+- **Latte Night Studio** — код, текстури банера, український переклад.
 - **Ludeon Studios** — RimWorld, ванільні приклади RoyalBed і BlastingCharges, текстура Royal bed.
 - **Tynan Sylvester** — оригінальні англійські тексти.
 
+Переклад створено з англійського джерела за допомогою власного конвеєра машинного перекладу з подальшим редагуванням.
+
 ## Ліцензія
 
-Файл `LICENSE` навмисно не додано — оберіть ліцензію самостійно перед публікацією.
+Файл `LICENSE` навмисно не додано: оберіть ліцензію самостійно перед публікацією.

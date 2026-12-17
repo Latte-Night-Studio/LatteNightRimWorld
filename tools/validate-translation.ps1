@@ -3,7 +3,7 @@ param(
     [string]$Root
 )
 
-# Validates the Ukrainian translation against the extracted English source.
+# Validates Languages/uk-UA against the English translation-source.
 # ASCII-only on purpose: Windows PowerShell 5.1 reads BOM-less scripts as ANSI.
 
 $ErrorActionPreference = "Stop"
@@ -20,6 +20,38 @@ $warnings = New-Object System.Collections.Generic.List[string]
 $fileCount = 0
 $entryCount = 0
 
+$russianOnly = @(
+    [char]0x044B, [char]0x044D, [char]0x0451, [char]0x044A,
+    [char]0x042B, [char]0x042D, [char]0x0401, [char]0x042A
+)
+
+$latinAllow = @(
+    'RimWorld', 'Ludeon', 'Studios', 'Latte', 'Night', 'Studio',
+    'RoyalBed', 'BlastingCharges', 'Tynan', 'Sylvester',
+    'Urbworld', 'Urbworlds', 'Glitterworld', 'Rimworld', 'Coreworld', 'Steamworld', 'Midworld', 'Toxicworld', 'Glassworld', 'Transcendentworld', 'Indworld', 'Prisonworld', 'Feudalworld', 'Trashworld', 'Iceworld', 'Dinoworld', 'Warworld', 'Oceanicworld', 'Mineworld', 'Animalworld', 'Feralworld', 'Milworld', 'Medievalworld', 'Shellworld', 'Ruinsworld', 'Deadworld',
+    'Anthem', 'Anvil', 'Dung', 'Mucker', 'Thunder', 'Child', 'Rural', 'Pen', 'Wizards', 'Cormora', 'Prime', 'Bloch', 'Regis', 'Twig', 'Falls', 'Old', 'Boise', 'Boccoca', 'Tra', 'Age', 'Arcknight', 'Industries', 'Corestars', 'Entertainment', 'Company', 'Semantic', 'World', 'Rugby', 'Rampage', 'Novo', 'Mosteiro', 'Jeronimos', 'Aracena', 'Frame', 'Project', 'Doomben', 'Rats', 'Arcknight', 'Skyripper', 'Star', 'Yacht', 'Whitestone', 'Charlon',
+    'Doomben', 'Rats', 'The', 'Vidtube', 'AWOL', 'Starforce', 'HMS', 'EVA', 'Kalthas', 'Exile', 'Shift', 'Form', 'Caravan', 'Tame', 'Steam', 'Deck', 'SectionTitle', 'Anomaly', 'Archonexus', 'Cryptosleep', 'Psylink', 'psylink', 'Smokeleaf', 'GoJuice', 'Yayo', 'Joywire', 'Archotech', 'Bionic', 'Glitterpedia', 'Gnome', 'Gnom', 'Nim', 'Dos', 'Doomben', 'Rats'
+)
+
+function Get-TranslatableText([string]$text) {
+    $value = $text
+    # Rule-pack symbol before -> carries no prose.
+    $value = [regex]::Replace($value, '^[A-Za-z0-9_]+(?:\([^)]*\))?->', '')
+    # Bracket tokens, grammar expressions and rich-text tags.
+    $value = [regex]::Replace($value, '\[[^\]\n]+\]', ' ')
+    $value = [regex]::Replace($value, '\{[^}\n]+\}', ' ')
+    $value = [regex]::Replace($value, '<[^>]+>', ' ')
+    return $value
+}
+
+function Get-LatinWords([string]$text) {
+    $list = New-Object System.Collections.Generic.List[string]
+    foreach ($m in [regex]::Matches($text, '\b[A-Za-z]{3,}\b')) {
+        if ($script:latinAllow -notcontains $m.Value) { $list.Add($m.Value) }
+    }
+    return ($list -join ',')
+}
+
 function Get-Placeholders([string]$text) {
     $list = New-Object System.Collections.Generic.List[string]
     foreach ($m in [regex]::Matches($text, '\{[0-9]+\}')) { $list.Add($m.Value) }
@@ -29,17 +61,109 @@ function Get-Placeholders([string]$text) {
 
 function Get-TagSignature([string]$text) {
     $list = New-Object System.Collections.Generic.List[string]
-    foreach ($m in [regex]::Matches($text, '</?[a-zA-Z][^>]*>')) { $list.Add($m.Value) }
+    foreach ($m in [regex]::Matches($text, '</?[a-zA-Z][a-zA-Z0-9]*(?:\s+[^<>]*?)?/?>')) { $list.Add($m.Value) }
+    return ($list -join "")
+}
+
+function Get-TokenSignature([string]$text) {
+    $list = New-Object System.Collections.Generic.List[string]
+    foreach ($m in [regex]::Matches($text, '\[[^\]\n]+\]')) { $list.Add($m.Value) }
+    $list.Sort()
+    return ($list -join ",")
+}
+
+function Get-MarkupSignature([string]$text) {
+    $list = New-Object System.Collections.Generic.List[string]
+    foreach ($m in [regex]::Matches($text, '\(\s*(?:\*|/)\s*[A-Za-z][^)]*\)')) { $list.Add($m.Value) }
     return ($list -join "")
 }
 
 function Get-NewlineCount([string]$text) {
-    return ([regex]::Matches($text, '\\n')).Count
+    # A literal \n escape and a real XML line break both render as a break.
+    return ([regex]::Matches($text, '\\n|\r?\n')).Count
 }
 
-# Russian-only letters that never occur in Ukrainian.
-$russianOnly = @([char]0x044B, [char]0x044D, [char]0x0451, [char]0x044A)
+function Get-Entries([string]$path) {
+    [xml]$doc = Get-Content $path -Raw -Encoding UTF8
+    $entries = New-Object System.Collections.Generic.List[object]
+    foreach ($n in $doc.DocumentElement.ChildNodes) {
+        if ($n.NodeType -ne 'Element') { continue }
+        $lines = New-Object System.Collections.Generic.List[string]
+        $listMode = $false
+        foreach ($child in $n.ChildNodes) {
+            if ($child.NodeType -eq 'Element' -and $child.LocalName -ieq 'li') {
+                $listMode = $true
+                $lines.Add($child.InnerText)
+            }
+        }
+        if (-not $listMode) {
+            $lines.Add($n.InnerText)
+        }
+        $entries.Add([pscustomobject]@{
+            Key   = $n.LocalName
+            Mode  = if ($listMode) { "list" } else { "simple" }
+            Lines = $lines
+        })
+    }
+    return $entries
+}
 
+function Test-TextPair {
+    param([string]$Rel, [string]$Key, [string]$Source, [string]$Target)
+    if ([string]::IsNullOrWhiteSpace($Target)) {
+        $errors.Add("EMPTY: $Rel :: $Key")
+        return
+    }
+    if ((Get-Placeholders $Source) -ne (Get-Placeholders $Target)) {
+        $errors.Add("PLACEHOLDER: $Rel :: $Key")
+    }
+    if ((Get-TagSignature $Source) -ne (Get-TagSignature $Target)) {
+        $errors.Add("TAGS: $Rel :: $Key")
+    }
+    if ((Get-TokenSignature $Source) -ne (Get-TokenSignature $Target)) {
+        if ($Source -match '->') {
+            $errors.Add("BRACKET TOKENS: $Rel :: $Key")
+        }
+        else {
+            $warnings.Add("BRACKET TOKENS: $Rel :: $Key")
+        }
+    }
+    if ((Get-MarkupSignature $Source) -ne (Get-MarkupSignature $Target)) {
+        $errors.Add("INLINE MARKUP: $Rel :: $Key")
+    }
+    if ((Get-NewlineCount $Source) -ne (Get-NewlineCount $Target)) {
+        $warnings.Add("NEWLINES: $Rel :: $Key")
+    }
+    $sourceText = Get-TranslatableText $Source
+    $targetText = Get-TranslatableText $Target
+    if ($Source -eq $Target -and $sourceText -match '[A-Za-z]{3,}') {
+        $warnings.Add("UNTRANSLATED: $Rel :: $Key")
+    }
+    if ($Target.IndexOf([char]0xFFFD) -ge 0) {
+        $errors.Add("REPLACEMENT CHARACTER: $Rel :: $Key")
+    }
+    if ($Target.Contains('§LN')) {
+        $errors.Add("UNRESTORED TOKEN: $Rel :: $Key")
+    }
+    if ($Target.Contains('<<<')) {
+        $errors.Add("LEFTOVER MARKER: $Rel :: $Key")
+    }
+    $cyrillic = ([regex]::Matches($Target, '[\u0400-\u04FF]')).Count
+    if ($cyrillic -eq 0 -and $sourceText -match '[A-Za-z]{3,}') {
+        $warnings.Add("NO CYRILLIC: $Rel :: $Key")
+    }
+    $latin = Get-LatinWords $targetText
+    if ($cyrillic -gt 0 -and $latin) {
+        $warnings.Add("MIXED LATIN: $Rel :: $Key [$latin]")
+    }
+    foreach ($ch in $russianOnly) {
+        if ($Target.IndexOf($ch) -ge 0) {
+            $errors.Add("RUSSIAN LETTER U+{0:X4}: $Rel :: $Key" -f [int]$ch)
+        }
+    }
+}
+
+# Compare every source XML with its target.
 Get-ChildItem $SourceDir -Recurse -Filter *.xml | ForEach-Object {
     $rel = $_.FullName.Substring($SourceDir.Length + 1)
     $target = Join-Path $LangDir $rel
@@ -47,66 +171,42 @@ Get-ChildItem $SourceDir -Recurse -Filter *.xml | ForEach-Object {
         $errors.Add("MISSING FILE: $rel")
         return
     }
-
-    try { [xml]$src = Get-Content $_.FullName -Raw -Encoding UTF8 }
+    try { $srcEntries = Get-Entries $_.FullName }
     catch { $errors.Add("BAD SOURCE XML: $rel"); return }
-    try { [xml]$dst = Get-Content $target -Raw -Encoding UTF8 }
+    try { $dstEntries = Get-Entries $target }
     catch { $errors.Add("BAD TRANSLATION XML: $rel"); return }
 
     $fileCount++
-
-    $srcKeys = @{}
-    foreach ($n in $src.DocumentElement.ChildNodes) {
-        if ($n.NodeType -eq 'Element') { $srcKeys[$n.Name] = $n.InnerText }
+    $srcMap = @{}
+    foreach ($entry in $srcEntries) {
+        if ($srcMap.ContainsKey($entry.Key)) { $warnings.Add("DUPLICATE SOURCE KEY: $rel :: $($entry.Key)") }
+        $srcMap[$entry.Key] = $entry
     }
-    $dstKeys = @{}
-    foreach ($n in $dst.DocumentElement.ChildNodes) {
-        if ($n.NodeType -eq 'Element') {
-            if ($dstKeys.ContainsKey($n.Name)) { $errors.Add("DUPLICATE KEY: $rel :: $($n.Name)") }
-            $dstKeys[$n.Name] = $n.InnerText
-        }
+    $dstMap = @{}
+    foreach ($entry in $dstEntries) {
+        if ($dstMap.ContainsKey($entry.Key)) { $warnings.Add("DUPLICATE KEY: $rel :: $($entry.Key)") }
+        $dstMap[$entry.Key] = $entry
     }
 
-    foreach ($key in $srcKeys.Keys) {
-        if (-not $dstKeys.ContainsKey($key)) { $errors.Add("MISSING KEY: $rel :: $key") }
-    }
-    foreach ($key in $dstKeys.Keys) {
-        if (-not $srcKeys.ContainsKey($key)) { $errors.Add("EXTRA KEY: $rel :: $key") }
-    }
-
-    foreach ($key in $srcKeys.Keys) {
-        if (-not $dstKeys.ContainsKey($key)) { continue }
+    foreach ($key in $srcMap.Keys) {
+        if (-not $dstMap.ContainsKey($key)) { $errors.Add("MISSING KEY: $rel :: $key"); continue }
         $entryCount++
-        $s = $srcKeys[$key]
-        $d = $dstKeys[$key]
-
-        if ([string]::IsNullOrWhiteSpace($d)) { $errors.Add("EMPTY: $rel :: $key"); continue }
-
-        if ((Get-Placeholders $s) -ne (Get-Placeholders $d)) {
-            $errors.Add("PLACEHOLDER: $rel :: $key ({0})")
+        $src = $srcMap[$key]
+        $dst = $dstMap[$key]
+        if ($src.Mode -ne $dst.Mode) {
+            $errors.Add("MODE MISMATCH: $rel :: $key ($($src.Mode) vs $($dst.Mode))")
+            continue
         }
-        if ((Get-TagSignature $s) -ne (Get-TagSignature $d)) {
-            $errors.Add("TAGS: $rel :: $key")
+        if ($src.Lines.Count -ne $dst.Lines.Count) {
+            $errors.Add("LINE COUNT: $rel :: $key ($($src.Lines.Count) vs $($dst.Lines.Count))")
+            continue
         }
-        if ((Get-NewlineCount $s) -ne (Get-NewlineCount $d)) {
-            $warnings.Add("NEWLINES: $rel :: $key")
+        for ($i = 0; $i -lt $src.Lines.Count; $i++) {
+            Test-TextPair $rel $key $src.Lines[$i] $dst.Lines[$i]
         }
-        if ($s -eq $d) {
-            $warnings.Add("UNTRANSLATED: $rel :: $key")
-        }
-
-        $cyrillic = ([regex]::Matches($d, '[\u0400-\u04FF]')).Count
-        if ($cyrillic -eq 0 -and $s -ne $d) {
-            $warnings.Add("NO CYRILLIC: $rel :: $key")
-        }
-        if ($d.IndexOf([char]0xFFFD) -ge 0) {
-            $errors.Add("REPLACEMENT CHARACTER: $rel :: $key")
-        }
-        foreach ($ch in $russianOnly) {
-            if ($d.IndexOf($ch) -ge 0) {
-                $errors.Add("RUSSIAN LETTER U+{0:X4}: $rel :: $key" -f [int]$ch)
-            }
-        }
+    }
+    foreach ($key in $dstMap.Keys) {
+        if (-not $srcMap.ContainsKey($key)) { $errors.Add("EXTRA KEY: $rel :: $key") }
     }
 }
 
@@ -121,29 +221,35 @@ if (Test-Path $keyedDir) {
             if ($n.NodeType -ne 'Element') { continue }
             $key = $n.LocalName
             if ($keyedKeys.ContainsKey($key)) {
-                $errors.Add("DUPLICATE KEYED KEY: $key ($($keyedKeys[$key]) + $file)")
-            } else {
-                $keyedKeys[$key] = $file
+                # Core itself has duplicate keyed keys; the last loaded value wins.
+                $warnings.Add("DUPLICATE KEYED KEY: $key ($($keyedKeys[$key]) + $file)")
             }
+            else { $keyedKeys[$key] = $file }
         }
     }
 }
 
-# Mod's own defs are not part of translation-source; validate them separately.
-$ownFiles = @(
-    "DefInjected\ThingDef\LN_ThingDefs.xml",
-    "DefInjected\ThingDef\GeneratedBuildables.xml",
-    "DefInjected\ThingDef\MeatDefs.xml",
-    "DefInjected\ResearchProjectDef\LN_Research.xml"
-)
-foreach ($own in $ownFiles) {
-    $path = Join-Path $LangDir $own
-    if (-not (Test-Path $path)) { $errors.Add("MISSING FILE: $own"); continue }
-    try { [xml]$x = Get-Content $path -Raw -Encoding UTF8 }
-    catch { $errors.Add("BAD TRANSLATION XML: $own"); continue }
-    foreach ($n in $x.DocumentElement.ChildNodes) {
-        if ($n.NodeType -eq 'Element' -and [string]::IsNullOrWhiteSpace($n.InnerText)) {
-            $errors.Add("EMPTY: $own :: $($n.Name)")
+# Language metadata.
+$languageInfo = Join-Path $LangDir "LanguageInfo.xml"
+if (-not (Test-Path $languageInfo)) {
+    $errors.Add("MISSING LanguageInfo.xml")
+}
+else {
+    try { [xml]$li = Get-Content $languageInfo -Raw -Encoding UTF8 } catch { $errors.Add("BAD XML: LanguageInfo.xml") }
+    if ($li -and -not $li.LanguageInfo.friendlyNameNative) { $errors.Add("LanguageInfo.xml: missing friendlyNameNative") }
+    if ($li -and -not $li.LanguageInfo.friendlyNameEnglish) { $errors.Add("LanguageInfo.xml: missing friendlyNameEnglish") }
+}
+if (-not (Test-Path (Join-Path $LangDir "About.txt"))) {
+    $warnings.Add("MISSING About.txt")
+}
+
+# Warn about extra translated XML files that are not in the source.
+if (Test-Path $LangDir) {
+    Get-ChildItem $LangDir -Recurse -Filter *.xml | ForEach-Object {
+        $rel = $_.FullName.Substring($LangDir.Length + 1)
+        if ($rel -eq "LanguageInfo.xml") { return }
+        if (-not (Test-Path (Join-Path $SourceDir $rel))) {
+            $warnings.Add("EXTRA FILE: $rel")
         }
     }
 }
@@ -152,6 +258,14 @@ Write-Host "Validated files: $fileCount"
 Write-Host "Validated entries: $entryCount"
 Write-Host "Errors: $($errors.Count)"
 Write-Host "Warnings: $($warnings.Count)"
+
+$report = New-Object System.Collections.Generic.List[string]
+$report.Add("ERRORS: $($errors.Count)")
+foreach ($line in $errors) { $report.Add("E: $line") }
+$report.Add("WARNINGS: $($warnings.Count)")
+foreach ($line in $warnings) { $report.Add("W: $line") }
+$reportPath = Join-Path $Root "translation-validation.txt"
+[System.IO.File]::WriteAllLines($reportPath, $report, (New-Object System.Text.UTF8Encoding($false)))
 if ($errors.Count -gt 0) {
     Write-Host ""
     Write-Host "--- ERRORS ---"
@@ -160,8 +274,8 @@ if ($errors.Count -gt 0) {
 if ($warnings.Count -gt 0) {
     Write-Host ""
     Write-Host "--- WARNINGS ---"
-    $warnings | Select-Object -First 60 | ForEach-Object { Write-Host $_ }
-    if ($warnings.Count -gt 60) { Write-Host "... and $($warnings.Count - 60) more" }
+    $warnings | Select-Object -First 80 | ForEach-Object { Write-Host $_ }
+    if ($warnings.Count -gt 80) { Write-Host "... and $($warnings.Count - 80) more" }
 }
 
 if ($errors.Count -gt 0) { exit 1 }

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AngledLine.label>кута лінія</AngledLine.label>
+	<EmptyOval.label>порожній овал</EmptyOval.label>
+	<EmptyRectangle.label>порожній прямокутник</EmptyRectangle.label>
+	<FilledOval.label>заповнений овал</FilledOval.label>
+	<FilledRectangle.label>заповнений прямокутник</FilledRectangle.label>
+	<Line.label>рядок</Line.label>
+</LanguageData>

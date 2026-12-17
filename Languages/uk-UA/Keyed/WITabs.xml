@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<TabTerrain>Місцевість</TabTerrain>
+	<TabPlanet>Планета</TabPlanet>
+	<TabCaravanFeeding>Годування</TabCaravanFeeding>
+	<TabCaravanSocial>Соціальні</TabCaravanSocial>
+	<TabCaravanHealth>Здоров'я</TabCaravanHealth>
+	<TabCaravanNeeds>Потреби</TabCaravanNeeds>
+	<TabCaravanGear>Спорядження</TabCaravanGear>
+	<TabCaravanItems>Предмети</TabCaravanItems>
+	<AbandonSliderText>Відмова {{0}}x {0}</AbandonSliderText>
+	<ConfirmAbandonItemDialog>Ви дійсно хочете відмовитися від {0}?\n\nПокинуті предмети зникають і ніколи не можуть бути відновлені.</ConfirmAbandonItemDialog>
+	<AbandonTip>Покинути</AbandonTip>
+	<BanishTip>Вигнати</BanishTip>
+	<AbandonSpecificCountTip>Відмовитися від певної кількості</AbandonSpecificCountTip>
+	<AbandonAllTip>Покинути (усі)</AbandonAllTip>
+	<AbandonItemTipExtraText>Покинуті елементи зникають і його ніколи не можна буде відновити.</AbandonItemTipExtraText>
+	<BanishTipWillDie>{1_labelShort}, швидше за все, загине.</BanishTipWillDie>
+	<CaravanColonists>Колоністи</CaravanColonists>
+	<CaravanPrisonersAndAnimals>Ув'язнені та тварин</CaravanPrisonersAndAnimals>
+	<CaravanItems>Інвентар</CaravanItems>
+	<OpenSpecificTabButtonTip>Натисніть, щоб відкрити вкладку з докладнішою інформацією.</OpenSpecificTabButtonTip>
+	<CaravanPrisoners>В'язні</CaravanPrisoners>
+	<CaravanWeaponsAndApparel>Предмети, які можна спорядити</CaravanWeaponsAndApparel>
+	<NoneCapable>Немає можливості</NoneCapable>
+	<GainingJoyBecauseCaravanNotMoving>Караван не рухається</GainingJoyBecauseCaravanNotMoving>
+	<DragToRearrange>Перетягніть, щоб змінити порядок.</DragToRearrange>
+	<AssignDrugPolicies>Призначити політику щодо наркотиків</AssignDrugPolicies>
+	<BeCarriedIfSickTip>Чи слід перевозити цю людину або тварину іншими учасниками каравану, коли хворіють.\n\nУчасники каравану, які перевозять, можуть відпочити, навіть якщо караван рухається, але вони сповільнюють його.</BeCarriedIfSickTip>
+	<PlanetSeed>Насів</PlanetSeed>
+	<PlanetCoverageShort>Покриття</PlanetCoverageShort>
+</LanguageData>

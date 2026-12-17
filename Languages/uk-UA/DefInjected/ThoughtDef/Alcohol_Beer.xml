@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AlcoholWithdrawal.stages.alcohol_withdrawal.label>похмілля від алкоголю</AlcoholWithdrawal.stages.alcohol_withdrawal.label>
+	<AlcoholWithdrawal.stages.alcohol_withdrawal.description>Відчуття тремору. Все дратує. Постійно думаю про пити.</AlcoholWithdrawal.stages.alcohol_withdrawal.description>
+	<Hungover.stages.mild_hangover.label>легке похмілля</Hungover.stages.mild_hangover.label>
+	<Hungover.stages.mild_hangover.description>Головний біль майже пройшов.</Hungover.stages.mild_hangover.description>
+	<Hungover.stages.serious_hangover.label>серйозне похмілля</Hungover.stages.serious_hangover.label>
+	<Hungover.stages.serious_hangover.description>Голова болить від усього того алкоголю.</Hungover.stages.serious_hangover.description>
+	<Hungover.stages.pounding_hangover.label>сильне похмілля</Hungover.stages.pounding_hangover.label>
+	<Hungover.stages.pounding_hangover.description>Відчуття, ніби зграя гусей клює мою черепну коробку.</Hungover.stages.pounding_hangover.description>
+	<Inebriated.stages.alcohol_warmth.label>тепло від алкоголю</Inebriated.stages.alcohol_warmth.label>
+	<Inebriated.stages.alcohol_warmth.description>Я просто трохи розслабився після того напою. Це добре.</Inebriated.stages.alcohol_warmth.description>
+	<Inebriated.stages.quite_inebriated.label>досить сп'янілий</Inebriated.stages.quite_inebriated.label>
+	<Inebriated.stages.quite_inebriated.description>Я трохи хиткий! І це досить приємно.</Inebriated.stages.quite_inebriated.description>
+	<Inebriated.stages.drunk.label>п'яний</Inebriated.stages.drunk.label>
+	<Inebriated.stages.drunk.description>Я почуваюся таким невимушеним і безстрашним! Це чудовий час!</Inebriated.stages.drunk.description>
+	<Inebriated.stages.hammered.label>забитий</Inebriated.stages.hammered.label>
+	<Inebriated.stages.hammered.description>Ууу! Що відбувається?</Inebriated.stages.hammered.description>
+</LanguageData>

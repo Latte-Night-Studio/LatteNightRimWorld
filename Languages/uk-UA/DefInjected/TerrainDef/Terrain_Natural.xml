@@ -1,9 +1,21 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/TerrainDefs/Terrain_Natural.xml -->
-  <Sand.label>Пісок</Sand.label>
-  <Soil.label>Ґрунт</Soil.label>
-  <SoilRich.label>Родючий ґрунт</SoilRich.label>
-  <Gravel.label>Гравій</Gravel.label>
-  <RoughStone.label>Грубий камінь</RoughStone.label>
+	<Gravel.label>кам'янистий ґрунт</Gravel.label>
+	<Gravel.tools.gravel.label>гравій</Gravel.tools.gravel.label>
+	<Ice.label>лід</Ice.label>
+	<MarshyTerrain.label>болотистий ґрунт</MarshyTerrain.label>
+	<MarshyTerrain.tools.mud.label>грязь</MarshyTerrain.tools.mud.label>
+	<MossyTerrain.label>ґрунт, покритий лишайником</MossyTerrain.label>
+	<Mud.label>грязь</Mud.label>
+	<Mud.tools.mud.label>грязь</Mud.tools.mud.label>
+	<Riverbank.label>берег річки</Riverbank.label>
+	<Riverbank.tools.dirt.label>бруд</Riverbank.tools.dirt.label>
+	<Sand.label>пісок</Sand.label>
+	<Sand.tools.sand.label>пісок</Sand.tools.sand.label>
+	<SoftSand.label>м'який пісок</SoftSand.label>
+	<SoftSand.tools.sand.label>пісок</SoftSand.tools.sand.label>
+	<Soil.label>ґрунт</Soil.label>
+	<Soil.tools.dirt.label>бруд</Soil.tools.dirt.label>
+	<SoilRich.label>родючий ґрунт</SoilRich.label>
+	<SoilRich.tools.dirt.label>бруд</SoilRich.tools.dirt.label>
 </LanguageData>

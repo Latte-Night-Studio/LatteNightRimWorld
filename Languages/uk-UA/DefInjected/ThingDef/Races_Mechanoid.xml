@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Mech_CentipedeBlaster.label>сороконіжка-бластер</Mech_CentipedeBlaster.label>
+	<Mech_CentipedeBlaster.description>Важкі бойові механоїди, які ковзають на десятках крихітних ніг. Їхній товстий панцир та вогнева міць роблять їх дуже ефективними проти скупчених статичних захисників. Вони дещо вразливі до мобільних атак «удар-відхід».</Mech_CentipedeBlaster.description>
+	<Mech_CentipedeBlaster.tools.head.label>голова</Mech_CentipedeBlaster.tools.head.label>
+	<Mech_CentipedeBurner.label>сороконіжка-палій</Mech_CentipedeBurner.label>
+	<Mech_CentipedeBurner.description>Важкі бойові механоїди, які ковзають на десятках крихітних ніг. Їхній товстий панцир та вогнева міць роблять їх дуже ефективними проти скупчених статичних захисників. Вони дещо вразливі до мобільних атак «удар-відхід».</Mech_CentipedeBurner.description>
+	<Mech_CentipedeBurner.tools.head.label>голова</Mech_CentipedeBurner.tools.head.label>
+	<Mech_CentipedeGunner.label>багатоніжка-стрілець</Mech_CentipedeGunner.label>
+	<Mech_CentipedeGunner.description>Важкі бойові механоїди, які ковзають на десятках крихітних ніг. Їхній товстий панцир та вогнева міць роблять їх дуже ефективними проти скупчених статичних захисників. Вони дещо вразливі до мобільних атак «удар-відхід».</Mech_CentipedeGunner.description>
+	<Mech_CentipedeGunner.tools.head.label>голова</Mech_CentipedeGunner.tools.head.label>
+	<Mech_Lancer.label>лансер</Mech_Lancer.label>
+	<Mech_Lancer.description>Швидкі бойові механоїди людського розміру, створені для бою середньої та великої дальності. Їхні тіла легкі, що робить їх уразливими цілями на близькій відстані — особливо в рукопашному бою.</Mech_Lancer.description>
+	<Mech_Lancer.tools.left_fist.label>ліворуч кулак</Mech_Lancer.tools.left_fist.label>
+	<Mech_Lancer.tools.left_fist.labelNoLocation>кулак</Mech_Lancer.tools.left_fist.labelNoLocation>
+	<Mech_Lancer.tools.right_fist.label>правий кулак</Mech_Lancer.tools.right_fist.label>
+	<Mech_Lancer.tools.right_fist.labelNoLocation>кулак</Mech_Lancer.tools.right_fist.labelNoLocation>
+	<Mech_Lancer.tools.head.label>голова</Mech_Lancer.tools.head.label>
+	<Mech_Pikeman.label>пікінг</Mech_Pikeman.label>
+	<Mech_Pikeman.description>Незграбний багатоногий бойовий механоїд, спеціалізований на використанні дальньої зброї. Хоча ефективний на відстані, він слабкий у ближньому бою та рукопашних сутичках.\n\nВетерани війни з механоїдами знають, що часто найбезпечніше місце поруч зі пикинером — це торкатися його.</Mech_Pikeman.description>
+	<Mech_Pikeman.tools.front_left_leg.label>передня ліва нога</Mech_Pikeman.tools.front_left_leg.label>
+	<Mech_Pikeman.tools.front_left_leg.labelNoLocation>нога</Mech_Pikeman.tools.front_left_leg.labelNoLocation>
+	<Mech_Pikeman.tools.front_right_leg.label>передня права нога</Mech_Pikeman.tools.front_right_leg.label>
+	<Mech_Pikeman.tools.front_right_leg.labelNoLocation>нога</Mech_Pikeman.tools.front_right_leg.labelNoLocation>
+	<Mech_Pikeman.tools.head.label>голова</Mech_Pikeman.tools.head.label>
+	<Mech_Scyther.label>коса</Mech_Scyther.label>
+	<Mech_Scyther.description>Швидкі, стрункі, людського розміру бойові механоїди, що спеціалізуються на швидкому наближенні та ближньому бою. Їхні тіла вкриті гострими кінцями та лезами, але вони здебільшого використовують два руки, щоб відрубувати кінцівки або випотрошити жертв живцем.</Mech_Scyther.description>
+	<Mech_Scyther.tools.left_blade.label>ліве лезо</Mech_Scyther.tools.left_blade.label>
+	<Mech_Scyther.tools.left_blade.labelNoLocation>лезо</Mech_Scyther.tools.left_blade.labelNoLocation>
+	<Mech_Scyther.tools.right_blade.label>праве лезо</Mech_Scyther.tools.right_blade.label>
+	<Mech_Scyther.tools.right_blade.labelNoLocation>лезо</Mech_Scyther.tools.right_blade.labelNoLocation>
+	<Mech_Scyther.tools.head.label>голова</Mech_Scyther.tools.head.label>
+	<Mech_Termite.label>терміт</Mech_Termite.label>
+	<Mech_Termite.description>Механоїд середніх розмірів. Термiти спеціалізуються на ритті тунелів, копанні та прориві оборонних споруд. Захисники повинні вирішити, чи намагатися знищити термiта до того, як він прорве їхню оборону, чи чекати там, де він з’явиться.</Mech_Termite.description>
+	<Mech_Termite.tools.head.label>голова</Mech_Termite.tools.head.label>
+</LanguageData>

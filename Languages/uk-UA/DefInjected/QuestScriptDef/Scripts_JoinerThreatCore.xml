@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>
+		<li>questDescription-&gt;[introduction] під назвою [joiner_nameDef] телефонує звідкись неподалік. [joiner_pronoun] переслідує [enemyFaction_pawnsPlural] з [enemyFaction_name]!\n\n[joiner_pronoun] благає про безпеку та пропонує приєднатися до вас у [map_definite].[joiner_relationInfo]\n\nЯкщо ви погодитесь, вам доведеться боротися [enemyFaction_pawnsPluralDef] на [joiner_possessive] хвіст. Група [enemyFaction_pawnsPlural] складається з: \n\n[raid/raidPawnKinds]\n\n[joiner_nameDef] занадто несамовитий, щоб надати більше інформації.</li>
+		<li>introduction(childCount==1,priority=1)-&gt;A [joiner_age]-річна дитина</li>
+		<li>introduction-&gt;A [joiner_age]-річний [joiner_title]</li>
+	</ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>
+	<ThreatReward_Raid_Joiner.questNameRules.rulesStrings>
+		<li>questName-&gt;Збереження [runnerIndef]</li>
+		<li>questName-&gt;Порятунок [runnerIndef]</li>
+		<li>questName-&gt;Допомога [runnerIndef]</li>
+		<li>questName-&gt;Прийняття [runnerIndef]</li>
+		<li>questName-&gt;[enemyFaction_pawnsPlural] полювання [runnerIndef]</li>
+		<li>questName-&gt;[runnerIndef] на прогоні</li>
+		<li>questName-&gt;[runnerIndef] шукає дім</li>
+		<li>questName-&gt;[runnerIndef] Переслідуваний [enemyFaction_pawnsPlural]</li>
+		<li>questName-&gt;[runnerIndef] ​​і [enemyFaction_pawnsPlural]</li>
+		<li>runnerIndef-&gt;[joiner_titleIndef]</li>
+		<li>runnerIndef-&gt;[joiner_nameIndef]</li>
+		<li>runnerIndef-&gt;a Біженець</li>
+		<li>runnerIndef(childCount==1,priority=1)-&gt;дитина</li>
+	</ThreatReward_Raid_Joiner.questNameRules.rulesStrings>
+	<ThreatReward_Raid_Joiner.root.nodes.Delay-0.node.parms.customLetterLabel.value.slateRef>{BASELABEL} переслідування [../joiner_nameDef]</ThreatReward_Raid_Joiner.root.nodes.Delay-0.node.parms.customLetterLabel.value.slateRef>
+	<ThreatReward_Raid_Joiner.root.nodes.Delay-0.node.parms.customLetterText.value.slateRef>{BASETEXT}\n \n[enemyFaction_pawnsPlural] прийшли, щоб отримати [../joiner_nameDef].</ThreatReward_Raid_Joiner.root.nodes.Delay-0.node.parms.customLetterText.value.slateRef>
+</LanguageData>

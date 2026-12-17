@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ApparelDamaged.stages.ratty_apparel.label>пошарпаний одяг</ApparelDamaged.stages.ratty_apparel.label>
+	<ApparelDamaged.stages.ratty_apparel.description>Дірки на моєму вбранні надто великі. Чи не можна мені щось нове одягнути?</ApparelDamaged.stages.ratty_apparel.description>
+	<ApparelDamaged.stages.tattered_apparel.label>зім'ята одяг</ApparelDamaged.stages.tattered_apparel.label>
+	<ApparelDamaged.stages.tattered_apparel.description>Ця річ виглядає так, ніби ось-ось розвалиться. Хіба я не можу носити щось, що не належить до смітника?</ApparelDamaged.stages.tattered_apparel.description>
+	<DeadMansApparel.stages.tainted.label>забарвлений{0}</DeadMansApparel.stages.tainted.label>
+	<DeadMansApparel.stages.tainted.description>Я ношу річ, у якій хтось помер. Мене це лякає і відчувається брудно.</DeadMansApparel.stages.tainted.description>
+	<DeadMansApparel.stages.tainted_1.label>забарвлений{0} (+1)</DeadMansApparel.stages.tainted_1.label>
+	<DeadMansApparel.stages.tainted_1.description>Я ношу дві речі, у яких хтось помер. Мене це лякає і відчувається брудно.</DeadMansApparel.stages.tainted_1.description>
+	<DeadMansApparel.stages.tainted_2.label>забарвлений{0} (+2)</DeadMansApparel.stages.tainted_2.label>
+	<DeadMansApparel.stages.tainted_2.description>Я ношу три речі, у яких хтось помер. Мене це лякає і відчувається брудно.</DeadMansApparel.stages.tainted_2.description>
+	<DeadMansApparel.stages.tainted_etc.label>забарвлений{0} тощо</DeadMansApparel.stages.tainted_etc.label>
+	<DeadMansApparel.stages.tainted_etc.description>Я ношу чотири або більше речей, у яких хтось помер. Мене це лякає і відчувається брудно.</DeadMansApparel.stages.tainted_etc.description>
+	<EnvironmentCold.stages.chilly.label>прохолодно</EnvironmentCold.stages.chilly.label>
+	<EnvironmentCold.stages.chilly.description>Мені незручно холодно.</EnvironmentCold.stages.chilly.description>
+	<EnvironmentCold.stages.cold.label>холодно</EnvironmentCold.stages.cold.label>
+	<EnvironmentCold.stages.cold.description>Мені так холодно, що я тремчу.</EnvironmentCold.stages.cold.description>
+	<EnvironmentCold.stages.numbing_cold.label>нудотний холод</EnvironmentCold.stages.numbing_cold.label>
+	<EnvironmentCold.stages.numbing_cold.description>Я не можу перестати тремтіти. Мої зуби клацають. Все, про що я можу думати, це зігрітися.</EnvironmentCold.stages.numbing_cold.description>
+	<EnvironmentCold.stages.absolutely_freezing.label>дуже холодно</EnvironmentCold.stages.absolutely_freezing.label>
+	<EnvironmentCold.stages.absolutely_freezing.description>Мої зуби так сильно стукають, що я ледь можу говорити. Мої пальці на ногах оніміли. Мені потрібно зігрітися.</EnvironmentCold.stages.absolutely_freezing.description>
+	<EnvironmentDark.stages.darkness.label>темрява</EnvironmentDark.stages.darkness.label>
+	<EnvironmentDark.stages.darkness.description>Я вже деякий час у темряві. Мені це не подобається.</EnvironmentDark.stages.darkness.description>
+	<EnvironmentHot.stages.sweaty.label>потний</EnvironmentHot.stages.sweaty.label>
+	<EnvironmentHot.stages.sweaty.description>Тут надто спекотно. Я потію.</EnvironmentHot.stages.sweaty.description>
+	<EnvironmentHot.stages.hot.label>гаряче</EnvironmentHot.stages.hot.label>
+	<EnvironmentHot.stages.hot.description>Тут занадто спекотно. Якби я тільки міг вдихнути трохи прохолодного повітря...</EnvironmentHot.stages.hot.description>
+	<EnvironmentHot.stages.sweltering_hot.label>пекельно спекотно</EnvironmentHot.stages.sweltering_hot.label>
+	<EnvironmentHot.stages.sweltering_hot.description>Я відчуваю, ніби я в печі! Не впевнений, як довго я зможу витримати це.</EnvironmentHot.stages.sweltering_hot.description>
+	<EnvironmentHot.stages.blistering_hot.label>пекельно гаряче</EnvironmentHot.stages.blistering_hot.label>
+	<EnvironmentHot.stages.blistering_hot.description>Тут палаюче гаряче. Думаю, я можу померти від цієї спеки!</EnvironmentHot.stages.blistering_hot.description>
+	<HumanLeatherApparelHappy.stages.human_leather.label>людська шкіра {0}</HumanLeatherApparelHappy.stages.human_leather.label>
+	<HumanLeatherApparelHappy.stages.human_leather.description>Мені подобається носити страждання інших.</HumanLeatherApparelHappy.stages.human_leather.description>
+	<HumanLeatherApparelHappy.stages.human_leather_1.label>людська шкіра {0} (+1)</HumanLeatherApparelHappy.stages.human_leather_1.label>
+	<HumanLeatherApparelHappy.stages.human_leather_1.description>Це налякає їх. Всі дізнаються про мою силу.</HumanLeatherApparelHappy.stages.human_leather_1.description>
+	<HumanLeatherApparelHappy.stages.human_leather_2.label>людська шкіра {0} (+2)</HumanLeatherApparelHappy.stages.human_leather_2.label>
+	<HumanLeatherApparelHappy.stages.human_leather_2.description>Обличчя на моєму одязі не посміхаються, але вони роблять *мене* щасливим.</HumanLeatherApparelHappy.stages.human_leather_2.description>
+	<HumanLeatherApparelHappy.stages.human_leather_etc.label>людська шкіра {0} тощо</HumanLeatherApparelHappy.stages.human_leather_etc.label>
+	<HumanLeatherApparelHappy.stages.human_leather_etc.description>Плоть! Плоть сигналізує про мою перемогу!</HumanLeatherApparelHappy.stages.human_leather_etc.description>
+	<HumanLeatherApparelSad.stages.human_leather.label>людська шкіра {0}</HumanLeatherApparelSad.stages.human_leather.label>
+	<HumanLeatherApparelSad.stages.human_leather.description>Носити частини чужого тіла... тривожно.</HumanLeatherApparelSad.stages.human_leather.description>
+	<HumanLeatherApparelSad.stages.human_leather_1.label>людська шкіра {0} (+1)</HumanLeatherApparelSad.stages.human_leather_1.label>
+	<HumanLeatherApparelSad.stages.human_leather_1.description>Я вдягнений як божевільна людина.</HumanLeatherApparelSad.stages.human_leather_1.description>
+	<HumanLeatherApparelSad.stages.human_leather_2.label>людська шкіра {0} (+2)</HumanLeatherApparelSad.stages.human_leather_2.label>
+	<HumanLeatherApparelSad.stages.human_leather_2.description>Мені здається, що на моєму одязі є обличчя. О ні... мій одяг *є* обличчям.</HumanLeatherApparelSad.stages.human_leather_2.description>
+	<HumanLeatherApparelSad.stages.human_leather_etc.label>людська шкіра {0} тощо</HumanLeatherApparelSad.stages.human_leather_etc.label>
+	<HumanLeatherApparelSad.stages.human_leather_etc.description>Я виглядаю страшним, як на шоу жахів, і відчуваю, ніби живу у шоу жахів.</HumanLeatherApparelSad.stages.human_leather_etc.description>
+	<LoveReading.stages.I_love_reading.label>Я люблю читати</LoveReading.stages.I_love_reading.label>
+	<LoveReading.stages.I_love_reading.description>Читання дійсно пробуджує мої інтелектуальні пристрасті.</LoveReading.stages.I_love_reading.description>
+	<LoveReading.stages.I_really_love_reading.label>Мені справді подобається читати</LoveReading.stages.I_really_love_reading.label>
+	<LoveReading.stages.I_really_love_reading.description>Читання збуджує мої палаючі інтелектуальні пристрасті! Мені просто подобається вчитися таким чином.</LoveReading.stages.I_really_love_reading.description>
+	<Sick.stages.sick.label>хворий</Sick.stages.sick.label>
+	<Sick.stages.sick.description>Я почуваюся недобре.</Sick.stages.sick.description>
+	<SkillBookPassion.stages.interesting_textbook.label>цікавий підручник</SkillBookPassion.stages.interesting_textbook.label>
+	<SkillBookPassion.stages.interesting_textbook.description>Ця книга охоплює тему, яка мене захоплює. Це цікаво.</SkillBookPassion.stages.interesting_textbook.description>
+	<SkillBookPassion.stages.amazing_textbook.label>дивовижний підручник</SkillBookPassion.stages.amazing_textbook.label>
+	<SkillBookPassion.stages.amazing_textbook.description>Ця книга охоплює тему, яка мене дуже захоплює. Вона захоплююча.</SkillBookPassion.stages.amazing_textbook.description>
+	<WrongApparelGender.stages.wearing_apparel.label>одяг {0}</WrongApparelGender.stages.wearing_apparel.label>
+	<WrongApparelGender.stages.wearing_apparel.description>Я ношу одяг, який явно зроблений для {0}! Це соромно.</WrongApparelGender.stages.wearing_apparel.description>
+</LanguageData>

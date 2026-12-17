@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Anchor.label>якір</Anchor.label>
+	<BeardCurly.label>кучерявий</BeardCurly.label>
+	<Boxed.label>в коробці</Boxed.label>
+	<Braided.label>плетений</Braided.label>
+	<Bushy.label>кущистий</Bushy.label>
+	<BushyStyled.label>кущистий стиль</BushyStyled.label>
+	<Circle.label>коло</Circle.label>
+	<Classy.label>класний</Classy.label>
+	<Curtain.label>штора</Curtain.label>
+	<Ducktail.label>качиний хвіст</Ducktail.label>
+	<Fork.label>вилка</Fork.label>
+	<French.label>французька</French.label>
+	<Full.label>повний</Full.label>
+	<Goatee.label>цапина борідка</Goatee.label>
+	<Lincoln.label>Лінкольн</Lincoln.label>
+	<LongDutch.label>довгий голландський</LongDutch.label>
+	<Machete.label>мачете</Machete.label>
+	<Moustache.label>вуса</Moustache.label>
+	<MuttonChops.label>баранячі відбивні</MuttonChops.label>
+	<NoBeard.label>без бороди</NoBeard.label>
+	<Norse.label>скандинавський</Norse.label>
+	<OldDutch.label>старий голландський</OldDutch.label>
+	<Seer.label>провидець</Seer.label>
+	<SideWhiskers.label>бічні вуса</SideWhiskers.label>
+	<SoulPatch.label>латка душі</SoulPatch.label>
+	<StacheAndChops.label>вуса і відбивні</StacheAndChops.label>
+	<Stubble.label>стерня</Stubble.label>
+	<TriBraid.label>трикоса</TriBraid.label>
+	<Urist.label>урист</Urist.label>
+	<VanDyke.label>ВанДайк</VanDyke.label>
+	<Wizard.label>майстер</Wizard.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<PlayerColony.label>Нові прибулі</PlayerColony.label>
+	<PlayerColony.description>Колонія нещодавно прибулих іноземців.</PlayerColony.description>
+	<PlayerColony.leaderTitle>керівник</PlayerColony.leaderTitle>
+	<PlayerColony.messageDefendersAttacking>{0} з {1} атакує ваш {2}.</PlayerColony.messageDefendersAttacking>
+	<PlayerColony.pawnSingular>колоніст</PlayerColony.pawnSingular>
+	<PlayerColony.pawnsPlural>колоністи</PlayerColony.pawnsPlural>
+	<PlayerTribe.label>Нове плем'я</PlayerTribe.label>
+	<PlayerTribe.description>Маленьке плем'я.</PlayerTribe.description>
+	<PlayerTribe.leaderTitle>керівник</PlayerTribe.leaderTitle>
+	<PlayerTribe.messageDefendersAttacking>{0} з {1} атакує ваш {2}.</PlayerTribe.messageDefendersAttacking>
+	<PlayerTribe.pawnSingular>племен</PlayerTribe.pawnSingular>
+	<PlayerTribe.pawnsPlural>племен</PlayerTribe.pawnsPlural>
+</LanguageData>

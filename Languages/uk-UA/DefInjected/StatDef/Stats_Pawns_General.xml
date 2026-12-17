@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AnimalsLearningFactor.label>фактор навчання тварин</AnimalsLearningFactor.label>
+	<AnimalsLearningFactor.description>Множник для швидкості навчання навички тварин.</AnimalsLearningFactor.description>
+	<BedHungerRateFactor.label>множник рівня голоду в ліжку</BedHungerRateFactor.label>
+	<CaravanRidingSpeedFactor.label>швидкість руху каравану</CaravanRidingSpeedFactor.label>
+	<CaravanRidingSpeedFactor.description>Множник, що застосовується до швидкості руху людини, коли вона їде на цій тварині в складі каравану. Тварин можна їздити лише в караванах.</CaravanRidingSpeedFactor.description>
+	<CarryingCapacity.label>несуча здатність</CarryingCapacity.label>
+	<CarryingCapacity.description>Кількість речей, які ця істота може носити в руках, роті або інших маніпуляторах.\n\nЦе окремо від здатності перевозити вантаж під час тривалих міжсвітових подорожей.</CarryingCapacity.description>
+	<ComfyTemperatureMax.label>максимальна комфортна температура</ComfyTemperatureMax.label>
+	<ComfyTemperatureMax.description>Вище цієї температури персонажі будуть нещасні.\n\nЗначно вище цієї температури вони отримають тепловий удар і зрештою помруть.</ComfyTemperatureMax.description>
+	<ComfyTemperatureMin.label>мінімальна комфортна температура</ComfyTemperatureMin.label>
+	<ComfyTemperatureMin.description>Нижче цієї температури персонажі будуть нещасні.\n\nЗначно нижче цієї температури вони розвинуть гіпотермію та обмороження і врешті-решт помруть.</ComfyTemperatureMin.description>
+	<CrawlSpeed.label>швидкість повзання</CrawlSpeed.label>
+	<CrawlSpeed.description>Швидкість повзання в клітинах за секунду.</CrawlSpeed.description>
+	<CrawlSpeed.formatString>{0} к/с</CrawlSpeed.formatString>
+	<EatingSpeed.label>швидкість їжі</EatingSpeed.label>
+	<EatingSpeed.description>Множник швидкості поїдання.</EatingSpeed.description>
+	<EMPResistance.label>сила захисту від ЕМП</EMPResistance.label>
+	<EMPResistance.description>Цей механоїд має спеціальні щити та волокна для поглинання ударів, які зменшують ефект пошкоджень від ЕМП на цей відсоток. Це зменшує тривалість оглушення, викликаного ЕМП.</EMPResistance.description>
+	<FilthRate.label>рівень забруднення</FilthRate.label>
+	<FilthRate.description>Скільки бруду виробляє ця істота.\n\nНайкраще тримати тварин, що виробляють бруд, на вулиці або на солом'яних настилах, де їхній бруд не буде проблемою.</FilthRate.description>
+	<FlightCooldown.label>перерва перед польотом</FlightCooldown.label>
+	<FlightCooldown.description>Час відпочинку, потрібний, щоб ця істота могла знову літати.</FlightCooldown.description>
+	<FlightCooldown.formatString>{0}с</FlightCooldown.formatString>
+	<ForagedNutritionPerDay.label>кількість зібраної їжі</ForagedNutritionPerDay.label>
+	<ForagedNutritionPerDay.description>Кількість їжі, яку ця людина автоматично збирає щодня під час подорожі караваном.</ForagedNutritionPerDay.description>
+	<GlobalLearningFactor.label>глобальний коефіцієнт навчання</GlobalLearningFactor.label>
+	<GlobalLearningFactor.description>Множник для швидкості навчання для всіх навичок.</GlobalLearningFactor.description>
+	<ImmunityGainSpeed.label>швидкість здобуття імунітету</ImmunityGainSpeed.label>
+	<ImmunityGainSpeed.description>Швидкість, з якою цей персонаж набуває імунітету до хвороб.\n\nЯкщо це надто повільно, персонаж помре від хвороби, не набувши імунітету.</ImmunityGainSpeed.description>
+	<InjuryHealingFactor.label>фактор загоєння травм</InjuryHealingFactor.label>
+	<InjuryHealingFactor.description>Множник, що застосовується до швидкості загоєння травм людини.</InjuryHealingFactor.description>
+	<JoyFallRateFactor.label>рівень падіння під час відпочинку</JoyFallRateFactor.label>
+	<JoyFallRateFactor.description>Множник на швидкість, з якою зменшується потреба людини у відпочинку.</JoyFallRateFactor.description>
+	<LeatherAmount.label>кількість шкіри</LeatherAmount.label>
+	<LeatherAmount.description>Кількість шкіри, отриманої під час забою цієї істоти. Це значення зменшується, якщо істоту не вбивають чисто, або якщо вона поранена після вбивства.</LeatherAmount.description>
+	<LifespanFactor.label>фактор тривалості життя</LifespanFactor.label>
+	<LifespanFactor.description>Фактор тривалості життя змінює ефективну тривалість життя істоти, скорочуючи або подовжуючи час до розвитку вікових захворювань. Фактор тривалості життя понад 100% відтерміновує виникнення захворювань і збільшує загальну тривалість життя, тоді як фактор тривалості життя менше 100% прискорює виникнення захворювань і скорочує тривалість життя.</LifespanFactor.description>
+	<MaxFlightTime.label>максимальний час польоту</MaxFlightTime.label>
+	<MaxFlightTime.description>Максимальна кількість часу, протягом якого ця істота може залишатися в польоті перед приземленням.</MaxFlightTime.description>
+	<MaxFlightTime.formatString>{0}s</MaxFlightTime.formatString>
+	<MaxNutrition.label>макс харчування</MaxNutrition.label>
+	<MaxNutrition.description>Кількість поживних речовин, необхідних, щоб повністю наситити шлунок цієї істоти.</MaxNutrition.description>
+	<MeatAmount.label>кількість м'яса</MeatAmount.label>
+	<MeatAmount.description>Кількість м'яса, отримана при розбиранні цієї істоти. Це значення зменшується, якщо істоту не зарізано чисто або якщо вона була поранена під час смерті.</MeatAmount.description>
+	<MeditationFocusGain.label>приріст психічної концентрації від медитації</MeditationFocusGain.label>
+	<MeditationFocusGain.description>Кількість психічної концентрації, яку людина набирає за день медитації, не враховуючи бонуси від предметів концентрації.</MeditationFocusGain.description>
+	<MeditationFocusGain.formatString>{0} / день</MeditationFocusGain.formatString>
+	<MeditationFocusGain.formatStringUnfinalized>{0} / день</MeditationFocusGain.formatStringUnfinalized>
+	<MentalBreakThreshold.label>поріг психологічного зриву</MentalBreakThreshold.label>
+	<MentalBreakThreshold.description>Поки настрій людини нижчий за цей рівень, вона знаходиться в небезпеці психологічного зриву.\n\nСерйозність психологічного зриву залежатиме від того, наскільки низько він паде нижче порогу.</MentalBreakThreshold.description>
+	<MinimumHandlingSkill.label>мінімальний навик поводження</MinimumHandlingSkill.label>
+	<MinimumHandlingSkill.description>Цю істоту не можна приручити, навчити або командувати кимось, у кого навик роботи з тваринами нижчий за цей поріг.</MinimumHandlingSkill.description>
+	<MoveSpeed.label>швидкість руху</MoveSpeed.label>
+	<MoveSpeed.description>Швидкість руху в клітинах за секунду.</MoveSpeed.description>
+	<MoveSpeed.formatString>{0} к/с</MoveSpeed.formatString>
+	<PainShockThreshold.label>поріг болю</PainShockThreshold.label>
+	<PainShockThreshold.description>Рівень болю, при якому ця істота відчуває сильний біль.</PainShockThreshold.description>
+	<PsychicEntropyMax.label>межа нейронного тепла</PsychicEntropyMax.label>
+	<PsychicEntropyMax.description>Максимальна кількість нейронного тепла, яка безпечно переноситься індивідуумом.</PsychicEntropyMax.description>
+	<PsychicEntropyRecoveryRate.label>швидкість відновлення нейронного тепла</PsychicEntropyRecoveryRate.label>
+	<PsychicEntropyRecoveryRate.description>Швидкість, з якою ця людина зменшує нейронне тепло.</PsychicEntropyRecoveryRate.description>
+	<PsychicEntropyRecoveryRate.formatString>{0}/с</PsychicEntropyRecoveryRate.formatString>
+	<PsychicSensitivity.label>психічна чутливість</PsychicSensitivity.label>
+	<PsychicSensitivity.description>Більш чутливі люди сильніше страждають від негативних психічних ефектів і більше отримують користі від позитивних. Вища психічна чутливість також підвищує межу нейронного тепла.</PsychicSensitivity.description>
+	<RestFallRateFactor.label>швидкість падіння сну</RestFallRateFactor.label>
+	<RestFallRateFactor.description>Множник швидкості, з якою зменшується потреба людини у сні.</RestFallRateFactor.description>
+	<RestRateMultiplier.label>множник швидкості відпочинку</RestRateMultiplier.label>
+	<RestRateMultiplier.description>Множник швидкості, з якою істота відпочиває під час сну.</RestRateMultiplier.description>
+	<ToxicEnvironmentResistance.label>стійкість до токсичного середовища</ToxicEnvironmentResistance.label>
+	<ToxicEnvironmentResistance.description>Наскільки ця істота стійка до впливу токсинів навколишнього середовища. Це забезпечує захист від токсичних опадів та впливу гнильного смороду, але не від прямих атак з отрутою або введеними токсинами.</ToxicEnvironmentResistance.description>
+	<ToxicResistance.label>стійкість до токсинів</ToxicResistance.label>
+	<ToxicResistance.description>Наскільки добре ця істота протистоїть накопиченню токсинів.</ToxicResistance.description>
+	<Wildness.label>дика природа</Wildness.label>
+	<Wildness.description>Дикіших істот від природи важче приручити, дресирувати та поводитися з ними.</Wildness.description>
+</LanguageData>

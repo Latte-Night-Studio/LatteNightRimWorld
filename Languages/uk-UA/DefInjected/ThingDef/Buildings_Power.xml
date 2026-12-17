@@ -1,12 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Buildings_Power.xml -->
-  <PowerConduit.label>Провід енергії</PowerConduit.label>
-  <PowerConduit.description>Набір електричних кабелів для передавання енергії.</PowerConduit.description>
-  <SolarGenerator.label>Сонячний генератор</SolarGenerator.label>
-  <SolarGenerator.description>Виробляє електроенергію з сонячного світла. Не працює в темряві.</SolarGenerator.description>
-  <GeothermalGenerator.label>Геотермальний генератор</GeothermalGenerator.label>
-  <GeothermalGenerator.description>Виробляє електроенергію з геотермальних парових гейзерів. Треба ставити на гейзер.</GeothermalGenerator.description>
-  <Battery.label>Акумулятор</Battery.label>
-  <Battery.description>Зберігає електроенергію, коли є надлишок, і віддає її, коли її бракує. Увага: заряджені акумулятори схильні вибухати від нагрівання чи вологи.</Battery.description>
+	<Battery.label>акумулятор</Battery.label>
+	<Battery.description>Зберігає електрику для подальшого використання. Заряджені батареї вибухають під час дощу або вогню.</Battery.description>
+	<ChemfuelPoweredGenerator.label>генератор на хімічному паливі</ChemfuelPoweredGenerator.label>
+	<ChemfuelPoweredGenerator.description>Виробляє енергію, споживаючи хімічне паливо. Потрібно періодично заправляти вручну.</ChemfuelPoweredGenerator.description>
+	<GeothermalGenerator.label>геотермальний генератор</GeothermalGenerator.label>
+	<GeothermalGenerator.description>Виробляє електроенергію з геотермальних гейзерів пари. Має бути розміщений на гейзері пари.</GeothermalGenerator.description>
+	<HiddenConduit.label>прихований канал</HiddenConduit.label>
+	<HiddenConduit.description>Приховані електричні кабелі для передачі енергії. Вони міцніші за звичайні труби, але їх будівництво повільніше і дорожче.</HiddenConduit.description>
+	<PowerConduit.label>силовий провід</PowerConduit.label>
+	<PowerConduit.description>Пучок електричних кабелів для передачі електроенергії. Може бути розміщений під стінами та іншими будівлями.</PowerConduit.description>
+	<PowerSwitch.label>вимикач живлення</PowerSwitch.label>
+	<PowerSwitch.description>Увімкнення/вимкнення живлення.</PowerSwitch.description>
+	<SolarGenerator.label>сонячний генератор</SolarGenerator.label>
+	<SolarGenerator.description>Виробляє електроенергію від сонячного світла. Не працює в темряві або під штучним світлом.</SolarGenerator.description>
+	<WatermillGenerator.label>генератор водяних млин</WatermillGenerator.label>
+	<WatermillGenerator.description>Виробляє електроенергію з річки. Повинен бути встановлений так, щоб його колесо знаходилося у рухомій воді. Якщо водяні млини встановлені занадто близько один до одного, турбулентність, яку вони створюють, буде заважати і зменшувати вироблення електроенергії.</WatermillGenerator.description>
+	<WaterproofConduit.label>водонепроникний канал</WaterproofConduit.label>
+	<WaterproofConduit.description>Ізольовані електричні кабелі для передачі електроенергії через мілку воду або багно.</WaterproofConduit.description>
+	<WindTurbine.label>вітрова турбіна</WindTurbine.label>
+	<WindTurbine.description>Електрогенератор, що працює на вітрі. Потребує великого відкритого простору попереду та позаду для оптимального потоку повітря.</WindTurbine.description>
+	<WoodFiredGenerator.label>генератор на дровах</WoodFiredGenerator.label>
+	<WoodFiredGenerator.description>Виробляє енергію, спалюючи деревину. Повинний періодично завантажуватись деревним паливом вручну.</WoodFiredGenerator.description>
 </LanguageData>

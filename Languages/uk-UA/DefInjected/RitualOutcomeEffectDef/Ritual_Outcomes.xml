@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AttendedSpeech.description>Залежно від якості ритуалу, учасники матимуть настрій між {MINMOOD} і {MAXMOOD} протягом {MOODDAYS} днів.</AttendedSpeech.description>
+	<AttendedSpeech.comps.0.label>{PAWN_labelShort}Соціальний вплив</AttendedSpeech.comps.0.label>
+	<AttendedSpeech.comps.0.labelAbstract>Соціальний вплив спікера</AttendedSpeech.comps.0.labelAbstract>
+	<AttendedSpeech.comps.1.label>учасник кількість</AttendedSpeech.comps.1.label>
+	<AttendedSpeech.comps.2.label>ефектність кімнати</AttendedSpeech.comps.2.label>
+	<AttendedSpeech.outcomeChances.0.label>Жахливий</AttendedSpeech.outcomeChances.0.label>
+	<AttendedSpeech.outcomeChances.1.label>Ненадихаючий</AttendedSpeech.outcomeChances.1.label>
+	<AttendedSpeech.outcomeChances.2.label>Обнадійливий</AttendedSpeech.outcomeChances.2.label>
+	<AttendedSpeech.outcomeChances.3.label>Надихаючий</AttendedSpeech.outcomeChances.3.label>
+</LanguageData>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<OpportunitySite_DownedRefugee.questDescriptionRules.rulesStrings>
+		<li>questDescription(askerIsNull==true)-&gt;[refugee_nameDef] зв'язується з вами та просить допомоги. [refugee_pronoun] поранений і не може рухатися.\n\n[refugee_nameDef] - це [refugee_age]-річний [refugee_title]. [refugee_pronoun] обіцяє приєднатися до вас, якщо ви врятуєте [refugee_objective].\n\n[refugee_nameDef] каже, що [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]</li>
+		<li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] з [asker_faction_name], говорить, що друг [asker_possessive] був поранений під час подорожі. Жертва — [refugee_nameIndef], [refugee_age]-річний [refugee_title].\n\n[asker_nameDef] не має нікого, хто міг би врятувати [refugee_nameDef], але каже, що якщо ви зможете дістатися до позиції [refugee_nameDef] і врятувати [refugee_objective], [refugee_pronoun] приєднається до вас.\n\n[asker_nameDef] каже, що [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]</li>
+		<li>pawnInvolvedInQuestInfo(priority=1)-&gt;[refugee_pawnInvolvedInQuestInfo]</li>
+		<li>pawnInvolvedInQuestInfo-&gt;</li>
+	</OpportunitySite_DownedRefugee.questDescriptionRules.rulesStrings>
+	<OpportunitySite_DownedRefugee.questNameRules.rulesStrings>
+		<li>questName-&gt;Збереження [refugee_nameDef]</li>
+		<li>questName-&gt;Порятунок [refugee_nameDef]</li>
+		<li>Порятунок questName-&gt;[refugee_nameDef]</li>
+		<li>Порятунок questName-&gt;[refugee_nameDef]</li>
+	</OpportunitySite_DownedRefugee.questNameRules.rulesStrings>
+	<OpportunitySite_DownedRefugee.LetterLabelQuestExpired.slateRef>Термін дії квесту закінчився: сигнал [resolvedQuestName]</OpportunitySite_DownedRefugee.LetterLabelQuestExpired.slateRef>
+	<OpportunitySite_DownedRefugee.LetterTextQuestExpired.slateRef>[refugee_nameDef] було втрачено, і [refugee_pronoun] більше не можна врятувати. Термін дії квесту [resolvedQuestName] минув.</OpportunitySite_DownedRefugee.LetterTextQuestExpired.slateRef>
+</LanguageData>

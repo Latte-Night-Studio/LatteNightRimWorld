@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Heart.label>серце</Heart.label>
+	<Heart.description>Біологічне серце людини. Перекачує кров по всьому тілу.</Heart.description>
+	<Kidney.label>нирки</Kidney.label>
+	<Kidney.description>Біологічна людська нирка. Фільтрує та видаляє продукти відходів з крові.</Kidney.description>
+	<Liver.label>печінка</Liver.label>
+	<Liver.description>Біологічна людська печінка. Відіграє важливу роль у метаболізмі.</Liver.description>
+	<Lung.label>легені</Lung.label>
+	<Lung.description>Біологічне людське легке. Пара таких легень утворює ядро людської дихальної системи.</Lung.description>
+</LanguageData>

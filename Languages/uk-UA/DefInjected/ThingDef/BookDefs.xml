@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Novel.label>роман</Novel.label>
+	<Novel.description>Книга, що містить вигадані або правдиві історії для задоволення та навчання читача.</Novel.description>
+	<Schematic.label>схема</Schematic.label>
+	<Schematic.description>Книга, яка описує технології та методи їх використання. Читання схем може допомогти відкрити нові технології.</Schematic.description>
+	<TextBook.label>підручник</TextBook.label>
+	<TextBook.description>Книга, яка зосереджена на навчанні навичок.</TextBook.description>
+</LanguageData>

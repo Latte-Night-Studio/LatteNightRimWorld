@@ -1,28 +1,68 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Buildings_Furniture.xml -->
-  <SleepingSpot.label>Місце для сну</SleepingSpot.label>
-  <SleepingSpot.description>Позначає місце на землі, де мають спати люди. Незручно. Ефективність відпочинку: 8/10.</SleepingSpot.description>
-  <Bed.label>Ліжко</Bed.label>
-  <Bed.description>Затишний матрац і простирадла на каркасі для відпочинку. Ефективність відпочинку: 10/10.</Bed.description>
-  <Chair_Metal.label>Металевий стілець</Chair_Metal.label>
-  <Chair_Metal.description>Тут сидять люди.</Chair_Metal.description>
-  <TableShort_Metal.label>Металевий стіл (короткий)</TableShort_Metal.label>
-  <TableShort_Metal.description>Люди їдять за столами, коли стільці стоять навпроти них.</TableShort_Metal.description>
-  <TableLong_Metal.label>Металевий стіл (довгий)</TableLong_Metal.label>
-  <TableLong_Metal.description>Люди їдять за столами, коли стільці стоять навпроти них.</TableLong_Metal.description>
-  <TableShort_Wood.label>Дерев’яний стіл (короткий)</TableShort_Wood.label>
-  <TableShort_Wood.description>Люди їдять за столами, коли стільці стоять навпроти них.</TableShort_Wood.description>
-  <TableLong_Wood.label>Дерев’яний стіл (довгий)</TableLong_Wood.label>
-  <TableLong_Wood.description>Люди їдять за столами, коли стільці стоять навпроти них.</TableLong_Wood.description>
-  <StandingLamp.label>Торшер</StandingLamp.label>
-  <StandingLamp.description>Торшер, що освітлює ділянку.</StandingLamp.description>
-  <StandingLamp_Red.label>Торшер (червоний)</StandingLamp_Red.label>
-  <StandingLamp_Red.description>Торшер, що освітлює ділянку червоним світлом.</StandingLamp_Red.description>
-  <StandingLamp_Green.label>Торшер (зелений)</StandingLamp_Green.label>
-  <StandingLamp_Green.description>Торшер, що освітлює ділянку зеленим світлом.</StandingLamp_Green.description>
-  <StandingLamp_Blue.label>Торшер (синій)</StandingLamp_Blue.label>
-  <StandingLamp_Blue.description>Торшер, що освітлює ділянку синім світлом.</StandingLamp_Blue.description>
-  <EquipmentRack.label>Стійка для спорядження</EquipmentRack.label>
-  <EquipmentRack.description>Носії приносять сюди спорядження для зберігання.</EquipmentRack.description>
+	<AnimalBed.label>ліжко для тварини</AnimalBed.label>
+	<AnimalBed.description>М'яке ліжко для тварин, щоб вони могли на ньому спати. Підходить для будь-якої тварини.</AnimalBed.description>
+	<AnimalSleepingBox.label>ящик для сну тварини</AnimalSleepingBox.label>
+	<AnimalSleepingBox.description>Невелика коробка для тварин, щоб спати в ній. Підходить для менших тварин, таких як кури, коти або маленькі собаки.</AnimalSleepingBox.description>
+	<AnimalSleepingSpot.label>місце для сну тварини</AnimalSleepingSpot.label>
+	<AnimalSleepingSpot.description>Позначає місце на землі, де тварини повинні спати.</AnimalSleepingSpot.description>
+	<Armchair.label>крісло</Armchair.label>
+	<Armchair.description>Велике, м’яке, зручне сидіння. Чудово підходить для відпочинку. Можна використовувати за столами, на робочих місцях та в інших місцях.</Armchair.description>
+	<Bed.label>ліжко</Bed.label>
+	<Bed.description>Затишний матрац і простирадла на каркасі для відпочинку.</Bed.description>
+	<Bedroll.label>спальний мішок</Bedroll.label>
+	<Bedroll.description>Просте ліжко, що лежить на підлозі, зазвичай зроблене з тканини або шкіри, часто з хутряною підкладкою. Воно легке і може бути скручене для зручного транспортування, але не таке зручне, як звичайне ліжко. Каравани можуть використовувати підстилки під час подорожі для кращого сну.</Bedroll.description>
+	<BedrollDouble.label>подвійний спальний мішок</BedrollDouble.label>
+	<BedrollDouble.description>Просте двоспальне ліжко, що лежить на підлозі, зазвичай зроблене з тканини або шкіри, часто всередині підшите хутром. Воно легке і може бути скручене для зручного транспортування, але не таке зручне, як звичайне ліжко. Каравани можуть використовувати ковдри для сну під час подорожей для кращого відпочинку.</BedrollDouble.description>
+	<Bookcase.label>книжкова шафа</Bookcase.label>
+	<Bookcase.description>Широка книжкова шафа для зберігання та демонстрації до десяти книг. Книги, збережені тут, пасивно покращують академічну роботу, виконувану поруч, і підвищують красу книжкової шафи. Збережені книги ніколи не псуватимуться.</Bookcase.description>
+	<BookcaseSmall.label>маленька книжкова шафа</BookcaseSmall.label>
+	<BookcaseSmall.description>Вузька книжкова полиця для зберігання та демонстрації до п’яти книг. Книги, розташовані тут, пасивно покращують академічну роботу, виконувану поруч, і підвищують красу полиці. Зберігані книги ніколи не псуватимуться.</BookcaseSmall.description>
+	<Couch.label>диван</Couch.label>
+	<Couch.description>Велике двомісне крісло з м'якою оббивкою для максимального комфорту. Ідеально підходить для розкішної кімнати відпочинку або затишного куточка для читання удома.</Couch.description>
+	<DiningChair.label>стілець для їдальні</DiningChair.label>
+	<DiningChair.description>Зручне та привабливе крісло. Може використовуватися за столами, на робочих місцях та в інших місцях.</DiningChair.description>
+	<DoubleBed.label>двоспальне ліжко</DoubleBed.label>
+	<DoubleBed.description>Просте двоспальне ліжко, що вміщує двох людей.</DoubleBed.description>
+	<DoubleSleepingSpot.label>подвійне спальне місце</DoubleSleepingSpot.label>
+	<DoubleSleepingSpot.description>Позначає місце на землі, де двоє людей повинні спати разом. Не зручно.</DoubleSleepingSpot.description>
+	<Dresser.label>комод</Dresser.label>
+	<Dresser.description>Комод. Надає невеликий бонус комфорту всім ліжкам поблизу. Розміщення більше одного комода поруч з одним і тим самим ліжком не має ефекту.</Dresser.description>
+	<EndTable.label>боковий столик</EndTable.label>
+	<EndTable.description>Невелика приліжкова тумбочка, яка робить ліжка поруч трохи зручнішими. Має бути розташована безпосередньо біля узголів'я ліжка. Розташування більше ніж однієї тумбочки біля одного й того ж ліжка не має ефекту.</EndTable.description>
+	<FloodLight.label>прожектор</FloodLight.label>
+	<FloodLight.description>Світло високої інтенсивності, яке підходить для великих відкритих просторів.</FloodLight.description>
+	<HospitalBed.label>лікарняне ліжко</HospitalBed.label>
+	<HospitalBed.description>Ліжко спеціально розроблене для використання в лікарнях. Регулюється для пацієнта і прикрашене вбудованим обладнанням, покращує медичні результати порівняно зі звичайними ліжками.</HospitalBed.description>
+	<PlantPot.label>горщик для квітів</PlantPot.label>
+	<PlantPot.description>Посадіть тут декоративні квіти, щоб покращити настрій людей поруч.</PlantPot.description>
+	<RoyalBed.label>Королівське ліжко</RoyalBed.label>
+	<RoyalBed.description>Розкішне ліжко з позолотою, підходяще для знатних. Дуже зручне та красиве, саме по собі є витвором мистецтва. Вміщає двох.</RoyalBed.description>
+	<Shelf.label>полиця</Shelf.label>
+	<Shelf.description>Трьох’ярусна полиця, що вміщує втричі більше, ніж порожня земля. Речі, збережені всередині, ніколи не псуватимуться і не впливають на красу навколишнього середовища.\n\nОскільки місця на полицях обмежено, полиці не можуть вміщувати уламки, будівлі, рослини та великі трупи.</Shelf.description>
+	<ShelfSmall.label>невелика полиця</ShelfSmall.label>
+	<ShelfSmall.description>Невелика полиця з трьома ярусами, яка вміщує в три рази більше, ніж порожня земля. Предмети, збережені всередині, ніколи не псуватимуться і не впливають на красу навколишнього середовища.\n\nОскільки місце на полицях обмежене, на полицях не можна зберігати шматки, будівлі, рослини та великі трупи.</ShelfSmall.description>
+	<SleepingSpot.label>місце для сну</SleepingSpot.label>
+	<SleepingSpot.description>Позначає місце на землі, де люди повинні спати. Не зручно.</SleepingSpot.description>
+	<StandingLamp.label>світильник</StandingLamp.label>
+	<StandingLamp.description>Електрична підлогова лампа, яка освітлює певну ділянку. Людям потрібне світло, щоб пересуватися та працювати на повну швидкість.</StandingLamp.description>
+	<Stool.label>табурет</Stool.label>
+	<Stool.description>Проста платформа, на якій можна сидіти. Не дуже зручна, але значно краще, ніж нічого. Може використовуватися за столами, на робочих місцях та в інших місцях.</Stool.description>
+	<SunLamp.label>сонячна лампа</SunLamp.label>
+	<SunLamp.description>Промислова лампа, яка освітлює територію достатньо яскраво для вирощування культур, але споживає величезну кількість енергії. Автоматично вимикається вночі.</SunLamp.description>
+	<SunLamp.comps.CompSchedule.offMessage>Вимкнено на період відпочинку рослин</SunLamp.comps.CompSchedule.offMessage>
+	<Table1x2c.label>стіл (1x2)</Table1x2c.label>
+	<Table1x2c.description>Люди їдять за столами, коли стільці поставлені обличчям до них.</Table1x2c.description>
+	<Table2x2c.label>стіл (2x2)</Table2x2c.label>
+	<Table2x2c.description>Люди їдять за столами, коли стільці поставлені обличчям до них.</Table2x2c.description>
+	<Table2x4c.label>стіл (2x4)</Table2x4c.label>
+	<Table2x4c.description>Люди їдять за столами, коли стільці поставлені обличчям до них.</Table2x4c.description>
+	<Table3x3c.label>стіл (3x3)</Table3x3c.label>
+	<Table3x3c.description>Люди їдять за столами, коли стільці поставлені обличчям до них.</Table3x3c.description>
+	<TorchLamp.label>світильник-смолоскип</TorchLamp.label>
+	<TorchLamp.description>Дерев'яний смолоскип для освітлення території. Людям потрібне світло, щоб пересуватися та працювати на повну швидкість. Може автоматично заправлятися деревиною. Виробляє невелику кількість тепла.</TorchLamp.description>
+	<TorchWallLamp.label>настінний смолоскип</TorchWallLamp.label>
+	<TorchWallLamp.description>Настінний дерев'яний смолоскип для освітлення території. Не такий яскравий, як звичайний смолоскип-світильник, але його можна встановити на стінах. Виробляє невелику кількість тепла.</TorchWallLamp.description>
+	<WallLamp.label>настінна лампа</WallLamp.label>
+	<WallLamp.description>Настінна лампа, яка освітлює територію за допомогою електрики. Вона менш потужна, ніж напільна лампа, але може бути встановлена на стінах.</WallLamp.description>
 </LanguageData>

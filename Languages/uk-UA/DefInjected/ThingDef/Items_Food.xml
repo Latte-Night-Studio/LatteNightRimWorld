@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Kibble.label>криблі</Kibble.label>
+	<Kibble.description>Корм для тварин, виготовлений із суміші м’яса та рослинних джерел. Люди можуть його їсти, але їм він дуже, дуже не подобається.</Kibble.description>
+	<MealFine.label>гарна страва</MealFine.label>
+	<MealFine.description>Складна страва, ретельно зібрана з різноманітних інгредієнтів.</MealFine.description>
+	<MealFine_Meat.label>м'ясна гарна страва</MealFine_Meat.label>
+	<MealFine_Meat.description>Складна страва, ретельно зібрана з м'ясних інгредієнтів.</MealFine_Meat.description>
+	<MealFine_Veg.label>вегетаріанська гарна страва</MealFine_Veg.label>
+	<MealFine_Veg.description>Складна страва, ретельно зібрана з вегетаріанських інгредієнтів.</MealFine_Veg.description>
+	<MealLavish.label>розкішна страва</MealLavish.label>
+	<MealLavish.description>Шедевр кулінарного мистецтва, ця страва живить тіло, розум і душу.</MealLavish.description>
+	<MealLavish_Meat.label>м'ясна розкішна страва</MealLavish_Meat.label>
+	<MealLavish_Meat.description>Шедевр кулінарного мистецтва, ця страва живить тіло, розум і душу.</MealLavish_Meat.description>
+	<MealLavish_Veg.label>вегетаріанська розкішна страва</MealLavish_Veg.label>
+	<MealLavish_Veg.description>Шедевр кулінарного мистецтва, ця страва живить тіло, розум і душу.</MealLavish_Veg.description>
+	<MealNutrientPaste.label>поживна пастоподібна їжа</MealNutrientPaste.label>
+	<MealNutrientPaste.description>Синтетична суміш білків, вуглеводів, вітамінів, амінокислот і мінералів. Все, що потрібно тілу, і абсолютно огидне.</MealNutrientPaste.description>
+	<MealSimple.label>проста страва</MealSimple.label>
+	<MealSimple.description>Проста страва, швидко приготована з одного основного інгредієнта.</MealSimple.description>
+	<MealSurvivalPack.label>упакована їжа для виживання</MealSurvivalPack.label>
+	<MealSurvivalPack.description>Високоякісна упакована страва, вироблена для використання в умовах виживання. Хоч вона ніколи не гниє, вона все одно може псуватися, якщо залишити її на вулиці. Чудова для подорожей.</MealSurvivalPack.description>
+	<Pemmican.label>пеммікан</Pemmican.label>
+	<Pemmican.description>Збережена розім’ята суміш жиру та рослинної їжі. Має м’який смак, але не неприємний. Зберігається дуже довго без охолодження. Чудово підходить для подорожей.</Pemmican.description>
+</LanguageData>

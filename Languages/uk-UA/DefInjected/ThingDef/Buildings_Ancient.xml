@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AncientConcreteBarrier.label>давній бетонний бар'єр</AncientConcreteBarrier.label>
+	<AncientConcreteBarrier.description>Рішення для управління транспортом з давніх часів.</AncientConcreteBarrier.description>
+	<AncientLamppost.label>давній ліхтарний стовп</AncientLamppost.label>
+	<AncientLamppost.description>Освітлення дороги з давніх часів. Більше не функціонує.</AncientLamppost.description>
+	<Urn.label>урна</Urn.label>
+	<Urn.description>Декоративний контейнер у стародавньому стилі.</Urn.description>
+</LanguageData>

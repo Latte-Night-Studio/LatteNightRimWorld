@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ConfigPage_ConfigureStartingPawns.label>початок людей</ConfigPage_ConfigureStartingPawns.label>
+	<ForcedMap.label>примусова карта</ForcedMap.label>
+	<PlanetLayerFixed.label>шар планети тип</PlanetLayerFixed.label>
+	<PlayerFaction.label>Фракція гравця</PlayerFaction.label>
+	<PlayerPawnsArriveMethod.label>метод прибуття</PlayerPawnsArriveMethod.label>
+	<SurfaceLayerFixed.label>тип поверхневого шару</SurfaceLayerFixed.label>
+</LanguageData>

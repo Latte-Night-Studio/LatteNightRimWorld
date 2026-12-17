@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Arms.label>руки</Arms.label>
+	<Beak.label>дзьоб</Beak.label>
+	<Eyes.label>очі</Eyes.label>
+	<Feet.label>ступні</Feet.label>
+	<FrontLeftClaws.label>передні ліві кігті</FrontLeftClaws.label>
+	<FrontLeftClaws.labelShort>кігті</FrontLeftClaws.labelShort>
+	<FrontLeftLeg.label>передня ліва нога</FrontLeftLeg.label>
+	<FrontLeftLeg.labelShort>нога</FrontLeftLeg.labelShort>
+	<FrontLeftPaw.label>передня ліва лапа</FrontLeftPaw.label>
+	<FrontLeftPaw.labelShort>лапа</FrontLeftPaw.labelShort>
+	<FrontRightClaws.label>передні праві кігті</FrontRightClaws.label>
+	<FrontRightClaws.labelShort>кігті</FrontRightClaws.labelShort>
+	<FrontRightLeg.label>передня права нога</FrontRightLeg.label>
+	<FrontRightLeg.labelShort>нога</FrontRightLeg.labelShort>
+	<FrontRightPaw.label>передня права лапа</FrontRightPaw.label>
+	<FrontRightPaw.labelShort>лапа</FrontRightPaw.labelShort>
+	<FullHead.label>повна голова</FullHead.label>
+	<Hands.label>руки</Hands.label>
+	<HeadAttackTool.label>голова</HeadAttackTool.label>
+	<HeadClaw.label>кіготь</HeadClaw.label>
+	<HornAttackTool.label>ріг</HornAttackTool.label>
+	<LeftBlade.label>ліве лезо</LeftBlade.label>
+	<LeftBlade.labelShort>лезо</LeftBlade.labelShort>
+	<LeftHand.label>ліворуч кулак</LeftHand.label>
+	<LeftHand.labelShort>кулак</LeftHand.labelShort>
+	<Legs.label>ноги</Legs.label>
+	<MiddleFingers.label>середній палець</MiddleFingers.label>
+	<MiddleFingers.labelShort>пальець</MiddleFingers.labelShort>
+	<Mouth.label>рот</Mouth.label>
+	<Neck.label>шия</Neck.label>
+	<RightBlade.label>праве лезо</RightBlade.label>
+	<RightBlade.labelShort>лезо</RightBlade.labelShort>
+	<RightHand.label>правий кулак</RightHand.label>
+	<RightHand.labelShort>кулак</RightHand.labelShort>
+	<Shoulders.label>плечі</Shoulders.label>
+	<Teeth.label>зуби</Teeth.label>
+	<Torso.label>тулуб</Torso.label>
+	<TurtleBeakAttackTool.label>дзьоб</TurtleBeakAttackTool.label>
+	<TuskAttackTool.label>бивні</TuskAttackTool.label>
+	<UpperHead.label>верхній голова</UpperHead.label>
+	<Waist.label>корисність слот</Waist.label>
+</LanguageData>

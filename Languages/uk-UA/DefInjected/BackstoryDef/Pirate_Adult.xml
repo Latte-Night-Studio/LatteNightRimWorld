@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Assassin20.description>[PAWN_nameDef] був професійним убивцею. [PAWN_pronoun] був холодним, розважливим і отримав хороший прибуток. У цьому бізнесі абсолютна відсутність емпатії була перевагою.</Assassin20.description>
+	<Assassin20.title>убивця</Assassin20.title>
+	<Assassin20.titleFemale>убивця</Assassin20.titleFemale>
+	<Assassin20.titleShort>убивця</Assassin20.titleShort>
+	<Gigolo30.description>[PAWN_nameDef] використовувався для [PAWN_possessive] тіла сотнями клієнтів у публічних будинках на кількох планетах. [PAWN_pronoun] отримав певні розумові позначки та особливий вид вуличної кмітливості.</Gigolo30.description>
+	<Gigolo30.title>жиголо</Gigolo30.title>
+	<Gigolo30.titleFemale>жиголо</Gigolo30.titleFemale>
+	<Gigolo30.titleShort>куртизанка</Gigolo30.titleShort>
+	<Gigolo30.titleShortFemale>куртизанка</Gigolo30.titleShortFemale>
+	<IllegalShipwright76.description>Є закон, який говорить, що вам не дозволяється встановлювати гразери тераватного діапазону на вантажний скау. Особливо, якщо ви сховаєте їх під те, що виглядає як антена зв’язку для кращого потенціалу засідки. [PAWN_nameDef] виявив, що ті, хто не зацікавлений у цих законах, можуть отримати великий прибуток.</IllegalShipwright76.description>
+	<IllegalShipwright76.title>Незаконний корабель</IllegalShipwright76.title>
+	<IllegalShipwright76.titleShort>корабель</IllegalShipwright76.titleShort>
+	<PitBrawler76.description>[PAWN_nameDef] було дев'ять років, коли [PAWN_pronoun] взяв участь у [PAWN_possessive] першому бою. [PAWN_pronoun] переміг, але важливішим було задоволення від аудиторії [PAWN_possessive]. Бойові ями виявилися прибутковою кар’єрою для тих, хто міг їх вижити. І це було здебільшого законно.</PitBrawler76.description>
+	<PitBrawler76.title>ямний боєць</PitBrawler76.title>
+	<PitBrawler76.titleFemale>ямний боєць</PitBrawler76.titleFemale>
+	<PitBrawler76.titleShort>боєць</PitBrawler76.titleShort>
+	<SpaceMarine16.description>[PAWN_nameDef] був воїном імперського флоту. Завдання [PAWN_possessive] полягало в тому, щоб врізатися у ворожі кораблі, розстріляти екіпаж і захопити корабель неушкодженим. І [PAWN_pronoun] вмів у цьому добре.</SpaceMarine16.description>
+	<SpaceMarine16.title>космічний флот</SpaceMarine16.title>
+	<SpaceMarine16.titleFemale>космічний флот</SpaceMarine16.titleFemale>
+	<SpaceMarine16.titleShort>морський</SpaceMarine16.titleShort>
+	<SpaceMarine16.titleShortFemale>морський</SpaceMarine16.titleShortFemale>
+	<SpacePirate55.description>Піратство з'являється скрізь, де уряди слабкі, а суспільство розріджене. [PAWN_nameDef] був частиною цієї давньої частини людського існування, вимагаючи та трощачи мирні торгові кораблі заради прибутку.</SpacePirate55.description>
+	<SpacePirate55.title>космічний пірат</SpacePirate55.title>
+	<SpacePirate55.titleFemale>космічний пірат</SpacePirate55.titleFemale>
+	<SpacePirate55.titleShort>пірат</SpacePirate55.titleShort>
+	<SpacePirate55.titleShortFemale>пірат</SpacePirate55.titleShortFemale>
+</LanguageData>

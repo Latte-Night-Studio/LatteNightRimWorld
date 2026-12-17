@@ -1,29 +1,245 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-  <JumpToLocation>Перейти до місця</JumpToLocation>
-
-  <RelationsBrokenDown>Відносини з фракцією {0} зіпсувалися. Тепер вона ворожа до вас.</RelationsBrokenDown>
-  <RelationsWarmed>Відносини з фракцією {0} поліпшилися. Тепер вона не ворожа до вас.</RelationsWarmed>
-
-  <RelationsBrokenCapture>Оскільки ви захопили {0}, фракція {1} тепер ваш ворог.</RelationsBrokenCapture>
-
-  <ColonyGoodwill>Прихильність колонії</ColonyGoodwill>
-  <Neutral>Нейтрально</Neutral>
-
-  <ShortCircuitRain>{0} зазнав короткого замикання під дощем і спричинив пожежу.</ShortCircuitRain>
-  <AreaRevealed>Відкрито нову територію.</AreaRevealed>
-
-  <RoofCollapsed>Дах обвалився, бо був надто далеко від опор.</RoofCollapsed>
-  <TheseThingsCrushed>Ці речі було розчавлено:</TheseThingsCrushed>
-  <NothingCrushed>Нічого не розчавлено.</NothingCrushed>
-  
-  <MentalBreakRampage>{0} зазнає нервового зриву й кидається в шаленство.</MentalBreakRampage>
-  <MentalBreakDaze>{0} здається й іде з колонії.</MentalBreakDaze>
-  <MentalBreakLeave>{0} здається й тиняється в заціпенінні.</MentalBreakLeave>
-
-  <RecruitSuccess>{0} успішно вербує {1} (шанс {2}).</RecruitSuccess>
-  <RecruitFail>{0} не може завербувати {1} (шанс {2}).</RecruitFail>
-  
-  
+	<JumpToLocation>Перейти до місця</JumpToLocation>
+	<PostponeLetter>Відкласти</PostponeLetter>
+	<RejectLetter>Відхилити</RejectLetter>
+	<ReadMore>Читати далі</ReadMore>
+	<MoreLetters>У вас {0} більше листів</MoreLetters>
+	<LetterLabelFirstSummerWarning>Літо</LetterLabelFirstSummerWarning>
+	<FirstSummerWarning>Літо почалося! Але наближається зима.\n\nВаші продовольчі культури не будуть рости в зимовий холод. Обов’язково запасіть достатньо їжі, щоб вижити. Ви можете побудувати холодильну камеру, щоб запобігти псуванню їжі.\n\nЩоб підготуватися до зими, купіть, вкрадіть або зробіть якісь парки, інакше ви замерзнете, коли вийдете на вулицю.</FirstSummerWarning>
+	<LetterRelationsChange_Hostile>Відносини з {0} повністю зіпсувалися. Тепер вони ворожі до вас.</LetterRelationsChange_Hostile>
+	<LetterRelationsChange_HostileGoodwillDescription>Вони будуть проводити періодичні набіги на вашу колонію та каравани та відмовлятимуться торгувати з вами. Якщо ви хочете покращити стосунки, ви можете пропонувати їм подарунки, використовуючи каравани або транспортні капсули.\n\nЦе сталося тому, що доброзичливість ({0}) впала нижче {1}. Щоб відновити нейтральні відносини, доброзичливість має знову досягти {2}.</LetterRelationsChange_HostileGoodwillDescription>
+	<LetterRelationsChange_HostileGoodwillDescription_NoGifting>Вони будуть проводити періодичні рейди на вашу колонію та каравани та відмовлятимуться торгувати з вами.\n\nЦе сталося тому, що доброзичливість ({0}) впала нижче {1}. Щоб відновити нейтральні відносини, добра воля повинна знову досягти {2}.</LetterRelationsChange_HostileGoodwillDescription_NoGifting>
+	<LetterRelationsChange_NeutralFromHostile>Відносини з {0} потеплішали. Тепер вони вважають вас нейтральними і більше не нападатимуть на вас.</LetterRelationsChange_NeutralFromHostile>
+	<LetterRelationsChange_NeutralFromHostileGoodwillDescription>Це сталося тому, що доброзичливість ({1}) перевищила {2}. Якщо доброзичливість падає нижче {3}, {0} знову стане ворожим. Якщо добра воля підніметься вище {4}, вони стануть вашим союзником і будуть боротися за вас.</LetterRelationsChange_NeutralFromHostileGoodwillDescription>
+	<LetterRelationsChange_NeutralFromAlly>Відносини з {0} охолонули. Тепер вони вважають вас нейтральними, а не союзниками.</LetterRelationsChange_NeutralFromAlly>
+	<LetterRelationsChange_NeutralFromAllyGoodwillDescription>Хоча вони й надалі будуть мирно взаємодіяти з вами, вони більше не надсилатимуть бійців, щоб допомогти вам, коли ви перебуваєте під загрозою.\n\nЦе сталося тому, що добра воля ({1}) впала нижче {2}. Якщо добра воля падає нижче {3}, {0} стане ворожим. Якщо добра воля підніметься вище {4}, вони знову стануть союзниками.</LetterRelationsChange_NeutralFromAllyGoodwillDescription>
+	<LetterRelationsChange_Ally>Відносини з {0} стали дуже близькими. Тепер вони вважають вас союзником.</LetterRelationsChange_Ally>
+	<LetterRelationsChange_AllyGoodwillDescription>Союзники іноді прибувають, щоб допомогти боротися з вашими ворогами, коли вас атакують. Ви також можете покликати їх на допомогу в будь-який час ціною доброї волі.\n\nВи стали союзниками, тому що ваша добра воля ({0}) перевищила {1}. Якщо доброзичливість падає нижче {2}, відносини повертаються до нейтральних.</LetterRelationsChange_AllyGoodwillDescription>
+	<goodwill>доброзичливість</goodwill>
+	<Neutral>Нейтральна</Neutral>
+	<NeutralLower>нейтральна</NeutralLower>
+	<Death>Смерть</Death>
+	<ShortCircuitRain>Через опади {1_label} замкнуло, і почалася пожежа.</ShortCircuitRain>
+	<LetterLabelAreaRevealed>Виявлено територію</LetterLabelAreaRevealed>
+	<AreaRevealed>Нову територію розкрито.</AreaRevealed>
+	<AreaRevealedWithMechanoids>Відкрито нову область. Він містить стародавні, ворожі механоїди.</AreaRevealedWithMechanoids>
+	<RoofCollapsed>Дах обвалився, тому що він був надто далеко від будь-якої опори.</RoofCollapsed>
+	<TheseThingsCrushed>Ці речі були розчавлені:</TheseThingsCrushed>
+	<NothingCrushed>Нічого не було розчавлено.</NothingCrushed>
+	<LetterLabelRoofCollapsed>Обвал даху</LetterLabelRoofCollapsed>
+	<RecruitSuccess>{0} успішно залучено {1} ({2} шанс).</RecruitSuccess>
+	<RecruitFail>{0} не вдалося завербувати {1} ({2} шанс).</RecruitFail>
+	<RelatedPawnInvolvedInQuest>{PAWN_nameDef} є {RELATIVE_labelShort} {1}. Якщо {PAWN_nameDef} помре, {RELATIVE_labelShort} страждатиме від тривалого горя. Однак, якщо вам вдасться врятувати {PAWN_nameDef}, {RELATIVE_labelShort} буде дуже щасливим ще довго.</RelatedPawnInvolvedInQuest>
+	<LetterLabelBirthday>День народження</LetterLabelBirthday>
+	<BirthdayChronological>Сьогодні {0} святкує хронологічний день народження! Біологічно {1} має {3} років.\n\nХронологічно {1} щойно виповнилося {2}.\n\nЗауважте, що оскільки люди не старіють під час криптосну, хронологічний день народження відокремлений від біологічного день народження.</BirthdayChronological>
+	<LetterBirthdayBiological>{0_nameFull} досяг біологічного віку {1}.</LetterBirthdayBiological>
+	<BirthdayBiologicalAgeInjuries>На жаль, {0_nameFull} через старіння отримав наступні захворювання</BirthdayBiologicalAgeInjuries>
+	<LetterLabelNewDisease>Захворювання</LetterLabelNewDisease>
+	<NewDisease>{PAWN} захворів на {1}.\n\nПереконайтеся, що у вас є медичне ліжко та лікар. Переконайтесь, що {PAWN_definite} отримує належне лікування та проводить якомога більше часу в ліжку.</NewDisease>
+	<NewPartDisease>{PAWN} захворів на {3}. Інфекція в {PAWN_possessive} {1}.\n\nПереконайтеся, що у вас є медичне ліжко та лікар. Переконайтеся, що {PAWN_definite} отримує належне лікування та проводить якомога більше часу в ліжку.</NewPartDisease>
+	<NewDiseaseAnimal>{PAWN_labelShort} захворів: {1}</NewDiseaseAnimal>
+	<NewPartDiseaseAnimal>{PAWN_labelShort} захворів: {3} у {PAWN_possessive} {1}</NewPartDiseaseAnimal>
+	<PawnWasFormerlyColonist>{0} раніше був частиною вашої фракції.</PawnWasFormerlyColonist>
+	<PawnWasFormerlyLodger>Раніше ви були хостом {0}.</PawnWasFormerlyLodger>
+	<PawnHasTheseRelationshipsWithColonists>{1_labelShort} має такі стосунки з вашими колоністами:</PawnHasTheseRelationshipsWithColonists>
+	<LetterLabelAncientShrineWarning>Давня небезпека</LetterLabelAncientShrineWarning>
+	<AncientShrineWarning>Коли {PAWN_nameDef} наближається до стародавньої стіни, почуття передчуття долає {PAWN_objective}. {PAWN_pronoun} не знає чому, але {PAWN_pronoun} відчуває, що ця запорошена споруда може містити велику небезпеку.</AncientShrineWarning>
+	<StruckMineable>Ми вдарили {0}!</StruckMineable>
+	<LetterLabelAnimalManhunterRevenge>{0} помста</LetterLabelAnimalManhunterRevenge>
+	<AnimalManhunterFromDamage>{1_indefinite} атакує після того, як йому було завдано шкоди!\n\nЦе буде полювати на будь-якого гуманоїда, якого зможе досягти. Він заспокоїться, коли ляже спати.</AnimalManhunterFromDamage>
+	<AnimalManhunterFromTaming>{1_indefinite} атакує через невдалу спробу приборкання!</AnimalManhunterFromTaming>
+	<AnimalManhunterOthers>Інші {1_kindBasePlural} поблизу також розлютилися!</AnimalManhunterOthers>
+	<LetterFriendlyTrapSprungLabel>{1_labelShort} вдарив пастку</LetterFriendlyTrapSprungLabel>
+	<LetterFriendlyTrapSprung>{1_labelShort} випадково наступив на пастку й отримав від неї пошкоджень.</LetterFriendlyTrapSprung>
+	<LetterHealthComplications>{PAWN_labelShort} розвинувся стан здоров'я:\n\n {1}\n\nЦе викликано:\n\n {2}</LetterHealthComplications>
+	<LetterHealthComplicationsLabel>{PAWN_labelShort}: У {1}</LetterHealthComplicationsLabel>
+	<LetterHediffFromRandomHediffGiver>{PAWN_labelShort} розвинувся стан здоров'я: {1}.</LetterHediffFromRandomHediffGiver>
+	<LetterHediffFromRandomHediffGiverLabel>{PAWN_labelShort}: {1}</LetterHediffFromRandomHediffGiverLabel>
+	<LetterLeadersDeathLabel>{1} помер: {0}</LetterLeadersDeathLabel>
+	<LetterLeadersDeath>{OLDLEADER_nameFull}, {1} {0}, помер.</LetterLeadersDeath>
+	<LetterLeaderChangedLabel>Новий {1}: {0}</LetterLeaderChangedLabel>
+	<LetterLeaderChanged>{OLDLEADER_nameFull} більше не є {1} з {0}.</LetterLeaderChanged>
+	<LetterNewLeader>Новий {0} - це {NEWLEADER_nameFull}.</LetterNewLeader>
+	<FinalStraw>Остання крапля: {0}</FinalStraw>
+	<MentalStateReason_Mood>Це сталося через поганий настрій.</MentalStateReason_Mood>
+	<MentalStateReason_Trait>Це сталося через рису: {0}.</MentalStateReason_Trait>
+	<MentalStateReason_Hediff>Це сталося через: {0}.</MentalStateReason_Hediff>
+	<MentalStateReason_BondedHumanDeath>Це сталося через смерть {0_definite}.</MentalStateReason_BondedHumanDeath>
+	<LastFactionRelationsEvent>Останньою подією було</LastFactionRelationsEvent>
+	<ViewRelatedQuest>Переглянути пов’язане квест</ViewRelatedQuest>
+	<ViewQuest>Переглянути квест</ViewQuest>
+	<LastEventsInLife>Останні події в житті {PAWN_definite}</LastEventsInLife>
+	<LetterInspirationBeginThanksToHighMoodPart>Завдяки гарному настрою [PAWN_nameIndef] відчув натхнення!</LetterInspirationBeginThanksToHighMoodPart>
+	<LetterLabelNoticedRelatedPawns>Стосунки</LetterLabelNoticedRelatedPawns>
+	<LetterRelatedPawnsRaidEnemy>Є люди, які мають стосунки з вашим {0} або ув'язненими в групі прибуття {1}.\n\nМайте на увазі, що навіть якщо вони пов’язані між собою, вони все одно будуть нападати один на одного через погані стосунки між фракціями.\n\nЦі люди:</LetterRelatedPawnsRaidEnemy>
+	<LetterRelatedPawnsRaidFriendly>Є люди, які мають стосунки з вашим {0} або в’язнями в прибулій групі дружніх {1}:</LetterRelatedPawnsRaidFriendly>
+	<LetterRelatedPawnsNeutralGroup>У прибулій групі є люди, які мають стосунки з вашим {0} або в’язнями:</LetterRelatedPawnsNeutralGroup>
+	<LetterRelatedPawnsTradeShip>Орбітальний трейдер продає людей, які мають стосунки з вашим {0} або в’язнями:</LetterRelatedPawnsTradeShip>
+	<LetterRelatedPawnsTradingWithSettlement>Поселення продає людей, які мають стосунки з вашим {0} або ув'язнених:</LetterRelatedPawnsTradingWithSettlement>
+	<LetterRelatedPawnsTradingWithOtherCaravan>Караван продає людей, які мають стосунки з вашим {0} або в'язнями:</LetterRelatedPawnsTradingWithOtherCaravan>
+	<LetterRelatedPawnsGroupGeneric>У групі є люди, які мають стосунки з вашим {0} або ув'язненими:</LetterRelatedPawnsGroupGeneric>
+	<LetterRelatedPawnsInMapWherePlayerLanded>Є люди, які мають стосунки з вашим {0} або в'язнями в районі, де ваш {0} приземлився.</LetterRelatedPawnsInMapWherePlayerLanded>
+	<LetterRelatedPawnsSettlement>Є люди, які мають стосунки з вашим {0} або в'язнями в цьому поселенні:</LetterRelatedPawnsSettlement>
+	<LetterRelatedPawnsSite>Є люди, які мають стосунки з вашим {0} або в'язнями в цій місцевості:</LetterRelatedPawnsSite>
+	<RelationshipAppendedLetterSuffix>відносини</RelationshipAppendedLetterSuffix>
+	<RelationshipAppendedLetterTextColonist>{PAWN_nameDef} має стосунки з колоністом. {PAWN_pronoun} - це {1} {RELATIVE_labelShort}.</RelationshipAppendedLetterTextColonist>
+	<RelationshipAppendedLetterTextPrisoner>{PAWN_nameDef} має стосунки з одним із ваших ув'язнених. {PAWN_pronoun} - {RELATIVE_labelShort} {1}.</RelationshipAppendedLetterTextPrisoner>
+	<LetterLabelAffair>Афера</LetterLabelAffair>
+	<LetterAffair>{PAWN1_labelShort}, одружена з {SPOUSE_labelShort}, закрутила роман з {PAWN2_labelShort}.</LetterAffair>
+	<LetterLabelNewLovers>Нові коханці</LetterLabelNewLovers>
+	<LetterNewLovers>{PAWN1_labelShort} і {PAWN2_labelShort} тепер хочуть спати разом. Розгляньте можливість призначити їм двоспальне ліжко.</LetterNewLovers>
+	<LetterNoLongerLovers>{PAWN1_labelShort} і {PAWN2_labelShort} більше не перебувають у стосунках.</LetterNoLongerLovers>
+	<LetterNoLongerLovers_BackToBirthName>{PAWN_labelShort} змінить прізвище {PAWN_possessive} назад на {PAWN_possessive} ім'я при народженні.</LetterNoLongerLovers_BackToBirthName>
+	<LetterLabelBreakup>Розпад</LetterLabelBreakup>
+	<LetterLabelAcceptedProposal>Шлюб увімкнено!</LetterLabelAcceptedProposal>
+	<LetterLabelRejectedProposal>Відхилено пропозиція</LetterLabelRejectedProposal>
+	<LetterAcceptedProposal>У якийсь момент у найближчі дні або квадруми вони проведуть шлюбну церемонію та запросять усіх колоністів. Подумайте про розміщення місця одруження, якщо ви хочете контролювати, де відбувається церемонія.</LetterAcceptedProposal>
+	<LetterAcceptedProposal_NameChange>{PAWN_label} змінить {PAWN_possessive} прізвище на {1}.</LetterAcceptedProposal_NameChange>
+	<LetterRejectedProposal>{INITIATOR_nameFull} буде незадоволений цим.</LetterRejectedProposal>
+	<LetterLabelRelationsChange_Hostile>Ворожі: {0}</LetterLabelRelationsChange_Hostile>
+	<LetterLabelRelationsChange_Ally>Союзники: {0}</LetterLabelRelationsChange_Ally>
+	<LetterLabelRelationsChange_NeutralFromHostile>Ворог тепер нейтральний: {0}</LetterLabelRelationsChange_NeutralFromHostile>
+	<LetterLabelRelationsChange_NeutralFromAlly>Союзник тепер нейтральний: {0}</LetterLabelRelationsChange_NeutralFromAlly>
+	<LetterLabelShortCircuit>Дзззт...</LetterLabelShortCircuit>
+	<LetterLabelSuffixBondedAnimalDied>зв’язаний</LetterLabelSuffixBondedAnimalDied>
+	<LetterPartBondedAnimalDied>{ANIMAL_definite} був пов'язаний з {HUMAN_labelShort}. Це вплине на настрій {HUMAN_labelShort}.</LetterPartBondedAnimalDied>
+	<LetterPartBondedAnimalDiedMulti>Це вплине на настрій таких людей:\n\n{0}</LetterPartBondedAnimalDiedMulti>
+	<LetterLabelPrisonBreak>Втеча з в'язниці</LetterLabelPrisonBreak>
+	<LetterPrisonBreak>В'язні влаштували втечу! Вони якимось чином зламали дверні замки і вибираються. Вони можуть шукати зброю, битися або намагатися втекти. Ці в’язні беруть участь:\n\n{0}\n\nУв’язнені частіше намагаються втекти, коли їх багато і здорові.</LetterPrisonBreak>
+	<LetterLabelNewlyAddicted>{0} залежність</LetterLabelNewlyAddicted>
+	<LetterNewlyAddicted>{PAWN_labelShort} розвинула залежність до Для {1}.\n\n{PAWN_pronoun} тепер потрібен {1}, видимий на вкладці «Потреби» {PAWN_possessive}. {PAWN_pronoun} автоматично споживатиме препарат для задоволення потреби {PAWN_possessive}. Якщо {PAWN_pronoun} не може отримати жодного {1}, {PAWN_pronoun} перейде на вилучення.</LetterNewlyAddicted>
+	<LetterLabelDrugBinge>{0} випивка</LetterLabelDrugBinge>
+	<LetterDrugBinge>{2_label} перебирає {1}.</LetterDrugBinge>
+	<LetterLabelAllCaravanColonistsDied>Караван знищено</LetterLabelAllCaravanColonistsDied>
+	<LetterAllCaravanColonistsDied>Усі члени {0} мають загинув.</LetterAllCaravanColonistsDied>
+	<LetterLabelCaravanEnteredMap>Караван прибув до {0_label}</LetterLabelCaravanEnteredMap>
+	<LetterCaravanEnteredMap>{0} прибув до {1_definite}.</LetterCaravanEnteredMap>
+	<LetterLabelCaravanEnteredEnemyBase>Атака почалася</LetterLabelCaravanEnteredEnemyBase>
+	<LetterCaravanEnteredEnemyBase>{0} прибув до {1} і готовий розпочати атаку.</LetterCaravanEnteredEnemyBase>
+	<LetterLabelTransportPodsLandedInEnemyBase>Атака почалася</LetterLabelTransportPodsLandedInEnemyBase>
+	<LetterTransportPodsLandedInEnemyBase>Ваші транспортні капсули прибули до {0}.</LetterTransportPodsLandedInEnemyBase>
+	<LetterShuttleLandedInEnemyBase>Човник прибув до {0}.</LetterShuttleLandedInEnemyBase>
+	<LetterLabelFactionBaseDefeated>Базу знищено</LetterLabelFactionBaseDefeated>
+	<LetterFactionBaseDefeated>Поселення противника {0} знищено.\n\nУ {1} ваш караван буде атакований ворогами. Вони почнуть надсилати сили для нападу на караван, якщо він не зміниться та не піде.</LetterFactionBaseDefeated>
+	<LetterFactionBaseDefeatedNoRaids>Вороже поселення {0} було знищено.</LetterFactionBaseDefeatedNoRaids>
+	<LetterFactionBaseDefeated_FactionDestroyed>Оскільки це було їхнє останнє поселення, {0} зазнав поразки.</LetterFactionBaseDefeated_FactionDestroyed>
+	<LetterLabelDefeatAllEnemiesQuestCompleted>Квест завершено</LetterLabelDefeatAllEnemiesQuestCompleted>
+	<LetterDefeatAllEnemiesQuestCompleted>Ви перемогли ворожий форпост!\n\nПлатеж від {0} надійшов, і відносини між фракціями покращилися завдяки {1}.</LetterDefeatAllEnemiesQuestCompleted>
+	<LetterLabelFoundPreciousLump>Віддалений ресурс відскановано</LetterLabelFoundPreciousLump>
+	<LetterFoundPreciousLump>Використовуючи ваш далекобійний сканер мінералів, {WORKER_labelShort} знайшов шматок {0} на деякій відстані.\n\nНа жаль, він не протримається - інші видобудуть його першими через {1} днів, якщо ми не робіть цього.\n\n{2}.</LetterFoundPreciousLump>
+	<LetterLabelDeepScannerFoundLump>Просканований під землею</LetterLabelDeepScannerFoundLump>
+	<LetterDeepScannerFoundLump>{FINDER_nameDef} знайшов шматок закопаного {0} за допомогою сканера, що проникає в землю!</LetterDeepScannerFoundLump>
+	<LetterLabelAmbushInExistingMap>Засада</LetterLabelAmbushInExistingMap>
+	<LetterAmbushInExistingMap>Ваш {0} було виявлено потрапили в засідку!</LetterAmbushInExistingMap>
+	<LetterLabelPeaceTalks_Disaster>Мирні переговори катастрофа</LetterLabelPeaceTalks_Disaster>
+	<LetterPeaceTalks_Disaster>Переговори були катастрофою. Делегати ледь утрималися від своїх перших привітань, як обговорення переросло в образи та взаємні звинувачення.\n\nПісля того, як ваш караван рано відправився, {0} з {1} наздогнав його та напав!\n\nВідносини з {1}: {2}.</LetterPeaceTalks_Disaster>
+	<LetterLabelPeaceTalks_Backfire>Мирні переговори мають протилежний результат</LetterLabelPeaceTalks_Backfire>
+	<LetterPeaceTalks_Backfire>Переговори мають зворотний результат. Незважаючи на обмін люб’язностями, делегати не досягли прогресу в суттєвих питаннях, а численні заяви були витлумачені як образи.\n\nВідносини з {0}: {1}.</LetterPeaceTalks_Backfire>
+	<LetterLabelPeaceTalks_TalksFlounder>Мирні переговори провалилися</LetterLabelPeaceTalks_TalksFlounder>
+	<LetterPeaceTalks_TalksFlounder>Переговори провалилися. Делегатам вдалося спілкуватися чітко та з елементарною повагою, але не змогли досягти прогресу щодо жодних справжніх питань.\n\nВідносини з {0} залишаються незмінними.</LetterPeaceTalks_TalksFlounder>
+	<LetterLabelPeaceTalks_Success>Успіх мирних переговорів</LetterLabelPeaceTalks_Success>
+	<LetterPeaceTalks_Success>Переговори були успішними. Делегати досягли нового взаєморозуміння з кількох істотних питань.\n\nВідносини з {0} покращилися завдяки {1}.</LetterPeaceTalks_Success>
+	<LetterLabelPeaceTalks_Triumph>Тріумф мирних переговорів</LetterLabelPeaceTalks_Triumph>
+	<LetterPeaceTalks_Triumph>Переговори були великим тріумфом! Делегати швидко зв’язалися на особистому рівні та змогли по-справжньому побачити точку зору один одного щодо найскладніших питань дня.\n\nВідносини з {0} покращилися завдяки {1}.\n\nКоли ваш караван від’їхав, {0} запропонував вам подарунок:\n\n{2}</LetterPeaceTalks_Triumph>
+	<PeaceTalksSocialXPGain>{PAWN_labelShort}, ваш учасник переговорів, набув {1} соціального досвіду.</PeaceTalksSocialXPGain>
+	<LetterRunWildMentalBreak>{0} набридла цивілізація.\n\n{PAWN_pronoun} зрозумів, що дикий істоти завжди вільні. Отже, {PAWN_pronoun} вирішив залишити вашу фракцію та жити з тваринами.\n\nВи можете спробувати приборкати або заарештувати {PAWN_objective}, щоб повернути {PAWN_objective}.</LetterRunWildMentalBreak>
+	<LetterCatatonicMentalBreak>{0} зазнав повного психічного зриву та перейшов у кататонічний стан. {PAWN_pronoun} відновиться за кілька днів.</LetterCatatonicMentalBreak>
+	<LetterLabelAICoreOffer>Пропозиція ядра особи</LetterLabelAICoreOffer>
+	<LetterAICoreOffer>{PAWN_definite} з {1} зв'яжеться з вами з пропозицією інформації: розташування ядра особистості, яке вам знадобиться для побудови космічного корабля. Вони повідомляють вам, що цей предмет є досить рідкісним і зазвичай його власники тримають його під посиленою охороною.\n\nЗателефонуйте їм за допомогою консолі зв'язку, якщо ви зацікавлені.</LetterAICoreOffer>
+	<LetterCraftedLegendaryLabel>Легендарна робота</LetterCraftedLegendaryLabel>
+	<LetterCraftedLegendaryMessage>{WORKER_labelShort} створив {CRAFTED_labelShort}.\n\nНовини цього цінний артефакт пошириться по всьому світу.</LetterCraftedLegendaryMessage>
+	<LetterCraftedLegendaryMessageArt>{WORKER_labelShort} створив {CRAFTED_labelShort}.\n\n{0}\n\nНовини про цей цінний артефакт поширяться по всьому світу світ.</LetterCraftedLegendaryMessageArt>
+	<LetterCraftedMasterworkLabel>Шедевр</LetterCraftedMasterworkLabel>
+	<LetterCraftedMasterworkMessage>{WORKER_labelShort} створив {CRAFTED_labelShort}.</LetterCraftedMasterworkMessage>
+	<LetterCraftedMasterworkMessageArt>{WORKER_labelShort} створив {CRAFTED_labelShort}.\n\n{0}</LetterCraftedMasterworkMessageArt>
+	<LetterLabelPawnsLostBecauseMapClosed_Caravan>Втрачений караван</LetterLabelPawnsLostBecauseMapClosed_Caravan>
+	<LetterPawnsLostBecauseMapClosed_Caravan>Ваш караван загубився. Разом із ним загинули наступні люди та тварин</LetterPawnsLostBecauseMapClosed_Caravan>
+	<LetterLabelPawnsLostBecauseMapClosed_Home>Покинуті жителі</LetterLabelPawnsLostBecauseMapClosed_Home>
+	<LetterPawnsLostBecauseMapClosed_Home>Ці люди та тварини були покинуті</LetterPawnsLostBecauseMapClosed_Home>
+	<LetterLabelHibernateComplete>Реактор готовий</LetterLabelHibernateComplete>
+	<LetterHibernateComplete>(*Name)Чарлон Вайтстоун(/Name) завершив послідовність відновлення реактора в сплячий режим. Тепер реактор готовий до запуску.</LetterHibernateComplete>
+	<LetterHibernateCompleteStandalone>Послідовність увімкнення реактора завершена. Тепер він готовий до старту.</LetterHibernateCompleteStandalone>
+	<LetterLabelVisitorsGaveGift>Подарунок від {0}</LetterLabelVisitorsGaveGift>
+	<LetterVisitorsGaveGift>{0} від {PAWN_factionName} залишив подарунок:\n\n{1}</LetterVisitorsGaveGift>
+	<LetterLabelFactionBaseProximity>Близькість бази фракції</LetterLabelFactionBaseProximity>
+	<LetterFactionBaseProximity>Оскільки ви настільки близькі до інших фракцій, вони відчувають, що ви зазіхаєте на їхню територію.\n\nДля останнього квадруму відносини між фракціями були зменшені:</LetterFactionBaseProximity>
+	<LetterLabelCaravansBattlefieldVictory>Караван виграв</LetterLabelCaravansBattlefieldVictory>
+	<LetterCaravansBattlefieldVictory>Ваш караван виграв битву.\n\nВи можете змінити караван зараз на екрані світу, вибравши поле бою та вибравши опцію «Реформувати караван».\n\nНемає необхідності збирати предмети вручну, інструмент «Реформувати караван» може зробити це миттєво.\n\nУ {0} ваш караван атакуватимуть вороги. Вони почнуть надсилати сили, щоб атакувати караван, якщо він не зміниться та не піде.</LetterCaravansBattlefieldVictory>
+	<LetterLabelRescueQuestFinished>Рятівник приєднається</LetterLabelRescueQuestFinished>
+	<LetterRescueQuestFinished>Ви врятували {PAWN_nameDef}, а {PAWN_pronoun} приєднався до вашої групи.</LetterRescueQuestFinished>
+	<LetterRescueQuestFinishedCaravanExtra>\n\nТепер ви можете взяти з собою {PAWN_objective}. Для цього відкрийте екран Світу, виберіть цей сайт і виберіть команду «Реформувати караван».</LetterRescueQuestFinishedCaravanExtra>
+	<LetterLabelPredatorHuntingColonist>{PREDATOR_labelShort} полювання {PREY_definite}</LetterLabelPredatorHuntingColonist>
+	<LetterPredatorHuntingColonist>{PREDATOR} полює на {PREY_definite} заради їжі!</LetterPredatorHuntingColonist>
+	<LetterDisease_Blocked>{0} заблоковано {1} на</LetterDisease_Blocked>
+	<LetterLabelTraitDisease>Захворювання: {0}</LetterLabelTraitDisease>
+	<LetterTraitDisease>{PAWN_label} захворів на {1}.\n\nПереконайтеся, що у вас є медичне ліжко та лікар. Переконайтеся, що {PAWN_pronoun} отримує належне лікування та проводить якомога більше часу в ліжку.</LetterTraitDisease>
+	<LetterLabelQuestAvailableTitle>Доступний квест: {0}</LetterLabelQuestAvailableTitle>
+	<LetterLabelQuestAutomaticallyAcceptedTitle>Квест активний: {0}</LetterLabelQuestAutomaticallyAcceptedTitle>
+	<LetterNewQuest>{DISCOVEREDFROM} новий квест.</LetterNewQuest>
+	<LetterNewQuestFromUnknown>Доступний новий квест.</LetterNewQuestFromUnknown>
+	<LetterQuestIsNamed>Квест називається '{0}'.</LetterQuestIsNamed>
+	<LetterQuestActiveNowTime>Він закінчиться в {0}.</LetterQuestActiveNowTime>
+	<LetterQuestRequiresAcceptance>Якщо ви не приймете квест в межах {0}, він закінчиться.</LetterQuestRequiresAcceptance>
+	<QuestDiscoveredFromBook>Під час читання {BOOK_labelNoParenthesis}, {READER_nameDef} виявлено</QuestDiscoveredFromBook>
+	<QuestDiscoveredFromTrader>Під час розмови з трейдером {TRADER_nameDef}, {NEGOTIATOR_nameDef} дізналися про</QuestDiscoveredFromTrader>
+	<QuestDiscoveredFromBeggar>Щоб показати {RECEIVER_possessive} вдячність за вашу благодійність, жебрак {RECEIVER_nameDef} поділився таємницею з {GIVER_nameDef}.\n\nВи дізналися про</QuestDiscoveredFromBeggar>
+	<QuestDiscoveredFromDebug>Ви виявили</QuestDiscoveredFromDebug>
+	<LetterLabelQuestDropPodsArrived>Pods прибуло</LetterLabelQuestDropPodsArrived>
+	<LetterQuestDropPodsArrived>Прибули транспортні контейнери з наступним вмістом:\n\n{0}</LetterQuestDropPodsArrived>
+	<LetterLabelQuestItemsAddedToCaravanInventory>{CARAVAN_label} отримано предмети</LetterLabelQuestItemsAddedToCaravanInventory>
+	<LetterQuestItemsAddedToCaravanInventory>{CARAVAN_label} отримано наступне елементи:\n\n{THINGS}</LetterQuestItemsAddedToCaravanInventory>
+	<LetterLabelRefugeeJoins>{PAWN_nameDef} приєднується</LetterLabelRefugeeJoins>
+	<LetterRefugeeJoins>{PAWN_title} на ім’я {PAWN_nameDef} прибуває й приєднується до колонії.</LetterRefugeeJoins>
+	<LetterLabelRescueeJoins>{PAWN_nameDef} приєднується</LetterLabelRescueeJoins>
+	<LetterRescueeJoins>{PAWN_nameDef} вдячний, що ви врятували {PAWN_objective}. {PAWN_pronoun} вирішив, що {PAWN_pronoun} краще залишиться, ніж піде, і приєднується до вашої колонії.</LetterRescueeJoins>
+	<LetterLabelPawnsArriveAndJoin>Люди приєднуються</LetterLabelPawnsArriveAndJoin>
+	<LetterPawnsArriveAndJoin>Наступні люди прибули та приєдналися до колонії:\n\n{0}</LetterPawnsArriveAndJoin>
+	<LetterLabelPawnsArrive>Люди прибули</LetterLabelPawnsArrive>
+	<LetterPawnsArrive>Наступні люди прибули прибув:\n\n{0}</LetterPawnsArrive>
+	<LetterLabelPawnLeaving>{0} йде</LetterLabelPawnLeaving>
+	<LetterPawnLeaving>{0} йде.</LetterPawnLeaving>
+	<LetterLabelPawnsLeaving>{0} йде</LetterLabelPawnsLeaving>
+	<LetterPawnsLeaving>{0} йде.</LetterPawnsLeaving>
+	<LetterLabelPawnsKidnapped>{PAWN_nameDef} викрадено</LetterLabelPawnsKidnapped>
+	<LetterPawnsKidnapped>{PAWN_nameDef} викрадено фракцією {FACTION_name}!
+\nАле {PAWN_pronoun} не втрачено назавжди. Можливість врятувати {PAWN_objective} може з’явитися найближчими днями чи роками.</LetterPawnsKidnapped>
+	<LetterTechprintAppliedLabel>Техпринт застосовано: {PROJECT_label}</LetterTechprintAppliedLabel>
+	<LetterTechprintAppliedPartIntro>Техпринт застосовано до дослідницького проекту: {PROJECT_label}.</LetterTechprintAppliedPartIntro>
+	<LetterTechprintAppliedPartJustUnlocked>Ви виконали вимоги до технічного відбитку проекту! Тепер ваші дослідники можуть почати досліджувати, як фактично використовувати цю технологію на ваших дослідницьких стендах.</LetterTechprintAppliedPartJustUnlocked>
+	<LetterTechprintAppliedPartNotUnlockedYet>Вимоги технічного друку цього проекту ще не виконано. Наразі застосовано технічні відбитки {0}. Для проекту загалом потрібен {1}.</LetterTechprintAppliedPartNotUnlockedYet>
+	<LetterTechprintAppliedPartAlreadyUnlocked>Вимоги технічного друку цього проекту вже виконано. Додатковий технічний відбиток сприяв вашим дослідженням щодо {PROJECT_label}. Половину дослідницької роботи, що залишилася, балів {0}, завершено.</LetterTechprintAppliedPartAlreadyUnlocked>
+	<LetterTechprintAppliedPartAlreadyResearched>Цей проект уже повністю досліджено, тому технічний відбиток зовсім не розширив ваші знання.</LetterTechprintAppliedPartAlreadyResearched>
+	<LetterTechprintAppliedPartExpAwarded>Застосувавши технічний відбиток, {PAWN_labelShort} отримав {0} досвід у навичці {1}.</LetterTechprintAppliedPartExpAwarded>
+	<LetterQuestCompletedLabel>Квест завершено</LetterQuestCompletedLabel>
+	<LetterQuestFailedLabel>Завдання не вдалося</LetterQuestFailedLabel>
+	<LetterQuestConcludedLabel>Квест завершено</LetterQuestConcludedLabel>
+	<LetterQuestCompletedSuccess>Ви успішно виконали квест '{0}'!</LetterQuestCompletedSuccess>
+	<LetterQuestCompletedFail>Ви провалили квест '{0}'.</LetterQuestCompletedFail>
+	<LetterQuestCompletedConcluded>Ви завершили квест '{0}'.</LetterQuestCompletedConcluded>
+	<LetterBladelinkWeaponBondedLabel>Зв'язок особи: {PAWN_labelShort}</LetterBladelinkWeaponBondedLabel>
+	<LetterBladelinkWeaponBonded>Між {PAWN_labelShort} та особистістю {WEAPON_labelShort} встановився зв’язок.
+\nВідтепер {WEAPON_labelShort} відмовлятиметься підкорятися будь-кому, крім {PAWN_labelShort}.</LetterBladelinkWeaponBonded>
+	<LetterLabelMechClusterArrived>Механоїди прибули</LetterLabelMechClusterArrived>
+	<LetterMechClusterArrived>Механоїди прибули.</LetterMechClusterArrived>
+	<LetterLabelSiteCountdownStarted>Караван виявлено</LetterLabelSiteCountdownStarted>
+	<LetterTextSiteCountdownStarted>Ваш караван виявлено. У {0} підкріплення {1} з {2} почне прибувати в зону.\n\nРеформуйте свій караван і починайте рухатися, щоб уникнути {1}. Тепер видно таймер, який відраховує до їхнього прибуття.</LetterTextSiteCountdownStarted>
+	<LetterLabelUnrecruitablePawnCaptured>Непохитний в'язень</LetterLabelUnrecruitablePawnCaptured>
+	<LetterTextUnrecruitablePawnCaptured>{PAWN_nameDef} непохитно відданий своєму дому і повністю відмовиться від вербування.\n\nВи можете побачити, чи хтось непохитно відданий, вибравши його.</LetterTextUnrecruitablePawnCaptured>
+	<OptionalEnslaveDesc>Поневільнити {PAWN_objective}</OptionalEnslaveDesc>
+	<LetterTextLungRot>{PAWN} захворів на {1} через тривалий вплив смердючого газу (який виділяється гниючими трупами).\n\nПереконайтеся, що у вас є медичне ліжко та лікар. Переконайтеся, що {PAWN_definite} отримує належне лікування.</LetterTextLungRot>
+	<LetterJoinOfferLabel>Пропозиція приєднання: {PAWN_nameDef}</LetterJoinOfferLabel>
+	<LetterJoinOfferTitle>{PAWN_nameDef} хоче приєднатися до вашої фракції.</LetterJoinOfferTitle>
+	<LetterJoinOfferText>{PAWN_nameDef} вважає, що {PAWN_pronoun} щасливий у {MAP_definite}. {PAWN_pronoun} бажає приєднатися до вас назавжди.</LetterJoinOfferText>
+	<LetterJoinOfferAccept>Прийняти</LetterJoinOfferAccept>
+	<LetterFinishedSpeech>{ORGANIZER_labelShort} завершив виступ {ORGANIZER_possessive}.</LetterFinishedSpeech>
+	<LetterTerribleSpeech>Це було справді жахливо - запинаючись, сповнене незграбних жартів і депресивних історій.</LetterTerribleSpeech>
+	<LetterUninspiringSpeech>Це було не надихаюче - неоригінальне, дзвінке та без жодного почуття пристрасті.</LetterUninspiringSpeech>
+	<LetterEncouragingSpeech>Це було підбадьорливий і добре поданий.</LetterEncouragingSpeech>
+	<LetterInspirationalSpeech>Це було надзвичайно надихаючим, сповненим інтенсивності та мети.</LetterInspirationalSpeech>
+	<LetterSpeechInspiredListeners>Наступні люди були особливо зворушені промовою і тепер надихнули:</LetterSpeechInspiredListeners>
+	<LetterSpeechInspiration>Завдяки чудовій промові {SPEAKER_nameIndef}, {PAWN_nameIndef} відчув натхнення!</LetterSpeechInspiration>
+	<LetterSpeechInterrupted>Оскільки промову було перервано лише після {0} завершено, воно було не настільки ефективним.</LetterSpeechInterrupted>
+	<LetterSpeechCancelled>{0} виступ було скасовано до досягнення 50% завершення. Це не мало ефекту.</LetterSpeechCancelled>
+	<LetterLabelSpeechCancelled>Мовлення скасовано</LetterLabelSpeechCancelled>
 </LanguageData>

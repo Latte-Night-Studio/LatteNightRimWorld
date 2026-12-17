@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<DrugDesireFascination.stages.chemical_want.label>хімічне бажання</DrugDesireFascination.stages.chemical_want.label>
+	<DrugDesireFascination.stages.chemical_want.description>Я захоплююся наркотиками. Я хочу випробувати їх більше.</DrugDesireFascination.stages.chemical_want.description>
+	<DrugDesireFascination.stages.chemical_hunger.label>хімічний голод</DrugDesireFascination.stages.chemical_hunger.label>
+	<DrugDesireFascination.stages.chemical_hunger.description>Я захоплююся наркотиками. Я хочу випробувати їх набагато сильніше.</DrugDesireFascination.stages.chemical_hunger.description>
+	<DrugDesireFascination.stages.chemical_starvation.label>хімічне голодування</DrugDesireFascination.stages.chemical_starvation.label>
+	<DrugDesireFascination.stages.chemical_starvation.description>Мене захоплюють наркотики. Я хочу їх! Більше інтенсивності!</DrugDesireFascination.stages.chemical_starvation.description>
+	<DrugDesireFascinationSatisfied.stages.chemical_comfort.label>хімічний комфорт</DrugDesireFascinationSatisfied.stages.chemical_comfort.label>
+	<DrugDesireFascinationSatisfied.stages.chemical_comfort.description>Мене захоплюють наркотики, і я люблю задовольняти свої бажання.</DrugDesireFascinationSatisfied.stages.chemical_comfort.description>
+	<DrugDesireFascinationSatisfied.stages.chemical_satisfaction.label>хімічне задоволення</DrugDesireFascinationSatisfied.stages.chemical_satisfaction.label>
+	<DrugDesireFascinationSatisfied.stages.chemical_satisfaction.description>Мене захоплюють наркотики, і я повністю задоволений споживанням наркотиків.</DrugDesireFascinationSatisfied.stages.chemical_satisfaction.description>
+	<DrugDesireInterest.stages.chemical_want.label>хімічне бажання</DrugDesireInterest.stages.chemical_want.label>
+	<DrugDesireInterest.stages.chemical_want.description>Мене цікавлять наркотики. Я хочу спробувати більше.</DrugDesireInterest.stages.chemical_want.description>
+	<DrugDesireInterest.stages.chemical_hunger.label>хімічний голод</DrugDesireInterest.stages.chemical_hunger.label>
+	<DrugDesireInterest.stages.chemical_hunger.description>Мене цікавлять наркотики. Я хочу відчути набагато більше.</DrugDesireInterest.stages.chemical_hunger.description>
+	<DrugDesireInterest.stages.chemical_starvation.label>хімічне голодування</DrugDesireInterest.stages.chemical_starvation.label>
+	<DrugDesireInterest.stages.chemical_starvation.description>Мене цікавлять наркотики. Я дуже хочу споживати наркотики.</DrugDesireInterest.stages.chemical_starvation.description>
+	<DrugDesireInterestSatisfied.stages.chemical_comfort.label>хімічний комфорт</DrugDesireInterestSatisfied.stages.chemical_comfort.label>
+	<DrugDesireInterestSatisfied.stages.chemical_comfort.description>Мене цікавлять наркотики. Мені сподобалося задовольняти своє бажання.</DrugDesireInterestSatisfied.stages.chemical_comfort.description>
+	<DrugDesireInterestSatisfied.stages.chemical_satisfaction.label>хімічне задоволення</DrugDesireInterestSatisfied.stages.chemical_satisfaction.label>
+	<DrugDesireInterestSatisfied.stages.chemical_satisfaction.description>Мене цікавлять наркотики. Я дійсно задоволений усіма наркотиками, які я отримав останнім часом.</DrugDesireInterestSatisfied.stages.chemical_satisfaction.description>
+	<NeedBeauty.stages.hideous_environment.label>огидне середовище</NeedBeauty.stages.hideous_environment.label>
+	<NeedBeauty.stages.hideous_environment.description>Це місце нестерпно гротескне. Я більше не можу на це дивитися.</NeedBeauty.stages.hideous_environment.description>
+	<NeedBeauty.stages.ugly_environment.label>потворне середовище</NeedBeauty.stages.ugly_environment.label>
+	<NeedBeauty.stages.ugly_environment.description>Це місце справді потворне. Я хочу, щоб більше не доводилося на це дивитися.</NeedBeauty.stages.ugly_environment.description>
+	<NeedBeauty.stages.unsightly_environment.label>неприємне середовище</NeedBeauty.stages.unsightly_environment.label>
+	<NeedBeauty.stages.unsightly_environment.description>Це місце трохи неприємне на вигляд. Хотілося б, щоб мені не доводилося на це дивитися.</NeedBeauty.stages.unsightly_environment.description>
+	<NeedBeauty.stages.pretty_environment.label>гарне середовище</NeedBeauty.stages.pretty_environment.label>
+	<NeedBeauty.stages.pretty_environment.description>Це місце виглядає приємно.</NeedBeauty.stages.pretty_environment.description>
+	<NeedBeauty.stages.beautiful_environment.label>чудове середовище</NeedBeauty.stages.beautiful_environment.label>
+	<NeedBeauty.stages.beautiful_environment.description>Мені дуже подобається це місце. Воно прекрасне.</NeedBeauty.stages.beautiful_environment.description>
+	<NeedBeauty.stages.gorgeous_environment.label>розкішне середовище</NeedBeauty.stages.gorgeous_environment.label>
+	<NeedBeauty.stages.gorgeous_environment.description>Це місце гарне. Воно піднімає мені настрій і змушує любити життя.</NeedBeauty.stages.gorgeous_environment.description>
+	<NeedComfort.stages.uncomfortable.label>не зручно</NeedComfort.stages.uncomfortable.label>
+	<NeedComfort.stages.uncomfortable.description>Мені було трохи незручно останнім часом. Нам потрібно десь тут знайти щось м'яке, щоб на цьому сидіти.</NeedComfort.stages.uncomfortable.description>
+	<NeedComfort.stages.comfortable.label>зручно</NeedComfort.stages.comfortable.label>
+	<NeedComfort.stages.comfortable.description>Мені було зручно останнім часом.</NeedComfort.stages.comfortable.description>
+	<NeedComfort.stages.quite_comfortable.label>доволі зручно</NeedComfort.stages.quite_comfortable.label>
+	<NeedComfort.stages.quite_comfortable.description>Мені було дуже зручно останнім часом.</NeedComfort.stages.quite_comfortable.description>
+	<NeedComfort.stages.extremely_comfortable.label>надзвичайно зручно</NeedComfort.stages.extremely_comfortable.label>
+	<NeedComfort.stages.extremely_comfortable.description>Останнім часом мені надзвичайно комфортно. Це місце таке м’яке!</NeedComfort.stages.extremely_comfortable.description>
+	<NeedComfort.stages.luxuriantly_comfortable.label>розкішно комфортно</NeedComfort.stages.luxuriantly_comfortable.label>
+	<NeedComfort.stages.luxuriantly_comfortable.description>Я відпочиваю на хмарах небес.</NeedComfort.stages.luxuriantly_comfortable.description>
+	<NeedFood.stages.hungry.label>голодний</NeedFood.stages.hungry.label>
+	<NeedFood.stages.hungry.description>Я справді голодний.</NeedFood.stages.hungry.description>
+	<NeedFood.stages.ravenously_hungry.label>злющно голодний</NeedFood.stages.ravenously_hungry.label>
+	<NeedFood.stages.ravenously_hungry.description>Ці відчуття голоду важко ігнорувати.</NeedFood.stages.ravenously_hungry.description>
+	<NeedFood.stages.malnourished.label>недоїдаючий</NeedFood.stages.malnourished.label>
+	<NeedFood.stages.malnourished.description>Минуло так багато часу з тих пір, як я їв. Я весь розпливчастий і важко сконцентруватися. Моє тіло починає виснажуватися.</NeedFood.stages.malnourished.description>
+	<NeedFood.stages.badly_malnourished.label>сильно недоїдаючий</NeedFood.stages.badly_malnourished.label>
+	<NeedFood.stages.badly_malnourished.description>Я відчуваю, як моє тіло виснажується. Мій живіт болить як ніколи раніше.</NeedFood.stages.badly_malnourished.description>
+	<NeedFood.stages.starving.label>зі смертельним голодом</NeedFood.stages.starving.label>
+	<NeedFood.stages.starving.description>Я ледве можу думати про що-небудь, крім їжі. Моя шкіра тягнеться над кістками. Чи помру я?</NeedFood.stages.starving.description>
+	<NeedFood.stages.advanced_starvation.label>прогресуючий голод</NeedFood.stages.advanced_starvation.label>
+	<NeedFood.stages.advanced_starvation.description>Я ледве можу рухатися або думати про що-небудь, крім їжі. Мій живіт болить як ніколи раніше. Я відчуваю, що збираюся втратити свідомість.</NeedFood.stages.advanced_starvation.description>
+	<NeedFood.stages.extreme_starvation.label>екстремальне голодування</NeedFood.stages.extreme_starvation.label>
+	<NeedFood.stages.extreme_starvation.description>Їжа... їжа... що-небудь... будь ласка...</NeedFood.stages.extreme_starvation.description>
+	<NeedIndoors.stages.just_outdoors.label>просто на вулиці</NeedIndoors.stages.just_outdoors.label>
+	<NeedIndoors.stages.just_outdoors.description>Мені не слід бути на вулиці.</NeedIndoors.stages.just_outdoors.description>
+	<NeedIndoors.stages.outdoors.label>на відкритому повітрі</NeedIndoors.stages.outdoors.label>
+	<NeedIndoors.stages.outdoors.description>Я занадто багато часу проводив на вулиці останнім часом.</NeedIndoors.stages.outdoors.description>
+	<NeedIndoors.stages.long_outdoors.label>довго на вулиці</NeedIndoors.stages.long_outdoors.label>
+	<NeedIndoors.stages.long_outdoors.description>Перебування на вулиці так часто шкодить мені.</NeedIndoors.stages.long_outdoors.description>
+	<NeedIndoors.stages.very_long_outdoors.label>дуже довго на вулиці</NeedIndoors.stages.very_long_outdoors.label>
+	<NeedIndoors.stages.very_long_outdoors.description>Я занадто багато часу проводив зовні останнім часом. Цей відкритий простір так дратує.</NeedIndoors.stages.very_long_outdoors.description>
+	<NeedIndoors.stages.brutal_outdoors.label>жорстоко на вулиці</NeedIndoors.stages.brutal_outdoors.label>
+	<NeedIndoors.stages.brutal_outdoors.description>Ці відкриті простори доводять мене до божевілля!</NeedIndoors.stages.brutal_outdoors.description>
+	<NeedJoy.stages.recreationstarved.label>позбавлений розваг</NeedJoy.stages.recreationstarved.label>
+	<NeedJoy.stages.recreationstarved.description>Пройшло стільки часу з того моменту, як я щось робив для задоволення у вільний час.</NeedJoy.stages.recreationstarved.description>
+	<NeedJoy.stages.recreationdeprived.label>позбавлений рекреації</NeedJoy.stages.recreationdeprived.label>
+	<NeedJoy.stages.recreationdeprived.description>Нам потрібно більше різноманітності у розважальних заходах, і мені потрібен час, щоб насолоджуватися ними. Це місце справді нудне.</NeedJoy.stages.recreationdeprived.description>
+	<NeedJoy.stages.recreation_unfulfilled.label>дозвілля незадоволене</NeedJoy.stages.recreation_unfulfilled.label>
+	<NeedJoy.stages.recreation_unfulfilled.description>Нам потрібно більше різноманітності у заходах для відпочинку, і мені потрібен час, щоб насолодитися ними.</NeedJoy.stages.recreation_unfulfilled.description>
+	<NeedJoy.stages.recreation_satisfied.label>дозвілля задоволене</NeedJoy.stages.recreation_satisfied.label>
+	<NeedJoy.stages.recreation_satisfied.description>Мені дуже подобається займатися різними речами, які я люблю.</NeedJoy.stages.recreation_satisfied.description>
+	<NeedJoy.stages.recreation_fully_satisfied.label>дозвілля повністю задоволене</NeedJoy.stages.recreation_fully_satisfied.label>
+	<NeedJoy.stages.recreation_fully_satisfied.description>Я отримую таку насолоду, мені це дуже подобається!</NeedJoy.stages.recreation_fully_satisfied.description>
+	<NeedOutdoors.stages.entombed_underground.label>похований під землею</NeedOutdoors.stages.entombed_underground.label>
+	<NeedOutdoors.stages.entombed_underground.description>Я занадто довго перебуваю під землею. Мені здається, що вага цієї гори мене роздавлює. Мені потрібно побачити небо і відчути вітер.</NeedOutdoors.stages.entombed_underground.description>
+	<NeedOutdoors.stages.trapped_underground.label>застряг під землею</NeedOutdoors.stages.trapped_underground.label>
+	<NeedOutdoors.stages.trapped_underground.description>Як довго я під землею? Мені потрібно вийти на свіжий повітря і провести час під небом.</NeedOutdoors.stages.trapped_underground.description>
+	<NeedOutdoors.stages.cabin_fever.label>кабінетна лихоманка</NeedOutdoors.stages.cabin_fever.label>
+	<NeedOutdoors.stages.cabin_fever.description>Я так довго був у приміщенні, що відчуваю, ніби дах тисне на мене. Мені потрібно вийти і побачити небо.</NeedOutdoors.stages.cabin_fever.description>
+	<NeedOutdoors.stages.trapped_indoors.label>застряг всередині приміщення</NeedOutdoors.stages.trapped_indoors.label>
+	<NeedOutdoors.stages.trapped_indoors.description>Минуло занадто багато часу з тих пір, як я бачив небо.</NeedOutdoors.stages.trapped_indoors.description>
+	<NeedOutdoors.stages.stuck_indoors.label>застряг всередині</NeedOutdoors.stages.stuck_indoors.label>
+	<NeedOutdoors.stages.stuck_indoors.description>Я хотів би вийти на вулицю і подихати свіжим повітрям.</NeedOutdoors.stages.stuck_indoors.description>
+	<NeedRest.stages.drowsy.label>сонний</NeedRest.stages.drowsy.label>
+	<NeedRest.stages.drowsy.description>Я давно не спав. Важко зберігати концентрацію.</NeedRest.stages.drowsy.description>
+	<NeedRest.stages.tired.label>втомлений</NeedRest.stages.tired.label>
+	<NeedRest.stages.tired.description>Я такий втомлений. Хочу просто лягти і відпочити кілька хвилин...</NeedRest.stages.tired.description>
+	<NeedRest.stages.exhausted.label>виснажений</NeedRest.stages.exhausted.label>
+	<NeedRest.stages.exhausted.description>Я настільки виснажений, що ледве стою. Моє повіки важкі, немов свинцеві. Дайте мені спати...</NeedRest.stages.exhausted.description>
+	<NeedRoomSize.stages.confined_interior.label>замкнений інтер'єр</NeedRoomSize.stages.confined_interior.label>
+	<NeedRoomSize.stages.confined_interior.description>Цей простір такий маленький. Я починаю почуватися як щур у клітці.</NeedRoomSize.stages.confined_interior.description>
+	<NeedRoomSize.stages.cramped_interior.label>тісний інтер'єр</NeedRoomSize.stages.cramped_interior.label>
+	<NeedRoomSize.stages.cramped_interior.description>Ця кімната занадто маленька. Хотілося б мати більше місця, щоб рухатися і дихати.</NeedRoomSize.stages.cramped_interior.description>
+	<NeedRoomSize.stages.spacious_interior.label>просторий інтер'єр</NeedRoomSize.stages.spacious_interior.label>
+	<NeedRoomSize.stages.spacious_interior.description>Ця кімната така велика, що я відчуваю себе вільно.</NeedRoomSize.stages.spacious_interior.description>
+</LanguageData>

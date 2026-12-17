@@ -1,10 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/RecipeDefs/Recipes_Butchery.xml -->
-  <ButcherCorpseFlesh.label>Обробити тушу</ButcherCorpseFlesh.label>
-  <ButcherCorpseFlesh.description>Обробляє тушу істоти, щоб отримати м’ясо, придатне для використання.</ButcherCorpseFlesh.description>
-  <ButcherCorpseFlesh.jobString>Оброблення туші.</ButcherCorpseFlesh.jobString>
-  <ButcherCorpseMechanoid.label>Розібрати механоїда</ButcherCorpseMechanoid.label>
-  <ButcherCorpseMechanoid.description>Розбирає загиблого механоїда на складові частини.</ButcherCorpseMechanoid.description>
-  <ButcherCorpseMechanoid.jobString>Розбирання механоїда.</ButcherCorpseMechanoid.jobString>
+	<ButcherCorpseFlesh.label>різник істота</ButcherCorpseFlesh.label>
+	<ButcherCorpseFlesh.description>М'ясник істота, щоб отримати її м'ясо, шкіру та інші продукти для тіла.</ButcherCorpseFlesh.description>
+	<ButcherCorpseFlesh.jobString>М'ясництво.</ButcherCorpseFlesh.jobString>
+	<ButcherCorpseMechanoid.label>подрібнити механоїда</ButcherCorpseMechanoid.label>
+	<ButcherCorpseMechanoid.description>Подрібнити мертвого механоїда, щоб спробувати врятувати придатний матеріал.</ButcherCorpseMechanoid.description>
+	<ButcherCorpseMechanoid.jobString>Подрібнити механоїда.</ButcherCorpseMechanoid.jobString>
+	<SmashCorpseMechanoid.label>розбити механоїда</SmashCorpseMechanoid.label>
+	<SmashCorpseMechanoid.description>Розбити мертвого механоїд із простими ручними інструментами, щоб врятувати придатний матеріал.</SmashCorpseMechanoid.description>
+	<SmashCorpseMechanoid.jobString>Розбиваючий механоїд.</SmashCorpseMechanoid.jobString>
 </LanguageData>

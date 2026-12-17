@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+		<li>r_art_description-&gt;[physical_description_root] [context_sentence]</li>
+		<li>circumstance_group-&gt;[circumstance_phrase]</li>
+		<li>desc_sentence_group-&gt;[desc_sentence] [style_group]</li>
+		<li>context_sentence-&gt;Цей [depiction] посилається на [tale_noun] на [DATE].</li>
+		<li>context_sentence-&gt;Цей [depiction] стосується [tale_noun] на [DATE].</li>
+		<li>context_sentence-&gt;Цей [depiction] розповідає історію [tale_noun] на [DATE].</li>
+	</ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+	<ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+		<li>r_art_description-&gt;[physical_description_root]</li>
+		<li>desc_sentence_group-&gt;[style_group]</li>
+	</ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+	<ArtDescriptionUtility_Global.rulePack.rulesStrings>
+		<li>style_group-&gt;[artextra_clause]. [style_clause].</li>
+		<li>style_group-&gt;[style_clause]. [artconjunction] [artextra_clause].</li>
+		<li>style_group-&gt;[style_clause].</li>
+		<li>style_group-&gt;[artextra_clause].</li>
+		<li>style_group-&gt;</li>
+		<li>artconjunction(p=6)-&gt;</li>
+		<li>artconjunction-&gt;як цікавий контраст,</li>
+		<li>artconjunction-&gt;завершує робота,</li>
+		<li>artconjunction-&gt;крім того,</li>
+		<li>artconjunction-&gt;разюче,</li>
+		<li>artconjunction-&gt;провокаційно,</li>
+		<li>artconjunction-&gt;незвично для такого роду робіт,</li>
+		<li>artconjunction-&gt;хоча мало хто очікував, це,</li>
+		<li>artconjunction-&gt;крім того,</li>
+		<li>artextra_clause-&gt;зображення облямовано [subimageplural]</li>
+		<li>artextra_clause-&gt;по краю зображення [subimageplural]</li>
+		<li>artextra_clause-&gt;є [subimagesingle] [side_position]</li>
+		<li>artextra_clause-&gt;об'єкти знаходяться перед [subimageany]</li>
+		<li>artextra_clause-&gt;у нижній частині зображення домінує [subimageany]</li>
+		<li>artextra_clause-&gt;сцена відбувається в середині [Community]</li>
+		<li>artextra_clause-&gt;дія відбувається на околиці [Community]</li>
+		<li>artextra_clause-&gt;сцена відбувається всередині [Community], побудованого поблизу [TerrainFeature]</li>
+		<li>artextra_clause-&gt;a [Character] [idles] З’являється [side_position]</li>
+		<li>artextra_clause-&gt;a [pawn_adj] [Character] [idles] [side_position]</li>
+		<li>artextra_clause-&gt;[Quantity_adjphrase] [Character]s [side_position]</li>
+		<li>artextra_clause-&gt;[Quantity_adjphrase] [pawn_adj] [Character]s з'являться [side_position]</li>
+		<li>artextra_clause-&gt;a [Animal] [idles] [side_position]</li>
+		<li>artextra_clause-&gt;якщо ви примружте очі, композиція [composition] зображення розкриває контури [subimageany]</li>
+		<li>artextra_clause-&gt;голова [emotional_expression] [pawn_adj] [PersonJob] стежить за всім</li>
+		<li>artextra_clause-&gt;a [pawn_adj] [PersonJob] спостерігає за всім, тоді як [emotional_expression]</li>
+		<li>artextra_clause-&gt;голова [pawn_adj] [PersonJob] спостерігає за всім</li>
+		<li>artextra_clause-&gt;все зображення зображено завдяки ретельному розташуванню [subimageplural]</li>
+		<li>subimageany-&gt;[subimagesingle]</li>
+		<li>subimageany-&gt;[subimageplural]</li>
+		<li>subimagesingle(p=4)-&gt;a [Character]</li>
+		<li>subimagesingle-&gt;a [TerrainFeature]</li>
+		<li>subimagesingle-&gt;a [Community]</li>
+		<li>subimagesingle-&gt;a [TreeType] дерево</li>
+		<li>subimagesingle-&gt;a [Vegetable]</li>
+		<li>subimagesingle-&gt;a [AnimalGroup] з [Animal]s</li>
+		<li>subimageplural(p=3)-&gt;[Quantity_adjphrase] [Character]s</li>
+		<li>subimageplural-&gt;[Quantity_adjphrase] [Vegetable]s</li>
+		<li>subimageplural-&gt;[Quantity_adjphrase] [Shape]s</li>
+		<li>pawn_adj-&gt;мертв</li>
+		<li>pawn_adj-&gt;вмирає</li>
+		<li>pawn_adj-&gt;поранений</li>
+		<li>pawn_adj-&gt;спить</li>
+		<li>pawn_adj-&gt;стоячи</li>
+		<li>pawn_adj-&gt;сидить</li>
+		<li>pawn_adj-&gt;божевільний</li>
+		<li>pawn_adj-&gt;молодий</li>
+		<li>pawn_adj-&gt;старий</li>
+		<li>pawn_adj-&gt;[Gore]-покритий</li>
+		<li>pawn_adj-&gt;брудний</li>
+		<li>pawn_adj-&gt;[Apparel]-носити</li>
+		<li>pawn_adj-&gt;[Weapon]-володіти</li>
+		<li>pawn_adj-&gt;[Vegetable]-їсти ng</li>
+		<li>emotional_expression-&gt;посміхається</li>
+		<li>emotional_expression-&gt;нахмурений</li>
+		<li>emotional_expression-&gt;хмуриться</li>
+		<li>emotional_expression-&gt; сміється</li>
+		<li>emotional_expression-&gt;дивиться</li>
+		<li>emotional_expression-&gt;плаче</li>
+		<li>emotional_expression-&gt;кричить</li>
+		<li>emotional_expression-&gt;задоволений</li>
+		<li>idles-&gt;сидить</li>
+		<li>idles-&gt;стоїть</li>
+		<li>idles-&gt;чекає</li>
+		<li>idles-&gt;посмішки</li>
+		<li>idles-&gt;брехня</li>
+		<li>idles-&gt;пози</li>
+		<li>idles-&gt;з'являється</li>
+		<li>idles-&gt;є показаний</li>
+		<li>idles-&gt;зникає</li>
+		<li>idles-&gt;пливе</li>
+		<li>side_position-&gt;збоку</li>
+		<li>side_position-&gt;на задньому плані</li>
+		<li>side_position-&gt;на відстані</li>
+		<li>side_position-&gt;у нижній частині зображення</li>
+		<li>side_position-&gt;у верхній частині зображення</li>
+		<li>side_position-&gt;ліворуч від основної сцени</li>
+		<li>side_position-&gt;праворуч від основної сцени</li>
+		<li>side_position-&gt;біля краю зображення</li>
+		<li>side_position-&gt;біля основного об'єкта</li>
+		<li>side_position-&gt;далеко від головного об'єкта</li>
+		<li>side_position-&gt;під основним предмет</li>
+		<li>side_position-&gt;за фокусом</li>
+		<li>style_clause(p=4)-&gt;робота [symbolizes] [ConceptAny]</li>
+		<li>artextra_clause-&gt;[subimagesingle] [side_position] [symbolizes] [ConceptAny]</li>
+		<li>style_clause-&gt;робота пронизана ідеєю [ConceptAny] і виконана в [artstyle_adj] стиль</li>
+		<li>style_clause-&gt;робота виконана в стилі [artstyle_adj]</li>
+		<li>style_clause-&gt;стиль [artstyle_adj] центральної сцени суперечить [artstyle_adj] зображенню фону</li>
+		<li>style_clause-&gt;робота має відчуття [artstyle_adj] і [composition] структура</li>
+		<li>style_clause-&gt;загальна композиція [composition]</li>
+		<li>style_clause-&gt;стиль [artstyle_adj] з [artstyle_adj] елементами</li>
+		<li>style_clause-&gt;зображення якимось чином виражає як [ConceptAny], так і [ConceptAny]</li>
+		<li>style_clause-&gt;зображення контрастує [ConceptAny] з [ConceptAny]</li>
+		<li>style_clause-&gt;структура [composition] зображення майже суперечить його стилю [artstyle_adj]</li>
+		<li>style_clause-&gt;твір затінено відтінками [Color] і [Color]</li>
+		<li>style_clause-&gt;майже кожна фігура на зображенні здається [composition]</li>
+		<li>symbolizes-&gt;символізує</li>
+		<li>symbolizes-&gt;здається символізує</li>
+		<li>symbolizes-&gt;представляє</li>
+		<li>symbolizes-&gt;здається, що представляє</li>
+		<li>symbolizes-&gt;здається, що виражає</li>
+		<li>symbolizes-&gt;нагадує глядачеві</li>
+		<li>symbolizes-&gt;передає емоції</li>
+		<li>symbolizes-&gt;робить глядач думає про</li>
+		<li>symbolizes-&gt;представляє художника</li>
+		<li>symbolizes-&gt;пропонує концепцію з</li>
+		<li>depicts-&gt;зображує</li>
+		<li>depicts-&gt;показує</li>
+		<li>depicts-&gt;зображує</li>
+		<li>depicts-&gt;схоже</li>
+		<li>depicts-&gt;ілюструє</li>
+		<li>depicts-&gt;представляє</li>
+		<li>depicts-&gt;це має форму</li>
+		<li>depiction-&gt;зображення</li>
+		<li>depiction-&gt;зображення</li>
+		<li>depiction-&gt;зображення</li>
+		<li>depiction-&gt;представлення</li>
+		<li>depiction-&gt;ілюстрація</li>
+		<li>depiction-&gt;ілюстрація</li>
+		<li>composition-&gt;трикутний</li>
+		<li>composition-&gt;прямокутний</li>
+		<li>composition-&gt;квадрат</li>
+		<li>composition-&gt;незбалансований</li>
+		<li>composition-&gt;добре збалансований</li>
+		<li>composition-&gt;динамічний</li>
+		<li>composition-&gt;статичний</li>
+		<li>composition-&gt;вертикальний</li>
+		<li>composition-&gt;горизонтальний</li>
+		<li>composition-&gt;фокусований</li>
+		<li>artstyle_adj-&gt;неоригінал</li>
+		<li>artstyle_adj-&gt;простий</li>
+		<li>artstyle_adj-&gt;складний і реалістичний</li>
+		<li>artstyle_adj-&gt;сюрреалістичний</li>
+		<li>artstyle_adj-&gt;класичний</li>
+		<li>artstyle_adj-&gt;сучасний</li>
+		<li>artstyle_adj-&gt;символічний</li>
+		<li>artstyle_adj-&gt;дилетантський, але привабливий</li>
+		<li>artstyle_adj-&gt;орієнтований на деталізацію</li>
+		<li>artstyle_adj-&gt;блоковий</li>
+		<li>artstyle_adj-&gt;кубіст</li>
+		<li>artstyle_adj-&gt;імпресіоністичний</li>
+		<li>artstyle_adj-&gt;експресіонізм</li>
+		<li>artstyle_adj-&gt;фотографічний</li>
+		<li>artstyle_adj-&gt;бароко</li>
+		<li>artstyle_adj-&gt;дадаїст</li>
+		<li>artstyle_adj-&gt;збій арт</li>
+		<li>artstyle_adj-&gt;піксельований</li>
+		<li>artstyle_adj-&gt;фовіст</li>
+		<li>artstyle_adj-&gt;народний</li>
+		<li>artstyle_adj-&gt;образний</li>
+		<li>artstyle_adj-&gt;звивистий</li>
+		<li>artstyle_adj-&gt;геометричний</li>
+		<li>artstyle_adj-&gt;анотація</li>
+		<li>artstyle_adj-&gt;гіперреалістичний</li>
+		<li>artstyle_adj-&gt;поп-арт</li>
+		<li>artstyle_adj-&gt;мінімалістичний</li>
+		<li>artstyle_adj-&gt;неокласичний</li>
+		<li>artstyle_adj-&gt;кольоровий</li>
+		<li>artstyle_adj-&gt;постімпресіонізм</li>
+		<li>artstyle_adj-&gt;пурист</li>
+		<li>artstyle_adj-&gt;рококо</li>
+		<li>artstyle_adj-&gt;романський</li>
+		<li>artstyle_adj-&gt;романтичний</li>
+		<li>artstyle_adj-&gt;схожий на графіті</li>
+		<li>artstyle_adj-&gt;еротичний</li>
+		<li>artstyle_adj-&gt;чуттєвий</li>
+		<li>artstyle_adj-&gt;сердечний</li>
+	</ArtDescriptionUtility_Global.rulePack.rulesStrings>
+</LanguageData>

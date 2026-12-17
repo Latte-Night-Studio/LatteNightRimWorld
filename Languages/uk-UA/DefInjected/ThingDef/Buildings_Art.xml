@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SculptureGrand.label>велика скульптура</SculptureGrand.label>
+	<SculptureGrand.description>Велика скульптура, розмір якої дозволяє домінувати в кімнаті.</SculptureGrand.description>
+	<SculptureLarge.label>велика скульптура</SculptureLarge.label>
+	<SculptureLarge.description>Шматок матеріалу розміром із людину, вирізьблений у художню форму.</SculptureLarge.description>
+	<SculptureSmall.label>невелика скульптура</SculptureSmall.label>
+	<SculptureSmall.description>Кусок матеріалу розміром із торс, виточений у художню форму.</SculptureSmall.description>
+	<Snowman.label>сніговик</Snowman.label>
+	<Snowman.description>Набір великих сніжних куль, складених і сформованих так, щоб нагадувати людину. Люди роблять це для розваги.</Snowman.description>
+</LanguageData>

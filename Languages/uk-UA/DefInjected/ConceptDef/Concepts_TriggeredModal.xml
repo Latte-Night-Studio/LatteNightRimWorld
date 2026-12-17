@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ArrestingCreatesEnemies.label>Арешт погіршує відносини між фракціями</ArrestingCreatesEnemies.label>
+	<ArrestingCreatesEnemies.helpText>Попередження: особа, яку ви намагаєтеся заарештувати, може не піти тихо.\n\nЯкщо ви заарештовуєте неколоніста або колоніста з іншої фракції, уся їхня фракція може стати вашим ворогом. \n\nЦе арешт має {0} шанс на успіх, залежно від соціальних навичок арештанта.</ArrestingCreatesEnemies.helpText>
+	<MaxNumberOfPlayerSettlements.label>Максимальна кількість колоній гравців</MaxNumberOfPlayerSettlements.label>
+	<MaxNumberOfPlayerSettlements.helpText>Попередження: RimWorld призначений для гри з колонією одного гравця за раз. Колонії для кількох гравців дозволені лише як експериментальна функція тестування.\n\nГра з декількома колоніями призведе до дисбалансу ігрового процесу та розділить вашу увагу, а також, ймовірно, спричинить уповільнення продуктивності.\n\nМи рекомендуємо вам грати з максимальною кількістю однієї колонії, для якої гра була розроблена, принаймні для перших кількох ігор.</MaxNumberOfPlayerSettlements.helpText>
+	<SteamDeckControlsGame.label>Елементи керування Steam Deck</SteamDeckControlsGame.label>
+	<SteamDeckControlsGame.helpText>Натисніть X, щоб відкрити меню архітектора, і {Key:TogglePause}, щоб призупинити та відновити гру. Використовуйте тригери для первинних і вторинних кліків. Збільшуйте та зменшуйте масштаб і прокручуйте списки за допомогою {Key:MapZoom_In} та {Key:MapZoom_Out}. Натисніть і утримуйте кнопку «Назад» L5, щоб панорамувати камеру за допомогою сенсорного екрана та імітувати додаткові клацання.</SteamDeckControlsGame.helpText>
+	<SteamDeckControlsMainMenu.label>Елементи керування Steam Deck</SteamDeckControlsMainMenu.label>
+	<SteamDeckControlsMainMenu.helpText>Використовуйте трекпад для переміщення курсору та праву кнопку тригера для натискання. Натисніть {Key:Accept}, щоб прийняти, і {Key:Cancel}, щоб повернутися.</SteamDeckControlsMainMenu.helpText>
+	<SwitchFlickingDesignation.label>Позначення лише позначення</SwitchFlickingDesignation.label>
+	<SwitchFlickingDesignation.helpText>Примітка: це лише означає, що колоніст повинен клацнути перемикачем.\n\nНічого не станеться, доки колоніст не прийде і не клацне вимикач вручну.</SwitchFlickingDesignation.helpText>
+	<TradeGoodsMustBeNearBeacon.label>Торгові товари та торгові маяки</TradeGoodsMustBeNearBeacon.label>
+	<TradeGoodsMustBeNearBeacon.helpText>Щоб відправити предмети або срібло орбітальним торговцям, ви повинні побудувати ОРБІТАЛЬНИЙ ТОРГІВЕЛЬНИЙ МАЯК і розмістити біля нього запас предметів.</TradeGoodsMustBeNearBeacon.helpText>
+	<TradingRequiresPermit.label>Вимоги до дозволу на торгівлю</TradingRequiresPermit.label>
+	<TradingRequiresPermit.helpText>Для торгівлі тут потрібен титул {0}.\n\nПереконайтеся, що в будь-якому торговому каравані, який ви надсилаєте, є хтось із титулом {0} або вище.</TradingRequiresPermit.helpText>
+</LanguageData>

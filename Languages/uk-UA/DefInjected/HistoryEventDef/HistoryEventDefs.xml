@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AdministeredDrug.label>введений наркотик</AdministeredDrug.label>
+	<AdministeredHardDrug.label>введений важкий наркотик</AdministeredHardDrug.label>
+	<AdministeredRecreationalDrug.label>введений рекреаційний наркотик</AdministeredRecreationalDrug.label>
+	<AteHumanMeat.label>їдять людське м'ясо</AteHumanMeat.label>
+	<BuildSpecificDef.label>будують будівлю</BuildSpecificDef.label>
+	<CharityRefused_ThreatReward_Joiner.label>столяр відмовився</CharityRefused_ThreatReward_Joiner.label>
+	<CutTree.label>різати дерево</CutTree.label>
+	<DestroyedMineable.label>зруйнована природна стіна</DestroyedMineable.label>
+	<IngestedDrug.label>використаний наркотик</IngestedDrug.label>
+	<IngestedHardDrug.label>використаний важкий наркотик</IngestedHardDrug.label>
+	<IngestedRecreationalDrug.label>використаний рекреаційний наркотик</IngestedRecreationalDrug.label>
+	<InstalledProsthetic.label>встановлений протез</InstalledProsthetic.label>
+	<Mined.label>замінований</Mined.label>
+	<MinifiedTreeDied.label>дерево померло</MinifiedTreeDied.label>
+	<Researching.label>дослідження</Researching.label>
+	<SowedHumanFoodPlant.label>сіяна харчова рослина</SowedHumanFoodPlant.label>
+	<SowedPlant.label>посіяна рослина</SowedPlant.label>
+</LanguageData>

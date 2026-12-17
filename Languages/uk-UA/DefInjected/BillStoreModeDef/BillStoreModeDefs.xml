@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BestStockpile.label>взяти до найкращого запасу</BestStockpile.label>
+	<DropOnFloor.label>впасти на підлогу</DropOnFloor.label>
+	<SpecificStockpile.label>перейдіть до {0}</SpecificStockpile.label>
+</LanguageData>

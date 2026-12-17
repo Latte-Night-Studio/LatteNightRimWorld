@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<TimeAsColonistOrColonyAnimal.label>час перебування колоністом</TimeAsColonistOrColonyAnimal.label>
+	<TimeAsColonistOrColonyAnimal.description>Загальний час, проведений у відданості вашій громаді.</TimeAsColonistOrColonyAnimal.description>
+	<TimeAsPrisoner.label>час перебування у в’язні</TimeAsPrisoner.label>
+	<TimeAsPrisoner.description>Загальний час, проведений у якості ув’язненого.</TimeAsPrisoner.description>
+	<TimeAsQuestLodger.label>час перебування</TimeAsQuestLodger.label>
+	<TimeAsQuestLodger.description>Загальний час перебування у вашій спільноті через квест.</TimeAsQuestLodger.description>
+	<TimeCleaning.label>час прибирання</TimeCleaning.label>
+	<TimeCleaning.description>Загальний час, витрачений на прибирання.</TimeCleaning.description>
+	<TimeConstructing.label>час будівництва</TimeConstructing.label>
+	<TimeConstructing.description>Загальний час, витрачений на будівництво та деконструкцію будівель.</TimeConstructing.description>
+	<TimeDowned.label>час збитий</TimeDowned.label>
+	<TimeDowned.description>Загальний час витрачений збитий.</TimeDowned.description>
+	<TimeDrafted.label>час складено</TimeDrafted.label>
+	<TimeDrafted.description>Загальний час підготовки.</TimeDrafted.description>
+	<TimeFirefighting.label>час пожежогасіння</TimeFirefighting.label>
+	<TimeFirefighting.description>Загальний час, витрачений на гасіння пожежі.</TimeFirefighting.description>
+	<TimeGettingFood.label>час пошуку їжі та їжі</TimeGettingFood.label>
+	<TimeGettingFood.description>Загальний час, витрачений на пошук їжі та прийом їжі.</TimeGettingFood.description>
+	<TimeGettingJoy.label>час, витрачений на розваги</TimeGettingJoy.label>
+	<TimeGettingJoy.description>Загальний час, витрачений на розваги.</TimeGettingJoy.description>
+	<TimeHandlingAnimals.label>час поводження з тваринами</TimeHandlingAnimals.label>
+	<TimeHandlingAnimals.description>Загальний час, витрачений на поводження з тваринами.</TimeHandlingAnimals.description>
+	<TimeHauling.label>час перевезення</TimeHauling.label>
+	<TimeHauling.description>Загальний час, витрачений на перевезення речей.</TimeHauling.description>
+	<TimeHunting.label>час полювання</TimeHunting.label>
+	<TimeHunting.description>Загальний час полювання.</TimeHunting.description>
+	<TimeInBed.label>час в ліжку</TimeInBed.label>
+	<TimeInBed.description>Загальний час перебування в ліжку.</TimeInBed.description>
+	<TimeInBedForMedicalReasons.label>перебування в ліжку за медичними показаннями</TimeInBedForMedicalReasons.label>
+	<TimeInBedForMedicalReasons.description>Загальний час перебування в ліжку за медичними показаннями: очікування лікування, відновлення після травм або операції.</TimeInBedForMedicalReasons.description>
+	<TimeInMentalState.label>час у психічному стані</TimeInMentalState.label>
+	<TimeInMentalState.description>Загальний час перебування в аномальному психічному стані.</TimeInMentalState.description>
+	<TimeMining.label>видобуток часу</TimeMining.label>
+	<TimeMining.description>Загальний час, витрачений на майнінг.</TimeMining.description>
+	<TimeOnFire.label>час у вогні</TimeOnFire.label>
+	<TimeOnFire.description>Загальний час перебування на вогні.</TimeOnFire.description>
+	<TimeRepairing.label>час ремонту</TimeRepairing.label>
+	<TimeRepairing.description>Загальний час, витрачений на ремонт.</TimeRepairing.description>
+	<TimeResearching.label>час дослідження</TimeResearching.label>
+	<TimeResearching.description>Загальний час, витрачений на дослідження.</TimeResearching.description>
+	<TimeSowingAndHarvesting.label>час посіву та збирання врожаю</TimeSowingAndHarvesting.label>
+	<TimeSowingAndHarvesting.description>Загальний час, витрачений на посів, збирання та зрізання рослин.</TimeSowingAndHarvesting.description>
+	<TimeTreatingAndFeeding.label>час лікування та годування</TimeTreatingAndFeeding.label>
+	<TimeTreatingAndFeeding.description>Загальний час лікування та годування пацієнтів.</TimeTreatingAndFeeding.description>
+	<TimeUnderRoof.label>час під дахом</TimeUnderRoof.label>
+	<TimeUnderRoof.description>Загальний час перебування під дахом.</TimeUnderRoof.description>
+	<TimeWardening.label>контроль часу</TimeWardening.label>
+	<TimeWardening.description>Загальний час, витрачений на охорону.</TimeWardening.description>
+</LanguageData>

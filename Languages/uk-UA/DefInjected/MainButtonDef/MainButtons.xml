@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Animals.label>тварини</Animals.label>
+	<Animals.description>Налаштуйте, як слід поводитися з ручними тваринами колонії.</Animals.description>
+	<Architect.label>архітектор</Architect.label>
+	<Architect.description>Укажіть, де будувати, вирощувати, зберігати предмети тощо.</Architect.description>
+	<Assign.label>призначити</Assign.label>
+	<Assign.description>Призначити поведінку колоністам подобається, що вони повинні носити, які ліки приймати або як реагувати на ворогів.</Assign.description>
+	<Factions.label>фракції</Factions.label>
+	<Factions.description>Перегляньте інші фракції в цьому світі та їхні стосунки.</Factions.description>
+	<History.label>історію</History.label>
+	<History.description>Перегляньте історичні записи.</History.description>
+	<Inspect.label>перевірте</Inspect.label>
+	<Menu.label>меню</Menu.label>
+	<Menu.description>Змініть параметри, збережіть, завантажте або вийдіть з гра.</Menu.description>
+	<Quests.label>квести</Quests.label>
+	<Quests.description>Перегляд доступних, активних та історичних квестів.</Quests.description>
+	<Research.label>дослідження</Research.label>
+	<Research.description>Дослідження та прийняття рішень щодо дослідницьких проектів.</Research.description>
+	<Schedule.label>розклад</Schedule.label>
+	<Schedule.description>Розклад діяльності колоністів на певний час доби та встановлення дозволених зон.</Schedule.description>
+	<Wildlife.label>дика природа</Wildlife.label>
+	<Wildlife.description>Список диких тварин у цій місцевості та призначення їх для полювання або приручення.</Wildlife.description>
+	<Work.label>робота</Work.label>
+	<Work.description>Виберіть, який колоніст виконує яку роботу та в якому порядку.</Work.description>
+	<World.label>світ</World.label>
+	<World.description>Досліджуйте карту світу, формуйте та керуйте караванами.</World.description>
+</LanguageData>

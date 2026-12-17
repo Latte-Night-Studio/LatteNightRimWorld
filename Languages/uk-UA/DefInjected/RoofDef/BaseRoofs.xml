@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!-- Source: Core/Defs/RoofDefs/BaseRoofs.xml -->
-  <RoofConstructed.label>Збудований дах</RoofConstructed.label>
-  <RoofRockThin.label>Кам’яний дах (тонкий)</RoofRockThin.label>
-  <RoofRockThick.label>Гора над головою</RoofRockThick.label>
-</LanguageData>

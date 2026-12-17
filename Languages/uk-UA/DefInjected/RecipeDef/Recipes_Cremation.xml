@@ -1,7 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/RecipeDefs/Recipes_Cremation.xml -->
-  <CremateCorpse.label>Кремувати труп</CremateCorpse.label>
-  <CremateCorpse.description>Кремує труп, повністю його знищуючи.</CremateCorpse.description>
-  <CremateCorpse.jobString>Кремація.</CremateCorpse.jobString>
+	<BurnApparel.label>спалити одяг</BurnApparel.label>
+	<BurnApparel.description>Спалити непотрібний одяг, щоб повністю його знищити.</BurnApparel.description>
+	<BurnApparel.jobString>Спалити одяг.</BurnApparel.jobString>
+	<BurnDrugs.label>спалити ліки</BurnDrugs.label>
+	<BurnDrugs.description>Спалити небажані ліки, щоб повністю їх знищити.</BurnDrugs.description>
+	<BurnDrugs.jobString>Спалити ліки.</BurnDrugs.jobString>
+	<BurnWeapon.label>спалити зброя</BurnWeapon.label>
+	<BurnWeapon.description>Спалити непотрібну зброю, щоб повністю її знищити.</BurnWeapon.description>
+	<BurnWeapon.jobString>Спалювання зброї.</BurnWeapon.jobString>
+	<CremateCorpse.label>кремувати труп</CremateCorpse.label>
+	<CremateCorpse.description>Кремувати труп, щоб повністю його знищити.</CremateCorpse.description>
+	<CremateCorpse.jobString>Кремувати.</CremateCorpse.jobString>
 </LanguageData>

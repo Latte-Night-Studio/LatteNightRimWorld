@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<InstallDenture.label>встановлення протеза</InstallDenture.label>
+	<InstallDenture.description>Встановлення протеза.</InstallDenture.description>
+	<InstallDenture.jobString>Встановлення протеза.</InstallDenture.jobString>
+	<InstallPegLeg.label>встановлення ніжки-кілька</InstallPegLeg.label>
+	<InstallPegLeg.description>Встановлення кілка ніжка.</InstallPegLeg.description>
+	<InstallPegLeg.jobString>Встановлення ніжки кілочка.</InstallPegLeg.jobString>
+	<InstallWoodenFoot.label>Встановлення дерев’яної ніжки</InstallWoodenFoot.label>
+	<InstallWoodenFoot.description>Установлення дерев’яної ніжки.</InstallWoodenFoot.description>
+	<InstallWoodenFoot.jobString>Установлення дерев’яної ніжки.</InstallWoodenFoot.jobString>
+	<InstallWoodenHand.label>Установлення дерев’яної руки</InstallWoodenHand.label>
+	<InstallWoodenHand.description>Установлення дерев’яної руки.</InstallWoodenHand.description>
+	<InstallWoodenHand.jobString>Установлення дерев’яної руки.</InstallWoodenHand.jobString>
+</LanguageData>

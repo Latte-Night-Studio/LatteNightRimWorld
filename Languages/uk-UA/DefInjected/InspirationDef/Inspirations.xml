@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Frenzy_Go.label>шалена лють</Frenzy_Go.label>
+	<Frenzy_Go.baseInspectLine>Натхнення: шалена лють</Frenzy_Go.baseInspectLine>
+	<Frenzy_Go.beginLetter>[PAWN_pronoun] рухатиметься швидше протягом наступних 8 днів.</Frenzy_Go.beginLetter>
+	<Frenzy_Go.endMessage>{0} більше не натхненний (шалена лють).</Frenzy_Go.endMessage>
+	<Frenzy_Shoot.label>божевілля стрільби</Frenzy_Shoot.label>
+	<Frenzy_Shoot.baseInspectLine>Натхнення: божевілля стрільби</Frenzy_Shoot.baseInspectLine>
+	<Frenzy_Shoot.beginLetter>[PAWN_pronoun] стрілятиме точніше протягом наступних 8 днів.</Frenzy_Shoot.beginLetter>
+	<Frenzy_Shoot.endMessage>{0} більше не надихає (божевілля стрільби).</Frenzy_Shoot.endMessage>
+	<Frenzy_Work.label>божевілля роботи</Frenzy_Work.label>
+	<Frenzy_Work.baseInspectLine>Натхнення: божевілля роботи</Frenzy_Work.baseInspectLine>
+	<Frenzy_Work.beginLetter>[PAWN_pronoun] працюватиме швидше протягом наступних 8 днів.</Frenzy_Work.beginLetter>
+	<Frenzy_Work.endMessage>{0} більше не відчуває натхнення (робочий ажіотаж).</Frenzy_Work.endMessage>
+	<Inspired_Creativity.label>Натхненна творчість</Inspired_Creativity.label>
+	<Inspired_Creativity.baseInspectLine>Натхненна: Натхненна творчість</Inspired_Creativity.baseInspectLine>
+	<Inspired_Creativity.beginLetter>Наступний предмет, мистецтво чи меблі, створені [PAWN_pronoun], будуть на два рівні вищими, ніж це було б інакше. Це навіть дозволяє створювати легендарні предмети.\n\nНатхнення закінчиться через 8 днів або коли створення буде завершено.</Inspired_Creativity.beginLetter>
+	<Inspired_Creativity.endMessage>{0} більше не надихається (натхненна творчість).</Inspired_Creativity.endMessage>
+	<Inspired_Recruitment.label>надихнуте вербування</Inspired_Recruitment.label>
+	<Inspired_Recruitment.baseInspectLine>Натхненно: надихне наймання</Inspired_Recruitment.baseInspectLine>
+	<Inspired_Recruitment.beginLetter>[PAWN_pronoun] успішно завербує наступного в’язня незалежно від труднощів чи опору, якщо він не буде непохитно відданим.\n\nНатхнення закінчиться через 8 днів або коли в’язня буде завербовано.</Inspired_Recruitment.beginLetter>
+	<Inspired_Recruitment.endMessage>{0} більше не надихається (натхненний вербування).</Inspired_Recruitment.endMessage>
+	<Inspired_Surgery.label>надихнутий хірургія</Inspired_Surgery.label>
+	<Inspired_Surgery.baseInspectLine>Натхненна: Натхненна хірургія</Inspired_Surgery.baseInspectLine>
+	<Inspired_Surgery.beginLetter>Наступного разу, коли [PAWN_pronoun] виконає операцію, шанси [PAWN_possessive] на успіх подвоїться. Існує невелика мінімальна ймовірність невдачі.\n\nНатхнення закінчиться через 8 днів або після виконання операції.</Inspired_Surgery.beginLetter>
+	<Inspired_Surgery.endMessage>{0} більше не надихається (натхненна операція).</Inspired_Surgery.endMessage>
+	<Inspired_Taming.label>Натхненне приручення</Inspired_Taming.label>
+	<Inspired_Taming.baseInspectLine>Натхненне: Натхненне приручення</Inspired_Taming.baseInspectLine>
+	<Inspired_Taming.beginLetter>[PAWN_pronoun] успішно приручить наступну тварину незалежно від складності.\n\nНатхнення закінчиться через 8 днів або після приручення тварини.</Inspired_Taming.beginLetter>
+	<Inspired_Taming.endMessage>{0} більше не надихається (натхненне приручення).</Inspired_Taming.endMessage>
+	<Inspired_Trade.label>Натхненна торгівля</Inspired_Trade.label>
+	<Inspired_Trade.baseInspectLine>Натхненна: Натхненна торгівля</Inspired_Trade.baseInspectLine>
+	<Inspired_Trade.beginLetter>[PAWN_pronoun] отримає значний бонус ціни торгівлі під час закриття [PAWN_possessive] наступна торгова угода.\n\nТермін дії натхнення закінчиться через 8 днів або після завершення угоди.</Inspired_Trade.beginLetter>
+	<Inspired_Trade.endMessage>{0} більше не надихається (натхненна торгівля).</Inspired_Trade.endMessage>
+</LanguageData>

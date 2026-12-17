@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AnimalProductRaw.label>продукти тваринного походження</AnimalProductRaw.label>
+	<Animals.label>тварини</Animals.label>
+	<Apparel.label>одяг</Apparel.label>
+	<ApparelArmor.label>броня</ApparelArmor.label>
+	<ApparelMisc.label>Різне</ApparelMisc.label>
+	<ApparelNoble.label>благородний одяг</ApparelNoble.label>
+	<ApparelUtility.label>корисність</ApparelUtility.label>
+	<ArmorHeadgear.label>головний убір</ArmorHeadgear.label>
+	<Artifacts.label>артефакти</Artifacts.label>
+	<BodyParts.label>частини тіла</BodyParts.label>
+	<BodyPartsArchotech.label>архотек</BodyPartsArchotech.label>
+	<BodyPartsBionic.label>біонічний</BodyPartsBionic.label>
+	<BodyPartsMechtech.label>мічтек</BodyPartsMechtech.label>
+	<BodyPartsNatural.label>природний</BodyPartsNatural.label>
+	<BodyPartsProsthetic.label>протез</BodyPartsProsthetic.label>
+	<BodyPartsSimple.label>простi частини</BodyPartsSimple.label>
+	<BodyPartsUltra.label>ультратех</BodyPartsUltra.label>
+	<BookEffects.label>ефекти книги</BookEffects.label>
+	<Books.label>книги</Books.label>
+	<Buildings.label>будівлі</Buildings.label>
+	<BuildingsArt.label>мистецтво</BuildingsArt.label>
+	<BuildingsFurniture.label>Меблі</BuildingsFurniture.label>
+	<BuildingsJoy.label>Дозвілля</BuildingsJoy.label>
+	<BuildingsMisc.label>Різне</BuildingsMisc.label>
+	<BuildingsPower.label>потужність</BuildingsPower.label>
+	<BuildingsProduction.label>Виробництво</BuildingsProduction.label>
+	<BuildingsSecurity.label>безпека</BuildingsSecurity.label>
+	<BuildingsSpecial.label>спеціальний</BuildingsSpecial.label>
+	<BuildingsTemperature.label>температура</BuildingsTemperature.label>
+	<Chunks.label>куски</Chunks.label>
+	<Corpses.label>труп</Corpses.label>
+	<CorpsesAnimal.label>трупи тварин</CorpsesAnimal.label>
+	<CorpsesHumanlike.label>трупи людино-подібні</CorpsesHumanlike.label>
+	<CorpsesInsect.label>трупи комах</CorpsesInsect.label>
+	<CorpsesMechanoid.label>трупи механоїдів</CorpsesMechanoid.label>
+	<Drugs.label>наркотики</Drugs.label>
+	<EggsFertilized.label>яйця (плодовиті)</EggsFertilized.label>
+	<EggsUnfertilized.label>яйця (нерозпл.)</EggsUnfertilized.label>
+	<FoodMeals.label>страви</FoodMeals.label>
+	<FoodRaw.label>сирі продукти</FoodRaw.label>
+	<Foods.label>харчові продукти</Foods.label>
+	<Grenades.label>гранати</Grenades.label>
+	<Headgear.label>головний убір</Headgear.label>
+	<HeadgearNoble.label>головний убір</HeadgearNoble.label>
+	<InertRelics.label>неактивні реліквії</InertRelics.label>
+	<Items.label>предмети</Items.label>
+	<ItemsMisc.label>Різне</ItemsMisc.label>
+	<Leathers.label>шкіри</Leathers.label>
+	<Manufactured.label>вироблені</Manufactured.label>
+	<MeatRaw.label>м'ясо</MeatRaw.label>
+	<Medicine.label>медицина</Medicine.label>
+	<MortarShells.label>мінометні снаряди</MortarShells.label>
+	<Neurotrainers.label>нейротренажери</Neurotrainers.label>
+	<NeurotrainersPsycast.label>пситренажери</NeurotrainersPsycast.label>
+	<NeurotrainersSkill.label>тренажери навичок</NeurotrainersSkill.label>
+	<PlantFoodRaw.label>вегетаріанський</PlantFoodRaw.label>
+	<PlantMatter.label>рослинна матерія</PlantMatter.label>
+	<Plants.label>рослини</Plants.label>
+	<ResearchGain.label>дослідження</ResearchGain.label>
+	<ResourcesRaw.label>сирі ресурси</ResourcesRaw.label>
+	<Root.label>корінь</Root.label>
+	<SkillGain.label>здібність здобутку</SkillGain.label>
+	<StoneBlocks.label>каменеві блоки</StoneBlocks.label>
+	<StoneChunks.label>кам'яні шматки</StoneChunks.label>
+	<Stumps.label>пеньки</Stumps.label>
+	<Techprints.label>технічні відбитки</Techprints.label>
+	<Textiles.label>тканини</Textiles.label>
+	<Unfinished.label>незавершений</Unfinished.label>
+	<Weapons.label>зброя</Weapons.label>
+	<WeaponsMelee.label>ближня зброя</WeaponsMelee.label>
+	<WeaponsMeleeBladelink.label>персональна зброя</WeaponsMeleeBladelink.label>
+	<WeaponsRanged.label>дальнобійна зброя</WeaponsRanged.label>
+	<WeaponsUnique.label>унікальна зброя</WeaponsUnique.label>
+	<Wools.label>вовни</Wools.label>
+</LanguageData>

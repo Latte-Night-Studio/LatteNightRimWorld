@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Blacksmith72.description>Як коваль середньовічного світу, [PAWN_nameDef] здобув репутацію високого якість роботи [PAWN_possessive]. [PAWN_pronoun] теж непогано вмів користуватися мечами, викуваними [PAWN_pronoun].</Blacksmith72.description>
+	<Blacksmith72.title>коваль</Blacksmith72.title>
+	<Blacksmith72.titleShort>коваль</Blacksmith72.titleShort>
+	<Herbalist54.description>[PAWN_nameDef] жив у лісі біля села. Хоча багато жителів села боялися [PAWN_objective], хворі селяни приходили до [PAWN_objective], щоб купити мазі та припарки, виготовлені з трав [PAWN_pronoun], які росли в саду [PAWN_possessive]. [PAWN_pronoun] був радий допомогти їм — за певну ціну.</Herbalist54.description>
+	<Herbalist54.title>травник</Herbalist54.title>
+	<Herbalist54.titleFemale>травник</Herbalist54.titleFemale>
+	<Herbalist54.titleShort>травник</Herbalist54.titleShort>
+	<Herbalist54.titleShortFemale>травник</Herbalist54.titleShortFemale>
+	<MedievalDoctor40.description>[PAWN_nameDef] працював лікарем на середньовічній планеті. [PAWN_pronoun] твердо вірить, що більшість хвороб можна вилікувати невеликою кількістю крові.\n\n[PAWN_pronoun] також був майстром-анестезіологом, розробивши спеціальну техніку, яка включала сильний удар по голові.</MedievalDoctor40.description>
+	<MedievalDoctor40.title>середньовічний лікар</MedievalDoctor40.title>
+	<MedievalDoctor40.titleFemale>середньовічний лікар</MedievalDoctor40.titleFemale>
+	<MedievalDoctor40.titleShort>шалатан</MedievalDoctor40.titleShort>
+	<MedievalDoctor40.titleShortFemale>шалатан</MedievalDoctor40.titleShortFemale>
+	<MedievalFarmOaf58.description>Оранка, мотика, керування воловими возами, штовхають тачки. Копання канав, посадка насіння, прогнозування врожаю.\n\nСередньовічні фермери не освічені у звичайному розумінні, але вони знають багато про вирощування рослин без технології. Тим не менш, таке життя може зробити людину нездатною брати участь у діяльності, керованій технологіями.</MedievalFarmOaf58.description>
+	<MedievalFarmOaf58.title>середньовічна фермерка-йолопка</MedievalFarmOaf58.title>
+	<MedievalFarmOaf58.titleFemale>середньовічна фермерка-йолопка</MedievalFarmOaf58.titleFemale>
+	<MedievalFarmOaf58.titleShort>телепень</MedievalFarmOaf58.titleShort>
+	<MedievalFarmOaf58.titleShortFemale>телепень</MedievalFarmOaf58.titleShortFemale>
+	<MedievalLord57.description>[PAWN_nameDef] був лордом на доіндустріальній планеті. [PAWN_pronoun] ходив на вечірки, керував підлеглими і навіть трохи навчився грі на мечах.\n\n[PAWN_possessive] м'які руки жодного разу не тримали інструмент за весь цей час. Тепер [PAWN_pronoun] вважає фізичну працю нижчою за [PAWN_objective].</MedievalLord57.description>
+	<MedievalLord57.title>середньовічний лорд</MedievalLord57.title>
+	<MedievalLord57.titleFemale>середньовічний лорд</MedievalLord57.titleFemale>
+	<MedievalLord57.titleShort>дворянин</MedievalLord57.titleShort>
+	<MedievalMinstrel95.description>[PAWN_nameDef] був мандрівним артистом у середньовічному світі, а [PAWN_pronoun] завжди можна було знайти, розповідаючи історії чи співаючи пісні.\n\nДороги були небезпечними, тому [PAWN_pronoun] здатний захистити [PAWN_objective]себе. Однак [PAWN_pronoun] завжди рухався далі, коли потрібно було виконати важку роботу.</MedievalMinstrel95.description>
+	<MedievalMinstrel95.title>середньовічний менестрель</MedievalMinstrel95.title>
+	<MedievalMinstrel95.titleFemale>середньовічний менестрель</MedievalMinstrel95.titleFemale>
+	<MedievalMinstrel95.titleShort>Менестрель</MedievalMinstrel95.titleShort>
+	<MedievalSailor97.description>[PAWN_nameDef] досліджував океани на дерев'яному кораблі, шукаючи зразки рослин і тварин в екзотичних місцях і час від часу відбиваючись від піратів. [PAWN_pronoun] так любив море [PAWN_pronoun] відмовлявся виконувати будь-яку роботу на суші, окрім мінімуму, окрім продажу скарбів, які зібрав [PAWN_pronoun].</MedievalSailor97.description>
+	<MedievalSailor97.title>середньовічний моряк</MedievalSailor97.title>
+	<MedievalSailor97.titleFemale>середньовічний моряк</MedievalSailor97.titleFemale>
+	<MedievalSailor97.titleShort>моряк</MedievalSailor97.titleShort>
+	<MedievalSailor97.titleShortFemale>моряк</MedievalSailor97.titleShortFemale>
+	<MessageCarrier77.description>У середньовічному світі найшвидший спосіб надіслати повідомлення — передати його комусь на коні та сподіватися, що вони пережити подорож. [PAWN_nameDef] був цим кимось.</MessageCarrier77.description>
+	<MessageCarrier77.title>носія повідомлень</MessageCarrier77.title>
+	<MessageCarrier77.titleFemale>носія повідомлень</MessageCarrier77.titleFemale>
+	<MessageCarrier77.titleShort>посланець</MessageCarrier77.titleShort>
+	<Taster16.description>Як дегустатор їжі для середньовічного короля, [PAWN_nameDef] пробував будь-яку страву, подану до королівського столу. [PAWN_pronoun] вів декадентський спосіб життя при дворі, товстішав і виконував дуже мало справжньої роботи.</Taster16.description>
+	<Taster16.title>дегустатор</Taster16.title>
+	<Taster16.titleFemale>дегустатор</Taster16.titleFemale>
+	<Taster16.titleShort>дегустатор</Taster16.titleShort>
+	<Taster16.titleShortFemale>дегустатор</Taster16.titleShortFemale>
+</LanguageData>

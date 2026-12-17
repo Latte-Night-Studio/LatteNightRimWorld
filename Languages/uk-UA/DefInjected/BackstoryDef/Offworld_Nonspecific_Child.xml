@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ChildSpy47.description>Діти вважаються невинними, що робить їх чудовими шпигунами. [PAWN_nameDef] був навчений мистецтву проникнення, коли [PAWN_pronoun] був ще маленькою дитиною.\n\n[PAWN_possessive] роки під прикриттям дали [PAWN_objective] досвід соціального маніпулювання та брехні, але [PAWN_pronoun] ніколи не мав нормальної освіти.</ChildSpy47.description>
+	<ChildSpy47.title>дівчинка-шпигун</ChildSpy47.title>
+	<ChildSpy47.titleFemale>дівчинка-шпигун</ChildSpy47.titleFemale>
+	<ChildSpy47.titleShort>шпигун</ChildSpy47.titleShort>
+	<ChildSpy47.titleShortFemale>шпигун</ChildSpy47.titleShortFemale>
+	<ChildStar74.description>[PAWN_nameDef] був добре відомий у всьому світі [PAWN_possessive] як дитина-актор у фільмах і телешоу. [PAWN_possessive] слава змусила [PAWN_objective] контактувати з багатьма різними людьми, але також, як правило, заважала [PAWN_possessive] навчанню.</ChildStar74.description>
+	<ChildStar74.title>дитяча зірка</ChildStar74.title>
+	<ChildStar74.titleShort>зірка</ChildStar74.titleShort>
+	<ComaChild93.description>Нещасний випадок у дитинстві ввів [PAWN_nameDef] у кому. [PAWN_pronoun] не прокидався, поки [PAWN_pronoun] не був у [PAWN_possessive] підлітковому віці. Тіло [PAWN_possessive] так і не відновилося після років бездіяльності, але люди, як правило, жаліють [PAWN_objective], коли чують історію [PAWN_possessive].</ComaChild93.description>
+	<ComaChild93.title>кома дитини</ComaChild93.title>
+	<ComaChild93.titleShort>кома дитини</ComaChild93.titleShort>
+	<CultChild3.description>[PAWN_nameDef] народився в могутньому культі, який цурався передових технологій і вірив, що будь-яку хворобу можна вилікувати, очистивши душу священним мистецтвом.
+
+Після першого погляду [PAWN_possessive] на зовнішній світ [PAWN_pronoun] вирішив утекти.</CultChild3.description>
+	<CultChild3.title>культова дитина</CultChild3.title>
+	<CultChild3.titleShort>культова дитина</CultChild3.titleShort>
+	<FrightenedChild43.description>[PAWN_nameDef] виріс із цілим списком фобій і неврозів. [PAWN_pronoun] боявся, серед іншого, лікарів і харчових патогенів.\n\nУ результаті [PAWN_pronoun] навчився готувати їжу та доглядати за собою [PAWN_objective]сам, але багато хто з [PAWN_possessive] боїться собаки [PAWN_objective] у дорослому віці.</FrightenedChild43.description>
+	<FrightenedChild43.title>наляканий дитина</FrightenedChild43.title>
+	<FrightenedChild43.titleShort>наляканий</FrightenedChild43.titleShort>
+	<MedicalAssistant12.description>[PAWN_nameDef] народився під час катастрофічної війни, в якій обидві сторони використовували запалювальну зброю. [PAWN_pronoun] виріс, допомагаючи батькам [PAWN_possessive] у лазареті, лікуючи каскад жахливих опіків на полях битв. [PAWN_pronoun] на все життя боявся вогню.</MedicalAssistant12.description>
+	<MedicalAssistant12.title>фельдшер</MedicalAssistant12.title>
+	<MedicalAssistant12.titleFemale>фельдшер</MedicalAssistant12.titleFemale>
+	<MedicalAssistant12.titleShort>медик</MedicalAssistant12.titleShort>
+	<MedicalAssistant12.titleShortFemale>медик</MedicalAssistant12.titleShortFemale>
+	<MusicalKid86.description>У дитинстві [PAWN_nameDef] мав талант до гри на музичних інструментах і співу. [PAWN_pronoun] пройшов професійну підготовку та любив виступати на сольних концертах і концертах, хоча щедра похвала, яку отримав [PAWN_pronoun], зробила [PAWN_objective] трохи одержимим собою.</MusicalKid86.description>
+	<MusicalKid86.title>дитина-музикант</MusicalKid86.title>
+	<MusicalKid86.titleFemale>дитина-музикант</MusicalKid86.titleFemale>
+	<MusicalKid86.titleShort>музикант</MusicalKid86.titleShort>
+	<MusicalKid86.titleShortFemale>музикант</MusicalKid86.titleShortFemale>
+	<Mute34.description>[PAWN_nameDef] на початку життя [PAWN_possessive] сильно вплинула на травматичну подію. Протягом багатьох років [PAWN_pronoun] відмовлявся розмовляти з людьми, вважаючи за краще грати з численними домашніми тваринами [PAWN_possessive].</Mute34.description>
+	<Mute34.title>німий</Mute34.title>
+	<Mute34.titleShort>німий</Mute34.titleShort>
+	<OrganFarm67.description>[PAWN_nameDef] виріс на нелегальній підпільній органній фермі. Тіло [PAWN_possessive] було використано для вирощування органічних імплантатів для поранених найманців. Хоча виховання [PAWN_possessive] не давало [PAWN_objective] спокою, воно також дало [PAWN_objective] унікальне розуміння людської біології.</OrganFarm67.description>
+	<OrganFarm67.title>органна ферма</OrganFarm67.title>
+	<OrganFarm67.titleShort>органна ферма</OrganFarm67.titleShort>
+	<OrganFarm67.titleShortFemale>органна ферма</OrganFarm67.titleShortFemale>
+	<Pyromaniac18.description>З раннього віку [PAWN_nameDef] мав нездорову зачарованість вогнем. [PAWN_pronoun] підпалював купи сміття й так захоплювався полум’ям, що неуважно обпікався.
+
+Одного дня, граючись із сірниками, [PAWN_pronoun] необережно спалив [PAWN_possessive] дім.</Pyromaniac18.description>
+	<Pyromaniac18.title>піроман</Pyromaniac18.title>
+	<Pyromaniac18.titleFemale>піроман</Pyromaniac18.titleFemale>
+	<Pyromaniac18.titleShort>піроман</Pyromaniac18.titleShort>
+	<Pyromaniac18.titleShortFemale>піроман</Pyromaniac18.titleShortFemale>
+	<ShopKid36.description>[PAWN_nameDef] мати часто хворіла, і [PAWN_objective] довелося керувати магазином, який був їхнім єдиним джерелом доходу. [PAWN_pronoun] дізнався трохи про екзотичні артефакти, які продавав [PAWN_pronoun], і багато дізнався про мистецтво угоди.</ShopKid36.description>
+	<ShopKid36.title>магазинна дитина</ShopKid36.title>
+	<ShopKid36.titleFemale>магазинна дитина</ShopKid36.titleFemale>
+	<ShopKid36.titleShort>магазинна дитина</ShopKid36.titleShort>
+	<ShopKid36.titleShortFemale>магазинна дитина</ShopKid36.titleShortFemale>
+	<SicklyChild55.description>У дитинстві [PAWN_nameDef] страждав від рідкісної хвороби. Перебуваючи на карантині в лікарні, [PAWN_pronoun] мав мінімальний контакт з людьми та мало фізичних вправ. Однак у стерильному лікарняному середовищі [PAWN_pronoun] добре познайомився з наукою та медициною.</SicklyChild55.description>
+	<SicklyChild55.title>хвора дитина</SicklyChild55.title>
+	<SicklyChild55.titleShort>пацієнт</SicklyChild55.titleShort>
+	<SicklyChild55.titleShortFemale>пацієнт</SicklyChild55.titleShortFemale>
+	<StoryWriter67.description>У дитинстві [PAWN_nameDef] пристрастився до читання. [PAWN_pronoun] проводив цілий день у [PAWN_possessive] місцевій бібліотеці з [PAWN_possessive] носом у книзі. Коли скорочення бюджету змусило бібліотеку закрити, [PAWN_nameDef] був засмучений. [PAWN_pronoun] вирішив заповнити прогалину, написавши натомість власні історії [PAWN_possessive].</StoryWriter67.description>
+	<StoryWriter67.title>оповідач</StoryWriter67.title>
+	<StoryWriter67.titleFemale>оповідач</StoryWriter67.titleFemale>
+	<StoryWriter67.titleShort>письменник</StoryWriter67.titleShort>
+	<StoryWriter67.titleShortFemale>письменник</StoryWriter67.titleShortFemale>
+	<VatgrownSoldier8.description>[PAWN_nameDef] був створений не як людина, а як знаряддя знищення. Вирощений на заводі з виробництва біологічної зброї та навчений бою під час прискореного росту [PAWN_possessive], [PAWN_nameDef] все ще має схильність до будь-яких видів бойових дій і огиду до контакту з людьми.</VatgrownSoldier8.description>
+	<VatgrownSoldier8.title>вирощена в чані солдатка</VatgrownSoldier8.title>
+	<VatgrownSoldier8.titleFemale>вирощена в чані солдатка</VatgrownSoldier8.titleFemale>
+	<VatgrownSoldier8.titleShort>вирощений у чанах</VatgrownSoldier8.titleShort>
+	<VatgrownSoldier8.titleShortFemale>вирощений у чанах</VatgrownSoldier8.titleShortFemale>
+	<WarRefugee51.description>Війна спалахнула в домі [PAWN_nameDef], коли [PAWN_pronoun] був немовлям. Батьки [PAWN_possessive] втекли з [PAWN_objective], шукаючи безпечного місця, де тільки могли його знайти. Найперші спогади [PAWN_nameDef] пов’язані з тим, як його вчили захищати [PAWN_objective]саме.\n\nНасильство й руйнування, свідком яких став [PAWN_pronoun], назавжди залишили [PAWN_objective] зі шрамами.</WarRefugee51.description>
+	<WarRefugee51.title>біженець війни</WarRefugee51.title>
+	<WarRefugee51.titleFemale>біженець війни</WarRefugee51.titleFemale>
+	<WarRefugee51.titleShort>біженець</WarRefugee51.titleShort>
+	<WarRefugee51.titleShortFemale>біженець</WarRefugee51.titleShortFemale>
+</LanguageData>

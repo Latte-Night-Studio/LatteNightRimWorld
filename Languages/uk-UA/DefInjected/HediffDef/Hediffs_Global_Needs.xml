@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Malnutrition.label>недоїдання</Malnutrition.label>
+	<Malnutrition.description>Аномально низький рівень жиру та ваги, як правило, викликаний нестачею їжі. Недоїдання завжди дуже неприємне, але його початкові наслідки легкі. Однак без їжі недоїдаюча істота виснажується, втрачаючи м’язову масу та здібності. Недоїдання закінчується смертю. Після повторного годування недостатнє харчування природним чином відновлюється з часом. Істоти, які не харчуються, мають більший апетит, ніж звичайний.</Malnutrition.description>
+	<Malnutrition.stages.trivial.label>тривіально</Malnutrition.stages.trivial.label>
+	<Malnutrition.stages.minor.label>мінор</Malnutrition.stages.minor.label>
+	<Malnutrition.stages.moderate.label>помірний</Malnutrition.stages.moderate.label>
+	<Malnutrition.stages.severe.label>важкий</Malnutrition.stages.severe.label>
+	<Malnutrition.stages.extreme.label>екстремальний</Malnutrition.stages.extreme.label>
+</LanguageData>

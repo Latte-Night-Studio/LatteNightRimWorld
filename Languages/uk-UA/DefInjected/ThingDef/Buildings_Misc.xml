@@ -1,14 +1,58 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Buildings_Misc.xml -->
-  <OrbitalTradeBeacon.label>Орбітальний торговий маяк</OrbitalTradeBeacon.label>
-  <OrbitalTradeBeacon.description>Потрібен для орбітальної торгівлі. Продавати можна лише товари, що лежать поблизу орбітального торгового маяка і не під дахом. Орбітальні торговці також скидатимуть товари поблизу нього.</OrbitalTradeBeacon.description>
-  <ResearchBench.label>Дослідницький стіл</ResearchBench.label>
-  <ResearchBench.description>Дослідники працюють тут, щоб робити нові відкриття.</ResearchBench.description>
-  <CommsConsole.label>Консоль зв’язку</CommsConsole.label>
-  <CommsConsole.description>Зв’язуйтеся тут із кораблями поблизу для перемовин і торгівлі.</CommsConsole.description>
-  <Grave.label>Могила</Grave.label>
-  <Grave.description>Ховайте померлих у могилах, щоб дати їм гідне останнє пристановище.</Grave.description>
-  <FertilizerPump.label>Насос добрива</FertilizerPump.label>
-  <FertilizerPump.description>Повільно розширює навколо себе ділянку родючого ґрунту.</FertilizerPump.description>
+	<AncientCryptosleepCasket.label>давній криптосонячний саркофаг</AncientCryptosleepCasket.label>
+	<AncientCryptosleepCasket.description>Цей криптосонячний саркофаг виглядає так, ніби він тут дуже давно. Хто знає, що він може містити?</AncientCryptosleepCasket.description>
+	<CaravanPackingSpot.label>місце для прив'язки каравану</CaravanPackingSpot.label>
+	<CaravanPackingSpot.description>Позначає місце для прив'язки тварин і формування караванів. Поселенці прив’язуватимуть тварин тут під час завантаження каравану. Також ви можете використовувати це під час зустрічей поза домом, щоб тварини не розбіглися.</CaravanPackingSpot.description>
+	<CaveExit.label>вихід з печери</CaveExit.label>
+	<CaveExit.description>Мотузковий маршрут, який веде на поверхню зверху.</CaveExit.description>
+	<CommsConsole.label>комунікаційна консоль</CommsConsole.label>
+	<CommsConsole.description>Дозволяє радіозв'язок з іншими фракціями та орбітальними торговцями.</CommsConsole.description>
+	<CommsConsole.comps.CompUsable.useLabel>Закликати загрозу диявола</CommsConsole.comps.CompUsable.useLabel>
+	<CraterLarge.label>кратер</CraterLarge.label>
+	<CraterLarge.description>Невелика яма, утворена сильним ударом або вибухом.</CraterLarge.description>
+	<CraterMedium.label>кратер</CraterMedium.label>
+	<CraterMedium.description>Невелика яма, утворена сильним ударом або вибухом.</CraterMedium.description>
+	<CraterSmall.label>кратер</CraterSmall.label>
+	<CraterSmall.description>Невелика яма, утворена сильним ударом або вибухом.</CraterSmall.description>
+	<CryptosleepCasket.label>криптосну</CryptosleepCasket.label>
+	<CryptosleepCasket.description>Самохідний саркофаг, призначений для того, щоб утримувати людину у стані призупиненої анімації протягом багатьох років.</CryptosleepCasket.description>
+	<DelayedEffecterSpawner.label>спавнер з відстроченим ефектором</DelayedEffecterSpawner.label>
+	<EggBox.label>коробка для яєць</EggBox.label>
+	<EggBox.description>Коробка з м’якого матеріалу, призначена для зберігання яєць. Тварини, що відкладають яйця, будуть відкладати яйця в коробки для яєць, якщо зможуть. Ваші вантажники вийматимуть усі яйця лише коли коробка буде повністю заповнена, щоб заощадити час. Коробка також захищає яйця від псування на відкритому повітрі, хоча не захищає від температурних пошкоджень.</EggBox.description>
+	<FirefoamPopper.label>вогнегасний спінювач</FirefoamPopper.label>
+	<FirefoamPopper.description>Коли він виявляє вогонь, цей захисний пристрій спрацьовує і розпилює вогнезатримуючу піну у круговому полі навколо себе. Також може бути активований вручну.</FirefoamPopper.description>
+	<FirefoamPopper.comps.CompUsable.useLabel>Тригер {0_label}</FirefoamPopper.comps.CompUsable.useLabel>
+	<Grave.label>могила</Grave.label>
+	<Grave.description>Гідне останнє пристанище. Поселенці відвідуватимуть повні могили, щоб отримати медитативну радість.</Grave.description>
+	<GroundPenetratingScanner.label>проникаючий сканер</GroundPenetratingScanner.label>
+	<GroundPenetratingScanner.description>Датчикова установка, яку використовують дослідники для пошуку захованих ресурсів. Ймовірність знайти ресурс залежить від дослідницьких здібностей оператора. Вона споживає багато електроенергії. Якщо ви знайдете захований ресурс, вам доведеться використовувати глибокі бури для його видобутку. Вона не працює під дахом.</GroundPenetratingScanner.description>
+	<LongRangeMineralScanner.label>далекобійний сканер мінералів</LongRangeMineralScanner.label>
+	<LongRangeMineralScanner.description>Боковий сенсорний блок, який використовують дослідники для виявлення певного типу мінералів по всій планеті. Ймовірність знайти ресурс залежить від дослідницьких здібностей оператора. Цей сенсор можна налаштувати на виявлення певного типу ресурсу. Він споживає багато електроенергії. Якщо ви знайдете ресурс, вам потрібно буде вирушити, щоб його зібрати.</LongRangeMineralScanner.description>
+	<MarriageSpot.label>місце для весілля</MarriageSpot.label>
+	<MarriageSpot.description>Позначає місце, де відбудеться шлюбна церемонія. Глядачі можуть спостерігати з будь-якого боку.</MarriageSpot.description>
+	<MoisturePump.label>насос вологи</MoisturePump.label>
+	<MoisturePump.description>Дуже повільно вирівнює вологість у навколишньому середовищі, перетворюючи болота або мілководдя на суху землю, а м’який пісок на звичайний пісок. На глибоку воду не впливає.</MoisturePump.description>
+	<MultiAnalyzer.label>мультианалізатор</MultiAnalyzer.label>
+	<MultiAnalyzer.description>Збільшує швидкість досліджень, коли розташований поруч з лабораторією високих технологій, та відкриває нові проекти досліджень. Кожна лабораторія може використовувати лише один мультианалізатор.</MultiAnalyzer.description>
+	<OrbitalTradeBeacon.label>орбітальний торговий маяк</OrbitalTradeBeacon.label>
+	<OrbitalTradeBeacon.description>Необхідно для орбітальної торгівлі. Ви можете продавати товари орбітальним торговцям лише тоді, коли вони знаходяться поруч із орбітальним торговим маяком. Може бути розміщено всередині приміщення.</OrbitalTradeBeacon.description>
+	<PartySpot.label>місце для вечірки</PartySpot.label>
+	<PartySpot.description>Позначає місце для проведення вечірок.</PartySpot.description>
+	<PenMarker.label>маркер</PenMarker.label>
+	<PenMarker.description>Стійка з табличкою, що позначає загін для тварин. Вона повинна розміщуватися в зоні, обмеженій парканами, барикадами, стінами та дверима. Ви можете призначити кожній мітці загону набір тварин, яких слід приймати, і доглядачі будуть приводити тварин у відповідний загін.</PenMarker.description>
+	<PodLauncher.label>пускова установка для капсул</PodLauncher.label>
+	<PodLauncher.description>Паливний порт для запуску одного транспортного кокона. Запускові пристрої для коконів можуть запускати їх групою, але пристрої повинні бути розташовані поруч один з одним.</PodLauncher.description>
+	<Sarcophagus.label>саркофаг</Sarcophagus.label>
+	<Sarcophagus.description>Прикрашена могильна скриня для почесних померлих.</Sarcophagus.description>
+	<SteleGrand.label>велика стела</SteleGrand.label>
+	<SteleGrand.description>Висока плита з численними гравіюваннями на боках. Стели використовувалися з давніх часів для увічнення осіб, битв та інших важливих подій.</SteleGrand.description>
+	<SteleLarge.label>велика стела</SteleLarge.label>
+	<SteleLarge.description>Висока, товста плита з гравіюваннями на боках. Стели використовувалися з давніх часів для увічнення осіб, битв та інших важливих подій.</SteleLarge.description>
+	<ToolCabinet.label>шафа для інструментів</ToolCabinet.label>
+	<ToolCabinet.description>Збільшує швидкість роботи, коли розташований поруч зі верстатом. Один верстат може використовувати до двох шаф для інструментів.</ToolCabinet.description>
+	<TransportPod.label>транспортна капсула</TransportPod.label>
+	<TransportPod.description>Запускаємий вантажний модуль, здатний перевозити людей, предмети або тварин. Може використовуватися для відправки подарунків, транспортування людей або припасів, несподіваних атак або підсилення битв.</TransportPod.description>
+	<VitalsMonitor.label>монітор життєво важливих показників</VitalsMonitor.label>
+	<VitalsMonitor.description>Підвищує якість медичного догляду, шанс успішної операції та швидкість набуття імунітету, якщо розміщений прямо поруч із лікарняним ліжком. Працює тільки для лікарняних ліжок — звичайні ліжка не отримають переваги. Приєднання більше одного монітора життєвих показників до одного ліжка не матиме ефекту.</VitalsMonitor.description>
 </LanguageData>

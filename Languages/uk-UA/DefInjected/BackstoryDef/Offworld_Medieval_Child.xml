@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ConventChild16.description>Дитина незаконного зв'язку, [PAWN_nameDef] виховувався аскетами в середньовічному монастирі. [PAWN_pronoun] зрозумів цінність наполегливої ​​праці та покори, але його навчили, що технологія є єретичною, а насильство аморальним.</ConventChild16.description>
+	<ConventChild16.title>дитя монастиря</ConventChild16.title>
+	<ConventChild16.titleShort>незаконно</ConventChild16.titleShort>
+	<MedievalLordling19.description>[PAWN_nameDef] був дрібним дворянином у старому королівстві середньовічного світу. [PAWN_pronoun] виріс у маєтку, зробленому з ручного каменю, який обслуговували слуги з нижчих класів.\n\nТаке життя не вчить технічних навичок і прищеплює огиду до фізичної праці на все життя, але [PAWN_nameDef] рано навчився способам соціального маніпулювання.</MedievalLordling19.description>
+	<MedievalLordling19.title>середньовічний панчук</MedievalLordling19.title>
+	<MedievalLordling19.titleFemale>середньовічна панянка</MedievalLordling19.titleFemale>
+	<MedievalLordling19.titleShort>вельможа</MedievalLordling19.titleShort>
+	<MedievalLordling19.titleShortFemale>леді</MedievalLordling19.titleShortFemale>
+	<MedievalSlave49.description>[PAWN_nameDef] виріс, тягнучи вози та копаючи ями в середньовічному світі. Проста фізична праця є [PAWN_possessive] найстарішим товаришем - разом із батогом господаря.\n\n[PAWN_pronoun] не навчився читати до дев'яти років.</MedievalSlave49.description>
+	<MedievalSlave49.title>середньовічний раб</MedievalSlave49.title>
+	<MedievalSlave49.titleFemale>середньовічний раб</MedievalSlave49.titleFemale>
+	<MedievalSlave49.titleShort>раб</MedievalSlave49.titleShort>
+	<MedievalSlave49.titleShortFemale>раб</MedievalSlave49.titleShortFemale>
+</LanguageData>

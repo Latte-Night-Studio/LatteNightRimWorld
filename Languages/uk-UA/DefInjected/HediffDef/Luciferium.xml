@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<LuciferiumAddiction.label>потреба люциферію</LuciferiumAddiction.label>
+	<LuciferiumAddiction.description>Механіти Люциферію в організмі. Механіти Люциферію з часом декогерують; лише регулярні дози свіжого люциферію можуть запобігти цьому процесу.\n\nБез люциферію декогеренція механіту досягне критичного стану, внаслідок чого жертва збожеволіє та помре.</LuciferiumAddiction.description>
+	<LuciferiumAddiction.stages.unmet.label>незадоволений</LuciferiumAddiction.stages.unmet.label>
+	<LuciferiumHigh.label>люциферій</LuciferiumHigh.label>
+	<LuciferiumHigh.description>Активні механіти люциферію в організмі. Вони покращують роботу організму в усіх відношеннях. Однак, якщо їх регулярно не поповнювати новими дозами люциферію, вони втрачають згуртованість і зводять користувача з розуму.</LuciferiumHigh.description>
+</LanguageData>

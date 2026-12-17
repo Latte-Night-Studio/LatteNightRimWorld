@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Mote_Danger.label>частинка</Mote_Danger.label>
+	<Mote_ProgressBar.label>частинка</Mote_ProgressBar.label>
+	<Mote_ProgressBarAlwaysVisible.label>частинка</Mote_ProgressBarAlwaysVisible.label>
+	<Mote_Speech.label>частинка</Mote_Speech.label>
+	<Mote_TempRoof.label>частинка</Mote_TempRoof.label>
+	<Mote_Text.label>частинка</Mote_Text.label>
+	<Mote_Thought.label>частинка</Mote_Thought.label>
+	<Mote_ThoughtBad.label>частинка</Mote_ThoughtBad.label>
+	<Mote_ThoughtGood.label>частинка</Mote_ThoughtGood.label>
+</LanguageData>

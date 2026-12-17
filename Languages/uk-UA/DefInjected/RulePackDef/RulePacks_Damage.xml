@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Damage_Bomb.rulePack.rulesStrings>
+		<li>damaged_past(p=2)-&gt;пошкоджено вибухом</li>
+		<li>damaged_past(p=2)-&gt;вибухнув</li>
+		<li>damaged_past-&gt;поранений</li>
+		<li>damaged_past-&gt;пошкоджений</li>
+		<li>damaged_past-&gt;ранений</li>
+		<li>damaged_past-&gt;ушкоджений</li>
+		<li>destroyed_past-&gt;розбитий</li>
+		<li>destroyed_past-&gt;роздавлений</li>
+		<li>destroyed_past-&gt;знищений</li>
+		<li>destroyed_past-&gt;аніхільований</li>
+		<li>destroyed_past-&gt;детонував</li>
+	</Damage_Bomb.rulePack.rulesStrings>
+	<Damage_EMP.rulePack.rulesStrings>
+		<li>damaged_past-&gt;електризований</li>
+		<li>damaged_past-&gt;шокований</li>
+		<li>damaged_past-&gt;вражений електричним розрядом</li>
+		<li>destroyed_past-&gt;пошкоджений (минулого часу)</li>
+	</Damage_EMP.rulePack.rulesStrings>
+	<Damage_Extinguish.rulePack.rulesStrings>
+		<li>damaged_past-&gt;загаслий</li>
+		<li>damaged_past-&gt;затоплений</li>
+		<li>damaged_past-&gt;спінений</li>
+		<li>damaged_past-&gt;втамований</li>
+		<li>destroyed_past-&gt;пошкоджений (минулого часу)</li>
+	</Damage_Extinguish.rulePack.rulesStrings>
+	<Damage_Flame.rulePack.rulesStrings>
+		<li>damaged_past(p=2)-&gt;знесений</li>
+		<li>damaged_past(p=2)-&gt;обпалений</li>
+		<li>damaged_past(p=2)-&gt;згорілий</li>
+		<li>damaged_past(p=2)-&gt;позначений пухирями</li>
+		<li>damaged_past(p=2)-&gt;запалений</li>
+		<li>damaged_past(p=2)-&gt;спопелений</li>
+		<li>damaged_past-&gt;поранений</li>
+		<li>damaged_past-&gt;пошкоджено</li>
+		<li>damaged_past-&gt;поранено</li>
+		<li>damaged_past-&gt;болить</li>
+		<li>damaged_present(p=2)-&gt;вибухає</li>
+		<li>damaged_present(p=2)-&gt;підпалює</li>
+		<li>damaged_present(p=2)-&gt;горить</li>
+		<li>damaged_present(p=2)-&gt;покривається пухирями</li>
+		<li>damaged_present(p=2)-&gt;запалюється</li>
+		<li>damaged_present(p=2)-&gt;пекучий</li>
+		<li>damaged_present-&gt;поранення</li>
+		<li>damaged_present-&gt;шкода</li>
+		<li>damaged_present-&gt;поранення</li>
+		<li>damaged_present-&gt;болить</li>
+		<li>destroyed_past-&gt;кремовано</li>
+		<li>destroyed_past-&gt;спалено</li>
+		<li>destroyed_past-&gt;обвуглений</li>
+		<li>destroyed_past-&gt;зруйнований</li>
+		<li>destroyed_past-&gt;знищений</li>
+		<li>destroyed_past-&gt;детонований</li>
+		<li>destroyed_present-&gt;кремаційний</li>
+		<li>destroyed_present-&gt;спалюючий</li>
+		<li>destroyed_present-&gt;обвуглювання</li>
+		<li>destroyed_present-&gt;зруйнування</li>
+		<li>destroyed_present-&gt;знищення</li>
+		<li>destroyed_present-&gt;детонування</li>
+	</Damage_Flame.rulePack.rulesStrings>
+	<Damage_Smoke.rulePack.rulesStrings>
+		<li>damaged_past-&gt;копчений</li>
+		<li>damaged_past-&gt;затуманений</li>
+		<li>damaged_past-&gt;затемнений</li>
+		<li>destroyed_past-&gt;пошкоджений</li>
+	</Damage_Smoke.rulePack.rulesStrings>
+	<Damage_Stun.rulePack.rulesStrings>
+		<li>damaged_past-&gt;приголомшений</li>
+		<li>damaged_past-&gt;збентежений</li>
+		<li>damaged_past-&gt;зупинився</li>
+		<li>damaged_past-&gt;захитався</li>
+		<li>destroyed_past-&gt;пошкоджений_минуле</li>
+	</Damage_Stun.rulePack.rulesStrings>
+</LanguageData>

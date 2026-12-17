@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Maneuver_Bite.rulePack.rulesStrings>
+		<li>damaged_inf-&gt;кусати</li>
+		<li>damaged_inf-&gt;гризти</li>
+		<li>damaged_inf(p=0.5)-&gt;щипати</li>
+		<li>damaged_past-&gt;куснув</li>
+		<li>damaged_past-&gt;покусав</li>
+		<li>damaged_past-&gt;щипнув</li>
+		<li>damaged_past-&gt;гриз</li>
+		<li>damaged_past(deflected!=True)-&gt;рвав</li>
+		<li>damaged_present-&gt;кусав</li>
+		<li>damaged_present-&gt;жував</li>
+		<li>damaged_present-&gt;щипав</li>
+		<li>damaged_present-&gt;гриз</li>
+		<li>damaged_present(deflected!=True)-&gt;розривав</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;відкриваючи м'ясо під ним</li>
+		<li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;відкриваючи механізм під ним</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;залишаючи жахливі розриви на шкірі</li>
+		<li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;залишаючи жахливі розриви на металі</li>
+		<li>destroyed_past-&gt;відрив</li>
+		<li>destroyed_past-&gt;вирвав</li>
+		<li>destroyed_past-&gt;відкусив</li>
+		<li>destroyed_present-&gt;відриваючи</li>
+		<li>destroyed_present-&gt;вириваючи</li>
+		<li>destroyed_present-&gt;кусаючи</li>
+		<li>destroyed_suffix-&gt;[to] шматки</li>
+		<li>destroyed_suffix-&gt;[to] крихти</li>
+		<li>destroyed_suffix-&gt;[to] шматки</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] смужки</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] смужечки</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] брудні смужки</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] невпізнанне сміття</li>
+	</Maneuver_Bite.rulePack.rulesStrings>
+	<Maneuver_KickMaterialInEyes_MeleeDodge.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_definite] спробував ударити [TOOL_label] в очі [RECIPIENT_definite], але [RECIPIENT_definite] ухилився.</li>
+		<li>r_logentry-&gt;[INITIATOR_definite] спробував ударити [TOOL_label] в очі [RECIPIENT_definite], але [RECIPIENT_definite] відбив удар.</li>
+	</Maneuver_KickMaterialInEyes_MeleeDodge.rulePack.rulesStrings>
+	<Maneuver_KickMaterialInEyes_MeleeHit.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_definite] вдарив ногою в очі [TOOL_label][RECIPIENT_definite]</li>
+		<li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] вдарив розбризканою речовиною в очі [TOOL_label][RECIPIENT_definite]</li>
+	</Maneuver_KickMaterialInEyes_MeleeHit.rulePack.rulesStrings>
+	<Maneuver_KickMaterialInEyes_MeleeMiss.rulePack.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_definite] спробував ударити [TOOL_label] в очі [RECIPIENT_definite], але промахнувся.</li>
+	</Maneuver_KickMaterialInEyes_MeleeMiss.rulePack.rulesStrings>
+	<Maneuver_Poke.rulePack.rulesStrings>
+		<li>damaged_inf(p=2)-&gt;тик</li>
+		<li>damaged_inf(p=2)-&gt;штир</li>
+		<li>damaged_inf-&gt;prod</li>
+		<li>damaged_inf-&gt;штовхати</li>
+		<li>damaged_inf-&gt;ударити ножем</li>
+		<li>damaged_past(p=2)-&gt;клацнув</li>
+		<li>damaged_past(p=2)-&gt;тикнув</li>
+		<li>damaged_past-&gt;пнасторожив</li>
+		<li>damaged_past-&gt;штовхнув</li>
+		<li>damaged_past-&gt;ударив ножем</li>
+		<li>damaged_present(p=2)-&gt;тикання</li>
+		<li>damaged_present(p=2)-&gt;удар</li>
+		<li>damaged_present-&gt;поколювання</li>
+		<li>damaged_present-&gt;штовхання</li>
+		<li>damaged_present-&gt;удар ножем</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;залишаючи величезний синяк</li>
+		<li>flavortext_consequence-&gt;залишаючи область помітно деформованою</li>
+		<li>flavortext_consequence-&gt;пошкодження [RECIPIENT_objective] балансу</li>
+		<li>flavortext_consequence-&gt;пошкодження [RECIPIENT_objective] збоку</li>
+		<li>destroyed_past-&gt;розбито</li>
+		<li>destroyed_past-&gt;розтрощено</li>
+		<li>destroyed_past-&gt;знищено</li>
+		<li>destroyed_past-&gt;анґелієовано</li>
+		<li>destroyed_past-&gt;зламано</li>
+		<li>destroyed_present-&gt;розбивання</li>
+		<li>destroyed_present-&gt;роздавлювання</li>
+		<li>destroyed_present-&gt;знищення</li>
+		<li>destroyed_present-&gt;анiгіляція</li>
+		<li>destroyed_present-&gt;ламання</li>
+		<li>destroyed_suffix-&gt;[to] шматки</li>
+		<li>destroyed_suffix-&gt;[to] куски</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] дрібний туман</li>
+		<li>destroyed_suffix-&gt;[to] фрагменти</li>
+	</Maneuver_Poke.rulePack.rulesStrings>
+	<Maneuver_Scratch.rulePack.rulesStrings>
+		<li>woundname-&gt;рана</li>
+		<li>woundname(p=0.3)-&gt;розкриття</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;і відкриття підшкірної тканини</li>
+		<li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;і відкриття механізму всередині</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;і залишаючи криваву [woundname]</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] безладні смужки</li>
+		<li>destroyed_suffix-&gt;[to] смужки</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] безладні шматки</li>
+		<li>destroyed_suffix-&gt;[to] шматки</li>
+		<li>destroyed_suffix-&gt;[to] фрагменти</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] купу крові</li>
+	</Maneuver_Scratch.rulePack.rulesStrings>
+	<Maneuver_Scratch_Damage.rulePack.rulesStrings>
+		<li>damaged_inf(p=4)-&gt;подряпина</li>
+		<li>damaged_inf(deflected!=True)-&gt;різана рана</li>
+		<li>damaged_inf(deflected!=True)-&gt;розрив</li>
+		<li>damaged_inf-&gt;поріз</li>
+		<li>damaged_past(p=4)-&gt;подряпаний</li>
+		<li>damaged_past(deflected!=True)-&gt;роздертий</li>
+		<li>damaged_past(deflected!=True)-&gt;розірваний</li>
+		<li>damaged_past-&gt;поріз</li>
+		<li>damaged_present-&gt;подряпування</li>
+		<li>damaged_present(deflected!=True)-&gt;роздирання</li>
+		<li>damaged_present(deflected!=True)-&gt;рвання</li>
+		<li>damaged_present-&gt;різання</li>
+		<li>destroyed_past-&gt;мишкування</li>
+		<li>destroyed_past-&gt;роздертий</li>
+		<li>destroyed_past-&gt;розірваний</li>
+		<li>destroyed_past-&gt;порізаний на шматки</li>
+		<li>destroyed_past-&gt;порваний</li>
+		<li>destroyed_present-&gt;мишкування</li>
+		<li>destroyed_present-&gt;різкий</li>
+		<li>destroyed_present-&gt;рвущий</li>
+		<li>destroyed_present-&gt;розірваний</li>
+		<li>destroyed_present-&gt;рвучи</li>
+	</Maneuver_Scratch_Damage.rulePack.rulesStrings>
+	<Maneuver_Slash.rulePack.rulesStrings>
+		<li>damaged_inf(p=4)-&gt;штрих</li>
+		<li>damaged_inf-&gt;різати</li>
+		<li>damaged_inf-&gt;рубати</li>
+		<li>damaged_inf-&gt;сікати</li>
+		<li>damaged_inf-&gt;нарізати</li>
+		<li>damaged_inf(deflected!=True)-&gt;різ</li>
+		<li>damaged_past(p=4)-&gt;порізаний</li>
+		<li>damaged_past-&gt;різаний</li>
+		<li>damaged_past-&gt;порубаний</li>
+		<li>damaged_past-&gt;січений</li>
+		<li>damaged_past-&gt;нарізаний</li>
+		<li>damaged_past(deflected!=True)-&gt;порізаний</li>
+		<li>damaged_present-&gt;різання</li>
+		<li>damaged_present-&gt;вирізання</li>
+		<li>damaged_present-&gt;нарізання</li>
+		<li>damaged_present(deflected!=True)-&gt;розсічений</li>
+		<li>damaged_present(deflected!=True)-&gt;рваний</li>
+		<li>damaged_present(deflected!=True)-&gt;сильне поранення</li>
+		<li>woundname-&gt;рана</li>
+		<li>woundname(p=0.3)-&gt;відкриття</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;викриття м’яса під ним</li>
+		<li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;викриття механізму під ним</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;залишаючи криваве [woundname]</li>
+		<li>destroyed_past-&gt;поділений навпіл</li>
+		<li>destroyed_past-&gt;розділений</li>
+		<li>destroyed_past-&gt;половинований</li>
+		<li>destroyed_past-&gt;розділений</li>
+		<li>destroyed_past-&gt;розділяти</li>
+		<li>destroyed_present-&gt;перерізаючи навпіл</li>
+		<li>destroyed_present-&gt;ділячи</li>
+		<li>destroyed_present-&gt;розрізаючи навпіл</li>
+		<li>destroyed_present-&gt;розділяючи</li>
+		<li>destroyed_present-&gt;розділяючи</li>
+		<li>destroyed_suffix-&gt;на акуратні шматки</li>
+		<li>destroyed_suffix-&gt;чисто</li>
+		<li>destroyed_suffix(target_part_destroyed_count==1)-&gt;виставляючи його внутрішні механізми</li>
+		<li>destroyed_suffix(target_part_destroyed_count==1)-&gt;розрізаючи його навпіл</li>
+	</Maneuver_Slash.rulePack.rulesStrings>
+	<Maneuver_Smash.rulePack.rulesStrings>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;залишаючи величезний синяк</li>
+		<li>flavortext_consequence-&gt;залишаючи область помітно деформованою</li>
+		<li>flavortext_consequence-&gt;виводячи [RECIPIENT_objective] з рівноваги</li>
+		<li>flavortext_consequence-&gt;збиваючи [RECIPIENT_objective] убік</li>
+		<li>destroyed_suffix-&gt;[to] шматки</li>
+		<li>destroyed_suffix-&gt;[to] кусочки</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] дрібний туман</li>
+		<li>destroyed_suffix-&gt;[to] фрагменти</li>
+	</Maneuver_Smash.rulePack.rulesStrings>
+	<Maneuver_Smash_Damage.rulePack.rulesStrings>
+		<li>damaged_inf-&gt;вдарити</li>
+		<li>damaged_inf-&gt;розбити</li>
+		<li>damaged_inf-&gt;розбити/вдарити</li>
+		<li>damaged_inf-&gt;шмагати</li>
+		<li>damaged_inf-&gt;ударити</li>
+		<li>damaged_inf-&gt;бити</li>
+		<li>damaged_past-&gt;вдарити</li>
+		<li>damaged_past-&gt;розбитий</li>
+		<li>damaged_past-&gt;розбитий/вдарений</li>
+		<li>damaged_past-&gt;шмагати/грюкати</li>
+		<li>damaged_past-&gt;вдарений</li>
+		<li>damaged_past-&gt;бити</li>
+		<li>damaged_present-&gt;розбивати</li>
+		<li>damaged_present-&gt;лупцювати</li>
+		<li>damaged_present(deflected!=True)-&gt;забивати</li>
+		<li>destroyed_past-&gt;розбитий</li>
+		<li>destroyed_past-&gt;розчавлений</li>
+		<li>destroyed_past-&gt;зламав</li>
+		<li>destroyed_present-&gt;розбивання</li>
+		<li>destroyed_present-&gt;роздавлювання</li>
+		<li>destroyed_present-&gt;ламання</li>
+	</Maneuver_Smash_Damage.rulePack.rulesStrings>
+	<Maneuver_Stab.rulePack.rulesStrings>
+		<li>damaged_inf(p=4)-&gt;удар кинджалом</li>
+		<li>damaged_inf-&gt;укол</li>
+		<li>damaged_inf(deflected!=True)-&gt;пронизувати</li>
+		<li>damaged_inf(deflected!=True)-&gt;проколювати</li>
+		<li>damaged_inf(deflected!=True)-&gt;нанизувати</li>
+		<li>damaged_past(p=4)-&gt;поштрикнув</li>
+		<li>damaged_past-&gt;вколов</li>
+		<li>damaged_past(deflected!=True)-&gt;проколов</li>
+		<li>damaged_past(deflected!=True)-&gt;проткнув</li>
+		<li>damaged_past(deflected!=True)-&gt;насадив</li>
+		<li>damaged_present(deflected!=True)-&gt;пронизуючий</li>
+		<li>damaged_present(deflected!=True)-&gt;проколюючий</li>
+		<li>damaged_present(deflected!=True)-&gt;проникаючий</li>
+		<li>damaged_present(deflected!=True)-&gt;насаджуючий</li>
+		<li>woundname-&gt;дірка</li>
+		<li>woundname-&gt;рана</li>
+		<li>woundname-&gt;тріщина</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;залишаючи криваву [woundname]</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;залишаючи розірвану [woundname]</li>
+		<li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;залишаючи кровоточиву [woundname]</li>
+		<li>destroyed_past-&gt;проткнутий</li>
+		<li>destroyed_past-&gt;перфорований</li>
+		<li>destroyed_past-&gt;нащпигований</li>
+		<li>destroyed_present-&gt;протикання</li>
+		<li>destroyed_present-&gt;перфорування</li>
+		<li>destroyed_present-&gt;нащпигування</li>
+		<li>destroyed_suffix-&gt;прямо крізь</li>
+		<li>destroyed_suffix-&gt;залишаючи чисту дірку</li>
+		<li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid,target_part_destroyed_count==1)-&gt;залишаючи витікати криваві рідини</li>
+		<li>destroyed_suffix(target_part_destroyed_count==1)-&gt;залишаючи витікати невпізнавані рідини</li>
+	</Maneuver_Stab.rulePack.rulesStrings>
+</LanguageData>

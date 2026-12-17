@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<WakeUp.label>пробудження</WakeUp.label>
+	<WakeUp.description>Синтетичний стимулятор. Збадьор задовольняє потребу користувача у відпочинку, дозволяючи йому працювати тривалий час без утоми. Однак приймання збадьору несе ризик розвитку залежності.
+
+У найконкурентніших університетах і компаніях багатьох світів відмінників іноді називають «збадьорами» через зв’язок із цим препаратом.</WakeUp.description>
+	<WakeUp.ingestible.ingestCommandString>Візьміть {0}</WakeUp.ingestible.ingestCommandString>
+	<WakeUp.ingestible.ingestReportString>Використання {0}.</WakeUp.ingestible.ingestReportString>
+</LanguageData>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Flake.label>пластівець</Flake.label>
+	<Flake.description>Луската біла субстанція психіту, яку можна курити для короткого, але сильного ейфоричного стану. Хоча її виробництво дешеве, а використання приносить надзвичайне задоволення, вона вкрай залежна. Лускатий психіт відомий тим, що руйнує життя, громади та цілі суспільства.</Flake.description>
+	<Flake.ingestible.ingestCommandString>Дим {0}</Flake.ingestible.ingestCommandString>
+	<Flake.ingestible.ingestReportString>Куріння {0}.</Flake.ingestible.ingestReportString>
+</LanguageData>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Races_Various.xml -->
-  <Human.label>Людина</Human.label>
-  <Muffalo.label>Муфало</Muffalo.label>
-  <Squirrel.label>Білка</Squirrel.label>
-  <Boomrat.label>Бумщур</Boomrat.label>
-  <Mechanoid_Centipede.label>Сороконіжка</Mechanoid_Centipede.label>
-</LanguageData>

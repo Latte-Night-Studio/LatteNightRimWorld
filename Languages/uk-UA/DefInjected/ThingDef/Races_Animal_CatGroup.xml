@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Cat.label>кішка</Cat.label>
+	<Cat.description>Один з перших домашніх тварин людства, кіт є невеликим ссавцем, який полює на шкідників. Відомі своєю відчуженістю, коти, тим не менше, є популярними компаньйонами через свою незалежність, спокійний характер та гарну, придатну для ласки шерсть.</Cat.description>
+	<Cat.tools.left_claw.label>ліва лапа</Cat.tools.left_claw.label>
+	<Cat.tools.left_claw.labelNoLocation>кіготь</Cat.tools.left_claw.labelNoLocation>
+	<Cat.tools.right_claw.label>права лапа</Cat.tools.right_claw.label>
+	<Cat.tools.right_claw.labelNoLocation>кіготь</Cat.tools.right_claw.labelNoLocation>
+	<Cat.tools.head.label>голова</Cat.tools.head.label>
+	<GuineaPig.label>гінея свиня</GuineaPig.label>
+	<GuineaPig.description>Ці маленькі гризуни не є ні свинею, ні створінням з Гвінеї, їх розводять як домашніх улюбленців і як смачну страву.</GuineaPig.description>
+	<GuineaPig.tools.left_claw.label>ліва лапа</GuineaPig.tools.left_claw.label>
+	<GuineaPig.tools.left_claw.labelNoLocation>кіготь</GuineaPig.tools.left_claw.labelNoLocation>
+	<GuineaPig.tools.right_claw.label>права лапа</GuineaPig.tools.right_claw.label>
+	<GuineaPig.tools.right_claw.labelNoLocation>кіготь</GuineaPig.tools.right_claw.labelNoLocation>
+	<GuineaPig.tools.head.label>голова</GuineaPig.tools.head.label>
+	<Husky.label>хаскі</Husky.label>
+	<Husky.description>Великий енергійний собака з густим хутряним покривом, щоб залишатися комфортним у арктичних умовах.</Husky.description>
+	<Husky.tools.left_claw.label>ліва лапа</Husky.tools.left_claw.label>
+	<Husky.tools.left_claw.labelNoLocation>кіготь</Husky.tools.left_claw.labelNoLocation>
+	<Husky.tools.right_claw.label>права лапа</Husky.tools.right_claw.label>
+	<Husky.tools.right_claw.labelNoLocation>кіготь</Husky.tools.right_claw.labelNoLocation>
+	<Husky.tools.head.label>голова</Husky.tools.head.label>
+	<LabradorRetriever.label>лабрадор ретрівер</LabradorRetriever.label>
+	<LabradorRetriever.description>Дуже універсальна собака середнього розміру. Спочатку виведена для підбиральництва підстрілених птахів на полюванні, лабрадор також є відмінним сторожовим собакою, товаришем для гри та другом для сім'ї.</LabradorRetriever.description>
+	<LabradorRetriever.tools.left_claw.label>ліва лапа</LabradorRetriever.tools.left_claw.label>
+	<LabradorRetriever.tools.left_claw.labelNoLocation>кіготь</LabradorRetriever.tools.left_claw.labelNoLocation>
+	<LabradorRetriever.tools.right_claw.label>права лапа</LabradorRetriever.tools.right_claw.label>
+	<LabradorRetriever.tools.right_claw.labelNoLocation>кіготь</LabradorRetriever.tools.right_claw.labelNoLocation>
+	<LabradorRetriever.tools.head.label>голова</LabradorRetriever.tools.head.label>
+	<Monkey.label>мавпа</Monkey.label>
+	<Monkey.description>Маленька примата, мавпа може використовувати свій кучерявий хвіст, щоб триматися за гілки, залишаючи руки вільними для інших справ. Мавпи егоїстичні, але розумні, і їх можна навчити виконувати досить складні завдання.</Monkey.description>
+	<Monkey.tools.left_fist.label>ліворуч кулак</Monkey.tools.left_fist.label>
+	<Monkey.tools.left_fist.labelNoLocation>кулак</Monkey.tools.left_fist.labelNoLocation>
+	<Monkey.tools.right_fist.label>правий кулак</Monkey.tools.right_fist.label>
+	<Monkey.tools.right_fist.labelNoLocation>кулак</Monkey.tools.right_fist.labelNoLocation>
+	<Monkey.tools.head.label>голова</Monkey.tools.head.label>
+	<YorkshireTerrier.label>йоркширський тер'єр</YorkshireTerrier.label>
+	<YorkshireTerrier.description>Невеликий, врівноважений собака. Спочатку розводився для полювання на щурів, пізніше став виставковим і товариським тваринам. Дехто вважає його марним, але піднесений настрій, який він дарує, потерти носиком, може перевищувати витрати на його годування.</YorkshireTerrier.description>
+	<YorkshireTerrier.tools.left_claw.label>ліва лапа</YorkshireTerrier.tools.left_claw.label>
+	<YorkshireTerrier.tools.left_claw.labelNoLocation>кіготь</YorkshireTerrier.tools.left_claw.labelNoLocation>
+	<YorkshireTerrier.tools.right_claw.label>права лапа</YorkshireTerrier.tools.right_claw.label>
+	<YorkshireTerrier.tools.right_claw.labelNoLocation>кіготь</YorkshireTerrier.tools.right_claw.labelNoLocation>
+	<YorkshireTerrier.tools.cute_little_teeth.label>милі маленькі зуби</YorkshireTerrier.tools.cute_little_teeth.label>
+	<YorkshireTerrier.tools.head.label>голова</YorkshireTerrier.tools.head.label>
+</LanguageData>

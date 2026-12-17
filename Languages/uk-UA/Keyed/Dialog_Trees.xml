@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FactionGreetingHostile>{0} кидає деякі епітети в мікрофон і від’єднується.</FactionGreetingHostile>
+	<FactionGreetingHostileAppreciative>{0} вимагає, щоб ви зробили жест доброї волі, як-от принести подарунки в одне з поселень {0_possessive} або звільнити {0_possessive} фракції в'язні неушкоджені. До того часу {0_pronoun} не бажає розмовляти.\n\nБурмочучи образу, {0_pronoun} відключається.</FactionGreetingHostileAppreciative>
+	<FactionGreetingWary>{0} вітає {NEGOTIATOR_labelShort} і запитує, якою справою ви хочете займатися.</FactionGreetingWary>
+	<FactionGreetingWarm>{0} тепло вітає {NEGOTIATOR_labelShort} і запитує, чим {LEADER_pronoun} може допомогти вам.</FactionGreetingWarm>
+	<WorkTypeDisablesOption>не зробить {0}</WorkTypeDisablesOption>
+	<Disconnect>Відключити</Disconnect>
+	<OfferGift>Пропонувати подарунок</OfferGift>
+	<MustBeAlly>має бути союзником</MustBeAlly>
+	<NeedGoodwill>потрібна {0} добра воля</NeedGoodwill>
+	<NeedSilverLaunchable>потрібна {0} срібло біля торгових маяків</NeedSilverLaunchable>
+	<NotEnoughSilver>недостатньо срібло</NotEnoughSilver>
+	<SilverForGoodwill>{0} срібло за {1} доброї волі</SilverForGoodwill>
+	<SilverGiftSent>{0} дякуємо.\n\n(Доброї волі покращено {1})</SilverGiftSent>
+	<RequestTrader>Запит на торговельний караван (вартість: {0} доброї волі)</RequestTrader>
+	<ChooseTraderKind>{0} запитує, який торговий караван ви бажаєте.</ChooseTraderKind>
+	<TraderSent>{0} погоджується надіслати вам торговий караван. Він надійде протягом кількох днів.</TraderSent>
+	<WaitTime>зачекайте {0}</WaitTime>
+	<RequestOrbitalTrader>Запит на орбітального трейдера (вартість: {0} добра воля)</RequestOrbitalTrader>
+	<ChooseOrbitalTraderKind>{0} запитає, якого орбітального трейдера ви хочете.</ChooseOrbitalTraderKind>
+	<OrbitalTraderSent>{0} попросить орбітального трейдера відвідати вас. Він прибуде протягом кількох годин.</OrbitalTraderSent>
+	<RequestAICoreInformation>Надіслати запит про місцезнаходження {0} (вартість: {1} срібло)</RequestAICoreInformation>
+	<RequestAICoreInformationResult>{0} надішле необхідну інформацію та побажає вам удачі.</RequestAICoreInformationResult>
+	<NoKnownAICore>Більше невідомих місць</NoKnownAICore>
+	<RequestMilitaryAid>Подати запит на негайну військову допомогу (вартість: {0} добра воля)</RequestMilitaryAid>
+	<MilitaryAidConfirmMutualEnemy>{0} не допоможе вам боротися з іншими фракціями, які не є їхніми ворогами. Це стосується тих, хто зараз погрожує вам, {1}. Ви все ще хочете покликати на допомогу?</MilitaryAidConfirmMutualEnemy>
+	<CallConfirm>Так, все одно подзвоніть їм.</CallConfirm>
+	<CallCancel>Ні, нічого.</CallCancel>
+	<MilitaryAidSent>{0} погоджується надіслати бійців, щоб допомогти вам.</MilitaryAidSent>
+	<CantSendMilitaryAidInTime>{0} перепрошує й каже, що не зможе прибути вчасно.
+
+(Рівень технологій цієї фракції занизький для транспортних капсул)</CantSendMilitaryAidInTime>
+	<HostileVisitorsPresent>присутні ворожі відвідувачі</HostileVisitorsPresent>
+</LanguageData>

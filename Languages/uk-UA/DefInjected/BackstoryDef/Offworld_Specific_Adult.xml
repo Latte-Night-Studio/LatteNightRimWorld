@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Castaway57.description>[PAWN_nameDef] був єдиним, хто вижив після аварії корабля на безлюдному тваринному світі. Протягом багатьох років, доки [PAWN_possessive] не порятував, [PAWN_pronoun] вишукував усе, що [PAWN_pronoun] міг знайти. \n\n[PAWN_possessive] навички виживання стали гострими як бритва, але тривале перебування на самоті сильно послабило здібності [PAWN_possessive] розмови.</Castaway57.description>
+	<Castaway57.title>потерпілий від кораблі</Castaway57.title>
+	<Castaway57.titleShort>потерпілий від кораблі</Castaway57.titleShort>
+	<CaveworldIlluminator95.description>Серед мешканців тунелів тих, хто має такий сильний зір, як у [PAWN_nameDef], шанують як мудреців. [PAWN_pronoun] буде лідирувати, позначаючи місця для копання біолюмінесцентним грибком і попереджаючи інших про небезпеку, що насувається.</CaveworldIlluminator95.description>
+	<CaveworldIlluminator95.title>освітлювач печерного світу</CaveworldIlluminator95.title>
+	<CaveworldIlluminator95.titleFemale>освітлювач печерного світу</CaveworldIlluminator95.titleFemale>
+	<CaveworldIlluminator95.titleShort>освітлювач</CaveworldIlluminator95.titleShort>
+	<CaveworldIlluminator95.titleShortFemale>освітлювач</CaveworldIlluminator95.titleShortFemale>
+	<ColonySettler53.description>[PAWN_nameDef] був поселенцем у новому світі-колонії.\n\nТаке життя вимагає уміння виконувати базові практичні завдання.</ColonySettler53.description>
+	<ColonySettler53.title>поселенець колонії</ColonySettler53.title>
+	<ColonySettler53.titleFemale>поселенець колонії</ColonySettler53.titleFemale>
+	<ColonySettler53.titleShort>поселенець</ColonySettler53.titleShort>
+	<ColonySettler53.titleShortFemale>поселенець</ColonySettler53.titleShortFemale>
+	<DeepSpaceMiner3.description>[PAWN_nameDef] виконував пітну, брудну роботу по витягуванню металу з астероїдів на платформі для глибокого космосу. [PAWN_pronoun] використовував [PAWN_possessive] практичні виробничі навички щодня - і також був непоганий у бійці в барі.</DeepSpaceMiner3.description>
+	<DeepSpaceMiner3.title>шахтар глибокого космосу</DeepSpaceMiner3.title>
+	<DeepSpaceMiner3.titleShort>шахтар</DeepSpaceMiner3.titleShort>
+	<FactoryWorker58.description>[PAWN_nameDef] виконував чорну, некваліфіковану роботу на промисловому підприємстві. Робота [PAWN_possessive] також включала догляд за мулами та кіньми, які перевозили вантажі.</FactoryWorker58.description>
+	<FactoryWorker58.title>робітник заводу</FactoryWorker58.title>
+	<FactoryWorker58.titleFemale>робітник заводу</FactoryWorker58.titleFemale>
+	<FactoryWorker58.titleShort>робітник</FactoryWorker58.titleShort>
+	<FactoryWorker58.titleShortFemale>робітник</FactoryWorker58.titleShortFemale>
+	<HumanComputer83.description>Виявилося, що [PAWN_nameDef] має чудову пам'ять і дар виконувати складні обчислення в голові [PAWN_possessive]. Диктатор індустріального світу вирішив використати [PAWN_nameDef] для відстеження фінансів і витрат держави [PAWN_possessive].</HumanComputer83.description>
+	<HumanComputer83.title>людський комп'ютер</HumanComputer83.title>
+	<HumanComputer83.titleShort>комп'ютер</HumanComputer83.titleShort>
+	<JoywireArtist8.description>[PAWN_nameDef] працював у лабораторії урбсвіті, розробляючи передове програмне забезпечення для джойвайру для максимального задоволення користувачів.\n\nКоли місцевий уряд наклав суворі обмеження на виробництво джойвайру, [PAWN_pronoun] почав продавати продукти [PAWN_possessive] на чорному ринку.</JoywireArtist8.description>
+	<JoywireArtist8.title>мисткиня джойвайру</JoywireArtist8.title>
+	<JoywireArtist8.titleFemale>мисткиня джойвайру</JoywireArtist8.titleFemale>
+	<JoywireArtist8.titleShort>джойвайрник</JoywireArtist8.titleShort>
+	<MafiaBoss17.description>[PAWN_nameDef] був високопоставленим членом злочинного синдикату урбсвіту.\n\n[PAWN_pronoun] підкуповував чиновників, підтримував лояльність підлеглих [PAWN_possessive] і витягував прострочені платежі - будь-якими способами.</MafiaBoss17.description>
+	<MafiaBoss17.title>бос мафії</MafiaBoss17.title>
+	<MafiaBoss17.titleShort>бос</MafiaBoss17.titleShort>
+	<PsychiatricPatient94.description>[PAWN_nameDef] провів більшу частину дорослого життя [PAWN_possessive] у божевільні. У індустріальному світі [PAWN_possessive] було погане розуміння психічних захворювань, і до [PAWN_pronoun] ставилися більше як до тварини, ніж як до людини.\n\nХоча [PAWN_pronoun] зрештою одужав і був звільнений, досвід [PAWN_possessive] послабив багато основних життєвих навичок [PAWN_possessive].</PsychiatricPatient94.description>
+	<PsychiatricPatient94.title>психіатричний хворий</PsychiatricPatient94.title>
+	<PsychiatricPatient94.titleFemale>психіатричний хворий</PsychiatricPatient94.titleFemale>
+	<PsychiatricPatient94.titleShort>пацієнт</PsychiatricPatient94.titleShort>
+	<PsychiatricPatient94.titleShortFemale>пацієнт</PsychiatricPatient94.titleShortFemale>
+	<Sheriff52.description>[PAWN_nameDef] був правоохоронцем в ізольованому промисловому містечку. [PAWN_pronoun] стосувався дрібних злочинів, вирішення спорів і випадкових п’яних перестрілок у салоні.</Sheriff52.description>
+	<Sheriff52.title>шериф</Sheriff52.title>
+	<Sheriff52.titleShort>шериф</Sheriff52.titleShort>
+	<SpaceTactician28.description>[PAWN_nameDef] увійшов до космічного флоту в нестабільну систему, яка загрожує масштабними міжпланетними війнами. Виявилося, що [PAWN_pronoun] мав гострий розум для бою, і він став вправним у командуванні бойовими підрозділами з великим ефектом.</SpaceTactician28.description>
+	<SpaceTactician28.title>космічний тактик</SpaceTactician28.title>
+	<SpaceTactician28.titleShort>тактик</SpaceTactician28.titleShort>
+	<StarshipJanitor33.description>У той час як інші пасажири проводять роки між зоряними системами в криптосонних саркофагах, [PAWN_nameDef] доводилося прокидатися через періодичні проміжки часу, щоб виконувати огляди, перевіряти навігаційні системи та змащувати механоїди.</StarshipJanitor33.description>
+	<StarshipJanitor33.title>Двірник</StarshipJanitor33.title>
+	<StarshipJanitor33.titleFemale>Двірник</StarshipJanitor33.titleFemale>
+	<StarshipJanitor33.titleShort>двірник</StarshipJanitor33.titleShort>
+	<StarshipJanitor33.titleShortFemale>двірник</StarshipJanitor33.titleShortFemale>
+	<Taxonomist0.description>[PAWN_nameDef] мандрував між зоряними системами, вивчаючи та класифікуючи рослинний і тваринний світ [PAWN_pronoun], знайдений у надії створити повний каталог.</Taxonomist0.description>
+	<Taxonomist0.title>таксономіст</Taxonomist0.title>
+	<Taxonomist0.titleFemale>таксономіст</Taxonomist0.titleFemale>
+	<Taxonomist0.titleShort>таксономіст</Taxonomist0.titleShort>
+	<Taxonomist0.titleShortFemale>таксономіст</Taxonomist0.titleShortFemale>
+	<UrbworldDrone32.description>[PAWN_nameDef] працював безглуздим дроном-будівельником у величезному міському світі. Хоча [PAWN_pronoun] тепер звільнений від жорстоких соціальних експериментів, яким піддавався [PAWN_pronoun], [PAWN_pronoun] залишається нездатним до творчого мислення та лідерства.</UrbworldDrone32.description>
+	<UrbworldDrone32.title>дрон міського світу</UrbworldDrone32.title>
+	<UrbworldDrone32.titleShort>дрон</UrbworldDrone32.titleShort>
+	<UrbworldEntrepreneur14.description>У міських світах більшість страждає. Але хтось має керувати корпораціями. \n\n[PAWN_nameDef] навчився навичкам ремесла - змащувати долоні та технічний аналіз. [PAWN_pronoun] — це соціально-інтелектуальна машина.</UrbworldEntrepreneur14.description>
+	<UrbworldEntrepreneur14.title>підприємець в міському світі</UrbworldEntrepreneur14.title>
+	<UrbworldEntrepreneur14.titleFemale>підприємець в міському світі</UrbworldEntrepreneur14.titleFemale>
+	<UrbworldEntrepreneur14.titleShort>підприємець</UrbworldEntrepreneur14.titleShort>
+	<UrbworldRebel56.description>Більшість людей у ​​світі [PAWN_nameDef] відмовилися від своєї індивідуальності, щоб об'єднатися в онлайн-розум вулика. [PAWN_nameDef] приєднався до повстанської фракції, яка повністю відкидала технології.</UrbworldRebel56.description>
+	<UrbworldRebel56.title>повстанець міського світу</UrbworldRebel56.title>
+	<UrbworldRebel56.titleFemale>повстанець міського світу</UrbworldRebel56.titleFemale>
+	<UrbworldRebel56.titleShort>повстанець</UrbworldRebel56.titleShort>
+	<UrbworldRebel56.titleShortFemale>повстанець</UrbworldRebel56.titleShortFemale>
+</LanguageData>

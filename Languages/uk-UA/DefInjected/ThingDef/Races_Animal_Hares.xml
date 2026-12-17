@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Hare.label>заєць</Hare.label>
+	<Hare.description>Цей маленький, одинокий травоїдний швидко може стрибнути геть від небезпеки.</Hare.description>
+	<Hare.tools.head.label>голова</Hare.tools.head.label>
+	<Snowhare.label>сніжок</Snowhare.label>
+	<Snowhare.description>Ця витривала тварина виживає в жорстокі зими своєї рідної країни, риючи тунелі в снігу, щоб знайти їстівні рослини.</Snowhare.description>
+	<Snowhare.tools.head.label>голова</Snowhare.tools.head.label>
+</LanguageData>

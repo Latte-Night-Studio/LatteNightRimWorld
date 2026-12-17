@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ArrestSuccessChance.label>Ймовірність успіху арешту</ArrestSuccessChance.label>
+	<ArrestSuccessChance.description>Наскільки ефективною є ця людина у затриманні людей. Це впливає на шанси того, що ця людина зможе затримати когось без опору.</ArrestSuccessChance.description>
+	<BondAnimalChanceFactor.label>фактор шансів облігацій</BondAnimalChanceFactor.label>
+	<BondAnimalChanceFactor.description>Множник шансів на встановлення зв’язку з твариною при взаємодії з нею.</BondAnimalChanceFactor.description>
+	<DrugSellPriceImprovement.label>покращення ціни продажу наркотиків</DrugSellPriceImprovement.label>
+	<DrugSellPriceImprovement.description>Коли ця особа продає немедичні ліки, ціни покращуються на цей відсоток.</DrugSellPriceImprovement.description>
+	<NegotiationAbility.label>здатність до переговорів</NegotiationAbility.label>
+	<NegotiationAbility.description>Наскільки ефективною є ця особа як переговорник.\n\nЦе впливає на швидкість набору ув’язнених, вплив на відносини з фракціями при даруванні подарунків і результат мирних переговорів.</NegotiationAbility.description>
+	<PawnBeauty.label>краса</PawnBeauty.label>
+	<PawnBeauty.description>Наскільки фізично приваблива ця людина. Це впливає на соціальні взаємодії.</PawnBeauty.description>
+	<SocialImpact.label>соціальний вплив</SocialImpact.label>
+	<SocialImpact.description>Множник того, наскільки інші люди впливаються соціальними взаємодіями цієї людини.</SocialImpact.description>
+	<TameAnimalChance.label>шанс ручної тварини</TameAnimalChance.label>
+	<TameAnimalChance.description>Базова ймовірність того, що ця особа успішно приручить тварину при будь-якій спробі.\n\nФактична ймовірність також залежить від дикості тварини.\nНевдала спроба приручення може викликати атаку тварини, особливо більш лютих тварин.</TameAnimalChance.description>
+	<TradePriceImprovement.label>покращення ціни угоди</TradePriceImprovement.label>
+	<TradePriceImprovement.description>Коли ця особа виступає в ролі торгового переговірника, ціни купівлі та продажу покращуються на цей відсоток.</TradePriceImprovement.description>
+	<TrainAnimalChance.label>тренувати тварину шанс</TrainAnimalChance.label>
+	<TrainAnimalChance.description>Базова ймовірність того, що ця особа зробить успіх у тренуванні тварини при даній спробі.\n\nФактична ймовірність для даної спроби також залежатиме від дикості тварини, чи є вона прив'язаною до тренера тощо.</TrainAnimalChance.description>
+</LanguageData>

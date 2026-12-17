@@ -1,13 +1,61 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/RecipeDefs/Recipes_Meals.xml -->
-  <CookMealSimple.label>Приготувати просту страву</CookMealSimple.label>
-  <CookMealSimple.description>Готує просту страву з одного інгредієнта.</CookMealSimple.description>
-  <CookMealSimple.jobString>Приготування простої страви.</CookMealSimple.jobString>
-  <CookMealFine.label>Приготувати добротну страву</CookMealFine.label>
-  <CookMealFine.description>Готує складнішу страву з поєднання сирого м’яса та сирих рослинних інгредієнтів.</CookMealFine.description>
-  <CookMealFine.jobString>Приготування добротної страви.</CookMealFine.jobString>
-  <CookMealLavish.label>Приготувати розкішну страву</CookMealLavish.label>
-  <CookMealLavish.description>Готує дуже складну страву з поєднання сирого м’яса та сирих рослинних інгредієнтів. Значна частина інгредієнтів марнується.</CookMealLavish.description>
-  <CookMealLavish.jobString>Приготування розкішної страви.</CookMealLavish.jobString>
+	<CookMealFine.label>готуйте смачну їжу</CookMealFine.label>
+	<CookMealFine.description>Приготуйте дещо складну страву з м’ясних і рослинних інгредієнтів.</CookMealFine.description>
+	<CookMealFine.ingredients.0.filter.customSummary>протеїн</CookMealFine.ingredients.0.filter.customSummary>
+	<CookMealFine.jobString>Приготування вишуканої страви.</CookMealFine.jobString>
+	<CookMealFine_Meat.label>приготуйте вишукану страву з м’ясоїдних тварин</CookMealFine_Meat.label>
+	<CookMealFine_Meat.description>Приготуйте дещо складну страву з м’ясних інгредієнтів.</CookMealFine_Meat.description>
+	<CookMealFine_Meat.jobString>Приготуйте вишукану страву з м’ясоїдних тварин.</CookMealFine_Meat.jobString>
+	<CookMealFine_Veg.label>приготуйте вегетаріанську вишукану страву</CookMealFine_Veg.label>
+	<CookMealFine_Veg.description>Приготуйте дещо складну страву з рослин. інгредієнти.</CookMealFine_Veg.description>
+	<CookMealFine_Veg.ingredients.0.filter.customSummary>вегетаріанські інгредієнти</CookMealFine_Veg.ingredients.0.filter.customSummary>
+	<CookMealFine_Veg.jobString>Приготування вегетаріанської вишуканої страви.</CookMealFine_Veg.jobString>
+	<CookMealFineBulk.label>приготувати вишукану страву x4</CookMealFineBulk.label>
+	<CookMealFineBulk.description>Приготувати 4 дещо складні страви з поєднання м’ясних і рослинних інгредієнтів. Деякі інгредієнти витрачаються, щоб створити гарний досвід їжі.</CookMealFineBulk.description>
+	<CookMealFineBulk.ingredients.0.filter.customSummary>протеїн</CookMealFineBulk.ingredients.0.filter.customSummary>
+	<CookMealFineBulk.jobString>Приготування 4 вишуканих страв.</CookMealFineBulk.jobString>
+	<CookMealFineBulk_Meat.label>приготувати вишукану страву з м’ясоїдних x4</CookMealFineBulk_Meat.label>
+	<CookMealFineBulk_Meat.description>Приготувати 4 дещо складні страви з м’ясних інгредієнтів. Деякі інгредієнти витрачаються даремно, щоб створити гарний досвід їжі. Виготовлення різноманітних смаків лише з м’яса призводить до додаткової неефективності.</CookMealFineBulk_Meat.description>
+	<CookMealFineBulk_Meat.jobString>Приготування 4 страв м’ясоїдних страв.</CookMealFineBulk_Meat.jobString>
+	<CookMealFineBulk_Veg.label>Приготування вегетаріанської страви x4</CookMealFineBulk_Veg.label>
+	<CookMealFineBulk_Veg.description>Приготування 4 складних страв із рослинних інгредієнтів. Деякі інгредієнти витрачаються даремно, щоб створити гарний досвід їжі. Створення різноманітних смаків лише за допомогою рослин призводить до додаткової неефективності.</CookMealFineBulk_Veg.description>
+	<CookMealFineBulk_Veg.ingredients.0.filter.customSummary>вегетаріанські інгредієнти</CookMealFineBulk_Veg.ingredients.0.filter.customSummary>
+	<CookMealFineBulk_Veg.jobString>Приготування 4 вишуканих вегетаріанських страв.</CookMealFineBulk_Veg.jobString>
+	<CookMealLavish.label>Приготуйте розкішну їжу</CookMealLavish.label>
+	<CookMealLavish.description>Приготуйте дуже складну їжу з поєднання м’ясних і рослинних інгредієнтів. Значна частина інгредієнтів витрачається, щоб створити найкращий смак їжі.</CookMealLavish.description>
+	<CookMealLavish.ingredients.0.filter.customSummary>протеїн</CookMealLavish.ingredients.0.filter.customSummary>
+	<CookMealLavish.jobString>Приготування розкішної страви.</CookMealLavish.jobString>
+	<CookMealLavish_Meat.label>готуйте розкішну страву для м’ясоїдних тварин</CookMealLavish_Meat.label>
+	<CookMealLavish_Meat.description>Приготуйте дуже складну страву з м’ясних інгредієнтів. Значна частина інгредієнтів витрачається даремно, щоб створити найкращий смак їжі. Створення різноманітних смаків лише за допомогою м’яса призводить до додаткової неефективності.</CookMealLavish_Meat.description>
+	<CookMealLavish_Meat.jobString>Приготування розкішної страви для м’ясоїдних тварин.</CookMealLavish_Meat.jobString>
+	<CookMealLavish_Veg.label>Приготування вегетаріанської розкішної страви</CookMealLavish_Veg.label>
+	<CookMealLavish_Veg.description>Приготування дуже складної страви з рослинних інгредієнтів. Значна частина інгредієнтів витрачається даремно, щоб створити найкращий смак їжі. Створення різноманітних смаків лише за допомогою рослин призводить до додаткової неефективності.</CookMealLavish_Veg.description>
+	<CookMealLavish_Veg.ingredients.0.filter.customSummary>вегетаріанські інгредієнти</CookMealLavish_Veg.ingredients.0.filter.customSummary>
+	<CookMealLavish_Veg.jobString>Приготування розкішної вегетаріанської страви.</CookMealLavish_Veg.jobString>
+	<CookMealLavishBulk.label>приготування розкішної страви x4</CookMealLavishBulk.label>
+	<CookMealLavishBulk.description>Приготуйте 4 дуже складні страви з поєднання м’ясних і рослинних інгредієнтів. Значна частина інгредієнтів витрачається даремно, щоб створити найкращий смак їжі.</CookMealLavishBulk.description>
+	<CookMealLavishBulk.ingredients.0.filter.customSummary>протеїн</CookMealLavishBulk.ingredients.0.filter.customSummary>
+	<CookMealLavishBulk.jobString>Приготування 4 ситних страв.</CookMealLavishBulk.jobString>
+	<CookMealLavishBulk_Meat.label>приготувати щедру страву для м’ясоїдних x4</CookMealLavishBulk_Meat.label>
+	<CookMealLavishBulk_Meat.description>Приготувати 4 дуже складні страви з м’ясних інгредієнтів. Значна частина інгредієнтів витрачається даремно, щоб створити найкращий смак їжі. Створення різноманітних смаків лише за допомогою м’яса призводить до додаткової неефективності.</CookMealLavishBulk_Meat.description>
+	<CookMealLavishBulk_Meat.jobString>Приготування 4 страв м’ясоїдних тварин.</CookMealLavishBulk_Meat.jobString>
+	<CookMealLavishBulk_Veg.label>Приготування вегетаріанської страви x4</CookMealLavishBulk_Veg.label>
+	<CookMealLavishBulk_Veg.description>Приготування 4 дуже складних страв із рослинних інгредієнтів. Значна частина інгредієнтів витрачається даремно, щоб створити найкращий смак їжі. Створення різноманітних смаків лише за допомогою рослин призводить до додаткової неефективності.</CookMealLavishBulk_Veg.description>
+	<CookMealLavishBulk_Veg.ingredients.0.filter.customSummary>вегетаріанські інгредієнти</CookMealLavishBulk_Veg.ingredients.0.filter.customSummary>
+	<CookMealLavishBulk_Veg.jobString>Приготування 4 вегетаріанських страв.</CookMealLavishBulk_Veg.jobString>
+	<CookMealSimple.label>Приготування простої страви</CookMealSimple.label>
+	<CookMealSimple.description>Приготування простої страви з одного інгредієнта.</CookMealSimple.description>
+	<CookMealSimple.jobString>Приготування простої страви.</CookMealSimple.jobString>
+	<CookMealSimpleBulk.label>Приготування простої страви x4</CookMealSimpleBulk.label>
+	<CookMealSimpleBulk.description>Приготуйте 4 простих страви з одного інгредієнта.</CookMealSimpleBulk.description>
+	<CookMealSimpleBulk.jobString>Приготування 4 простих страв.</CookMealSimpleBulk.jobString>
+	<CookMealSurvival.label>готуйте упаковану їжу для виживання</CookMealSurvival.label>
+	<CookMealSurvival.description>Приготуйте упаковану їжу для виживання з поєднання м’ясних і рослинних інгредієнтів. Значна частина інгредієнтів витрачається в процесі консервації.</CookMealSurvival.description>
+	<CookMealSurvival.ingredients.0.filter.customSummary>протеїн</CookMealSurvival.ingredients.0.filter.customSummary>
+	<CookMealSurvival.jobString>Приготування страви для виживання.</CookMealSurvival.jobString>
+	<CookMealSurvivalBulk.label>Приготування упакованої їжі для виживання x4</CookMealSurvivalBulk.label>
+	<CookMealSurvivalBulk.description>Приготуйте 4 упаковані страви для виживання з комбінації м’ясних і рослинних інгредієнтів. Значна частина інгредієнтів витрачається в процесі консервації.</CookMealSurvivalBulk.description>
+	<CookMealSurvivalBulk.ingredients.0.filter.customSummary>протеїн</CookMealSurvivalBulk.ingredients.0.filter.customSummary>
+	<CookMealSurvivalBulk.jobString>Приготування 4 страв для виживання.</CookMealSurvivalBulk.jobString>
 </LanguageData>

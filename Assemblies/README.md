@@ -1,20 +1,22 @@
 # Assemblies
 
-`LatteNightStarter.dll` contains the multi-storey implementation:
-`Building_LN_Stairs`, `LN_MultiFloorMapComponent` and `LN_MultiFloor`.
+`LatteNightStarter.dll` contains the 1.7 multi-storey implementation:
+`Building_LN_Stairs`, `LN_MultiFloorMapComponent`, `LN_MultiFloor` and
+`GenStep_LN_Empty`.
 
-Build it from the repo root:
+Build it from the repository root:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools/build.ps1
 ```
 
-Alpha 4 runs on .NET 3.5 / Unity 4, so the script uses
-`C:\Windows\Microsoft.NET\Framework\v3.5\csc.exe` and references:
+RimWorld 1.7 runs on .NET 10 (Waylith). The SDK-style project references
+`Assembly-CSharp.dll`, `RimWorld.dll`, `Waylith.dll` and `UnityStubs.dll` from
+the game root. The compiled DLL is copied here and is included in release
+packages. Point a def at a custom class with:
 
-- `Assembly-CSharp.dll`
-- `UnityEngine.dll`
+```xml
+<thingClass>LatteNightStarter.Building_LN_Stairs</thingClass>
+```
 
-from `RimWorldWin_Data\Managed\`. The compiled DLL is copied here and is
-included in release packages. Point a def at a custom class with
-`<thingClass>Building_LN_Stairs</thingClass>` (short names work in Alpha 4).
+Do not ship `.pdb`, `.xml` or `.deps.json` files.

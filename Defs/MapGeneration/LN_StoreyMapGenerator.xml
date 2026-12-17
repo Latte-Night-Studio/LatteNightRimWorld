@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!--
+		Generator used only for upper storeys. The C# code builds the map with
+		PocketMapUtility/MapGenerator; the single gen step is intentionally
+		empty because the storey is copied from the map below in the
+		extraInitBeforeContentGen callback.
+
+		genSteps must contain at least one real GenStepDef: MapGenerator
+		dereferences the list and GenStepDef.PostLoad assigns genStep.def.
+	-->
+	<MapGeneratorDef>
+		<defName>LN_StoreyMapGenerator</defName>
+		<genSteps>
+			<li>LN_StoreyEmpty</li>
+		</genSteps>
+		<pocketMapProperties>
+			<biome>LN_StoreyBiome</biome>
+			<temperature>21</temperature>
+			<destroyOnParentMapAbandoned>false</destroyOnParentMapAbandoned>
+			<preventPrisonerEscape>false</preventPrisonerEscape>
+			<canBeCleaned>true</canBeCleaned>
+		</pocketMapProperties>
+	</MapGeneratorDef>
+
+	<GenStepDef>
+		<defName>LN_StoreyEmpty</defName>
+		<order>100</order>
+		<genStep Class="LatteNightStarter.GenStep_LN_Empty"/>
+	</GenStepDef>
+
+</Defs>

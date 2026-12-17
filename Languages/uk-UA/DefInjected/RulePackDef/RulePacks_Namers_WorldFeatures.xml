@@ -1,0 +1,253 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<NamerArchipelago.rulePack.rulesStrings>
+		<li>r_name(p=0.2)-&gt;острів [narrative_name]</li>
+		<li>terrain_word(p=4)-&gt;острови</li>
+		<li>terrain_word(p=3)-&gt;островці</li>
+		<li>terrain_word(p=3)-&gt;архіпелаг</li>
+		<li>terrain_word-&gt;риф</li>
+		<li>terrain_word-&gt;атол</li>
+		<li>terrain_word-&gt;скелі</li>
+		<li>terrain_word-&gt;острівці</li>
+		<li>terrain_word-&gt;мис</li>
+		<li>terrain_word-&gt;ланцюг</li>
+	</NamerArchipelago.rulePack.rulesStrings>
+	<NamerAridShrubland.rulePack.rulesStrings>
+		<li>terrain_word(p=4)-&gt;зарослі чагарників</li>
+		<li>terrain_word(p=4)-&gt;кущовина</li>
+		<li>terrain_word(p=2)-&gt;плато</li>
+		<li>terrain_word(p=2)-&gt;чагарник</li>
+		<li>terrain_word-&gt;пустеля</li>
+		<li>terrain_word-&gt;кущ</li>
+		<li>terrain_word-&gt;зарості</li>
+		<li>terrain_word-&gt;безплідні землі</li>
+	</NamerAridShrubland.rulePack.rulesStrings>
+	<NamerBay.rulePack.rulesStrings>
+		<li>r_name(p=0.2)-&gt;завулок [narrative_name]</li>
+		<li>terrain_word(p=6)-&gt;затока</li>
+		<li>terrain_word-&gt;затока</li>
+		<li>terrain_word-&gt;залив</li>
+		<li>terrain_word-&gt;якірна стоянка</li>
+		<li>terrain_word-&gt;затон</li>
+	</NamerBay.rulePack.rulesStrings>
+	<NamerBorealForest.rulePack.rulesStrings>
+		<li>terrain_word(p=6)-&gt;ліс</li>
+		<li>terrain_word(p=3)-&gt;тайга</li>
+		<li>terrain_word-&gt;гай</li>
+		<li>terrain_word-&gt;лісистий масив</li>
+		<li>terrain_word-&gt;ліси</li>
+		<li>terrain_word-&gt;зарості</li>
+		<li>terrain_word-&gt;гущавина</li>
+	</NamerBorealForest.rulePack.rulesStrings>
+	<NamerDesert.rulePack.rulesStrings>
+		<li>r_name(p=0.4)-&gt;[desert_adjective] [narrative_name]</li>
+		<li>desert_adjective-&gt;рівнина</li>
+		<li>desert_adjective-&gt;білий</li>
+		<li>desert_adjective-&gt;нескінченний</li>
+		<li>desert_adjective-&gt;безсердечний</li>
+		<li>desert_adjective-&gt;висохлий</li>
+		<li>desert_adjective-&gt;сухий</li>
+		<li>desert_adjective-&gt;довгий</li>
+		<li>desert_adjective-&gt;обгорілий на сонці</li>
+		<li>desert_adjective-&gt;сонячний</li>
+		<li>desert_adjective-&gt;осліпляючий</li>
+		<li>desert_adjective-&gt;спекотний</li>
+		<li>desert_adjective-&gt;потний</li>
+		<li>desert_adjective-&gt;піщаний</li>
+		<li>desert_adjective-&gt;кам'янистий</li>
+		<li>terrain_word(p=6)-&gt;пустеля</li>
+		<li>terrain_word-&gt;плато</li>
+		<li>terrain_word-&gt;рівнини</li>
+		<li>terrain_word-&gt;басейн</li>
+		<li>terrain_word-&gt;пустки</li>
+		<li>terrain_word-&gt;пустоші</li>
+		<li>terrain_word-&gt;бідні землі</li>
+	</NamerDesert.rulePack.rulesStrings>
+	<NamerForest.rulePack.rulesStrings>
+		<li>terrain_word(p=6)-&gt;ліс</li>
+		<li>terrain_word-&gt;гай</li>
+		<li>terrain_word-&gt;лісовий масив</li>
+		<li>terrain_word-&gt;зарості</li>
+	</NamerForest.rulePack.rulesStrings>
+	<NamerIceSheet.rulePack.rulesStrings>
+		<li>terrain_word-&gt;покрив</li>
+		<li>terrain_word-&gt;простір</li>
+		<li>terrain_word(p=0.5)-&gt;витяг</li>
+		<li>terrain_word(p=0.3)-&gt;поле</li>
+		<li>terrain_word(p=0.3)-&gt;проліт</li>
+		<li>terrain_word(p=0.3)-&gt;поле</li>
+		<li>terrain_word(p=0.3)-&gt;простягатися</li>
+		<li>terrain_word(p=0.3)-&gt;ділянка</li>
+	</NamerIceSheet.rulePack.rulesStrings>
+	<NamerIsland.rulePack.rulesStrings>
+		<li>r_name(p=0.2)-&gt;острівець [narrative_name]</li>
+		<li>terrain_word(p=4)-&gt;острів</li>
+		<li>terrain_word(p=2)-&gt;острівець</li>
+		<li>terrain_word-&gt;риф</li>
+		<li>terrain_word-&gt;атол</li>
+		<li>terrain_word-&gt;камінь</li>
+		<li>terrain_word-&gt;мелководний острівець</li>
+		<li>terrain_word-&gt;мис</li>
+	</NamerIsland.rulePack.rulesStrings>
+	<NamerLake.rulePack.rulesStrings>
+		<li>r_name-&gt;озеро [narrative_name]</li>
+		<li>terrain_word(p=6)-&gt;озеро</li>
+		<li>terrain_word-&gt;ставок</li>
+		<li>terrain_word-&gt;басейн</li>
+		<li>terrain_word-&gt;резервуар</li>
+		<li>terrain_word(p=0.3)-&gt;калюжа</li>
+		<li>terrain_word(p=0.3)-&gt;loch</li>
+	</NamerLake.rulePack.rulesStrings>
+	<NamerMountainRange.rulePack.rulesStrings>
+		<li>r_name(p=0.2)-&gt;гора [narrative_name]</li>
+		<li>terrain_word(p=5)-&gt;гори</li>
+		<li>terrain_word(p=2)-&gt;хребет</li>
+		<li>terrain_word-&gt;піки</li>
+		<li>terrain_word-&gt;пагорби</li>
+		<li>terrain_word-&gt;скелі</li>
+	</NamerMountainRange.rulePack.rulesStrings>
+	<NamerOcean.rulePack.rulesStrings>
+		<li>r_name(p=0.4)-&gt;[ocean_adjective] [narrative_name]</li>
+		<li>ocean_adjective-&gt;синій</li>
+		<li>ocean_adjective-&gt;білий</li>
+		<li>ocean_adjective-&gt;сірий</li>
+		<li>ocean_adjective-&gt;ясно</li>
+		<li>ocean_adjective-&gt;вітряно</li>
+		<li>ocean_adjective-&gt;штормово</li>
+		<li>ocean_adjective-&gt;спокійно</li>
+		<li>ocean_adjective-&gt;широкий</li>
+		<li>ocean_adjective-&gt;нескінченний</li>
+		<li>ocean_adjective-&gt;плоский</li>
+		<li>ocean_adjective-&gt;нерухомий</li>
+		<li>ocean_adjective-&gt;хвилястий</li>
+		<li>ocean_adjective-&gt;ніжний</li>
+		<li>terrain_word(p=6)-&gt;океан</li>
+		<li>terrain_word(p=3)-&gt;море</li>
+		<li>terrain_word-&gt;простір</li>
+	</NamerOcean.rulePack.rulesStrings>
+	<NamerPeninsula.rulePack.rulesStrings>
+		<li>r_name(p=0.2)-&gt;пункт [narrative_name]</li>
+		<li>r_name(p=0.2)-&gt;мис [narrative_name]</li>
+		<li>terrain_word(p=5)-&gt;півострів</li>
+		<li>terrain_word(p=2)-&gt;мис</li>
+		<li>terrain_word-&gt;cape</li>
+		<li>terrain_word-&gt;узвіз</li>
+		<li>terrain_word-&gt;ріг</li>
+	</NamerPeninsula.rulePack.rulesStrings>
+	<NamerSea.rulePack.rulesStrings>
+		<li>terrain_word(p=6)-&gt;море</li>
+		<li>terrain_word-&gt;лагуна</li>
+		<li>terrain_word-&gt;океан</li>
+	</NamerSea.rulePack.rulesStrings>
+	<NamerSwamp.rulePack.rulesStrings>
+		<li>r_name(p=0.1)-&gt;болото [narrative_name]</li>
+		<li>r_name(p=0.3)-&gt;[swamp_adjective] [narrative_name]</li>
+		<li>swamp_adjective-&gt;вологий</li>
+		<li>swamp_adjective-&gt;паркий</li>
+		<li>swamp_adjective-&gt;задушливий</li>
+		<li>swamp_adjective-&gt;гнилий</li>
+		<li>swamp_adjective-&gt;гниючий</li>
+		<li>swamp_adjective-&gt;зарослий</li>
+		<li>swamp_adjective-&gt;заплутаний</li>
+		<li>swamp_adjective-&gt;ліанний</li>
+		<li>swamp_adjective-&gt;колючий</li>
+		<li>terrain_word(p=6)-&gt;болото</li>
+		<li>terrain_word-&gt;басейн</li>
+		<li>terrain_word-&gt;водно-болотні угіддя</li>
+		<li>terrain_word-&gt;зачароване озеро</li>
+		<li>terrain_word-&gt;болото</li>
+		<li>terrain_word-&gt;болотиста місцевість</li>
+		<li>terrain_word-&gt;фен</li>
+	</NamerSwamp.rulePack.rulesStrings>
+	<NamerTropicalRainforest.rulePack.rulesStrings>
+		<li>r_name(p=0.3)-&gt;[rainforest_adjective] [narrative_name]</li>
+		<li>rainforest_adjective-&gt;мокрий</li>
+		<li>rainforest_adjective-&gt;паркий</li>
+		<li>rainforest_adjective-&gt;задушливий</li>
+		<li>rainforest_adjective-&gt;зарослий</li>
+		<li>rainforest_adjective-&gt;заплутаний</li>
+		<li>rainforest_adjective-&gt;винний</li>
+		<li>rainforest_adjective-&gt;колючий</li>
+		<li>terrain_word(p=6)-&gt;тропічний ліс</li>
+		<li>terrain_word(p=3)-&gt;джунглі</li>
+		<li>terrain_word-&gt;ліс</li>
+		<li>terrain_word-&gt;гай</li>
+		<li>terrain_word-&gt;лісовий масив</li>
+		<li>terrain_word-&gt;зарості</li>
+	</NamerTropicalRainforest.rulePack.rulesStrings>
+	<NamerTundra.rulePack.rulesStrings>
+		<li>terrain_word(p=4)-&gt;плато</li>
+		<li>terrain_word(p=4)-&gt;пустки</li>
+		<li>terrain_word(p=2)-&gt;тайга</li>
+		<li>terrain_word-&gt;кущі</li>
+		<li>terrain_word-&gt;кущовий масив</li>
+		<li>terrain_word-&gt;кущовища</li>
+		<li>terrain_word-&gt;кущ</li>
+		<li>terrain_word-&gt;кущі</li>
+		<li>terrain_word-&gt;пустки</li>
+		<li>terrain_word-&gt;простір</li>
+		<li>terrain_word-&gt;прерія</li>
+		<li>terrain_word-&gt;рівнини</li>
+	</NamerTundra.rulePack.rulesStrings>
+	<WorldFeatureNamerCommon.rulePack.rulesStrings>
+		<li>r_name-&gt;[narrative_name] [terrain_word]</li>
+		<li>r_name(p=0.05)-&gt;[storyname] [terrain_word]</li>
+		<li>narrative_name(p=12)-&gt;[WordTribal]</li>
+		<li>narrative_name(p=12)-&gt;[PlaceOutlander]</li>
+		<li>narrative_name-&gt;[Color][NaturalObject]</li>
+		<li>narrative_name-&gt;[AdjectiveNatural][BodyPart]</li>
+		<li>narrative_name-&gt;[Animal]</li>
+		<li>narrative_name-&gt;[Color]</li>
+		<li>narrative_name-&gt;[Color][Animal]</li>
+		<li>narrative_name-&gt;[AdjectiveNatural][Animal]</li>
+		<li>narrative_name-&gt;[Animal][BodyPart]</li>
+		<li>narrative_name-&gt;[Color] [Animal]</li>
+		<li>narrative_name-&gt;[AdjectiveNatural] [Animal]</li>
+		<li>narrative_name-&gt;[Animal] [BodyPart]</li>
+		<li>storyname(p=50)-&gt;[subject]'s [story_result]</li>
+		<li>storyname(p=2)-&gt;[subject]'s [BodyPart]</li>
+		<li>storyname-&gt;[subject]'s [Gore]</li>
+		<li>subject(p=5)-&gt;[NamePerson]</li>
+		<li>subject-&gt;[Animal]</li>
+		<li>subject-&gt;[WordTribal]</li>
+		<li>subject-&gt;[PlaceOutlander]</li>
+		<li>story_result-&gt;безглуздя</li>
+		<li>story_result-&gt;порок</li>
+		<li>story_result-&gt;божевілля</li>
+		<li>story_result-&gt;помилка</li>
+		<li>story_result-&gt;вина</li>
+		<li>story_result-&gt;помилковий крок</li>
+		<li>story_result-&gt;ілюзія</li>
+		<li>story_result-&gt;радість</li>
+		<li>story_result-&gt;захоплення</li>
+		<li>story_result-&gt;дивування</li>
+		<li>story_result-&gt;гордість</li>
+		<li>story_result-&gt;коштовність</li>
+		<li>story_result-&gt;приз</li>
+		<li>story_result-&gt;нагорода</li>
+		<li>story_result-&gt;честь</li>
+		<li>story_result-&gt;джекпот</li>
+		<li>story_result-&gt;трофей</li>
+		<li>story_result-&gt;самозакоханість</li>
+		<li>story_result-&gt;зарозумілість</li>
+		<li>story_result-&gt;стійка</li>
+		<li>story_result-&gt;втрата</li>
+		<li>story_result-&gt;борг</li>
+		<li>story_result-&gt;колапс</li>
+		<li>story_result-&gt;руйнування</li>
+		<li>story_result-&gt;катастрофа</li>
+		<li>story_result-&gt;погибель</li>
+		<li>story_result-&gt;руїна</li>
+		<li>story_result-&gt;фіаско</li>
+		<li>story_result-&gt;падіння</li>
+		<li>story_result-&gt;кінець</li>
+		<li>story_result-&gt;вихід на пенсію</li>
+		<li>story_result-&gt;досягнення</li>
+		<li>story_result-&gt;фінал</li>
+		<li>story_result-&gt;блеф</li>
+		<li>story_result-&gt;обман</li>
+		<li>story_result-&gt;хитрість</li>
+		<li>story_result-&gt;фасад</li>
+		<li>story_result-&gt;шахрайство</li>
+	</WorldFeatureNamerCommon.rulePack.rulesStrings>
+</LanguageData>

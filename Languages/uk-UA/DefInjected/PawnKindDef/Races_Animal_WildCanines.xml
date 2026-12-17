@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Fox_Arctic.label>песець</Fox_Arctic.label>
+	<Fox_Arctic.labelPlural>песці</Fox_Arctic.labelPlural>
+	<Fox_Arctic.lifeStages.arctic_fox_puppy.label>цуценя песця</Fox_Arctic.lifeStages.arctic_fox_puppy.label>
+	<Fox_Arctic.lifeStages.arctic_fox_puppy.labelPlural>цуценята песця</Fox_Arctic.lifeStages.arctic_fox_puppy.labelPlural>
+	<Fox_Fennec.label>лисиця фенек</Fox_Fennec.label>
+	<Fox_Fennec.labelPlural>лисиці фенек</Fox_Fennec.labelPlural>
+	<Fox_Fennec.lifeStages.fennec_fox_puppy.label>цуценята лисиці фенек</Fox_Fennec.lifeStages.fennec_fox_puppy.label>
+	<Fox_Fennec.lifeStages.fennec_fox_puppy.labelPlural>цуценята лисиці фенек</Fox_Fennec.lifeStages.fennec_fox_puppy.labelPlural>
+	<Fox_Red.label>руда лисиця</Fox_Red.label>
+	<Fox_Red.labelPlural>руді лисиці</Fox_Red.labelPlural>
+	<Fox_Red.lifeStages.red_fox_puppy.label>руда лисиця</Fox_Red.lifeStages.red_fox_puppy.label>
+	<Fox_Red.lifeStages.red_fox_puppy.labelPlural>руда цуценята</Fox_Red.lifeStages.red_fox_puppy.labelPlural>
+	<Wolf_Arctic.label>полярний вовк</Wolf_Arctic.label>
+	<Wolf_Arctic.labelPlural>полярні вовки</Wolf_Arctic.labelPlural>
+	<Wolf_Arctic.lifeStages.arctic_wolf_puppy.label>цуценя полярного вовка</Wolf_Arctic.lifeStages.arctic_wolf_puppy.label>
+	<Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelPlural>цуценята полярного вовка</Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelPlural>
+	<Wolf_Timber.label>лісовий вовк</Wolf_Timber.label>
+	<Wolf_Timber.labelPlural>лісові вовки</Wolf_Timber.labelPlural>
+	<Wolf_Timber.lifeStages.timber_wolf_puppy.label>цуценя лісового вовка</Wolf_Timber.lifeStages.timber_wolf_puppy.label>
+	<Wolf_Timber.lifeStages.timber_wolf_puppy.labelPlural>цуценята лісового вовка</Wolf_Timber.lifeStages.timber_wolf_puppy.labelPlural>
+</LanguageData>

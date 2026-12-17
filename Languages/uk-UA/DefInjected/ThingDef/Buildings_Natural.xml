@@ -1,12 +1,33 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Buildings_Natural.xml -->
-  <Rock.label>Скеля</Rock.label>
-  <Rock.description>Розділяє та оточує кімнати. Видобудьте, щоб прибрати.</Rock.description>
-  <CollapsedRocks.label>Обвалені скелі</CollapsedRocks.label>
-  <CollapsedRocks.description>Скелі, що обвалилися й уляглися досить щільно, щоб тримати дах.</CollapsedRocks.description>
-  <Mineral.label>Мінерал</Mineral.label>
-  <Mineral.description>Видобудьте його, щоб отримати метал.</Mineral.description>
-  <SteamGeyser.label>Паровий гейзер</SteamGeyser.label>
-  <SteamGeyser.description>Природне джерело пари.</SteamGeyser.description>
+	<CocoonMegascarab.label>куколка мегаскарабея</CocoonMegascarab.label>
+	<CocoonMegascarab.description>Кокон стазису, що містить мегаскарабея.\n\nКоли умови несприятливі, комахи інколи формують кокони стазису і ховаються під землею. Ці кокони захищають комах від вогню, екстремальних температур та інших загроз протягом багатьох років.\n\nЗабруднювачі можуть стимулювати кокони і змушувати їх спливати, а сильні забруднювачі можуть притягувати кокони з великої відстані.\n\nКокони нічого не роблять, якщо їх не турбувати. Якщо кокон буде потривожено або знищено, комаха всередині прокинеться і атакує, при цьому активуючи інші сусідні кокони.</CocoonMegascarab.description>
+	<CocoonMegaspider.label>кокон мегапавука</CocoonMegaspider.label>
+	<CocoonMegaspider.description>Кокон стазису, що містить мегапавука.\n\nКоли умови несприятливі, комахи інколи формують кокони стазису і закопуються під землю. Ці кокони зберігають комах у безпеці від вогню, екстремальних температур та інших загроз протягом багатьох років.\n\nЗабруднювачі можуть стимулювати кокони і змушувати їх спливати, а сильні забруднювачі можуть привабити кокони з великої відстані.\n\nКокони нічого не роблять, якщо їх не турбувати. Якщо кокон турбується або зруйнований, комаха всередині прокинеться і нападатиме, активуючи інші близько розташовані кокони.</CocoonMegaspider.description>
+	<CocoonSpelopede.label>спелопедова кокона</CocoonSpelopede.label>
+	<CocoonSpelopede.description>Кокон стазису, що містить спелопеда.\n\nКоли умови несприятливі, комахи інколи формують кокони стазису і закопуються під землю. Ці кокони зберігають комах у безпеці від вогню, екстремальних температур та інших загроз протягом багатьох років.\n\nЗабруднювачі можуть стимулювати кокони і змушувати їх спливати, а сильні забруднювачі можуть привабити кокони з великої відстані.\n\nКокони нічого не роблять, якщо їх не турбувати. Якщо кокон турбується або зруйнований, комаха всередині прокидається і атакує, при цьому активуючи інші сусідні кокони.</CocoonSpelopede.description>
+	<CollapsedRocks.label>зруйновані скелі</CollapsedRocks.label>
+	<CollapsedRocks.description>Зруйновані каміння, щільно упаковані настільки, щоб підтримувати дах.</CollapsedRocks.description>
+	<GlowPod.label>світловий капсул</GlowPod.label>
+	<GlowPod.description>Біолюмінесцентна колонія, створена гігантськими комахами. Світиться власним світлом довгий час, а потім гине.</GlowPod.description>
+	<Hive.label>вулик</Hive.label>
+	<Hive.description>Вулик гігантських комах. Якщо активувати, він з часом буде породжувати додаткових комах та вулики, а також цінний комаховий желе.</Hive.description>
+	<MineableComponentsIndustrial.label>уплотнене обладнання</MineableComponentsIndustrial.label>
+	<MineableComponentsIndustrial.description>Стародавні механізми, ущільнені з часом. Можна видобути для корисних компонентів.</MineableComponentsIndustrial.description>
+	<MineableGold.label>золота руда</MineableGold.label>
+	<MineableGold.description>Камінь, що містить частинки золота.</MineableGold.description>
+	<MineableJade.label>нефрит</MineableJade.label>
+	<MineableJade.description>Камінь, що містить частинки нефриту.</MineableJade.description>
+	<MineablePlasteel.label>упресований пластстал</MineablePlasteel.label>
+	<MineablePlasteel.description>Стародавнє ущільнене сміття, багате на пластійсталь.</MineablePlasteel.description>
+	<MineableSilver.label>срібна руда</MineableSilver.label>
+	<MineableSilver.description>Гірська порода, що містить шматочки срібла.</MineableSilver.description>
+	<MineableSteel.label>ущільнена сталь</MineableSteel.label>
+	<MineableSteel.description>Руїни якоїсь давньої, зруйнованої споруди. Багата на сталь.</MineableSteel.description>
+	<MineableUranium.label>уранова руда</MineableUranium.label>
+	<MineableUranium.description>Гірська порода, що містить шматочки урану.</MineableUranium.description>
+	<RaisedRocks.label>підняті камені</RaisedRocks.label>
+	<RaisedRocks.description>Крихка стіна з уламків. З часом завалиться.</RaisedRocks.description>
+	<SteamGeyser.label>гейзер пари</SteamGeyser.label>
+	<SteamGeyser.description>Природне джерело високого тиску пари. Геотермальні генератори можуть використовувати силу пари. Приміщення, побудовані над ним, швидко нагріватимуться.</SteamGeyser.description>
 </LanguageData>

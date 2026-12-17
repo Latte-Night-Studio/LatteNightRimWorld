@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Fox_Arctic.label>песець</Fox_Arctic.label>
+	<Fox_Arctic.description>Невеликий хижак, адаптований до холодного клімату. Зазвичай він полює на дрібну здобич, таку як миші та польові миші, іноді риє метр снігу, щоб дістатися до своєї здобичі.</Fox_Arctic.description>
+	<Fox_Arctic.tools.left_claw.label>ліва лапа</Fox_Arctic.tools.left_claw.label>
+	<Fox_Arctic.tools.left_claw.labelNoLocation>кіготь</Fox_Arctic.tools.left_claw.labelNoLocation>
+	<Fox_Arctic.tools.right_claw.label>права лапа</Fox_Arctic.tools.right_claw.label>
+	<Fox_Arctic.tools.right_claw.labelNoLocation>кіготь</Fox_Arctic.tools.right_claw.labelNoLocation>
+	<Fox_Arctic.tools.head.label>голова</Fox_Arctic.tools.head.label>
+	<Fox_Fennec.label>лисиця фенек</Fox_Fennec.label>
+	<Fox_Fennec.description>Маленька лисиця, що походить з північної частини африканського континенту Землі. Вона полює на маленьких тварин і має дуже великі вуха для охолодження в спеку.</Fox_Fennec.description>
+	<Fox_Fennec.race.meatLabel>м’ясо лисиці</Fox_Fennec.race.meatLabel>
+	<Fox_Fennec.tools.left_claw.label>ліва лапа</Fox_Fennec.tools.left_claw.label>
+	<Fox_Fennec.tools.left_claw.labelNoLocation>кіготь</Fox_Fennec.tools.left_claw.labelNoLocation>
+	<Fox_Fennec.tools.right_claw.label>права лапа</Fox_Fennec.tools.right_claw.label>
+	<Fox_Fennec.tools.right_claw.labelNoLocation>кіготь</Fox_Fennec.tools.right_claw.labelNoLocation>
+	<Fox_Fennec.tools.head.label>голова</Fox_Fennec.tools.head.label>
+	<Fox_Red.label>руда лисиця</Fox_Red.label>
+	<Fox_Red.description>Невеликий самотній хижак, що еволюціонував для полювання на дрібну здобич у помірних кліматах. Птицеводи ненавидять лисиць через їх здатність знищити цілий курник за кілька хвилин.</Fox_Red.description>
+	<Fox_Red.tools.left_claw.label>ліва лапа</Fox_Red.tools.left_claw.label>
+	<Fox_Red.tools.left_claw.labelNoLocation>кіготь</Fox_Red.tools.left_claw.labelNoLocation>
+	<Fox_Red.tools.right_claw.label>права лапа</Fox_Red.tools.right_claw.label>
+	<Fox_Red.tools.right_claw.labelNoLocation>кіготь</Fox_Red.tools.right_claw.labelNoLocation>
+	<Fox_Red.tools.head.label>голова</Fox_Red.tools.head.label>
+	<Wolf_Arctic.label>полярний вовк</Wolf_Arctic.label>
+	<Wolf_Arctic.description>Арктичний варіант стародавнього земного вовка. Як зграєві мисливці, вовки мають складне соціальне життя і надзвичайно розумні.</Wolf_Arctic.description>
+	<Wolf_Arctic.tools.left_claw.label>ліва лапа</Wolf_Arctic.tools.left_claw.label>
+	<Wolf_Arctic.tools.left_claw.labelNoLocation>кіготь</Wolf_Arctic.tools.left_claw.labelNoLocation>
+	<Wolf_Arctic.tools.right_claw.label>права лапа</Wolf_Arctic.tools.right_claw.label>
+	<Wolf_Arctic.tools.right_claw.labelNoLocation>кіготь</Wolf_Arctic.tools.right_claw.labelNoLocation>
+	<Wolf_Arctic.tools.head.label>голова</Wolf_Arctic.tools.head.label>
+	<Wolf_Timber.label>лісовий вовк</Wolf_Timber.label>
+	<Wolf_Timber.description>Міцний хижак, якого довго остерігалися багато давніх культур Землі. Як зграєві мисливці, вовки мають складне соціальне життя і надзвичайно розумні.</Wolf_Timber.description>
+	<Wolf_Timber.race.meatLabel>вовче м'ясо</Wolf_Timber.race.meatLabel>
+	<Wolf_Timber.tools.left_claw.label>ліва лапа</Wolf_Timber.tools.left_claw.label>
+	<Wolf_Timber.tools.left_claw.labelNoLocation>кіготь</Wolf_Timber.tools.left_claw.labelNoLocation>
+	<Wolf_Timber.tools.right_claw.label>права лапа</Wolf_Timber.tools.right_claw.label>
+	<Wolf_Timber.tools.right_claw.labelNoLocation>кіготь</Wolf_Timber.tools.right_claw.labelNoLocation>
+	<Wolf_Timber.tools.head.label>голова</Wolf_Timber.tools.head.label>
+</LanguageData>

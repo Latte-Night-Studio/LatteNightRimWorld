@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BurnedTree.label>згорілий пень</BurnedTree.label>
+	<BurnedTree.description>Обвуглений пень дерева. Він потворний і дає дуже мало придатної деревини.</BurnedTree.description>
+	<ChoppedStump.label>пень відрубаний</ChoppedStump.label>
+	<ChoppedStump.description>Пень, що залишається після того, як дерево було зрубане. Пень можна витягти, але він дає дуже мало придатної деревини. Якщо залишити на вулиці, пень із часом зруйнується.</ChoppedStump.description>
+	<Dye.label>фарба</Dye.label>
+	<Dye.description>Барвник, отриманий із рослини тинкторіа. Його можна використовувати для зміни кольору стін, будівель тощо.</Dye.description>
+	<Plant_Ambrosia.label>кущ амброзії</Plant_Ambrosia.label>
+	<Plant_Ambrosia.description>Рідкісний дикий кущ, який дає плід амброзії. Плід амброзії смачний і викликає ефект підняття настрою, схожий на наркотичний. Амброзію неможливо вирощувати на фермах, що робить дикі гаї амброзії дуже цінними.\n\nЇї рідкість, краса та бажаність є причиною того, що амброзію назвали на честь їжі давньогрецьких богів.</Plant_Ambrosia.description>
+	<Plant_Timbershroom.label>деревогриб</Plant_Timbershroom.label>
+	<Plant_Timbershroom.description>Високий коричневий гриб з довгою ніжкою. Після збору дає деревоподібну речовину.</Plant_Timbershroom.description>
+	<Plant_Tinctoria.label>тинкторія</Plant_Tinctoria.label>
+	<Plant_Tinctoria.description>Генетично модифікована квіткова рослина, яка виділяє самозмінювану фарбу. Фарбу Tinctoria можна змусити змінювати кольори та використовувати для зміни кольору стін, будівель та іншого.</Plant_Tinctoria.description>
+	<SmashedStump.label>розбитий пень</SmashedStump.label>
+	<SmashedStump.description>Залишки зруйнованого дерева. Це некрасиво. Пень можна витягти, але він дає дуже мало придатної деревини. Якщо залишити на вулиці, пень із часом розкладеться.</SmashedStump.description>
+</LanguageData>

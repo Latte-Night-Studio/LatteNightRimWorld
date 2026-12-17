@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<EndGame_ShipEscape.questDescriptionRules.rulesStrings>
+		<li>questDescription-&gt;Дружній ШІ з вашого минулого на ім’я (*Name)Чарлон Вайтстоун(/Name) надіслав вам повідомлення!\n\nВін розкриває, що має зоряний корабель, захований на цій планеті, і надсилає вам його світ координати.\n\nЗореліт перебуває в режимі глибокої сплячки. Ви повинні будете запустити його, коли прибудете, а потім захистити його від рейдерів, які намагаються його викрасти, доки послідовність запуску не завершиться. Це буде довга, складна серія битв.\n\nЯкщо ви зможете підняти корабель, (*Name)Чарлон Вайтстоун(/Name) винесе вас із цього краю світу до зірок.</li>
+	</EndGame_ShipEscape.questDescriptionRules.rulesStrings>
+	<EndGame_ShipEscape.questNameRules.rulesStrings>
+		<li>questName-&gt;Корабель до зірок</li>
+	</EndGame_ShipEscape.questNameRules.rulesStrings>
+</LanguageData>

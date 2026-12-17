@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Floors.label>Підлога</Floors.label>
+	<Furniture.label>Меблі</Furniture.label>
+	<Joy.label>Дозвілля</Joy.label>
+	<Misc.label>Різне</Misc.label>
+	<Orders.label>Накази</Orders.label>
+	<Power.label>потужність</Power.label>
+	<Production.label>Виробництво</Production.label>
+	<Security.label>безпека</Security.label>
+	<Ship.label>Корабель</Ship.label>
+	<Structure.label>Структура</Structure.label>
+	<Temperature.label>температура</Temperature.label>
+	<Zone.label>Зона</Zone.label>
+</LanguageData>

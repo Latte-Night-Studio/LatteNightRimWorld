@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<NamerQuestDefault.rulePack.rulesFiles>
+		<li>quest-&gt;Слова/Іменники/Квести</li>
+		<li>adjectiveCurious-&gt;Слова/Прикметники/Цікаві</li>
+	</NamerQuestDefault.rulePack.rulesFiles>
+	<NamerQuestDefault.rulePack.rulesStrings>
+		<li>defaultQuestName-&gt;[adjectiveCurious] [quest]</li>
+	</NamerQuestDefault.rulePack.rulesStrings>
+</LanguageData>

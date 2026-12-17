@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ArtificialBrain.label>штучний мозок</ArtificialBrain.label>
+	<Blade.label>лезо</Blade.label>
+	<FluidReprocessor.label>репроцесор рідини</FluidReprocessor.label>
+	<HearingSensor.label>звуковий датчик</HearingSensor.label>
+	<MechanicalArm.label>рука</MechanicalArm.label>
+	<MechanicalCentipedeBodyFifthRing.label>п'яте кільце тіла</MechanicalCentipedeBodyFifthRing.label>
+	<MechanicalCentipedeBodyFifthRing.labelShort>кільце тіла</MechanicalCentipedeBodyFifthRing.labelShort>
+	<MechanicalCentipedeBodyFirstRing.label>перше кільце тіла</MechanicalCentipedeBodyFirstRing.label>
+	<MechanicalCentipedeBodyFirstRing.labelShort>кільце тіла</MechanicalCentipedeBodyFirstRing.labelShort>
+	<MechanicalCentipedeBodyFourthRing.label>четверте кільце тіла</MechanicalCentipedeBodyFourthRing.label>
+	<MechanicalCentipedeBodyFourthRing.labelShort>кільце тіла</MechanicalCentipedeBodyFourthRing.labelShort>
+	<MechanicalCentipedeBodySecondRing.label>друге кільце тіла</MechanicalCentipedeBodySecondRing.label>
+	<MechanicalCentipedeBodySecondRing.labelShort>кільце тіла</MechanicalCentipedeBodySecondRing.labelShort>
+	<MechanicalCentipedeBodySixthRing.label>шосте кільце тіла</MechanicalCentipedeBodySixthRing.label>
+	<MechanicalCentipedeBodySixthRing.labelShort>кільце тіла</MechanicalCentipedeBodySixthRing.labelShort>
+	<MechanicalCentipedeBodyThirdRing.label>третє тіло кільце</MechanicalCentipedeBodyThirdRing.label>
+	<MechanicalCentipedeBodyThirdRing.labelShort>кільце тіла</MechanicalCentipedeBodyThirdRing.labelShort>
+	<MechanicalFinger.label>пальець</MechanicalFinger.label>
+	<MechanicalFoot.label>стопа</MechanicalFoot.label>
+	<MechanicalHand.label>рука</MechanicalHand.label>
+	<MechanicalHead.label>голова</MechanicalHead.label>
+	<MechanicalLeg.label>нога</MechanicalLeg.label>
+	<MechanicalNeck.label>шия</MechanicalNeck.label>
+	<MechanicalShoulder.label>плече</MechanicalShoulder.label>
+	<MechanicalThorax.label>торакс</MechanicalThorax.label>
+	<MechanicalThoraxCanManipulate.label>торакс</MechanicalThoraxCanManipulate.label>
+	<Reactor.label>реактор</Reactor.label>
+	<SightSensor.label>візуальний датчик</SightSensor.label>
+	<SmellSensor.label>хімічний аналізатор</SmellSensor.label>
+</LanguageData>

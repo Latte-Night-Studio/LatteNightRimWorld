@@ -287,7 +287,7 @@ $subFont   = [System.Drawing.Font]::new("Segoe UI", [single]11, [System.Drawing.
 
 $g.DrawString("Latte Night Starter", $titleFont, $cream, [System.Drawing.PointF]::new(104, 20))
 $g.FillRectangle($gold, 106, 51, 210, 1)
-$g.DrawString("Alpha 4 - Ukrainian multi-storey mod", $subFont, $gold, [System.Drawing.PointF]::new(106, 60))
+$g.DrawString("1.7 - Ukrainian multi-storey mod", $subFont, $gold, [System.Drawing.PointF]::new(106, 60))
 
 $g.Dispose()
 $bmp.Save($previewPath, [System.Drawing.Imaging.ImageFormat]::Png)

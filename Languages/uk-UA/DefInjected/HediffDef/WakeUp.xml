@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<WakeUpAddiction.label>залежність від пробудження</WakeUpAddiction.label>
+	<WakeUpAddiction.description>Хімічна залежність від пробудження. Довготривала наявність пробудження спричинила неврологічну адаптацію на клітинному рівні, тому мозок більше не може нормально функціонувати без препарату.\n\nБез регулярних доз пробудження почнуться симптоми відміни. Однак тривале утримання змусить мозок адаптуватися до свого нормального стану, усуваючи залежність.</WakeUpAddiction.description>
+	<WakeUpAddiction.stages.withdrawal.label>вилучення</WakeUpAddiction.stages.withdrawal.label>
+	<WakeUpHigh.label>високо під час пробудження</WakeUpHigh.label>
+	<WakeUpHigh.description>Пробудження в крові. Він задовольняє потребу у відпочинку, стимулюючи мозок, і підвищує концентрацію, дозволяючи працювати швидше. Це також підвищує психічну концентрацію від медитації.</WakeUpHigh.description>
+	<WakeUpHigh.labelNoun>пробудження високо</WakeUpHigh.labelNoun>
+	<WakeUpTolerance.label>толерантність до пробудження</WakeUpTolerance.label>
+	<WakeUpTolerance.description>Вироблена толерантність до пробудження. Чим суворішою є ця толерантність, тим більше потрібно пробудження, щоб отримати той самий ефект.</WakeUpTolerance.description>
+	<WakeUpTolerance.stages.small.label>невеликий</WakeUpTolerance.stages.small.label>
+	<WakeUpTolerance.stages.large.label>великий</WakeUpTolerance.stages.large.label>
+	<WakeUpTolerance.stages.massive.label>великий</WakeUpTolerance.stages.massive.label>
+</LanguageData>

@@ -1,23 +1,31 @@
-<?xml version="1.0" encoding="utf-8" ?>
-<Research>
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
 
 	<!-- Demo research that unlocks the studio banner. -->
 	<ResearchProjectDef>
 		<defName>LN_StudioCraftsmanship</defName>
-		<label>Studio craftsmanship</label>
+		<label>studio craftsmanship</label>
 		<description>Colonists learn to stitch, dye and hang decorative cloth. Unlocks the studio banner.</description>
-		<totalCost>15000</totalCost>
-		<prerequisites></prerequisites>
+		<baseCost>1500</baseCost>
+		<techLevel>Neolithic</techLevel>
+		<researchViewX>0</researchViewX>
+		<researchViewY>1</researchViewY>
 	</ResearchProjectDef>
 
 
 	<!-- Unlocks the real multi-storey staircase. -->
 	<ResearchProjectDef>
 		<defName>LN_MultiStoreyConstruction</defName>
-		<label>Multi-storey construction</label>
+		<label>multi-storey construction</label>
 		<description>Colonists learn to build proper staircases and load-bearing upper floors. Unlocks the multi-storey stairs, which lead to real, separately saved storeys.</description>
-		<totalCost>20000</totalCost>
-		<prerequisites></prerequisites>
+		<baseCost>2000</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>ComplexFurniture</li>
+		</prerequisites>
+		<researchViewX>1</researchViewX>
+		<researchViewY>1</researchViewY>
 	</ResearchProjectDef>
 
-</Research>
+</Defs>
+

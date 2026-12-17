@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Boomrat.label>бумщур</Boomrat.label>
+	<Boomrat.description>Чи то через навмисну генетичну озброєність, чи як незвичайний захисний механізм, ці гризуноподібні істоти створюють потужний вибух, що розпалює вогонь, коли їх убивають.</Boomrat.description>
+	<Boomrat.tools.left_claw.label>ліва лапа</Boomrat.tools.left_claw.label>
+	<Boomrat.tools.left_claw.labelNoLocation>кіготь</Boomrat.tools.left_claw.labelNoLocation>
+	<Boomrat.tools.right_claw.label>права лапа</Boomrat.tools.right_claw.label>
+	<Boomrat.tools.right_claw.labelNoLocation>кіготь</Boomrat.tools.right_claw.labelNoLocation>
+	<Boomrat.tools.head.label>голова</Boomrat.tools.head.label>
+	<Iguana.label>ігуана</Iguana.label>
+	<Iguana.description>Ці великі ящірки зазвичай харчуються рослинною їжею. Однак, коли вони роздратовані, їхня міцна шкіра та гострі кігті роблять їх досить небезпечними.\n\nВідпочиваючи, ігуани тримають голову високо, що надає їм кумедного «гордого» вигляду. Але вони не горді; вони просто намагаються помітити хижаків, щоб їх не з’їли.</Iguana.description>
+	<Iguana.tools.left_claw.label>ліва лапа</Iguana.tools.left_claw.label>
+	<Iguana.tools.left_claw.labelNoLocation>кіготь</Iguana.tools.left_claw.labelNoLocation>
+	<Iguana.tools.right_claw.label>права лапа</Iguana.tools.right_claw.label>
+	<Iguana.tools.right_claw.labelNoLocation>кіготь</Iguana.tools.right_claw.labelNoLocation>
+	<Iguana.tools.head.label>голова</Iguana.tools.head.label>
+	<Raccoon.label>єнот</Raccoon.label>
+	<Raccoon.description>Невелика, витривала тварина, яка широко поширена по лісах і чагарниках. Вона охоче лізе у ваш контейнер для сміття або на кухню, щоб їсти майже все.</Raccoon.description>
+	<Raccoon.tools.left_claw.label>ліва лапа</Raccoon.tools.left_claw.label>
+	<Raccoon.tools.left_claw.labelNoLocation>кіготь</Raccoon.tools.left_claw.labelNoLocation>
+	<Raccoon.tools.right_claw.label>права лапа</Raccoon.tools.right_claw.label>
+	<Raccoon.tools.right_claw.labelNoLocation>кіготь</Raccoon.tools.right_claw.labelNoLocation>
+	<Raccoon.tools.head.label>голова</Raccoon.tools.head.label>
+	<Rat.label>щур</Rat.label>
+	<Rat.description>Широко ненависний гризун, відомий тим, що забруднює кухні та поширює хвороби, щури мають звичку слідувати за людьми всюди, куди б ті не йшли. Вони їдять майже все і живуть майже будь-де.</Rat.description>
+	<Rat.tools.left_claw.label>ліва лапа</Rat.tools.left_claw.label>
+	<Rat.tools.left_claw.labelNoLocation>кіготь</Rat.tools.left_claw.labelNoLocation>
+	<Rat.tools.right_claw.label>права лапа</Rat.tools.right_claw.label>
+	<Rat.tools.right_claw.labelNoLocation>кіготь</Rat.tools.right_claw.labelNoLocation>
+	<Rat.tools.head.label>голова</Rat.tools.head.label>
+	<Squirrel.label>білка</Squirrel.label>
+	<Squirrel.description>Один з багатьох витривалих видів гризунів, який слідує за людством куди б воно не поширювалося. Білки відрізняються своїми пухнастими хвостами, які вони використовують як парасолі під час негоди.</Squirrel.description>
+	<Squirrel.tools.left_claw.label>ліва лапа</Squirrel.tools.left_claw.label>
+	<Squirrel.tools.left_claw.labelNoLocation>кіготь</Squirrel.tools.left_claw.labelNoLocation>
+	<Squirrel.tools.right_claw.label>права лапа</Squirrel.tools.right_claw.label>
+	<Squirrel.tools.right_claw.labelNoLocation>кіготь</Squirrel.tools.right_claw.labelNoLocation>
+	<Squirrel.tools.head.label>голова</Squirrel.tools.head.label>
+</LanguageData>

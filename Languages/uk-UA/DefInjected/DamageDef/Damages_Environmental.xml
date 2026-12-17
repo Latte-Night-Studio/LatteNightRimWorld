@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Burn.label>спалювати</Burn.label>
+	<Burn.deathMessage>{0} згорів до смерті.</Burn.deathMessage>
+	<Flame.label>полум'я</Flame.label>
+	<Flame.deathMessage>{0} згорів до смерті.</Flame.deathMessage>
+	<Frostbite.label>обмороження</Frostbite.label>
+	<Frostbite.deathMessage>{0} помер від обмороження.</Frostbite.deathMessage>
+	<TornadoScratch.label>подряпина</TornadoScratch.label>
+	<TornadoScratch.deathMessage>{0} був убитий торнадо.</TornadoScratch.deathMessage>
+</LanguageData>

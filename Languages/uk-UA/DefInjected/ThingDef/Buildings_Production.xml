@@ -1,28 +1,53 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Buildings_Production.xml -->
-  <NutrientPasteDispenser.label>Дозатор поживної пасти</NutrientPasteDispenser.label>
-  <NutrientPasteDispenser.description>Синтезує поживну пасту з органічної сировини.</NutrientPasteDispenser.description>
-  <Hopper.label>Бункер</Hopper.label>
-  <Hopper.description>Зберігає ресурси для використання машинами, як-от дозатори поживної пасти.</Hopper.description>
-  <TableSawmillHand.label>Ручна лісопилка</TableSawmillHand.label>
-  <TableSawmillHand.description>Невелика лісопилка на м’язовій тязі для розпилювання колод на дошки.</TableSawmillHand.description>
-  <TableSawmillElectric.label>Електрична лісопилка</TableSawmillElectric.label>
-  <TableSawmillElectric.description>Невелика лісопилка з електричним приводом для розпилювання колод на дошки.</TableSawmillElectric.description>
-  <TableButcher.label>Стіл для оброблення туш</TableButcher.label>
-  <TableButcher.description>Важкий стіл для оброблення туш загиблих істот на шматки сирого м’яса.</TableButcher.description>
-  <TableMachining.label>Металообробний стіл</TableMachining.label>
-  <TableMachining.description>Стіл та інструменти для складання й розбирання машинних компонентів.</TableMachining.description>
-  <CookStove.label>Кухонна плита</CookStove.label>
-  <CookStove.description>Проста плита з робочою поверхнею для приготування страв із простих інгредієнтів.</CookStove.description>
-  <TableStonecutter.label>Стіл каменяра</TableStonecutter.label>
-  <TableStonecutter.description>Робочий стіл, оснащений для розрізання грубого каменю на придатні блоки.</TableStonecutter.description>
-  <SlagRefinery.label>Шлакопереробний завод</SlagRefinery.label>
-  <SlagRefinery.description>Видобуває придатний метал зі шлакових уламків. Споживає багато енергії.</SlagRefinery.description>
-  <Crematorium.label>Крематорій</Crematorium.label>
-  <Crematorium.description>Кремує трупи.</Crematorium.description>
-  <HydroponicsBasin.label>Гідропонна ванна</HydroponicsBasin.label>
-  <HydroponicsBasin.description>Для вирощування їжі. Гідропонні ванни швидко вирощують кілька рослин.</HydroponicsBasin.description>
-  <SunLamp.label>Сонячна лампа</SunLamp.label>
-  <SunLamp.description>Освітлює ділянку досить яскраво для вирощування культур.</SunLamp.description>
+	<BiofuelRefinery.label>біопаливний завод</BiofuelRefinery.label>
+	<BiofuelRefinery.description>Переробляє біологічну матерію, таку як деревина або рослинна маса, у хімічне паливо.</BiofuelRefinery.description>
+	<Brewery.label>пивоварня</Brewery.label>
+	<Brewery.description>Робоче місце з усім обладнанням, необхідним для змішування сусла для виробництва пива. Сусло має ферментуватися, щоб нарешті стати пивом.</Brewery.description>
+	<ButcherSpot.label>м’ясний кіоск</ButcherSpot.label>
+	<ButcherSpot.description>Місце для забою тварин. Через відсутність обладнання тут забивання дає лише 70% м'яса та шкіри кожної істоти.</ButcherSpot.description>
+	<CraftingSpot.label>місце для виготовлення</CraftingSpot.label>
+	<CraftingSpot.description>Місце для виготовлення простих предметів, таких як ножі або луки. Виробництво тут повільне через брак інструментів.</CraftingSpot.description>
+	<DeepDrill.label>глибоке буріння</DeepDrill.label>
+	<DeepDrill.description>Бурова установка для глибокого буріння кори для видобутку корисних копалин із глибин під поверхнею. Використовуйте сканер, що проникає в ґрунт, для виявлення ресурсів. Цей бур дасть кам’яні шматки, якщо ресурси відсутні. Можна вільно переміщувати.</DeepDrill.description>
+	<DrugLab.label>наркотична лабораторія</DrugLab.label>
+	<DrugLab.description>Робочий стіл, обладнаний контейнерами, обігрівачами та вимірювальними приладами для виготовлення різних лікарських препаратів.</DrugLab.description>
+	<ElectricCrematorium.label>електричний крематорій</ElectricCrematorium.label>
+	<ElectricCrematorium.description>Великий кам’яний крематорій, який випаровує тіла надзвичайно високими температурами.</ElectricCrematorium.description>
+	<ElectricSmelter.label>електричний плавильний горн</ElectricSmelter.label>
+	<ElectricSmelter.description>Витягує придатний метал з шлакових шматків та інших змішаних металевих предметів. Споживає багато енергії.</ElectricSmelter.description>
+	<ElectricSmithy.label>електрична кузня</ElectricSmithy.label>
+	<ElectricSmithy.description>Електрично живлена станція для ковки немеханічної зброї та інструментів.</ElectricSmithy.description>
+	<ElectricStove.label>електрична піч</ElectricStove.label>
+	<ElectricStove.description>Електрично живлена піч з прилеглою стільницею для приготування їжі.</ElectricStove.description>
+	<ElectricTailoringBench.label>електричний швейний верстак</ElectricTailoringBench.label>
+	<ElectricTailoringBench.description>Робочий верстак з швацькою машиною для швидкого пошиття одягу. Може працювати без електрики на 50% від звичайної швидкості.</ElectricTailoringBench.description>
+	<FabricationBench.label>виробничий верстак</FabricationBench.label>
+	<FabricationBench.description>Робочий верстак, оснащений сучасними інструментами для створення технологічних чудес з простіших матеріалів.</FabricationBench.description>
+	<FermentingBarrel.label>ферментуючий бариль</FermentingBarrel.label>
+	<FermentingBarrel.description>Бочка для ферментації сировинного сусла в пиво.</FermentingBarrel.description>
+	<FueledSmithy.label>кузня на дровах</FueledSmithy.label>
+	<FueledSmithy.description>Станція для ковки немеханічної зброї та інструментів на дровах.</FueledSmithy.description>
+	<FueledStove.label>піч на дровах</FueledStove.label>
+	<FueledStove.description>Піч на дровах з прилеглою стільницею для приготування їжі.</FueledStove.description>
+	<HandTailoringBench.label>ручний швейний верстак</HandTailoringBench.label>
+	<HandTailoringBench.description>Стіл для шиття одягу вручну. Працює на 50% швидкості електричного столу для шиття.</HandTailoringBench.description>
+	<HiTechResearchBench.label>науково-дослідна лабораторна стійка високих технологій</HiTechResearchBench.label>
+	<HiTechResearchBench.description>Високотехнологічна лава зі комп’ютерами та електронним вимірювальним обладнанням. Дозволяє швидше проводити дослідження та відкриває просунуті науково-дослідні проєкти.</HiTechResearchBench.description>
+	<Hopper.label>бункер</Hopper.label>
+	<Hopper.description>Утримує ресурси для використання машинами, такими як диспенсери пасти з поживними речовинами.</Hopper.description>
+	<HydroponicsBasin.label>гідропонний басейн</HydroponicsBasin.label>
+	<HydroponicsBasin.description>Штучна поживна ванна для вирощування рослин. Насоси для підживлення повинні працювати постійно; рослини загинуть, якщо живлення буде вимкнено.</HydroponicsBasin.description>
+	<NutrientPasteDispenser.label>дозатор поживної пасти</NutrientPasteDispenser.label>
+	<NutrientPasteDispenser.description>Машина, яка синтезує їстівну пасту з поживних речовин із органічної сировини, розміщеної в суміжних бункерах. Вона витрачає менше інгредієнтів і часу, ніж будь-який інший метод приготування їжі — але ніхто не любить їсти поживну пасту. Приймає сирі продукти, але не грубу рослинну масу, як сіно.</NutrientPasteDispenser.description>
+	<SimpleResearchBench.label>простий дослідницький стіл</SimpleResearchBench.label>
+	<SimpleResearchBench.description>Проста лавка з письмовими приладдями та простими вимірювальними пристроями. Дослідники працюють тут, щоб відкривати нові речі.</SimpleResearchBench.description>
+	<TableButcher.label>стіл м'ясника</TableButcher.label>
+	<TableButcher.description>Важкий стіл для розбивання мертвих істот на шматки сирого м'яса. Гнилі або висушені тіла не можна різати.</TableButcher.description>
+	<TableMachining.label>стіл верстата</TableMachining.label>
+	<TableMachining.description>Робоча станція для складання машин, таких як гармати та боєприпаси, або розбирання мертвих механоїдів.</TableMachining.description>
+	<TableSculpting.label>лавка для мистецтва</TableSculpting.label>
+	<TableSculpting.description>Верстат, обладнаний для створення мистецтва.</TableSculpting.description>
+	<TableStonecutter.label>стол тесляра</TableStonecutter.label>
+	<TableStonecutter.description>Робочий стіл з пилами та стамесками для розпилювання кам’яних шматків на придатні блоки.</TableStonecutter.description>
 </LanguageData>

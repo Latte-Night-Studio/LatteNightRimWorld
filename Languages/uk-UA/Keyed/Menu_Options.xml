@@ -1,42 +1,98 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-  <Audiovisuals>Аудіо та відео</Audiovisuals>
-
-  <GameVolume>Гучність гри</GameVolume>
-
-  <MusicVolume>Гучність музики</MusicVolume>
-
-  <GraphicsQuality>Якість графіки</GraphicsQuality>
-  <GraphicsQualityNormal>Звичайна</GraphicsQualityNormal>
-    <GraphicsQualityGreat>Висока</GraphicsQualityGreat>
-
-  <EdgeScreenScroll>Прокрутка біля краю екрана</EdgeScreenScroll>
-  
-  <CustomCursor>Власний курсор</CustomCursor>
-
-  <ChooseLanguage>Вибір мови</ChooseLanguage>
-
-  <AdaptiveTutor>Адаптивний наставник</AdaptiveTutor>
-
-  <ResetAdaptiveTutor>Скинути адаптивного наставника</ResetAdaptiveTutor>
-
-  <AdaptiveTutorIsReset>Адаптивного наставника скинуто. Тепер він навчатиме вас з нуля.</AdaptiveTutorIsReset>
-
-  <RunInBackground>Працювати у фоні</RunInBackground>
-
-  <DevelopmentMode>Режим розробника</DevelopmentMode>
-
-  <LogDeepProfileData>Записувати дані глибокого профілювання</LogDeepProfileData>
-  
-  <NamesYouWantToSee>Прізвища персонажів «Name in Game» або «Backstory in Game», яких ви хочете бачити:</NamesYouWantToSee>
-
-  <Resolution>Роздільність</Resolution>
-  <Fullscreen>Повноекранний режим</Fullscreen>
-  <CurrentRes>Зараз {0}</CurrentRes>
-
-  <OpenSaveGameDataFolder>Відкрити теку збережень</OpenSaveGameDataFolder>
-  
-  
-  
+	<Audiovisuals>Аудіовізуальні засоби</Audiovisuals>
+	<MasterVolume>Головна гучність</MasterVolume>
+	<GameVolume>Гучність гри</GameVolume>
+	<MusicVolume>Гучність музики</MusicVolume>
+	<AmbientVolume>Гучність середовища</AmbientVolume>
+	<UIVolume>Гучність інтерфейсу</UIVolume>
+	<MasterVolumeTooltip>Впливає на всі звуки.</MasterVolumeTooltip>
+	<GameVolumeTooltip>Впливає на всі звуки світу, напр. рубати дерева, будувати стіни.</GameVolumeTooltip>
+	<MusicVolumeTooltip>Впливає на музику.</MusicVolumeTooltip>
+	<AmbientVolumeTooltip>Впливає на всі навколишні звуки, напр. вітер, комахи.</AmbientVolumeTooltip>
+	<UIVolumeTooltip>Впливає на всі звуки інтерфейсу, напр. натискання кнопок, повідомлення.</UIVolumeTooltip>
+	<Antialiasing>Згладжування</Antialiasing>
+	<RememberDrawStyle>Запам'ятати стилі малювання</RememberDrawStyle>
+	<RememberDrawStyle_Tooltip>Якщо ввімкнено, стилі малювання не повертаються до стилю малювання за замовчуванням під час розміщення нових будівель або зон.</RememberDrawStyle_Tooltip>
+	<ZoomSwitchLayer>Збільшення змінює шари карти світу</ZoomSwitchLayer>
+	<ZoomSwitchLayer_Tooltip>Якщо ввімкнено, зменшення масштабу на карті світу перемикається на орбітальний вигляд. Збільшення масштабу знову покаже планету.</ZoomSwitchLayer_Tooltip>
+	<EdgeScreenScroll>Прокручування мишею по краю екрана</EdgeScreenScroll>
+	<ZoomToMouse>Збільшити до миші</ZoomToMouse>
+	<PauseOnLoad>Пауза під час завантаження</PauseOnLoad>
+	<PauseOnUrgentLetter>Пауза під час термінового листа</PauseOnUrgentLetter>
+	<AutomaticPauseModeSetting>Пауза на листі</AutomaticPauseModeSetting>
+	<CustomCursor>Вимкнути ігровий курсор</CustomCursor>
+	<HatsShownOnlyOnMap>Приховувати капелюхи в інтерфейсі користувача</HatsShownOnlyOnMap>
+	<UIScale>Шкала інтерфейсу</UIScale>
+	<RespectSystemScaling>Враховувати масштабування системи</RespectSystemScaling>
+	<RespectSystemScaling_Tooltip>Якщо ввімкнено, масштаб інтерфейсу користувача помножується на масштаб відображення операційної системи. Вимкніть, щоб застосувати масштаб інтерфейсу користувача як є.</RespectSystemScaling_Tooltip>
+	<KeyboardConfig>Конфігурація клавіатури</KeyboardConfig>
+	<ControllerConfig>Конфігурація контролера</ControllerConfig>
+	<ModifyConfig>Змінити</ModifyConfig>
+	<ChooseLanguage>Виберіть мову</ChooseLanguage>
+	<ResetAdaptiveTutor>Скинути помічник у навчанні</ResetAdaptiveTutor>
+	<AdaptiveTutorIsReset>Репетитор скинуто. Тепер ви будете перевчені всі уроки з нуля.</AdaptiveTutorIsReset>
+	<SteamDeckKeyboardMode>Режим клавіатури</SteamDeckKeyboardMode>
+	<RunInBackground>Запуск у фоновому режимі</RunInBackground>
+	<DevelopmentMode>Режим розробки</DevelopmentMode>
+	<ResetModsConfigOnCrash>Автоматичне скидання конфігурації модів у разі збою</ResetModsConfigOnCrash>
+	<DisableQuickStartCryptoSickness>Швидкий старт не викликає криптосонної хвороби</DisableQuickStartCryptoSickness>
+	<StartDevPaletteOn>Почати гру з увімкненою палітрою розробників</StartDevPaletteOn>
+	<OpenLogOnWarnings>Відкрити журнал попереджень</OpenLogOnWarnings>
+	<CloseLogWindowOnEscape>Закрити журнал, натиснувши «Скасувати»</CloseLogWindowOnEscape>
+	<LogVerbose>Детальне журналювання</LogVerbose>
+	<SaveGameDataFolder>Зберегти папку даних</SaveGameDataFolder>
+	<SaveGameDataLocation>Зберегти розташування даних</SaveGameDataLocation>
+	<LogFileFolder>Папка файлу журналу</LogFileFolder>
+	<LogFileLocation>Журнал місце розташування файлу</LogFileLocation>
+	<OpenFolder>Відкрити</OpenFolder>
+	<ShowFolder>Показати</ShowFolder>
+	<NamesYouWantToSee>Бажані символи «Ім'я в грі»</NamesYouWantToSee>
+	<NamesYouWantToSeeSubText>Ці персонажі, швидше за все, з'являтимуться випадково під час гри.</NamesYouWantToSeeSubText>
+	<AddName>Додати ім'я</AddName>
+	<TypeFirstNickOrLastName>Введіть ім'я, псевдонім або прізвище.</TypeFirstNickOrLastName>
+	<MessageAlreadyPreferredName>Це ім'я вже є в бажаному списку.</MessageAlreadyPreferredName>
+	<ChangeStoryteller>Налаштування оповідача</ChangeStoryteller>
+	<AutosaveInterval>Інтервал автоматичного збереження</AutosaveInterval>
+	<AutosaveIntervalTooltip>кількість ігрових днів між кожним автоматичним збереженням.</AutosaveIntervalTooltip>
+	<TemperatureMode>Одиниця температури</TemperatureMode>
+	<ShowRealtimeClock>Показати годинник реального часу</ShowRealtimeClock>
+	<TwelveHourClockMode>Використовувати 12-годинний годинник</TwelveHourClockMode>
+	<DisableTinyText>Вимкнути маленький шрифт</DisableTinyText>
+	<MaxNumberOfPlayerSettlements>Максимальна кількість колоній: {0}</MaxNumberOfPlayerSettlements>
+	<AutosavesCount>Кількість автозбережень: {0}</AutosavesCount>
+	<MapDragSensitivity>Перетягування карти мишею чутливість</MapDragSensitivity>
+	<PlantWindSway>Вітровий вплив рослин</PlantWindSway>
+	<EnableTestMapSizes>Увімкнути тестові розміри карти</EnableTestMapSizes>
+	<MaxPermadeathAutosaveIntervalInfo>Максимальний інтервал автозбереження в режимі перманентної смерті становить {0} день.</MaxPermadeathAutosaveIntervalInfo>
+	<ModSettings>Налаштування мод</ModSettings>
+	<PermanentlyDisableDevMode>Назавжди вимкнути режим розробки</PermanentlyDisableDevMode>
+	<TextureCompression>Стиснення текстур</TextureCompression>
+	<TextureCompression_Tooltip>Вимкнення стиснення текстур використовує набагато більше відеопам'яті, але текстури виглядають трохи краще у детальних областях. Вимкніть це, лише якщо ви знаєте, що у вас багато додаткової відеопам’яті.\n\nЗверніть увагу, що використання певних модів часто споживає набагато більше відеопам’яті, тому вам може знадобитися ввімкнути це, якщо ви додаєте певні моди.</TextureCompression_Tooltip>
+	<TextureCompressionAlwaysOn_Tooltip>Стиснення текстури в механізмі Waylith є вищим і завжди ввімкнено.</TextureCompressionAlwaysOn_Tooltip>
+	<SmoothCameraJumps>Плавні стрибки камери</SmoothCameraJumps>
+	<SmoothCameraJumpsDesc>Якщо ввімкнено, камера швидко панорамуватиметься, коли зосередившись на новому місці. Якщо вимкнено, камера миттєво стрибне.</SmoothCameraJumpsDesc>
+	<GravshipCutscenes>Роздільні сцени Gravship</GravshipCutscenes>
+	<GravshipCutscenesDesc>Якщо вимкнено, гравкорабелі миттєво злітатимуть і приземлятимуться.</GravshipCutscenesDesc>
+	<Resolution>Роздільна здатність</Resolution>
+	<Fullscreen>На весь екран</Fullscreen>
+	<BorderlessFullscreen>Повний екран без полів</BorderlessFullscreen>
+	<DisplayMode>Режим відображення</DisplayMode>
+	<DisplayMode_Windowed>Віконний</DisplayMode_Windowed>
+	<DisplayMode_ExclusiveFullscreen>Ексклюзивний повноекранний режим</DisplayMode_ExclusiveFullscreen>
+	<Monitor>Монітор</Monitor>
+	<Monitor_Automatic>Автоматично</Monitor_Automatic>
+	<Gpu>Відеокарта</Gpu>
+	<Gpu_Automatic>Автоматично</Gpu_Automatic>
+	<Gpu_InUse>{0} (використовується)</Gpu_InUse>
+	<GpuChangedRestart>Зміна відеокарти вимагає перезавантаження. Незбережений прогрес буде втрачено.\n\nПерезапустити зараз?</GpuChangedRestart>
+	<BorderlessFullscreenInstructions>Щоб запустити RimWorld у повноекранному режимі без полів:\n\n1) Відкрийте Steam\n2) Перейдіть на вкладку «Бібліотека» вгорі\n3) Знайдіть RimWorld на список і клацніть його правою кнопкою миші\n4) Виберіть «Властивості...»\n5) Додайте «-popupwindow» без лапок до «Параметрів запуску» на вкладці «Загальні»\n6) Перезапустіть гру\n7) Якщо все зроблено правильно, ви не побачите це вікно\n\nПідказка: використовуйте Windows Клавіша + Shift + ліворуч/праворуч, щоб перемістити вікно між вашими моніторами.</BorderlessFullscreenInstructions>
+	<SelectMod>Виберіть мод...</SelectMod>
+	<NoConfigurableMods>Немає налаштованих модів, завантажених.</NoConfigurableMods>
+	<RestoreToDefaultSettingsLabel>Відновити всі параметри до стандартних</RestoreToDefaultSettingsLabel>
+	<RestoreToDefaultSettings>Відновити стандартні</RestoreToDefaultSettings>
+	<ResetAndRestart>Усі параметри скинуто. Тепер гра автоматично перезапуститься.</ResetAndRestart>
+	<ResetAndRestartConfirmationDialog>Усі налаштування буде скинуто до значень за замовчуванням і гру буде перезапущено. Незбережений прогрес буде втрачено,\n\nПродовжити?</ResetAndRestartConfirmationDialog>
+	<ChangedTextureCompressionRestart>Зміна налаштувань стиснення текстур потребує перезапуску. Незбережений прогрес буде втрачено.\n\nПродовжити?</ChangedTextureCompressionRestart>
+	<SetBackgroundImage>Тло меню</SetBackgroundImage>
 </LanguageData>

@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AteWithoutTable.stages.ate_without_table.label>їв без столу</AteWithoutTable.stages.ate_without_table.label>
+	<AteWithoutTable.stages.ate_without_table.description>Мені довелося їсти на землі. Хіба тут немає столу?</AteWithoutTable.stages.ate_without_table.description>
+	<BondedAnimalBanished.stages.bonded_animal_banished.label>прив’язанa тварина {0} вигнана</BondedAnimalBanished.stages.bonded_animal_banished.label>
+	<BondedAnimalBanished.stages.bonded_animal_banished.description>Моя прив’язана тварина була вигнана!</BondedAnimalBanished.stages.bonded_animal_banished.description>
+	<ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.label>Мені довелося різати людиноподібного</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.label>
+	<ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>Я порізав кого-то як тварину.</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>
+	<ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>труп людиноподібного після різанини</ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>
+	<Catharsis.stages.catharsis.label>катарсис</Catharsis.stages.catharsis.label>
+	<Catharsis.stages.catharsis.description>Було приємно нарешті виплеснути свої емоції.</Catharsis.stages.catharsis.description>
+	<ColonistBanished.stages.colonist_banished.label>колоніст вигнаний</ColonistBanished.stages.colonist_banished.label>
+	<ColonistBanished.stages.colonist_banished.description>Ми щойно вигнали когось. Сподіваюся, він виживе, але я стурбований.</ColonistBanished.stages.colonist_banished.description>
+	<ColonistBanishedToDie.stages.colonist_banished_to_death.label>колоніст вигнаний на смерть</ColonistBanishedToDie.stages.colonist_banished_to_death.label>
+	<ColonistBanishedToDie.stages.colonist_banished_to_death.description>Ми вигнали когось так, що практично немає шансів вижити.</ColonistBanishedToDie.stages.colonist_banished_to_death.description>
+	<ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>Втеча колоніста–в'язня</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>
+	<ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>Чи не можемо ми контролювати наших людей? Мені здається, тут може статися що завгодно.</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>
+	<DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>переможений ворожий лідер {0}</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>
+	<DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>Вони очолювали спроби знищити нас, і я їх знешкодив!</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>
+	<DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>переможений ворожий лідер</DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>
+	<DefeatedInsectHive.stages.defeated_insect_hive.label>знищене гніздо комах</DefeatedInsectHive.stages.defeated_insect_hive.label>
+	<DefeatedInsectHive.stages.defeated_insect_hive.description>Єдина хороша комаха – мертва комаха!</DefeatedInsectHive.stages.defeated_insect_hive.description>
+	<DefeatedMechCluster.stages.defeated_mech_cluster.label>знищений механічний кластер</DefeatedMechCluster.stages.defeated_mech_cluster.label>
+	<DefeatedMechCluster.stages.defeated_mech_cluster.description>Кров перемагає метал, прокляті машини!</DefeatedMechCluster.stages.defeated_mech_cluster.description>
+	<DeniedJoining.stages.denied_joining.label>відмовлено в приєднанні</DeniedJoining.stages.denied_joining.label>
+	<DeniedJoining.stages.denied_joining.description>Ми щойно відмовили комусь у запиті приєднатися до нас. Сподіваюся, у нього все вийде.</DeniedJoining.stages.denied_joining.description>
+	<FailedToRescueRelative.stages.failed_to_rescue.label>не вдалося врятувати {0}</FailedToRescueRelative.stages.failed_to_rescue.label>
+	<FailedToRescueRelative.stages.failed_to_rescue.description>Ми мали шанс врятувати мого родича, але зазнали невдачі. Я міг би допомогти!</FailedToRescueRelative.stages.failed_to_rescue.description>
+	<FreedFromSlavery.stages.freed_from_slavery.label>звільнений з рабства</FreedFromSlavery.stages.freed_from_slavery.label>
+	<FreedFromSlavery.stages.freed_from_slavery.description>Я звільнений від рабства. Я так вдячний!</FreedFromSlavery.stages.freed_from_slavery.description>
+	<HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.label>орган кровожерливого вилучення</HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.label>
+	<HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.description>Витягувати плоть з їхніх тіл — це так криваво і приємно.</HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.description>
+	<KilledHumanlikeBloodlust.stages.killed_someone.label>вбив когось</KilledHumanlikeBloodlust.stages.killed_someone.label>
+	<KilledHumanlikeBloodlust.stages.killed_someone.description>я вбив когось! Який прилив!</KilledHumanlikeBloodlust.stages.killed_someone.description>
+	<KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.label>поховані в саркофазі</KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.label>
+	<KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.description>Ця колонія поховала когось у прикрашеному саркофазі. Нехай їхня душа спочиває з миром.</KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.description>
+	<KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.label>ми врізали людських</KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.label>
+	<KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.description>ми зарізали когось, як тварину.</KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.description>
+	<KnowColonistOrganHarvested.stages.colonists_organ_harvested.label>орган колоніста вилучився</KnowColonistOrganHarvested.stages.colonists_organ_harvested.label>
+	<KnowColonistOrganHarvested.stages.colonists_organ_harvested.description>Хтось взяв частини тіла колоніста. Це жахливо — розбивати когось на частини, коли у нього немає вибору.</KnowColonistOrganHarvested.stages.colonists_organ_harvested.description>
+	<KnowGuestOrganHarvested.stages.someones_organ_harvested.label>у вилякли чиїсь органи</KnowGuestOrganHarvested.stages.someones_organ_harvested.label>
+	<KnowGuestOrganHarvested.stages.someones_organ_harvested.description>Колонія забрала частини тіла у гостя чи в'язня. Жахливо розбирати когось на частини, коли у тебе немає вибору.</KnowGuestOrganHarvested.stages.someones_organ_harvested.description>
+	<KnowPrisonerSold.stages.prisoner_sold.label>ув’язнений проданий</KnowPrisonerSold.stages.prisoner_sold.label>
+	<KnowPrisonerSold.stages.prisoner_sold.description>Ця колонія продала в'язня в рабство. Це тривожна думка.</KnowPrisonerSold.stages.prisoner_sold.description>
+	<MyOrganHarvested.stages.my_organ_harvested.label>моє орган було видалено</MyOrganHarvested.stages.my_organ_harvested.label>
+	<MyOrganHarvested.stages.my_organ_harvested.description>Колонія забрала у мене частини тіла! Вони розбирають мене, як старий двигун!</MyOrganHarvested.stages.my_organ_harvested.description>
+	<NewColonyHope.stages.initial_hope.label>початкова надія</NewColonyHope.stages.initial_hope.label>
+	<NewColonyHope.stages.initial_hope.description>Я звикаю до цього, але це все ще захоплива нова ситуація. Сподіваюся, що це вийде...</NewColonyHope.stages.initial_hope.description>
+	<NewColonyOptimism.stages.initial_optimism.label>початковий оптимізм</NewColonyOptimism.stages.initial_optimism.label>
+	<NewColonyOptimism.stages.initial_optimism.description>Це складна ситуація, але мені цікаво засновувати нове поселення.</NewColonyOptimism.stages.initial_optimism.description>
+	<Nuzzled.stages.nuzzled-0.label>ніжно потерся</Nuzzled.stages.nuzzled-0.label>
+	<Nuzzled.stages.nuzzled-0.description>Миле тварина ніжно потерлася об мене.</Nuzzled.stages.nuzzled-0.description>
+	<Nuzzled.stages.nuzzled-1.label>ніжно потерся</Nuzzled.stages.nuzzled-1.label>
+	<Nuzzled.stages.nuzzled-1.description>Воно таке миле, підтримуюче і любляче... Я відчуваю себе задоволеним і оновленим.</Nuzzled.stages.nuzzled-1.description>
+	<ObservedLayingCorpse.stages.observed_corpse.label>спостерігається труп</ObservedLayingCorpse.stages.observed_corpse.label>
+	<ObservedLayingCorpse.stages.observed_corpse.description>Я бачив тіло, що лежало на землі. Це було тривожно.</ObservedLayingCorpse.stages.observed_corpse.description>
+	<ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>спостерігав гниюче тіло</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>
+	<ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>Я бачив гниюче тіло, що лежало на землі. Це було огидно.</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>
+	<OnDuty.stages.on_duty.label>на службі</OnDuty.stages.on_duty.label>
+	<OnDuty.stages.on_duty.description>У мене є робота, яку потрібно виконати.</OnDuty.stages.on_duty.description>
+	<PrisonerBanishedToDie.stages.prisoner_banished_to_death.label>ув'язнений, засуджений на смерть</PrisonerBanishedToDie.stages.prisoner_banished_to_death.label>
+	<PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>Ми засудили ув'язненого так, що практично немає шансів вижити.</PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>
+	<PyroUsed.stages.used_flame_weapon.label>використав вогнепальну зброю</PyroUsed.stages.used_flame_weapon.label>
+	<PyroUsed.stages.used_flame_weapon.description>Пекуче тепло зробить моїх ворогів красивими!</PyroUsed.stages.used_flame_weapon.description>
+	<ReleasedHealthyPrisoner.stages.prisoner_released.label>ув'язнений звільнений</ReleasedHealthyPrisoner.stages.prisoner_released.label>
+	<ReleasedHealthyPrisoner.stages.prisoner_released.description>Ми звільнили здорового ув'язненого. Приємно знати, що ми навіть добре ставимося до ув'язнених.</ReleasedHealthyPrisoner.stages.prisoner_released.description>
+	<Rescued.stages.rescued.label>врятований</Rescued.stages.rescued.label>
+	<Rescued.stages.rescued.description>Мене врятували! Я майже думав, що все, кінець. Я так вдячний.</Rescued.stages.rescued.description>
+	<RescuedRelative.stages.rescued.label>врятований {0}</RescuedRelative.stages.rescued.label>
+	<RescuedRelative.stages.rescued.description>Ми врятували одного з моїх родичів. Нарешті я можу видихнути з полегшенням.</RescuedRelative.stages.rescued.description>
+	<SleepDisturbed.stages.disturbed_sleep.label>порушений сон</SleepDisturbed.stages.disturbed_sleep.label>
+	<SleepDisturbed.stages.disturbed_sleep.description>Мені заважали спати люди, що пересувалися поруч. Приватна кімната вирішила б цю проблему.</SleepDisturbed.stages.disturbed_sleep.description>
+	<SleptInCold.stages.slept_in_the_cold.label>спав на холоді</SleptInCold.stages.slept_in_the_cold.label>
+	<SleptInCold.stages.slept_in_the_cold.description>Мені довелося спати на холоді. Нам справді потрібні обігрівачі.</SleptInCold.stages.slept_in_the_cold.description>
+	<SleptInHeat.stages.slept_in_the_heat.label>спав у спеку</SleptInHeat.stages.slept_in_the_heat.label>
+	<SleptInHeat.stages.slept_in_the_heat.description>Мені довелося спати в нестерпній спеці. Чи не можна встановити кондиціонер?</SleptInHeat.stages.slept_in_the_heat.description>
+	<SleptOnGround.stages.slept_on_ground.label>спав на землі</SleptOnGround.stages.slept_on_ground.label>
+	<SleptOnGround.stages.slept_on_ground.description>Мені довелося спати на землі, як тварині.</SleptOnGround.stages.slept_on_ground.description>
+	<SleptOutside.stages.slept_outside.label>спав на вулиці</SleptOutside.stages.slept_outside.label>
+	<SleptOutside.stages.slept_outside.description>Мені довелося спати на вулиці без будь-якого захисту від стихій.</SleptOutside.stages.slept_outside.description>
+	<SoakingWet.stages.soaking_wet.label>промоклий до нитки</SoakingWet.stages.soaking_wet.label>
+	<SoakingWet.stages.soaking_wet.description>Я промок до нитки.</SoakingWet.stages.soaking_wet.description>
+	<TravelAnticipation.stages.eager_to_travel.label>сумлінно бажати подорожувати</TravelAnticipation.stages.eager_to_travel.label>
+	<TravelAnticipation.stages.eager_to_travel.description>Я вже деякий час готую цю каравану. Я чекаю на майбутню подорож.</TravelAnticipation.stages.eager_to_travel.description>
+	<TravelAnticipation.stages.excited_to_travel.label>схвильований через подорож</TravelAnticipation.stages.excited_to_travel.label>
+	<TravelAnticipation.stages.excited_to_travel.description>Багато думок і підготовки було вкладено в цю пригоду. Я не можу дочекатися відправлення!</TravelAnticipation.stages.excited_to_travel.description>
+	<WasImprisoned.stages.was_imprisoned.label>був у в'язниці</WasImprisoned.stages.was_imprisoned.label>
+	<WasImprisoned.stages.was_imprisoned.description>Колонія тримала мене у в'язниці деякий час, як у клітці.</WasImprisoned.stages.was_imprisoned.description>
+	<WitnessedDeathAlly.stages.witnessed_allys_death.label>був свідком смерті союзника</WitnessedDeathAlly.stages.witnessed_allys_death.label>
+	<WitnessedDeathAlly.stages.witnessed_allys_death.description>Я бачив, як помирає один із моїх людей. Він був живий одну мить і мертвий наступної.</WitnessedDeathAlly.stages.witnessed_allys_death.description>
+	<WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>став свідком смерті з жагою крові</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>
+	<WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.description>Я бачив, як хтось помирає! Це було неймовірно!</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.description>
+	<WitnessedDeathFamily.stages.witnessed_family_members_death.label>став свідком смерті члена родини</WitnessedDeathFamily.stages.witnessed_family_members_death.label>
+	<WitnessedDeathFamily.stages.witnessed_family_members_death.description>Я бачив, як член моєї родини помирає. Моя власна плоть і кров...</WitnessedDeathFamily.stages.witnessed_family_members_death.description>
+	<WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>став свідком смерті чужої людини</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>
+	<WitnessedDeathNonAlly.stages.witnessed_outsiders_death.description>Я бачив, як хтось помирає. Він живий в один момент, а наступного — мертвий.</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.description>
+</LanguageData>

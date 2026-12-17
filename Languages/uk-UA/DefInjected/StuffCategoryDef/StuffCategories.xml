@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Fabric.label>тканина</Fabric.label>
+	<Fabric.noun>тканина</Fabric.noun>
+	<Leathery.label>шкірянистий</Leathery.label>
+	<Leathery.noun>шкіра</Leathery.noun>
+	<Metallic.label>металевий</Metallic.label>
+	<Metallic.noun>метал</Metallic.noun>
+	<Stony.label>кам'янистий</Stony.label>
+	<Stony.noun>камінь</Stony.noun>
+	<Woody.label>деревний</Woody.label>
+	<Woody.noun>дерево</Woody.noun>
+</LanguageData>

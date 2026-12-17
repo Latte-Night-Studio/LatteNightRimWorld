@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Make_Kibble.label>зробити крупи</Make_Kibble.label>
+	<Make_Kibble.description>Створити крупки тварини, поєднавши сире м’ясо та рослини.</Make_Kibble.description>
+	<Make_Kibble.ingredients.0.filter.customSummary>протеїн</Make_Kibble.ingredients.0.filter.customSummary>
+	<Make_Kibble.ingredients.1.filter.customSummary>зелень</Make_Kibble.ingredients.1.filter.customSummary>
+	<Make_Kibble.jobString>Приготування гранул.</Make_Kibble.jobString>
+	<Make_Pemmican.label>виготовлення пемікана</Make_Pemmican.label>
+	<Make_Pemmican.description>Виготовлення пемікана, консервованого поєднання м'яса та рослинної їжі. Він не надзвичайний на смак, але зберігається довго без охолодження.</Make_Pemmican.description>
+	<Make_Pemmican.jobString>Приготування пемікана.</Make_Pemmican.jobString>
+	<Make_PemmicanBulk.label>Приготування пемікана x4</Make_PemmicanBulk.label>
+	<Make_PemmicanBulk.description>Приготування оптом пемікана, консервованого поєднання м’яса та рослинної їжі. Він не має неймовірного смаку, але зберігається довго без охолодження.</Make_PemmicanBulk.description>
+	<Make_PemmicanBulk.jobString>Приготування сипучого пемікана.</Make_PemmicanBulk.jobString>
+</LanguageData>

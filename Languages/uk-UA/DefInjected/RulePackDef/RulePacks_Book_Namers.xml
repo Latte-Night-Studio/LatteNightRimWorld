@@ -1,0 +1,467 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Namer_Novel.rulePack.rulesStrings>
+		<li>title(p=3)-&gt;[titleNaked]</li>
+		<li>title-&gt;[ANYPAWN_nameIndef]'s [titleNaked]</li>
+		<li>title-&gt;[Character]'s [story]</li>
+		<li>title-&gt;[Character]'s [objectAny]</li>
+		<li>title-&gt;[Character] [linkagePlace] [place]</li>
+		<li>title-&gt;The [adjective] [Character]</li>
+		<li>title-&gt;The [adjective] [objectAny]</li>
+		<li>titleNaked-&gt;[ConceptAny]</li>
+		<li>titleNaked-&gt;[adjective] [ConceptAny]</li>
+		<li>titleNaked-&gt;[ConceptAny] [linkage] [ConceptAny]</li>
+		<li>titleNaked-&gt;[ConceptAny] [linkagePlace] [place]</li>
+		<li>titleNaked-&gt;[objectAny] [linkage] [ConceptAny]</li>
+		<li>objectAny-&gt;[Game]</li>
+		<li>objectAny-&gt;[Weapon]</li>
+		<li>linkage-&gt;з</li>
+		<li>linkage-&gt;за</li>
+		<li>linkage-&gt;для</li>
+		<li>linkage-&gt;без</li>
+		<li>linkage-&gt;з</li>
+		<li>linkagePlace-&gt;в</li>
+		<li>linkagePlace-&gt;за</li>
+		<li>linkagePlace-&gt;на</li>
+		<li>linkagePlace-&gt;Поруч із</li>
+		<li>adjective-&gt;[AdjectiveAny]</li>
+		<li>place(p=25)-&gt;[TerrainFeature]</li>
+		<li>place-&gt;Прірва</li>
+		<li>place-&gt;Амфітеатр</li>
+		<li>place-&gt;Акваріум</li>
+		<li>place-&gt;Акведук</li>
+		<li>place-&gt;Арена</li>
+		<li>place-&gt;Притулок</li>
+		<li>place-&gt;Казарма</li>
+		<li>place-&gt;База</li>
+		<li>place-&gt;Бункер</li>
+		<li>place-&gt;Хатина</li>
+		<li>place-&gt;Табір</li>
+		<li>place-&gt;Замок</li>
+		<li>place-&gt;Собор</li>
+		<li>place-&gt;Печера</li>
+		<li>place-&gt;Цитадель</li>
+		<li>place-&gt;Місто</li>
+		<li>place-&gt;Колізей</li>
+		<li>place-&gt;Колонія</li>
+		<li>place-&gt;Глибини</li>
+		<li>place-&gt;Пустеля</li>
+		<li>place-&gt;Ліфт</li>
+		<li>place-&gt;Фабрика</li>
+		<li>place-&gt;Фестиваль</li>
+		<li>place-&gt;Фортеця</li>
+		<li>place-&gt;Поляна</li>
+		<li>place-&gt;Кладовище</li>
+		<li>place-&gt;Теплиця</li>
+		<li>place-&gt;Гай</li>
+		<li>place-&gt;Гавань</li>
+		<li>place-&gt;Серце</li>
+		<li>place-&gt;Ульй</li>
+		<li>place-&gt;Лікарня</li>
+		<li>place-&gt;Острів</li>
+		<li>place-&gt;Джунглі</li>
+		<li>place-&gt;Трудовий табір</li>
+		<li>place-&gt;Лабораторія</li>
+		<li>place-&gt;Лабіринт</li>
+		<li>place-&gt;Стартовий майданчик</li>
+		<li>place-&gt;Бібліотека</li>
+		<li>place-&gt;Маяк</li>
+		<li>place-&gt;Особняк</li>
+		<li>place-&gt;Маєток</li>
+		<li>place-&gt;Ринок</li>
+		<li>place-&gt;Шахта</li>
+		<li>place-&gt;Монастир</li>
+		<li>place-&gt;Гора</li>
+		<li>place-&gt;Нексус</li>
+		<li>place-&gt;Оаза</li>
+		<li>place-&gt;Обсерваторія</li>
+		<li>place-&gt;Сад</li>
+		<li>place-&gt;Форпост</li>
+		<li>place-&gt;Палац</li>
+		<li>place-&gt;Плато</li>
+		<li>place-&gt;В'язниця</li>
+		<li>place-&gt;Переробний завод</li>
+		<li>place-&gt;Курорт</li>
+		<li>place-&gt;Прірва</li>
+		<li>place-&gt;Руїни</li>
+		<li>place-&gt;Святилище</li>
+		<li>place-&gt;Школа</li>
+		<li>place-&gt;Поселення</li>
+		<li>place-&gt;Корабель</li>
+		<li>place-&gt;Душа</li>
+		<li>place-&gt;Космічна станція</li>
+		<li>place-&gt;Космопорт</li>
+		<li>place-&gt;Вежа</li>
+		<li>place-&gt;Болото</li>
+		<li>place-&gt;Таверна</li>
+		<li>place-&gt;Храм</li>
+		<li>place-&gt;Місто</li>
+		<li>place-&gt;Тундра</li>
+		<li>place-&gt;Університет</li>
+		<li>place-&gt;Село</li>
+		<li>place-&gt;Вулкан</li>
+		<li>place-&gt;Склад</li>
+		<li>place-&gt;Вирвані землі</li>
+		<li>place-&gt;Дикість</li>
+		<li>place-&gt;Зоопарк</li>
+		<li>story-&gt;Пригода</li>
+		<li>story-&gt;Пригоди</li>
+		<li>story-&gt;Алегорія</li>
+		<li>story-&gt;Анехдот</li>
+		<li>story-&gt;Аннали</li>
+		<li>story-&gt;Балад</li>
+		<li>story-&gt;Біографія</li>
+		<li>story-&gt;Глави</li>
+		<li>story-&gt;Хроніка</li>
+		<li>story-&gt;Хроніки</li>
+		<li>story-&gt;Хронологія</li>
+		<li>story-&gt;Комедія</li>
+		<li>story-&gt;Конспект</li>
+		<li>story-&gt;Збірка</li>
+		<li>story-&gt;Діалог</li>
+		<li>story-&gt;Щоденник</li>
+		<li>story-&gt;Дискурс</li>
+		<li>story-&gt;Драма</li>
+		<li>story-&gt;Сон</li>
+		<li>story-&gt;Енігма</li>
+		<li>story-&gt;Епопея</li>
+		<li>story-&gt;Осяяння</li>
+		<li>story-&gt;Послання</li>
+		<li>story-&gt;Притча</li>
+		<li>story-&gt;Притчі</li>
+		<li>story-&gt;Казка</li>
+		<li>story-&gt;Фантазія</li>
+		<li>story-&gt;Фентезі</li>
+		<li>story-&gt;Фентезі</li>
+		<li>story-&gt;Художня література</li>
+		<li>story-&gt;Фольклор</li>
+		<li>story-&gt;Історія</li>
+		<li>story-&gt;Уява</li>
+		<li>story-&gt;Уявлення</li>
+		<li>story-&gt;Проникливість</li>
+		<li>story-&gt;Записки</li>
+		<li>story-&gt;Журнал</li>
+		<li>story-&gt;Подорож</li>
+		<li>story-&gt;Спадщина</li>
+		<li>story-&gt;Легенда</li>
+		<li>story-&gt;Легенди</li>
+		<li>story-&gt;Література</li>
+		<li>story-&gt;Журнал (облік)</li>
+		<li>story-&gt;Мемуар</li>
+		<li>story-&gt;Мемуари</li>
+		<li>story-&gt;Спогади</li>
+		<li>story-&gt;Розум</li>
+		<li>story-&gt;Музичний</li>
+		<li>story-&gt;Роздуми</li>
+		<li>story-&gt;Міф</li>
+		<li>story-&gt;Міфологія</li>
+		<li>story-&gt;Міфос</li>
+		<li>story-&gt;Оповідання</li>
+		<li>story-&gt;Розповідь</li>
+		<li>story-&gt;Роман</li>
+		<li>story-&gt;Спостереження</li>
+		<li>story-&gt;Ода</li>
+		<li>story-&gt;Сторінки</li>
+		<li>story-&gt;Статті</li>
+		<li>story-&gt;Притча</li>
+		<li>story-&gt;Проза</li>
+		<li>story-&gt;Спогади</li>
+		<li>story-&gt;Перерахування</li>
+		<li>story-&gt;Роздуми</li>
+		<li>story-&gt;Роздуми (мн.)</li>
+		<li>story-&gt;Спогади</li>
+		<li>story-&gt;Одкровення</li>
+		<li>story-&gt;Рапсодія</li>
+		<li>story-&gt;Сага</li>
+		<li>story-&gt;Наративи</li>
+		<li>story-&gt;Сценарій</li>
+		<li>story-&gt;Ескіз</li>
+		<li>story-&gt;Ескізи</li>
+		<li>story-&gt;Історія</li>
+		<li>story-&gt;Оповідь</li>
+		<li>story-&gt;Оповіді</li>
+		<li>story-&gt;Завіт</li>
+		<li>story-&gt;Свідчення</li>
+		<li>story-&gt;Трагедія</li>
+		<li>story-&gt;Шана</li>
+		<li>story-&gt;Вірш</li>
+		<li>story-&gt;Обсяг</li>
+		<li>story-&gt;Каприз</li>
+	</Namer_Novel.rulePack.rulesStrings>
+	<Namer_Schematic.rulePack.rulesStrings>
+		<li>title-&gt;Дизайн [subject_primary]</li>
+		<li>title-&gt;Нотатки про [subject_primary]</li>
+		<li>title-&gt;Прорив у [subject_primary]</li>
+		<li>title-&gt;Дослідження в [subject_primary]</li>
+		<li>title-&gt;Нові застосування для [subject_primary]</li>
+		<li>title-&gt;Розуміння [subject_primary]</li>
+		<li>title-&gt;Принципи [subject_primary]</li>
+		<li>title-&gt;Основи [subject_primary]</li>
+		<li>title-&gt;[subject_primary]: Частина [volNumeral]</li>
+		<li>title-&gt;[subject_primary] Т. [volNumeral]</li>
+		<li>title-&gt;[randAdjective] [subject_primary]</li>
+		<li>title-&gt;[randAdjective] [subject_primary] Т. [volNumeral]</li>
+		<li>title-&gt;[maybe_authored_title]</li>
+		<li>title(has_subject_secondary==true)-&gt;[studiesStart] [subject_primary] у секторі [subject_secondary]</li>
+		<li>title-&gt;[studiesStart] [subject_primary] після [lifeEvent]</li>
+		<li>title-&gt;[studiesStart] [subject_primary]: [anecdotes]</li>
+		<li>title-&gt;[studiesStart] [subject_primary]: а [randAdjective] [discussionNoun]</li>
+		<li>title-&gt;[randAdjective] [subject_primary] [referenceType]</li>
+		<li>title-&gt;[referenceType] з [randAdjective] [subject_primary], Т. [volNumeral]</li>
+		<li>title-&gt;[studiesStart] [randAdjective] [subject_primary], Т. [volNumeral]</li>
+		<li>title-&gt;[referenceType] з [studiesStart] [randAdjective] [subject_primary]</li>
+		<li>title-&gt;[lifeEvent] [discussionNoun] та [subject_primary]</li>
+		<li>studiesStart-&gt;Дослідження у</li>
+		<li>studiesStart-&gt;Основи</li>
+		<li>studiesStart-&gt;Управління</li>
+		<li>studiesStart-&gt;Історії</li>
+		<li>studiesStart-&gt;Працювати в</li>
+		<li>studiesStart-&gt;Представлення</li>
+		<li>studiesStart-&gt;Виживання</li>
+		<li>studiesStart-&gt;Досягнення в</li>
+		<li>studiesStart-&gt;Застосування</li>
+		<li>studiesStart-&gt;Формування майбутнього</li>
+		<li>studiesStart-&gt;Документування</li>
+		<li>referenceType-&gt;Енциклопедія</li>
+		<li>referenceType-&gt;Словник</li>
+		<li>referenceType-&gt;Альманах</li>
+		<li>referenceType-&gt;Реєстр</li>
+		<li>referenceType-&gt;Аннали</li>
+		<li>referenceType-&gt;Запис</li>
+		<li>referenceType-&gt;Посібник</li>
+		<li>referenceType-&gt;Хроніка</li>
+		<li>referenceType-&gt;Ментор</li>
+		<li>referenceType-&gt;Набір інструментів</li>
+		<li>anecdotes-&gt;думки</li>
+		<li>anecdotes-&gt;анекдоти</li>
+		<li>anecdotes-&gt;народні казки</li>
+		<li>anecdotes-&gt;чутки</li>
+		<li>anecdotes-&gt;історії</li>
+		<li>anecdotes-&gt;оповідання</li>
+		<li>discussionNoun-&gt;обговорення</li>
+		<li>discussionNoun-&gt;дебати</li>
+		<li>discussionNoun-&gt;дискурс</li>
+		<li>discussionNoun-&gt;діалог</li>
+		<li>discussionNoun-&gt;діалектика</li>
+		<li>discussionNoun-&gt;дослідження</li>
+		<li>discussionNoun-&gt;консультація</li>
+		<li>discussionNoun-&gt;суперечка</li>
+		<li>lifeEvent-&gt;травма</li>
+		<li>lifeEvent-&gt;клонування</li>
+		<li>lifeEvent-&gt;травма</li>
+		<li>lifeEvent-&gt;розділення</li>
+		<li>lifeEvent-&gt;приземлення</li>
+		<li>lifeEvent-&gt;революція</li>
+		<li>lifeEvent-&gt;заклик архотеху</li>
+		<li>lifeEvent-&gt;Горакс</li>
+		<li>lifeEvent-&gt;пологі</li>
+		<li>lifeEvent-&gt;нещасний випадок</li>
+		<li>lifeEvent-&gt;злиття плоті</li>
+		<li>lifeEvent-&gt;смертний відпочинок</li>
+		<li>lifeEvent-&gt;повстання</li>
+		<li>lifeEvent-&gt;химера</li>
+		<li>lifeEvent-&gt;мрія</li>
+		<li>lifeEvent-&gt;ріперфолл</li>
+		<li>lifeEvent-&gt;лоботомія</li>
+		<li>lifeEvent-&gt;архіт інфекція</li>
+		<li>volNumeral-&gt;I</li>
+		<li>volNumeral-&gt;II</li>
+		<li>volNumeral-&gt;III</li>
+		<li>volNumeral-&gt;IV</li>
+		<li>volNumeral-&gt;V</li>
+		<li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=2)-&gt;[titleTwoSubjects]</li>
+		<li>titleTwoSubjects-&gt;Вступ до [subjectsTuple]</li>
+		<li>titleTwoSubjects-&gt;Аналіз [subjectsTuple]</li>
+		<li>maybe_authored_title-&gt;[author_gen]</li>
+		<li>author_gen-&gt;[ANYPAWN_nameIndef]'s Дослідження</li>
+		<li>author_gen-&gt;[ANYPAWN_nameIndef]'s Нотатки</li>
+		<li>author_gen-&gt;[ANYPAWN_nameIndef]'s Семінари</li>
+		<li>maybe_authored_title(length_subject_primary[less_than]20,p=2)-&gt;[authored_title_gen]</li>
+		<li>maybe_authored_title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[authored_title_gen_two]</li>
+		<li>authored_title_gen-&gt;[ANYPAWN_nameIndef]'s Посібник до [subject_primary]</li>
+		<li>authored_title_gen-&gt;[ANYPAWN_nameIndef]'s Вступ до [subject_primary]</li>
+		<li>authored_title_gen_two-&gt;[ANYPAWN_nameIndef]'s Посібник з [subjectsTuple]</li>
+		<li>authored_title_gen_two-&gt;[ANYPAWN_nameIndef]'s Вступ до [subjectsTuple]</li>
+		<li>subjectsTuple(has_subject_secondary==true,p=2)-&gt;[subject_primary] та [subject_secondary]</li>
+		<li>subjectsTuple(has_subject_secondary==true)-&gt;[subject_secondary] та [randTheme]</li>
+		<li>subjectsTuple-&gt;[subject_primary] та [randTheme]</li>
+		<li>randAdjective-&gt;Базовий</li>
+		<li>randAdjective-&gt;Найкращий</li>
+		<li>randAdjective-&gt;Блискучий світ</li>
+		<li>randAdjective-&gt;Середньовічний</li>
+		<li>randAdjective-&gt;Архаїчний</li>
+		<li>randAdjective-&gt;Яскравий</li>
+		<li>randAdjective-&gt;Сутінковий</li>
+		<li>randAdjective-&gt;Світ смерті</li>
+		<li>randAdjective-&gt;Гротескний</li>
+		<li>randAdjective-&gt;Могильний</li>
+		<li>randAdjective-&gt;Святий</li>
+		<li>randAdjective-&gt;Найтемніший</li>
+		<li>randAdjective-&gt;Підземний світ</li>
+		<li>randAdjective-&gt;Примітивний</li>
+		<li>randAdjective-&gt;Виживання</li>
+		<li>randAdjective-&gt;Стігіанський</li>
+		<li>randAdjective-&gt;Сумний</li>
+		<li>randAdjective-&gt;Примарний</li>
+		<li>randAdjective-&gt;Таємничий</li>
+		<li>randAdjective-&gt;Проклятий</li>
+		<li>randTheme-&gt;інженерія</li>
+		<li>randTheme-&gt;фольклор</li>
+		<li>randTheme-&gt;наукова фантастика</li>
+		<li>randTheme-&gt;поради для виживання</li>
+		<li>randTheme-&gt;ободок</li>
+		<li>randTheme-&gt;аутофагія</li>
+		<li>randTheme-&gt;віра</li>
+		<li>randTheme-&gt;права</li>
+		<li>randTheme-&gt;етика</li>
+	</Namer_Schematic.rulePack.rulesStrings>
+	<Namer_TextBook.rulePack.rulesStrings>
+		<li>title-&gt;[titleBasic]</li>
+		<li>title(p=2)-&gt;[titleAuthored]</li>
+		<li>title(p=2)-&gt;[titleAuthoredNoSubject]</li>
+		<li>title(length_subject_primary[less_than]20,p=4)-&gt;[titleAuthoredOneSubject]</li>
+		<li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[titleBasicTwoSubjects]</li>
+		<li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[titleAuthoredTwoSubjects]</li>
+		<li>titleBasic(p=6)-&gt;[randAdjective] [subject_primary]</li>
+		<li>titleBasic(p=6)-&gt;[randNoun] і [subject_primary]</li>
+		<li>titleBasic-&gt;Уроки в [subject_primary]</li>
+		<li>titleBasic-&gt;Мислення про [subject_primary]</li>
+		<li>titleBasic-&gt;Посібник до [subject_primary]</li>
+		<li>titleBasic-&gt;Вступ до [subject_primary]</li>
+		<li>titleBasic-&gt;Короткий курс про [subject_primary]</li>
+		<li>titleBasic-&gt;Основи [subject_primary]</li>
+		<li>titleBasic-&gt;Майстерність у [subject_primary]</li>
+		<li>titleBasic-&gt;Основи [subject_primary]</li>
+		<li>titleBasic-&gt;Навігація [subject_primary]</li>
+		<li>titleBasic-&gt;Ключові поняття в [subject_primary]</li>
+		<li>titleBasic-&gt;Мистецтво [subject_primary]</li>
+		<li>titleBasic-&gt;Майстер-клас: [subject_primary]</li>
+		<li>titleBasic-&gt;Розшифрування [subject_primary]</li>
+		<li>titleBasic-&gt;Передові техніки в [subject_primary]</li>
+		<li>titleBasic-&gt;Розкриття [subject_primary]</li>
+		<li>titleBasic-&gt;Практичний посібник з [subject_primary]</li>
+		<li>titleBasic-&gt;Дослідження [subject_primary]</li>
+		<li>titleBasic-&gt;Поради професіоналів: [subject_primary]</li>
+		<li>titleBasic-&gt;Розуміння [subject_primary]</li>
+		<li>titleBasic-&gt;Подорож крізь [subject_primary]</li>
+		<li>titleBasic-&gt;Шлях [subject_primary]</li>
+		<li>titleBasic-&gt;Інсайти в [subject_primary]</li>
+		<li>titleBasic-&gt;Розплутування [subject_primary]</li>
+		<li>titleBasic-&gt;Секрети [subject_primary]</li>
+		<li>titleBasic-&gt;Оволодіння [subject_primary]</li>
+		<li>titleBasic-&gt;Глибоке вивчення [subject_primary]</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Дослідження</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s [randAdjective] Дослідження</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Щоденник</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Хроніки</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Мемуари</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Журнал</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Роздуми</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Пригоди</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Роздуми</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Дослідження</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Свідчення</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Одісея</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Подорож</li>
+		<li>titleAuthoredNoSubject-&gt;Життя [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Історія [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Спадщина [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Пригоди [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Щоденники [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Мандри [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Роздуми [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Свідчення [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Хроніки [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredNoSubject-&gt;Мемуари [ANYPAWN_nameIndef]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef] про [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Довідник з [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Вступ до [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef] Досліджує [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Погляди на [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Посібник з [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Перспективи на [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Керівництво для [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Аналіз [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Підхід до [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Відкриття в [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Роздуми про [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Дослідження [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Розслідування щодо [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Дослідження на тему [subject_primary]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef] про [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Посібник з [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Вступ до [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef] Досліджує [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Погляди на [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Посібник з [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Перспективи щодо [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Довідник для [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Аналіз [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Підхід до [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Відкриття в [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Роздуми про [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Дослідження [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Розслідування [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Дослідження з [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;[subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Вступ до [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Найкраще з [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Поєднання [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Уроки з [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Роздуми про [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Посібник до [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Вступ до [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Основи [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Необхідне для [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Майстерність у [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Основи [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Навігація [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Ключові поняття в [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Мистецтво [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Майстер-клас: [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Розшифрування [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Просунуті методи в [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Відкриття [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Практичний посібник до [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Дослідження [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Професійні поради: [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Розуміння [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Подорож через [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Шлях [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Уявлення про [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Розкриття [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Таємниць [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Оволодіння [subjectsTuple]</li>
+		<li>titleBasicTwoSubjects-&gt;Глибоке вивчення [subjectsTuple]</li>
+		<li>subjectsTuple(has_subject_secondary==true,p=6)-&gt;[subject_primary] та [subject_secondary]</li>
+		<li>subjectsTuple-&gt;[subject_secondary], [subject_primary], та [randTheme]</li>
+		<li>subjectsTuple-&gt;[subject_primary] та [randTheme]</li>
+		<li>randNoun-&gt;Смерть</li>
+		<li>randNoun-&gt;Життя</li>
+		<li>randNoun-&gt;Любов</li>
+		<li>randNoun-&gt;Зростання</li>
+		<li>randNoun-&gt;Сміливість</li>
+		<li>randNoun-&gt;Мудрість</li>
+		<li>randNoun-&gt;Здоров'я</li>
+		<li>randNoun-&gt;Бумалопи</li>
+		<li>randNoun-&gt;Пірати</li>
+		<li>randAdjective-&gt;Базовий</li>
+		<li>randAdjective-&gt;Ефективний</li>
+		<li>randAdjective-&gt;Замислений</li>
+		<li>randAdjective-&gt;Вражаючий</li>
+		<li>randAdjective-&gt;Неряшливий</li>
+		<li>randAdjective-&gt;Поганий</li>
+		<li>randAdjective-&gt;Добрий</li>
+		<li>randAdjective-&gt;Сяючий світ</li>
+		<li>randAdjective-&gt;Сільський</li>
+		<li>randAdjective-&gt;Середньовічний</li>
+		<li>randAdjective-&gt;Натхненний</li>
+		<li>randAdjective-&gt;Здоровий</li>
+		<li>randAdjective-&gt;Злочинний</li>
+		<li>randAdjective-&gt;Хаотичний</li>
+		<li>randAdjective-&gt;Смішний</li>
+		<li>randTheme-&gt;знання</li>
+		<li>randTheme-&gt;самовдосконалення</li>
+		<li>randTheme-&gt;розуміння</li>
+	</Namer_TextBook.rulePack.rulesStrings>
+</LanguageData>

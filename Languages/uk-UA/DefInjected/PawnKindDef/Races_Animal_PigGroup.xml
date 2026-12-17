@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Chinchilla.label>шиншила</Chinchilla.label>
+	<Deer.label>олень</Deer.label>
+	<Deer.labelFemale>лань</Deer.labelFemale>
+	<Deer.labelMale>козак</Deer.labelMale>
+	<Deer.labelPlural>олень</Deer.labelPlural>
+	<Gazelle.label>газель</Gazelle.label>
+	<Ibex.label>козерог</Ibex.label>
+	<Ibex.labelFemale>козерог лань</Ibex.labelFemale>
+	<Ibex.labelMale>козерог баран</Ibex.labelMale>
+	<Ibex.labelPlural>козезь</Ibex.labelPlural>
+	<Pig.label>свиня</Pig.label>
+	<Pig.labelFemale>свиноматка</Pig.labelFemale>
+	<Pig.lifeStages.piglet.label>п'ятачок</Pig.lifeStages.piglet.label>
+	<WildBoar.label>дикий кабан</WildBoar.label>
+</LanguageData>

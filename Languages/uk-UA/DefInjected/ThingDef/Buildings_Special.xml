@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<InfiniteChemreactor.label>нескінченний хімреактор</InfiniteChemreactor.label>
+	<InfiniteChemreactor.description>Повільно виробляє хімпаливо за допомогою складного ряду хімічних реакцій, використовуючи атоми, видобуті з повітря.</InfiniteChemreactor.description>
+	<PsychicEmanator.label>психічний випромінювач</PsychicEmanator.label>
+	<PsychicEmanator.description>Старовинний пристрій, який створює заспокійливе психічне поле навколо себе. Це покращує настрій у будь-кого поблизу. Працює через стіни.</PsychicEmanator.description>
+	<VanometricPowerCell.label>ванометрична енергетична комірка</VanometricPowerCell.label>
+	<VanometricPowerCell.description>Генерує безкоштовну енергію назавжди, без використання палива. Ця технологія розроблена архотехами і перевищує можливості навіть більшості суспільств з блискучих світів. Хоча ніхто точно не знає, як вона працює, вчені вважають, що вона якось отримує енергію безпосередньо з коливань квантової піни.</VanometricPowerCell.description>
+</LanguageData>

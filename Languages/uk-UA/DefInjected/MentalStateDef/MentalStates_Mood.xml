@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BedroomTantrum.label>істерика</BedroomTantrum.label>
+	<BedroomTantrum.baseInspectLine>Психічний стан: Істерика</BedroomTantrum.baseInspectLine>
+	<BedroomTantrum.beginLetter>{0} влаштовує істерику.\n\n[PAWN_pronoun] збирається трощити речі в [PAWN_possessive] кімната.</BedroomTantrum.beginLetter>
+	<BedroomTantrum.recoveryMessage>{0} більше не має істерики.</BedroomTantrum.recoveryMessage>
+	<Berserk.label>берсерк</Berserk.label>
+	<Berserk.baseInspectLine>Психічний стан: Берсерк</Berserk.baseInspectLine>
+	<Berserk.beginLetter>{0} зійшов з розуму.\n\n[PAWN_pronoun] нападе на будь-кого [PAWN_pronoun]</Berserk.beginLetter>
+	<Berserk.recoveryMessage>{0} прийшов до кінця.</Berserk.recoveryMessage>
+	<BerserkPermanent.label>берсерк</BerserkPermanent.label>
+	<BerserkPermanent.baseInspectLine>Психічний стан: Берсерк</BerserkPermanent.baseInspectLine>
+	<BerserkPermanent.beginLetter>{0} скажений. \n\n[PAWN_pronoun] нападе на будь-кого, кого [PAWN_pronoun] бачить.</BerserkPermanent.beginLetter>
+	<BerserkPermanent.recoveryMessage>{0} озвірів кінець.</BerserkPermanent.recoveryMessage>
+	<Binging_DrugExtreme.label>зловживання наркотиками</Binging_DrugExtreme.label>
+	<Binging_DrugExtreme.baseInspectLine>Психічний стан: з’їдання {0}</Binging_DrugExtreme.baseInspectLine>
+	<Binging_DrugMajor.label>зловживання наркотиками</Binging_DrugMajor.label>
+	<Binging_DrugMajor.baseInspectLine>Психічний стан: з’їдання {0}</Binging_DrugMajor.baseInspectLine>
+	<Binging_Food.label>з’їдання</Binging_Food.label>
+	<Binging_Food.baseInspectLine>Психічний стан: з’їдання</Binging_Food.baseInspectLine>
+	<Binging_Food.beginLetter>{0} з’їдання з їжі.</Binging_Food.beginLetter>
+	<Binging_Food.beginLetterLabel>їжа випивка</Binging_Food.beginLetterLabel>
+	<Binging_Food.recoveryMessage>{0} більше не харчується їжею.</Binging_Food.recoveryMessage>
+	<CorpseObsession.label>одержимість трупом</CorpseObsession.label>
+	<CorpseObsession.baseInspectLine>Психічний стан: одержимість трупом</CorpseObsession.baseInspectLine>
+	<CorpseObsession.beginLetter>{0} увірвався всередину і став одержимий трупами.\n\n[PAWN_pronoun] збирається знайти труп і представити його всім див.</CorpseObsession.beginLetter>
+	<CorpseObsession.recoveryMessage>{0} більше не має одержимості трупом.</CorpseObsession.recoveryMessage>
+	<FireStartingSpree.label>пожежа, яка починається</FireStartingSpree.label>
+	<FireStartingSpree.baseInspectLine>Психічний стан: Пожежа, що починається</FireStartingSpree.baseInspectLine>
+	<FireStartingSpree.beginLetter>{0}, займається пожежею.\n\n[PAWN_pronoun] деякий час блукатиме, випадково починаючи пожежі.</FireStartingSpree.beginLetter>
+	<FireStartingSpree.recoveryMessage>{0} більше не займається пожежею.</FireStartingSpree.recoveryMessage>
+	<GiveUpExit.label>здатися і залишити</GiveUpExit.label>
+	<GiveUpExit.baseInspectLine>Психічний стан: здатися і залишити</GiveUpExit.baseInspectLine>
+	<GiveUpExit.beginLetter>{0} відмовився від цієї спільноти.\n\n[PAWN_pronoun] вирішив піти та шукати кращого життя деінде. Ви можете спробувати заарештувати [PAWN_objective], коли [PAWN_pronoun] піде. В іншому випадку ви все одно можете побачити [PAWN_objective] колись знову.</GiveUpExit.beginLetter>
+	<GiveUpExit.beginLetterLabel>здався</GiveUpExit.beginLetterLabel>
+	<GiveUpExit.recoveryMessage>{0} передумав і повертається до колонії.</GiveUpExit.recoveryMessage>
+	<InsultingSpree.label>образливий розгул</InsultingSpree.label>
+	<InsultingSpree.baseInspectLine>Психічний стан: образливий розгул</InsultingSpree.baseInspectLine>
+	<InsultingSpree.beginLetter>{0} на образливому \n\n[PAWN_pronoun] блукатиме, випадково ображаючи інших.</InsultingSpree.beginLetter>
+	<InsultingSpree.recoveryMessage>{0} більше не ображає.</InsultingSpree.recoveryMessage>
+	<Jailbreaker.label>спонукання в'язня до втечі</Jailbreaker.label>
+	<Jailbreaker.baseInspectLine>Психічний стан: у втечі</Jailbreaker.baseInspectLine>
+	<Jailbreaker.beginLetter>{0} стався психічний зрив і він збирається спонукати в'язнів до втечі.</Jailbreaker.beginLetter>
+	<Jailbreaker.beginLetterLabel>втеча з в'язниці</Jailbreaker.beginLetterLabel>
+	<Jailbreaker.recoveryMessage>{0} більше не спонукає в'язнів до втечі.</Jailbreaker.recoveryMessage>
+	<MurderousRage.label>вбивча лють</MurderousRage.label>
+	<MurderousRage.baseInspectLine>Психічний стан: вбивчий лють</MurderousRage.baseInspectLine>
+	<MurderousRage.beginLetter>{0} впав у вбивчу лють.\n\n[PAWN_pronoun] вирішив убити {1}.</MurderousRage.beginLetter>
+	<MurderousRage.recoveryMessage>{0} більше не перебуває у вбивчій люті.</MurderousRage.recoveryMessage>
+	<SadisticRage.label>садистська лють</SadisticRage.label>
+	<SadisticRage.baseInspectLine>Психічний стан: садистський лють</SadisticRage.baseInspectLine>
+	<SadisticRage.beginLetter>{0} впала в садистську лють.\n\n[PAWN_pronoun] збирається вилити [PAWN_possessive] злість на в'язнів.</SadisticRage.beginLetter>
+	<SadisticRage.recoveryMessage>{0} більше не перебуває в садистській люті.</SadisticRage.recoveryMessage>
+	<Slaughterer.label>бійник</Slaughterer.label>
+	<Slaughterer.baseInspectLine>Психічний стан: Slaughterer</Slaughterer.baseInspectLine>
+	<Slaughterer.beginLetter>{0} пережив психічний зрив і збирається виплеснути [PAWN_possessive] гнів на ваших тварин.</Slaughterer.beginLetter>
+	<Slaughterer.recoveryMessage>{0} більше не вбиває випадкових тварин.</Slaughterer.recoveryMessage>
+	<Tantrum.label>істерика</Tantrum.label>
+	<Tantrum.baseInspectLine>Психічний стан: Істерика</Tantrum.baseInspectLine>
+	<Tantrum.beginLetter>{0} має істерику.\n\n[PAWN_pronoun] буде розбити випадкові меблі, предмети та конструкції.</Tantrum.beginLetter>
+	<Tantrum.recoveryMessage>{0} більше не впадає в істерику.</Tantrum.recoveryMessage>
+	<TargetedInsultingSpree.label>образливий розгул</TargetedInsultingSpree.label>
+	<TargetedInsultingSpree.baseInspectLine>Психічний стан: Образливий розгул проти {0}</TargetedInsultingSpree.baseInspectLine>
+	<TargetedInsultingSpree.beginLetter>{0} фіксував лють [PAWN_possessive] на {1}.\n\n[PAWN_pronoun] слідуватиме за {1}, викидаючи образи.</TargetedInsultingSpree.beginLetter>
+	<TargetedTantrum.label>істерика</TargetedTantrum.label>
+	<TargetedTantrum.baseInspectLine>Психічний стан: Істерика</TargetedTantrum.baseInspectLine>
+	<TargetedTantrum.beginLetter>{0} влаштовує істерику.\n\n[PAWN_pronoun] збирається знищити {1}.</TargetedTantrum.beginLetter>
+	<TargetedTantrum.recoveryMessage>{0} більше не влаштовує істерику.</TargetedTantrum.recoveryMessage>
+	<Wander_OwnRoom.label>сидить на самоті</Wander_OwnRoom.label>
+	<Wander_OwnRoom.baseInspectLine>Психічний стан: ховається в кімнаті</Wander_OwnRoom.baseInspectLine>
+	<Wander_OwnRoom.beginLetter>{0} ховається в [PAWN_possessive] кімнаті.</Wander_OwnRoom.beginLetter>
+	<Wander_OwnRoom.beginLetterLabel>ховатися в кімнаті</Wander_OwnRoom.beginLetterLabel>
+	<Wander_OwnRoom.recoveryMessage>{0} більше не ховається в [PAWN_possessive] кімната.</Wander_OwnRoom.recoveryMessage>
+	<Wander_Psychotic.label>блукання в психозі</Wander_Psychotic.label>
+	<Wander_Psychotic.baseInspectLine>Психічний стан: Психотичний блукання</Wander_Psychotic.baseInspectLine>
+	<Wander_Psychotic.beginLetter>{0} блукає в психотичному стані.</Wander_Psychotic.beginLetter>
+	<Wander_Psychotic.beginLetterLabel>ошелешення</Wander_Psychotic.beginLetterLabel>
+	<Wander_Psychotic.recoveryMessage>{0} більше не блукає в психотичному стані.</Wander_Psychotic.recoveryMessage>
+	<Wander_Psychotic_Short.label>блукання в психозі</Wander_Psychotic_Short.label>
+	<Wander_Psychotic_Short.baseInspectLine>Психічний стан: Психотичний блукання</Wander_Psychotic_Short.baseInspectLine>
+	<Wander_Psychotic_Short.beginLetter>{0} блукає навколо в психотичному стані.</Wander_Psychotic_Short.beginLetter>
+	<Wander_Psychotic_Short.beginLetterLabel>ошелешення</Wander_Psychotic_Short.beginLetterLabel>
+	<Wander_Psychotic_Short.recoveryMessage>{0} більше не блукає в психотичному стані.</Wander_Psychotic_Short.recoveryMessage>
+	<Wander_Sad.label>сумне блукання</Wander_Sad.label>
+	<Wander_Sad.baseInspectLine>Психічний стан: Сумне блукання</Wander_Sad.baseInspectLine>
+	<Wander_Sad.beginLetter>{0} зламався і бродить у смутку.</Wander_Sad.beginLetter>
+	<Wander_Sad.beginLetterLabel>сумне блукання</Wander_Sad.beginLetterLabel>
+	<Wander_Sad.recoveryMessage>{0} більше не блукає в смуток.</Wander_Sad.recoveryMessage>
+</LanguageData>

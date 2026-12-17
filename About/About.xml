@@ -2,13 +2,17 @@
 <ModMetaData>
 	<name>Latte Night Starter</name>
 	<author>Latte Night Studio</author>
-	<url>https://github.com/Latte-Night-Studio/RimWorldA4</url>
-	<targetVersion>Alpha 4</targetVersion>
-	<description>A small, ready-to-build foundation mod for RimWorld Alpha 4 (0.4.460), with a full Ukrainian localization.
+	<packageId>LatteNightStudio.LatteNightStarter</packageId>
+	<modVersion>1.0.0</modVersion>
+	<url>https://github.com/Latte-Night-Studio/LatteNightRimWorld</url>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>A small, ready-to-build foundation mod for RimWorld 1.7, with a full Ukrainian localization.
 
-Includes real multi-storey stairs, a decorative building, research projects, the Royal bed and Blasting charge examples ported from the vanilla sample mods, custom textures, language injection, and packaging scripts. Use it as a starting point for your own Alpha 4 mod.
+Includes real multi-storey stairs, a decorative banner, research projects, and the Royal bed and Blasting charge examples ported from the classic vanilla sample mods. Custom textures, a complete interface and def translation, and packaging scripts are included. Use it as a starting point for your own 1.7 mod.
 
-Multi-storey stairs save each storey as a separate map under the colony's save folder, move nearby colonists between levels, and keep the lower floors intact. Only the active storey ticks at a time, just like the rest of Alpha 4. The multi-storey system is experimental; keep backups of important saves.
+Multi-storey stairs create a real pocket map for every storey. The new storey copies the terrain, foundations, paint, roofs, walls, doors and natural rock of the one below, and is saved together with the colony. Stairs move nearby free colonists up or down and switch the camera to the new storey. The multi-storey system is experimental; keep backups of important saves.
 
-Ukrainian localization covers the interface, Core defs, and this mod's content. Enable the mod, then pick uk-UA in Options - Language.</description>
+The Ukrainian localization covers the interface, Core defs, and all mod content. It was built from the English source, not copied from the official Ukrainian pack. Enable the mod, then pick Ukrainian (Latte Night) in Options - Language.</description>
 </ModMetaData>

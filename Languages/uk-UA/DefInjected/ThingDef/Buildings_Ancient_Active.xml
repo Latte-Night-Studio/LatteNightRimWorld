@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AncientCryptosleepPod.label>давній кріптосонний капсул</AncientCryptosleepPod.label>
+	<AncientCryptosleepPod.description>Одноразова капсула для збереження однієї людини в стані призупиненого анімації. На відміну від криптосну, капсули криптосну можна використовувати лише один раз.</AncientCryptosleepPod.description>
+	<AncientFuelNode.label>давній нестабільний вузол палива</AncientFuelNode.label>
+	<AncientFuelNode.description>Стародавній, нестабільний вузол палива, який колись використовувався для заправки машин паливом. З роками він став нестабільним через відсутність обслуговування.</AncientFuelNode.description>
+	<AncientHermeticCrate.label>герметичний ящик</AncientHermeticCrate.label>
+	<AncientHermeticCrate.description>Самозабезпечений герметично закритий ящик для збереження цінних предметів. Вони можуть довго зберігати свій вміст.</AncientHermeticCrate.description>
+</LanguageData>

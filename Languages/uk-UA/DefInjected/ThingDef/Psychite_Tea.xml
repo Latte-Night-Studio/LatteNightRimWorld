@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<PsychiteTea.label>психітовий чай</PsychiteTea.label>
+	<PsychiteTea.description>Ароматний чай, настоюваний на листях психоїдної рослини. Його вживання викликає легку психітну ейфорію. Цей чай легко виробляти на кулінарних підприємствах, але він може викликати залежність від психіту при занадто частому вживанні.\n\nБагато племен використовують психоїдний чай як щоденний енергетик, так і в рамках соціальних та релігійних ритуалів.</PsychiteTea.description>
+	<PsychiteTea.ingestible.ingestCommandString>Пити {0}</PsychiteTea.ingestible.ingestCommandString>
+	<PsychiteTea.ingestible.ingestReportString>Пиття {0}.</PsychiteTea.ingestible.ingestReportString>
+</LanguageData>

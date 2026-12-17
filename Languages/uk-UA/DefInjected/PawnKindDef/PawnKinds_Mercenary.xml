@@ -1,7 +1,20 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/PawnKindDefs/PawnKinds_Mercenary.xml -->
-  <Mercenary.label>Найманець</Mercenary.label>
-  <MercenarySniper.label>Найманець-снайпер</MercenarySniper.label>
-  <Grenadier.label>Гренадер</Grenadier.label>
+	<Grenadier_Destructive.label>гренадир</Grenadier_Destructive.label>
+	<Grenadier_EMP.label>EMP-гренадир</Grenadier_EMP.label>
+	<Grenadier_Smoke.label>димовий гренадер</Grenadier_Smoke.label>
+	<Mercenary_Elite.label>елітний найманець</Mercenary_Elite.label>
+	<Mercenary_Elite.labelPlural>елітний найманець</Mercenary_Elite.labelPlural>
+	<Mercenary_Elite_Acidifier.label>елітний найманець</Mercenary_Elite_Acidifier.label>
+	<Mercenary_Elite_Acidifier.labelPlural>елітний найманець</Mercenary_Elite_Acidifier.labelPlural>
+	<Mercenary_Gunner.label>найманець-стрілець</Mercenary_Gunner.label>
+	<Mercenary_Gunner_Acidifier.label>найманець-стрілець</Mercenary_Gunner_Acidifier.label>
+	<Mercenary_Heavy.label>важкий найманець</Mercenary_Heavy.label>
+	<Mercenary_Heavy.labelPlural>важкі найманці</Mercenary_Heavy.labelPlural>
+	<Mercenary_Slasher.label>найманець-різач</Mercenary_Slasher.label>
+	<Mercenary_Slasher_Acidifier.label>найманець-різач</Mercenary_Slasher_Acidifier.label>
+	<Mercenary_Sniper.label>найманець-снайпер</Mercenary_Sniper.label>
+	<Mercenary_Sniper_Acidifier.label>найманець-снайпер</Mercenary_Sniper_Acidifier.label>
+	<PirateBoss.label>бос</PirateBoss.label>
+	<PirateBoss.labelPlural>боси</PirateBoss.labelPlural>
 </LanguageData>

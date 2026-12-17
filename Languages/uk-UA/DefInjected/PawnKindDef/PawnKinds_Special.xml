@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Slave.label>раб</Slave.label>
+	<StrangerInBlack.label>незнайомець у чорному</StrangerInBlack.label>
+	<StrangerInBlack.labelFemale>жінка в чорному</StrangerInBlack.labelFemale>
+	<StrangerInBlack.labelMale>людина в чорному</StrangerInBlack.labelMale>
+	<StrangerInBlack.labelPlural>незнайомець у чорному</StrangerInBlack.labelPlural>
+	<WildMan.label>дика людина</WildMan.label>
+	<WildMan.labelFemale>дика жінка</WildMan.labelFemale>
+	<WildMan.labelFemalePlural>дикі жінки</WildMan.labelFemalePlural>
+	<WildMan.labelPlural>дикі чоловіки</WildMan.labelPlural>
+</LanguageData>

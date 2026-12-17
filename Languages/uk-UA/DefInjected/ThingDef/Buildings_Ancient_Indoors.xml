@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AncientBarrel.label>стародавня бочка</AncientBarrel.label>
+	<AncientBarrel.description>Старий, розбитий бочонок, який виглядає так, ніби колись у ньому містилися якісь відходи. Зараз у ньому є лише пляма висохлого осаду.</AncientBarrel.description>
+	<AncientBasicRecharger.label>давній базовий зарядний пристрій</AncientBasicRecharger.label>
+	<AncientBasicRecharger.description>Стародавній базовий зарядний пристрій. Відсутні цінні деталі, а все інше зіпсоване до непридатності.</AncientBasicRecharger.description>
+	<AncientBed.label>стародавнє ліжко</AncientBed.label>
+	<AncientBed.description>Старий, гнилий матрац на іржавій рамі. Хоча він незручний, його ще можна використовувати, але він занадто пошарпаний, щоб його відновити.</AncientBed.description>
+	<AncientCrate.label>стародавній ящик</AncientCrate.label>
+	<AncientCrate.description>Старий, розбитий ящик. Будь-які цінності, які він колись містив, зіпсувалися і стали марними.</AncientCrate.description>
+	<AncientDisplayBank.label>стародавній дисплейний банк</AncientDisplayBank.label>
+	<AncientDisplayBank.description>Древній комп’ютерний інтерфейс. Цінні частини відсутні, а все інше зруйноване до стану марності.</AncientDisplayBank.description>
+	<AncientEquipmentBlocks.label>блоки стародавнього обладнання</AncientEquipmentBlocks.label>
+	<AncientEquipmentBlocks.description>Колекція стародавніх блоків обладнання невідомого призначення. Цінні частини відсутні, а все інше зіпсоване до стану марності.</AncientEquipmentBlocks.description>
+	<AncientGenerator.label>давній генератор</AncientGenerator.label>
+	<AncientGenerator.description>Древній електричний генератор. Його придатні частини були розбиті або пограбовані давно, а решта проржавіла до безкорисності.</AncientGenerator.description>
+	<AncientKitchenSink.label>стародавня кухонна мийка</AncientKitchenSink.label>
+	<AncientKitchenSink.description>Стародавня кухонна мийка з якогось неметалевого матеріалу з волокнистих листів. Вона сильно зруйнована, і немає жодного способу врятувати щось із неї.\n\nЯк вона тут опинилася, мабуть, має довгу історію.</AncientKitchenSink.description>
+	<AncientLamp.label>стародавня лампа</AncientLamp.label>
+	<AncientLamp.description>Стародавня лампа з автономним живленням. Її внутрішнє джерело енергії сильно виснажене, але вона все ще випромінює слабке світло.</AncientLamp.description>
+	<AncientLargeMechGestator.label>давній великий механічний носій</AncientLargeMechGestator.label>
+	<AncientLargeMechGestator.description>Стародавній великий механічний гестатор. Цінні частини відсутні, а все інше зіпсоване до непридатності.</AncientLargeMechGestator.description>
+	<AncientLockerBank.label>стародавній сейфовий банк</AncientLockerBank.label>
+	<AncientLockerBank.description>Старовинна, іржава шафа для зберігання. Усі шафи були примусово відкриті, нічого цінного не залишилось.</AncientLockerBank.description>
+	<AncientMachine.label>стародавня машина</AncientMachine.label>
+	<AncientMachine.description>Великий древній корпус машини, заповнений невідомим механізмом. Цінні деталі відсутні, а все інше зруйноване до непридатності.</AncientMachine.description>
+	<AncientMechDropBeacon.label>давній маяк для скидання мехів</AncientMechDropBeacon.label>
+	<AncientMechDropBeacon.description>Зламаний корпус маяка для висадки меха. Його корисні компоненти відсутні, а корпус зруйнувався після багатьох років.</AncientMechDropBeacon.description>
+	<AncientMechGestator.label>давній механічний носій</AncientMechGestator.label>
+	<AncientMechGestator.description>Стародавній механічний гестатор. Цінні частини відсутні, а все інше зруйноване до непридатності.</AncientMechGestator.description>
+	<AncientMechGestatorTank.label>стародавній механічний чан</AncientMechGestatorTank.label>
+	<AncientMechGestatorTank.description>Стародавній пристрій, здатний створювати нових механоїдів та підтримувати поранених механоїдів під час їх відновлення.</AncientMechGestatorTank.description>
+	<AncientMechGestatorTank.comps.CompMechGestatorTank.triggeredMessage>{0_labelShort} вийшов із механічного резервуара.</AncientMechGestatorTank.comps.CompMechGestatorTank.triggeredMessage>
+	<AncientMicrowave.label>давня мікрохвильова піч</AncientMicrowave.label>
+	<AncientMicrowave.description>Стародавній пристрій для нагрівання їжі. Збите та заржавіле, він тепер повністю марний.\n\nЯк він тут опинився, важко сказати.</AncientMicrowave.description>
+	<AncientMilitaryCrate.label>стародавній військовий ящик</AncientMilitaryCrate.label>
+	<AncientMilitaryCrate.description>Стародавній ящик, що виглядає військово. Він був зламаний давно, а всі цінності, які він колись містив, були викрадені.</AncientMilitaryCrate.description>
+	<AncientOperatingTable.label>стародавній операційний стіл</AncientOperatingTable.label>
+	<AncientOperatingTable.description>Стіл, який колись використовувався для хірургічних операцій. Він давно зіпсувався і тепер марний.</AncientOperatingTable.description>
+	<AncientOven.label>стародавня піч</AncientOven.label>
+	<AncientOven.description>Стародавня піч. Розбита й іржава, тепер повністю марна.\n\nТочно сказати, як вона тут опинилася, важко.</AncientOven.description>
+	<AncientRefrigerator.label>стародавній холодильник</AncientRefrigerator.label>
+	<AncientRefrigerator.description>Стародавній холодильник. Цікаві деталі давно зняли.</AncientRefrigerator.description>
+	<AncientSecurityTurret.label>стародавня охоронна турель</AncientSecurityTurret.label>
+	<AncientSecurityTurret.description>Стародавня, зламана охоронна турель. Цінні частини були або вкрадені, або розбиті.</AncientSecurityTurret.description>
+	<AncientSpacerCrate.label>стародавній контейнер для космонавтів</AncientSpacerCrate.label>
+	<AncientSpacerCrate.description>Стародавня, зламана коробка. Будь-які цінності, які вона колись містила, давно забрали.</AncientSpacerCrate.description>
+	<AncientStandardRecharger.label>стародавній стандартний зарядний пристрій</AncientStandardRecharger.label>
+	<AncientStandardRecharger.description>Стародавній стандартний зарядний пристрій. Цінні деталі відсутні, а все інше зіпсоване й марне.</AncientStandardRecharger.description>
+	<AncientStorageCylinder.label>стародавній циліндр для зберігання</AncientStorageCylinder.label>
+	<AncientStorageCylinder.description>Стародавній пристрій, який схожий на той, що колись зберігав якийсь вид рідини. Цінні деталі відсутні, а все інше зіпсоване й марне.</AncientStorageCylinder.description>
+	<AncientStove.label>стародавня плита</AncientStove.label>
+	<AncientStove.description>Стара плита. Розбита й іржава, тепер повністю марна.</AncientStove.description>
+	<AncientSystemRack.label>стародавня системна стійка</AncientSystemRack.label>
+	<AncientSystemRack.description>Стародавній стійковий блок, заповнений невизначеними пристроями. Цінні деталі відсутні, а все інше зіпсоване до стану марності.</AncientSystemRack.description>
+</LanguageData>

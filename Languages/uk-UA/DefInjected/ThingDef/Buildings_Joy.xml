@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BilliardsTable.label>більярдний стіл</BilliardsTable.label>
+	<BilliardsTable.description>М'який столик з обмежувачами для гри в різні види більярдних ігор. Він тренує вміння стріляти.</BilliardsTable.description>
+	<ChessTable.label>шахова дошка</ChessTable.label>
+	<ChessTable.description>Старовинна гра королів. Забавна на кілька годин час від часу, навіть коли граєш один. Вона розвиває інтелектуальні навички.\n\nДля використання цієї будівлі потрібні сусідні стільці або табурети.</ChessTable.description>
+	<FlatscreenTelevision.label>телевізор з плоским екраном</FlatscreenTelevision.label>
+	<FlatscreenTelevision.description>Високотехнологічний телевізор з плоским екраном, з кришталево чистим зображенням та насиченими кольорами. Приймає трансляції зі стародавніх супутників і всюдисущих карт даних.</FlatscreenTelevision.description>
+	<GameOfUrBoard.label>дошка гри Ур</GameOfUrBoard.label>
+	<GameOfUrBoard.description>Ця захоплююча, але дратівлива настільна гра, що датується 2500 роком до н.е., може гратися однією або двома людьми. Вона тренує інтелектуальні навички.</GameOfUrBoard.description>
+	<HoopstoneRing.label>кільце-обруч</HoopstoneRing.label>
+	<HoopstoneRing.description>Проста стародавня гра, яка грається камінням і великим кільцем у землі. Гравці намагаються кидати каміння крізь кільце з відстані. Це розслаблює і тренує влучність.</HoopstoneRing.description>
+	<HorseshoesPin.label>шпилька підкови</HorseshoesPin.label>
+	<HorseshoesPin.description>Проста древня гра, в яку грають з підковами та великим цвяхом у землі. Гравці кидають підкови, намагаючись, щоб вони впали на цвях. Це розслаблює та тренує навички метання.</HorseshoesPin.description>
+	<MegascreenTelevision.label>телевізор з мегаекраном</MegascreenTelevision.label>
+	<MegascreenTelevision.description>Великий високотехнологічний телевізор. Гігантські, надзвичайно яскраві зображення майже вистрибує з екрану. Дуже розважально. Приймає передачі від древніх супутників та всюдисущих карт даних.</MegascreenTelevision.description>
+	<PokerTable.label>покерний стіл</PokerTable.label>
+	<PokerTable.description>Стіл, призначений для гри в азартні карткові ігри, такі як покер. Чудовий спосіб перевірити свої стратегічні навички і трохи удачі.\n\nДля використання цієї будівлі потрібні сусідні стільці або табурети.</PokerTable.description>
+	<Telescope.label>телескоп</Telescope.label>
+	<Telescope.description>Телескоп для аматорської астрономії. Це розслаблююче хобі для певного типу людей. Можна використовувати тільки на відкритому повітрі.</Telescope.description>
+	<TubeTelevision.label>лампове телебачення</TubeTelevision.label>
+	<TubeTelevision.description>Електронно-променевий трубковий дисплей для показу рухомих зображень з звуком. Навіть на окраїнах світу часто працює старий передавач, який транслює щось хоча б частково цікаве.</TubeTelevision.description>
+</LanguageData>

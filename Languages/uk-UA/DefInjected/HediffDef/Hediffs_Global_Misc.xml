@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Anesthetic.label>анестетик</Anesthetic.label>
+	<Anesthetic.description>Снотворні препарати в крові. Анестетик втрачає свідомість.</Anesthetic.description>
+	<Anesthetic.stages.wearing_off.label>знищення</Anesthetic.stages.wearing_off.label>
+	<Anesthetic.stages.woozy.label>запаморочливий</Anesthetic.stages.woozy.label>
+	<Anesthetic.stages.sedated.label>седація</Anesthetic.stages.sedated.label>
+	<BloodLoss.label>втрата крові</BloodLoss.label>
+	<BloodLoss.description>Зменшення нормального об'єму крові. Незначна крововтрата має відносно легкі наслідки, але коли крововтрата стає серйозною, транспорт кисню сильно порушується, і жертва втрачає здатність рухатися. Надзвичайна втрата крові призводить до смерті.\n\nВтрата крові природно відновлюється з часом, оскільки організм повільно відновлює кровопостачання.</BloodLoss.description>
+	<BloodLoss.stages.minor-0.label>мінор</BloodLoss.stages.minor-0.label>
+	<BloodLoss.stages.minor-1.label>мінор</BloodLoss.stages.minor-1.label>
+	<BloodLoss.stages.moderate.label>помірний</BloodLoss.stages.moderate.label>
+	<BloodLoss.stages.severe.label>важкий</BloodLoss.stages.severe.label>
+	<BloodLoss.stages.extreme.label>екстремальний</BloodLoss.stages.extreme.label>
+	<BrainShock.label>мозковий шок</BrainShock.label>
+	<BrainShock.description>Наслідки ураження мозку електричним струмом. Це, як правило, спричинено зворотним зв’язком від імплантатів мозку, на які впливають імпульси ЕМП.</BrainShock.description>
+	<BrainShock.labelNoun>а мозковий шок</BrainShock.labelNoun>
+	<CatatonicBreakdown.label>кататонічний зрив</CatatonicBreakdown.label>
+	<CatatonicBreakdown.description>Стан психічного шоку, який призводить до повної нездатності функціонувати. Жертва впадає, фактично втративши свідомість.</CatatonicBreakdown.description>
+	<CatatonicBreakdown.labelNoun>кататонічний зрив</CatatonicBreakdown.labelNoun>
+	<CoveredInFirefoam.label>покритий піною</CoveredInFirefoam.label>
+	<CoveredInFirefoam.description>Покритий вогнезахисною піною.</CoveredInFirefoam.description>
+	<CryptosleepSickness.label>криптосонна хвороба</CryptosleepSickness.label>
+	<CryptosleepSickness.description>Наслідки використання криптосонної капсули. Cryptosleep призупиняє та замінює багато функцій організму, щоб запобігти старінню та смерті. Після виходу з криптосну організму потрібен час, щоб перезапустити та відновити баланс природних метаболічних процесів. Поки це триває, пацієнт страждає від нудоти, запаморочення та відчуття нечіткості в свідомості.</CryptosleepSickness.description>
+	<CryptosleepSickness.descriptionShort>Наслідки використання криптосону, включаючи запаморочення, нудоту та блювання.</CryptosleepSickness.descriptionShort>
+	<DrugOverdose.label>Передозування ліків</DrugOverdose.label>
+	<DrugOverdose.description>Загальні токсичні ефекти внаслідок надмірної концентрації ліків у крові.</DrugOverdose.description>
+	<DrugOverdose.comps.HediffComp_Discoverable.discoverLetterLabel>Передозування: {0}</DrugOverdose.comps.HediffComp_Discoverable.discoverLetterLabel>
+	<DrugOverdose.comps.HediffComp_Discoverable.discoverLetterText>{0} передозування!</DrugOverdose.comps.HediffComp_Discoverable.discoverLetterText>
+	<DrugOverdose.labelNoun>передозування наркотиків</DrugOverdose.labelNoun>
+	<DrugOverdose.stages.minor-0.label>мінор</DrugOverdose.stages.minor-0.label>
+	<DrugOverdose.stages.minor-1.label>мінор</DrugOverdose.stages.minor-1.label>
+	<DrugOverdose.stages.major.label>великий</DrugOverdose.stages.major.label>
+	<FoodPoisoning.label>харчове отруєння</FoodPoisoning.label>
+	<FoodPoisoning.description>Шлунково-кишкова хвороба, спричинена вживанням гнилої або нечистої їжі. Це може бути викликано вживанням тухлої їжі, невмілими кухарями, які випадково отруїли їжу, або вживанням їжі з небезпечних диких джерел. Пацієнт буде блювати і відчувати нудоту протягом деякого часу.</FoodPoisoning.description>
+	<FoodPoisoning.stages.recovering.label>одужання</FoodPoisoning.stages.recovering.label>
+	<FoodPoisoning.stages.major.label>великий</FoodPoisoning.stages.major.label>
+	<FoodPoisoning.stages.initial.label>початковий</FoodPoisoning.stages.initial.label>
+	<HeartAttack.label>інфаркт</HeartAttack.label>
+	<HeartAttack.description>Порушення нормального ритму серцевих скорочень. Серцеві напади можуть бути виснажливо болісними. Вони можуть погіршитися та призвести до смерті або одужання.</HeartAttack.description>
+	<HeartAttack.labelNoun>серцевий напад</HeartAttack.labelNoun>
+	<HeartAttack.stages.painful.label>болить</HeartAttack.stages.painful.label>
+	<HeartAttack.stages.debilitating.label>виснажливий</HeartAttack.stages.debilitating.label>
+	<HeartAttack.stages.fatal.label>смертельний</HeartAttack.stages.fatal.label>
+	<Pregnant.label>вагітність</Pregnant.label>
+	<Pregnant.description>Ця істота виношує потомство. Народить, якщо вагітність дійде. У разі голодування або травми може статися викидень.</Pregnant.description>
+	<Pregnant.comps.HediffComp_MessageAfterTicks.message>{0} вагітна!</Pregnant.comps.HediffComp_MessageAfterTicks.message>
+	<Pregnant.labelNoun>вагітність</Pregnant.labelNoun>
+	<Pregnant.stages.earlystage.label>рання стадія</Pregnant.stages.earlystage.label>
+	<Pregnant.stages.middlestage.label>середня стадія</Pregnant.stages.middlestage.label>
+	<Pregnant.stages.latestage.label>пізня стадія</Pregnant.stages.latestage.label>
+	<PsychicComa.label>психічна кома</PsychicComa.label>
+	<PsychicComa.description>Форма доброякісної коми, під час якої мозок відновлюється після психічної перевантаження.</PsychicComa.description>
+	<PsychicComa.labelNoun>психічна кома</PsychicComa.labelNoun>
+	<PsychicHangover.label>психічне похмілля</PsychicHangover.label>
+	<PsychicHangover.description>Післядія нервового перегріву. Психічне похмілля неприємне, але не небезпечне.</PsychicHangover.description>
+	<PsychicHangover.labelNoun>психічне похмілля</PsychicHangover.labelNoun>
+	<PsychicHangover.stages.forming.label>формування</PsychicHangover.stages.forming.label>
+	<PsychicHangover.stages.buzzing.label>гудіння</PsychicHangover.stages.buzzing.label>
+	<PsychicInvisibility.label>психічна невидимість</PsychicInvisibility.label>
+	<PsychicInvisibility.description>Психічна невидимість. Це фактично впливає на оточуючих поблизу, роблячи їхній мозок нездатним сприймати погляд цієї особи, навіть якщо очі не уражені.</PsychicInvisibility.description>
+	<PsychicShock.label>психічний шок</PsychicShock.label>
+	<PsychicShock.description>Стан психічного хаосу в мозку та розумі. Спричинений психічними атаками або критичним рівнем нейронного тепла, цей ефект є виснажливим, доки не зникне.</PsychicShock.description>
+	<PsychicShock.labelNoun>психічний шок</PsychicShock.labelNoun>
+	<ResurrectionSickness.label>хвороба воскресіння</ResurrectionSickness.label>
+	<ResurrectionSickness.description>Наслідки воскресіння. Штучно перезапущеним процесам в організмі потрібен час, щоб відновити баланс.</ResurrectionSickness.description>
+	<ToxicBuildup.label>Накопичення токсичних речовин</ToxicBuildup.label>
+	<ToxicBuildup.description>Отрута в крові. Це може походити з різних джерел, включаючи токсини навколишнього середовища, отруйні укуси або отруєну зброю.\n\nУ великих дозах накопичення токсичних речовин є смертельним. Навіть у низьких дозах він може викликати рак.\n\nЯкщо істота помирає з накопиченням токсичних речовин, є шанс, що її не можна буде їсти. Чим вище токсичне накопичення, тим вищий шанс.</ToxicBuildup.description>
+	<ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} демонструє ранні ознаки токсичного накопичення. Тримайте {PAWN_objective} подалі від джерел токсинів.</ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+	<ToxicBuildup.stages.initial-0.label>початковий</ToxicBuildup.stages.initial-0.label>
+	<ToxicBuildup.stages.initial-1.label>початковий</ToxicBuildup.stages.initial-1.label>
+	<ToxicBuildup.stages.minor.label>мінор</ToxicBuildup.stages.minor.label>
+	<ToxicBuildup.stages.moderate.label>помірний</ToxicBuildup.stages.moderate.label>
+	<ToxicBuildup.stages.serious.label>серйозний</ToxicBuildup.stages.serious.label>
+	<ToxicBuildup.stages.extreme.label>екстремальний</ToxicBuildup.stages.extreme.label>
+</LanguageData>

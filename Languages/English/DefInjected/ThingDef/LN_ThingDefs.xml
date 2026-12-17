@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<LN_StudioBanner.label>Studio banner</LN_StudioBanner.label>
+	<LN_StudioBanner.description>A hand-stitched banner bearing the Latte Night Studio mark. A small, cosy decoration that makes any room feel a little more like home.</LN_StudioBanner.description>
+
+	<LN_Stairs.label>Multi-storey stairs</LN_Stairs.label>
+	<LN_Stairs.description>Stairs between real storeys. Place them in a building, then order nearby colonists to go up or down. Every storey is a separate map, saved together with the colony.</LN_Stairs.description>
+
+	<LN_RoyalBed.label>Royal bed</LN_RoyalBed.label>
+	<LN_RoyalBed.description>A luxurious bed fit for the highborn. Very comfy and beautiful, it is a work of art in itself. Fits two.</LN_RoyalBed.description>
+
+	<LN_BlastingCharge.label>Blasting charge</LN_BlastingCharge.label>
+	<LN_BlastingCharge.description>Detonates on command. The blast is strong enough to reduce rock to rubble.</LN_BlastingCharge.description>
+
+</LanguageData>

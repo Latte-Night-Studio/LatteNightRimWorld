@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ExecutedColonist.label>страчений колоніст</ExecutedColonist.label>
+	<ExecutedGuest.label>страчений гість</ExecutedGuest.label>
+	<ExecutedPrisoner.label>страчений в'язень</ExecutedPrisoner.label>
+	<ExecutedPrisonerGuilty.label>страчений винний в'язень</ExecutedPrisonerGuilty.label>
+	<ExecutedPrisonerInnocent.label>страчений невинно полонений</ExecutedPrisonerInnocent.label>
+</LanguageData>

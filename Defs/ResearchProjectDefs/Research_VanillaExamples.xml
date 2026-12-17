@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<Research>
+<Defs>
 
 	<!--
 		Research from the vanilla BlastingCharges example, renamed with the LN_
@@ -7,10 +7,15 @@
 	-->
 	<ResearchProjectDef>
 		<defName>LN_BlastingCharges</defName>
-		<label>Blasting charges</label>
+		<label>blasting charges</label>
 		<description>Allows building blasting charges, triggered explosives made to quickly reduce rock to rubble.</description>
-		<totalCost>18000</totalCost>
-		<prerequisites></prerequisites>
+		<baseCost>1800</baseCost>
+		<techLevel>Industrial</techLevel>
+		<prerequisites>
+			<li>Electricity</li>
+		</prerequisites>
+		<researchViewX>3</researchViewX>
+		<researchViewY>2</researchViewY>
 	</ResearchProjectDef>
 
-</Research>
+</Defs>

@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Combat_Deflect.rulePack.rulesStrings>
+		<li>r_logentry(p=0.5)-&gt;[INITIATOR_definite] [damaged_past] [atMaybe] [RECIPIENT_definite] у [recipient_part0_label] [deflected_result].</li>
+		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [skillAdvMaybe] [damaged_past] [atMaybe] [RECIPIENT_definite] з [implement] [deflected_result].</li>
+		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [skillAdvMaybe] [damaged_past] [atMaybe] [RECIPIENT_definite] [deflected_result].</li>
+		<li>r_logentry(p=0.1)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite] у [recipient_part0_label] [deflected_result].</li>
+		<li>r_logentry(p=0.1)-&gt;[INITIATOR_definite] вдарив [RECIPIENT_definite] [damaged_inf] від [implement] [deflected_result].</li>
+		<li>r_logentry(p=0.1)-&gt;[INITIATOR_definite] [skillAdvMaybe] використовував [implement] для [damaged_inf] [RECIPIENT_definite] [deflected_result].</li>
+		<li>skillAdvMaybe-&gt;</li>
+		<li>skillAdvMaybe-&gt;[skillAdv]</li>
+		<li>atMaybe-&gt;</li>
+		<li>atMaybe-&gt;at</li>
+		<li>deflected_result-&gt;, але [TOOL_label] [deflected] від [harmlessly_opt]</li>
+		<li>deflected_result-&gt;, [deflecting] від [RECIPIENT_possessive] броні [harmlessly_opt]</li>
+		<li>harmlessly_opt(p=4)-&gt;</li>
+		<li>harmlessly_opt-&gt;[harmlessly]</li>
+		<li>harmlessly-&gt;безпечно</li>
+		<li>harmlessly-&gt;марно</li>
+		<li>deflected-&gt;відбито</li>
+		<li>deflected-&gt;здряпано</li>
+		<li>deflected-&gt;ковзнуло</li>
+		<li>deflected-&gt;легко зачепило</li>
+		<li>deflected-&gt;відскочило</li>
+		<li>deflected-&gt;мельком торкнулося</li>
+		<li>deflecting-&gt;відхиляючи</li>
+		<li>deflecting-&gt;здряпаючи</li>
+		<li>deflecting-&gt;ковзаючи</li>
+		<li>deflecting-&gt;легко зачіпаючи</li>
+		<li>deflecting-&gt;відскакуючи</li>
+		<li>deflecting-&gt;погляд</li>
+	</Combat_Deflect.rulePack.rulesStrings>
+	<Combat_Dodge.rulePack.rulesStrings>
+		<li>r_logentry(p=0.5)-&gt;[RECIPIENT_definite] [skillAdvMaybe] ухилився від [INITIATOR_definite]'s [damaged_inf] від [implement].</li>
+		<li>r_logentry(p=0.5)-&gt;[RECIPIENT_definite] [skillAdvMaybe] уникнув [INITIATOR_definite]'s [damaged_inf].</li>
+		<li>skillAdvMaybe-&gt;</li>
+		<li>skillAdvMaybe-&gt;[skillAdv]</li>
+		<li>result-&gt;але [RECIPIENT_definite] вискочив убік</li>
+		<li>result-&gt;але був введений в оману флангою [RECIPIENT_definite]</li>
+		<li>result-&gt;але атаку вдало уникнули</li>
+	</Combat_Dodge.rulePack.rulesStrings>
+	<Combat_Hit.rulePack.rulesStrings>
+		<li>r_logentry(p=1.0)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] у [recipient_part0_label].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] у [recipient_part0_label] [strikeAdv].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] у [recipient_part0_label], [flavortext_consequence].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite] у [recipient_part0_label].</li>
+		<li>r_logentry(p=0.2)-&gt;[INITIATOR_definite], [skillDescMelee], [strikeAdv] [damaged_past] [RECIPIENT_definite] у [recipient_part0_label].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets] [destroyed_suffix].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets] з [implement].</li>
+		<li>r_logentry(p=1,recipient_part_count==0)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] з [implement].</li>
+		<li>r_logentry(p=0.4,recipient_part_count==0)-&gt;[INITIATOR_definite] [skillAdv] [damaged_past] [RECIPIENT_definite] з [implement].</li>
+		<li>result(p=1,recipient_part_damaged_count==0)-&gt;[destroyed_present] [RECIPIENT_possessive] [destroyed_targets]</li>
+		<li>result(p=1,recipient_part_destroyed_count==0)-&gt;[damaged_present] [RECIPIENT_possessive] [damaged_targets]</li>
+		<li>result(p=1)-&gt;[destroyed_present] [RECIPIENT_possessive] [destroyed_targets] та [damaged_present] [RECIPIENT_possessive] [damaged_targets]</li>
+		<li>action(p=1.0)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] з [implement]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite] вдарив [RECIPIENT_definite] [damaged_inf] з [implement]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite], [skillDescMelee], вдарте [RECIPIENT_definite] [damaged_inf] з [implement]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite] використовував [implement] щоб [damaged_inf] [RECIPIENT_definite]</li>
+		<li>action(p=0.3)-&gt;[INITIATOR_definite] використав [implement] [skillAdv] щоб [damaged_inf] [RECIPIENT_definite]</li>
+	</Combat_Hit.rulePack.rulesStrings>
+	<Combat_Miss.rulePack.rulesStrings>
+		<li>r_logentry(p=0.3)-&gt;[RECIPIENT_definite] уникнув [INITIATOR_definite]'s [WEAPON_label] [damaged_inf].</li>
+		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] пропустив [RECIPIENT_definite] від [damaged_inf] із [implement].</li>
+		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [failtype] під час спроби [damaged_inf] [RECIPIENT_definite] з [implement].</li>
+		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [failtype] під час спроби [damaged_inf] [RECIPIENT_definite].</li>
+		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] намагався [skillAdvMaybe] [damaged_inf] [RECIPIENT_definite], але [failtype].</li>
+		<li>skillAdvMaybe-&gt;</li>
+		<li>skillAdvMaybe-&gt;[skillAdv]</li>
+		<li>failtype(p=5)-&gt;пропущено</li>
+		<li>спіткнувся</li>
+		<li>failtype-&gt;спіткнувся</li>
+		<li>failtype-&gt;махав руками</li>
+		<li>failtype-&gt;шукав опору</li>
+		<li>result(p=4)-&gt;але промахнувся</li>
+		<li>result-&gt;але вдарив лише по повітрю</li>
+		<li>result-&gt;але замах був занадто широкий</li>
+		<li>result-&gt;але спіткнувся в останню секунду</li>
+		<li>result(INITIATOR_flesh!=Mechanoid)-&gt;але вагався в останню секунду</li>
+	</Combat_Miss.rulePack.rulesStrings>
+</LanguageData>

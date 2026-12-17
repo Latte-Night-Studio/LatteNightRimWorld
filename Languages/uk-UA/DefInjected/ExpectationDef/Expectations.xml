@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ExtremelyLow.label>надзвичайно низький</ExtremelyLow.label>
+	<High.label>високий</High.label>
+	<Low.label>низько</Low.label>
+	<Moderate.label>помірний</Moderate.label>
+	<Noble.label>дворянин</Noble.label>
+	<Royal.label>королівський</Royal.label>
+	<SkyHigh.label>небесно високий</SkyHigh.label>
+	<VeryLow.label>дуже низький</VeryLow.label>
+</LanguageData>

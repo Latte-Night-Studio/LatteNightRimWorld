@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Architect28.description>[PAWN_nameDef] проектував будівництво будівель. У будинку [PAWN_possessive] ґліттерсвітньому технічний аспект архітектури оброблявся штучним інтелектом, а роботу виконували роботи. Це дозволило [PAWN_objective] розширити художні межі своєї майстерності, але також означало, що [PAWN_pronoun] ніколи не повинен був бруднити руки [PAWN_possessive].</Architect28.description>
+	<Architect28.title>архітектор</Architect28.title>
+	<Architect28.titleFemale>архітектор</Architect28.titleFemale>
+	<Architect28.titleShort>архітектор</Architect28.titleShort>
+	<Architect28.titleShortFemale>архітектор</Architect28.titleShortFemale>
+	<BiosphereManager95.description>[PAWN_nameDef] жив у мирному блискучому світі, де всю чорну роботу виконували роботи, а люди здебільшого присвячували себе дозвіллю. [PAWN_pronoun] керував рослинним і тваринним світом великого парку, куди городяни приходили, щоб помилуватися красою природи.</BiosphereManager95.description>
+	<BiosphereManager95.title>Менеджер біосфери</BiosphereManager95.title>
+	<BiosphereManager95.titleFemale>Менеджер біосфери</BiosphereManager95.titleFemale>
+	<BiosphereManager95.titleShort>ботанік</BiosphereManager95.titleShort>
+	<CharityWorker36.description>Блискучі світи — це гавань комфорту для тих, кому пощастило там жити, але [PAWN_nameDef] не міг ігнорувати сусідні сміттєві світи, де люди страждали і голодували. [PAWN_pronoun] провів [PAWN_possessive] все життя, звертаючись до пожертвувань і підтримуючи нужденних.</CharityWorker36.description>
+	<CharityWorker36.title>Благодійний працівник</CharityWorker36.title>
+	<CharityWorker36.titleFemale>Благодійний працівник</CharityWorker36.titleFemale>
+	<CharityWorker36.titleShort>альтруїст</CharityWorker36.titleShort>
+	<CharityWorker36.titleShortFemale>альтруїст</CharityWorker36.titleShortFemale>
+	<GlitterworldEmpath26.description>[PAWN_nameDef] легко знаходив стосунки з іншими та врегулював конфлікти. [PAWN_pronoun] було обрано для навчання як емпат. Навчання посилило [PAWN_possessive] природні здібності, але [PAWN_pronoun] став нездатним завдавати іншим болю.</GlitterworldEmpath26.description>
+	<GlitterworldEmpath26.title>гліттерсвіт емпат</GlitterworldEmpath26.title>
+	<GlitterworldEmpath26.titleFemale>гліттерсвіт емпат</GlitterworldEmpath26.titleFemale>
+	<GlitterworldEmpath26.titleShort>емпат</GlitterworldEmpath26.titleShort>
+	<GlitterworldEmpath26.titleShortFemale>емпат</GlitterworldEmpath26.titleShortFemale>
+	<GlitterworldOfficer60.description>Хоча блискучі світи є мирними місцями, вони часто залишаються готовими до війни. Підрозділ [PAWN_nameDef] рідко бачив реальні дії.\n\nХоча [PAWN_pronoun] займався [PAWN_possessive] мистецькими захопленнями, підлеглі [PAWN_possessive] воліли розважатися бешкетами, тому [PAWN_nameDef] вміло розлучатися бійки.</GlitterworldOfficer60.description>
+	<GlitterworldOfficer60.title>офіцер блискучого світу</GlitterworldOfficer60.title>
+	<GlitterworldOfficer60.titleFemale>офіцер блискучого світу</GlitterworldOfficer60.titleFemale>
+	<GlitterworldOfficer60.titleShort>офіцер</GlitterworldOfficer60.titleShort>
+	<GlitterworldOfficer60.titleShortFemale>офіцер</GlitterworldOfficer60.titleShortFemale>
+	<GlitterworldSurgeon15.description>[PAWN_nameDef] працював хірургом у світі, де майже немає хвороб і людських страждань, тому робота [PAWN_possessive] була зосереджена на складних і креативних косметичних операціях. \n\n[PAWN_pronoun] глибоко розуміє людську біологію, але йому ніколи не доводилося видаляти пухлину — чи кулю.</GlitterworldSurgeon15.description>
+	<GlitterworldSurgeon15.title>хірург із блискучого світу</GlitterworldSurgeon15.title>
+	<GlitterworldSurgeon15.titleFemale>хірург із блискучого світу</GlitterworldSurgeon15.titleFemale>
+	<GlitterworldSurgeon15.titleShort>хірург</GlitterworldSurgeon15.titleShort>
+	<GlitterworldSurgeon15.titleShortFemale>хірург</GlitterworldSurgeon15.titleShortFemale>
+	<NavyScientist52.description>У міжзоряній війні перемагають технології, тому флоти блискучого світу завжди на піку сучасних досліджень. Навіть краще, вони час від часу знаходять археологічні артефакти, що ширяють у космосі.\n\n[PAWN_nameDef] працював у лабораторії військово-морського флоту.</NavyScientist52.description>
+	<NavyScientist52.title>науковець ВМС</NavyScientist52.title>
+	<NavyScientist52.titleFemale>науковець ВМС</NavyScientist52.titleFemale>
+	<NavyScientist52.titleShort>науковець</NavyScientist52.titleShort>
+	<NavyScientist52.titleShortFemale>науковець</NavyScientist52.titleShortFemale>
+	<Novelist7.description>[PAWN_nameDef] жив у блискучому світі, писав надзвичайно успішні романи. [PAWN_pronoun] вів безтурботний спосіб життя, проводячи [PAWN_possessive] дні, пишучи, а [PAWN_possessive] ночі гуляючи - і жодного дня в житті [PAWN_possessive] не працював фізично.</Novelist7.description>
+	<Novelist7.title>романіст</Novelist7.title>
+	<Novelist7.titleFemale>романіст</Novelist7.titleFemale>
+	<Novelist7.titleShort>романіст</Novelist7.titleShort>
+	<Novelist7.titleShortFemale>романіст</Novelist7.titleShortFemale>
+	<Sculptor63.description>[PAWN_nameDef] почав ліпити твори мистецтва розміром з людину, але [PAWN_pronoun] незабаром почав думати більший. За допомогою шахтарських роботів [PAWN_pronoun] навчився вирізати величезні пам’ятники зі схилів скель. Невдовзі парки блискучого світу, де жив [PAWN_pronoun], були повні гігантських кам’яних фігур.</Sculptor63.description>
+	<Sculptor63.title>скульптор</Sculptor63.title>
+	<Sculptor63.titleFemale>скульптор</Sculptor63.titleFemale>
+	<Sculptor63.titleShort>скульптор</Sculptor63.titleShort>
+	<Sculptor63.titleShortFemale>скульптор</Sculptor63.titleShortFemale>
+	<VRDesigner87.description>[PAWN_nameDef] розробив симулятори віртуальної реальності для жителів блискучого світу. [PAWN_pronoun] докладав великих зусиль до деталей віртуальних світів [PAWN_possessive], вивчаючи все, що міг [PAWN_pronoun] про життя рослин, щоб зробити пейзажі [PAWN_possessive] максимально реалістичними.</VRDesigner87.description>
+	<VRDesigner87.title>VR-дизайнер</VRDesigner87.title>
+	<VRDesigner87.titleFemale>VR-дизайнер</VRDesigner87.titleFemale>
+	<VRDesigner87.titleShort>розробник ігор</VRDesigner87.titleShort>
+	<VRDesigner87.titleShortFemale>розробник ігор</VRDesigner87.titleShortFemale>
+</LanguageData>

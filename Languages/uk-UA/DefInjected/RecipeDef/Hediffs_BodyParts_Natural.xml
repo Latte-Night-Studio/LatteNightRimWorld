@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<InstallNaturalHeart.label>Установлення серця</InstallNaturalHeart.label>
+	<InstallNaturalHeart.description>Встановлення біологічного серця.</InstallNaturalHeart.description>
+	<InstallNaturalHeart.jobString>Установлення серця.</InstallNaturalHeart.jobString>
+	<InstallNaturalKidney.label>Установлення нирки</InstallNaturalKidney.label>
+	<InstallNaturalKidney.description>Встановити біологічну нирку.</InstallNaturalKidney.description>
+	<InstallNaturalKidney.jobString>Установити нирку.</InstallNaturalKidney.jobString>
+	<InstallNaturalLiver.label>Установити печінку</InstallNaturalLiver.label>
+	<InstallNaturalLiver.description>Установити біологічну печінку.</InstallNaturalLiver.description>
+	<InstallNaturalLiver.jobString>Установити печінку.</InstallNaturalLiver.jobString>
+	<InstallNaturalLung.label>Установити легеню</InstallNaturalLung.label>
+	<InstallNaturalLung.description>Установити легеню.</InstallNaturalLung.description>
+	<InstallNaturalLung.jobString>Установити легеню.</InstallNaturalLung.jobString>
+</LanguageData>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Apparel_FirefoampopPack.label>пакет вогнепінного спінювача</Apparel_FirefoampopPack.label>
+	<Apparel_FirefoampopPack.description>Корисний пакет для пожежників. При активації випускає порцію вогнестійкої піни, покриваючи широкий круг навколо носія.</Apparel_FirefoampopPack.description>
+	<Apparel_FirefoampopPack.comps.CompApparelReloadable.chargeNoun>спінювач вогневої піни</Apparel_FirefoampopPack.comps.CompApparelReloadable.chargeNoun>
+	<Apparel_FirefoampopPack.comps.CompApparelReloadable.cooldownGerund>перезарядка</Apparel_FirefoampopPack.comps.CompApparelReloadable.cooldownGerund>
+	<Apparel_FirefoampopPack.verbs.pop_firefoam.label>випустити вогневу піну</Apparel_FirefoampopPack.verbs.pop_firefoam.label>
+	<Apparel_SmokepopBelt.label>пакет димової завіси</Apparel_SmokepopBelt.label>
+	<Apparel_SmokepopBelt.description>Оборонна димова завіса. При активації випускає хмару диму, що приховує вхідні постріли і перешкоджає націлюванню турелей.</Apparel_SmokepopBelt.description>
+	<Apparel_SmokepopBelt.comps.CompApparelReloadable.chargeNoun>димовипуск</Apparel_SmokepopBelt.comps.CompApparelReloadable.chargeNoun>
+	<Apparel_SmokepopBelt.comps.CompApparelReloadable.cooldownGerund>перезарядка</Apparel_SmokepopBelt.comps.CompApparelReloadable.cooldownGerund>
+	<Apparel_SmokepopBelt.verbs.pop_smoke.label>випустити дим</Apparel_SmokepopBelt.verbs.pop_smoke.label>
+</LanguageData>

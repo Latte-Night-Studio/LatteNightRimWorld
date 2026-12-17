@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Town_Councilman.label>міський радник</Town_Councilman.label>
+	<Town_Councilman.labelPlural>міський радник</Town_Councilman.labelPlural>
+	<Town_Guard.label>міський охоронець</Town_Guard.label>
+	<Town_Trader.label>міський торговець</Town_Trader.label>
+	<Villager.label>селянин</Villager.label>
+</LanguageData>

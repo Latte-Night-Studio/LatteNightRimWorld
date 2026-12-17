@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Alphabeaver.label>альфа-бобер</Alphabeaver.label>
+	<Alphabeaver.description>Велика створіння на зразок бобра, генетично модифікована для збору деревини з механічною ефективністю. За відсутності спеціалізованого корму ці тварини входять у маніакальний стан, який змушує їх їсти дерева цілком, і, ймовірно, атакуватимуть, якщо їх потривожити.</Alphabeaver.description>
+	<Alphabeaver.tools.left_claw.label>ліва лапа</Alphabeaver.tools.left_claw.label>
+	<Alphabeaver.tools.left_claw.labelNoLocation>кіготь</Alphabeaver.tools.left_claw.labelNoLocation>
+	<Alphabeaver.tools.right_claw.label>права лапа</Alphabeaver.tools.right_claw.label>
+	<Alphabeaver.tools.right_claw.labelNoLocation>кіготь</Alphabeaver.tools.right_claw.labelNoLocation>
+	<Alphabeaver.tools.head.label>голова</Alphabeaver.tools.head.label>
+	<Cobra.label>кобра</Cobra.label>
+	<Cobra.description>Велика хижа змія. Кобри можуть бути дуже агресивними, якщо їх спровокувати, а їх укус вводить токсичну отруту в жертву.</Cobra.description>
+	<Cobra.race.meatLabel>м’ясо кобри</Cobra.race.meatLabel>
+	<Cobra.tools.venomfangs.label>отруйні ікла</Cobra.tools.venomfangs.label>
+	<Cobra.tools.head.label>голова</Cobra.tools.head.label>
+	<Thrumbo.label>тримбо</Thrumbo.label>
+	<Thrumbo.description>Гігантська, граціозна істота невідомого походження. Трумбо за своєю природою лагідний, але надзвичайно небезпечний у гніві. Хоча його довге хутро винятково гарне, його шкіра також неймовірно стійка до пошкоджень. Його гострий, як бритва, ріг коштує величезних грошей.\n\nЛегенди кажуть, що старий трумбо — наймудріша істота у всесвіті, він просто обирає не говорити.</Thrumbo.description>
+	<Thrumbo.tools.horn.label>ріг</Thrumbo.tools.horn.label>
+	<Thrumbo.tools.left_foot.label>ліва ступня</Thrumbo.tools.left_foot.label>
+	<Thrumbo.tools.left_foot.labelNoLocation>стопа</Thrumbo.tools.left_foot.labelNoLocation>
+	<Thrumbo.tools.right_foot.label>права нога</Thrumbo.tools.right_foot.label>
+	<Thrumbo.tools.right_foot.labelNoLocation>стопа</Thrumbo.tools.right_foot.labelNoLocation>
+	<Thrumbo.tools.head.label>голова</Thrumbo.tools.head.label>
+	<Tortoise.label>черепаха</Tortoise.label>
+	<Tortoise.description>Ця сильно озброєна наземна рептилія відома своєю повільною швидкістю пересування та дивовижно жорстоким укусом. Завдяки природній броні її важко вбити, і вона може завдати серйозних пошкоджень під час затяжних рукопашних боїв.</Tortoise.description>
+	<Tortoise.tools.beak.label>дзьоб</Tortoise.tools.beak.label>
+	<Tortoise.tools.head.label>голова</Tortoise.tools.head.label>
+</LanguageData>

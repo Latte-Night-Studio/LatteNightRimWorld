@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
+		<li>questDescription(askerIsNull==true)-&gt;Ми перехопили повідомлення про колекцію цінні речі вартістю [itemStashContentsValue] неподалік від [map_definite]. Колекція складається з:\n\n[itemStashContents]\n\nЗдається, що [allSitePartsDescriptionsExceptFirst]</li>
+		<li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] з [asker_faction_name], повідомили нам про колекцію цінних предметів [itemStashContentsValue] неподалік від нас. Колекція складається з:\n\n[itemStashContents]\n\n[asker_label] каже, що [allSitePartsDescriptionsExceptFirst]</li>
+	</OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
+	<OpportunitySite_ItemStash.questNameRules.rulesStrings>
+		<li>questName(priority=1)-&gt;[asker_nameDef] [stash] з [treasure]</li>
+		<li>questName-&gt;[stash] з [treasure]</li>
+		<li>stash-&gt;Схованка</li>
+		<li>stash-&gt;Кеш</li>
+		<li>stash-&gt;Колекція</li>
+		<li>stash-&gt;Shack</li>
+		<li>treasure-&gt; Скарб</li>
+		<li>treasure-&gt;Цінності</li>
+		<li>treasure-&gt;Доля</li>
+		<li>treasure-&gt;Доброта</li>
+		<li>treasure-&gt;Припаси</li>
+	</OpportunitySite_ItemStash.questNameRules.rulesStrings>
+	<OpportunitySite_ItemStash.LetterLabelQuestExpired.slateRef>Квест минув: [resolvedQuestName]</OpportunitySite_ItemStash.LetterLabelQuestExpired.slateRef>
+	<OpportunitySite_ItemStash.LetterTextQuestExpired.slateRef>Перехоплені комунікації вказують на те, що схованку предмета вимагали інші. Термін дії квесту [resolvedQuestName] минув.</OpportunitySite_ItemStash.LetterTextQuestExpired.slateRef>
+</LanguageData>

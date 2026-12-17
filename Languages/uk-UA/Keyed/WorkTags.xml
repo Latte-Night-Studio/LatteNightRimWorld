@@ -1,21 +1,24 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-  <WorkTagNone>Немає</WorkTagNone>
-  <WorkTagIntellectual>Розумова праця</WorkTagIntellectual>
-  <WorkTagManualDumb>Проста праця</WorkTagManualDumb>
-  <WorkTagManualSkilled>Кваліфікована праця</WorkTagManualSkilled>
-  <WorkTagViolent>Насильство</WorkTagViolent>
-  <WorkTagCaring>Догляд</WorkTagCaring>
-  <WorkTagSocial>Спілкування</WorkTagSocial>
-  <WorkTagScary>Моторошне</WorkTagScary>
-  <WorkTagArtistic>Мистецтво</WorkTagArtistic>
-  <WorkTagCrafting>Ремесло</WorkTagCrafting>
-  <WorkTagCooking>Кулінарія</WorkTagCooking>
-  <WorkTagFirefighting>Гасіння пожеж</WorkTagFirefighting>
-  <WorkTagCleaning>Прибирання</WorkTagCleaning>
-  <WorkTagHauling>Перенесення</WorkTagHauling>
-  <WorkTagPlantWork>Робота з рослинами</WorkTagPlantWork>
-  <WorkTagMining>Видобуток</WorkTagMining>
-
+	<WorkTagNone>немає</WorkTagNone>
+	<WorkTagIntellectual>інтелектуальна</WorkTagIntellectual>
+	<WorkTagManualDumb>тупа праця</WorkTagManualDumb>
+	<WorkTagManualSkilled>кваліфікована праця</WorkTagManualSkilled>
+	<WorkTagViolent>жорстокий</WorkTagViolent>
+	<WorkTagShooting>стрільба</WorkTagShooting>
+	<WorkTagCaring>догляд</WorkTagCaring>
+	<WorkTagSocial>соціальна</WorkTagSocial>
+	<WorkTagAnimals>тварини</WorkTagAnimals>
+	<WorkTagArtistic>мистецький</WorkTagArtistic>
+	<WorkTagCrafting>ремесло</WorkTagCrafting>
+	<WorkTagCooking>приготування</WorkTagCooking>
+	<WorkTagFirefighting>пожежне</WorkTagFirefighting>
+	<WorkTagCleaning>прибирання</WorkTagCleaning>
+	<WorkTagHauling>перевезення</WorkTagHauling>
+	<WorkTagPlantWork>завод робота</WorkTagPlantWork>
+	<WorkTagMining>видобуток</WorkTagMining>
+	<WorkTagHunting>полювання</WorkTagHunting>
+	<WorkTagConstructing>будівництво</WorkTagConstructing>
+	<WorkTagCommoner>звичайна робота</WorkTagCommoner>
+	<WorkTagAllWork>усі роботи</WorkTagAllWork>
 </LanguageData>

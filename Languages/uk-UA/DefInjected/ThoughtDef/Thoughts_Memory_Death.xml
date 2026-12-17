@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BondedAnimalDied.stages.bonded_animal_died.label>споріднена тварина {0} померла</BondedAnimalDied.stages.bonded_animal_died.label>
+	<BondedAnimalDied.stages.bonded_animal_died.description>Такий ніжний, унікальний звір. Цей всесвіт зло!</BondedAnimalDied.stages.bonded_animal_died.description>
+	<KnowColonistDied.stages.colonist_died.label>Колоніст помер</KnowColonistDied.stages.colonist_died.label>
+	<KnowColonistDied.stages.colonist_died.description>Один із наших людей помер. Ми повинні мати змогу піклуватися про наших людей.</KnowColonistDied.stages.colonist_died.description>
+	<KnowColonistExecuted.stages.justified_execution_of_colonist.label>виправдана страта колоніста</KnowColonistExecuted.stages.justified_execution_of_colonist.label>
+	<KnowColonistExecuted.stages.justified_execution_of_colonist.description>Винного колоніста стратили. Це було виправдано, але все одно сумно.</KnowColonistExecuted.stages.justified_execution_of_colonist.description>
+	<KnowColonistExecuted.stages.colonist_euthanized.label>колоніста евтаназували</KnowColonistExecuted.stages.colonist_euthanized.label>
+	<KnowColonistExecuted.stages.colonist_euthanized.description>колоніста евтаназували. Це було гуманно, але все одно сумно.</KnowColonistExecuted.stages.colonist_euthanized.description>
+	<KnowColonistExecuted.stages.colonist_executed.label>колоніста страчено</KnowColonistExecuted.stages.colonist_executed.label>
+	<KnowColonistExecuted.stages.colonist_executed.description>колоніста вбили холоднокровно. Здавалося, що це трохи зло.</KnowColonistExecuted.stages.colonist_executed.description>
+	<KnowColonistExecuted.stages.colonist_organharvested.label>колоніст вирізав органи</KnowColonistExecuted.stages.colonist_organharvested.label>
+	<KnowColonistExecuted.stages.colonist_organharvested.description>колоніст помер, бо хтось забрав у нього частини тіла. Це жахливо.</KnowColonistExecuted.stages.colonist_organharvested.description>
+	<KnowColonistExecuted.stages.colonist_ripscanned.label>колоніста розібрано сканером</KnowColonistExecuted.stages.colonist_ripscanned.label>
+	<KnowColonistExecuted.stages.colonist_ripscanned.description>Колоніст загинув у нашому сканері розбору. Його мозок спалили, щоб живити машину. Це жахливо.</KnowColonistExecuted.stages.colonist_ripscanned.description>
+	<KnowGuestExecuted.stages.justified_execution.label>виправдана страта</KnowGuestExecuted.stages.justified_execution.label>
+	<KnowGuestExecuted.stages.justified_execution.description>Винного в'язня або гостя стратили. Це було виправдано, але все одно сумно.</KnowGuestExecuted.stages.justified_execution.description>
+	<KnowGuestExecuted.stages.someone_was_euthanized.label>когось евтаназували</KnowGuestExecuted.stages.someone_was_euthanized.label>
+	<KnowGuestExecuted.stages.someone_was_euthanized.description>В’язня або гостя приспали. Це було гуманно, але все одно сумно.</KnowGuestExecuted.stages.someone_was_euthanized.description>
+	<KnowGuestExecuted.stages.someone_was_executed.label>когось стратили</KnowGuestExecuted.stages.someone_was_executed.label>
+	<KnowGuestExecuted.stages.someone_was_executed.description>В’язня або гостя вбили холоднокровно. Це здавалося трохи злим.</KnowGuestExecuted.stages.someone_was_executed.description>
+	<KnowGuestExecuted.stages.someone_was_organmurdered.label>хтось був убитий заради органів</KnowGuestExecuted.stages.someone_was_organmurdered.label>
+	<KnowGuestExecuted.stages.someone_was_organmurdered.description>В'язень або гість помер, тому що колонія взяла у нього частини тіла. Це жахливо.</KnowGuestExecuted.stages.someone_was_organmurdered.description>
+	<KnowGuestExecuted.stages.someone_was_ripscanned.label>когось просканували за допомогою ріпсканера</KnowGuestExecuted.stages.someone_was_ripscanned.label>
+	<KnowGuestExecuted.stages.someone_was_ripscanned.description>Ув'язнений помер у нашому ріпсканері. Його мозок спалили, щоб нагодувати машину. Це жахливо.</KnowGuestExecuted.stages.someone_was_ripscanned.description>
+	<KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.label>невинний в'язень помер</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.label>
+	<KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>Один із наших в'язнів помер, незважаючи на те, що він був безпечний. Ми мали б вміти доглядати за нашими в'язнями. Якби ми хотіли їх убити, ми могли б, принаймні, провести упорядковану страту, а не допускати таку варварство.</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>
+	<MyAuntDied.stages.my_aunt_died.label>моя тітка {0} померла</MyAuntDied.stages.my_aunt_died.label>
+	<MyAuntDied.stages.my_aunt_died.description>Моя тітка померла.</MyAuntDied.stages.my_aunt_died.description>
+	<MyBrotherDied.stages.my_brother_died.label>мій брат {0} помер</MyBrotherDied.stages.my_brother_died.label>
+	<MyBrotherDied.stages.my_brother_died.description>Мій брат помер. Моя власна плоть і кров...</MyBrotherDied.stages.my_brother_died.description>
+	<MyCousinDied.stages.my_cousin_died.label>мій двоюрідний брат {0} помер</MyCousinDied.stages.my_cousin_died.label>
+	<MyCousinDied.stages.my_cousin_died.description>Мій двоюрідний брат помер. Моя власна плоть і кров...</MyCousinDied.stages.my_cousin_died.description>
+	<MyDaughterDied.stages.my_daughter_died.label>моя дочка {0} померла</MyDaughterDied.stages.my_daughter_died.label>
+	<MyDaughterDied.stages.my_daughter_died.description>Моя дочка померла. Моя власна плоть і кров...</MyDaughterDied.stages.my_daughter_died.description>
+	<MyFatherDied.stages.my_father_died.label>мій батько {0} помер</MyFatherDied.stages.my_father_died.label>
+	<MyFatherDied.stages.my_father_died.description>Мій батько помер. Його більше немає.</MyFatherDied.stages.my_father_died.description>
+	<MyFianceDied.stages.my_fiance_died.label>мій наречений {0} помер</MyFianceDied.stages.my_fiance_died.label>
+	<MyFianceDied.stages.my_fiance_died.description>Мій наречений помер. Такий чоловік... моє майбутнє зникло.</MyFianceDied.stages.my_fiance_died.description>
+	<MyFianceeDied.stages.my_fiance_died.label>мій наречений (жіночий рід) {0} помер</MyFianceeDied.stages.my_fiance_died.label>
+	<MyFianceeDied.stages.my_fiance_died.description>Моя наречена померла. Така жінка... моє майбутнє зникло.</MyFianceeDied.stages.my_fiance_died.description>
+	<MyGrandchildDied.stages.my_grandchild_died.label>моє онук/онучка {0} помер(ла)</MyGrandchildDied.stages.my_grandchild_died.label>
+	<MyGrandchildDied.stages.my_grandchild_died.description>Моє онук/онучка помер(ла). Моя власна плоть і кров...</MyGrandchildDied.stages.my_grandchild_died.description>
+	<MyGrandparentDied.stages.my_grandparent_died.label>мій дідусь/бабуся {0} помер</MyGrandparentDied.stages.my_grandparent_died.label>
+	<MyGrandparentDied.stages.my_grandparent_died.description>Мій дідусь/бабуся помер(ла).</MyGrandparentDied.stages.my_grandparent_died.description>
+	<MyHalfSiblingDied.stages.my_halfsibling_died.label>мій зведений брат/сестра {0} помер</MyHalfSiblingDied.stages.my_halfsibling_died.label>
+	<MyHalfSiblingDied.stages.my_halfsibling_died.description>Мій зведений брат/сестра помер(ла). Моя власна плоть і кров...</MyHalfSiblingDied.stages.my_halfsibling_died.description>
+	<MyHusbandDied.stages.my_husband_died.label>мій чоловік {0} помер</MyHusbandDied.stages.my_husband_died.label>
+	<MyHusbandDied.stages.my_husband_died.description>Мій чоловік помер. Я сама.</MyHusbandDied.stages.my_husband_died.description>
+	<MyKinDied.stages.my_kin_died.label>моя родина {0} померла</MyKinDied.stages.my_kin_died.label>
+	<MyKinDied.stages.my_kin_died.description>Моя родина померла.</MyKinDied.stages.my_kin_died.description>
+	<MyLoverDied.stages.my_lover_died.label>мій коханий {0} помер</MyLoverDied.stages.my_lover_died.label>
+	<MyLoverDied.stages.my_lover_died.description>Мій коханий помер. Я такий самотній.</MyLoverDied.stages.my_lover_died.description>
+	<MyMotherDied.stages.my_mother_died.label>моя мати {0} померла</MyMotherDied.stages.my_mother_died.label>
+	<MyMotherDied.stages.my_mother_died.description>Моя мати померла. Її більше немає.</MyMotherDied.stages.my_mother_died.description>
+	<MyNephewDied.stages.my_nephew_died.label>мій племінник {0} помер</MyNephewDied.stages.my_nephew_died.label>
+	<MyNephewDied.stages.my_nephew_died.description>Мій племінник помер. Така чудова дитина.</MyNephewDied.stages.my_nephew_died.description>
+	<MyNieceDied.stages.my_niece_died.label>моя племінниця {0} померла</MyNieceDied.stages.my_niece_died.label>
+	<MyNieceDied.stages.my_niece_died.description>Моя племінниця померла. Така чудова дитина.</MyNieceDied.stages.my_niece_died.description>
+	<MySisterDied.stages.my_sister_died.label>моя сестра {0} померла</MySisterDied.stages.my_sister_died.label>
+	<MySisterDied.stages.my_sister_died.description>Моя сестра померла. Моя власна плоть і кров...</MySisterDied.stages.my_sister_died.description>
+	<MySonDied.stages.my_son_died.label>мій син {0} помер</MySonDied.stages.my_son_died.label>
+	<MySonDied.stages.my_son_died.description>Мій син помер. Моя власна плоть і кров...</MySonDied.stages.my_son_died.description>
+	<MyUncleDied.stages.my_uncle_died.label>мій дядько {0} помер</MyUncleDied.stages.my_uncle_died.label>
+	<MyUncleDied.stages.my_uncle_died.description>Мій дядько помер.</MyUncleDied.stages.my_uncle_died.description>
+	<MyWifeDied.stages.my_wife_died.label>Моя дружина {0} померла</MyWifeDied.stages.my_wife_died.label>
+	<MyWifeDied.stages.my_wife_died.description>Моя дружина мертва. Я один.</MyWifeDied.stages.my_wife_died.description>
+	<PawnWithBadOpinionDied.stages.my_rival_died.label>Мій суперник {0} помер</PawnWithBadOpinionDied.stages.my_rival_died.label>
+	<PawnWithBadOpinionDied.stages.my_rival_died.description>Нехай їм буде так. Принаймні в цьому світі є справедливість.</PawnWithBadOpinionDied.stages.my_rival_died.description>
+	<PawnWithGoodOpinionDied.stages.my_friend_died.label>Мій друг {0} помер</PawnWithGoodOpinionDied.stages.my_friend_died.label>
+	<PawnWithGoodOpinionDied.stages.my_friend_died.description>Такий чудовий человек, назавжди зник. Всесвіт стає темнішим з кожним днем.</PawnWithGoodOpinionDied.stages.my_friend_died.description>
+</LanguageData>

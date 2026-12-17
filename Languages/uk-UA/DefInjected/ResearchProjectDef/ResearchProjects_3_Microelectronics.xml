@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<DeepDrilling.label>глибоке буріння</DeepDrilling.label>
+	<DeepDrilling.description>Будуйте глибоко бури для видобутку ресурсів з під землі. Вам знадобиться сканер, що проникає в землю, щоб знайти ресурси.</DeepDrilling.description>
+	<DeepDrilling.generalRules.rulesStrings>
+		<li>subject-&gt;глибокий видобуток</li>
+		<li>subject_story-&gt;переїхав разом із корпорацією під керівництвом брудних кротів, вивчаючи її найглибші розкопки</li>
+		<li>subject_story-&gt;пробурили аж до кореня крижаної шапки, щоб виявити вимерлу долюдську планету біома</li>
+		<li>subject_story-&gt;розбагатів завдяки ресурсам, видобутим у світовому ядрі</li>
+		<li>subject_gerund-&gt;глибокому видобутку</li>
+	</DeepDrilling.generalRules.rulesStrings>
+	<FlatscreenTelevision.label>телевізор з плоским екраном</FlatscreenTelevision.label>
+	<FlatscreenTelevision.description>Виготовляйте телевізори з плоским екраном високої роздільної здатності для більшої насолоди.</FlatscreenTelevision.description>
+	<FlatscreenTelevision.generalRules.rulesStrings>
+		<li>subject-&gt;телевізори з плоским екраном</li>
+		<li>subject_story-&gt;експериментували з видаленням трубок з телевізорів</li>
+		<li>subject_story-&gt;пропонували транслювати телевізійні програми з високою роздільною здатністю по всій галактиці [tv_content]</li>
+		<li>tv_content-&gt;мильні опери</li>
+		<li>tv_content-&gt;програми новин</li>
+		<li>tv_content-&gt;революційна пропаганда</li>
+		<li>tv_content-&gt;світ блиску мода</li>
+		<li>tv_content-&gt;докумультфільми</li>
+		<li>subject_story-&gt;став телевізійним керівником, відповідальним за [tv_content]</li>
+		<li>subject_gerund-&gt;виробництво телевізорів з плоским екраном</li>
+	</FlatscreenTelevision.generalRules.rulesStrings>
+	<GroundPenetratingScanner.label>проникаючий сканер</GroundPenetratingScanner.label>
+	<GroundPenetratingScanner.description>Створюйте проникаючі сканери, які можуть виявляти ресурси, які можна бурити під поверхнею. Для створення потрібен вдосконалений компонент.</GroundPenetratingScanner.description>
+	<GroundPenetratingScanner.generalRules.rulesStrings>
+		<li>subject-&gt;геофізика</li>
+		<li>subject-&gt;географічні сканери</li>
+		<li>subject_story-&gt;виявили кістки стародавніх гігантів далеко під поверхнею планети</li>
+		<li>subject_story-&gt;під час сканування олова натрапили на багатий золотий шов і став неймовірно багатим</li>
+		<li>subject_story-&gt;сканував землю на наявність стародавніх мінних полів, щоб захистити людей</li>
+		<li>subject_gerund-&gt;будував геофізичні сканери</li>
+	</GroundPenetratingScanner.generalRules.rulesStrings>
+	<HeavyTurrets.label>автогарматна вежа</HeavyTurrets.label>
+	<HeavyTurrets.description>Виготовляла важку автоматичну гарматну вежу.</HeavyTurrets.description>
+	<HeavyTurrets.generalRules.rulesStrings>
+		<li>subject-&gt;автогармата вежі</li>
+		<li>subject_story-&gt;відбивався від нападу культистів поодинці, ховаючись за стіною веж</li>
+		<li>subject_story-&gt;був найнятий, щоб встановити периметр оборони з мішків з піском і веж для місцевих жителів</li>
+		<li>subject_story-&gt;будував вежу за вежею, ніколи не запитуючи, хто купує їх</li>
+		<li>subject_gerund-&gt;створення важких автогарматних веж</li>
+	</HeavyTurrets.generalRules.rulesStrings>
+	<HospitalBed.label>лікарняне ліжко</HospitalBed.label>
+	<HospitalBed.description>Створюйте лікарняні ліжка, які покращують результати лікування.</HospitalBed.description>
+	<HospitalBed.generalRules.rulesStrings>
+		<li>subject-&gt;госпіталізація</li>
+		<li>subject_story-&gt;керував революцією в стандартах медичного обслуговування</li>
+		<li>subject_story-&gt;сконструював перший із державні лікарні системи</li>
+		<li>subject_story-&gt;орієнтовані на прибуток, продаючи [ANYPAWN_pronoun] першокласні медичні комплекси заможним</li>
+		<li>subject_gerund-&gt;будівництво лікарняних ліжок</li>
+	</HospitalBed.generalRules.rulesStrings>
+	<LongRangeMineralScanner.label>далекобійний сканер мінералів</LongRangeMineralScanner.label>
+	<LongRangeMineralScanner.description>Створюйте далекобійні сканери мінералів, які ваші дослідники зможуть використовувати для виявлення дорогоцінних мінералів по всій планеті. Можна налаштувати на пошук певного мінералу. Потрібні передові компоненти для створення.</LongRangeMineralScanner.description>
+	<LongRangeMineralScanner.generalRules.rulesStrings>
+		<li>subject-&gt;виявлення корисних копалин на великій відстані</li>
+		<li>subject_story-&gt;створив стільки сканерів, що вдалося розкрити всю геологію планети</li>
+		<li>subject_story-&gt;виявив за допомогою сканера те, що видобували інші поселення, і отримав величезні прибутки від цього торгівля</li>
+		<li>subject_story-&gt;видобув увесь нефрит планети для релігійних постатей</li>
+		<li>subject_gerund-&gt;будівництво дальніх сканерів мінералів</li>
+	</LongRangeMineralScanner.generalRules.rulesStrings>
+	<MedicineProduction.label>виробництво ліків</MedicineProduction.label>
+	<MedicineProduction.description>Виробляйте стандартні індустріально-технологічні ліки, поєднуючи фітотерапію, нейтроамін і тканину.</MedicineProduction.description>
+	<MedicineProduction.generalRules.rulesStrings>
+		<li>subject-&gt;медичний синтез</li>
+		<li>subject-&gt;виробництво ліків</li>
+		<li>subject_story-&gt;досліджував світову медицину, прагнучи поширити знання широко</li>
+		<li>subject_story-&gt;був спантеличений походженням нейтроаміну та вирішив дізнатися більше</li>
+		<li>subject_story-&gt;захопив ресурси наркоторговця та замість цього виробляв корисні ліки</li>
+		<li>subject_gerund-&gt;виробляв промислові ліки</li>
+	</MedicineProduction.generalRules.rulesStrings>
+	<MicroelectronicsBasics.label>мікроелектроніку</MicroelectronicsBasics.label>
+	<MicroelectronicsBasics.description>Робота зі складною мікроелектронікою. Це розблокує високотехнологічний дослідницький стенд і комунікаційну консоль.</MicroelectronicsBasics.description>
+	<MicroelectronicsBasics.generalRules.rulesStrings>
+		<li>subject-&gt;мікроелектроніка</li>
+		<li>subject_story-&gt;перемістився в розробку мікроелектроніки</li>
+		<li>subject_story-&gt;сконструював перший із багатьох варіантів дослідницького стенду</li>
+		<li>subject_story-&gt;переміщувався з міста в місто, вихваляючи чесноти чистих досліджень</li>
+		<li>subject_gerund-&gt;розробка мікроелектроніки</li>
+	</MicroelectronicsBasics.generalRules.rulesStrings>
+	<MoisturePump.label>насос вологи</MoisturePump.label>
+	<MoisturePump.description>Створіть насоси вологи, які дуже повільно нормалізують вологість землі навколо них. Вони можуть перетворювати мокру землю на суху та перетворювати м’який пісок на звичайний.</MoisturePump.description>
+	<MoisturePump.generalRules.rulesStrings>
+		<li>subject-&gt;вологі насоси</li>
+		<li>subject_story-&gt;вивчав стародавні вітряні млини, вологозасоси на Землі</li>
+		<li>subject_story-&gt;осушували великі болота, які розмножували хвороби</li>
+		<li>subject_story-&gt;намагалися осушити моря, безглуздо</li>
+		<li>subject_gerund-&gt;створення насосів для вологи</li>
+	</MoisturePump.generalRules.rulesStrings>
+	<MultibarrelWeapons.label>багатоствольна зброя</MultibarrelWeapons.label>
+	<MultibarrelWeapons.description>Збирання міні-гармат.</MultibarrelWeapons.description>
+	<MultibarrelWeapons.generalRules.rulesStrings>
+		<li>subject-&gt;мінігармати</li>
+		<li>subject_story-&gt;сконструював унікальний портативний міні-гармат, який був єдиним, що знайшли після того, як загін зникнення</li>
+		<li>subject_story-&gt;розроблені масивні бункери, щоб гарантувати, що боєприпаси до міні-гармати не закінчаться</li>
+		<li>subject_story-&gt;створені рушниці, спеціально створені для вбивства всіх до останньої людини в кімнаті</li>
+		<li>subject_gerund-&gt;створення багатоствольної зброї</li>
+	</MultibarrelWeapons.generalRules.rulesStrings>
+	<PrecisionRifling.label>точні нарізи</PrecisionRifling.label>
+	<PrecisionRifling.description>Створюйте рушниці з точними станками, наприклад штурмові гвинтівки та снайперські гвинтівки.</PrecisionRifling.description>
+	<PrecisionRifling.generalRules.rulesStrings>
+		<li>subject-&gt;гвинтівки</li>
+		<li>subject_story-&gt;покращено допуски ливарних процесів, уможливлюючи виробництво якісних нарізів</li>
+		<li>subject_story-&gt;на нього полювали неандертальці, але сконструювали снайперську гвинтівку, щоб безпечно вбивати їх лідер</li>
+		<li>subject_story-&gt;ненадовго став відомим тим, що вистрілив із рук володаря плодом амброзії</li>
+		<li>subject_gerund-&gt;виготовив гвинтівки</li>
+	</PrecisionRifling.generalRules.rulesStrings>
+	<ShieldBelt.label>щити</ShieldBelt.label>
+	<ShieldBelt.description>Створив щити, які можна носити. Щити використовують технологію імпульсного відштовхування, щоб запобігти перетину снарядами межі поля.</ShieldBelt.description>
+	<ShieldBelt.generalRules.rulesStrings>
+		<li>subject-&gt;персональний екран</li>
+		<li>subject_story-&gt;вижив після спроби вбивства завдяки прототипу щита</li>
+		<li>subject_story-&gt;штовхнувся в більярд, використовуючи прихований відлякувач імпульсу</li>
+		<li>subject_story-&gt;вбив ворога, просунувши клинок досить повільно, щоб обійти його щит</li>
+		<li>subject_gerund-&gt;створив персональні щити</li>
+	</ShieldBelt.generalRules.rulesStrings>
+	<TransportPod.label>транспортна капсула</TransportPod.label>
+	<TransportPod.description>Створюйте транспортні капсули, які можна запускати, якими ви можете відправляти людей і постачає на великі відстані по поверхні планети. Можна використовувати для рейдів, подорожей, надсилання подарунків тощо.</TransportPod.description>
+	<TransportPod.generalRules.rulesStrings>
+		<li>subject-&gt;транспортні капсули</li>
+		<li>subject_story-&gt;висадив капсулу посеред дикого племені та ледве врятувався живим</li>
+		<li>subject_story-&gt;витратив цілий стан, відправляючи транспортну капсулу до об'єкта [ANYPAWN_possessive] прихильності, маючи на руках єдина обручка</li>
+		<li>subject_story-&gt;запобігти голоду завдяки розумному розгортанню контейнерів</li>
+		<li>subject_gerund-&gt;будівництву транспортних контейнерів</li>
+	</TransportPod.generalRules.rulesStrings>
+</LanguageData>

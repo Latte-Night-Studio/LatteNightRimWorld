@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MinifiedThing.label>зменшена річ</MinifiedThing.label>
+	<MinifiedThingRealtimeDraw.label>зменшена річ</MinifiedThingRealtimeDraw.label>
+	<MinifiedTree.label>зменшене дерево</MinifiedTree.label>
+	<UnfinishedApparel.label>незавершений одяг</UnfinishedApparel.label>
+	<UnfinishedApparel.description>Незавершена частина одягу.</UnfinishedApparel.description>
+	<UnfinishedArmor.label>незавершена проста броня</UnfinishedArmor.label>
+	<UnfinishedArmor.description>Незавершена частина простої броні.</UnfinishedArmor.description>
+	<UnfinishedBelt.label>незавершений пояс</UnfinishedBelt.label>
+	<UnfinishedBelt.description>Незавершена частина пояса.</UnfinishedBelt.description>
+	<UnfinishedComponent.label>незавершений компонент</UnfinishedComponent.label>
+	<UnfinishedComponent.description>Незавершений компонент.</UnfinishedComponent.description>
+	<UnfinishedGun.label>незавершена зброя</UnfinishedGun.label>
+	<UnfinishedGun.description>Незавершена зброя деякого типу.</UnfinishedGun.description>
+	<UnfinishedHealthItemBionic.label>незавершений біонічний пристрій</UnfinishedHealthItemBionic.label>
+	<UnfinishedHealthItemBionic.description>Незавершений біонічний пристрій.</UnfinishedHealthItemBionic.description>
+	<UnfinishedHealthItemProsthetic.label>незавершений протез</UnfinishedHealthItemProsthetic.label>
+	<UnfinishedHealthItemProsthetic.description>Незавершений протез.</UnfinishedHealthItemProsthetic.description>
+	<UnfinishedMask.label>незавершена маска</UnfinishedMask.label>
+	<UnfinishedMask.description>Незавершена маска.</UnfinishedMask.description>
+	<UnfinishedMetallicTechArmor.label>незавершена металева броня</UnfinishedMetallicTechArmor.label>
+	<UnfinishedMetallicTechArmor.description>Недороблена частина металевої броні.</UnfinishedMetallicTechArmor.description>
+	<UnfinishedPack.label>незавершена упаковка</UnfinishedPack.label>
+	<UnfinishedPack.description>Незавершена частина пачки.</UnfinishedPack.description>
+	<UnfinishedSculpture.label>незавершена скульптура</UnfinishedSculpture.label>
+	<UnfinishedSculpture.description>Незавершена скульптура.</UnfinishedSculpture.description>
+	<UnfinishedTechArmor.label>незавершена вдосконалена броня</UnfinishedTechArmor.label>
+	<UnfinishedTechArmor.description>Незавершений шматок високотехнологічної броні.</UnfinishedTechArmor.description>
+	<UnfinishedWeapon.label>незавершена зброя</UnfinishedWeapon.label>
+	<UnfinishedWeapon.description>Незавершена зброя.</UnfinishedWeapon.description>
+</LanguageData>

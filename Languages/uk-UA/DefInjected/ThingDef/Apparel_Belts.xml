@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Apparel_ShieldBelt.label>щитний пояс</Apparel_ShieldBelt.label>
+	<Apparel_ShieldBelt.description>Пристрій відштовхування снарядів. Він спробує зупинити вхідні снаряди або осколки, але не діє проти рукопашних атак чи тепла. Він заважає носію вести вогонь назовні і миттєво вимикається, якщо потрапляє під вплив імпульсу ЕМП.</Apparel_ShieldBelt.description>
+</LanguageData>

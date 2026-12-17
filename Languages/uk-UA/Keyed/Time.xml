@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<LetterDay>д</LetterDay>
+	<LetterHour>г</LetterHour>
+	<LetterMinute>хв</LetterMinute>
+	<LetterSecond>с</LetterSecond>
+	<LetterYear>р</LetterYear>
+	<AM>ДП</AM>
+	<PM>ПП</PM>
+	<DaysLower>дні</DaysLower>
+	<HoursLower>години</HoursLower>
+	<SecondsLower>секунди</SecondsLower>
+	<SeasonSpring>весна</SeasonSpring>
+	<SeasonSummer>літо</SeasonSummer>
+	<SeasonFall>осінь</SeasonFall>
+	<SeasonWinter>зима</SeasonWinter>
+	<SeasonPermanentSummer>постійний літо</SeasonPermanentSummer>
+	<SeasonPermanentWinter>постійна зима</SeasonPermanentWinter>
+	<QuadrumAprimay>квітень</QuadrumAprimay>
+	<QuadrumJugust>липень</QuadrumJugust>
+	<QuadrumSeptober>вересень</QuadrumSeptober>
+	<QuadrumDecembary>Грудень</QuadrumDecembary>
+	<QuadrumAprimay_Short>Квіт</QuadrumAprimay_Short>
+	<QuadrumJugust_Short>Глечик</QuadrumJugust_Short>
+	<QuadrumSeptober_Short>Вер</QuadrumSeptober_Short>
+	<QuadrumDecembary_Short>Грудень</QuadrumDecembary_Short>
+	<Born>Народження: {0}</Born>
+	<AgeChronological>Хронологічний вік: {0} років, {1} квадруми, {2} днів</AgeChronological>
+	<AgeBiological>Біологічний вік: {0} роки, {1} квадруми, {2} дні</AgeBiological>
+	<Period1Year>1 рік</Period1Year>
+	<PeriodYears>{0} роки</PeriodYears>
+	<Period1Quadrum>1 квадрум</Period1Quadrum>
+	<PeriodQuadrums>{0} квадруми</PeriodQuadrums>
+	<Period1Day>1 день</Period1Day>
+	<PeriodDays>{0} дні</PeriodDays>
+	<Period1Hour>1 година</Period1Hour>
+	<PeriodHours>{0} годин</PeriodHours>
+	<Period1Second>1 секунда</Period1Second>
+	<PeriodSeconds>{0} секунд</PeriodSeconds>
+	<Started>Почато</Started>
+	<Lasted>Тривало</Lasted>
+	<OccurredTimeAgo>відбулося {0} тому</OccurredTimeAgo>
+	<TimeAgo>{0} тому</TimeAgo>
+</LanguageData>

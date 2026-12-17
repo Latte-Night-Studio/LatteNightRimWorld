@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ExciseCarcinoma.label>вирізати карциному</ExciseCarcinoma.label>
+	<ExciseCarcinoma.description>Вирізати карциному.</ExciseCarcinoma.description>
+	<ExciseCarcinoma.jobString>Вирізати карциному.</ExciseCarcinoma.jobString>
+	<ExciseCarcinoma.successfullyRemovedHediffMessage>{0} успішно вирізав {1} карцинома.</ExciseCarcinoma.successfullyRemovedHediffMessage>
+</LanguageData>

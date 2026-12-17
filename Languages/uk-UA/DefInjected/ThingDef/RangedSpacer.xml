@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bullet_ChargeLance.label>заряджати постріл списом</Bullet_ChargeLance.label>
+	<Bullet_ChargeRifle.label>заряджений постріл</Bullet_ChargeRifle.label>
+	<Gun_ChargeLance.label>зарядне спис</Gun_ChargeLance.label>
+	<Gun_ChargeLance.description>Ланцюгова зброя з штовхачем на рельсах, заряджена імпульсом. Вона випускає один постріл на високій швидкості, заряджаючи його нестабільною енергією при виході з прискорювальної рейки.</Gun_ChargeLance.description>
+	<Gun_ChargeLance.tools.barrel.label>барабан</Gun_ChargeLance.tools.barrel.label>
+	<Gun_ChargeLance.verbs.Verb_Shoot.label>зарядне спис</Gun_ChargeLance.verbs.Verb_Shoot.label>
+	<Gun_ChargeRifle.label>зарядна гвинтівка</Gun_ChargeRifle.label>
+	<Gun_ChargeRifle.description>Штурмова гвинтівка з зарядженим пострілом. Технологія імпульсного заряду заряджає кожен постріл нестабільною енергією при виході з дуло. Вивільнена при ударі, заряджена енергія значно підвищує завдану шкоду.</Gun_ChargeRifle.description>
+	<Gun_ChargeRifle.tools.stock.label>акція</Gun_ChargeRifle.tools.stock.label>
+	<Gun_ChargeRifle.tools.barrel.label>барабан</Gun_ChargeRifle.tools.barrel.label>
+	<Gun_ChargeRifle.verbs.Verb_Shoot.label>зарядна гвинтівка</Gun_ChargeRifle.verbs.Verb_Shoot.label>
+</LanguageData>

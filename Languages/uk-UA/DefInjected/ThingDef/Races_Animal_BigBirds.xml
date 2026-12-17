@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Cassowary.label>казуар</Cassowary.label>
+	<Cassowary.description>Великий птах, що не літає, з яскраво забарвленим пір’ям. Хоча він виглядає красиво, його удар дуже небезпечний. Відомий своєю швидкою агресією, коли його ображають насильством або стикаються з некомпетентними дресирувальниками тварин.</Cassowary.description>
+	<Cassowary.race.meatLabel>пташине м'ясо</Cassowary.race.meatLabel>
+	<Cassowary.tools.claws.label>кігті</Cassowary.tools.claws.label>
+	<Cassowary.tools.beak.label>дзьоб</Cassowary.tools.beak.label>
+	<Cassowary.tools.head.label>голова</Cassowary.tools.head.label>
+	<Emu.label>ему</Emu.label>
+	<Emu.description>Великий не літаючий птах із блискучими очима на потворному обличчі. Завдяки своєму поганому характеру, він є зарозумілим створінням у природному світі. Турбуйте його, і він гарантовано шукатиме помсти.</Emu.description>
+	<Emu.tools.claws.label>кігті</Emu.tools.claws.label>
+	<Emu.tools.beak.label>дзьоб</Emu.tools.beak.label>
+	<Emu.tools.head.label>голова</Emu.tools.head.label>
+	<Ostrich.label>страус</Ostrich.label>
+	<Ostrich.description>Найбільший немодифікований вид птахів, страуси відомі своєю швидкою бігом, величезними яйцями та потужним ударом. Він легко роздратовується.</Ostrich.description>
+	<Ostrich.tools.claws.label>кігті</Ostrich.tools.claws.label>
+	<Ostrich.tools.beak.label>дзьоб</Ostrich.tools.beak.label>
+	<Ostrich.tools.head.label>голова</Ostrich.tools.head.label>
+</LanguageData>

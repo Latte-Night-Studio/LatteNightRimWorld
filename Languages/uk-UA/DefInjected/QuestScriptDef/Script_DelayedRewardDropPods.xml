@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<DelayedRewardDropPods.questDescriptionRules.rulesStrings>
+		<li>questDescription-&gt;відкладена винагорода</li>
+	</DelayedRewardDropPods.questDescriptionRules.rulesStrings>
+	<DelayedRewardDropPods.questNameRules.rulesStrings>
+		<li>questName-&gt;відкладена винагорода</li>
+	</DelayedRewardDropPods.questNameRules.rulesStrings>
+</LanguageData>

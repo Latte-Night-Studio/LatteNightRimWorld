@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Mech_CentipedeBlaster.label>сороконіжка-бластер</Mech_CentipedeBlaster.label>
+	<Mech_CentipedeBurner.label>сороконіжка-палій</Mech_CentipedeBurner.label>
+	<Mech_CentipedeGunner.label>багатоніжка-стрілець</Mech_CentipedeGunner.label>
+	<Mech_Lancer.label>лансер</Mech_Lancer.label>
+	<Mech_Pikeman.label>пікінг</Mech_Pikeman.label>
+	<Mech_Pikeman.labelPlural>пікінери</Mech_Pikeman.labelPlural>
+	<Mech_Scyther.label>коса</Mech_Scyther.label>
+</LanguageData>

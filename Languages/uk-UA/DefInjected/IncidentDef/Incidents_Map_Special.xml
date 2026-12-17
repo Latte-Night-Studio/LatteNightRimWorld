@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GameEndedWanderersJoin.label>приєднатися до мандрівників</GameEndedWanderersJoin.label>
+	<GameEndedWanderersJoin.letterLabel>приєднатися до мандрівників</GameEndedWanderersJoin.letterLabel>
+	<GameEndedWanderersJoin.letterText>Кілька мандрівників натрапили на залишки колонії та вирішили залишитися.\n\nМожливо, вони зможуть продовжити свою історію.</GameEndedWanderersJoin.letterText>
+	<OrbitalTraderArrival.label>прибуття орбітального трейдера</OrbitalTraderArrival.label>
+	<RaidFriendly.label>дружній рейд</RaidFriendly.label>
+	<ShipChunkDrop.label>скидання шматка корабля</ShipChunkDrop.label>
+	<StrangerInBlackJoin.label>людина в чорному</StrangerInBlackJoin.label>
+	<StrangerInBlackJoin.letterLabel>Людина в чорному</StrangerInBlackJoin.letterLabel>
+	<StrangerInBlackJoin.letterText>Відчуваючи проблеми, таємничий [PAWN_kind] має прибув.\n\nЧи [PAWN_pronoun] зможе налагодити ситуацію в цих частинах?</StrangerInBlackJoin.letterText>
+	<TraderCaravanArrival.label>прибуття торгового каравану</TraderCaravanArrival.label>
+	<TravelerGroup.label>група мандрівників</TravelerGroup.label>
+	<VisitorGroup.label>група відвідувачів</VisitorGroup.label>
+</LanguageData>

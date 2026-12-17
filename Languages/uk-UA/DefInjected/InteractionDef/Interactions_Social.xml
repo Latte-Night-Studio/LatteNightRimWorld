@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Chitchat.label>балачки</Chitchat.label>
+	<Chitchat.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] і [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [subject] з [RECIPIENT_nameDef].</li>
+		<li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [subject] до [RECIPIENT_nameDef].</li>
+		<li>subject(INITIATOR_cubeInterest==false)-&gt;[TalkTopicLight]</li>
+		<li>subject(INITIATOR_cubeInterest==true)-&gt;[TalkTopicCube]</li>
+		<li>talkedabout(p=4)-&gt;балакав про</li>
+		<li>talkedabout-&gt;поділився словом про</li>
+		<li>talkedabout-&gt;говорив про</li>
+		<li>talkedabout-&gt;гавкав про</li>
+		<li>talkedabout-&gt;говорив про</li>
+		<li>talkedabout-&gt;жартував про</li>
+		<li>talkedabout-&gt;жартував про</li>
+		<li>commentedabout-&gt;щось сказав про</li>
+		<li>commentedabout-&gt;сказав слово про</li>
+		<li>commentedabout-&gt;зробив коментар про</li>
+		<li>commentedabout-&gt;прокоментував про</li>
+		<li>commentedabout-&gt;розказав анекдот про</li>
+	</Chitchat.logRulesInitiator.rulesStrings>
+	<DeepTalk.label>глибока розмова</DeepTalk.label>
+	<DeepTalk.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] та [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [subject] з [RECIPIENT_nameDef].</li>
+		<li>talkedabout-&gt;поділилися думками про</li>
+		<li>talkedabout-&gt;обмінялися думками про</li>
+		<li>talkedabout-&gt;обмінялися думками про</li>
+		<li>talkedabout-&gt;поділилися поглядами щодо</li>
+		<li>talkedabout-&gt;спільними переконаннями щодо</li>
+		<li>talkedabout-&gt;обговорили тему</li>
+		<li>talkedabout-&gt;задушевно поговорили про</li>
+		<li>talkedabout-&gt;говорили тихо про</li>
+		<li>talkedabout-&gt;поговорив глибоко про</li>
+		<li>talkedabout-&gt;пов'язаний на тему</li>
+		<li>subject(INITIATOR_cubeInterest==false)-&gt;[TalkTopicHeavy]</li>
+		<li>subject(INITIATOR_cubeInterest==true)-&gt;[TalkTopicCube]</li>
+	</DeepTalk.logRulesInitiator.rulesStrings>
+	<Insult.label>образи</Insult.label>
+	<Insult.logRulesInitiator.rulesStrings>
+		<li>r_logentry(p=3)-&gt;[INITIATOR_nameDef] [insulted] [target] [characteristic].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] порівнював [target] з [insultcomparison].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] називається [target] [insultcomparison].</li>
+		<li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] називається [target] фальшивий ідолопоклонник.</li>
+		<li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] мав на увазі, що [target] був зведений з розуму золотим кубом.</li>
+		<li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] [insulted] золотий куб.</li>
+		<li>characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]</li>
+		<li>characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]</li>
+		<li>target(p=4)-&gt;[RECIPIENT_nameDef]</li>
+		<li>target-&gt;[RECIPIENT_nameDef]'s [PersonFamily]</li>
+		<li>insulted(p=3)-&gt;ображений</li>
+		<li>insulted-&gt;відкрито ображений</li>
+		<li>insulted-&gt;голосно ображав</li>
+		<li>insulted-&gt;грубо ображав</li>
+		<li>insulted-&gt;прямо ображав</li>
+		<li>insulted-&gt;злісно ображав</li>
+		<li>insulted-&gt;грубо зневажливий</li>
+		<li>insulted-&gt;наклеп</li>
+		<li>insulted-&gt;кинув лайки з приводу</li>
+		<li>insulted-&gt;висміяний</li>
+		<li>insultcomparison(INITIATOR_cubeInterest==false,p=2)-&gt;a [Animal]</li>
+		<li>insultcomparison(INITIATOR_cubeInterest==false)-&gt;a [Enemy]</li>
+		<li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;сфера</li>
+		<li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;щось абсолютно безглузде</li>
+		<li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;некубічний платонічний об'єкт</li>
+	</Insult.logRulesInitiator.rulesStrings>
+	<KindWords.label>добрі слова</KindWords.label>
+	<KindWords.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] [RECIPIENT_nameDef] [characteristic].</li>
+		<li>characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]</li>
+		<li>characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]</li>
+		<li>complimented(p=3)-&gt;вітає</li>
+		<li>complimented-&gt;хвалює</li>
+		<li>complimented-&gt;рекомендує</li>
+		<li>complimented-&gt;хвалили</li>
+		<li>complimented-&gt;аплодували</li>
+		<li>complimented-&gt;відзначали</li>
+		<li>complimented-&gt;вітали</li>
+		<li>complimented-&gt;розмовляв люб'язно з</li>
+		<li>complimented-&gt;висловив хороші слова про</li>
+		<li>complimented-&gt;пропонував добрі слова про</li>
+		<li>complimented-&gt;усно оцінив</li>
+		<li>complimented-&gt;висловив вдячність за</li>
+		<li>complimented-&gt;сказав хороші речі про</li>
+	</KindWords.logRulesInitiator.rulesStrings>
+	<Slight.label>легкий</Slight.label>
+	<Slight.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [madefunof] [target]'s [characteristic].</li>
+		<li>characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]</li>
+		<li>characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]</li>
+		<li>target(p=4)-&gt;[RECIPIENT_nameDef]</li>
+		<li>target-&gt;[RECIPIENT_nameDef]'s [PersonFamily]</li>
+		<li>madefunof-&gt;посмішився з</li>
+		<li>madefunof-&gt;зневажливий</li>
+		<li>madefunof-&gt;помітно зневажений</li>
+		<li>madefunof-&gt;помітно соромний</li>
+		<li>madefunof-&gt;погано відгукувався про</li>
+		<li>madefunof-&gt;негативно відгукувався про</li>
+		<li>madefunof-&gt;сміявся у</li>
+		<li>madefunof-&gt;посміхався над</li>
+		<li>madefunof-&gt;припускав негативні речі щодо</li>
+		<li>madefunof-&gt;применшував</li>
+		<li>madefunof-&gt;зробив зневажливе зауваження щодо</li>
+		<li>madefunof-&gt;запропонував комплімент навпроти</li>
+	</Slight.logRulesInitiator.rulesStrings>
+</LanguageData>

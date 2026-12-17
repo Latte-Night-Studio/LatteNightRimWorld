@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Plant_Chokevine.label>дев'ятисили</Plant_Chokevine.label>
+	<Plant_Chokevine.description>Сплутані маси мотузкоподібних, колючих ліан, які звиваються великими кільцями по землі. Ліана-душитель сильно сповільнює всіх, хто рухається по ній. Багато племен незалежно створювали історії про те, як ліана-душитель задушує дітей уві сні, щоб налякати дітей і змусити їх повертатися додому до темряви.</Plant_Chokevine.description>
+	<Plant_TreeCypress.label>кіприс</Plant_TreeCypress.label>
+	<Plant_TreeCypress.description>Високе хвойне дерево, яке часто зустрічається на болотах. Незважаючи на повільний ріст, посадка цих дерев може бути вигідною як малозатратна довгострокова інвестиція, оскільки вони дають багато придатної деревини.</Plant_TreeCypress.description>
+	<Plant_TreeMaple.label>клен</Plant_TreeMaple.label>
+	<Plant_TreeMaple.description>Звичайне дерево середнього розміру, легко впізнаване за його характерним трикрапковим листком.</Plant_TreeMaple.description>
+	<Plant_TreeWillow.label>верба</Plant_TreeWillow.label>
+	<Plant_TreeWillow.description>Один із найшвидше зростаючих дерев для тіні, верби забезпечують красивий, листяний покрив. Вони не дають багато придатної деревини.</Plant_TreeWillow.description>
+</LanguageData>

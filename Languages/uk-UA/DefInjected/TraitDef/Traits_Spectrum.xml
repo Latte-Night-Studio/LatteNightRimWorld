@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Beauty.degreeDatas.beautiful.label>гарний</Beauty.degreeDatas.beautiful.label>
+	<Beauty.degreeDatas.beautiful.description>[PAWN_nameDef] надзвичайно красива, з екзотично-знайомою структурою обличчя та привабливим поглядом. Люди привертаються до [PAWN_objective] ще до того, як [PAWN_pronoun] відкриє [PAWN_possessive] рот.</Beauty.degreeDatas.beautiful.description>
+	<Beauty.degreeDatas.pretty.label>гарний</Beauty.degreeDatas.pretty.label>
+	<Beauty.degreeDatas.pretty.description>[PAWN_nameDef] має гарне обличчя, що схиляє людей до симпатії до [PAWN_objective].</Beauty.degreeDatas.pretty.description>
+	<Beauty.degreeDatas.ugly.label>потворний</Beauty.degreeDatas.ugly.label>
+	<Beauty.degreeDatas.ugly.description>[PAWN_nameDef] досить неприємний. Це ненав'язливо відштовхує інших під час соціальних взаємодій.</Beauty.degreeDatas.ugly.description>
+	<Beauty.degreeDatas.staggeringly_ugly.label>шокуюче потворний</Beauty.degreeDatas.staggeringly_ugly.label>
+	<Beauty.degreeDatas.staggeringly_ugly.description>[PAWN_nameDef] вражаюче потворний. [PAWN_possessive] обличчя виглядає як суміш між малюнком неталановитої дитини, деформованим плодом у банці з формальдегідом і твором сучасного мистецтва. Іншим доводиться свідомо напружуватися, щоб дивитися на [PAWN_objective] під час розмови.</Beauty.degreeDatas.staggeringly_ugly.description>
+	<DrugDesire.degreeDatas.chemical_fascination.label>хімічне захоплення</DrugDesire.degreeDatas.chemical_fascination.label>
+	<DrugDesire.degreeDatas.chemical_fascination.description>[PAWN_nameDef] абсолютно захоплюється хімічними джерелами задоволення. Вживання рекреаційних наркотиків створюватиме гарний настрій, тоді як утримання від них з часом призведе до зростання роздратування і, можливо, до наркотичних загулів. [PAWN_pronoun] ігноруватиме настанови не вживати рекреаційні наркотики і буде споживати їх більше, ніж звичайна людина.</DrugDesire.degreeDatas.chemical_fascination.description>
+	<DrugDesire.degreeDatas.chemical_interest.label>хімічний інтерес</DrugDesire.degreeDatas.chemical_interest.label>
+	<DrugDesire.degreeDatas.chemical_interest.description>[PAWN_nameDef] має незвичайний інтерес до хімічних джерел задоволення. Вживання рекреаційних наркотиків створюватиме хороший настрій, тоді як утримання від них з часом призведе до зростання роздратування та можливих наркотичних запоїв. [PAWN_pronoun] буде ігнорувати вказівки не вживати рекреаційні наркотики та споживатиме більше, ніж звичайна людина.</DrugDesire.degreeDatas.chemical_interest.description>
+	<DrugDesire.degreeDatas.teetotaler.label>третьталер</DrugDesire.degreeDatas.teetotaler.label>
+	<DrugDesire.degreeDatas.teetotaler.description>[PAWN_nameDef] ненавидить ідею отримання задоволення від хімікатів. [PAWN_pronoun] суворо уникає алкоголю та рекреаційних наркотиків.</DrugDesire.degreeDatas.teetotaler.description>
+	<Immunity.degreeDatas.superimmune.label>суперімунний</Immunity.degreeDatas.superimmune.label>
+	<Immunity.degreeDatas.superimmune.description>[PAWN_nameDef] має природно сильну імунну систему. [PAWN_pronoun] набиратиме імунітет значно швидше, ніж звичайна людина, і може вижити під час хвороб, які вбили б інших.</Immunity.degreeDatas.superimmune.description>
+	<Immunity.degreeDatas.sickly.label>хворобливий</Immunity.degreeDatas.sickly.label>
+	<Immunity.degreeDatas.sickly.description>[PAWN_nameDef] має жахливу імунну систему. [PAWN_pronoun] хворіє частіше, ніж зазвичай, часто на хвороби, якими ніхто в колонії не хворів.</Immunity.degreeDatas.sickly.description>
+	<Industriousness.degreeDatas.industrious.label>працьовитий</Industriousness.degreeDatas.industrious.label>
+	<Industriousness.degreeDatas.industrious.description>[PAWN_nameDef] легко залишається сфокусованим на завданні та зосередженим, і виконує справи набагато швидше за середню людину.</Industriousness.degreeDatas.industrious.description>
+	<Industriousness.degreeDatas.hard_worker.label>працьовита людина</Industriousness.degreeDatas.hard_worker.label>
+	<Industriousness.degreeDatas.hard_worker.description>[PAWN_nameDef] — природний працівник і виконує завдання швидше за більшість.</Industriousness.degreeDatas.hard_worker.description>
+	<Industriousness.degreeDatas.lazy.label>лінивий</Industriousness.degreeDatas.lazy.label>
+	<Industriousness.degreeDatas.lazy.description>[PAWN_nameDef] трохи лінивий.</Industriousness.degreeDatas.lazy.description>
+	<Industriousness.degreeDatas.slothful.label>байдужий</Industriousness.degreeDatas.slothful.label>
+	<Industriousness.degreeDatas.slothful.description>[PAWN_nameDef] любить бездіяльність і ненавидить усе продуктивне. [PAWN_pronoun] рухається повільно і рідко зосереджується на завданні.</Industriousness.degreeDatas.slothful.description>
+	<NaturalMood.degreeDatas.sanguine.label>сангвінік</NaturalMood.degreeDatas.sanguine.label>
+	<NaturalMood.degreeDatas.sanguine.description>[PAWN_nameDef] природно життєрадісний щодо [PAWN_possessive] ситуації, майже завжди, незалежно від того, яка вона.</NaturalMood.degreeDatas.sanguine.description>
+	<NaturalMood.degreeDatas.optimist.label>оптиміст</NaturalMood.degreeDatas.optimist.label>
+	<NaturalMood.degreeDatas.optimist.description>[PAWN_nameDef] від природи оптимістично дивиться на життя. [PAWN_objective] важко засмутити.</NaturalMood.degreeDatas.optimist.description>
+	<NaturalMood.degreeDatas.pessimist.label>песиміст</NaturalMood.degreeDatas.pessimist.label>
+	<NaturalMood.degreeDatas.pessimist.description>[PAWN_nameDef] схильний бачити погані сторони життя.</NaturalMood.degreeDatas.pessimist.description>
+	<NaturalMood.degreeDatas.depressive.label>депресивний</NaturalMood.degreeDatas.depressive.label>
+	<NaturalMood.degreeDatas.depressive.description>[PAWN_nameDef] постійно нещасний. [PAWN_pronoun] важко підтримувати гарний настрій, навіть коли все добре.</NaturalMood.degreeDatas.depressive.description>
+	<Nerves.degreeDatas.ironwilled.label>залізна воля</Nerves.degreeDatas.ironwilled.label>
+	<Nerves.degreeDatas.ironwilled.description>[PAWN_nameDef] його воля — як залізний щит. [PAWN_pronoun] продовжує йти через труднощі, коли інші зламалися задовго до нього.</Nerves.degreeDatas.ironwilled.description>
+	<Nerves.degreeDatas.steadfast.label>стійкий</Nerves.degreeDatas.steadfast.label>
+	<Nerves.degreeDatas.steadfast.description>[PAWN_nameDef] психічно витривалий і не зламається під стресом, який зруйнував би більшість людей.</Nerves.degreeDatas.steadfast.description>
+	<Nerves.degreeDatas.nervous.label>нервовий</Nerves.degreeDatas.nervous.label>
+	<Nerves.degreeDatas.nervous.description>[PAWN_nameDef] схильний ламатися під тиском.</Nerves.degreeDatas.nervous.description>
+	<Nerves.degreeDatas.volatile.label>нестійкий</Nerves.degreeDatas.volatile.label>
+	<Nerves.degreeDatas.volatile.description>[PAWN_nameDef] постійно на межі нервового зриву. [PAWN_pronoun] перший здається в будь-якій складній ситуації.</Nerves.degreeDatas.volatile.description>
+	<Neurotic.degreeDatas.neurotic.label>невротичний</Neurotic.degreeDatas.neurotic.label>
+	<Neurotic.degreeDatas.neurotic.description>[PAWN_nameDef] любить, щоб усе було врегульовано. [PAWN_pronoun] працюватиме наполегливіше за більшість, щоб досягти цього стану речей, але нерви [PAWN_possessive] можуть взяти верх над [PAWN_objective].</Neurotic.degreeDatas.neurotic.description>
+	<Neurotic.degreeDatas.very_neurotic.label>дуже невротичний</Neurotic.degreeDatas.very_neurotic.label>
+	<Neurotic.degreeDatas.very_neurotic.description>[PAWN_nameDef] відчуває постійну нервозність щодо всього, що потрібно зробити. [PAWN_pronoun] працюватиме надзвичайно важко, щоб досягти цього стану справ, але нерви [PAWN_possessive] легко можуть взяти верх над [PAWN_objective].</Neurotic.degreeDatas.very_neurotic.description>
+	<PsychicSensitivity.degreeDatas.psychically_hypersensitive.label>психічно надчутливий</PsychicSensitivity.degreeDatas.psychically_hypersensitive.label>
+	<PsychicSensitivity.degreeDatas.psychically_hypersensitive.description>Розум [PAWN_nameDef] подібний до психічного камертона. [PAWN_pronoun] надзвичайно чутливий до психічних явищ.</PsychicSensitivity.degreeDatas.psychically_hypersensitive.description>
+	<PsychicSensitivity.degreeDatas.psychically_sensitive.label>психічно чутливий</PsychicSensitivity.degreeDatas.psychically_sensitive.label>
+	<PsychicSensitivity.degreeDatas.psychically_sensitive.description>Розум [PAWN_nameDef] надзвичайно чутливий до психічних явищ.</PsychicSensitivity.degreeDatas.psychically_sensitive.description>
+	<PsychicSensitivity.degreeDatas.psychically_dull.label>психічно тупий</PsychicSensitivity.degreeDatas.psychically_dull.label>
+	<PsychicSensitivity.degreeDatas.psychically_dull.description>Розум [PAWN_nameDef] психічно не узгоджений з іншими. [PAWN_pronoun] не так сильно піддається психічним явищам.</PsychicSensitivity.degreeDatas.psychically_dull.description>
+	<PsychicSensitivity.degreeDatas.psychically_deaf.label>психічно глухий</PsychicSensitivity.degreeDatas.psychically_deaf.label>
+	<PsychicSensitivity.degreeDatas.psychically_deaf.description>Розум [PAWN_nameDef] працює на психічній частоті, відмінній від всіх інших. [PAWN_pronoun] просто не піддається психічним феноменам.</PsychicSensitivity.degreeDatas.psychically_deaf.description>
+	<ShootingAccuracy.degreeDatas.careful_shooter.label>обережний стрілець</ShootingAccuracy.degreeDatas.careful_shooter.label>
+	<ShootingAccuracy.degreeDatas.careful_shooter.description>[PAWN_nameDef] потребує більше часу на прицілювання при стрільбі. [PAWN_pronoun] стріляє рідше за інших, але точніше.</ShootingAccuracy.degreeDatas.careful_shooter.description>
+	<ShootingAccuracy.degreeDatas.triggerhappy.label>швидкий на спусковому гачку</ShootingAccuracy.degreeDatas.triggerhappy.label>
+	<ShootingAccuracy.degreeDatas.triggerhappy.description>Піу! Піу! Піу! [PAWN_nameDef] просто любить натискати на гачок. [PAWN_pronoun] стріляє швидше за інших, але менш точно.</ShootingAccuracy.degreeDatas.triggerhappy.description>
+	<SpeedOffset.degreeDatas.slowpoke.label>повільний</SpeedOffset.degreeDatas.slowpoke.label>
+	<SpeedOffset.degreeDatas.slowpoke.description>[PAWN_nameDef] завжди відстає від групи, куди б [PAWN_pronoun] не йшов.</SpeedOffset.degreeDatas.slowpoke.description>
+	<SpeedOffset.degreeDatas.fast_walker.label>швидкий ходок</SpeedOffset.degreeDatas.fast_walker.label>
+	<SpeedOffset.degreeDatas.fast_walker.description>[PAWN_nameDef] любить бути там, куди йде [PAWN_pronoun]. [PAWN_pronoun] ходить швидше за більшість людей.</SpeedOffset.degreeDatas.fast_walker.description>
+	<SpeedOffset.degreeDatas.jogger.label>бігун</SpeedOffset.degreeDatas.jogger.label>
+	<SpeedOffset.degreeDatas.jogger.description>[PAWN_nameDef] завжди рухається з відчуттям терміновості — так, що інші часто не встигають за ним.</SpeedOffset.degreeDatas.jogger.description>
+</LanguageData>

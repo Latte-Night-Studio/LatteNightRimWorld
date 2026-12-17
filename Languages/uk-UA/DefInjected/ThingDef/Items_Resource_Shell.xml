@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bullet_Shell_AntigrainWarhead.label>антізерновий боєголовка</Bullet_Shell_AntigrainWarhead.label>
+	<Bullet_Shell_EMP.label>EMP-снаряд</Bullet_Shell_EMP.label>
+	<Bullet_Shell_Firefoam.label>вогнезахисний снаряд</Bullet_Shell_Firefoam.label>
+	<Bullet_Shell_HighExplosive.label>снаряд з високою вибуховою речовиною</Bullet_Shell_HighExplosive.label>
+	<Bullet_Shell_Incendiary.label>запальна граната</Bullet_Shell_Incendiary.label>
+	<Bullet_Shell_Smoke.label>димовий снаряд</Bullet_Shell_Smoke.label>
+	<Shell_AntigrainWarhead.label>антізерновий боєголовка</Shell_AntigrainWarhead.label>
+	<Shell_AntigrainWarhead.description>Суперсучасна боєголовка, що працює на зерні антиматерії. Зазвичай використовується космічними кораблями або військовими машинами світу блиску, вона викликає величезний вибух та спричиняє пожежі навколо цілі. Може бути випущена з мінометів або встановлена як пастка. Вибухає при пошкодженні.</Shell_AntigrainWarhead.description>
+	<Shell_EMP.label>EMP-снаряд</Shell_EMP.label>
+	<Shell_EMP.description>Снаряд, заповнений батареями та антенами, для генерації електромагнітного імпульсу під час детонації. Електромагнітні імпульси тимчасово вимикають електричні пристрої та механоідів. Може бути запущений з мінометів або встановлений як пастка. Вибухає при пошкодженні.</Shell_EMP.description>
+	<Shell_Firefoam.label>вогнезахисний снаряд</Shell_Firefoam.label>
+	<Shell_Firefoam.description>Пресуризована снаряд, наповнений вогнегасною піною. Може бути випущений з мінометів або встановлений як пастка. Вибухає при пошкодженні.</Shell_Firefoam.description>
+	<Shell_HighExplosive.label>снаряд з високою вибуховою речовиною</Shell_HighExplosive.label>
+	<Shell_HighExplosive.description>Снаряд, заповнений високими вибуховими речовинами. Може бути випущений з мінометів або встановлений як пастка. Вибухає при пошкодженні.</Shell_HighExplosive.description>
+	<Shell_Incendiary.label>запальна граната</Shell_Incendiary.label>
+	<Shell_Incendiary.description>Снаряд, наповнений легкозаймистим гелем та невеликим вибуховим зарядом. Викликає пожежі при детонації. Може бути випущений з мінометів або встановлений як пастка. Вибухає при пошкодженні.</Shell_Incendiary.description>
+	<Shell_Smoke.label>димовий снаряд</Shell_Smoke.label>
+	<Shell_Smoke.description>Снаряд, який при детонації створює хмару диму, що заважає влучанню пострілів і не дозволяє турелям наводитися. Може бути випущений з мінометів або встановлений як пастка. Вибухає при пошкодженні.</Shell_Smoke.description>
+</LanguageData>

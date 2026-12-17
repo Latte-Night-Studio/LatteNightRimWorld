@@ -1,54 +1,106 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+	<LetterLabelAnimalInsanitySingle>Скажений {ANIMAL_labelShort}</LetterLabelAnimalInsanitySingle>
+	<AnimalInsanitySingle>Локальний {ANIMAL_label} збожеволів. Він нападе на кожного, кого побачить.</AnimalInsanitySingle>
+	<LetterLabelAnimalInsanityMultiple>Божевільний {0}</LetterLabelAnimalInsanityMultiple>
+	<AnimalInsanityMultiple>Якась психічна хвиля прокотилася по ландшафту. З вашими колоністами все гаразд, але...\n\nЗдається, багато з {0} у цьому районі збожеволіли.</AnimalInsanityMultiple>
+	<LetterLabelCropBlight>Гниль: {PLANTDEF_labelPlural}</LetterLabelCropBlight>
+	<LetterCropBlight>На {PLANTDEF_labelPlural} виявлено гниль!
+\nСлід зрізати або спалити уражені рослини, перш ніж гниль пошириться.</LetterCropBlight>
+	<LetterLabelMiracleHeal>Чудо</LetterLabelMiracleHeal>
+	<MiracleHeal>{0} зазнало дивовижного видужання!</MiracleHeal>
+	<EnemyRaidLeaderPresent>Один із {LEADER_factionPawnsPlural} - {LEADER_labelShort} є лідером фракції.</EnemyRaidLeaderPresent>
+	<FriendlyRaidLeaderPresent>Один із {LEADER_factionPawnsPlural} - {LEADER_labelShort}, є лідером фракції.</FriendlyRaidLeaderPresent>
+	<LetterLabelRefugeePodCrash>Збій транспортної капсули</LetterLabelRefugeePodCrash>
+	<RefugeePodCrash>{PAWN_titleIndef} під назвою {PAWN_nameDef} розбивається в транспортній капсулі поблизу. Якщо {PAWN_pronoun} переживе удар, {PAWN_pronoun} буде важко поранений.</RefugeePodCrash>
+	<RefugeePodCrash_Child>{PAWN_nameDef} є дочірнім елементом {AGE}.</RefugeePodCrash_Child>
+	<RefugeePodCrash_Factionless>{PAWN_nameDef} не пов'язаний з жодною фракцією. Ви можете врятувати {PAWN_objective} і сподіватися, що {PAWN_pronoun} приєднається вільно, або захопити {PAWN_objective} для вербування чи рабства.</RefugeePodCrash_Factionless>
+	<RefugeePodCrash_Hostile>{PAWN_nameDef} від вашого ворога {PAWN_factionName}. Ви можете захопити {PAWN_objective} для вербування або рабства.</RefugeePodCrash_Hostile>
+	<RefugeePodCrash_NonHostile>{PAWN_nameDef} походить від {PAWN_factionName}. Якщо {PAWN_pronoun} безпечно повернеться додому, {PAWN_pronoun} поширить доброзичливість між вашими фракціями.\n\nВи також можете захопити {PAWN_objective} для вербування чи рабства, але це розлютить фракцію {PAWN_possessive}.</RefugeePodCrash_NonHostile>
+	<LetterLabelWandererJoins>Мандрівник приєднується: {PAWN_nameDef}</LetterLabelWandererJoins>
+	<LetterWandererJoins>Якийсь {PAWN_title} на ім’я {PAWN_nameDef} прибув і хоче приєднатися до колонії.\n\n[PAWN_pronoun] готовий зробити свій внесок, але не піде добровільно, кажучи, що йому більше нікуди подітися. Ви можете відмовити {PAWN_objective} й відіслати {PAWN_objective} геть. Однак ваших колоністів засмутить те, що ви відіслали людину, яка потребує допомоги.</LetterWandererJoins>
+	<LetterLabelCargoPodCrash>Вантажні капсули</LetterLabelCargoPodCrash>
+	<CargoPodCrash>Ви виявили скупчення вантажних капсул, що розбиваються неподалік.\n\nМожливо, ви знайдете щось корисне в уламках.</CargoPodCrash>
+	<AnElectricalConduit>електричний канал</AnElectricalConduit>
+	<ShortCircuit>Помилка в {0} спричинила коротке замикання.</ShortCircuit>
+	<ShortCircuitStartedFire>Помилка в {0} спричинила коротке замикання, яке спричинило пожежу.</ShortCircuitStartedFire>
+	<ShortCircuitDischargedEnergy>Уся {0} Wd енергії в підключених батареях розрядилася в результаті електричного вибуху.</ShortCircuitDischargedEnergy>
+	<ShortCircuitWasLarge>Ця велика кількість енергії спричинила вибух значного розміру.</ShortCircuitWasLarge>
+	<ShortCircuitWasHuge>Це справді величезний вибух. Вау.</ShortCircuitWasHuge>
+	<TraderArrival>Поруч пропливає торгове судно.\n\nВони відомі як {0}. Вони є {1}.\n\n{2}</TraderArrival>
+	<TraderArrivalFromFaction>Вони пов'язані з {FACTION_name}.</TraderArrivalFromFaction>
+	<TraderArrivalNoFaction>Вони не пов'язані з жодною фракцією.</TraderArrivalNoFaction>
+	<SingleTravelerPassing>Якийсь {PAWN_title} з {1} проходить повз. {PAWN_pronoun} на ім’я {PAWN_nameFull}.</SingleTravelerPassing>
+	<GroupTravelersPassing>Повз проходить група мандрівників з {0}.</GroupTravelersPassing>
+	<LetterLabelSingleVisitorArrives>Відвідувач</LetterLabelSingleVisitorArrives>
+	<SingleVisitorArrives>{PAWN_titleIndef} з {1} відвідує колонію.\n\n{PAWN_pronoun} є під назвою {PAWN_nameFull}.{3}{4}</SingleVisitorArrives>
+	<SingleVisitorArrivesTraderInfo>{PAWN_pronoun}, здається, має кілька предметів для обміну.</SingleVisitorArrivesTraderInfo>
+	<SingleVisitorArrivesLeaderInfo>{PAWN_pronoun} є лідером фракції.</SingleVisitorArrivesLeaderInfo>
+	<LetterLabelGroupVisitorsArrive>Відвідувачі</LetterLabelGroupVisitorsArrive>
+	<GroupVisitorsArrive>Група з {0} відвідує колонія.{1}{2}</GroupVisitorsArrive>
+	<GroupVisitorsArriveTraderInfo>Здається, у них є кілька предметів для обміну.</GroupVisitorsArriveTraderInfo>
+	<GroupVisitorsArriveLeaderInfo>Один із відвідувачів - {1_labelShort}, є лідером фракції.</GroupVisitorsArriveLeaderInfo>
+	<VisitorsLeaving>Відвідувачі з {0} йдуть.</VisitorsLeaving>
+	<LetterLabelManhunterPackArrived>Зграя людожерів</LetterLabelManhunterPackArrived>
+	<ManhunterPackArrived>Зграя мисливців на людей {0} увійшла в зону! Зведені до божевілля від хвороби, відомої як лишай, вони блукатимуть регіоном, полюючи на гуманоїдну плоть.\n\nВони не атакуватимуть двері, якщо не побачать, що хтось проходить через двері. Сховайся всередині, і ти будеш у безпеці. Вони також не атакуватимуть вимкнені вежі, тому вимкніть вежі, щоб врятувати їх.\n\n{0} покине територію за один-два дні. Ви можете сховатися та почекати їх або битися з ними.</ManhunterPackArrived>
+	<MessageAnimalInsanityPulse>{SOURCE_label} випромінював психічний імпульс, який звів з розуму тварин поблизу.</MessageAnimalInsanityPulse>
+	<LetterShipPartDroveColonistInsane>Частина корабля, що зазнав аварії, випромінювала сфокусований психічний імпульс, який збив колоніста {0} з розуму.</LetterShipPartDroveColonistInsane>
+	<AwokeDaysAgo>Прокинувся {0} днів тому</AwokeDaysAgo>
+	<ActivatedDaysAgo>Активовано {0} днів тому</ActivatedDaysAgo>
+	<OpenedDaysAgo>Відкрито {0} днів тому</OpenedDaysAgo>
+	<PsychicDroneLevel>Рівень екстрасенсорного дрона: {0}</PsychicDroneLevel>
+	<LetterLabelPsychicDroneLevelIncreased>Посилюється дрон</LetterLabelPsychicDroneLevelIncreased>
+	<LetterPsychicDroneLevelIncreased>Частина корабля, що зазнав аварії, тепер випускає більш потужний вид психічного дрона. Кожен {0} людиноподібний у цьому районі тепер відчуває більше тривоги, жаху та параної.</LetterPsychicDroneLevelIncreased>
+	<LetterLabelAgentRevealed>Агент</LetterLabelAgentRevealed>
+	<LetterAgentRevealed>{0} було виявлено як агента вашого ворога {1}.\n\nВони намагаються втекти зараз.</LetterAgentRevealed>
+	<LetterLabelBeaversArrived>Бобри!</LetterLabelBeaversArrived>
+	<BeaversArrived>Щойно прибула група голодних алфавітних бобрів.\n\nСпробуйте знищити їх, перш ніж вони знищать усе джерело деревини в регіоні.</BeaversArrived>
+	<LetterLabelAnimalSelfTame>{1_kind} самоприручення</LetterLabelAnimalSelfTame>
+	<LetterAnimalSelfTame>{0} стало ручний.</LetterAnimalSelfTame>
+	<LetterAnimalSelfTameAndNameNumerical>{0} став ручним. Тепер він позначений як {ANIMAL_nameFull}.</LetterAnimalSelfTameAndNameNumerical>
+	<LetterAnimalSelfTameAndName>{0} став ручним. Колоністи вирішили назвати його {ANIMAL_nameFull}.</LetterAnimalSelfTameAndName>
+	<LetterLabelFarmAnimalsWanderIn>{0} приєднатися</LetterLabelFarmAnimalsWanderIn>
+	<LetterFarmAnimalsWanderIn>Група {0}, покинута або загублена, забрела в територію.\n\nЗдається, вони звикли до контакту з людьми та приєднуються до колонії.</LetterFarmAnimalsWanderIn>
+	<LetterLabelThrumboPasses>Рідкісні тримбо</LetterLabelThrumboPasses>
+	<LetterThrumboPasses>Невелике стадо тримбо заблукало в цю місцевість.
 
-  <AnimalInsanitySingle>Місцева тварина {0} збожеволіла. Вона атакуватиме всіх, кого побачить.</AnimalInsanitySingle>
-  <AnimalInsanityMultiple>Якась психічна хвиля прокотилася краєм. З вашими колоністами все гаразд, але...\n\nСхоже, багато {0} у цій місцевості збожеволіли.</AnimalInsanityMultiple>
+Миролюбні за вдачею, ці рідкісні істоти стають надзвичайно небезпечними, якщо їх спровокувати. Деякі торговці готові платити великі гроші за їхню дорогоцінну шкіру та ріг.
 
-  <CropBlight>Таємнича гниль знищила ваш урожай.</CropBlight>
-
-  <EclipseIncident>Один із місяців цієї планети пройшов перед сонцем. Почалося затемнення.</EclipseIncident>
-
-  <MiracleHeal>{0} дивовижно одужує!</MiracleHeal>
-
-  
-  <!-- Enemy raids -->
-  <EnemyRaidWalkIn>Група {0} з фракції {1} прибула поблизу.</EnemyRaidWalkIn>
-  <EnemyRaidEdgeDrop>Група {0} з фракції {1} прибула поблизу в спускних капсулах.</EnemyRaidEdgeDrop>
-  <EnemyRaidCenterDrop>Група {0} з фракції {1} висадилася просто вам на голову!</EnemyRaidCenterDrop>
-  <EnemyRaidStageThenAttack>Певний час вони готуватимуться, а потім атакують.\n\nГотуйте оборону або вдарте першими.</EnemyRaidStageThenAttack>
-  <EnemyRaidImmediateAttack>Вони атакують негайно.</EnemyRaidImmediateAttack>
-  <EnemyRaidBesiege>Схоже, вони хочуть узяти колонію в облогу.</EnemyRaidBesiege>
-
-
-  <!-- Friendly raids -->
-  <FriendlyRaidWalkIn>Група дружніх {0} з фракції {1} прибула поблизу.</FriendlyRaidWalkIn>
-  <FriendlyRaidEdgeDrop>Група дружніх {0} з фракції {1} висадилася з орбіти поблизу.</FriendlyRaidEdgeDrop>
-  <FriendlyRaidCenterDrop>Група дружніх {0} з фракції {1} висадилася з орбіти просто вам на голову!</FriendlyRaidCenterDrop>
-  <FriendlyRaidStageThenAttack>Певний час вони готуватимуться, а потім рушать вам на допомогу.</FriendlyRaidStageThenAttack>
-  <FriendlyRaidImmediateAttack>Вони негайно рушають вам на допомогу.</FriendlyRaidImmediateAttack>
-  <FriendlyRaidBesiege>Схоже, вони хочуть допомогти вам тактикою облоги.</FriendlyRaidBesiege>
-
-  <RefugeePodCrash>Ви помітили рятувальну капсулу, що жорстко падає поблизу.\n\nЯкщо хтось вижив після удару, він буде тяжко поранений.</RefugeePodCrash>
-
-  <CargoPodCrash>Ви помітили скупчення вантажних капсул, що падають поблизу.\n\nМожливо, в уламках знайдеться щось корисне.</CargoPodCrash>
-
-  <AnElectricalConduit>електричний провід</AnElectricalConduit>
-  <AWallsPowerConduit>провід живлення в стіні</AWallsPowerConduit>
-  <ShortCircuit>Несправність у {0} спричинила коротке замикання.\n\nУся енергія ({1} Вт·д) у підключених акумуляторах розрядилася в електричному вибуху.</ShortCircuit>
-  <ShortCircuitWasLarge>Ця велика кількість енергії створила вибух чималого розміру.</ShortCircuitWasLarge>
-  <ShortCircuitWasHuge>Оце так вибух. Ого.</ShortCircuitWasHuge>
-
-  <LetterSolarFlare>Почався сонячний спалах.\n\nІнтенсивне випромінювання вимкне всі електричні пристрої.\n\nВін має минути приблизно за добу.</LetterSolarFlare>
-
-  <TraderArrival>Поблизу пролітає торговий корабель.\n\nВін відомий як {0}. Це {1}.</TraderArrival>
-
-  <SingleTravelerPassing>Повз проходить {0} з фракції {1}. HECAP має ім’я {2}.</SingleTravelerPassing>
-  <GroupTravelersPassing>Повз проходить група мандрівників із фракції {0}.</GroupTravelersPassing>
-
-  <SingleVisitorArrives>{0} з фракції {1} відвідує колонію.\n\nHECAP має ім’я {2}.</SingleVisitorArrives>
-  <GroupVisitorsArrive>Група з фракції {0} відвідує колонію.</GroupVisitorsArrive>
-  <VisitorsLeaving>Відвідувачі з фракції {0} ідуть.</VisitorsLeaving>
-
-  <WandererJoin>{0} на ім’я NAME прибуває й приєднується до колонії. HECAP — {1}.</WandererJoin>
-  
+Тримбо покинуть цю місцевість за кілька днів.</LetterThrumboPasses>
+	<LetterLabelTraderCaravanArrival>{1} від {0}</LetterLabelTraderCaravanArrival>
+	<LetterTraderCaravanArrival>Наближається караван від {0}. Вони {1}.</LetterTraderCaravanArrival>
+	<LetterCaravanArrivalCommonWarning>Вони будуть бовтатися в колонії деякий час перед від'їздом. Ви можете напасти на них, але це розлютить їхню фракцію!</LetterCaravanArrivalCommonWarning>
+	<RansomDemandTitle>Вимога про викуп за адресою {0}</RansomDemandTitle>
+	<RansomDemand>{1} зв'яжеться з вами по радіо. Вони утримують колишнього колоніста {PAWN_labelShort} за викуп.\n\nВони готові віддати вам {PAWN_objective} в обмін на {2} срібло.</RansomDemand>
+	<RansomDemand_Accept>Прийняти</RansomDemand_Accept>
+	<RansomDemand_Reject>Відхилити</RansomDemand_Reject>
+	<EscapeShipFoundLabel>Корабель знайдено</EscapeShipFoundLabel>
+	<EscapeShipFound>Ви досягли координат, надісланих (*Name)Чарлон Whitestone(/Name) і виявили прихований корабель.\n\nРеактор корабля все ще перебуває в режимі глибокої сплячки, тому він ще не може літати. Ви можете запустити його, взаємодіючи з ядром комп’ютера.\n\n(*Name)Charlon Whitestone(/Name) попереджає вас, що процес запуску триватиме приблизно 15 днів, а сигнатуру енергії можна буде виявити на великій відстані. Така енергетична сигнатура вказує на здатність до міжзоряних польотів і привабить банди відчайдушних рейдерів і зграї смертоносних механоїдів.\n\nНа вас нападуть з інтенсивністю, якої ви ніколи не бачили. Спершу переконайтеся, що ваша оборона готова.</EscapeShipFound>
+	<EscapeShipFoundPeaceful>Ви досягли координат, надісланих (*Name)Чарлоном Вайтстоуном(/Name), і виявили прихований корабель.\n\nРеактор корабля все ще перебуває в режимі глибокої сплячки, тому він ще не може літати. Ви можете запустити його, взаємодіючи з ядром комп’ютера.\n\n(*Name)Charlon Whitestone(/Name) попереджає, що процес запуску триватиме близько 15 днів.</EscapeShipFoundPeaceful>
+	<CaravanMeetingTitle>Зустріч каравану від {0}</CaravanMeetingTitle>
+	<CaravanMeeting>{0} мирно зустрівся з караваном з {1}. Інший караван складається з:\n\n{2}</CaravanMeeting>
+	<CaravanMeeting_Trade>Торгівля</CaravanMeeting_Trade>
+	<CaravanMeeting_Attack>Атака</CaravanMeeting_Attack>
+	<CaravanMeeting_MoveOn>Рухатися</CaravanMeeting_MoveOn>
+	<CaravanMeeting_TradeIncapable>немає членів каравану, здатних торгувати</CaravanMeeting_TradeIncapable>
+	<CaravanMeeting_NoPermit>потрібен торговець із титулом {0} з {1_name}</CaravanMeeting_NoPermit>
+	<LetterLabelCaravanRequest>Запит на караван</LetterLabelCaravanRequest>
+	<LetterCaravanRequest>Поблизьке поселення, {0}, зв’яжеться з вами зі спеціальним торговим запитом. Вони хотіли б придбати:\n\n {1} (вартістю {2})\n\nНатомість вони пропонують:\n\n {3} (вартістю {4})\n\nТермін дії цього запиту закінчується після: {5}\n\nЯкщо ви хочете здійснити обмін, надішліть караван із запитаними припасами. Приблизний час у дорозі {6}. Ви можете переглянути цю пропозицію, вибравши {0} на карті світу.</LetterCaravanRequest>
+	<CaravanRequestInfo>Запит: {0} ({2}) ({1} зліва)</CaravanRequestInfo>
+	<NormalQualityOrBetter>нормальна якість або краща</NormalQualityOrBetter>
+	<NotTainted>не зіпсовано</NotTainted>
+	<CaravanDemandTitle>Попит на караван від {0}</CaravanDemandTitle>
+	<CaravanDemand>{0} потрапив у засідку групи {2} {4} з {1}. Вони нападуть, якщо ви не дасте їм:\n\n{3}</CaravanDemand>
+	<CaravanDemand_Give>Віддати і передати</CaravanDemand_Give>
+	<CaravanDemand_Fight>Відмовитися і битися</CaravanDemand_Fight>
+	<LetterLabelSiteNoLongerHostile>Завдання більше не доступні</LetterLabelSiteNoLongerHostile>
+	<LetterLabelSiteNoLongerHostileMulti>Завдання більше не доступні</LetterLabelSiteNoLongerHostileMulti>
+	<LetterSiteNoLongerHostile>Оскільки ви більше не ворожі з {0}, сайт {1} більше не доступний доступний.</LetterSiteNoLongerHostile>
+	<LetterSiteNoLongerHostileMulti>Оскільки ви більше не ворожі з {0}, наступні сайти більше не доступні</LetterSiteNoLongerHostileMulti>
+	<LetterLabelQuestAskerFactionHostile>Завдання не вдалося</LetterLabelQuestAskerFactionHostile>
+	<LetterQuestAskerFactionHostile>Квест тепер незавершений, оскільки {FACTION_name} є ворожим.</LetterQuestAskerFactionHostile>
+	<LetterLabelQuestAskerCaptured>Завдання не вдалося</LetterLabelQuestAskerCaptured>
+	<LetterQuestAskerCaptured>Квест тепер незавершений, оскільки {SUBJECT_definite} був захоплений.</LetterQuestAskerCaptured>
+	<LetterLabelQuestAskerDied>Завдання не вдалося</LetterLabelQuestAskerDied>
+	<LetterQuestAskerDied>Квест тепер неповний, оскільки {SUBJECT_definite} має помер.</LetterQuestAskerDied>
 </LanguageData>

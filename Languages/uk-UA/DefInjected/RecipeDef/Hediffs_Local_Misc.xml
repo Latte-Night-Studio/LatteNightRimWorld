@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<CureScaria.label>вилікувати лишай</CureScaria.label>
+	<CureScaria.description>Ця спеціальна медична операція лікує лишай.</CureScaria.description>
+	<CureScaria.jobString>Лікування лишаю.</CureScaria.jobString>
+	<CureScaria.successfullyRemovedHediffMessage>{0} успішно вилікував лишай {1}.</CureScaria.successfullyRemovedHediffMessage>
+	<Sterilize.label>стерилізувати</Sterilize.label>
+	<Sterilize.description>Стерилізувати істоту, щоб вона більше не могла відтворюватися.</Sterilize.description>
+	<Sterilize.jobString>стерилізація мішеніA.</Sterilize.jobString>
+	<Sterilize.successfullyRemovedHediffMessage>{0} успішно стерилізував {1}.</Sterilize.successfullyRemovedHediffMessage>
+</LanguageData>

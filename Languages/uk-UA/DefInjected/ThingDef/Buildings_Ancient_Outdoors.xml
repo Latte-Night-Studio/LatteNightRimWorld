@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AncientAirConditioner.label>древній кондиціонер</AncientAirConditioner.label>
+	<AncientAirConditioner.description>Стародавній кондиціонер. Його внутрішні частини були розбиті ще давно, і те, що не було пограбоване, за цей час заржавіло.</AncientAirConditioner.description>
+	<AncientAPC.label>давній зруйнований БТР</AncientAPC.label>
+	<AncientAPC.description>Залишки стародавнього броньованого транспортера військ, який був знищений якоюсь важкою зброєю. Усі корисні компоненти були розграбовані або зіпсовані давно.</AncientAPC.description>
+	<AncientATM.label>давній банкомат</AncientATM.label>
+	<AncientATM.description>Стародавній банкомат. Побитий і заржавілий, зараз він абсолютно марний.\n\nСкладно сказати, як він тут опинився.</AncientATM.description>
+	<AncientDropshipEngine.label>давній двигун десантного корабля</AncientDropshipEngine.label>
+	<AncientDropshipEngine.description>Стародавній двигун десантного корабля. Ймовірно, він зійшов з військового транспортного засобу для військ. Його делікатні внутрішні частини заржавіли до стану марності, а цінні деталі були викрадені ще давно.</AncientDropshipEngine.description>
+	<AncientFence.label>стародавній паркан</AncientFence.label>
+	<AncientFence.description>Старовинний паркан, зроблений із залізобетонних стовпів, з'єднаних бетонними панелями.</AncientFence.description>
+	<AncientGiantWheel.label>давнє велике колесо</AncientGiantWheel.label>
+	<AncientGiantWheel.description>Велике колесо, яке відокремилося від великого транспортного засобу багато років тому. Гума розпалася, а метал зігнувся й заржавів.</AncientGiantWheel.description>
+	<AncientHydrant.label>стародавній гідрант</AncientHydrant.label>
+	<AncientHydrant.description>Стародавній гідрант. Сильно заржавілий, він тепер повністю непридатний.\n\nСказати, як він тут опинився, важко.</AncientHydrant.description>
+	<AncientJetEngine.label>давній реактивний двигун</AncientJetEngine.label>
+	<AncientJetEngine.description>Стародавній реактивний двигун, ймовірно відокремлений від великого літака. Його делікатні внутрішні частини заржавіли до стану марності, а цінні деталі були викрадені ще давно.</AncientJetEngine.description>
+	<AncientLargeContainer.label>стародавній контейнер</AncientLargeContainer.label>
+	<AncientLargeContainer.description>Вантажний контейнер із якогось стародавнього транспортного засобу для перевезення вантажів. Він давно вже перетворився на непридатний.</AncientLargeContainer.description>
+	<AncientLargeCrate.label>стародавній великий ящик</AncientLargeCrate.label>
+	<AncientLargeCrate.description>Великий ящик, який був покинутий багато років тому. Він занадто іржавий, щоб у ньому щось зберігати.</AncientLargeCrate.description>
+	<AncientLargeRustedEngineBlock.label>давній макроінженерний блок</AncientLargeRustedEngineBlock.label>
+	<AncientLargeRustedEngineBlock.description>Великий, стародавній блок двигуна від якогось гігантського транспортного засобу або джерела енергії. Він проржавів наскрізь, і всі корисні компоненти зникли. Жодний ремонт не зможе врятувати його.</AncientLargeRustedEngineBlock.description>
+	<AncientLongCrate.label>стародавній довгий ящик</AncientLongCrate.label>
+	<AncientLongCrate.description>Довгий порожній ящик, який покинули давним-давно. Він занадто заіржавілий, щоб щось у ньому зберігати.</AncientLongCrate.description>
+	<AncientMegaCannonBarrel.label>давнє мега-гарматне дуло</AncientMegaCannonBarrel.label>
+	<AncientMegaCannonBarrel.description>Ствол далекобійної гармати для артилерії або протикорабельного використання. Коли він був новим, він, мабуть, був жахливо потужним. Зараз він непридатний для ремонту, і всі корисні компоненти були викрадені.</AncientMegaCannonBarrel.description>
+	<AncientMegaCannonTripod.label>давня платформа мегаканону</AncientMegaCannonTripod.label>
+	<AncientMegaCannonTripod.description>Монтажна платформа, яка колись тримала якийсь тип гармати. Вона була зламаною багато років, і всі корисні компоненти давно вкрадені.</AncientMegaCannonTripod.description>
+	<AncientMiniWarwalkerRemains.label>залишки давнього воєнного спринтера</AncientMiniWarwalkerRemains.label>
+	<AncientMiniWarwalkerRemains.description>Розбиті залишки стародавнього маломасштабного воєнного спринтера. Будь-які частини, що не були зруйновані під час його знищення, були пограбовані давно.</AncientMiniWarwalkerRemains.description>
+	<AncientPipelineSection.label>стародавній сегмент трубопроводу</AncientPipelineSection.label>
+	<AncientPipelineSection.description>Участок стародавнього трубопроводу. Колись він переносив цінну рідину на великі відстані. Тепер його пограбували і він занепав до стану марності.</AncientPipelineSection.description>
+	<AncientPipes.label>стародавні труби</AncientPipes.label>
+	<AncientPipes.description>Купа заржавілих старих труб. Важко сказати, як вони опинились тут.</AncientPipes.description>
+	<AncientPodCar.label>давній підвісний автомобіль</AncientPodCar.label>
+	<AncientPodCar.description>Стародавній кабінний автомобіль, колись здатний до автоматичного польоту. Його цінні частини були викрадені ще давно, а решта сильно зруйнована.</AncientPodCar.description>
+	<AncientPostbox.label>стародавня поштова скринька</AncientPostbox.label>
+	<AncientPostbox.description>Стародавня поштова скринька, розбита та зруйнована до стану марності. Схоже, її перенесли сюди давно з якоїсь невідомої причини.</AncientPostbox.description>
+	<AncientRazorWire.label>стародавній колючий дріт</AncientRazorWire.label>
+	<AncientRazorWire.description>Кусок давнього колючого дроту. Він руйнувався багато років і більше не становить жодної небезпеки.</AncientRazorWire.description>
+	<AncientRustedCar.label>стародавній автомобіль</AncientRustedCar.label>
+	<AncientRustedCar.description>Старий, розбитий автомобіль. Все, що ще не заржавіло, було пограбоване давно.</AncientRustedCar.description>
+	<AncientRustedCarFrame.label>давня рама автомобіля</AncientRustedCarFrame.label>
+	<AncientRustedCarFrame.description>Старий, іржавий каркас автомобіля. Корпус давно прогнив до нічого.</AncientRustedCarFrame.description>
+	<AncientRustedDropship.label>давній десантний корабель</AncientRustedDropship.label>
+	<AncientRustedDropship.description>Залишки давнього десантного корабля. Цінні частини були вкрадені давно, а решта занепала і стала непридатною.</AncientRustedDropship.description>
+	<AncientRustedEngineBlock.label>давній блок двигуна</AncientRustedEngineBlock.label>
+	<AncientRustedEngineBlock.description>Давній блок двигуна, який проржавів наскрізь. Жоден ремонт не врятує його.</AncientRustedEngineBlock.description>
+	<AncientRustedJeep.label>давній транспортер військ</AncientRustedJeep.label>
+	<AncientRustedJeep.description>Давній, зламаний транспортер військ. Все, що не проржавіло, було викрадено давно.</AncientRustedJeep.description>
+	<AncientRustedTruck.label>давній вантажівка</AncientRustedTruck.label>
+	<AncientRustedTruck.description>Давня, зламана вантажівка. Все корисне або проржавіло, або було викрадено давно.</AncientRustedTruck.description>
+	<AncientShipBeacon.label>давній навігаційний маяк</AncientShipBeacon.label>
+	<AncientShipBeacon.description>Давній, зламаний навігаційний маяк корабля. Всі корисні компоненти було викрадено давно.</AncientShipBeacon.description>
+	<AncientShoppingCart.label>давній візок для покупок</AncientShoppingCart.label>
+	<AncientShoppingCart.description>Давній, іржавий візок для покупок. Як саме він сюди потрапив — загадка, але історія, мабуть, довга і досить сумна.</AncientShoppingCart.description>
+	<AncientSmallCrate.label>давня мала скриня</AncientSmallCrate.label>
+	<AncientSmallCrate.description>Мала, пуста скриня, яку покинули давним-давно. Вона занадто проржавіла, щоб зберігати щось.</AncientSmallCrate.description>
+	<AncientTank.label>давній зруйнований танк</AncientTank.label>
+	<AncientTank.description>Залишки стародавнього танка, який був знищений якоюсь важкою зброєю. Усі корисні компоненти були розграбовані або занепали ще давно.</AncientTank.description>
+	<AncientTankTrap.label>стародавня танкова пастка</AncientTankTrap.label>
+	<AncientTankTrap.description>Оборонна споруда для зупинки транспортних засобів. Вона руйнується вже багато років.</AncientTankTrap.description>
+	<AncientToilet.label>стародавній туалет</AncientToilet.label>
+	<AncientToilet.description>Стародавній туалет. Розбитий давно, зараз він абсолютно марний.</AncientToilet.description>
+	<AncientVendingMachine.label>стародавній торговий автомат</AncientVendingMachine.label>
+	<AncientVendingMachine.description>Давній торговий автомат. Його розбили багато років тому, і покоління мародерів забрали всі можливі корисні частини. Як він опинився тут — загадка.</AncientVendingMachine.description>
+	<AncientWarspiderRemains.label>залишки давнього воєнного павука</AncientWarspiderRemains.label>
+	<AncientWarspiderRemains.description>Руїни давнього середньомасштабного бойового павука. Його багато разів обшукували, і нічого цінного для грабежу не залишилося.</AncientWarspiderRemains.description>
+	<AncientWarwalkerClaw.label>давній кіготь воїна-ходця</AncientWarwalkerClaw.label>
+	<AncientWarwalkerClaw.description>Штурмовий кіготь стародавнього середнього бойового ходока. Ця зброя спеціалізувалася на прорізанні важкої пластикової броні на близькій відстані. Його цінні компоненти були вкрадені давно.</AncientWarwalkerClaw.description>
+	<AncientWarwalkerFoot.label>давній піхотинець-войовник</AncientWarwalkerFoot.label>
+	<AncientWarwalkerFoot.description>Величезна ступня давнього бойового ходця. Здається, її було відірвано від власника якоюсь важкою зброєю. Усі корисні компоненти давно були пограбовані або зіпсовані.</AncientWarwalkerFoot.description>
+	<AncientWarwalkerLeg.label>нога стародавнього воєнного химерника</AncientWarwalkerLeg.label>
+	<AncientWarwalkerLeg.description>Розбита нога середнього військового ходока, який впав тут давно. Її обчистили мародери, і цінних компонентів не залишилося.</AncientWarwalkerLeg.description>
+	<AncientWarwalkerShell.label>давня броня воїна-ходця</AncientWarwalkerShell.label>
+	<AncientWarwalkerShell.description>Більшість броньованого корпусу воєнного ходока. Здається, його відірвало якоюсь колосальною зброєю. Усі цінні частини були пограбовані, а решта сильно зруйнована.</AncientWarwalkerShell.description>
+	<AncientWarwalkerTorso.label>торс стародавнього воєнного химерника</AncientWarwalkerTorso.label>
+	<AncientWarwalkerTorso.description>Торс середньомасштабного бойового ходока, який впав тут у давні часи. Цінні частини давно пограбовані.</AncientWarwalkerTorso.description>
+	<AncientWashingMachine.label>стародавня пральна машина</AncientWashingMachine.label>
+	<AncientWashingMachine.description>Стародавній пристрій, який використовувався для прання текстилю. Побитий і заржавілий, зараз він абсолютно марний.\n\nЯк він тут опинився, важко сказати.</AncientWashingMachine.description>
+	<AncientWheel.label>стародавнє колесо</AncientWheel.label>
+	<AncientWheel.description>Старовинне колесо від якогось транспортного засобу. Гума зіпсувалася, а метал зігнувся й заржавів.</AncientWheel.description>
+	<ChunkMechanoidSlag.label>шматок шлаку механоїда</ChunkMechanoidSlag.label>
+	<ChunkMechanoidSlag.description>Залишки зруйнованого механоїда. Хоча в поточному вигляді він марний, його можна переплавити, щоб отримати сталь.</ChunkMechanoidSlag.description>
+</LanguageData>

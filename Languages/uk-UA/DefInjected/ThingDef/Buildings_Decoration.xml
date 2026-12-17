@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Buildings_Decoration.xml -->
-  <GibbetCage.label>Клітка-шибениця</GibbetCage.label>
-  <GibbetCage.description>Розміщуйте трупи в клітках-шибеницях для показу. Вони викликають огиду й страх.</GibbetCage.description>
-  <PlantPot.label>Квітковий горщик</PlantPot.label>
-  <PlantPot.description>Садівники висаджують тут декоративні квіти.</PlantPot.description>
-</LanguageData>

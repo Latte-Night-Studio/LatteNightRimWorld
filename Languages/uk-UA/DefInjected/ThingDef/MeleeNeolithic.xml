@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MeleeWeapon_Club.label>клуб</MeleeWeapon_Club.label>
+	<MeleeWeapon_Club.description>Палиця з формою, важка на одному кінці, для забивання ворогів до смерті. Ця зброя настільки стара, що стала частиною людської біології. Еволюційні біологи кажуть, що однією з головних причин, чому люди можуть нахиляти зап’ястя з боку в бік (а не лише вперед-назад, як інші примати), є можливість краще розмахувати палицею.</MeleeWeapon_Club.description>
+	<MeleeWeapon_Club.tools.handle.label>ручка</MeleeWeapon_Club.tools.handle.label>
+	<MeleeWeapon_Club.tools.head.label>голова</MeleeWeapon_Club.tools.head.label>
+	<MeleeWeapon_Ikwa.label>іква</MeleeWeapon_Ikwa.label>
+	<MeleeWeapon_Ikwa.description>Коротка дерев'яна ручка списа, прикріплена до довгого леза, призначена для того, щоб швидким ударом вразити життєво важливі органи.</MeleeWeapon_Ikwa.description>
+	<MeleeWeapon_Ikwa.tools.handle.label>ручка</MeleeWeapon_Ikwa.tools.handle.label>
+	<MeleeWeapon_Ikwa.tools.head.label>голова</MeleeWeapon_Ikwa.tools.head.label>
+	<MeleeWeapon_Ikwa.tools.edge.label>край</MeleeWeapon_Ikwa.tools.edge.label>
+	<MeleeWeapon_Knife.label>ніж</MeleeWeapon_Knife.label>
+	<MeleeWeapon_Knife.description>Один із найстаріших штучних предметів людства. Ніж набував багатьох форм, але концепція завжди залишалася однаковою: рукоятка для тримання і гострий край для різання.</MeleeWeapon_Knife.description>
+	<MeleeWeapon_Knife.tools.handle.label>ручка</MeleeWeapon_Knife.tools.handle.label>
+	<MeleeWeapon_Knife.tools.blade.label>лезо</MeleeWeapon_Knife.tools.blade.label>
+	<MeleeWeapon_Knife.tools.point.label>крапка</MeleeWeapon_Knife.tools.point.label>
+	<MeleeWeapon_Spear.label>спис</MeleeWeapon_Spear.label>
+	<MeleeWeapon_Spear.description>Дерев'яне списоподібне зброя з гострою кінцівкою для поранення суперників.</MeleeWeapon_Spear.description>
+	<MeleeWeapon_Spear.tools.shaft.label>вал</MeleeWeapon_Spear.tools.shaft.label>
+	<MeleeWeapon_Spear.tools.point.label>крапка</MeleeWeapon_Spear.tools.point.label>
+</LanguageData>

@@ -1,0 +1,289 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Tool>Інструмент</Tool>
+	<DamageLower>шкода</DamageLower>
+	<SecondsPerAttackLower>секунд за атаку</SecondsPerAttackLower>
+	<StatsReport_BaseValue>База значення</StatsReport_BaseValue>
+	<StatsReport_RelevantTraits>Відповідні риси</StatsReport_RelevantTraits>
+	<StatsReport_RelevantGear>Відповідне спорядження</StatsReport_RelevantGear>
+	<StatsReport_RelevantHediffs>Відповідні стани здоров'я</StatsReport_RelevantHediffs>
+	<StatsReport_LifeStage>Стадія життя</StatsReport_LifeStage>
+	<StatsReport_ShamblerCrawling>Повзання</StatsReport_ShamblerCrawling>
+	<StatsReport_Material>Матеріал</StatsReport_Material>
+	<StatsReport_CharacterQuality>Якість персонажа</StatsReport_CharacterQuality>
+	<StatsReport_Skills>Навички</StatsReport_Skills>
+	<StatsReport_OtherStats>Постпроцесс - інші характеристики</StatsReport_OtherStats>
+	<StatsReport_Health>Здоров'я</StatsReport_Health>
+	<HealthFactorPercentImpact>{0} важливість</HealthFactorPercentImpact>
+	<HealthOffsetScale>{0} вплив</HealthOffsetScale>
+	<HealthFactorMaxImpact>Максимум: {0}</HealthFactorMaxImpact>
+	<HealthFactorAllowedDefect>якщо нижче {0}</HealthFactorAllowedDefect>
+	<StatsReport_PostProcessed>Крива після обробки</StatsReport_PostProcessed>
+	<StatsReport_ShootingExampleDistances>Шанси влучити на зростаючих дистанціях:</StatsReport_ShootingExampleDistances>
+	<StatsReport_FinalValue>Кінцеве значення</StatsReport_FinalValue>
+	<StatsReport_MaxValue>Максимальне значення</StatsReport_MaxValue>
+	<StatsReport_MultiplierFor>Множник для {0}</StatsReport_MultiplierFor>
+	<StatsReport_MarketValueFromStuffsAndWork>Матеріали та праці</StatsReport_MarketValueFromStuffsAndWork>
+	<StatsReport_QualityMultiplier>Множник якості</StatsReport_QualityMultiplier>
+	<StatsReport_QualityOffset>Зміщення якості</StatsReport_QualityOffset>
+	<StatsReport_MaxGain>Макс. приріст</StatsReport_MaxGain>
+	<StatsReport_AgeMultiplier>Множник для віку {0}</StatsReport_AgeMultiplier>
+	<StatsReport_AgeOffset>Зміщення для віку {0}</StatsReport_AgeOffset>
+	<StatsReport_HealthMultiplier>Множник для здоров'я {0}</StatsReport_HealthMultiplier>
+	<StatsReport_ReloadMarketValue>Вартість перезавантаження ({COUNT} {AMMO_label})</StatsReport_ReloadMarketValue>
+	<StatsReport_ReloadRemainingChargesMultipler>Множник для залишку {CHARGENOUN_plural} ({0})</StatsReport_ReloadRemainingChargesMultipler>
+	<StatsReport_MoodMultiplier>Множник для настрою {0}</StatsReport_MoodMultiplier>
+	<StatsReport_LightMultiplier>Множник для легкого {0}</StatsReport_LightMultiplier>
+	<StatsReport_DifficultyMultiplier>Множник для складності {0}</StatsReport_DifficultyMultiplier>
+	<StatsReport_InBed>In ліжко</StatsReport_InBed>
+	<StatsReport_Facilities>Об’єкти</StatsReport_Facilities>
+	<StatsReport_BodySize>Множник для розміру тіла {0}</StatsReport_BodySize>
+	<StatsReport_HasHediffExplanation>Пошкоджено</StatsReport_HasHediffExplanation>
+	<StatsReport_MeleeDPSExplanation>DPS = шкода в ближньому бою × шанс удару в ближньому бою / час перезаряджання в секундах</StatsReport_MeleeDPSExplanation>
+	<StatsReport_MeleeDamage>Пошкодження в ближньому бою</StatsReport_MeleeDamage>
+	<StatsReport_Cooldown>Зарядка</StatsReport_Cooldown>
+	<StatsReport_MeleeHitChance>Шанс вдару в ближньому бою</StatsReport_MeleeHitChance>
+	<StatsReport_CooldownFormat>{0} s</StatsReport_CooldownFormat>
+	<StatsReport_BlockedByFences>Заблоковано огорожі</StatsReport_BlockedByFences>
+	<StatsReport_RoamInterval>Інтервал подорожей</StatsReport_RoamInterval>
+	<StatsReport_CaravanRideableAge>Вік каравану</StatsReport_CaravanRideableAge>
+	<StatsReport_LifeExpectancy>Очікувана тривалість життя</StatsReport_LifeExpectancy>
+	<StatsReport_MissingBodyParts>Множник для відсутніх частин тіла</StatsReport_MissingBodyParts>
+	<StatsReport_GearAndInventoryMass>Спорядження та інвентар</StatsReport_GearAndInventoryMass>
+	<StatsReport_WornByCorpse>Множник для носіння трупом</StatsReport_WornByCorpse>
+	<AverageOfAllAttacks>середнє значення всіх атак</AverageOfAllAttacks>
+	<StatsReport_ScenarioFactor>Сценарій</StatsReport_ScenarioFactor>
+	<StatsReport_IngredientsMass>Інгредієнти</StatsReport_IngredientsMass>
+	<StatsReport_PermanentlyDisabled>Постійно вимкнено.</StatsReport_PermanentlyDisabled>
+	<StatsReport_Inspiration>{0}</StatsReport_Inspiration>
+	<StatsReport_AddedBodyPartsMass>Додано частини тіла</StatsReport_AddedBodyPartsMass>
+	<StatsReport_StuffEffectMultiplier>Коефіцієнт матеріального ефекту</StatsReport_StuffEffectMultiplier>
+	<StatsReport_Resting>Відпочинок</StatsReport_Resting>
+	<StatsReport_JoyKind>тип відпочинку</StatsReport_JoyKind>
+	<StatsReport_WorkToUninstall>роботи для видалення</StatsReport_WorkToUninstall>
+	<StatsReport_Fence>Огорожа</StatsReport_Fence>
+	<StatsReport_PlantGrowth>Множник для зростання {0}</StatsReport_PlantGrowth>
+	<StatsReport_PlantGrowth_Wild>масштабований, оскільки дикий</StatsReport_PlantGrowth_Wild>
+	<StatsReport_NotFlesh>Не плоть</StatsReport_NotFlesh>
+	<StatsReport_NotFresh>Не свіжий</StatsReport_NotFresh>
+	<StatsReport_WildMan>Дикий людина</StatsReport_WildMan>
+	<StatsReport_NonToolAttack>Атака</StatsReport_NonToolAttack>
+	<StatsReport_Ideoligion>Ідеолігія</StatsReport_Ideoligion>
+	<StatsReport_Malnutrition>Множник недоїдання {0}</StatsReport_Malnutrition>
+	<StatsReport_OptimalRoom>Оптимальна кімната</StatsReport_OptimalRoom>
+	<StatReport_PossibleOffsets>Можливі компенсації</StatReport_PossibleOffsets>
+	<StatsReport_RoomImpressiveness>Вражаючість кімнати</StatsReport_RoomImpressiveness>
+	<StatsReport_Lit>Літ</StatsReport_Lit>
+	<StatsReport_GraveFull>Містить {0}</StatsReport_GraveFull>
+	<StatsReport_GraveFullAbstract>Містить людину труп</StatsReport_GraveFullAbstract>
+	<StatsReport_GraveCorpseRelatedAbstract>Медитатор пов'язаний з трупом усередині</StatsReport_GraveCorpseRelatedAbstract>
+	<StatsReport_FromQuality>Від якості</StatsReport_FromQuality>
+	<StatsReport_NearbyArtificialStructures>Штучні споруди поблизу</StatsReport_NearbyArtificialStructures>
+	<StatsReport_SatisfiesTitle>Відповідає вимогам щодо назви користувача</StatsReport_SatisfiesTitle>
+	<Stat_Age_Label>Вік</Stat_Age_Label>
+	<Stat_RecreationType_Desc>Різні джерела відпочинку задовольняють різні типи відпочинку. Колоністам стає нудно повторювати один і той самий тип відпочинку, тому важливо надати різноманітні джерела відпочинку з різними типами відпочинку.</Stat_RecreationType_Desc>
+	<Stat_JoyKind_AllTypes>Усі типи відпочинку</Stat_JoyKind_AllTypes>
+	<Stat_MineableThing_Name>Видобутий предмет</Stat_MineableThing_Name>
+	<Stat_MineableThing_Desc>Предмет, який буде отримано під час видобутку цього.</Stat_MineableThing_Desc>
+	<Stat_MiningYield_Name>Видобуток видобутку</Stat_MiningYield_Name>
+	<Stat_MiningYield_Desc>Максимальна кількість предметів, отриманих під час видобутку цього. Фактичний прибуток буде регулюватися навичками копання шахтаря.</Stat_MiningYield_Desc>
+	<Stat_SourceSpecies_Name>Вихідний вид</Stat_SourceSpecies_Name>
+	<Stat_SourceSpecies_Desc>Вид істоти, з якої це було взято.</Stat_SourceSpecies_Desc>
+	<Stat_Stuff_Name>Речовина</Stat_Stuff_Name>
+	<Stat_Stuff_Desc>Речовина, з якої зроблено цю річ. Це впливає на багато інших статистичних даних, включаючи пошкодження зброї, броню та ізоляцію одягу, точки здоров’я предметів і будівель, красу, ринкову вартість і багато іншого.</Stat_Stuff_Desc>
+	<Stat_Weapon_Name>Зброя</Stat_Weapon_Name>
+	<Stat_Weapon_Desc>Зброя, яку використовує ця вежа.</Stat_Weapon_Desc>
+	<Stat_HitPoints_Desc>Скільки пошкоджень може отримати об’єкт, перш ніж його знищити.</Stat_HitPoints_Desc>
+	<Stat_Thing_WorkToUninstall_Desc>Обсяг роботи, необхідний для видалення цього.</Stat_Thing_WorkToUninstall_Desc>
+	<Stat_Thing_Fence_Desc>Чи є ця будівля типом огорожі. Паркани блокують цих тварин</Stat_Thing_Fence_Desc>
+	<Stat_Thing_CreatedAt_Desc>Які засоби можна використовувати для цього.</Stat_Thing_CreatedAt_Desc>
+	<Stat_Thing_Damage_Desc>Ступінь шкоди, яку завдає ця зброя.\n\nЦе може бути відхилено або пом'якшено бронею цілі.</Stat_Thing_Damage_Desc>
+	<Stat_Thing_Drug_MedicineXpGainFactor_Desc>Множник кількості досвіду, який лікарі отримують, використовуючи це для догляду за пацієнтом.</Stat_Thing_Drug_MedicineXpGainFactor_Desc>
+	<Stat_Thing_Plant_Attributes_Desc>Атрибути цієї рослини.</Stat_Thing_Plant_Attributes_Desc>
+	<Stat_Thing_Apparel_CountsAsClothingNudity_Name>Одяг (для нагота)</Stat_Thing_Apparel_CountsAsClothingNudity_Name>
+	<Stat_Thing_Apparel_CountsAsClothingNudity_Desc>Чи вважатимуть нудисти цей предмет предметом одягу. Якщо ні, нудистам це ніколи не завадить.</Stat_Thing_Apparel_CountsAsClothingNudity_Desc>
+	<Stat_Thing_Apparel_Gender>Стать</Stat_Thing_Apparel_Gender>
+	<Stat_Thing_Apparel_Gender_Desc>Певному одязі, як правило, надають перевагу представники однієї статі. Будь-хто інший може бути незадоволений його носінням.</Stat_Thing_Apparel_Gender_Desc>
+	<Stat_Thing_Apparel_Covers_Desc>Які частини тіла це охоплює.\n\nБроня не захищає частини тіла, які вона не закриває.</Stat_Thing_Apparel_Covers_Desc>
+	<Stat_Thing_Apparel_Layer_Desc>Які шари одягу це заповнює.\n\nДля певної частини тіла можна носити лише один предмет одягу в кожному шарі.</Stat_Thing_Apparel_Layer_Desc>
+	<Stat_Thing_Plant_FertilityRequirement_Desc>Мінімум родючість ґрунту, необхідна цій рослині для росту.</Stat_Thing_Plant_FertilityRequirement_Desc>
+	<Stat_Thing_Plant_FertilitySensitivity_Desc>Наскільки ця рослина чутлива до родючості ґрунту.\n\nНизька чутливість означає, що рослина буде рости приблизно з однаковою швидкістю в багатому чи бідному ґрунті. Висока чутливість означає, що рослина росте повільно в бідному ґрунті, але швидше в багатому ґрунті.</Stat_Thing_Plant_FertilitySensitivity_Desc>
+	<Stat_Thing_Plant_LightRequirement_Desc>Кількість світла, яка потрібна цій рослині для росту.</Stat_Thing_Plant_LightRequirement_Desc>
+	<Stat_Thing_Plant_LifeSpan_Desc>Тривалість життя рослини.\n\nРослини природним чином гинуть після досягнення певного віку, навіть якщо їх не зібрати.</Stat_Thing_Plant_LifeSpan_Desc>
+	<Stat_Thing_Plant_HarvestYield_Desc>Кількість продукції, яку ця рослина дасть після збору.</Stat_Thing_Plant_HarvestYield_Desc>
+	<Stat_Thing_Plant_MinGrowthTemperature_Desc>Мінімальна температура, яку може витримати ця рослина.
+
+Температура нижче цього призводить до пошкоджень з часом.</Stat_Thing_Plant_MinGrowthTemperature_Desc>
+	<Stat_Thing_Plant_MaxGrowthTemperature_Desc>Максимальна температура, яку може витримати ця рослина.\n\nТемпература вище цього призведе до пошкодження з часом.</Stat_Thing_Plant_MaxGrowthTemperature_Desc>
+	<Stat_Thing_Plant_MinGrowingSkillToSow_Desc>Мінімальні навички, необхідні фермеру, щоб висіяти цю рослину.</Stat_Thing_Plant_MinGrowingSkillToSow_Desc>
+	<Stat_Race_Diet_Desc>Види їжі, на які здатна ця істота їсти.\n\nМоже їсти: {0}</Stat_Race_Diet_Desc>
+	<Stat_Race_LeatherType_Desc>Тип шкіри, яку дасть ця істота під час розрізання.</Stat_Race_LeatherType_Desc>
+	<Stat_Race_Animal_TameFailedRevengeChance_Desc>Імовірність того, що ця істота атакує, коли приборкувач намагається її приборкати, але не вдається.</Stat_Race_Animal_TameFailedRevengeChance_Desc>
+	<Stat_Race_Trainability_Desc>Загальна розумова здатність цієї істоти до навчання. Це поєднання розуму та уважності. Він визначає, до яких завдань можна навчити цю істоту.</Stat_Race_Trainability_Desc>
+	<Stat_Race_LifeExpectancy_Desc>Середня тривалість життя цієї істоти.</Stat_Race_LifeExpectancy_Desc>
+	<Stat_Race_BlockedByFences_Desc>Чи ця істота заблокована парканами та барикадами.</Stat_Race_BlockedByFences_Desc>
+	<Stat_Race_RoamInterval_Desc>Як часто ручна тварина намагатиметься втекти та покинути карту.\n\nТварини будуть бродити, лише якщо у них є прямий шлях до краю карти. Ви можете використовувати огорожі, барикади, стіни та двері, щоб запобігти цьому.\n\nТаварини можуть прив'язати бродячих тварин і повертати їх назад у загін.</Stat_Race_RoamInterval_Desc>
+	<Stat_Thing_Ingestible_Joy_Desc>Рекреаційна цінність споживання цього. Більша кількість задовольнить рекреаційні потреби.</Stat_Thing_Ingestible_Joy_Desc>
+	<Stat_Mass_Desc>Вага цієї істоти та їх обладнання.</Stat_Mass_Desc>
+	<Stat_Mass_Base>Базова маса</Stat_Mass_Base>
+	<Stat_Mass_Equipment>Маса від обладнання</Stat_Mass_Equipment>
+	<Stat_Mass_Total>Загальна маса</Stat_Mass_Total>
+	<Stat_Race_BodySize_Desc>Розмір тіла цієї істоти порівняно із середньостатистичною дорослою людиною.</Stat_Race_BodySize_Desc>
+	<Stat_Race_Growth_Desc>Наскільки ця істота близька до дорослого стану.\n\nПотрібен ріст харчування. Голодна тварина росте повільніше, ніж сита.</Stat_Race_Growth_Desc>
+	<Stat_Thing_Weapon_MeleeWarmupTime_Desc>Скільки часу проходить між початком атаки ближнього бою з цієї зброї та моментом її попадання.</Stat_Thing_Weapon_MeleeWarmupTime_Desc>
+	<Stat_Thing_Weapon_RangedWarmupTime_Desc>Скільки часу проходить між моментом, коли прицілюється дистанційна атака, і моментом, коли вона стріляє.</Stat_Thing_Weapon_RangedWarmupTime_Desc>
+	<Stat_Thing_Weapon_BurstShotCount_Desc>Кількість пострілів, зроблених цією зброєю в кожній серії.</Stat_Thing_Weapon_BurstShotCount_Desc>
+	<Stat_Thing_Weapon_BurstShotFireRate_Desc>Швидкість стрільби цієї зброї протягом кожного вибух.</Stat_Thing_Weapon_BurstShotFireRate_Desc>
+	<Stat_Thing_Weapon_Range_Desc>Максимальна дальність цієї зброї.</Stat_Thing_Weapon_Range_Desc>
+	<Stat_Thing_Weapon_Range_Multiplier>Множник дальності</Stat_Thing_Weapon_Range_Multiplier>
+	<Stat_Thing_Weapon_Range_Clamped>Зменшено з {ORIGINAL} до {CAP} залежно від погоди.</Stat_Thing_Weapon_Range_Clamped>
+	<Stat_Thing_Weapon_WarmupTime_Multiplier>Множник часу прицілювання</Stat_Thing_Weapon_WarmupTime_Multiplier>
+	<Stat_Thing_Weapon_MissRadius_Desc>Радіус випадкового розповсюдження пострілів, зроблених цією зброєю.\n\nВисокі значення змушують снаряди випадковим чином розсіюватися навколо цілі.</Stat_Thing_Weapon_MissRadius_Desc>
+	<Stat_Thing_Weapon_DirectHitChance_Desc>Імовірність того, що постріл влучить безпосередньо в ціль, якщо його не перехопити, не ухилитися або зупинити.</Stat_Thing_Weapon_DirectHitChance_Desc>
+	<Stat_Thing_MoodChange_Desc>Вплив цієї частини тіла на настрій власника.</Stat_Thing_MoodChange_Desc>
+	<Stat_Recipe_Skill_Desc>Основний навик, який використовується під час виконання цього рецепт.\n\nВін визначає якість результату та вивчається під час виконання цього рецепту.</Stat_Recipe_Skill_Desc>
+	<Stat_Recipe_Ingredients_Desc>Інгредієнти, необхідні для виконання цього рецепту.</Stat_Recipe_Ingredients_Desc>
+	<Stat_Recipe_SkillRequirements_Desc>Навички, необхідні для виконання цього рецепту.</Stat_Recipe_SkillRequirements_Desc>
+	<Stat_Recipe_Products_Desc>Продукти, вироблені за цим рецептом.</Stat_Recipe_Products_Desc>
+	<Stat_Recipe_WorkSpeedStat_Desc>Яка характеристика персонажа визначає швидкість роботи цього рецепту.\n\nЧим вище стат робочого, тим швидше буде виконана робота.</Stat_Recipe_WorkSpeedStat_Desc>
+	<Stat_Recipe_EfficiencyStat_Desc>Який стат керує якістю або кількістю продукції.\n\nЧим вищий стат робочого, тим вищою буде якість або врожайність.</Stat_Recipe_EfficiencyStat_Desc>
+	<Stat_Thing_Surgery_SuccessChanceFactor_Desc>Множник шансів, що ця операція буде успішною. Складніші операції мають нижчі множники.\n\nНа фактичні шанси на успіх операції також впливають лікар, приміщення та використовувані ліки.</Stat_Thing_Surgery_SuccessChanceFactor_Desc>
+	<Stat_Thing_Surgery_SuccessChanceFactor_CantFail>Не може вийти з ладу</Stat_Thing_Surgery_SuccessChanceFactor_CantFail>
+	<Stat_Thing_Surgery_SuccessChanceFactor_CantFail_Desc>Виконання цієї операції безпечне для пацієнта.</Stat_Thing_Surgery_SuccessChanceFactor_CantFail_Desc>
+	<Stat_Thing_Surgery_DeathOnFailChance_Desc>Імовірність смерті пацієнта в разі невдачі цієї операції.</Stat_Thing_Surgery_DeathOnFailChance_Desc>
+	<Stat_Hediff_TotalBleedFactor_Name>Коефіцієнт загальної кровотечі</Stat_Hediff_TotalBleedFactor_Name>
+	<Stat_Hediff_TotalBleedFactor_Desc>Множник, який застосовується до загальної швидкість крововтрати.</Stat_Hediff_TotalBleedFactor_Desc>
+	<Stat_Hediff_NaturalHealingFactor_Name>Коефіцієнт природного загоєння</Stat_Hediff_NaturalHealingFactor_Name>
+	<Stat_Hediff_NaturalHealingFactor_Desc>Множник, застосований до загальної швидкості природного загоєння ран.</Stat_Hediff_NaturalHealingFactor_Desc>
+	<Stat_Hediff_FoodPoisoningChanceFactor_Name>Коефіцієнт ймовірності харчового отруєння</Stat_Hediff_FoodPoisoningChanceFactor_Name>
+	<Stat_Hediff_FoodPoisoningChanceFactor_Desc>Множник, застосований до ймовірності харчового отруєння.</Stat_Hediff_FoodPoisoningChanceFactor_Desc>
+	<Stat_Hediff_BleedingRate_Desc>Швидкість, з якою цей стан спричиняє крововтрату.</Stat_Hediff_BleedingRate_Desc>
+	<Stat_Hediff_Pain_Desc>Ступінь болю, спричинений цим станом.</Stat_Hediff_Pain_Desc>
+	<Stat_Hediff_PartEfficiency_Desc>Зміщення ефективності, застосоване до частин тіла впливає це.</Stat_Hediff_PartEfficiency_Desc>
+	<Stat_Hediff_PartEfficiencyAbsolute_Desc>Наскільки ефективно це функціонує порівняно з природною частиною тіла.</Stat_Hediff_PartEfficiencyAbsolute_Desc>
+	<Stat_Hediff_Affects_Desc>Розумові здібності, на які це впливає.</Stat_Hediff_Affects_Desc>
+	<Stat_Hediff_HungerRateOffset_Name>Зміщення рівня голоду</Stat_Hediff_HungerRateOffset_Name>
+	<Stat_Hediff_HungerRateFactor_Desc>Множник швидкості, з якою потреба в їжі вичерпується.</Stat_Hediff_HungerRateFactor_Desc>
+	<Stat_Hediff_HungerRateOffset_Desc>Зміщення швидкості, з якою потреба в їжі вичерпується.</Stat_Hediff_HungerRateOffset_Desc>
+	<Stat_Hediff_TirednessOffset_Name>Швидкість засипання</Stat_Hediff_TirednessOffset_Name>
+	<Stat_Hediff_TirednessOffset_Desc>Зміщення, застосоване до швидкості, з якою потреба істоти уві сні падає.</Stat_Hediff_TirednessOffset_Desc>
+	<Stat_Hediff_TirednessFactor_Desc>Множник, застосований до швидкості зниження потреби істоти уві сні.</Stat_Hediff_TirednessFactor_Desc>
+	<Stat_Hediff_PreventsInfection_Desc>Чи запобігатиме це зараженню.</Stat_Hediff_PreventsInfection_Desc>
+	<Stat_Thing_Terrain_Supports_Desc>Те, що підтримує ця місцевість.</Stat_Thing_Terrain_Supports_Desc>
+	<Stat_Thing_TerrainRequirement_Desc>Це можна розміщувати лише на місцевості таких типів.</Stat_Thing_TerrainRequirement_Desc>
+	<Stat_Thing_Terrain_Fine_Name>Вважається</Stat_Thing_Terrain_Fine_Name>
+	<Stat_Thing_Terrain_Fine_Value>Добре</Stat_Thing_Terrain_Fine_Value>
+	<Stat_Thing_Terrain_Fine_Desc>Цей поверх вважається хорошим і придатним для роялті.</Stat_Thing_Terrain_Fine_Desc>
+	<Stat_Thing_PowerConsumption_Desc>Кількість електроенергії, яку ця будівля споживатиме з електромережі.</Stat_Thing_PowerConsumption_Desc>
+	<Stat_Thing_ReloadChargesRemaining_Name>{CHARGENOUN_plural} залишилося</Stat_Thing_ReloadChargesRemaining_Name>
+	<Stat_Thing_ReloadChargesRemaining_Desc>Кількість {CHARGENOUN_plural}, що залишилася на цьому об'єкті. Якщо вони закінчаться, спеціальну здатність більше не можна використовувати.</Stat_Thing_ReloadChargesRemaining_Desc>
+	<Stat_Thing_ReloadMaxCharges_Name>{CHARGENOUN_plural}</Stat_Thing_ReloadMaxCharges_Name>
+	<Stat_Thing_ReloadMaxCharges_Desc>Максимальна кількість {CHARGENOUN_plural}, яку має цей об'єкт.</Stat_Thing_ReloadMaxCharges_Desc>
+	<Stat_Thing_ReloadRefill_Name>{CHARGENOUN} Вартість перезавантаження</Stat_Thing_ReloadRefill_Name>
+	<Stat_Thing_ReloadRefill_Desc>Кількість предметів, необхідних для повного перезавантаження цього об’єкта.\n\nЦей об’єкт можна перезавантажити, поки він не стане порожнім, але вартість така ж, як якби він був порожнім.</Stat_Thing_ReloadRefill_Desc>
+	<Stat_Thing_ReloadPerCharge_Name>Вартість перезавантаження за {CHARGENOUN}</Stat_Thing_ReloadPerCharge_Name>
+	<Stat_Thing_ReloadPerCharge_Desc>Кількість елементів, необхідних для перезавантаження одного {CHARGENOUN}. Кілька {CHARGENOUN_plural} можна перезавантажити одночасно.</Stat_Thing_ReloadPerCharge_Desc>
+	<Stat_Thing_ReloadDestroyOnEmpty_Name>Зникає на вихлопі</Stat_Thing_ReloadDestroyOnEmpty_Name>
+	<Stat_Thing_ReloadDestroyOnEmpty_Desc>Цей елемент зникне, коли буде використано останній {CHARGENOUN}.</Stat_Thing_ReloadDestroyOnEmpty_Desc>
+	<Stat_Thing_BodyPartEfficiency_Desc>Загальна ефективність цієї частини тіла.</Stat_Thing_BodyPartEfficiency_Desc>
+	<Stat_Thing_InstallSites>Місця встановлення</Stat_Thing_InstallSites>
+	<Stat_Thing_InstallSites_Desc>Ділянки на корпусі, де це можна встановити.</Stat_Thing_InstallSites_Desc>
+	<Stat_Thing_ReplacesParts>Замінює частини</Stat_Thing_ReplacesParts>
+	<Stat_Thing_ReplacesParts_Desc>Частини тіла, які є замінюється цим після встановлення.</Stat_Thing_ReplacesParts_Desc>
+	<Stat_Thing_Biocoded_Name>Біокодування</Stat_Thing_Biocoded_Name>
+	<Stat_Thing_Biocoded_Desc>Цей елемент було закодовано для прийняття лише біопідпису певної особи.</Stat_Thing_Biocoded_Desc>
+	<Stat_Pawn_RequiredApparel_Name>Необхідний одяг</Stat_Pawn_RequiredApparel_Name>
+	<Stat_Thing_Plant_GrowthRate>Швидкість росту</Stat_Thing_Plant_GrowthRate>
+	<Stat_Thing_Plant_GrowthRate_Desc>Швидкість росту рослини.\n\nНа швидкість росту впливають такі фактори, як родючість ґрунту, температура, світло та навколишнє середовище умови.</Stat_Thing_Plant_GrowthRate_Desc>
+	<Stat_Thing_Plant_Age>Вік</Stat_Thing_Plant_Age>
+	<Stat_Thing_Plant_AgeDesc>Як довго це існує.</Stat_Thing_Plant_AgeDesc>
+	<Stat_Thing_Plant_Lifespan>Тривалість експлуатації</Stat_Thing_Plant_Lifespan>
+	<Stat_Building_Paintable>Можливість фарбувати</Stat_Building_Paintable>
+	<Stat_Building_PaintableDesc>Чи можна це пофарбувати за допомогою барвника.</Stat_Building_PaintableDesc>
+	<Stat_Building_PaintColor>Колір фарби</Stat_Building_PaintColor>
+	<Stat_Building_PaintColorDesc>Колір, у який було пофарбовано цю будівлю.</Stat_Building_PaintColorDesc>
+	<Stat_Building_ResourcesToMake>Ресурси для створення</Stat_Building_ResourcesToMake>
+	<Stat_Building_ResourcesToMakeDesc>Ресурси, необхідні для будівництва цього.</Stat_Building_ResourcesToMakeDesc>
+	<Stat_Thing_TurretDesc>Зброя, встановлена на цьому істота.</Stat_Thing_TurretDesc>
+	<Stat_Thing_Ingredients>Інгредієнти, необхідні для цього.</Stat_Thing_Ingredients>
+	<Stat_Building_OptimalRoom_Desc>Робота в цій будівлі буде повільнішою, якщо вона не в кімнаті цього типу.</Stat_Building_OptimalRoom_Desc>
+	<Stat_Thing_Drug_Chemical_Desc>Активна хімічна речовина в цьому.\n\nУ деяких випадках та сама хімічна речовина присутня в кількох різних ліках. Ці різні препарати задовольнять одну і ту саму залежність по-різному.</Stat_Thing_Drug_Chemical_Desc>
+	<Stat_Thing_Drug_Category_Desc>Категорія, до якої належить цей препарат.</Stat_Thing_Drug_Category_Desc>
+	<Stat_Thing_Drug_HighGainPerDose_Desc>Інтенсивність кайфу, досягнутого на дозу цього препарату.</Stat_Thing_Drug_HighGainPerDose_Desc>
+	<Stat_Thing_Drug_HighFallPerDay_Desc>Наскільки кайф цього препарату зменшуватиметься щодня.</Stat_Thing_Drug_HighFallPerDay_Desc>
+	<Stat_Thing_Drug_HighDurationPerDose_Desc>Як довго триватиме кайф цього препарату на одну дозу.\n\nЦе розраховується на основі максимуму, отриманого на дозу, та падіння високого рівня</Stat_Thing_Drug_HighDurationPerDose_Desc>
+	<Stat_Thing_Drug_ToleranceGainPerDose_Desc>Наскільки толерантність користувача до хімічної речовини збільшиться для кожної дози цього препарату.\n\nЦе може бути різним для різних форм тієї самої хімічної речовини.</Stat_Thing_Drug_ToleranceGainPerDose_Desc>
+	<Stat_Thing_Drug_ToleranceFallPerDay_Desc>Наскільки толерантність користувача до хімічної речовини буде падати на день.</Stat_Thing_Drug_ToleranceFallPerDay_Desc>
+	<Stat_Thing_Drug_MinToleranceForAddiction_Desc>Мінімальна толерантність, необхідна для того, щоб знову стати залежним від цього наркотик.\n\nЯкщо користувач нижче цього рівня толерантності, у нього не може виникнути нова залежність від прийому дози.</Stat_Thing_Drug_MinToleranceForAddiction_Desc>
+	<Stat_Thing_Drug_SafeDoseInterval_Desc>Доросла людина стане залежною, лише якщо буде приймати препарат частіше, ніж це.\n\nЦе розраховується на основі мінімальної толерантності препарату до наркоманії, збільшення толерантності на дозу та швидкості зниження толерантності. Деякі препарати не мають безпечного інтервалу. Такі препарати можуть викликати залежність від будь-якої дози, навіть першої.\n\nЗверніть увагу, що безпечний інтервал між дозами залежить від розміру тіла людини.</Stat_Thing_Drug_SafeDoseInterval_Desc>
+	<Stat_Thing_Drug_RandomODChance_Desc>Імовірність випадкового передозування під час прийому цього препарату. Випадкове передозування може статися для будь-якої дози, незалежно від того, чи це перша спроба нового користувача, чи сота спроба досвідченого наркомана.</Stat_Thing_Drug_RandomODChance_Desc>
+	<Stat_Thing_Drug_Addictiveness_Desc>Імовірність звикання на дозу цього препарату.\n\nЯкщо препарат має мінімальну толерантність до наркоманії, толерантність має бути вище цього рівня, щоб це застосувалося. Якщо немає мінімальної переносимості, будь-яка доза може спричинити залежність.</Stat_Thing_Drug_Addictiveness_Desc>
+	<Stat_Thing_Drug_AddictionSeverityInitial_Desc>Нові залежності, спричинені цим препаратом, починаються на цьому рівні тяжкості.\n\nПрийом більшої кількості препарату посилить тяжкість залежності, а час зменшить її.</Stat_Thing_Drug_AddictionSeverityInitial_Desc>
+	<Stat_Thing_Drug_AddictionRecoveryTime_Desc>Скільки часу потрібно, щоб відновитися від початкової залежності від цього препарату.\n\nЦе обчислюється за тяжкість нової залежності, поділена на швидкість відновлення залежності. Залежність, яку підживлювали, займе більше часу.</Stat_Thing_Drug_AddictionRecoveryTime_Desc>
+	<Stat_Thing_Drug_AddictionSeverityPerDose_Desc>Наскільки серйозна залежність додається до наявної залежності для кожної дози цього препарату.\n\nСтупінь тяжкості залежності не може перевищувати 100%.</Stat_Thing_Drug_AddictionSeverityPerDose_Desc>
+	<Stat_Thing_Drug_AddictionNeedDoseInterval_Desc>Як часто наркоману потрібно приймати дозу цього препарату, щоб підживити залежність і запобігти відміні.\n\nЦе розраховується на основі рівня падіння потреби у залежності та заповнення потреби на доза.</Stat_Thing_Drug_AddictionNeedDoseInterval_Desc>
+	<Stat_Thing_Drug_AddictionNeedOffset_Desc>Наскільки кожна доза цього препарату задовольняє потребу наркомана в хімічній речовині.</Stat_Thing_Drug_AddictionNeedOffset_Desc>
+	<Stat_Thing_Drug_AddictionNeedFallRate_Desc>Як швидко впаде потреба наркомана в хімічній речовині.</Stat_Thing_Drug_AddictionNeedFallRate_Desc>
+	<Stat_Thing_Drug_AddictionCost_Desc>Ринкова вартість наркотиків, які необхідно споживати на день, щоб підтримувати залежність від цього наркотику без переходу в абстиненцію.\n\nЦе значення розраховується на основі хімічної потреби наркомана на дозу, необхідна швидкість падіння та ринкова вартість цього препарату.\n\nЗауважте, що можуть існувати інші способи отримати той самий хімічний препарат з іншою ціною.</Stat_Thing_Drug_AddictionCost_Desc>
+	<Stat_Thing_StyleLabel>Стиль</Stat_Thing_StyleLabel>
+	<Stat_Thing_StyleDesc>Стиль об'єкта визначає його зовнішній вигляд. Це не впливає на ігровий процес. Стилі часто формують різні методи побудови, які використовують люди з різними віруваннями та культурами.</Stat_Thing_StyleDesc>
+	<Stat_Animal_GestationTime>Час вагітності</Stat_Animal_GestationTime>
+	<Stat_Animal_GestationTimeDesc>Час, який потрібен цьому виду для виношування потомства або яєць.</Stat_Animal_GestationTimeDesc>
+	<Stat_Animal_LitterSize>Розмір посліду</Stat_Animal_LitterSize>
+	<Stat_Animal_LitterSizeDesc>Кількість потомства, яке ця істота створює за послід. Якщо це діапазон, будь-який конкретний послід матиме випадкову кількість нащадків у цьому діапазоні.</Stat_Animal_LitterSizeDesc>
+	<Stat_Animal_AdultMeatAmount>Кількість м'яса дорослої особини</Stat_Animal_AdultMeatAmount>
+	<Stat_Animal_AdultMeatAmountDesc>Базова кількість м'яса, одержаного при розрізанні дорослого представника цього виду. Фактичний урожай залежить від інших факторів, таких як пошкодження тіла та навички м’ясника.</Stat_Animal_AdultMeatAmountDesc>
+	<Stat_Animal_GrowthTime>Час росту</Stat_Animal_GrowthTime>
+	<Stat_Animal_GrowthTimeDesc>Скільки часу зазвичай потрібно, щоб ця істота досягла дорослого віку. Цей час буде довшим, якщо істота голодує.</Stat_Animal_GrowthTimeDesc>
+	<Stat_Animal_MeatPerDayDuringGrowth>М’ясо на день під час росту</Stat_Animal_MeatPerDayDuringGrowth>
+	<Stat_Animal_MeatPerDayDuringGrowthDesc>Ця істота отримує таку кількість м’яса за кожен день свого росту, доки не досягне повноліття.\n\nЦе значення обчислюється на основі кількості м’яса та часу росту.</Stat_Animal_MeatPerDayDuringGrowthDesc>
+	<Stat_Animal_GrassToMaintain>Трава для підтримки</Stat_Animal_GrassToMaintain>
+	<Stat_Animal_GrassToMaintainDesc>Типова кількість трав’янистих рослин, які потрібні цій істоті для порядку. для задоволення своїх дієтичних потреб. Це базується на нормальній траві за типових темпів росту та ігнорує зиму.</Stat_Animal_GrassToMaintainDesc>
+	<Stat_Animal_EggType>Тип яйця</Stat_Animal_EggType>
+	<Stat_Animal_EggTypeDesc>Тип яйця, яке ця істота відкладає.</Stat_Animal_EggTypeDesc>
+	<Stat_Animal_EggsPerYear>Яйця на рік</Stat_Animal_EggsPerYear>
+	<Stat_Animal_EggsPerYearDesc>Кількість яєць, які ця істота відкладає на рік. Деякі істоти потребують запліднення, щоб відкласти яйця. Відкладання яєць буде повільніше, якщо істота голодує.</Stat_Animal_EggsPerYearDesc>
+	<Stat_Animal_EggNutrition>Поживність яєць</Stat_Animal_EggNutrition>
+	<Stat_Animal_EggNutritionDesc>Кількість поживних речовин в одному яйці, знесеному цією істотою.</Stat_Animal_EggNutritionDesc>
+	<Stat_Animal_EggNutritionYearly>Поживність яєць за рік</Stat_Animal_EggNutritionYearly>
+	<Stat_Animal_EggNutritionYearlyDesc>Обсяг поживних речовин, що виробляється яйцями, відкладеними цією істотою щороку.\n\nЦе значення дорівнює розраховується на основі яєць на рік і поживності яєць.</Stat_Animal_EggNutritionYearlyDesc>
+	<Stat_Animal_EggMarketValue>Рінкова вартість яйця</Stat_Animal_EggMarketValue>
+	<Stat_Animal_EggMarketValueDesc>Ринкова вартість одного знесеного яйця.</Stat_Animal_EggMarketValueDesc>
+	<Stat_Animal_EggMarketValueYearly>Рік вартості яєць</Stat_Animal_EggMarketValueYearly>
+	<Stat_Animal_EggMarketValueYearlyDesc>Загальна вартість яєць, зазвичай знесених протягом року.\n\nЦе розраховується на основі яєць на рік і ринкової вартості яєць.</Stat_Animal_EggMarketValueYearlyDesc>
+	<Stat_Animal_MilkType>Тип молока</Stat_Animal_MilkType>
+	<Stat_Animal_MilkTypeDesc>Тип молока цього істота виробляє.</Stat_Animal_MilkTypeDesc>
+	<Stat_Animal_MilkAmount>Кількість молока</Stat_Animal_MilkAmount>
+	<Stat_Animal_MilkAmountDesc>Кількість молока, яку ця істота виробляє щоразу, коли її доять.</Stat_Animal_MilkAmountDesc>
+	<Stat_Animal_MilkGrowthTime>Інтервал доїння</Stat_Animal_MilkGrowthTime>
+	<Stat_Animal_MilkGrowthTimeDesc>Проміжок часу, який потрібен цій істоті між доїннями.</Stat_Animal_MilkGrowthTimeDesc>
+	<Stat_Animal_MilkPerYear>Молока за рік</Stat_Animal_MilkPerYear>
+	<Stat_Animal_MilkPerYearDesc>Кількість молока, яку виробляє ця тварина протягом року.\n\nЦе розраховується на основі кількості молока та Інтервал доїння.</Stat_Animal_MilkPerYearDesc>
+	<Stat_Animal_MilkValue>Ринкова вартість молока</Stat_Animal_MilkValue>
+	<Stat_Animal_MilkValueDesc>Вартість однієї одиниці молока цієї істоти.</Stat_Animal_MilkValueDesc>
+	<Stat_Animal_MilkValuePerYear>Вартість молока за рік</Stat_Animal_MilkValuePerYear>
+	<Stat_Animal_MilkValuePerYearDesc>Ринкова вартість одногорічного молока від цієї істоти, припускаючи, що воно ніколи не голодує і доїться миттєво в кінці кожного інтервалу молока.\n\nЦе обчислюється на основі молока за рік і ринкової вартості молока.</Stat_Animal_MilkValuePerYearDesc>
+	<Stat_Animal_WoolType>Тип вовни</Stat_Animal_WoolType>
+	<Stat_Animal_WoolTypeDesc>Тип вовни, виробленої цією істотою.</Stat_Animal_WoolTypeDesc>
+	<Stat_Animal_WoolAmount>Кількість вовни</Stat_Animal_WoolAmount>
+	<Stat_Animal_WoolAmountDesc>Кількість вовни, яку дає ця істота кожного разу, коли її стрижуть.</Stat_Animal_WoolAmountDesc>
+	<Stat_Animal_WoolGrowthTime>Інтервал стрижки вовни</Stat_Animal_WoolGrowthTime>
+	<Stat_Animal_WoolGrowthTimeDesc>Час після стрижки, перш ніж цю істоту можна буде знову стригти.</Stat_Animal_WoolGrowthTimeDesc>
+	<Stat_Animal_WoolPerYear>Кількість вовни на рік</Stat_Animal_WoolPerYear>
+	<Stat_Animal_WoolPerYearDesc>Кількість вовни, яку виробляє ця істота за рік.\n\nЦе розраховується на основі кількості вовни та інтервалу стрижки вовни.</Stat_Animal_WoolPerYearDesc>
+	<Stat_Animal_WoolValue>Ринкова вартість вовни</Stat_Animal_WoolValue>
+	<Stat_Animal_WoolValueDesc>Ринкова вартість однієї одиниці вовни цієї істоти.</Stat_Animal_WoolValueDesc>
+	<Stat_Animal_WoolValuePerYear>Вартість вовни за рік</Stat_Animal_WoolValuePerYear>
+	<Stat_Animal_WoolValuePerYearDesc>Ринкова вартість однорічної вартості вовни цієї істоти.\n\nЦе розраховується на основі кількості вовни на рік і ринкової вартості вовни.</Stat_Animal_WoolValuePerYearDesc>
+	<Stat_Studiable_Desc>Скільки від загального можливого дослідження ви виконали на цьому об’єкті.</Stat_Studiable_Desc>
+	<Stat_Source_Label>Джерело</Stat_Source_Label>
+	<Stat_Source_OfficialExpansionReport>Цей вміст походить з офіційного розширення</Stat_Source_OfficialExpansionReport>
+	<Stat_Source_ModReport>Цей вміст походить з мод</Stat_Source_ModReport>
+	<ContainedBookBeauty>Книга краси</ContainedBookBeauty>
+	<Stat_TrapDamageHitCount>{0} звернень</Stat_TrapDamageHitCount>
+	<Stat_Thing_HackingProgress>Ступінь прогресу, досягнутого в зламі цього об'єкт.</Stat_Thing_HackingProgress>
+	<StatsReport_TerrainSpeedMultiplier>Множник для {0} місцевості</StatsReport_TerrainSpeedMultiplier>
+	<StatsReport_Trainable>{0}навчений</StatsReport_Trainable>
+	<StatsReport_AvailableTraining>Доступне навчання</StatsReport_AvailableTraining>
+	<StatsReport_AvailableTraining_Desc>Завдання, виконувати які цю істоту можна навчити. Доступне навчання залежить від здатності до навчання, розміру тіла та виду істоти.</StatsReport_AvailableTraining_Desc>
+</LanguageData>

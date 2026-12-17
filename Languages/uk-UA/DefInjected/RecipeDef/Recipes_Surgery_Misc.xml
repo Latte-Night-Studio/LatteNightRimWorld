@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Anesthetize.label>анестезувати</Anesthetize.label>
+	<Anesthetize.description>Привести істоту до втрати свідомості, введення загального наркозу.</Anesthetize.description>
+	<Anesthetize.jobString>Анестезія.</Anesthetize.jobString>
+	<Euthanize.label>усипляти шляхом розрізання</Euthanize.label>
+	<Euthanize.description>Усипляти істоту шляхом розрізання.</Euthanize.description>
+	<Euthanize.jobString>Усипляти істоту шляхом розрізання.</Euthanize.jobString>
+	<RemoveBodyPart.label>видалити частину</RemoveBodyPart.label>
+	<RemoveBodyPart.description>Видалити частину тіла.</RemoveBodyPart.description>
+	<RemoveBodyPart.jobString>Видалити частину тіла.</RemoveBodyPart.jobString>
+</LanguageData>

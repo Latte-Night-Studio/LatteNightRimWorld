@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Abrasive.degreeDatas.abrasive.label>абразивний</Abrasive.degreeDatas.abrasive.label>
+	<Abrasive.degreeDatas.abrasive.description>{PAWN_nameDef} завжди говорить саме те, що на думці у {PAWN_possessive}, особливо якщо це турбує {PAWN_objective}. Це зазвичай дратує людей.</Abrasive.degreeDatas.abrasive.description>
+	<AnnoyingVoice.degreeDatas.annoying_voice.label>дратівливий голос</AnnoyingVoice.degreeDatas.annoying_voice.label>
+	<AnnoyingVoice.degreeDatas.annoying_voice.description>Голос {PAWN_nameDef} має особливо різку, носову якість, а {PAWN_pronoun} схильний говорити різкими, спотвореними фразами. Це схиляє інших до того, щоб не любити {PAWN_objective}.</AnnoyingVoice.degreeDatas.annoying_voice.description>
+	<Ascetic.degreeDatas.ascetic.label>аскетичний</Ascetic.degreeDatas.ascetic.label>
+	<Ascetic.degreeDatas.ascetic.description>{PAWN_nameDef} відмовився від фізичних комфортів і задоволень на користь простого, чистого способу життя. {PAWN_pronoun} стане нещасним, якщо {PAWN_pronoun} матиме занадто вражаючу спальню. {PAWN_pronoun} також не любить вишукану їжу і віддає перевагу їсти сирою. {PAWN_pronoun} ніколи не судить інших по їхній зовнішності.</Ascetic.degreeDatas.ascetic.description>
+	<Asexual.degreeDatas.asexual.label>асексуальний</Asexual.degreeDatas.asexual.label>
+	<Asexual.degreeDatas.asexual.description>{PAWN_nameDef} взагалі не відчуває сексуального потягу до когось.</Asexual.degreeDatas.asexual.description>
+	<Bisexual.degreeDatas.bisexual.label>бісексуальний</Bisexual.degreeDatas.bisexual.label>
+	<Bisexual.degreeDatas.bisexual.description>{PAWN_nameDef} відчуває романтичний потяг як до чоловіків, так і до жінок.</Bisexual.degreeDatas.bisexual.description>
+	<Bloodlust.degreeDatas.bloodlust.label>кривавий потяг</Bloodlust.degreeDatas.bloodlust.label>
+	<Bloodlust.degreeDatas.bloodlust.description>{PAWN_nameDef} отримує збудження від завдання болю людям і ніколи не звертає уваги на вид крові чи смерті. {PAWN_pronoun} у чотири рази частіше починає соціальну сварку, ніж інші.</Bloodlust.degreeDatas.bloodlust.description>
+	<BodyPurist.degreeDatas.body_purist.label>тіло пурист</BodyPurist.degreeDatas.body_purist.label>
+	<BodyPurist.degreeDatas.body_purist.description>{PAWN_nameDef} вірить, що людське тіло обмежене не дарма. Для {PAWN_objective} штучні частини тіла та ксеногени є неетичними та огидними.</BodyPurist.degreeDatas.body_purist.description>
+	<Brawler.degreeDatas.brawler.label>боєць</Brawler.degreeDatas.brawler.label>
+	<Brawler.degreeDatas.brawler.description>{PAWN_nameDef} любить битися близько і особисто. Точність {PAWN_possessive} значно підвищується у рукопашному бою, але {PAWN_pronoun} буде дуже нещасним, якщо його попросять носити дальнє зброю.</Brawler.degreeDatas.brawler.description>
+	<Cannibal.degreeDatas.cannibal.label>канібал</Cannibal.degreeDatas.cannibal.label>
+	<Cannibal.degreeDatas.cannibal.description>{PAWN_nameDef} вчили, що їсти людське м’ясо неправильно і жахливо. Але одного разу, давно, {PAWN_pronoun} спробував це... і {PAWN_pronoun} йому сподобалося.</Cannibal.degreeDatas.cannibal.description>
+	<CreepyBreathing.degreeDatas.creepy_breathing.label>моторошне дихання</CreepyBreathing.degreeDatas.creepy_breathing.label>
+	<CreepyBreathing.degreeDatas.creepy_breathing.description>{PAWN_nameDef} постійно важко дихає і постійно потіє. Людям це здається моторошним.</CreepyBreathing.degreeDatas.creepy_breathing.description>
+	<DislikesMen.degreeDatas.misandrist.label>мізандрист</DislikesMen.degreeDatas.misandrist.label>
+	<DislikesMen.degreeDatas.misandrist.description>{PAWN_nameDef} дійсно не любить і не довіряє чоловікам.</DislikesMen.degreeDatas.misandrist.description>
+	<DislikesWomen.degreeDatas.misogynist.label>мізогінний</DislikesWomen.degreeDatas.misogynist.label>
+	<DislikesWomen.degreeDatas.misogynist.description>{PAWN_nameDef} дійсно не любить і не довіряє жінкам.</DislikesWomen.degreeDatas.misogynist.description>
+	<FastLearner.degreeDatas.fast_learner.label>швидко вчиться</FastLearner.degreeDatas.fast_learner.label>
+	<FastLearner.degreeDatas.fast_learner.description>{PAWN_nameDef} має хист до навчання. {PAWN_pronoun} схоплює речі набагато швидше за інших.</FastLearner.degreeDatas.fast_learner.description>
+	<Gay.degreeDatas.gay.label>гей</Gay.degreeDatas.gay.label>
+	<Gay.degreeDatas.gay.description>{PAWN_nameDef} романтично приваблюється до людей своєї статі {PAWN_possessive}.</Gay.degreeDatas.gay.description>
+	<Gourmand.degreeDatas.gourmand.label>гурман</Gourmand.degreeDatas.gourmand.label>
+	<Gourmand.degreeDatas.gourmand.description>Життя {PAWN_nameDef} обертається навколо їжі. {PAWN_pronoun} швидко зголодніє і час від часу буде охоплений бажанням їсти жадібно, навіть коли не голодний.</Gourmand.degreeDatas.gourmand.description>
+	<GreatMemory.degreeDatas.great_memory.label>велика пам'ять</GreatMemory.degreeDatas.great_memory.label>
+	<GreatMemory.degreeDatas.great_memory.description>{PAWN_nameDef} має фантастичну пам’ять на деталі. {PAWN_pronoun} втратить невикористані навички вдвічі повільніше, ніж інші люди.</GreatMemory.degreeDatas.great_memory.description>
+	<Greedy.degreeDatas.greedy.label>жадібний</Greedy.degreeDatas.greedy.label>
+	<Greedy.degreeDatas.greedy.description>{PAWN_nameDef} потрібна справді вражаюча спальня. {PAWN_pronoun} втрачає настрій, якщо {PAWN_pronoun} не отримує те, чого хоче {PAWN_pronoun}.</Greedy.degreeDatas.greedy.description>
+	<Jealous.degreeDatas.jealous.label>ревнивий</Jealous.degreeDatas.jealous.label>
+	<Jealous.degreeDatas.jealous.description>Для {PAWN_nameDef} принизливо мати менш вражаючу спальню, ніж у когось іншого. {PAWN_pronoun} втрачає настрій, якщо будь-який колоніст має більш вражаючу спальню.</Jealous.degreeDatas.jealous.description>
+	<Kind.degreeDatas.kind.label>добрий</Kind.degreeDatas.kind.label>
+	<Kind.degreeDatas.kind.description>{PAWN_nameDef} є надзвичайно приємною та щедрою людиною. {PAWN_pronoun} рідко ображає інших або починає сварки, а інколи може сказати приємні слова, щоб підняти настрій оточуючих {PAWN_objective}. {PAWN_pronoun} також ніколи не судить людей за їхньою зовнішністю.</Kind.degreeDatas.kind.description>
+	<Masochist.degreeDatas.masochist.label>мазохіст</Masochist.degreeDatas.masochist.label>
+	<Masochist.degreeDatas.masochist.description>Для {PAWN_nameDef} є щось захопливе у тому, щоб отримувати травми. {PAWN_pronoun} не знає чому, {PAWN_pronoun} просто по-іншому влаштований.</Masochist.degreeDatas.masochist.description>
+	<NightOwl.degreeDatas.night_owl.label>нічна сова</NightOwl.degreeDatas.night_owl.label>
+	<NightOwl.degreeDatas.night_owl.description>{PAWN_nameDef} любить бути активним вночі і спати вдень.\n\n{PAWN_pronoun} отримає бонус до настрою, якщо буде не спати вночі (23:00-6:00), і втрату настрою, якщо буде не спати вдень (11:00-18:00).\n\n{PAWN_pronoun} не отримує штрафу до настрою за те, що перебуває в темряві.</NightOwl.degreeDatas.night_owl.description>
+	<Nimble.degreeDatas.nimble.label>спритний</Nimble.degreeDatas.nimble.label>
+	<Nimble.degreeDatas.nimble.description>{PAWN_nameDef} має надзвичайний тілесно-руховий інтелект. {PAWN_pronoun}, здається, танцює навколо небезпеки з надприродною грацією.</Nimble.degreeDatas.nimble.description>
+	<Nudist.degreeDatas.nudist.label>нудист</Nudist.degreeDatas.nudist.label>
+	<Nudist.degreeDatas.nudist.description>{PAWN_nameDef} насолоджується відчуттям свободи, яке приходить з оголеністю. {PAWN_pronoun} може носити одяг, але буде щасливішим без нього.</Nudist.degreeDatas.nudist.description>
+	<Psychopath.degreeDatas.psychopath.label>психопат</Psychopath.degreeDatas.psychopath.label>
+	<Psychopath.degreeDatas.psychopath.description>{PAWN_nameDef} не має емпатії. Страждання інших зовсім не турбують {PAWN_objective}. {PAWN_pronoun} не заперечує, якщо інших вбивають, залишають без поховання, саджають у в'язницю або продають у рабство - якщо це не зачіпає {PAWN_objective}. {PAWN_pronoun} також не отримує піднесення настрою від спілкування.</Psychopath.degreeDatas.psychopath.description>
+	<Pyromaniac.degreeDatas.pyromaniac.label>піроман</Pyromaniac.degreeDatas.pyromaniac.label>
+	<Pyromaniac.degreeDatas.pyromaniac.description>{PAWN_nameDef} любить вогонь. {PAWN_pronoun} ніколи не гаситиме пожежі, а інколи буде випадково підпалювати. {PAWN_pronoun} буде щасливий поруч із полум’ям і ще щасливіший, коли тримає запальну зброю.</Pyromaniac.degreeDatas.pyromaniac.description>
+	<QuickSleeper.degreeDatas.quick_sleeper.label>швидко засинає</QuickSleeper.degreeDatas.quick_sleeper.label>
+	<QuickSleeper.degreeDatas.quick_sleeper.description>{PAWN_nameDef} не потребує стільки сну, скільки середня людина. Незалежно від того, чи спить {PAWN_pronoun} на ліжку чи на землі, {PAWN_pronoun} буде повністю відпочившим приблизно за дві третини звичайного часу.</QuickSleeper.degreeDatas.quick_sleeper.description>
+	<SlowLearner.degreeDatas.slow_learner.label>Повільний учень</SlowLearner.degreeDatas.slow_learner.label>
+	<SlowLearner.degreeDatas.slow_learner.description>{PAWN_nameDef} повільно схоплює матеріал. {PAWN_pronoun} навчається значно повільніше за інших.</SlowLearner.degreeDatas.slow_learner.description>
+	<TooSmart.degreeDatas.too_smart.label>занадто розумний</TooSmart.degreeDatas.too_smart.label>
+	<TooSmart.degreeDatas.too_smart.description>{PAWN_nameDef} надто розумний для власного блага {PAWN_possessive}. {PAWN_pronoun} вчиться всьому набагато швидше за інших, але може бути досить ексцентричним.</TooSmart.degreeDatas.too_smart.description>
+	<TorturedArtist.degreeDatas.tortured_artist.label>катований художник</TorturedArtist.degreeDatas.tortured_artist.label>
+	<TorturedArtist.degreeDatas.tortured_artist.description>{PAWN_nameDef} відчуває себе чужим і незрозумілим іншими людьми. {PAWN_pronoun} матиме постійний дебафф настрою, але отримає шанс (50%) на творчий натхнення після психічного зриву.</TorturedArtist.degreeDatas.tortured_artist.description>
+	<TorturedArtist.degreeDatas.tortured_artist.mentalBreakInspirationGainReasonText>Як страждаючий катований художник, [PAWN_nameIndef] відчув натхнення.</TorturedArtist.degreeDatas.tortured_artist.mentalBreakInspirationGainReasonText>
+	<Tough.degreeDatas.tough.label>твердий</Tough.degreeDatas.tough.label>
+	<Tough.degreeDatas.tough.description>{PAWN_nameDef} має товсту шкіру, щільну плоть і міцні кістки. {PAWN_pronoun} отримує значно менше шкоди від тих самих ударів у порівнянні з іншими людьми. {PAWN_pronoun} надзвичайно важко вбити.</Tough.degreeDatas.tough.description>
+	<Transhumanist.degreeDatas.body_modder.label>модифікатор тіла</Transhumanist.degreeDatas.body_modder.label>
+	<Transhumanist.degreeDatas.body_modder.description>{PAWN_nameDef} почувається обмеженим у {PAWN_possessive} кволому людському тілі. {PAWN_pronoun} часто мріє про покращення за допомогою штучних частин тіла або ксеногенетики.</Transhumanist.degreeDatas.body_modder.description>
+	<Undergrounder.degreeDatas.undergrounder.label>підпільник</Undergrounder.degreeDatas.undergrounder.label>
+	<Undergrounder.degreeDatas.undergrounder.description>{PAWN_nameDef} не потребує перебування на відкритому повітрі або світлі. {PAWN_pronoun} ніколи не почуватиметься замкненим або не отримає синдрому «кабіни» і не турбується через темряву. Однак {PAWN_nameDef} почуватиметься нещасним на вулиці.</Undergrounder.degreeDatas.undergrounder.description>
+	<Wimp.degreeDatas.wimp.label>слабак</Wimp.degreeDatas.wimp.label>
+	<Wimp.degreeDatas.wimp.description>{PAWN_nameDef} слабкий і боязкий. Навіть невеликий біль паралізує {PAWN_objective}.</Wimp.degreeDatas.wimp.description>
+</LanguageData>

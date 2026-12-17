@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Plant_Brambles.label>ожина</Plant_Brambles.label>
+	<Plant_Brambles.description>Заплутані, колючі, дерев’янисті пагони, вкриті листям. Шипшина росте кущами і сповільнює рух кожного, хто по ній проходить.</Plant_Brambles.description>
+	<Plant_Bush.label>кущ</Plant_Bush.label>
+	<Plant_Bush.description>Невеликий чагарник. Зазвичай не говорить.</Plant_Bush.description>
+	<Plant_Grass.label>трава</Plant_Grass.label>
+	<Plant_Grass.description>Дика трава. Росте будь-де, де є трохи світла та мінімально родючий ґрунт.</Plant_Grass.description>
+	<Plant_HealrootWild.label>дика цілюща корінь</Plant_HealrootWild.label>
+	<Plant_HealrootWild.description>Повільно зростаюча рослина, яка дає лікарські трави при зборі врожаю.\n\nЦей дикий сорт цілителя витриваліший за домашнього цілителя, але надто складний для вирощування. Його цінують племена в холоднішому кліматі.</Plant_HealrootWild.description>
+	<Plant_TallGrass.label>висока трава</Plant_TallGrass.label>
+	<Plant_TallGrass.description>Дика висока трава. Сповільнює всіх, хто рухається по ній.</Plant_TallGrass.description>
+</LanguageData>

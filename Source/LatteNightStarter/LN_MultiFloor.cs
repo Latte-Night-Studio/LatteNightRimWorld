@@ -1,797 +1,546 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.IO;
+using RimWorld;
+using RimWorld.Planet;
 using UnityEngine;
 using Verse;
 
-// True multi-storey support for RimWorld Alpha 4.
-//
-// Alpha 4 only keeps one Map alive at a time, so every storey is stored as a
-// regular map file under Saves/LN_Floors/<chain>/f<level>.rim.  Stairs move the
-// player's colonists to the requested storey and switch the active map with
-// Application.LoadLevel("Gameplay").
-//
-// The first time a storey is requested, the current map is saved as the floor
-// below, then the in-memory map is stripped down to terrain, roofs, walls and
-// doors and saved as the new storey.  That gives a real upper storey that
-// matches the floor below instead of a fake terrain overlay.
-
-public class Building_LN_Stairs : Building
+namespace LatteNightStarter
 {
-    public string floorChainId = "";
-    public int floorLevel = 0;
-
-    public override void ExposeData()
-    {
-        base.ExposeData();
-        Scribe_Values.LookValue<string>(ref this.floorChainId, "lnFloorChain", "", false);
-        Scribe_Values.LookValue<int>(ref this.floorLevel, "lnFloorLevel", 0, false);
-    }
-
-    public override void SpawnSetup()
-    {
-        base.SpawnSetup();
-        if (string.IsNullOrEmpty(this.floorChainId))
-        {
-            LN_MultiFloor.InitializeStairs(this);
-        }
-    }
-
-    public override IEnumerable<Command> GetCommands()
-    {
-        List<Command> commands = new List<Command>();
-        List<Pawn> nearby = LN_MultiFloor.PawnsNear(this.Position);
-
-        Command_Action up = new Command_Action();
-        up.defaultLabel = Translator.Translate("LN_StairsGoUp");
-        up.defaultDesc = Translator.Translate("LN_StairsGoUpDesc");
-        up.icon = ContentFinder<Texture2D>.Get("UI/Commands/LN_StairsUp", true);
-        up.hotKey = KeyCode.PageUp;
-        up.action = delegate { LN_MultiFloor.TryTravel(this, 1); };
-        if (nearby.Count == 0)
-        {
-            up.disabled = true;
-            up.disabledReason = Translator.Translate("LN_StairsNoPawnsNearby");
-        }
-        commands.Add(up);
-
-        if (this.floorLevel > 0)
-        {
-            Command_Action down = new Command_Action();
-            down.defaultLabel = Translator.Translate("LN_StairsGoDown");
-            down.defaultDesc = Translator.Translate("LN_StairsGoDownDesc");
-            down.icon = ContentFinder<Texture2D>.Get("UI/Commands/LN_StairsDown", true);
-            down.hotKey = KeyCode.PageDown;
-            down.action = delegate { LN_MultiFloor.TryTravel(this, -1); };
-            if (nearby.Count == 0)
-            {
-                down.disabled = true;
-                down.disabledReason = Translator.Translate("LN_StairsNoPawnsNearby");
-            }
-            else if (!LN_MultiFloor.FloorExists(this.floorChainId, this.floorLevel - 1))
-            {
-                down.disabled = true;
-                down.disabledReason = Translator.Translate("LN_StairsLowerFloorMissing");
-            }
-            commands.Add(down);
-        }
-
-        return commands;
-    }
-
-    public override string GetInspectString()
-    {
-        string text = base.GetInspectString();
-        string floorLine = Translator.Translate("LN_StairsInspectFloor",
-            new object[] { this.floorLevel + 1 });
-        if (string.IsNullOrEmpty(text))
-        {
-            return floorLine;
-        }
-        return text + "\n" + floorLine;
-    }
-}
-
-public class LN_MultiFloorMapComponent : MapComponent
-{
-    private int frames;
-
-    // Saved with the map, so a regular save made on an upper storey keeps its
-    // chain and level even when the file name does not encode them.
-    public string chainId = "";
-    public int level = 0;
-
-    public override void ExposeData()
-    {
-        base.ExposeData();
-        Scribe_Values.LookValue<string>(ref this.chainId, "lnFloorChain", "", false);
-        Scribe_Values.LookValue<int>(ref this.level, "lnFloorLevel", 0, false);
-    }
-
-    public override void MapComponentUpdate()
-    {
-        this.frames++;
-        if (this.frames == 2)
-        {
-            LN_MultiFloor.OnMapReady(this);
-        }
-    }
-}
-
-public static class LN_MultiFloor
-{
-    public const string FloorRoot = "LN_Floors";
-    public const float TravelRadius = 8f;
-
-    // Current map context.  Used when the player builds a new staircase on an
-    // upper storey: it joins the same chain and storey number.
-    public static string CurrentChainId = "";
-    public static int CurrentLevel = 0;
-
-    private class PendingTravel
+    /// <summary>
+    /// Real multi-storey support for RimWorld 1.7.
+    ///
+    /// Every storey above the ground is a real pocket map stored inside the
+    /// save. A staircase remembers the chain id and its storey index. The map
+    /// component on each pocket map stores the same pair, so storeys can be
+    /// found after loading a save without relying on file names.
+    /// </summary>
+    public class Building_LN_Stairs : Building
     {
         public string chainId = "";
-        public int level = 0;
-        public IntVec3 stairsCell = IntVec3.Invalid;
-        public List<Pawn> pawns = new List<Pawn>();
-    }
+        public int level;
 
-    private static PendingTravel pending;
+        public int StoreyNumber => level + 1;
 
-    // ------------------------------------------------------------ public API
-
-    public static void InitializeStairs(Building_LN_Stairs stairs)
-    {
-        if (stairs == null)
+        public override void ExposeData()
         {
-            return;
+            base.ExposeData();
+            Scribe_Values.Look(ref chainId, "LN_chainId", "");
+            Scribe_Values.Look(ref level, "LN_level", 0);
         }
 
-        if (CurrentLevel > 0 && !string.IsNullOrEmpty(CurrentChainId))
+        public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {
-            stairs.floorChainId = CurrentChainId;
-            stairs.floorLevel = CurrentLevel;
-        }
-        else
-        {
-            stairs.floorChainId = NewChainId();
-            stairs.floorLevel = 0;
-        }
-
-        try
-        {
-            EnsureChainFolder(stairs.floorChainId);
-            WriteMetadata(stairs.floorChainId, stairs.floorLevel, "created");
-        }
-        catch (Exception e)
-        {
-            Log.Warning("[LN] Could not prepare staircase storage: " + e.Message);
-        }
-    }
-
-    public static List<Pawn> PawnsNear(IntVec3 cell)
-    {
-        List<Pawn> result = new List<Pawn>();
-        Faction colony = Faction.OfColony;
-        if (colony == null)
-        {
-            return result;
-        }
-
-        foreach (Pawn pawn in Find.ListerPawns.AllPawns)
-        {
-            if (pawn == null || pawn.destroyed || !pawn.spawnedInWorld)
+            base.SpawnSetup(map, respawningAfterLoad);
+            if (!chainId.NullOrEmpty())
             {
-                continue;
-            }
-            if (pawn.playerController == null)
-            {
-                continue;
-            }
-            if (pawn.Faction != colony)
-            {
-                continue;
-            }
-            if (!pawn.Position.WithinHorizontalDistanceOf(cell, TravelRadius))
-            {
-                continue;
-            }
-            result.Add(pawn);
-        }
-
-        return result;
-    }
-
-    public static bool FloorExists(string chainId, int level)
-    {
-        if (string.IsNullOrEmpty(chainId) || level < 0)
-        {
-            return false;
-        }
-        try
-        {
-            return File.Exists(FloorFilePath(chainId, level));
-        }
-        catch
-        {
-            return false;
-        }
-    }
-
-    public static void TryTravel(Building_LN_Stairs stairs, int direction)
-    {
-        if (stairs == null || stairs.destroyed || direction == 0)
-        {
-            return;
-        }
-
-        try
-        {
-            Travel(stairs, direction);
-        }
-        catch (Exception e)
-        {
-            Log.Error("[LN] Stair travel failed: " + e);
-            Messages.Message(Translator.Translate("LN_StairsTravelFailed"));
-        }
-    }
-
-    public static void OnMapReady(LN_MultiFloorMapComponent component)
-    {
-        try
-        {
-            if (pending != null)
-            {
-                PendingTravel travel = pending;
-                pending = null;
-
-                CurrentChainId = travel.chainId;
-                CurrentLevel = travel.level;
-                if (component != null)
-                {
-                    component.chainId = travel.chainId;
-                    component.level = travel.level;
-                }
-
-                SpawnTravelers(travel);
-
-                if (travel.stairsCell.IsValid)
-                {
-                    Find.CameraMap.JumpTo(travel.stairsCell);
-                }
-
-                Messages.Message(Translator.Translate("LN_FloorArrived",
-                    new object[] { travel.level + 1 }));
-                Log.Message("[LN] Arrived on floor " + (travel.level + 1)
-                    + " (" + Find.Map.info.fileName + "), travelers=" + travel.pawns.Count);
                 return;
             }
 
-            DetermineContext(component);
+            LN_MultiFloorMapComponent component = map.GetComponent<LN_MultiFloorMapComponent>();
+            if (component != null && !component.chainId.NullOrEmpty())
+            {
+                // A staircase built on an upper storey joins that storey's
+                // chain. It belongs to the same level as the map it stands on.
+                chainId = component.chainId;
+                level = component.level;
+            }
+            else
+            {
+                chainId = LN_MultiFloor.NewChainId();
+                level = 0;
+            }
         }
-        catch (Exception e)
+
+        public override IEnumerable<Gizmo> GetGizmos()
         {
-            Log.Error("[LN] Floor map initialisation failed: " + e);
+            foreach (Gizmo gizmo in base.GetGizmos())
+            {
+                yield return gizmo;
+            }
+
+            bool hasTravellers = LN_MultiFloor.HasTravellersNear(this);
+
+            Command_Action up = new Command_Action
+            {
+                defaultLabel = "LN_StairsGoUp".Translate(),
+                defaultDesc = "LN_StairsGoUpDesc".Translate(),
+                icon = ContentFinder<Texture2D>.Get("UI/Commands/LN_StairsUp"),
+                action = delegate { LN_MultiFloor.TryTravel(this, 1); }
+            };
+            if (!hasTravellers)
+            {
+                up.Disabled = true;
+                up.disabledReason = "LN_StairsNoPawnsNearby".Translate();
+            }
+            yield return up;
+
+            if (level > 0)
+            {
+                Command_Action down = new Command_Action
+                {
+                    defaultLabel = "LN_StairsGoDown".Translate(),
+                    defaultDesc = "LN_StairsGoDownDesc".Translate(),
+                    icon = ContentFinder<Texture2D>.Get("UI/Commands/LN_StairsDown"),
+                    action = delegate { LN_MultiFloor.TryTravel(this, -1); }
+                };
+                if (!hasTravellers)
+                {
+                    down.Disabled = true;
+                    down.disabledReason = "LN_StairsNoPawnsNearby".Translate();
+                }
+                else if (!LN_MultiFloor.HasLowerStorey(Map))
+                {
+                    down.Disabled = true;
+                    down.disabledReason = "LN_StairsLowerFloorMissing".Translate();
+                }
+                yield return down;
+            }
+        }
+
+        public override string GetInspectString()
+        {
+            string text = base.GetInspectString();
+            string line = "LN_StairsInspectFloor".Translate(StoreyNumber);
+            if (text.NullOrEmpty())
+            {
+                return line;
+            }
+            return text + "\n" + line;
         }
     }
 
-    // -------------------------------------------------------------- travel
-
-    private static void Travel(Building_LN_Stairs stairs, int direction)
+    /// <summary>
+    /// Marks a pocket map as a storey and stores its identity. Ground maps
+    /// have an empty chain id, so they are never mistaken for a storey.
+    /// </summary>
+    public class LN_MultiFloorMapComponent : MapComponent
     {
-        string chainId = stairs.floorChainId;
-        int level = stairs.floorLevel;
-        if (string.IsNullOrEmpty(chainId))
+        public string chainId = "";
+        public int level;
+
+        public LN_MultiFloorMapComponent(Map map) : base(map)
         {
-            InitializeStairs(stairs);
-            chainId = stairs.floorChainId;
-            level = stairs.floorLevel;
-        }
-        if (level < 0)
-        {
-            level = 0;
         }
 
-        int targetLevel = level + direction;
-        if (targetLevel < 0)
+        public override void ExposeData()
         {
-            return;
+            base.ExposeData();
+            Scribe_Values.Look(ref chainId, "LN_chainId", "");
+            Scribe_Values.Look(ref level, "LN_level", 0);
         }
-
-        if (direction < 0 && !FloorExists(chainId, targetLevel))
-        {
-            Messages.Message(Translator.Translate("LN_StairsLowerFloorMissing"));
-            return;
-        }
-
-        List<Pawn> travelers = PawnsNear(stairs.Position);
-        if (travelers.Count == 0)
-        {
-            Messages.Message(Translator.Translate("LN_StairsNoPawnsNearby"));
-            return;
-        }
-
-        List<IntVec3> oldPositions = new List<IntVec3>();
-        foreach (Pawn pawn in travelers)
-        {
-            oldPositions.Add(pawn.Position);
-        }
-
-        if (!DetachPawns(travelers))
-        {
-            RespawnPawns(travelers, oldPositions);
-            return;
-        }
-
-        bool targetExists = FloorExists(chainId, targetLevel);
-        try
-        {
-            // Always persist the storey we are leaving before changing levels.
-            SaveMapAs(chainId, level);
-
-            if (!targetExists)
-            {
-                // The new storey starts as a copy of the current map.  Remove
-                // every pawn and everything that would not exist on an upper
-                // storey, then save the cleaned map.  The current map is
-                // disposable here: the storey we are leaving was saved above.
-                DespawnRemainingPawns();
-                PrepareFloorInPlace(chainId, targetLevel, stairs.Position);
-                SaveMapAs(chainId, targetLevel);
-            }
-        }
-        catch (Exception e)
-        {
-            RespawnPawns(travelers, oldPositions);
-            throw e;
-        }
-
-        pending = new PendingTravel();
-        pending.chainId = chainId;
-        pending.level = targetLevel;
-        pending.stairsCell = stairs.Position;
-        pending.pawns = travelers;
-
-        Log.Message("[LN] Travelling from floor " + (level + 1) + " to floor "
-            + (targetLevel + 1) + " of chain " + chainId
-            + " (new floor=" + (!targetExists) + ")");
-
-        MapInitParams.Clear();
-        MapInitParams.mapToLoad = FloorSlot(chainId, targetLevel);
-        Application.LoadLevel("Gameplay");
     }
 
-    private static bool DetachPawns(List<Pawn> pawns)
+    /// <summary>
+    /// The single gen step of LN_StoreyMapGenerator. All actual copying is done
+    /// in extraInitBeforeContentGen, before regions and rooms are built.
+    /// </summary>
+    public class GenStep_LN_Empty : GenStep
     {
-        foreach (Pawn pawn in pawns)
+        public override int SeedPart => 0;
+
+        public override void Generate(Map map, GenStepParams parms)
         {
-            if (pawn == null || pawn.destroyed)
+            // Intentionally empty.
+        }
+    }
+
+    public static class LN_MultiFloor
+    {
+        public const float TravelRadius = 8f;
+        private const string StoreyGeneratorDefName = "LN_StoreyMapGenerator";
+        private const string StairsDefName = "LN_Stairs";
+
+        private static System.Random random = new System.Random();
+
+        public static string NewChainId()
+        {
+            return "ln_" + DateTime.UtcNow.Ticks.ToString("x") + "_" + random.Next(0x1000000).ToString("x6");
+        }
+
+        public static bool HasTravellersNear(Building_LN_Stairs stairs)
+        {
+            return TravellersNear(stairs).Count > 0;
+        }
+
+        public static List<Pawn> TravellersNear(Building_LN_Stairs stairs)
+        {
+            List<Pawn> result = new List<Pawn>();
+            if (stairs == null || stairs.Map == null || !stairs.Spawned)
             {
-                continue;
+                return result;
             }
-            try
+
+            IReadOnlyList<Pawn> spawned = stairs.Map.mapPawns.AllPawnsSpawned;
+            for (int i = 0; i < spawned.Count; i++)
             {
-                if (!pawn.spawnedInWorld)
+                Pawn pawn = spawned[i];
+                if (pawn == null || pawn.Destroyed || !pawn.IsFreeColonist)
                 {
                     continue;
                 }
-                pawn.jobs.StopAll();
-                pawn.DeSpawn();
+                if (!pawn.Position.InHorDistOf(stairs.Position, TravelRadius))
+                {
+                    continue;
+                }
+                result.Add(pawn);
             }
-            catch (Exception e)
+            return result;
+        }
+
+        /// <summary>
+        /// The map directly below this one. PocketMapParent.sourceMap is scribed
+        /// with the world, so this link survives save/load.
+        /// </summary>
+        public static bool HasLowerStorey(Map current)
+        {
+            return LowerStorey(current) != null;
+        }
+
+        public static Map LowerStorey(Map current)
+        {
+            if (current == null || current.IsPocketMap == false)
             {
-                Log.Error("[LN] Could not detach " + pawn + ": " + e);
+                return null;
+            }
+            PocketMapParent parent = current.Parent as PocketMapParent;
+            if (parent == null || parent.sourceMap == null)
+            {
+                return null;
+            }
+            LN_MultiFloorMapComponent sourceComponent = parent.sourceMap.GetComponent<LN_MultiFloorMapComponent>();
+            LN_MultiFloorMapComponent currentComponent = current.GetComponent<LN_MultiFloorMapComponent>();
+            if (currentComponent == null || sourceComponent == null)
+            {
+                return null;
+            }
+            if (sourceComponent.level != currentComponent.level - 1)
+            {
+                return null;
+            }
+            return parent.sourceMap;
+        }
+
+        public static bool TryFindStorey(string chainId, int level, out Map map)
+        {
+            map = null;
+            if (chainId.NullOrEmpty() || level < 0)
+            {
                 return false;
             }
-        }
-        return true;
-    }
-
-    private static void DespawnRemainingPawns()
-    {
-        List<Pawn> remaining = new List<Pawn>(Find.ListerPawns.AllPawns);
-        foreach (Pawn pawn in remaining)
-        {
-            if (pawn == null || pawn.destroyed)
+            for (int i = 0; i < Find.Maps.Count; i++)
             {
-                continue;
+                Map candidate = Find.Maps[i];
+                LN_MultiFloorMapComponent component = candidate.GetComponent<LN_MultiFloorMapComponent>();
+                if (component != null && component.level == level && component.chainId == chainId)
+                {
+                    map = candidate;
+                    return true;
+                }
             }
+            return false;
+        }
+
+        public static void TryTravel(Building_LN_Stairs stairs, int direction)
+        {
+            if (stairs == null || stairs.Destroyed || stairs.Map == null || direction == 0)
+            {
+                return;
+            }
+
             try
             {
-                if (!pawn.spawnedInWorld)
+                Travel(stairs, direction);
+            }
+            catch (Exception exception)
+            {
+                Log.Error("[LN] Storey travel failed: " + exception);
+                Messages.Message("LN_StairsTravelFailed".Translate(), MessageTypeDefOf.NegativeEvent);
+            }
+        }
+
+        private static void Travel(Building_LN_Stairs stairs, int direction)
+        {
+            Map sourceMap = stairs.Map;
+            string chainId = stairs.chainId;
+            int sourceLevel = stairs.level;
+
+            if (chainId.NullOrEmpty())
+            {
+                stairs.SpawnSetup(sourceMap, false);
+                chainId = stairs.chainId;
+                sourceLevel = stairs.level;
+            }
+
+            int targetLevel = sourceLevel + direction;
+            if (targetLevel < 0)
+            {
+                return;
+            }
+
+            Map targetMap;
+            if (direction < 0)
+            {
+                targetMap = LowerStorey(sourceMap);
+                if (targetMap == null)
+                {
+                    Messages.Message("LN_StairsLowerFloorMissing".Translate(), MessageTypeDefOf.RejectInput);
+                    return;
+                }
+            }
+            else if (!TryFindStorey(chainId, targetLevel, out targetMap))
+            {
+                Messages.Message("LN_StairsCreatingStorey".Translate(targetLevel + 1), MessageTypeDefOf.NeutralEvent);
+                targetMap = CreateStorey(stairs, chainId, targetLevel);
+                if (targetMap == null)
+                {
+                    Messages.Message("LN_StairsTravelFailed".Translate(), MessageTypeDefOf.NegativeEvent);
+                    return;
+                }
+            }
+
+            List<Pawn> travellers = TravellersNear(stairs);
+            if (travellers.Count == 0)
+            {
+                Messages.Message("LN_StairsNoPawnsNearby".Translate(), MessageTypeDefOf.RejectInput);
+                return;
+            }
+
+            IntVec3 arrival = stairs.Position;
+            int moved = 0;
+            for (int i = 0; i < travellers.Count; i++)
+            {
+                Pawn pawn = travellers[i];
+                if (pawn == null || pawn.Destroyed || !pawn.Spawned || pawn.Map != sourceMap)
                 {
                     continue;
                 }
-                pawn.jobs.StopAll();
-                pawn.DeSpawn();
+                try
+                {
+                    IntVec3 cell = CellFinder.RandomClosewalkCellNear(arrival, targetMap, 8);
+                    SkipUtility.SkipTo(pawn, cell, targetMap);
+                    moved++;
+                }
+                catch (Exception exception)
+                {
+                    Log.Error("[LN] Could not move " + pawn + " to storey " + (targetLevel + 1) + ": " + exception);
+                }
             }
-            catch (Exception e)
-            {
-                Log.Warning("[LN] Could not remove pawn from floor template: " + e.Message);
-            }
-        }
-    }
 
-    private static void RespawnPawns(List<Pawn> pawns, List<IntVec3> positions)
-    {
-        Faction colony = Faction.OfColony;
-        for (int i = 0; i < pawns.Count; i++)
-        {
-            Pawn pawn = pawns[i];
-            if (pawn == null || pawn.destroyed)
+            if (moved == 0)
             {
-                continue;
+                Messages.Message("LN_StairsTravelFailed".Translate(), MessageTypeDefOf.NegativeEvent);
+                return;
             }
+
+            CameraJumper.TryJump(arrival, targetMap);
+            Messages.Message("LN_FloorArrived".Translate(targetLevel + 1), MessageTypeDefOf.NeutralEvent);
+            Log.Message("[LN] Moved " + moved + " colonist(s) to storey " + (targetLevel + 1) + " of chain " + chainId + ".");
+        }
+
+        private static Map CreateStorey(Building_LN_Stairs stairs, string chainId, int targetLevel)
+        {
+            Map sourceMap = stairs.Map;
+            IntVec3 stairsCell = stairs.Position;
+            MapGeneratorDef generatorDef = DefDatabase<MapGeneratorDef>.GetNamedSilentFail(StoreyGeneratorDefName);
+            if (generatorDef == null)
+            {
+                Log.Error("[LN] MapGeneratorDef " + StoreyGeneratorDefName + " was not found.");
+                return null;
+            }
+
+            PocketMapParent parent = WorldObjectMaker.MakeWorldObject(WorldObjectDefOf.PocketMap) as PocketMapParent;
+            if (parent == null)
+            {
+                Log.Error("[LN] Could not create a PocketMapParent.");
+                return null;
+            }
+
+            parent.sourceMap = sourceMap;
+            parent.mapGenerator = generatorDef;
+
+            Map targetMap = null;
             try
             {
-                if (pawn.spawnedInWorld)
+                targetMap = MapGenerator.GenerateMap(
+                    sourceMap.Size,
+                    parent,
+                    generatorDef,
+                    null,
+                    delegate(Map map) { CopyStorey(sourceMap, map, stairsCell, chainId, targetLevel); },
+                    isPocketMap: true);
+            }
+            catch (Exception exception)
+            {
+                Log.Error("[LN] Storey generation failed: " + exception);
+                if (targetMap != null && Find.Maps.Contains(targetMap))
                 {
-                    continue;
-                }
-                if (colony != null && pawn.Faction != colony)
-                {
-                    pawn.SetFactionDirect(colony);
-                }
-                IntVec3 cell = i < positions.Count ? positions[i] : pawn.Position;
-                GenSpawn.Spawn(pawn, cell, IntRot.north);
-            }
-            catch (Exception e)
-            {
-                Log.Error("[LN] Could not return " + pawn + " to the old floor: " + e);
-            }
-        }
-    }
-
-    private static void SpawnTravelers(PendingTravel travel)
-    {
-        if (travel == null)
-        {
-            return;
-        }
-
-        Faction colony = Faction.OfColony;
-        int spawned = 0;
-        foreach (Pawn pawn in travel.pawns)
-        {
-            if (pawn == null || pawn.destroyed)
-            {
-                continue;
-            }
-            try
-            {
-                if (colony != null && pawn.Faction != colony)
-                {
-                    pawn.SetFactionDirect(colony);
-                }
-                IntVec3 cell = FindSpawnCell(travel.stairsCell);
-                GenSpawn.Spawn(pawn, cell, IntRot.north);
-                spawned++;
-            }
-            catch (Exception e)
-            {
-                Log.Error("[LN] Could not spawn " + pawn + " on the new floor: " + e);
-            }
-        }
-        Log.Message("[LN] Spawned " + spawned + " traveler(s) near " + travel.stairsCell);
-    }
-
-    private static IntVec3 FindSpawnCell(IntVec3 center)
-    {
-        Map map = Find.Map;
-        IntVec3 size = map.info.Size;
-
-        for (int radius = 0; radius <= 12; radius++)
-        {
-            for (int dx = -radius; dx <= radius; dx++)
-            {
-                for (int dz = -radius; dz <= radius; dz++)
-                {
-                    if (radius > 0 && Math.Abs(dx) != radius && Math.Abs(dz) != radius)
+                    try
                     {
-                        continue;
+                        Current.Game.DeinitAndRemoveMap(targetMap, false);
                     }
-                    int x = center.x + dx;
-                    int z = center.z + dz;
-                    if (x < 0 || z < 0 || x >= size.x || z >= size.z)
+                    catch (Exception cleanupException)
                     {
-                        continue;
+                        Log.Error("[LN] Could not clean up a failed storey map: " + cleanupException);
                     }
+                }
+                return null;
+            }
+
+            Find.World.pocketMaps.Add(parent);
+            return targetMap;
+        }
+
+        private static void CopyStorey(Map sourceMap, Map targetMap, IntVec3 stairsCell, string chainId, int targetLevel)
+        {
+            LN_MultiFloorMapComponent component = targetMap.GetComponent<LN_MultiFloorMapComponent>();
+            if (component != null)
+            {
+                component.chainId = chainId;
+                component.level = targetLevel;
+            }
+
+            CopyTerrainAndRoofs(sourceMap, targetMap);
+            CopyStructure(sourceMap, targetMap);
+            SpawnStairs(targetMap, stairsCell, chainId, targetLevel);
+        }
+
+        private static void CopyTerrainAndRoofs(Map sourceMap, Map targetMap)
+        {
+            for (int z = 0; z < sourceMap.Size.z; z++)
+            {
+                for (int x = 0; x < sourceMap.Size.x; x++)
+                {
                     IntVec3 cell = new IntVec3(x, 0, z);
-                    if (!map.pathGrid.Walkable(cell))
+                    int index = sourceMap.cellIndices.CellToIndex(cell);
+
+                    TerrainDef top = sourceMap.terrainGrid.topGrid[index];
+                    TerrainDef foundation = sourceMap.terrainGrid.foundationGrid[index];
+                    TerrainDef under = sourceMap.terrainGrid.UnderTerrainAt(index);
+                    ColorDef color = sourceMap.terrainGrid.colorGrid[index];
+
+                    try
                     {
-                        continue;
+                        // Foundation first: SetFoundation refuses cells that
+                        // already have an under-terrain. SetUnderTerrain does
+                        // not perform that check, so a bridge over water can
+                        // be rebuilt in this order.
+                        if (foundation != null)
+                        {
+                            targetMap.terrainGrid.SetFoundation(cell, foundation);
+                        }
+                        if (under != null)
+                        {
+                            targetMap.terrainGrid.SetUnderTerrain(cell, under);
+                        }
+                        if (top != null && !top.isFoundation)
+                        {
+                            targetMap.terrainGrid.SetTerrain(cell, top);
+                        }
+                        if (color != null)
+                        {
+                            targetMap.terrainGrid.SetTerrainColor(cell, color);
+                        }
+
+                        RoofDef roof = sourceMap.roofGrid.RoofAt(cell);
+                        if (roof != null)
+                        {
+                            targetMap.roofGrid.SetRoof(cell, roof);
+                        }
                     }
-                    if (CellHasPawn(cell))
+                    catch (Exception exception)
                     {
-                        continue;
+                        Log.Warning("[LN] Could not copy terrain at " + cell + ": " + exception.Message);
                     }
-                    return cell;
                 }
             }
         }
 
-        return center;
-    }
-
-    private static bool CellHasPawn(IntVec3 cell)
-    {
-        foreach (Thing thing in Find.Map.thingGrid.ThingsListAt(cell))
+        private static void CopyStructure(Map sourceMap, Map targetMap)
         {
-            if (thing is Pawn)
+            List<Thing> structures = new List<Thing>();
+            List<Thing> allThings = sourceMap.listerThings.AllThings;
+            for (int i = 0; i < allThings.Count; i++)
+            {
+                Thing thing = allThings[i];
+                if (thing == null || thing.Destroyed || !thing.Spawned)
+                {
+                    continue;
+                }
+                if (ShouldCopyStructure(thing))
+                {
+                    structures.Add(thing);
+                }
+            }
+
+            int copied = 0;
+            for (int i = 0; i < structures.Count; i++)
+            {
+                Thing source = structures[i];
+                try
+                {
+                    Thing made = ThingMaker.MakeThing(source.def, source.Stuff);
+                    if (source.def.useHitPoints)
+                    {
+                        made.HitPoints = source.HitPoints;
+                    }
+                    GenSpawn.Spawn(made, source.Position, targetMap, source.Rotation);
+                    copied++;
+                }
+                catch (Exception exception)
+                {
+                    Log.Warning("[LN] Could not copy " + source + ": " + exception.Message);
+                }
+            }
+            Log.Message("[LN] Copied " + copied + " wall/door structure(s) to the new storey.");
+        }
+
+        private static bool ShouldCopyStructure(Thing thing)
+        {
+            if (thing is Building_Door)
             {
                 return true;
             }
-        }
-        return false;
-    }
-
-    // ------------------------------------------------------- floor creation
-
-    private static void PrepareFloorInPlace(string chainId, int level, IntVec3 stairsCell)
-    {
-        Map map = Find.Map;
-        bool wasGenerating = map.generating;
-        map.generating = true;
-        try
-        {
-            StripNonStructure();
-            ClearDesignations();
-            ClearZones();
-            SpawnStairs(chainId, level, stairsCell);
-
-            RegionAndRoomUpdater.RebuildAllRegions();
-            map.pathGrid.RecalculateAllPerceivedPathCosts();
-            map.mapDrawer.RegenerateEverythingNow();
-
-            Log.Message("[LN] Prepared new floor " + (level + 1)
-                + " of chain " + chainId);
-        }
-        finally
-        {
-            map.generating = wasGenerating;
-        }
-    }
-
-    private static void StripNonStructure()
-    {
-        List<Thing> doomed = new List<Thing>();
-        foreach (Thing thing in Find.ListerThings.AllThings)
-        {
-            if (thing == null || thing.destroyed)
+            if (thing.def == null)
             {
-                continue;
+                return false;
             }
-            if (thing is Pawn)
+            if (thing.def.IsWall)
             {
-                continue;
+                return true;
             }
-            if (thing is Building_Door)
+            if (thing.def.holdsRoof)
             {
-                continue;
+                return true;
+            }
+            return thing.def.building != null && thing.def.building.isNaturalRock;
+        }
+
+        private static void SpawnStairs(Map map, IntVec3 cell, string chainId, int level)
+        {
+            if (!cell.InBounds(map))
+            {
+                Log.Error("[LN] Stairs cell " + cell + " is outside the new storey map.");
+                return;
             }
 
-            EntityType type = thing.def.eType;
-            if (type == EntityType.Wall || type == EntityType.Door)
+            ThingDef stairsDef = DefDatabase<ThingDef>.GetNamedSilentFail(StairsDefName);
+            if (stairsDef == null)
             {
-                continue;
+                Log.Error("[LN] ThingDef " + StairsDefName + " was not found.");
+                return;
             }
 
-            doomed.Add(thing);
-        }
-
-        foreach (Thing thing in doomed)
-        {
-            if (thing == null || thing.destroyed)
+            Building_LN_Stairs stairs = ThingMaker.MakeThing(stairsDef) as Building_LN_Stairs;
+            if (stairs == null)
             {
-                continue;
+                Log.Error("[LN] " + StairsDefName + " does not use Building_LN_Stairs.");
+                return;
             }
-            try
-            {
-                thing.Destroy(DestroyMode.Vanish);
-            }
-            catch (Exception e)
-            {
-                Log.Warning("[LN] Could not remove " + thing + " from the new floor: " + e.Message);
-            }
+
+            stairs.chainId = chainId;
+            stairs.level = level;
+            GenSpawn.Spawn(stairs, cell, map, Rot4.North);
         }
-
-        Log.Message("[LN] Stripped " + doomed.Count + " non-structural thing(s) from the new floor");
-    }
-
-    private static void ClearDesignations()
-    {
-        List<Designation> designations = new List<Designation>(Find.DesignationManager.allDesignations);
-        foreach (Designation designation in designations)
-        {
-            try
-            {
-                Find.DesignationManager.RemoveDesignation(designation);
-            }
-            catch
-            {
-            }
-        }
-    }
-
-    private static void ClearZones()
-    {
-        List<Zone> zones = new List<Zone>(Find.ZoneManager.ZonesOfType<Zone>());
-        foreach (Zone zone in zones)
-        {
-            try
-            {
-                Find.ZoneManager.DeregisterZone(zone);
-            }
-            catch
-            {
-            }
-        }
-    }
-
-    private static void SpawnStairs(string chainId, int level, IntVec3 cell)
-    {
-        ThingDef def = ThingDef.Named("LN_Stairs");
-        if (def == null)
-        {
-            Log.Error("[LN] ThingDef LN_Stairs was not found.");
-            return;
-        }
-
-        Thing thing = ThingMaker.MakeThing(def);
-        Building_LN_Stairs stairs = thing as Building_LN_Stairs;
-        if (stairs == null)
-        {
-            Log.Error("[LN] LN_Stairs does not use Building_LN_Stairs.");
-            return;
-        }
-
-        stairs.floorChainId = chainId;
-        stairs.floorLevel = level;
-        Faction colony = Faction.OfColony;
-        if (colony != null)
-        {
-            stairs.SetFactionDirect(colony);
-        }
-        GenSpawn.Spawn(stairs, cell, IntRot.north);
-    }
-
-    // ---------------------------------------------------------- persistence
-
-    private static string NewChainId()
-    {
-        return "lnf_" + Guid.NewGuid().ToString("N").Substring(0, 8);
-    }
-
-    private static string ChainFolder(string chainId)
-    {
-        string root = Path.Combine(GenFilePaths.SaveGamesFolderPath, FloorRoot);
-        return Path.Combine(root, chainId);
-    }
-
-    private static string FloorSlot(string chainId, int level)
-    {
-        return FloorRoot + "/" + chainId + "/f" + level.ToString();
-    }
-
-    private static string FloorFilePath(string chainId, int level)
-    {
-        return GenFilePaths.FilePathForSavegame(FloorSlot(chainId, level));
-    }
-
-    private static void EnsureChainFolder(string chainId)
-    {
-        Directory.CreateDirectory(ChainFolder(chainId));
-    }
-
-    private static void SaveMapAs(string chainId, int level)
-    {
-        EnsureChainFolder(chainId);
-
-        // Keep the saved map's own context in sync with the file it is written
-        // to, so a floor file can be loaded on its own and still knows which
-        // chain and storey it belongs to.
-        LN_MultiFloorMapComponent component = Find.Map.GetComponent<LN_MultiFloorMapComponent>();
-        if (component != null)
-        {
-            component.chainId = chainId;
-            component.level = level;
-        }
-
-        MapSaver.SaveToFile(Find.Map, FloorSlot(chainId, level));
-        WriteMetadata(chainId, level, "saved");
-    }
-
-    private static void WriteMetadata(string chainId, int level, string action)
-    {
-        try
-        {
-            string path = Path.Combine(ChainFolder(chainId), "meta.txt");
-            string line = DateTime.UtcNow.ToString("yyyy-MM-dd HH:mm:ss")
-                + " | " + action
-                + " | level=" + level
-                + " | map=" + FloorSlot(chainId, level)
-                + Environment.NewLine;
-            File.AppendAllText(path, line);
-        }
-        catch (Exception e)
-        {
-            Log.Warning("[LN] Could not write floor metadata: " + e.Message);
-        }
-    }
-
-    // ------------------------------------------------------------- context
-
-    private static void DetermineContext(LN_MultiFloorMapComponent component)
-    {
-        CurrentChainId = "";
-        CurrentLevel = 0;
-
-        Map map = Find.Map;
-        if (map == null || map.info == null)
-        {
-            return;
-        }
-
-        string chainId;
-        int level;
-        if (TryParseFloorName(map.info.fileName, out chainId, out level))
-        {
-            CurrentChainId = chainId;
-            CurrentLevel = level;
-        }
-        else if (component != null && !string.IsNullOrEmpty(component.chainId))
-        {
-            CurrentChainId = component.chainId;
-            CurrentLevel = component.level;
-        }
-        else
-        {
-            foreach (Thing thing in Find.ListerThings.AllThings)
-            {
-                Building_LN_Stairs stairs = thing as Building_LN_Stairs;
-                if (stairs != null && !string.IsNullOrEmpty(stairs.floorChainId))
-                {
-                    CurrentChainId = stairs.floorChainId;
-                    CurrentLevel = stairs.floorLevel;
-                    break;
-                }
-            }
-        }
-
-        if (component != null)
-        {
-            component.chainId = CurrentChainId;
-            component.level = CurrentLevel;
-        }
-    }
-
-    private static bool TryParseFloorName(string mapName, out string chainId, out int level)
-    {
-        chainId = "";
-        level = 0;
-        if (string.IsNullOrEmpty(mapName))
-        {
-            return false;
-        }
-
-        string[] parts = mapName.Replace('\\', '/').Split('/');
-        if (parts.Length != 3 || parts[0] != FloorRoot)
-        {
-            return false;
-        }
-        if (!parts[2].StartsWith("f"))
-        {
-            return false;
-        }
-
-        int parsed;
-        if (!int.TryParse(parts[2].Substring(1), out parsed))
-        {
-            return false;
-        }
-
-        chainId = parts[1];
-        level = parsed;
-        return true;
     }
 }

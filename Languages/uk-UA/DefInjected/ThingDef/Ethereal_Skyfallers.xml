@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<CrashedShipPartIncoming.label>частина розбитого корабля (наближається)</CrashedShipPartIncoming.label>
+	<DropPodIncoming.label>десантна капсула (наближається)</DropPodIncoming.label>
+	<DropPodIncomingMechanoidRapid.label>десантна капсула (наближається)</DropPodIncomingMechanoidRapid.label>
+	<DropPodLeaving.label>десантна капсула (залишає)</DropPodLeaving.label>
+	<FlyerArrival.label>літаюча істота</FlyerArrival.label>
+	<FlyerLeaving.label>літаюча істота</FlyerLeaving.label>
+	<MeteoriteCraterIncoming.label>метеорит (наближається)</MeteoriteCraterIncoming.label>
+	<MeteoriteIncoming.label>метеорит (наближається)</MeteoriteIncoming.label>
+	<ShipChunkIncoming.label>фрагмент корабля (наближається)</ShipChunkIncoming.label>
+	<ShipChunkIncoming_SmallExplosion.label>фрагмент корабля (наближається)</ShipChunkIncoming_SmallExplosion.label>
+	<ShuttleCrashing.label>шатл (завалюється)</ShuttleCrashing.label>
+</LanguageData>

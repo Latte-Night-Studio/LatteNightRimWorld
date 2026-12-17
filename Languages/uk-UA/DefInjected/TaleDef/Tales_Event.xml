@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<CollapseDodged.label>уникання обвалу</CollapseDodged.label>
+	<CollapseDodged.rulePack.rulesStrings>
+		<li>tale_noun-&gt;[PAWN_nameDef] ухиляючись від обвалу</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] майже розчавлений падаючими предметами</li>
+		<li>image-&gt;[PAWN_nameFull] стрибає вбік від обвалу уламків [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] ледь уникнув обвалу [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] ухиляючись від падаючої стелі [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] уникає неминучої смерті від падаючого каменю [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;який зникає за завісою уламків і пилу</li>
+		<li>circumstance_phrase-&gt;який розбиває все під собою</li>
+		<li>circumstance_phrase-&gt;який вражає неймовірною силою</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] пітніє від напруження.</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] виглядає наляканим.</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] подряпаний і кровоточить.</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] втратив [PAWN_possessive] рівновагу.</li>
+	</CollapseDodged.rulePack.rulesStrings>
+	<LaunchedShip.label>запущений корабель</LaunchedShip.label>
+	<LaunchedShip.rulePack.rulesStrings>
+		<li>tale_noun-&gt;[PAWN_nameDef] втеча з планети</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] зліт у космічному кораблі</li>
+		<li>image-&gt;[PAWN_nameFull] запуск у напрямку до зірок [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] мчить у небеса [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] розганяється до швидкості втечі [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] керує ракетою [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;перед [TerrainFeature]</li>
+		<li>circumstance_phrase-&gt;з неймовірною силою</li>
+		<li>circumstance_phrase-&gt;у хмарі пилу та каменів</li>
+		<li>circumstance_phrase-&gt;з драматичним запуском ракет</li>
+		<li>circumstance_phrase-&gt;у точному зльоті</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] зосереджено керує органами управління.</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] має [PAWN_possessive] закриті очі та виглядає впевнено.</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] спить, [PAWN_possessive] очі спокійно закриті.</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] усміхається з зловісною радістю.</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun], здається, повністю контролює ситуацію.</li>
+		<li>desc_sentence-&gt;По борту корабля тягнеться слід полум’я.</li>
+		<li>desc_sentence-&gt;Поблизу [Animal] дивиться вгору, переляканий.</li>
+		<li>desc_sentence-&gt;[Animal] тікає з платформи в страху.</li>
+		<li>desc_sentence-&gt;На задньому плані [TerrainFeature].</li>
+		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає здалеку.</li>
+	</LaunchedShip.rulePack.rulesStrings>
+	<SocialFight.label>соціальна бійка</SocialFight.label>
+	<SocialFight.rulePack.rulesStrings>
+		<li>tale_noun-&gt;[INITIATOR_nameDef] [fight_name_present] [RESPONDER_nameDef]</li>
+		<li>image-&gt;[INITIATOR_nameFull] ображає [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[INITIATOR_nameFull] дражнить [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[INITIATOR_nameFull] загрожує [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[INITIATOR_nameFull] залякує [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[INITIATOR_nameFull] атакує [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[INITIATOR_nameFull] нападає [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[INITIATOR_nameFull] б’є [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[INITIATOR_nameFull] штовхає [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[INITIATOR_nameFull] відступає від [RESPONDER_nameFull] [circumstance_group]</li>
+		<li>fight_name_present-&gt;нападає</li>
+		<li>fight_name_present-&gt;атакує</li>
+		<li>fight_name_present-&gt;б’ється</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] ображає [INITIATOR_objective]</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] насміхається [INITIATOR_objective]</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] загрожує [INITIATOR_objective]</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] залякує [INITIATOR_objective]</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] атакує [INITIATOR_objective]</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] нападає [INITIATOR_objective]</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] б’є [INITIATOR_objective]</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] штовхає [INITIATOR_objective]</li>
+		<li>circumstance_phrase-&gt;поки [RESPONDER_nameDef] відступає від [INITIATOR_objective]</li>
+		<li>desc_sentence-&gt;[target] виглядає без каяття.</li>
+		<li>desc_sentence-&gt;[target] сповнений пристрасної люті.</li>
+		<li>desc_sentence-&gt;[target] не має емоцій або виразу обличчя.</li>
+		<li>desc_sentence-&gt;[target] тіло покрите [Gore].</li>
+		<li>desc_sentence-&gt;[target] кричить люто.</li>
+		<li>desc_sentence-&gt;[target] явно поранений.</li>
+		<li>desc_sentence-&gt;[target] очі світяться [Color].</li>
+		<li>target-&gt;[INITIATOR_nameDef]</li>
+		<li>target-&gt;[RESPONDER_nameDef]</li>
+	</SocialFight.rulePack.rulesStrings>
+</LanguageData>

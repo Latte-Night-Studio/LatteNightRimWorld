@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ArtDescription_Furniture.rulePack.rulesStrings>
+		<li>physical_description_root-&gt;Це на меблях вигравірувано [depiction] або [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Ці меблі мають [depiction] або [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Гравірування на цих меблях [depicts] [image]. [desc_sentence_group]</li>
+	</ArtDescription_Furniture.rulePack.rulesStrings>
+	<ArtDescription_SarcophagusPlate.rulePack.rulesStrings>
+		<li>physical_description_root-&gt;На саркофазі вигравірувано [depiction] або [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Саркофаг має [depiction] або [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;На саркофазі вигравірувано [depiction] або [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Гравюра на цьому саркофазі [depicts] [image]. [desc_sentence_group]</li>
+	</ArtDescription_SarcophagusPlate.rulePack.rulesStrings>
+	<ArtDescription_Sculpture.rulePack.rulesStrings>
+		<li>physical_description_root-&gt;Цей [sculpture] [depicts] [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Цей [sculpture] має [depiction] [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;На цьому [sculpture] є [depiction] [image]. [desc_sentence_group]</li>
+		<li>sculpture-&gt;скульптура</li>
+		<li>sculpture-&gt;робот</li>
+		<li>sculpture-&gt;деталь</li>
+		<li>sculpture-&gt;різьблення</li>
+	</ArtDescription_Sculpture.rulePack.rulesStrings>
+	<ArtDescription_WeaponGun.rulePack.rulesStrings>
+		<li>physical_description_root-&gt;На цій зброї вигравірувано [depiction] [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Ця зброя має [depiction] або [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Гравірування на цій зброї [depicts] [image]. [desc_sentence_group]</li>
+	</ArtDescription_WeaponGun.rulePack.rulesStrings>
+	<ArtDescription_WeaponMelee.rulePack.rulesStrings>
+		<li>physical_description_root-&gt;На цій зброї вигравірувано [depiction] або [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Ця зброя має [depiction] або [image]. [desc_sentence_group]</li>
+		<li>physical_description_root-&gt;Гравірування на цій зброї [depicts] [image]. [desc_sentence_group]</li>
+	</ArtDescription_WeaponMelee.rulePack.rulesStrings>
+</LanguageData>

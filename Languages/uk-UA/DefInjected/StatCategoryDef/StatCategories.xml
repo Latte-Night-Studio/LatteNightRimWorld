@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Ability.label>Здібність</Ability.label>
+	<AnimalProductivity.label>тваринна продуктивність</AnimalProductivity.label>
+	<Animals.label>тварина</Animals.label>
+	<Apparel.label>Одяг</Apparel.label>
+	<Basics.label>Основні відомості</Basics.label>
+	<BasicsImportant.label>Основні відомості</BasicsImportant.label>
+	<BasicsNonPawn.label>Основні відомості</BasicsNonPawn.label>
+	<BasicsNonPawnImportant.label>Основні відомості</BasicsNonPawnImportant.label>
+	<BasicsPawn.label>Основні відомості</BasicsPawn.label>
+	<BasicsPawnImportant.label>Основні відомості</BasicsPawnImportant.label>
+	<Building.label>Будівля</Building.label>
+	<CapacityEffects.label>ефекти</CapacityEffects.label>
+	<Drug.label>Наркотик</Drug.label>
+	<DrugAddiction.label>наркотична залежність</DrugAddiction.label>
+	<EquippedStatOffsets.label>Компенсації при екіпіровці</EquippedStatOffsets.label>
+	<Genetics.label>Генетика</Genetics.label>
+	<Implant.label>Імплантат</Implant.label>
+	<Mechanoid.label>Механоїд</Mechanoid.label>
+	<Meditation.label>Медитація</Meditation.label>
+	<PawnCombat.label>Бій</PawnCombat.label>
+	<PawnFood.label>Їжа</PawnFood.label>
+	<PawnHealth.label>Здоров'я</PawnHealth.label>
+	<PawnMisc.label>Різне</PawnMisc.label>
+	<PawnPsyfocus.label>Психофокус</PawnPsyfocus.label>
+	<PawnResistances.label>Стійкості та чутливості</PawnResistances.label>
+	<PawnSocial.label>Соціальні</PawnSocial.label>
+	<PawnWork.label>Робота</PawnWork.label>
+	<Source.label>джерело контенту</Source.label>
+	<StuffOfEquipmentStatFactors.label>Множники, коли обладнання зроблено з цього</StuffOfEquipmentStatFactors.label>
+	<StuffStatFactors.label>Множники, коли зроблено з цього</StuffStatFactors.label>
+	<StuffStatOffsets.label>Зміщення, коли зроблено з цього</StuffStatOffsets.label>
+	<Surgery.label>Хірургічний</Surgery.label>
+	<Terrain.label>терен</Terrain.label>
+	<Weapon.label>Зброя</Weapon.label>
+	<Weapon_Melee.label>Зброя (ближній бій)</Weapon_Melee.label>
+	<Weapon_Ranged.label>Зброя (дальній бій)</Weapon_Ranged.label>
+</LanguageData>

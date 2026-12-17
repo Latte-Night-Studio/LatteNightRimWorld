@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Accept.label>прийняти</Accept.label>
+	<Cancel.label>скасувати</Cancel.label>
+	<Command_ColonistDraft.label>чернетка</Command_ColonistDraft.label>
+	<Command_ItemForbid.label>перемикати заборонено</Command_ItemForbid.label>
+	<Command_TogglePower.label>перемикати потужність</Command_TogglePower.label>
+	<Designator_Cancel.label>скасувати</Designator_Cancel.label>
+	<Designator_Deconstruct.label>деконструювати</Designator_Deconstruct.label>
+	<Designator_NextDrawStyle.label>наступний стиль розіграшу</Designator_NextDrawStyle.label>
+	<Designator_PreviousDrawStyle.label>попередній стиль розіграшу</Designator_PreviousDrawStyle.label>
+	<Designator_RotateLeft.label>обертати вліво</Designator_RotateLeft.label>
+	<Designator_RotateRight.label>повернути вправо</Designator_RotateRight.label>
+	<Designator_ShapeSnap.label>примусово встановити квадратні розміри</Designator_ShapeSnap.label>
+	<Dev_ChangeSelectedDebugAction.label>змінити вибрану дію налагодження</Dev_ChangeSelectedDebugAction.label>
+	<Dev_TickOnce.label>поставити галочку один раз</Dev_TickOnce.label>
+	<Dev_ToggleDebugActionsMenu.label>перемикання меню дій налагодження</Dev_ToggleDebugActionsMenu.label>
+	<Dev_ToggleDebugInspector.label>перемикання інспектора налагодження</Dev_ToggleDebugInspector.label>
+	<Dev_ToggleDebugLog.label>перемикання журналу налагодження</Dev_ToggleDebugLog.label>
+	<Dev_ToggleDebugLogMenu.label>перемикання меню журналу налагодження</Dev_ToggleDebugLogMenu.label>
+	<Dev_ToggleDebugSettingsMenu.label>перемикання меню налаштувань налагодження</Dev_ToggleDebugSettingsMenu.label>
+	<Dev_ToggleDevPalette.label>перемикання палітри розробника</Dev_ToggleDevPalette.label>
+	<Dev_ToggleGodMode.label>перемикання режиму бога</Dev_ToggleGodMode.label>
+	<MapDolly_Down.label>перемикання вниз</MapDolly_Down.label>
+	<MapDolly_Left.label>перемикання ліворуч</MapDolly_Left.label>
+	<MapDolly_Right.label>перемикання праворуч</MapDolly_Right.label>
+	<MapDolly_Up.label>перемикання вгору</MapDolly_Up.label>
+	<MapZoom_In.label>збільшити</MapZoom_In.label>
+	<MapZoom_Out.label>зменшити</MapZoom_Out.label>
+	<Misc1.label>Інше 1</Misc1.label>
+	<Misc10.label>Інше 10</Misc10.label>
+	<Misc11.label>Інше 11</Misc11.label>
+	<Misc12.label>Інше 12</Misc12.label>
+	<Misc2.label>Інше 2</Misc2.label>
+	<Misc3.label>Інше 3</Misc3.label>
+	<Misc4.label>Інше 4</Misc4.label>
+	<Misc5.label>Інше 5</Misc5.label>
+	<Misc6.label>Інше 6</Misc6.label>
+	<Misc7.label>Інше 7</Misc7.label>
+	<Misc8.label>Інше 8</Misc8.label>
+	<Misc9.label>Інше 9</Misc9.label>
+	<ModifierIncrement_100x.label>збільшення 100x</ModifierIncrement_100x.label>
+	<ModifierIncrement_10x.label>збільшення 10x</ModifierIncrement_10x.label>
+	<NextColonist.label>наступний колоніст</NextColonist.label>
+	<OpenMapSearch.label>відкрити вікно пошуку</OpenMapSearch.label>
+	<PreviousColonist.label>попередній колоніст</PreviousColonist.label>
+	<QueueOrder.label>порядок черги</QueueOrder.label>
+	<SelectNextInCell.label>вибрати наступний у комірці</SelectNextInCell.label>
+	<ShowCellInspector.label>показати інспектор клітинки</ShowCellInspector.label>
+	<ShowEyedropper.label>показати піпетку</ShowEyedropper.label>
+	<TakeScreenshot.label>взяти знімок екрана</TakeScreenshot.label>
+	<TimeSpeed_Fast.label>швидкість гри: Швидко</TimeSpeed_Fast.label>
+	<TimeSpeed_Faster.label>швидкість гри: Швидше</TimeSpeed_Faster.label>
+	<TimeSpeed_Normal.label>швидкість гри: Нормальна</TimeSpeed_Normal.label>
+	<TimeSpeed_Slower.label>швидкість гри: Повільніше</TimeSpeed_Slower.label>
+	<TimeSpeed_Superfast.label>швидкість гри: Надшвидка</TimeSpeed_Superfast.label>
+	<TimeSpeed_Ultrafast.label>Швидкість гри: надшвидка (налагодження)</TimeSpeed_Ultrafast.label>
+	<ToggleBeautyDisplay.label>перемикати відображення краси</ToggleBeautyDisplay.label>
+	<TogglePause.label>пауза/відновити гру</TogglePause.label>
+	<ToggleRoomStatsDisplay.label>перемикати відображення статистики кімнат</ToggleRoomStatsDisplay.label>
+	<ToggleScreenshotMode.label>перемикати режим знімка екрана</ToggleScreenshotMode.label>
+</LanguageData>

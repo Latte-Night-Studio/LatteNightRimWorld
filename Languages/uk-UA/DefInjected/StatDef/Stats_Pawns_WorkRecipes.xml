@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ButcheryFleshEfficiency.label>ефективність м'ясопереробки</ButcheryFleshEfficiency.label>
+	<ButcheryFleshEfficiency.description>Кількість м’яса, отриманого при забої тварин.\n\nФактична кількість також залежить від розміру тварини.</ButcheryFleshEfficiency.description>
+	<ButcheryFleshSpeed.label>швидкість забою</ButcheryFleshSpeed.label>
+	<ButcheryFleshSpeed.description>Швидкість, з якою ця людина заколює істот із плоті.</ButcheryFleshSpeed.description>
+	<ButcheryMechanoidEfficiency.label>ефективність розривання механоїда</ButcheryMechanoidEfficiency.label>
+	<ButcheryMechanoidEfficiency.description>Кількість матеріалів, що виходить, коли ця особа подрібнює мертвого механоїда на ресурси.\n\nФактична кількість також залежить від розміру механоїда.</ButcheryMechanoidEfficiency.description>
+	<ButcheryMechanoidSpeed.label>швидкість подрібнення механоїда</ButcheryMechanoidSpeed.label>
+	<ButcheryMechanoidSpeed.description>Швидкість, з якою ця людина може розрізати механоїда на ресурси.</ButcheryMechanoidSpeed.description>
+	<CookSpeed.label>швидкість приготування</CookSpeed.label>
+	<CookSpeed.description>Швидкість, з якою ця людина готує страви.</CookSpeed.description>
+	<DrugCookingSpeed.label>швидкість приготування наркотиків</DrugCookingSpeed.label>
+	<DrugCookingSpeed.description>Швидкість, з якою ця людина варить пиво та чай або виготовляє прості лікарські продукти, такі як сигарети зі смокліфа.</DrugCookingSpeed.description>
+	<DrugSynthesisSpeed.label>швидкість синтезу наркотиків</DrugSynthesisSpeed.label>
+	<DrugSynthesisSpeed.description>Як швидко цей персонаж синтезує складні хімічні ліки.</DrugSynthesisSpeed.description>
+	<FoodPoisonChance.label>імовірність харчової отрути</FoodPoisonChance.label>
+	<FoodPoisonChance.description>Ймовірність того, що цей персонаж ненавмисно отруїть приготовану ними страву.\n\nКожен, хто з'їсть таку отруєну страву, тимчасово відчує біль, слабкість і блювання.</FoodPoisonChance.description>
+	<FoodPoisonChance.labelForFullStatList>ймовірність отруєння їжею (ймовірність отруєння страви)</FoodPoisonChance.labelForFullStatList>
+	<GeneralLaborSpeed.label>загальна швидкість праці</GeneralLaborSpeed.label>
+	<GeneralLaborSpeed.description>Швидкість, з якою ця людина виконує загальні види праці, такі як виготовлення кам'яних блоків, виробництво хімпалива на рафінерії, спалювання предметів, пошиття одягу, створення мистецтва, ковальство броні та зброї або виплавка шлаку. Ця характеристика застосовується як до діяльності, що не потребує навичок, так і до тієї, де навичка впливає на якість продукту замість швидкості виробництва.</GeneralLaborSpeed.description>
+	<SmeltingSpeed.label>швидкість плавлення</SmeltingSpeed.label>
+	<SmeltingSpeed.description>Швидкість, з якою ця людина переплавляє речі.\n\nОскільки переплавлення є примітивною працею, швидкість переплавлення не залежить від жодних навичок.</SmeltingSpeed.description>
+</LanguageData>

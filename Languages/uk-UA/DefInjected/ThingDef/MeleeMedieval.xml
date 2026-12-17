@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MeleeWeapon_Gladius.label>гладіус</MeleeWeapon_Gladius.label>
+	<MeleeWeapon_Gladius.description>Короткий меч стародавнього дизайну. Добрий для уколів або рубання. Він легкий і спритний, що іноді дозволяє йому перемагати більшу, важчу зброю.</MeleeWeapon_Gladius.description>
+	<MeleeWeapon_Gladius.tools.handle.label>ручка</MeleeWeapon_Gladius.tools.handle.label>
+	<MeleeWeapon_Gladius.tools.point.label>крапка</MeleeWeapon_Gladius.tools.point.label>
+	<MeleeWeapon_Gladius.tools.edge.label>край</MeleeWeapon_Gladius.tools.edge.label>
+	<MeleeWeapon_LongSword.label>довгий меч</MeleeWeapon_LongSword.label>
+	<MeleeWeapon_LongSword.description>Стародавня зброя королів, довгий меч може використовуватися для рубання або колючих ударів.</MeleeWeapon_LongSword.description>
+	<MeleeWeapon_LongSword.tools.handle.label>ручка</MeleeWeapon_LongSword.tools.handle.label>
+	<MeleeWeapon_LongSword.tools.point.label>крапка</MeleeWeapon_LongSword.tools.point.label>
+	<MeleeWeapon_LongSword.tools.edge.label>край</MeleeWeapon_LongSword.tools.edge.label>
+	<MeleeWeapon_Mace.label>бузина</MeleeWeapon_Mace.label>
+	<MeleeWeapon_Mace.description>Витончений клуб, розроблений для ефективного замаху та смертельних ударів.</MeleeWeapon_Mace.description>
+	<MeleeWeapon_Mace.tools.handle.label>ручка</MeleeWeapon_Mace.tools.handle.label>
+	<MeleeWeapon_Mace.tools.head.label>голова</MeleeWeapon_Mace.tools.head.label>
+</LanguageData>

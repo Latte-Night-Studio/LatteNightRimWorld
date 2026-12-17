@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<CreateIncident.label>створити інцидент</CreateIncident.label>
+	<CreateQuest.label>створити завдання</CreateQuest.label>
+	<DisableIncident.label>відключити інцидент</DisableIncident.label>
+	<DisableQuest.label>відключити завдання</DisableQuest.label>
+	<ForcedHediff.label>примусова стан здоров'я</ForcedHediff.label>
+	<ForcedTrait.label>примусовий характер</ForcedTrait.label>
+	<GameCondition_Planetkiller.label>зброя-руйнівник планети наближається</GameCondition_Planetkiller.label>
+	<GameStartDialog.label>діалог початку гри</GameStartDialog.label>
+	<Naked.label>голий</Naked.label>
+	<NoPossessions.label>без майна</NoPossessions.label>
+	<OnPawnDeathExplode.label>персонажі вибухають при смерті</OnPawnDeathExplode.label>
+	<PawnFilter_Age.label>допустимий віковий діапазон</PawnFilter_Age.label>
+	<PermanentGameCondition.label>постійний стан гри</PermanentGameCondition.label>
+	<PlanetLayer.label>шар планети тип</PlanetLayer.label>
+	<Rule_DisallowBuilding.label>заборонено будівництво</Rule_DisallowBuilding.label>
+	<Rule_DisallowDesignator_Hunt.label>не можна полювати</Rule_DisallowDesignator_Hunt.label>
+	<Rule_DisallowDesignator_Hunt.description>Не можна полювати.</Rule_DisallowDesignator_Hunt.description>
+	<Rule_DisallowDesignator_Mine.label>не можна добувати корисні копалини</Rule_DisallowDesignator_Mine.label>
+	<Rule_DisallowDesignator_Mine.description>Не можна добувати корисні копалини.</Rule_DisallowDesignator_Mine.description>
+	<Rule_DisallowDesignator_Tame.label>не можна приручати</Rule_DisallowDesignator_Tame.label>
+	<Rule_DisallowDesignator_Tame.description>Не можна приручати тварин.</Rule_DisallowDesignator_Tame.description>
+	<Rule_DisallowDesignator_ZoneAdd_Growing.label>не можна сіяти</Rule_DisallowDesignator_ZoneAdd_Growing.label>
+	<Rule_DisallowDesignator_ZoneAdd_Growing.description>Не можна сіяти рослини на землі.</Rule_DisallowDesignator_ZoneAdd_Growing.description>
+	<ScatterThingsAnywhere.label>розкидані випадковим чином</ScatterThingsAnywhere.label>
+	<ScatterThingsNearPlayerStart.label>почати поруч</ScatterThingsNearPlayerStart.label>
+	<SetNeedLevel.label>встановити рівень потреби</SetNeedLevel.label>
+	<StartingAnimal.label>почати з тварини(тварин)</StartingAnimal.label>
+	<StartingResearch.label>почати з дослідження</StartingResearch.label>
+	<StartingThing_Defined.label>почати з</StartingThing_Defined.label>
+	<StatFactor.label>множник характеристик</StatFactor.label>
+</LanguageData>

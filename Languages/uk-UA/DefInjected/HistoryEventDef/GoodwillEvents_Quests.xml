@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AcceptedDeserter.label>прийнятий дезертир</AcceptedDeserter.label>
+	<FailedToKeepLodgersHappy.label>не зробив гостей щасливими</FailedToKeepLodgersHappy.label>
+	<MemberMissedShuttle.label>учасник пропустив шатл</MemberMissedShuttle.label>
+	<MonumentConstructionExpired.label>будівництво пам'ятника минув</MonumentConstructionExpired.label>
+	<MonumentConstructionMapRemoved.label>будівництво пам'ятника покинуто</MonumentConstructionMapRemoved.label>
+	<MonumentDestroyed.label>знищений пам'ятник</MonumentDestroyed.label>
+	<QuestGoodwillReward.label>квест завершено</QuestGoodwillReward.label>
+	<QuestPawnArrested.label>учасника заарештовано</QuestPawnArrested.label>
+	<QuestPawnLost.label>учасника загублено в колонії</QuestPawnLost.label>
+	<QuestPrisonerEnslaved.label>поневолений позичений в'язень</QuestPrisonerEnslaved.label>
+	<QuestPrisonerRecruited.label>завербований позичений в'язень</QuestPrisonerRecruited.label>
+	<ShuttleCommanderMissedShuttle.label>командир шатла пропустив шатл</ShuttleCommanderMissedShuttle.label>
+	<ShuttleGuardsMissedShuttle.label>охоронці шатла пропустили шаттл</ShuttleGuardsMissedShuttle.label>
+</LanguageData>

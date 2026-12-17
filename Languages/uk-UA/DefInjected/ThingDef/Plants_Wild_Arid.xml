@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Plant_Agave.label>агава</Plant_Agave.label>
+	<Plant_Agave.description>Велика пустельна рослина з великим листям, з їстівними квітами та стеблами.</Plant_Agave.description>
+	<Plant_PincushionCactus.label>кактус-подушечка</Plant_PincushionCactus.label>
+	<Plant_PincushionCactus.description>Низький кактус. Названий так, бо нагадує голковий матрац.</Plant_PincushionCactus.description>
+	<Plant_SaguaroCactus.label>кактус сагуаро</Plant_SaguaroCactus.label>
+	<Plant_SaguaroCactus.description>Великий кактус, що росте у посушливих умовах Землі. Хоча це не дерево, він дає невелику кількість волокнистої речовини, яку можна використовувати як деревину.</Plant_SaguaroCactus.description>
+	<Plant_TreeDrago.label>дерево драго</Plant_TreeDrago.label>
+	<Plant_TreeDrago.description>Міцне пустельне дерево з товстим загостреним листям на верхівці.</Plant_TreeDrago.description>
+</LanguageData>

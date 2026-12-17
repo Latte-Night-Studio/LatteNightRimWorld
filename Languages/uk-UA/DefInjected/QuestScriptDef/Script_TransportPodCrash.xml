@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RefugeePodCrash.questDescriptionRules.rulesStrings>
+		<li>questDescription-&gt;Транспортна капсула розбивається з біженцем</li>
+	</RefugeePodCrash.questDescriptionRules.rulesStrings>
+	<RefugeePodCrash.questNameRules.rulesStrings>
+		<li>questName-&gt;Збій транспортної капсули</li>
+	</RefugeePodCrash.questNameRules.rulesStrings>
+</LanguageData>

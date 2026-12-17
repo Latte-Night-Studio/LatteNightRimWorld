@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Arm.label>рука</Arm.label>
+	<Clavicle.label>ключиця</Clavicle.label>
+	<Femur.label>стегнова</Femur.label>
+	<Finger.label>пальець</Finger.label>
+	<Hand.label>рука</Hand.label>
+	<Humerus.label>плечова кістка</Humerus.label>
+	<Pelvis.label>таз</Pelvis.label>
+	<Radius.label>радіус</Radius.label>
+	<Shoulder.label>плече</Shoulder.label>
+	<Sternum.label>грудина</Sternum.label>
+	<Tibia.label>гомілкова кістка</Tibia.label>
+	<Toe.label>пальці</Toe.label>
+	<Torso.label>тулуб</Torso.label>
+	<Waist.label>корисність слот</Waist.label>
+</LanguageData>

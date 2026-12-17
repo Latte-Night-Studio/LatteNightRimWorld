@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Structure_Auburn.label>коштановий</Structure_Auburn.label>
+	<Structure_Black.label>чорний</Structure_Black.label>
+	<Structure_Blue.label>Синій</Structure_Blue.label>
+	<Structure_BlueIce.label>крижано-блакитний</Structure_BlueIce.label>
+	<Structure_BluePastel.label>пастельно-блакитний</Structure_BluePastel.label>
+	<Structure_BlueSky.label>небесно-блакитний</Structure_BlueSky.label>
+	<Structure_BlueSubtle.label>нізький синій</Structure_BlueSubtle.label>
+	<Structure_BrownDark.label>темний коричневий</Structure_BrownDark.label>
+	<Structure_BrownDirt.label>брудно-коричневий</Structure_BrownDirt.label>
+	<Structure_BrownFaded.label>вицвілий коричневий</Structure_BrownFaded.label>
+	<Structure_BrownLight.label>світло-коричневий</Structure_BrownLight.label>
+	<Structure_BrownSubtle.label>ніжно-коричневий</Structure_BrownSubtle.label>
+	<Structure_BrownWood.label>деревно-коричневий</Structure_BrownWood.label>
+	<Structure_Burgundy.label>бордовий</Structure_Burgundy.label>
+	<Structure_Cream.label>кремовий</Structure_Cream.label>
+	<Structure_DarkMauve.label>темно-ліловий</Structure_DarkMauve.label>
+	<Structure_Dusk.label>сутінковий</Structure_Dusk.label>
+	<Structure_Granite.label>граніт</Structure_Granite.label>
+	<Structure_Grape.label>виноградний</Structure_Grape.label>
+	<Structure_GrayLight.label>світло-сірий</Structure_GrayLight.label>
+	<Structure_Green.label>Зелений</Structure_Green.label>
+	<Structure_GreenFaded.label>вицвілий зелений</Structure_GreenFaded.label>
+	<Structure_GreenForest.label>лісовий</Structure_GreenForest.label>
+	<Structure_GreenMarsh.label>болотно-зелений</Structure_GreenMarsh.label>
+	<Structure_GreenMuddy.label>мутно-зелений</Structure_GreenMuddy.label>
+	<Structure_GreenPastel.label>пастельний зелений</Structure_GreenPastel.label>
+	<Structure_GreenPine.label>зелений сосновий</Structure_GreenPine.label>
+	<Structure_GreenSwamp.label>болотно-зелений</Structure_GreenSwamp.label>
+	<Structure_GreyDark.label>темний сірий</Structure_GreyDark.label>
+	<Structure_Indigo.label>індиго</Structure_Indigo.label>
+	<Structure_IndigoLight.label>світлий індиго</Structure_IndigoLight.label>
+	<Structure_LimePale.label>блідо-саймовий</Structure_LimePale.label>
+	<Structure_Limestone.label>вапняковий</Structure_Limestone.label>
+	<Structure_Magenta.label>пурпуровий</Structure_Magenta.label>
+	<Structure_MagentaSubtle.label>тонкий пурпурний</Structure_MagentaSubtle.label>
+	<Structure_Marble.label>мармур</Structure_Marble.label>
+	<Structure_Marine.label>морський</Structure_Marine.label>
+	<Structure_Moss.label>мох</Structure_Moss.label>
+	<Structure_MossBright.label>яскраво-моховий</Structure_MossBright.label>
+	<Structure_Mustard.label>гірчичний</Structure_Mustard.label>
+	<Structure_Olive.label>оливковий</Structure_Olive.label>
+	<Structure_OliveDark.label>темний оливковий</Structure_OliveDark.label>
+	<Structure_Orange.label>помаранчевий</Structure_Orange.label>
+	<Structure_OrangePastel.label>пастельно-помаранчевий</Structure_OrangePastel.label>
+	<Structure_Pink.label>пастельно-рожевий</Structure_Pink.label>
+	<Structure_Plum.label>сливовий</Structure_Plum.label>
+	<Structure_Purple.label>фіолетовий</Structure_Purple.label>
+	<Structure_PurpleDeep.label>темно-фіолетовий</Structure_PurpleDeep.label>
+	<Structure_PurpleMuted.label>приглушений фіолетовий</Structure_PurpleMuted.label>
+	<Structure_PurpleSubtle.label>ніжно-фіолетовий</Structure_PurpleSubtle.label>
+	<Structure_Red.label>Червоний</Structure_Red.label>
+	<Structure_RedPastel.label>пастельно-червоний</Structure_RedPastel.label>
+	<Structure_RedSubtle.label>ніжно-червоний</Structure_RedSubtle.label>
+	<Structure_Sage.label>шавлія</Structure_Sage.label>
+	<Structure_Sandstone.label>піщаник</Structure_Sandstone.label>
+	<Structure_Scarlet.label>червоний</Structure_Scarlet.label>
+	<Structure_Slate.label>сланцевий</Structure_Slate.label>
+	<Structure_Teal.label>бірюзовий</Structure_Teal.label>
+	<Structure_UmberBurnt.label>палена умбра</Structure_UmberBurnt.label>
+	<Structure_Viridian.label>вірідіан</Structure_Viridian.label>
+	<Structure_ViridianSubtle.label>тонкий зелений</Structure_ViridianSubtle.label>
+	<Structure_White.label>білий</Structure_White.label>
+	<Structure_YellowPastel.label>пастельний жовтий</Structure_YellowPastel.label>
+</LanguageData>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Cougar.label>пума</Cougar.label>
+	<Cougar.description>Один з найбільш небезпечних великих котів, пуми — це самотні мисливці з довгими гострими зубами та кігтями. Вони підкрадаються до здобичі з прихованих позицій, перш ніж накинутися.\n\nХоча люди не є їхньою нормальною їжею, вони не відмовляться від їжі з вразливого людського м'яса.</Cougar.description>
+	<Cougar.tools.left_claw.label>ліва лапа</Cougar.tools.left_claw.label>
+	<Cougar.tools.left_claw.labelNoLocation>кіготь</Cougar.tools.left_claw.labelNoLocation>
+	<Cougar.tools.right_claw.label>права лапа</Cougar.tools.right_claw.label>
+	<Cougar.tools.right_claw.labelNoLocation>кіготь</Cougar.tools.right_claw.labelNoLocation>
+	<Cougar.tools.head.label>голова</Cougar.tools.head.label>
+	<Lynx.label>рись</Lynx.label>
+	<Lynx.description>Дика кішка більша за домашню кішку, але менша за пума. Рися виживає на їжі з дрібних птахів і тварин. Їхнє дуже тепле хутро захищає їх від надзвичайно холодних температур їхніх замерзлих територій.</Lynx.description>
+	<Lynx.tools.left_claw.label>ліва лапа</Lynx.tools.left_claw.label>
+	<Lynx.tools.left_claw.labelNoLocation>кіготь</Lynx.tools.left_claw.labelNoLocation>
+	<Lynx.tools.right_claw.label>права лапа</Lynx.tools.right_claw.label>
+	<Lynx.tools.right_claw.labelNoLocation>кіготь</Lynx.tools.right_claw.labelNoLocation>
+	<Lynx.tools.head.label>голова</Lynx.tools.head.label>
+	<Panther.label>пантера</Panther.label>
+	<Panther.description>Спритна та потужна велика кішка, що мешкає в джунглях старої Землі. Як самотні нічні мисливці-засідники, пантери є майстрами у полюванні як на велику, так і на дрібну здобич. Спостерігачі зазвичай звертають увагу на їхні граціозні рухи, тоді як ті, хто має з ними тісніший контакт, зазвичай відзначають їхню силу, здатну роздавлювати черепи.</Panther.description>
+	<Panther.tools.left_claw.label>ліва лапа</Panther.tools.left_claw.label>
+	<Panther.tools.left_claw.labelNoLocation>кіготь</Panther.tools.left_claw.labelNoLocation>
+	<Panther.tools.right_claw.label>права лапа</Panther.tools.right_claw.label>
+	<Panther.tools.right_claw.labelNoLocation>кіготь</Panther.tools.right_claw.labelNoLocation>
+	<Panther.tools.head.label>голова</Panther.tools.head.label>
+</LanguageData>

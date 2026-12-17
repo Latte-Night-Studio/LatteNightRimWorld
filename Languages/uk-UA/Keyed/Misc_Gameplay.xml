@@ -1,0 +1,992 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<HitPointsBasic>хіти</HitPointsBasic>
+	<WorkLeft>Робота зліва</WorkLeft>
+	<Contents>Зміст</Contents>
+	<ContainedResources>Ресурси, що містяться</ContainedResources>
+	<ForPrisonerUse>Для використання ув'язненими</ForPrisonerUse>
+	<InPrisonCell>У тюремній камері: Для використання ув'язненими</InPrisonCell>
+	<ForColonistUse>Для використання колоністами</ForColonistUse>
+	<MedicalBed>Медичне</MedicalBed>
+	<Owner>Власник</Owner>
+	<Owners>Власники</Owners>
+	<AssignedColonist>Призначений колоніст</AssignedColonist>
+	<BedUncomfortableTemperature>Некомфортна кімнатна температура</BedUncomfortableTemperature>
+	<BedUnsafeTemperature>Небезпечна кімнатна температура</BedUnsafeTemperature>
+	<DiedOn>Помер на {0}</DiedOn>
+	<Nobody>Ніхто</Nobody>
+	<Unowned>Не належить</Unowned>
+	<DeadTime>Мертвий за {0}</DeadTime>
+	<WalkSpeed>швидкість ходьби {0}</WalkSpeed>
+	<FertShort>плідн.</FertShort>
+	<DyingLower>вмирає</DyingLower>
+	<FilthOnFeet>Бруд на ногах:</FilthOnFeet>
+	<NotEnoughStoredLower>недостатньо зберігається</NotEnoughStoredLower>
+	<NothingLower>нічого</NothingLower>
+	<Nothing>нічого</Nothing>
+	<Adapted>Адаптовано</Adapted>
+	<FreshMissingBodyPart>новий</FreshMissingBodyPart>
+	<DevelopedImmunityLower>розвинутий імунітет</DevelopedImmunityLower>
+	<NeedsTendingNow>Потребує догляду</NeedsTendingNow>
+	<CanTendNow>Можна використовувати зараз</CanTendNow>
+	<TreatmentExpiresIn>Термін дії закінчується в {0}</TreatmentExpiresIn>
+	<NextTendIn>Можна використовувати в {0}</NextTendIn>
+	<TendQuality>Якість обслуговування</TendQuality>
+	<DisappearsAtTotalTendQuality>Загальний обсяг якість</DisappearsAtTotalTendQuality>
+	<MissingMedicalBillIngredient>ні {0}</MissingMedicalBillIngredient>
+	<Immunity>Імунітет</Immunity>
+	<DaysToRecover>{0} днів для відновлення</DaysToRecover>
+	<Ineffective>Неефективно</Ineffective>
+	<Illegal>незаконно</Illegal>
+	<DetectionChance>виявлення шанс</DetectionChance>
+	<Race>Раса</Race>
+	<Description>Опис</Description>
+	<Equipment>Обладнання</Equipment>
+	<Apparel>Одяг</Apparel>
+	<Inventory>Інвентар</Inventory>
+	<ThingInfo>Інформація</ThingInfo>
+	<DropThing>Дроп</DropThing>
+	<DropThingLodger>Тимчасові члени фракції не скинуть свої предмети.</DropThingLodger>
+	<DropThingLocked>Ця особа відмовляється скинути це.</DropThingLocked>
+	<Rename>Перейменувати</Rename>
+	<RenameAnimal>Перейменувати тварину</RenameAnimal>
+	<RenameColonist>Перейменувати колоніста</RenameColonist>
+	<RenounceTitle>Зректися титулу</RenounceTitle>
+	<Execute>Виконати</Execute>
+	<ExecuteColonist>Стратити винного колоніста\n\nЯкщо ви ввімкнете цю функцію, наглядач приступить до страти цієї особи.</ExecuteColonist>
+	<MessageColonistMarkedForExecution>{0_labelShort} тепер позначено для страти. Наступний доступний наглядач виконає {0_objective}.</MessageColonistMarkedForExecution>
+	<TitleOfFaction>{0} з {1}</TitleOfFaction>
+	<RenounceTitleDescription>Ця дія змусить {PAWN_nameDef} втратити {PAWN_possessive} титул {TITLE}. Ви не отримаєте компенсації за відмову від титулу.
+
+Це матиме такі наслідки:
+
+{EFFECTS}</RenounceTitleDescription>
+	<RenounceTitleWillLoosePermits>{PAWN_pronoun} втратить ці дозволи</RenounceTitleWillLoosePermits>
+	<RenounceTitleWillLosePermitPoints>{PAWN_nameDef} втратить {POINTS} невитрачені бали дозволу з {FACTION_name}.</RenounceTitleWillLosePermitPoints>
+	<RenounceTitleWillKeepPsylinkLevels>{PAWN_pronoun} збереже всі {PAWN_possessive} рівні психозв’язку та психоздібності.</RenounceTitleWillKeepPsylinkLevels>
+	<UnknownLower>невідомо</UnknownLower>
+	<On>Ввімк</On>
+	<Off>Вимк</Off>
+	<SourceToolLabel>{0} {1}</SourceToolLabel>
+	<PowerSwitch_Power>Енергія</PowerSwitch_Power>
+	<JoyTolerances>Допуски типу відпочинку</JoyTolerances>
+	<MilkFullness>Наповненість молоком</MilkFullness>
+	<WoolGrowth>Ріст вовни</WoolGrowth>
+	<EggProgress>Яйце прогрес</EggProgress>
+	<Fertilized>Удобрено</Fertilized>
+	<ProgressStoppedUntilFertilized>Прогрес зупинено, поки не буде запліднено</ProgressStoppedUntilFertilized>
+	<HatchesIn>Люки в</HatchesIn>
+	<SkillTooLow>потрібно {0} рівень {2}, мають {1}</SkillTooLow>
+	<Freezing>Заморожування</Freezing>
+	<Overheating>Перегрів</Overheating>
+	<RuinedByTemperature>Знищено температурою.</RuinedByTemperature>
+	<CorpsePercentMissing>Відсутні частини тіла</CorpsePercentMissing>
+	<HiveReproducesIn>Відтворюється в</HiveReproducesIn>
+	<DormantHiveNotReproducing>Дермант: не відтворюється.</DormantHiveNotReproducing>
+	<NextSpawnedItemIn>Далі {0} в</NextSpawnedItemIn>
+	<NextSpawnedResourceIn>Наступний ресурс у</NextSpawnedResourceIn>
+	<BrokenDown>Розбиті</BrokenDown>
+	<BondBrackets>(зв'язок)</BondBrackets>
+	<Fuel>Паливо</Fuel>
+	<FuelLevelGizmoLabel>Паливо</FuelLevelGizmoLabel>
+	<SetTargetFuelLevel>Установіть цільовий рівень палива на {0}</SetTargetFuelLevel>
+	<SetPodLauncherTargetFuelLevel>Установіть цільовий рівень палива до {0}\nМаксимальна відстань: {1} тайли</SetPodLauncherTargetFuelLevel>
+	<ConfiguredTargetFuelLevel>Цільовий рівень палива: {0}</ConfiguredTargetFuelLevel>
+	<Enemies>вороги</Enemies>
+	<People>люди</People>
+	<TimePassed>пройшов час</TimePassed>
+	<CurrentRadius>поточний радіус</CurrentRadius>
+	<RadiusExpandsIn>радіус розширюється на</RadiusExpandsIn>
+	<Permanent>постійний</Permanent>
+	<CaravanResting>Відпочинок</CaravanResting>
+	<UsingBedroll>використання 1 спального мішка</UsingBedroll>
+	<UsingBedrolls>використання {0} спальних мішків</UsingBedrolls>
+	<CaravanEstimatedTimeToDestination>Est. час до місця призначення: {0} днів</CaravanEstimatedTimeToDestination>
+	<CaravanEstimatedDaysToDestination>Час у дорозі: {0} днів</CaravanEstimatedDaysToDestination>
+	<CaravanImmobilizedByMass>Знерухомлений: Занадто велика вага.</CaravanImmobilizedByMass>
+	<CaravanOutOfFood>Без їжі.</CaravanOutOfFood>
+	<CaravanDaysOfFood>Дні їжі: {0}</CaravanDaysOfFood>
+	<CaravanDaysOfFoodRot>Дні їжі: {0} (гниють у {1} днів)</CaravanDaysOfFoodRot>
+	<AllCaravanMembersDowned>Зупинено, тому що: Усі збиті.</AllCaravanMembersDowned>
+	<AllCaravanMembersMentalBreak>Зупинено, тому що: Усі перебувають у психічній розриві.</AllCaravanMembersMentalBreak>
+	<CaravanColonistsCount>{0} {1}</CaravanColonistsCount>
+	<CaravanAnimal>1 тварина</CaravanAnimal>
+	<CaravanAnimalsCount>{0} тварин</CaravanAnimalsCount>
+	<CaravanPrisoner>1 ув'язнений</CaravanPrisoner>
+	<CaravanPrisonersCount>{0} ув'язнені</CaravanPrisonersCount>
+	<CaravanPawnsInMentalState>{0} у психічному стані</CaravanPawnsInMentalState>
+	<CaravanPawnsDowned>{0} збитий</CaravanPawnsDowned>
+	<CaravanTraveling>Подорож.</CaravanTraveling>
+	<CaravanWaiting>Очікування.</CaravanWaiting>
+	<BeingCarriedDueToIllness>Перевезення через хворобу</BeingCarriedDueToIllness>
+	<UsingBedrollsDueToIllness>Використання спальних мішків через хворобу</UsingBedrollsDueToIllness>
+	<CurrentTileMovementTime>Поточний час руху плитки</CurrentTileMovementTime>
+	<Visibility>Видимість</Visibility>
+	<Temperature>Температура</Temperature>
+	<BadTemperature>погана температура</BadTemperature>
+	<IdealFermentingTemperature>Ідеальна температура бродіння</IdealFermentingTemperature>
+	<DrugEffectMultiplier>{0} множник ефекту: {1}</DrugEffectMultiplier>
+	<CaravanVisiting>Відвідування {0}.</CaravanVisiting>
+	<CaravanEntering>Вхід {0}.</CaravanEntering>
+	<CaravanAttacking>Атака {0}.</CaravanAttacking>
+	<CaravanOfferingGifts>Пропонування подарунків {0}.</CaravanOfferingGifts>
+	<CaravanTrading>Торгівля з {0}.</CaravanTrading>
+	<WasWornByCorpse>Забруднено від носіння трупом.</WasWornByCorpse>
+	<WornByCorpseChar>Т</WornByCorpseChar>
+	<DeterioratingUnroofed>без даху</DeterioratingUnroofed>
+	<DeterioratingOutdoors>на відкритому повітрі</DeterioratingOutdoors>
+	<DeterioratingRaining>дощ</DeterioratingRaining>
+	<Protected>захищено</Protected>
+	<DeterioratingBecauseOf>Погіршується</DeterioratingBecauseOf>
+	<DeteriorateInDuration>Погіршиться через {0}.</DeteriorateInDuration>
+	<Map>Карта</Map>
+	<CaravanDetectedRaidCountdown>{0} до прибуття ворогів</CaravanDetectedRaidCountdown>
+	<CaravanDetectedRaidCountdownTip>Вороги дізналися про ваше місцезнаходження. Вони прибудуть у {0}.</CaravanDetectedRaidCountdownTip>
+	<Room>Кімната</Room>
+	<BeautyHere>Краса тут</BeautyHere>
+	<NoPower>немає живлення</NoPower>
+	<NotInRoomRole>не в {0}</NotInRoomRole>
+	<WorkSpeedPenalty>Робоча швидкість</WorkSpeedPenalty>
+	<DisabledCommand>Вимкнено</DisabledCommand>
+	<Deactivated>Деактивовано</Deactivated>
+	<ReadyForLaunch>Готовий до запуску.</ReadyForLaunch>
+	<NotReadyForLaunch>Не готовий до запуску</NotReadyForLaunch>
+	<NotAllInGroupConnectedToFuelingPort>немає порту заправки</NotAllInGroupConnectedToFuelingPort>
+	<NotAllLaunchablesInGroupHaveAnyFuel>немає паливо</NotAllLaunchablesInGroupHaveAnyFuel>
+	<LaunchableInGroupHasSomethingLeftToLoad>завантаження триває</LaunchableInGroupHasSomethingLeftToLoad>
+	<TransportPodDestinationBeyondMaximumRange>За межами максимального діапазону</TransportPodDestinationBeyondMaximumRange>
+	<TransportPodDestinationNoPath>Немає шляху до {LAYER_label}</TransportPodDestinationNoPath>
+	<TransportPodNotEnoughFuel>Недостатньо палива</TransportPodNotEnoughFuel>
+	<SettlementTrader>{0} з {1}</SettlementTrader>
+	<RoomSurgerySuccessChanceFactor>Коефіцієнт шансу успішної операції з кімнати</RoomSurgerySuccessChanceFactor>
+	<RoomInfectionChanceFactor>Коефіцієнт ймовірності зараження з кімнати</RoomInfectionChanceFactor>
+	<VentClosed>Закрито</VentClosed>
+	<WornBy>носив {1_labelShort}</WornBy>
+	<EquippedBy>озброєний {1_labelShort}</EquippedBy>
+	<QuestTargetDestroyInspectString>{0} хоче, щоб це було знищено.\n Нагорода: {1} ({2})</QuestTargetDestroyInspectString>
+	<QuestTargetDestroyInspectStringShort>{0} хоче, щоб це було знищено.</QuestTargetDestroyInspectStringShort>
+	<ShuttleDelayInspectString>Відправлення на маршрутці в {0}</ShuttleDelayInspectString>
+	<ShuttleLeaveDelayInspectString>Відправлення в {0}</ShuttleLeaveDelayInspectString>
+	<ShouldDepartOnShuttleInspectString>Повинно відправлятися на маршрутці</ShouldDepartOnShuttleInspectString>
+	<WorldObjectTimeout>Залишився час: {0}</WorldObjectTimeout>
+	<ClickToSortByThisColumn>Натисніть, щоб відсортувати за цим стовпцем.</ClickToSortByThisColumn>
+	<WorkPriorityShiftClickTip>Shift + клацання: Підвищити пріоритет\nShift + клацання правою кнопкою миші: Зменшити пріоритет</WorkPriorityShiftClickTip>
+	<WorkPriorityShiftClickEnableDisableTip>Shift + клацніть: Увімкнути все\nShift + клацніть правою кнопкою миші: вимкніть усі</WorkPriorityShiftClickEnableDisableTip>
+	<AllowedAreaShiftClickTip>Shift + клацніть: встановіть для всіх \nShift + клацніть правою кнопкою миші: встановіть необмежено</AllowedAreaShiftClickTip>
+	<CheckboxShiftClickTip>Shift + клацніть: позначте всі\nShift + клацніть правою кнопкою миші: зніміть позначку з усіх</CheckboxShiftClickTip>
+	<KnownSiteThreatEnemyCountAppend>{0} {1}</KnownSiteThreatEnemyCountAppend>
+	<SkillRequirements>Вимоги до навичок</SkillRequirements>
+	<Products>Продукти</Products>
+	<Requires>Потрібно</Requires>
+	<Replaces>Замінює</Replaces>
+	<MissingPartWithLabel>відсутні {0}</MissingPartWithLabel>
+	<NumAnyOf>{0}x будь-який з</NumAnyOf>
+	<Relationship>{0} з {1}</Relationship>
+	<Prisoner>В'язень</Prisoner>
+	<Refugee>Біженець</Refugee>
+	<TileMovementDifficulty>Складність пересування по місцевості</TileMovementDifficulty>
+	<Impassable>Непрохідна</Impassable>
+	<CaravanMovementSpeedFull>Швидкість руху каравану</CaravanMovementSpeedFull>
+	<DownedLower>збитий</DownedLower>
+	<Carried>відпочинок</Carried>
+	<RideableAnimalsPerPeople>Тварини, які можна їздити / люди</RideableAnimalsPerPeople>
+	<MultiplierFromRiddenAnimals>Множник від верхових тварин</MultiplierFromRiddenAnimals>
+	<MultiplierFromMoveSpeedBonus>Множник від бонусів</MultiplierFromMoveSpeedBonus>
+	<MultiplierForCarriedMass>Множник для перевезеної маси: {0}</MultiplierForCarriedMass>
+	<RideableAnimalTip>На цій тварині можна їздити. Люди в каравані будуть їздити верхи на найшвидших доступних тваринах, покращуючи швидкість каравану в цілому.</RideableAnimalTip>
+	<CaravanBonusTip>Ця особа надає бонус до швидкості каравану. Збільшення швидкості є середнім бонусом для всіх учасників каравану.</CaravanBonusTip>
+	<EncumberedCaravanTilesPerDayTip>Цей караван не може рухатися, тому що він перевозить занадто багато.</EncumberedCaravanTilesPerDayTip>
+	<FinalCaravanPawnsMovementSpeed>Швидкість учасників каравану</FinalCaravanPawnsMovementSpeed>
+	<FinalCaravanMovementSpeed>Кінцева швидкість</FinalCaravanMovementSpeed>
+	<Winter>Зима</Winter>
+	<MovementDifficultyOffsetInWinter>{0} взимку</MovementDifficultyOffsetInWinter>
+	<RangeTo>до</RangeTo>
+	<CausedBy>Викликаний</CausedBy>
+	<NoDietCategoryLetter>Жодна літера</NoDietCategoryLetter>
+	<ExpiresIn>термін дії не закінчується у каравані</ExpiresIn>
+	<CaravanLeaderCaravanName>{1_labelShort}</CaravanLeaderCaravanName>
+	<Reason>Причина</Reason>
+	<RelationsWith>Відносини з {0}</RelationsWith>
+	<capturedBy>захоплений {0}</capturedBy>
+	<yourCaravan>вашим караваном</yourCaravan>
+	<CreatureWildness>{0} дикість</CreatureWildness>
+	<CreatureTrainability>{0} можливість навчання</CreatureTrainability>
+	<CreatureFollowDrafted>Іди за господарем під час призову</CreatureFollowDrafted>
+	<CreatureFollowFieldwork>Іди за господарем під час виконання польових робіт</CreatureFollowFieldwork>
+	<ProximitySingleGoodwillChange>{0} з {1}</ProximitySingleGoodwillChange>
+	<EnterCooldown>Занадто небезпечно для повторного входу для {0}.</EnterCooldown>
+	<Caravan>Караван</Caravan>
+	<HiddenOrNoSitePartDescription>може бути небезпека там.</HiddenOrNoSitePartDescription>
+	<PreciousLumpHostileThreat>Сканер виявляє активність навколо шишки. Це, ймовірно, вороже.</PreciousLumpHostileThreat>
+	<PreciousLumpLabel>група {0}</PreciousLumpLabel>
+	<NoActiveResearchProjectToFinish>немає активного дослідницького проекту</NoActiveResearchProjectToFinish>
+	<CurrentProject>Поточний проект</CurrentProject>
+	<ResearchProgress>Прогрес дослідження</ResearchProgress>
+	<AlreadyHasHediff>вже є {0}</AlreadyHasHediff>
+	<Turret>башта</Turret>
+	<Turrets>башти</Turrets>
+	<Mortar>міномет</Mortar>
+	<Mortars>міномети</Mortars>
+	<Enemy>ворог</Enemy>
+	<Location>розташування</Location>
+	<AnimalsLower>тварини</AnimalsLower>
+	<ItemsLower>предмети</ItemsLower>
+	<FilthLabel>{0} x{1}</FilthLabel>
+	<FilthLabelWithSource>{0} з {1} x{2}</FilthLabelWithSource>
+	<Required>Потрібно</Required>
+	<GiveGiftViaTransportPodsTradeRequestWarning>Попередження: ви не можете виконувати торгові запити, використовуючи транспортні капсули.\nЯкщо ви надішлете товари, поселення прийме їх як подарунок, але не винагородить вас.\n\nДля торгівлі під'їжджайте до поселення з караваном!\n\nВи впевнені, що хочете подарувати завантажені товари фракції?</GiveGiftViaTransportPodsTradeRequestWarning>
+	<PrisonerLower>в'язень</PrisonerLower>
+	<PrisonersLower>в'язні</PrisonersLower>
+	<ClickToViewInQuestsTab>Натисніть, щоб переглянути цей квест у вкладці квестів</ClickToViewInQuestsTab>
+	<Mood>Настрій</Mood>
+	<Quest>Квест</Quest>
+	<BringsRaidsEvery>Приносить рейди кожні {0}</BringsRaidsEvery>
+	<GeneratesResourcesEvery>Генерує {0} кожні {1}</GeneratesResourcesEvery>
+	<FoliageKillRadius>Радіус знищення листя</FoliageKillRadius>
+	<ViewHyperlink>Перегляд: {0}</ViewHyperlink>
+	<DetonationCountdown>Детонує через {0} днів</DetonationCountdown>
+	<ExplosionOnDamageWarning>Сильний вибух, якщо пошкоджено.</ExplosionOnDamageWarning>
+	<MechCluster>Скупчення механізмів</MechCluster>
+	<SpawningNextPawnIn>Поява в {0}</SpawningNextPawnIn>
+	<MechAssemblyCompleteIn>{0} вагітності завершується в {1}.</MechAssemblyCompleteIn>
+	<MechAssemblyNextType>Буде вагітність</MechAssemblyNextType>
+	<ThingsProduced>виготовлено</ThingsProduced>
+	<PlantsHarvested>зібрано</PlantsHarvested>
+	<PawnsKilled>{0} убито</PawnsKilled>
+	<PawnsLent>Надіслано {0}, повернеться в {1}</PawnsLent>
+	<DormantCompInactive>Дермант</DormantCompInactive>
+	<DormantCompSealed>Запечатано</DormantCompSealed>
+	<DormantCompBeacon>Готовий до викидання механоїдів</DormantCompBeacon>
+	<DormantCompExpired>Минув</DormantCompExpired>
+	<InitiatesIn>Ініціює в</InitiatesIn>
+	<SendSignalOnCountdownCompTime>Активує в {0}</SendSignalOnCountdownCompTime>
+	<PsychicEntropy>Нейронний жар</PsychicEntropy>
+	<PsychicEntropyShort>Тепло</PsychicEntropyShort>
+	<PsychicEntropyPainFocus>{0} посилення болю</PsychicEntropyPainFocus>
+	<ConditionCauserRadius>радіус {0}</ConditionCauserRadius>
+	<LowPsyfocus>низька психічна фокус</LowPsyfocus>
+	<DurationLeft>{0} ліворуч</DurationLeft>
+	<AnyOf>Будь-який з</AnyOf>
+	<TraitRequired>Потрібно {0} ознака</TraitRequired>
+	<Goodwill>Доброї волі</Goodwill>
+	<NaturalGoodwill>Природної доброї волі</NaturalGoodwill>
+	<NaturalGoodwillRange>Діапазон природної доброї волі</NaturalGoodwillRange>
+	<NaturalGoodwillDescription>Природної доброї волі ґрунтується на приналежності до фракцій і переконаннях. Якщо поточна гудвіл далека від природної доброї волі, вона повільно зміщуватиметься в бік природної доброї волі з часом.\n\nУсі ефекти доброї волі множаться на {0} під час переходу до природної доброї волі.</NaturalGoodwillDescription>
+	<JobReport_ReduceResistance>зменшення опору {0_nameIndef}</JobReport_ReduceResistance>
+	<TooLargeForBed>Занадто великий</TooLargeForBed>
+	<Warning>Попередження</Warning>
+	<HasSubquest>Має підзавдання</HasSubquest>
+	<SubquestOf>Підзавдання</SubquestOf>
+	<Raid>Рейд</Raid>
+	<ApparelRequirementDisabledLabel>Вимкнено</ApparelRequirementDisabledLabel>
+	<Nudism>Нудизм</Nudism>
+	<StudyProgress>Прогрес дослідження</StudyProgress>
+	<StudyCompleted>завершено</StudyCompleted>
+	<AttackToDestroy>Нападіть на це, щоб знищити.</AttackToDestroy>
+	<RemoveByAttackingTooltip>Видаліть це, атакуючи це.</RemoveByAttackingTooltip>
+	<ThoughtFoodEatenFood>Їжа</ThoughtFoodEatenFood>
+	<ThoughtFoodEatenIngredients>Інгредієнти</ThoughtFoodEatenIngredients>
+	<ShieldInbuilt>Пакет щитів</ShieldInbuilt>
+	<PuncturedWillExplode>Пробитий - незабаром вибухне.</PuncturedWillExplode>
+	<ClickToOpenResearchTab>Натисніть, щоб відкрити вікно дослідження</ClickToOpenResearchTab>
+	<TargetBelongsToNPCFaction>Ціль належить до іншої фракції.</TargetBelongsToNPCFaction>
+	<MoreLower>більше</MoreLower>
+	<RequiredTechprintTip>Потрібно</RequiredTechprintTip>
+	<Size>розмір</Size>
+	<TotalPlanningArea>Загальна площа планування</TotalPlanningArea>
+	<Cost>вартість</Cost>
+	<StunnedByEMP>Приголомшений EMP</StunnedByEMP>
+	<BackstoryTitle>Назва</BackstoryTitle>
+	<Person>людина</Person>
+	<Activated>активовано.</Activated>
+	<Contains>Містить</Contains>
+	<Hostiles>Вороги</Hostiles>
+	<Investigate>Дослідити</Investigate>
+	<Activate>Активувати</Activate>
+	<Deactivate>Деактивувати</Deactivate>
+	<Activation>Активацію</Activation>
+	<Complete>завершено</Complete>
+	<RequiresImprisonment>Потрібно ув'язнити.</RequiresImprisonment>
+	<HaulFromSource>Пріоритет транспортування зміст</HaulFromSource>
+	<UseGizmo>Використовувати</UseGizmo>
+	<UseGizmoTooltip>Наказати комусь використовувати {0}.</UseGizmoTooltip>
+	<UseGizmoMouse>Вибрати, хто має використовувати цей</UseGizmoMouse>
+	<TargetGizmoMouse>Вибрати ціль</TargetGizmoMouse>
+	<CannotUseGizmoMouse>Не можна використовувати цей</CannotUseGizmoMouse>
+	<Buildings>Будівлі</Buildings>
+	<NotYetDiscovered>ще не виявлено</NotYetDiscovered>
+	<ReportStringCrawlingToSafety>Повзання до безпечного місця.</ReportStringCrawlingToSafety>
+	<ReportStringCrawlingToBed>Повзання до ліжко.</ReportStringCrawlingToBed>
+	<Flying>літаючий</Flying>
+	<PreventCutting>Запобігти зрізанню</PreventCutting>
+	<PreventCuttingDesc>Коли ввімкнено, колоністи не будуть зрізати цю рослину.</PreventCuttingDesc>
+	<ComesFromTrait>Результат ознак</ComesFromTrait>
+	<ComesFromHediff>Результат стану</ComesFromHediff>
+	<AddsNeed>Додає потребу</AddsNeed>
+	<AddsNeeds>Додає потреби</AddsNeeds>
+	<DisablesNeed>Вимикає потребу</DisablesNeed>
+	<DisablesNeeds>Вимикає потреби</DisablesNeeds>
+	<UserScanAbility>Швидкість сканування користувача</UserScanAbility>
+	<ScanAverageInterval>Випадкове знаходження інтервал</ScanAverageInterval>
+	<ScanningProgressToGuaranteedFind>Прогрес до гарантованої знахідки</ScanningProgressToGuaranteedFind>
+	<MeditatingAt>медитація на</MeditatingAt>
+	<ContainsWort>Містить {0} / {1} сусло.</ContainsWort>
+	<ContainsBeer>Містить {0} / {1} пиво.</ContainsBeer>
+	<Fermented>Ферментований</Fermented>
+	<FermentationProgress>Прогрес: {0} ({1} зліва)</FermentationProgress>
+	<FermentationBarrelOutOfIdealTemperature>Неідеальна температура. Швидкість ферментації: {0}</FermentationBarrelOutOfIdealTemperature>
+	<Headshot>Постріл у голову</Headshot>
+	<TextMote_TreatSuccess>Успішне лікування!\n{0} шанс</TextMote_TreatSuccess>
+	<TextMote_TreatFailed>Лікування не вдалося\n{0} шанс</TextMote_TreatFailed>
+	<TextMote_HarvestFailed>Урожай\nневдалий</TextMote_HarvestFailed>
+	<TextMote_YieldWasted>Урожай\nмарно</TextMote_YieldWasted>
+	<TextMote_ProductWasted>Продукт\nмарно</TextMote_ProductWasted>
+	<TextMote_RecruitFail>Набір не вдалося!\n{0} шанс</TextMote_RecruitFail>
+	<TextMote_ResistanceReduced>Опір\n{0} до {1}</TextMote_ResistanceReduced>
+	<TextMote_TameFail>Невдало приборкати\n{0} шанс</TextMote_TameFail>
+	<TextMote_TameSuccess>Приборкати!</TextMote_TameSuccess>
+	<TextMote_TrainFail>Невдале навчання: {0}\n{1} шанс</TextMote_TrainFail>
+	<TextMote_TrainSuccess>Навчений: {0}\n{1} шанс</TextMote_TrainSuccess>
+	<TextMote_FixBrokenDownBuildingFail>Ремонт\nнесправно</TextMote_FixBrokenDownBuildingFail>
+	<TextMote_ConstructionFail>Будівництво\nнесправно</TextMote_ConstructionFail>
+	<TextMote_Dodge>Ухилятися</TextMote_Dodge>
+	<TextMote_Immune>Імуніте</TextMote_Immune>
+	<TextMote_Tended>{0} несправно</TextMote_Tended>
+	<TextMote_SkillUp>рівень {0}</TextMote_SkillUp>
+	<lowMood>поганий настрій</lowMood>
+	<lowOpinion>низька думка</lowOpinion>
+	<Home>Додому</Home>
+	<BuildRoof>Будувати дах</BuildRoof>
+	<NoRoof>Без даху</NoRoof>
+	<SnowClear>Прозоро</SnowClear>
+	<AreaDefaultLabel>Зона {0}</AreaDefaultLabel>
+	<NoAreaAllowed>Необмежений</NoAreaAllowed>
+	<NewArea>Нова область</NewArea>
+	<InvertArea>Інвертувати</InvertArea>
+	<ExpandArea>Розгорнути</ExpandArea>
+	<ShrinkArea>Згорнути</ShrinkArea>
+	<MaxAreasReached>Максимально дозволені {0} області.</MaxAreasReached>
+	<PenUnenclosedLabel>Незакрито</PenUnenclosedLabel>
+	<PenOpenDoorLabel>відкрито двері</PenOpenDoorLabel>
+	<RenameAnimalPen>Перейменувати загін</RenameAnimalPen>
+	<AnimalPenMarkerDefaultLabel>Маркер загону {0}</AnimalPenMarkerDefaultLabel>
+	<InPen>У загоні</InPen>
+	<Unpenned>не в загоні</Unpenned>
+	<UnpennedTooltip>Загони для тварин можна створити, побудувавши маркер загону всередині замкнутого простору. Ваші провідники доставлять тварин до відповідного загону. Загони можна огороджувати парканами, барикадами, стінами та дверима.</UnpennedTooltip>
+	<RopedByPawn>Мотузка</RopedByPawn>
+	<RopedToThing>Мотузка</RopedToThing>
+	<RopedToSpot>Мотузка на місці.</RopedToSpot>
+	<PenSizeLabel>Розмір загону</PenSizeLabel>
+	<PenSizeDesc_VerySmall>Дуже маленький загін</PenSizeDesc_VerySmall>
+	<PenSizeDesc_Small>Малий загін</PenSizeDesc_Small>
+	<PenSizeDesc_Medium>Середній загін</PenSizeDesc_Medium>
+	<PenSizeDesc_Large>Великий загін</PenSizeDesc_Large>
+	<PenSizeDesc_Unenclosed>Не закрито - будуйте огорожі</PenSizeDesc_Unenclosed>
+	<PenCapacityDesc>{ANIMALDEF_label} місткість</PenCapacityDesc>
+	<PenExampleAnimals>Приклади тварин</PenExampleAnimals>
+	<NoExteriorAccess>Зовнішнього доступу немає - тварин не можна переміщувати всередину або назовні.</NoExteriorAccess>
+	<DoorMustBeEnclosedByWalls>Потрібно приєднати до стін з обох сторін</DoorMustBeEnclosedByWalls>
+	<Beauty_Label>Краса</Beauty_Label>
+	<Zone_Label>Зона</Zone_Label>
+	<Roof_Label>Дах</Roof_Label>
+	<Terrain_Label>Місцевість</Terrain_Label>
+	<Snow_Label>Сніг</Snow_Label>
+	<WalkSpeed_Label>Швидкість ходьби</WalkSpeed_Label>
+	<Fertility_Label>плодючість</Fertility_Label>
+	<Temperature_Label>Температура</Temperature_Label>
+	<LightLevel_Label>Рівень освітленості</LightLevel_Label>
+	<Biome_Label>Біом</Biome_Label>
+	<Hilliness_Label>Гористість</Hilliness_Label>
+	<Road_Label>Дорога</Road_Label>
+	<River_Label>Річка</River_Label>
+	<MovementDifficulty_Label>Утруднення руху</MovementDifficulty_Label>
+	<Pollution_Label>Забруднення</Pollution_Label>
+	<Filth_Label>Бруд</Filth_Label>
+	<Features_Label>особливості</Features_Label>
+	<Faction_Label>Фракція</Faction_Label>
+	<Relationship_Label>Стосунки</Relationship_Label>
+	<CaravanColonists_Label>Колоністи</CaravanColonists_Label>
+	<CaravanStatus_Label>Статус</CaravanStatus_Label>
+	<CaravanTTD_Label>Час до місця</CaravanTTD_Label>
+	<CannotOrderNonControlled>Неможливо замовити персонажів, яких ви не хочете контроль.</CannotOrderNonControlled>
+	<IsIncapableOfViolence>{1_labelShort} нездатний до насильства.</IsIncapableOfViolence>
+	<IsIncapableOfViolenceShort>нездатний до насильства</IsIncapableOfViolenceShort>
+	<IsNotDrafted>{1_labelShort} не призваний.</IsNotDrafted>
+	<ApparelPreventsShooting>{PAWN_nameDef} не може використовувати зброю далекого бою через {PAWN_possessive} {APPAREL_label}.</ApparelPreventsShooting>
+	<CannotUseReason_PocketMap>Не можна використовувати в {0}</CannotUseReason_PocketMap>
+	<WeatherMaxRangeCap>Дальність зменшений</WeatherMaxRangeCap>
+	<Snow>Сніг</Snow>
+	<SnowNone>Немає снігу</SnowNone>
+	<SnowDusting>запорошення</SnowDusting>
+	<SnowThin>тонкий</SnowThin>
+	<SnowMedium>середній</SnowMedium>
+	<SnowThick>товстий</SnowThick>
+	<GunInstalled>Встановлено</GunInstalled>
+	<MinimumRange>Мінімальна дальність</MinimumRange>
+	<CanFireIn>Може стріляти в</CanFireIn>
+	<CannotFire>Не може стріляти</CannotFire>
+	<Roofed>дах</Roofed>
+	<ShellLoaded>Снаряд заряджений: {1_label}</ShellLoaded>
+	<ShellNotLoaded>Не завантажений</ShellNotLoaded>
+	<AlreadyActive>Уже активний</AlreadyActive>
+	<OrderActivation>Активація замовлення</OrderActivation>
+	<OrderActivationDesc>Накажіть колоністу активувати {THING_definite}.</OrderActivationDesc>
+	<MustBeActivatedByColonist>Надішліть колоніста, щоб активувати це.</MustBeActivatedByColonist>
+	<NoNearbyFire>Немає поблизу вогню</NoNearbyFire>
+	<NoNearbyFireNoFuelUsed>Немає поблизу вогню. Паливо не було використано.</NoNearbyFireNoFuelUsed>
+	<ChooseWhoShouldActivate>Виберіть, хто має активувати це.</ChooseWhoShouldActivate>
+	<NoFuel>Немає палива</NoFuel>
+	<ReportHaulingTo>перевезення {THING_label} до {DESTINATION}.</ReportHaulingTo>
+	<ReportHaulingToGrave>поховання {THING_label} у {DESTINATION}.</ReportHaulingToGrave>
+	<ReportHauling>перевезення {1_label}.</ReportHauling>
+	<ReportHaulingUnknown>перевезення.</ReportHaulingUnknown>
+	<ReportSleeping>сон.</ReportSleeping>
+	<ReportResting>відпочинок.</ReportResting>
+	<ReportLayingDown>лежачи.</ReportLayingDown>
+	<WatchingSunrise>спостерігати за сходом сонця.</WatchingSunrise>
+	<CloudWatching>спостерігати за хмарами.</CloudWatching>
+	<WatchingSunset>спостерігати за заходом сонця.</WatchingSunset>
+	<Stargazing>спостерігати за зірками.</Stargazing>
+	<WatchingEclipse>спостерігати за затемненням.</WatchingEclipse>
+	<WatchingAurora>спостерігати за полярне сяйво.</WatchingAurora>
+	<UsingVerb>використання {0} на {1}.</UsingVerb>
+	<UsingVerbNoTarget>використання {0}.</UsingVerbNoTarget>
+	<AreaLower>зона</AreaLower>
+	<ReportCowering>прикривання.</ReportCowering>
+	<ReportStanding>стоячи.</ReportStanding>
+	<ReportExtinguishingFire>гасіння пожежі.</ReportExtinguishingFire>
+	<ReportExtinguishingFireOn>гасіння пожежі на {TARGET_label}.</ReportExtinguishingFireOn>
+	<ReportDiggingUpCorpse>викопування труп.</ReportDiggingUpCorpse>
+	<CarriedBy>несе {0_labelShort}.</CarriedBy>
+	<InContainer>всередині {0_labelShort}.</InContainer>
+	<DownedCannotCrawl>збитий, не може повзти.</DownedCannotCrawl>
+	<DownedUnconscious>збитий, непритомний.</DownedUnconscious>
+	<LordReportAttendingMarriageCeremony>Відвідування церемонії одруження</LordReportAttendingMarriageCeremony>
+	<LordReportAttendingParty>Присутність на вечірці</LordReportAttendingParty>
+	<LordReportAttendingConcert>Відвідування концерту</LordReportAttendingConcert>
+	<LordReportHoldingConcert>Проведення концерту</LordReportHoldingConcert>
+	<LordReportGivingSpeech>Дарування промова</LordReportGivingSpeech>
+	<LordReportListeningSpeech>Слухання промови {ORGANIZER_labelShort}</LordReportListeningSpeech>
+	<LordReportFormingCaravan>Формування каравану</LordReportFormingCaravan>
+	<WeaponMissRadius>Радіус промаху зброї</WeaponMissRadius>
+	<ShootReportShooterAbility>Стрілок</ShootReportShooterAbility>
+	<ShootReportWeapon>Зброя</ShootReportWeapon>
+	<Darkness>Темрява</Darkness>
+	<TargetProne>Мета лежить</TargetProne>
+	<TargetSize>Розмір цілі</TargetSize>
+	<Weather>Погода</Weather>
+	<ShootingCover>Укриття</ShootingCover>
+	<CoverThingBlocksPercentOfShots>{COVER_label} зупиняється {1}</CoverThingBlocksPercentOfShots>
+	<NoCoverLower>без укриття</NoCoverLower>
+	<Execution>Виконання</Execution>
+	<RecipeMake>зробити {0}</RecipeMake>
+	<RecipeMakeDescription>Зробити {0}.</RecipeMakeDescription>
+	<RecipeMakeJobString>Створення {0}.</RecipeMakeJobString>
+	<RecipeAdminister>адміністрування {0}</RecipeAdminister>
+	<RecipeAdministerJobString>Адміністрування {0}.</RecipeAdministerJobString>
+	<TeetotalerUnhappy>непитущий буде нещасним</TeetotalerUnhappy>
+	<ProsthophobeUnhappy>тіло пуриста буде нещасним</ProsthophobeUnhappy>
+	<ThoughtExpiresIn>Термін дії закінчується: {0}</ThoughtExpiresIn>
+	<ThoughtNullifiedBy>думка вимкнена</ThoughtNullifiedBy>
+	<ThoughtStartsExpiringIn>Термін дії починається через: {0}</ThoughtStartsExpiringIn>
+	<ThoughtFinishesExpiringIn>Закінчується через: {0}</ThoughtFinishesExpiringIn>
+	<MentalBreakThresholdExtreme>Надзвичайний поріг переривання</MentalBreakThresholdExtreme>
+	<MentalBreakThresholdMajor>Порогове значення розриву</MentalBreakThresholdMajor>
+	<MentalBreakThresholdMinor>Незначний розрив поріг</MentalBreakThresholdMinor>
+	<PawnMainDescGendered>{PAWN_gender} {1}</PawnMainDescGendered>
+	<PawnMainDescFactionedWrap>{0} {1}</PawnMainDescFactionedWrap>
+	<PawnTitleDescWrap>{0} у {1}</PawnTitleDescWrap>
+	<PawnMainDescUnderFactionedWrap>{0} під {1}</PawnMainDescUnderFactionedWrap>
+	<PawnMainDescLifestageWrap>{2_lifeStageAdjective} {0}</PawnMainDescLifestageWrap>
+	<Faction>Фракція</Faction>
+	<FactionDesc>Фракція {PAWN_labelShort} зараз належить.</FactionDesc>
+	<ExtraFactionDesc>Фракція {PAWN_labelShort} спочатку належить.</ExtraFactionDesc>
+	<Equipped>Озброєний</Equipped>
+	<EquippedNothing>нічого</EquippedNothing>
+	<Dead>Мертв</Dead>
+	<Unconscious>Без свідомості</Unconscious>
+	<PainShock>У стані шоку через біль</PainShock>
+	<PainShockShort>Больовий шок</PainShockShort>
+	<Incapacitated>Недієздатний</Incapacitated>
+	<InRestraints>У обмеженнях (уповільнено)</InRestraints>
+	<Carrying>Перенесення</Carrying>
+	<AffectedBy>На що впливає:</AffectedBy>
+	<Queued>У черзі</Queued>
+	<State>Стан</State>
+	<StunLower>оглушення</StunLower>
+	<SlowedByDamage>Уповільнено пошкодженням</SlowedByDamage>
+	<SelectNextInSquareTip>Виберіть наступний елемент у тому самому квадраті.\n\n(*SectionTitle)Клавіша швидкого доступу:(/SectionTitle) {0}\n\nВи також можете зробити це, повільно клацнувши той самий квадрат ще раз.</SelectNextInSquareTip>
+	<DefInfoTip>Переглянути інформацію.</DefInfoTip>
+	<SelectNextInSquareTipController>Виберіть наступну річ у тому самому квадраті.\n\nВи також можете зробити це, повільно клацнувши той самий квадрат знову.</SelectNextInSquareTipController>
+	<HostilityReponseTip>Змініть те, як ця особа буде реагувати на ворогів поблизу, коли не призвана.</HostilityReponseTip>
+	<HostilityResponseCurrentMode>Поточний режим</HostilityResponseCurrentMode>
+	<OfLower>з</OfLower>
+	<PowerNotConnected>Не підключено до живлення.</PowerNotConnected>
+	<PowerConnectedRateStored>Перевищення сітки: {0} W ({1} Wd збережено)</PowerConnectedRateStored>
+	<PowerNeeded>Потрібна потужність</PowerNeeded>
+	<PowerOutput>Вихідна потужність</PowerOutput>
+	<PowerActiveNeeded>{0} W, коли активний</PowerActiveNeeded>
+	<PowerBatteryStored>Зберігається</PowerBatteryStored>
+	<PowerBatteryEfficiency>Ефективність</PowerBatteryEfficiency>
+	<SelfDischarging>Саморозрядний</SelfDischarging>
+	<TargetTemperature>Цільова температура</TargetTemperature>
+	<PowerConsumptionMode>Поточне споживання електроенергії</PowerConsumptionMode>
+	<PowerConsumptionHigh>високий</PowerConsumptionHigh>
+	<PowerConsumptionLow>низько</PowerConsumptionLow>
+	<PowerConsumptionOff>вимкнено</PowerConsumptionOff>
+	<Indoors>В приміщенні</Indoors>
+	<IndoorsUnroofed>Без даху</IndoorsUnroofed>
+	<Outdoors>на відкритому повітрі</Outdoors>
+	<RotStateFresh>Свіжий</RotStateFresh>
+	<RotStateRotting>Гниття</RotStateRotting>
+	<RotStateDessicated>Висушений</RotStateDessicated>
+	<CurrentlyFrozen>Заморожені</CurrentlyFrozen>
+	<CurrentlyRefrigerated>Охолоджений, псується в {0}</CurrentlyRefrigerated>
+	<NotRefrigerated>Неохолоджений, псується в {0}</NotRefrigerated>
+	<OverADecade>понад десятиліття</OverADecade>
+	<LessThanADay>менше доби</LessThanADay>
+	<ShotBy>Знято {1_labelShort}</ShotBy>
+	<CannotHit>Неможливо вразити ціль.</CannotHit>
+	<ManhunterPerHit>Шанс стати людожером за удар</ManhunterPerHit>
+	<Ingredients>Інгредієнти</Ingredients>
+	<IngredientsDesc>Інгредієнти, які використовуються для приготування цієї страви.</IngredientsDesc>
+	<DietaryType>Дієтичний тип</DietaryType>
+	<DietaryTypeDesc>Вид виробленої страви. Деякі люди віддають перевагу певним видам страв.</DietaryTypeDesc>
+	<OnlyStacksWithCompatibleMeals>лише стопки з подібними стравами</OnlyStacksWithCompatibleMeals>
+	<PercentGrowth>{0} р</PercentGrowth>
+	<GrowthRate>Швидкість росту</GrowthRate>
+	<FullyGrownIn>Повністю вирощений в {0} зростання.</FullyGrownIn>
+	<PlantNeedsLightLevel>потребує рівня освітленості</PlantNeedsLightLevel>
+	<PlantResting>відпочинок</PlantResting>
+	<OutOfIdealTemperatureRange>множник зростання температури {0}%</OutOfIdealTemperatureRange>
+	<OutOfIdealTemperatureRangeNotGrowing>поза температурним діапазоном зростання</OutOfIdealTemperatureRangeNotGrowing>
+	<ReadyToHarvest>Готовий до збору врожаю.</ReadyToHarvest>
+	<Mature>зрілий.</Mature>
+	<AveragePlantAge>Середній вік рослин</AveragePlantAge>
+	<OldestPlantAge>Вік найстарішої рослини</OldestPlantAge>
+	<OutdoorGrowingPeriod>Період вегетації</OutdoorGrowingPeriod>
+	<NoGrowingPeriod>Ніколи</NoGrowingPeriod>
+	<GrowYearRound>Цілорічний</GrowYearRound>
+	<GrowSeasonHereNow>Вегетаційний період тут зараз.</GrowSeasonHereNow>
+	<CannotGrowBadSeasonTemperature>Не може рости (погана сезонна температура).</CannotGrowBadSeasonTemperature>
+	<Blighted>Поганий</Blighted>
+	<DyingBecauseExposedToLight>Вмирає через вплив світла</DyingBecauseExposedToLight>
+	<DyingBecauseOfTerrain>Вмирає через неідеальний рельєф</DyingBecauseOfTerrain>
+	<AutoCutNow>Зріз зараз</AutoCutNow>
+	<HarvestGerund>збирання</HarvestGerund>
+	<CutGerund>зрізання</CutGerund>
+	<CutAllBlight>Зрізати всі фітофтороз</CutAllBlight>
+	<CutAllBlightDesc>Позначити всі уражені рослини для знищення. Пошкоджені рослини не дадуть їжі чи ресурсів, і їх слід знищити до того, як хвороба пошириться.</CutAllBlightDesc>
+	<Zone>Зона</Zone>
+	<GrowingZone>Зона вирощування</GrowingZone>
+	<GrowingGroup>зростання</GrowingGroup>
+	<Stockpile>Зона запасів</Stockpile>
+	<StockpileGroup>запасів</StockpileGroup>
+	<DumpingStockpile>Зона звалищ запасів</DumpingStockpile>
+	<CorpseStockpile>Зона запасів трупів</CorpseStockpile>
+	<Priority>Пріоритет</Priority>
+	<ClearAll>Очистити все</ClearAll>
+	<AllowAll>Дозволити усі</AllowAll>
+	<StorageGroup>Група</StorageGroup>
+	<StorageLabel>Назва</StorageLabel>
+	<StorageGroupLabel>Група зберігання</StorageGroupLabel>
+	<HitPoints>{0} точки життя</HitPoints>
+	<AnyQuality>будь-якої якості</AnyQuality>
+	<OnlyQuality>Лише {0}</OnlyQuality>
+	<Undiscovered>Невиявлене</Undiscovered>
+	<AnimalSterilizeConfirm>Ви впевнені, що бажаєте стерилізувати {PAWN_nameDef}? Це розлютить {FACTION_name}.</AnimalSterilizeConfirm>
+	<AnimalSlaughterConfirm>Ви впевнені, що хочете вбити {PAWN_nameDef}? Це розлютить {FACTION_name}.</AnimalSlaughterConfirm>
+	<AnimalReleaseConfirm>Ви впевнені, що хочете звільнити {PAWN_nameDef}? Це розлютить {FACTION_name}.</AnimalReleaseConfirm>
+	<ShowLearningHelperWhenEmptyToggleButton>Увімкнути видимість помічника навчання, коли він порожній.\n\nПомічник навчання завжди видимий, якщо є концепція, активована для вивчення. Цей перемикач зникає, якщо жодна концепція не активна.</ShowLearningHelperWhenEmptyToggleButton>
+	<ZoneVisibilityToggleButton>Увімкнути видимість зон.</ZoneVisibilityToggleButton>
+	<ShowBeautyToggleButton>Увімкнути відображення краси.\n\nВідображає красу світу так, як сприймає її персонаж, який стоїть на місці, на яке вказує курсор.</ShowBeautyToggleButton>
+	<ShowRoomStatsToggleButton>Увімкнути відображення статистики кімнати.\n\nВідображає кімнату статистику кімнати, на яку вказує курсор.</ShowRoomStatsToggleButton>
+	<ShowColonistBarToggleButton>Переключити панель колоністів.\n\nВідображає піктограми та основний статус для всіх колоністів у верхній частині екрана.\n\nВи можете змінити порядок колоністів на панелі колоністів, клацнувши правою кнопкою миші та перетягнувши їх.</ShowColonistBarToggleButton>
+	<ShowColonistBarToggleButtonController>Переключити колоністів панель.\n\nВідображає піктограми та основний статус для всіх колоністів у верхній частині екрана.\n\nВи можете змінити порядок колоністів на панелі колоністів, натиснувши ліву кнопку тригера та перетягнувши їх.</ShowColonistBarToggleButtonController>
+	<AutoHomeAreaToggleButton>Увімкнути автоматичне розширення домашньої області навколо нових будівель.</AutoHomeAreaToggleButton>
+	<AutoRebuildButton>Увімкнути автоматичне відновлення зруйнованих споруд на прибудинковій території.</AutoRebuildButton>
+	<CategorizedResourceReadoutToggleButton>Увімкнути категоризований режим у вікні зчитування ресурсів.</CategorizedResourceReadoutToggleButton>
+	<ShowAnimalNamesToggleButton>Увімкнути відображення назв тварин для приручених тварин.</ShowAnimalNamesToggleButton>
+	<ShowRoofOverlayToggleButton>Увімкнути видимість дахів.</ShowRoofOverlayToggleButton>
+	<ShowFertilityOverlayToggleButton>Увімкнути накладення родючості.\n\nЦе показує, наскільки родючий ґрунт, що впливає на те, які види рослин можуть рости та як швидко вони ростуть.</ShowFertilityOverlayToggleButton>
+	<ShowTerrainAffordanceOverlayToggleButton>Увімкнути видимість доступність рельєфу.\n\nЦе стосується того, які типи будівель можна побудувати в кожному місці.\n\nНаприклад, деякі типи землі приймають лише легкі або середні будівлі, але не важкі. Мости можна будувати лише на воді.</ShowTerrainAffordanceOverlayToggleButton>
+	<LockNorthUpToggleButton>Заблокувати обертання камери, щоб північний полюс завжди був угорі.</LockNorthUpToggleButton>
+	<UsePlanetDayNightSystemToggleButton>Увімкнути денне/нічне освітлення на перегляді планети.</UsePlanetDayNightSystemToggleButton>
+	<ShowBasesExpandingIconsToggleButton>Увімкнути відображення піктограм, що розгортаються, для поселень, що належать іншим фракціям.</ShowBasesExpandingIconsToggleButton>
+	<ShowImportantExpandingIconsToggleButton>Увімкнути відображення піктограм, що розгортаються, для важливих місць, таких як ваша колонія, локації квестів і активні місця карти.</ShowImportantExpandingIconsToggleButton>
+	<ShowWorldFeaturesToggleButton>Увімкнути видимість назв форм рельєфу.</ShowWorldFeaturesToggleButton>
+	<ShowTemperatureOverlayToggleButton>Увімкнути теплове накладання. Це показує температуру повітря в кожній кімнаті та на вулиці.\n\nКолоністи будуть незадоволені, якщо температура буде надто високою або надто низькою. Вплив екстремальних температур може призвести до гіпотермії, обмороження, теплового удару, опіків і смерті.</ShowTemperatureOverlayToggleButton>
+	<HotKeyTip>Гаряча клавіша</HotKeyTip>
+	<FireOn>пожежа на {1_label}</FireOn>
+	<Burning>Горіння</Burning>
+	<FireSizeLower>розмір пожежі {0}</FireSizeLower>
+	<GameConditionsTip>Особливі умови, що зараз впливають на територію.</GameConditionsTip>
+	<TimeLeft>залишився час</TimeLeft>
+	<ImpactDate>вплив дата</ImpactDate>
+	<SourceUnknown>Джерело невідоме.</SourceUnknown>
+	<ClickToJumpToSource>Натисніть, щоб перейти до джерела.</ClickToJumpToSource>
+	<ClickToJumpToFlashstorm>Натисніть, щоб перейти до спалаху.</ClickToJumpToFlashstorm>
+	<CausedByQuest>Спричинено квестом: {0}</CausedByQuest>
+	<NoStuffsToBuildWith>У вас немає придатних матеріалів, з яких можна це створити.</NoStuffsToBuildWith>
+	<WillGetWorkSpeedPenalty>{0} матиме штраф за швидкість роботи</WillGetWorkSpeedPenalty>
+	<MustPlaceUnroofed>Не можна помістити під дах.</MustPlaceUnroofed>
+	<MustPlaceUnderThickRoof>Потрібно розташувати під товстим дахом.</MustPlaceUnderThickRoof>
+	<MustPlaceOnWall>Потрібно розташувати біля стіни.</MustPlaceOnWall>
+	<SomethingPlacedOnThisWall>На цій стіні вже щось розміщено.</SomethingPlacedOnThisWall>
+	<CannotSupportAttachment>Ця будівля не підтримує кріплення.</CannotSupportAttachment>
+	<MustPlaceHeadOnShipBeam>Потрібно розмістити голову, прикріплену до балки конструкції корабля.</MustPlaceHeadOnShipBeam>
+	<MustPlaceNextToHopperAccepter>Потрібно розмістити поруч із тим, що потребує бункера.</MustPlaceNextToHopperAccepter>
+	<MustPlaceOnSteamGeyser>Потрібно розмістити безпосередньо на парі гейзер.</MustPlaceOnSteamGeyser>
+	<MustPlaceCoolerWithFreeSpaces>Як гаряча, так і холодна сторони охолоджувача повинні бути відкритими.</MustPlaceCoolerWithFreeSpaces>
+	<MustPlaceVentWithFreeSpaces>Обидві сторони повинні бути відкритими для проходження повітря.</MustPlaceVentWithFreeSpaces>
+	<MustPlaceAdjacentStandable>Потрібно розташувати з достатнім простором з усіх боків.</MustPlaceAdjacentStandable>
+	<MustPlaceNearFuelingPort>Потрібно розташувати поруч із паливним портом пускової установки.</MustPlaceNearFuelingPort>
+	<MustPlaceOnDrillable>Потрібно розмістити на ресурсах, які можна бурити.</MustPlaceOnDrillable>
+	<CannotPlaceAdjacentTrap>Не можна розмістити поруч із пастки.</CannotPlaceAdjacentTrap>
+	<CannotPlaceAdjacentSameDef>Не можна розмістити поруч з іншою будівлею такого ж типу.</CannotPlaceAdjacentSameDef>
+	<WindTurbine_WindPathIsBlockedBy>Заблоковано</WindTurbine_WindPathIsBlockedBy>
+	<WindTurbine_WindPathIsBlockedByRoof>Заблоковано дахом</WindTurbine_WindPathIsBlockedByRoof>
+	<Watermill_WaterUsedTwice>Потік зменшено: Турбулентність від іншого водяного млина</Watermill_WaterUsedTwice>
+	<CasketContains>Містить</CasketContains>
+	<CasketWarning>Увага!\n\n{PAWN_nameDef} — ваш останній окремий колоніст! Якщо ви дозволите {PAWN_objective} увійти в цю скриню, ви не зможете продовжити гру. Ви впевнені, що бажаєте продовжити?</CasketWarning>
+	<ShipReportCannotLaunch>Не вдається запустити.</ShipReportCannotLaunch>
+	<ShipReportCanLaunch>Готовий до запуску.</ShipReportCanLaunch>
+	<ShipReportMissingPart>Відсутній критичний компонент</ShipReportMissingPart>
+	<ShipReportMissingPartRequires>потрібно</ShipReportMissingPartRequires>
+	<ShipReportNoFullPods>Немає повних скриньок криптосну</ShipReportNoFullPods>
+	<ShipReportHibernating>Гібернація компонента</ShipReportHibernating>
+	<ShipReportNotReady>Компонент ще не готовий</ShipReportNotReady>
+	<ShipNoSettlementToReturnTo>Немає поселення, до якого можна повернутися. Спершу сформуйте угоду.</ShipNoSettlementToReturnTo>
+	<HibernateWarning>(*Name)Charlon Whitestone(/Name) готовий розпочати послідовність відновлення реактора в сплячий режим.\n\nВін попереджає вас, що процес триватиме близько 15 днів, і енергетичний підпис можна буде виявити на великій відстані.\n\nЦей вид енергетичного підпису вказує здатність до міжзоряних польотів і привабить банди відчайдушних рейдерів і зграї смертоносних механоїдів.\n\nНа вас нападуть з інтенсивністю, якої ви ніколи не бачили. Спершу переконайтеся, що ваш захист готовий.</HibernateWarning>
+	<HibernateWarningStandalone>Реактор готовий до включення.\n\nПроцес триватиме близько 15 днів, і енергетичний підпис можна буде виявити на великій відстані. Така енергетична сигнатура вказує на здатність до міжзоряних польотів і привабить банди відчайдушних рейдерів і зграї смертоносних механоїдів.\n\nНа вас нападуть з інтенсивністю, якої ви ніколи не бачили. Спершу переконайтеся, що ваш захист готовий.</HibernateWarningStandalone>
+	<HibernateWarningPacifist>(*Name)Charlon Whitestone(/Name) готовий почати послідовність відновлення реактора в сплячий режим. Він попереджає вас, що процес триватиме близько 15 днів.</HibernateWarningPacifist>
+	<HibernateWarningStandalonePacifist>Реактор готовий до запуску. Процес триватиме приблизно 15 днів.</HibernateWarningStandalonePacifist>
+	<SkillNeurotrainerLabel>навички ({0})</SkillNeurotrainerLabel>
+	<SkillNeurotrainerUseLabel>Використати тренер навичок, щоб вивчити {0}</SkillNeurotrainerUseLabel>
+	<SkillNeurotrainerDescription>Одноразова супердоза механітів, яка тренує певний навик.\n\nДоза вводиться через орбіту ока. Потрапивши в мозок, механіти швидко покращують навички суб’єкта в певній області, за потреби перетворюючись на нервову тканину.</SkillNeurotrainerDescription>
+	<SkillNeurotrainerUsed>{USER_labelShort} використовував нейротренажер {1}, щоб перейти з рівня {2} на рівень {3}.</SkillNeurotrainerUsed>
+	<Installed>Встановлено</Installed>
+	<NotInstalled>Не встановлено</NotInstalled>
+	<MinifiedTreeWillDieIn>Витягнуте дерево помре в {time}, якщо тільки пересаджено.</MinifiedTreeWillDieIn>
+	<Title>Назва</Title>
+	<Untitled>Без назви</Untitled>
+	<UnfinishedItem>Незакінчений {0}</UnfinishedItem>
+	<UnfinishedItemWithStuff>Незавершений {0} {1}</UnfinishedItemWithStuff>
+	<Quality>Якість</Quality>
+	<quality>якість</quality>
+	<QualityDescription>Якість предмета показує, наскільки добре його виготовлено.</QualityDescription>
+	<QualityIs>Якість: {0}</QualityIs>
+	<Mood_MentalState>психічний стан</Mood_MentalState>
+	<Mood_AboutToBreak>майже зламатися</Mood_AboutToBreak>
+	<Mood_OnEdge>на межі</Mood_OnEdge>
+	<Mood_Stressed>напружений</Mood_Stressed>
+	<Mood_Neutral>нейтральна</Mood_Neutral>
+	<Mood_Content>вміст</Mood_Content>
+	<Mood_Happy>щасливий</Mood_Happy>
+	<GameOver>Гра закінчена</GameOver>
+	<GameOverEveryoneDead>Всі мертві або пішли. Ця історія закінчена.\n\nМожливо, хтось інший знайде застосування руїнам цього місця.</GameOverEveryoneDead>
+	<GameOverPlanetkillerImpact>Зі швидкістю, близькою до світла, зброя-вбивця планет врізалася в землю з силою трильйона водневих бомб. Подібно до водяної кулі, вистріленої з гвинтівки, цей світ розплавився під ударом і розпорошив свої розплавлені кишки по всьому космосу.\n\nЧастина {0} тепер є невеликим поясом астероїдів. Решта — це розплавлений, радіоактивний пекельний ландшафт, який постійно рябить від кілометрових землетрусів.\n\nВи не вижили.</GameOverPlanetkillerImpact>
+	<GameOverShipLaunchedIntro>Ви запустили корабель!</GameOverShipLaunchedIntro>
+	<GameOverShipLaunchedEnding>Тепер ваша машина намагатиметься направити корабель у безпечне місце. Він може знайти процвітаючу планету в цій системі. Або він може здійснити багатовікову подорож до іншої зірки. Він навіть може вирішити сховатися під льодом на астероїді на кілька тисяч років, чекаючи, поки хтось побудує тут новий блискучий світ.\n\nВи дізнаєтесь про це, коли прокинетеся.</GameOverShipLaunchedEnding>
+	<GameOverColonistsEscaped>Ці колоністи втекли:\n\n{0}</GameOverColonistsEscaped>
+	<GameOverColonistsLeft>Ці колоністи залишилися ззаду:\n\n{0}</GameOverColonistsLeft>
+	<GameOverInMemoryOf>На пам'ять:\n</GameOverInMemoryOf>
+	<GameOverKeepWatching>Продовжуйте спостерігати</GameOverKeepWatching>
+	<GameOverKeepWatchingForNow>Продовжуйте спостерігати поки</GameOverKeepWatchingForNow>
+	<GameOverCreateNewWanderers>Створюйте нових мандрівників</GameOverCreateNewWanderers>
+	<GameOverCreateNewWanderersText>Всі мертві або зникли. Можливо, хтось знайде застосування руїнам цього місця.\n\nВиберіть нових мандрівників, які прибудуть до вашої колонії, і продовжте історію.</GameOverCreateNewWanderersText>
+	<GameOverMainMenu>Головне меню</GameOverMainMenu>
+	<NoColony>Жодна колонія</NoColony>
+	<NoWandererDestination>не може дістатися до пункту призначення</NoWandererDestination>
+	<GameOverCreateNewWanderersWait>треба чекати {0}h</GameOverCreateNewWanderersWait>
+	<LifespanExpiry>Закінчується у:</LifespanExpiry>
+	<InactiveFacility>неактивний</InactiveFacility>
+	<FacilityPotentiallyLinkedTo>Посилання на</FacilityPotentiallyLinkedTo>
+	<FacilityNoPotentialLinks>Не пов’язано з будівлею</FacilityNoPotentialLinks>
+	<FacilityMaxSimultaneousConnections>Максимум підключень на будівлю</FacilityMaxSimultaneousConnections>
+	<FacilityFrontBlocked>Фронт будівлі заблоковано.</FacilityFrontBlocked>
+	<DiseaseGrowthModeChanged_Growing>{PAWN_labelShort} {1} тепер зростає.</DiseaseGrowthModeChanged_Growing>
+	<DiseaseGrowthModeChanged_Stable>{PAWN_labelShort} {1} тепер стабільний.</DiseaseGrowthModeChanged_Stable>
+	<DiseaseGrowthModeChanged_Remission>{PAWN_labelShort} {1} зараз у стані ремісії.</DiseaseGrowthModeChanged_Remission>
+	<MarriageSpotUsable>Зараз можна використовувати.</MarriageSpotUsable>
+	<MarriageSpotNotUsable>Не можна використовувати: {0}.</MarriageSpotNotUsable>
+	<MarriageSpotNotStandable>заблоковано</MarriageSpotNotStandable>
+	<MarriageSpotDangerous>надто небезпечно для {1_labelShort}</MarriageSpotDangerous>
+	<MarriageSpotForbidden>заборонено для {1_labelShort}</MarriageSpotForbidden>
+	<MarriageSpotReserved>зарезервовано</MarriageSpotReserved>
+	<MarriageSpotUnreachable>недосяжний для {1_labelShort}</MarriageSpotUnreachable>
+	<MarriageSpotInPrisonCell>у тюремній камері</MarriageSpotInPrisonCell>
+	<NotEnjoyableOutsideTemperature>некомфортна температура</NotEnjoyableOutsideTemperature>
+	<ActivityIconMedicalRest>Медичний відпочинок</ActivityIconMedicalRest>
+	<ActivityIconSleeping>Сон</ActivityIconSleeping>
+	<ActivityIconFleeing>Втеча</ActivityIconFleeing>
+	<ActivityIconAttacking>Бійка</ActivityIconAttacking>
+	<ActivityIconIdle>Бездіяльність</ActivityIconIdle>
+	<ActivityIconBurning>Горіння</ActivityIconBurning>
+	<ActivityIconFormingCaravan>Формування каравану</ActivityIconFormingCaravan>
+	<DueForMaintenance>Час для обслуговування.</DueForMaintenance>
+	<DeterioratingDueToLackOfMaintenance>Погіршується через відсутність обслуговування.</DeterioratingDueToLackOfMaintenance>
+	<ProgressToNextLump>Перехід до наступної частини</ProgressToNextLump>
+	<ResourceBelow>Ресурс нижче</ResourceBelow>
+	<ProgressToNextPortion>Перехід до наступної частини</ProgressToNextPortion>
+	<DeepDrillNoResources>Немає ресурсів нижче.</DeepDrillNoResources>
+	<DeepDrillExhausted>Ресурси глибокого буріння вичерпано, буріння автоматично заборонено. Скасувати заборону на початок видобутку {0}.</DeepDrillExhausted>
+	<DeepDrillExhaustedNoFallback>Ресурси глибокого буріння вичерпано.</DeepDrillExhaustedNoFallback>
+	<ChargesRemaining>Залишок витрат</ChargesRemaining>
+	<LearningHelper>Помічник у навчанні</LearningHelper>
+	<LearningHelperTooltip>Репетитор у грі, який надає вам інформацію про теми, що стосуються поточного стану вашої колонії</LearningHelperTooltip>
+	<MarkLearned>Позначити як вивчене</MarkLearned>
+	<AlreadyLearned>Вже вивчено</AlreadyLearned>
+	<Filter>Фільтр</Filter>
+	<CompassTip>Показує північний напрямок. Клацніть, щоб повернути камеру так, щоб північний полюс був угорі.</CompassTip>
+	<RoutePlannerButtonTip>Натисніть, щоб увійти в режим планування, де ви можете спланувати свою подорож і розрахувати відстань між точками шляху.</RoutePlannerButtonTip>
+	<RoutePlannerAddTwoOrMoreWaypoints>Додати дві або більше точок шляху.</RoutePlannerAddTwoOrMoreWaypoints>
+	<RoutePlannerAddOneOrMoreWaypoints>Додати одну або більше точок шляху.</RoutePlannerAddOneOrMoreWaypoints>
+	<RoutePlannerEstTimeToFinalDest>Загальний час маршруту: {0}</RoutePlannerEstTimeToFinalDest>
+	<RoutePlannerUsingAverageTicksPerMoveWarning>У режимі планування використовується швидкість каравану за замовчуванням. Ваша швидкість може відрізнятися.</RoutePlannerUsingAverageTicksPerMoveWarning>
+	<RoutePlannerUsingTicksPerMoveOfCaravan>Обчислення для: {0}</RoutePlannerUsingTicksPerMoveOfCaravan>
+	<RoutePlannerPressRMBToAddAndRemoveWaypoints>Права кнопка миші: Додати/видалити маршрутні точки.</RoutePlannerPressRMBToAddAndRemoveWaypoints>
+	<RoutePlannerPressRMBToAddAndRemoveWaypointsController>Лівий тригер: Додати/видалити маршрутні точки.</RoutePlannerPressRMBToAddAndRemoveWaypointsController>
+	<RoutePlannerPressEscapeToExit>ESC: Вийти з режиму планування.</RoutePlannerPressEscapeToExit>
+	<RoutePlannerPressEscapeToExitController>{Key:Cancel}: Вийти з режиму планування.</RoutePlannerPressEscapeToExitController>
+	<RoutePlannerPressEscapeToReturnToCaravanFormationDialog>ESC: Повернутися до діалогове вікно формування каравану.</RoutePlannerPressEscapeToReturnToCaravanFormationDialog>
+	<RoutePlannerPressEscapeToReturnToCaravanFormationDialogController>{Key:Cancel}: Повернення до діалогового вікна формування каравану.</RoutePlannerPressEscapeToReturnToCaravanFormationDialogController>
+	<EstimatedTimeToWaypoint>Est. час у дорозі: {0}</EstimatedTimeToWaypoint>
+	<EstimatedTimeToWaypointFromPrevious>Оч. час у дорозі (від попередньої маршрутної точки): {0}</EstimatedTimeToWaypointFromPrevious>
+	<EstimatedTimeToTile>Оч. час у дорозі: {0}</EstimatedTimeToTile>
+	<ForagedFoodAmount>Кількість їжі</ForagedFoodAmount>
+	<OutfitAnything>Що завгодно</OutfitAnything>
+	<OutfitWorker>Робітник</OutfitWorker>
+	<OutfitSoldier>Солдат</OutfitSoldier>
+	<OutfitNudist>Нудист</OutfitNudist>
+	<OutfitSpacefarer>Космічний політ</OutfitSpacefarer>
+	<HibernatableHibernating>Зимовий сон</HibernatableHibernating>
+	<HibernatableStartingUp>Початок</HibernatableStartingUp>
+	<ClickToSeeAvailableOrders_WorldObject>{0}: Переглянути доступні замовлення...</ClickToSeeAvailableOrders_WorldObject>
+	<ClickToSeeAvailableOrders_Empty>Дивитися доступні замовлення...</ClickToSeeAvailableOrders_Empty>
+	<PawnTooltipWithDescAndPrimaryEquip>{0} ({1})\n{2}\n{3}</PawnTooltipWithDescAndPrimaryEquip>
+	<PawnTooltipWithDescNoPrimaryEquip>{0} ({1})\n{2}</PawnTooltipWithDescNoPrimaryEquip>
+	<PawnTooltipWithPrimaryEquipNoDesc>{0}\n{1}\n{2}</PawnTooltipWithPrimaryEquipNoDesc>
+	<PawnTooltipNoDescNoPrimaryEquip>{0}\n{1}</PawnTooltipNoDescNoPrimaryEquip>
+	<PawnTooltipPsychicEntropyStats>Швидкість падіння: {0} / с ({1}s до нуля)</PawnTooltipPsychicEntropyStats>
+	<PawnTooltipPsychicEntropyDesc>Нейронний нагрів збільшується після використання психічної сили. Перевищення нормальної межі може спричинити психічний зрив, який триватиме кілька днів.\n\nНервовий жар з часом розсіюється природним чином. Цей процес можна прискорити, якщо ви одягаєте одяг з елтекса або відчуваєте біль.</PawnTooltipPsychicEntropyDesc>
+	<PawnTooltipPsychicEntropyPainFocus>Посилення болю\n\nБіль зосереджує розум і прискорює нервове розсіювання тепла.\n\nРівень болю: {0}\nБонуси до відновлення тепла: {1}</PawnTooltipPsychicEntropyPainFocus>
+	<PawnTooltipPsychicEntropyLimit>Увімкнути нейронний обмежувач тепла. Перевищення ліміту тепла може спричинити психічний зрив на кілька днів. Це не завдасть постійних пошкоджень.</PawnTooltipPsychicEntropyLimit>
+	<PawnTooltipPsyfocus>Псифокус: {0}</PawnTooltipPsyfocus>
+	<PawnTooltipGenderAndKindLabel>{0} {1}</PawnTooltipGenderAndKindLabel>
+	<Reward_Pawn_DropPod>a {0_age}-річний {0_title} на ім'я {0_nameDef} прибуде в транспортній капсулі {0_relationInfoInParentheses}</Reward_Pawn_DropPod>
+	<Reward_Pawn_WalkIn>a {0_age}-річний {0_title} під назвою {0_nameDef} прибуде та приєднається до вас {0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
+	<Reward_Pawn_Caravan>{0_age}-річний {0_title} на ім'я {0_nameDef} приєднається до вас {0_relationInfoInParentheses}</Reward_Pawn_Caravan>
+	<Reward_Items>прибудуть транспортні капсули з такими ресурсами (загальна вартість {1}):\n\n{0}</Reward_Items>
+	<Reward_Items_Caravan>ви отримаєте (загальна значення {1}):\n\n{0}</Reward_Items_Caravan>
+	<Reward_Goodwill>ваші відносини фракції з {0_name} покращаться на {1}</Reward_Goodwill>
+	<Reward_PassageOffworld>вас потрапить до зірок</Reward_PassageOffworld>
+	<Reward_PassageOffworld_Label>Перехід за межі світу</Reward_PassageOffworld_Label>
+	<Reward_CampLoot>ви можете пограбувати все з табору</Reward_CampLoot>
+	<Reward_CampLoot_Label>Здобич табору</Reward_CampLoot_Label>
+	<Reward_Unknown>Незрозуміло, що станеться, якщо ви приймете цей квест</Reward_Unknown>
+	<Reward_Unknown_Label>Невідомо</Reward_Unknown_Label>
+	<Reward_VisitorsHelp>відвідувачі працюватимуть і воюватимуть за вас</Reward_VisitorsHelp>
+	<Reward_VisitorsHelp_Label>Допомога відвідувачів</Reward_VisitorsHelp_Label>
+	<Reward_BestowingCeremony_Label>Новий рівень psylink</Reward_BestowingCeremony_Label>
+	<Reward_BestowingCeremony>{PAWNNAME} отримує psylink</Reward_BestowingCeremony>
+	<Reward_ShuttleLoot_Label>Здобич шатла</Reward_ShuttleLoot_Label>
+	<Reward_ShuttleLoot>ви можете деконструювати та грабувати шаттл</Reward_ShuttleLoot>
+	<Reward_PossibleFutureReward_Label>Можлива майбутня винагорода</Reward_PossibleFutureReward_Label>
+	<Reward_PossibleFutureReward>нагорода, яка може бути надана в майбутньому</Reward_PossibleFutureReward>
+	<Reward_Title_Label>{TITLE} титул</Reward_Title_Label>
+	<Reward_Title>{PAWNNAME} отримує {TITLE} титул із {FACTION}</Reward_Title>
+	<TotalValue>значення {0}</TotalValue>
+	<BondedWith>Прив'язаний до: {0}</BondedWith>
+	<NotBonded>Ще не прив’язаний</NotBonded>
+	<BladelinkBondedToSomeoneElse>прив’язаний до когось</BladelinkBondedToSomeoneElse>
+	<BladelinkAlreadyBonded>(існуючий зв’язок)</BladelinkAlreadyBonded>
+	<BladelinkAlreadyBondedDialog>Особа може прив’язуватися лише до однієї зброї-персони одночасно.\n\nЩоб спорядити та зв’язатися з {WEAPON_labelShort}, поточною прив’язаною зброєю {PAWN_nameDef} {BONDEDWEAPON_labelShort} необхідно спочатку знищити.</BladelinkAlreadyBondedDialog>
+	<BladelinkAlreadyBondedMessage>{PAWN_nameDef} уже пов’язано з {BONDEDWEAPON_labelShort}</BladelinkAlreadyBondedMessage>
+	<Biocoded>біокодований {0}</Biocoded>
+	<CodedFor>Біокодування: {0}</CodedFor>
+	<BiocodedCodedForSomeoneElse>біокодований</BiocodedCodedForSomeoneElse>
+	<InterceptsProjectilesEvery>Перехоплює {0} кожні {1}.</InterceptsProjectilesEvery>
+	<InterceptsProjectiles>Перехоплює {0}.</InterceptsProjectiles>
+	<InterceptsProjectiles_BothProjectiles>наземні та повітряні снаряди</InterceptsProjectiles_BothProjectiles>
+	<InterceptsProjectiles_GroundProjectiles>наземні снаряди</InterceptsProjectiles_GroundProjectiles>
+	<InterceptsProjectiles_AerialProjectiles>повітряні снаряди</InterceptsProjectiles_AerialProjectiles>
+	<AffectedGender>Уражена стать</AffectedGender>
+	<CausedByHediff>Спричинено: {0}</CausedByHediff>
+	<DamageFactorWeakness>{DAMAGE_label} слабкість</DamageFactorWeakness>
+	<DamageFactorResistance>{DAMAGE_label} опір</DamageFactorResistance>
+	<DamageFactor>{DAMAGE_label} шкода, яку отримує ця істота, множиться на цю кількість.</DamageFactor>
+	<HealingHealHediff>{1} {0_nameDef} було зцілено.</HealingHealHediff>
+	<HealingRestoreBodyPart>{1} {0_nameDef} було відновлено.</HealingRestoreBodyPart>
+	<WarningBuildingCausesHostility>Застереження: розміщення будівлі тут розлютить {FACTION_name}!</WarningBuildingCausesHostility>
+	<ChooseLandingSite>Виберіть місце посадки</ChooseLandingSite>
+	<LordJobOutcomeChances>Шанси на результат за якості {0}</LordJobOutcomeChances>
+	<ExpectedLordJobDuration>Очікувана тривалість</ExpectedLordJobDuration>
+	<Ritual>ритуал</Ritual>
+	<RitualTakesPlaceAt>Відбувається о</RitualTakesPlaceAt>
+	<RitualTargetThingDefsInfo>Будь-який {0}</RitualTargetThingDefsInfo>
+	<LordReportAttending>Відвідування {0}</LordReportAttending>
+	<RitualCalledOff>{0} скасовано.</RitualCalledOff>
+	<RitualNobodyAttended>{0} не було завершено через відсутність відвідувачів.</RitualNobodyAttended>
+	<RitualFinished>{0} було завершено.</RitualFinished>
+	<RitualEndsIn>закінчується на {0}</RitualEndsIn>
+	<RitualStartAnyTime>Можна почати будь-коли</RitualStartAnyTime>
+	<RitualStartEvent>Можна почати після події</RitualStartEvent>
+	<RitualFocusObjects>Фокус об'єктів</RitualFocusObjects>
+	<RitualParticipatingRoles>Ролі участі</RitualParticipatingRoles>
+	<Organizers>Організатори</Organizers>
+	<QualityFactors>Чинники якості</QualityFactors>
+	<QualityFactorTooltipUncertain>Ця умова може бути виконана залежно від того, як розвиватимуться події.\n\nЯкщо вона виконана, буде застосовано бонус за якість.</QualityFactorTooltipUncertain>
+	<QualityFactorTooltipNotFulfilled>Ця умова не виконується.\n\nБонус якості не застосовуватиметься.</QualityFactorTooltipNotFulfilled>
+	<Spectators>Глядачі</Spectators>
+	<NotParticipating>Не бере участь</NotParticipating>
+	<DragPawnsToRolesInfo>Перетягніть або клацніть лівою/правою кнопкою миші, щоб перемістити людей.</DragPawnsToRolesInfo>
+	<DragPawnsToRolesInfoController>Перетягніть або клацніть, щоб перемістити людей.</DragPawnsToRolesInfoController>
+	<RitualBeginSlaveDesc>Раб. Людська власність інших.</RitualBeginSlaveDesc>
+	<RitualBeginSleepingDesc>{0_labelShort} спить. Якщо включити в подію, {0_pronoun} прокинеться для участі.</RitualBeginSleepingDesc>
+	<RitualBeginSleepingWarning>Деякі з обраних учасників сплять. Вони прокинуться, коли ви почнете подію.</RitualBeginSleepingWarning>
+	<RitualRoleRequiresSocialRole>Цю посаду найкраще виконувати колоніст, який займає соціальну роль {0}.\n\nЯкщо хтось без цієї ролі займає цю посаду, ви не отримаєте наступні бонуси:</RitualRoleRequiresSocialRole>
+	<RitualRoleCantSubstitute>Немає доступної заміни для ролі {0}.</RitualRoleCantSubstitute>
+	<RitualOutcomeProgress>{0} прогрес</RitualOutcomeProgress>
+	<RitualOutcomeQualityAbstract>Якість {0} залежить від</RitualOutcomeQualityAbstract>
+	<RitualOutcomeQualitySpecific>{0} загальна якість була {1}, визначена цими факторами</RitualOutcomeQualitySpecific>
+	<RitualOutcomePerformedRecently>Виконано нещодавно</RitualOutcomePerformedRecently>
+	<RitualQualityExpectations>{0} очікування</RitualQualityExpectations>
+	<RitualAmbienceSound>Звук ритуальної атмосфери</RitualAmbienceSound>
+	<RitualQualityLowWarning>Загальна якість {0} нижча за {1}. Продовження, швидше за все, негативно вплине на вашу колонію.\n\nВи впевнені?</RitualQualityLowWarning>
+	<AbilitySpeechDisabledNoSpot>Немає доступного відповідного місця для розмови.</AbilitySpeechDisabledNoSpot>
+	<AbilityDisabledNoCapacity>{0_labelShort} не підтримує {1}.</AbilityDisabledNoCapacity>
+	<RitualOutcomeExtraDesc_Mood>Кожен, хто бере участь у ритуалі, отримує {0} настрій на {1} днів.</RitualOutcomeExtraDesc_Mood>
+	<RitualOutcomeNoQuality>Цей ритуал не має якісних компенсацій, тому завжди очікується найкращий результат</RitualOutcomeNoQuality>
+	<Begin>Початок</Begin>
+	<BeginRitual>Початок {0}</BeginRitual>
+	<BeginRitualFor>Початок {0} для {1}</BeginRitualFor>
+	<QualityOutOf>{0} (з {1})</QualityOutOf>
+	<DateRitualNoObligation>{0} є ритуалом, що залежить від дати. Ви зможете почати його в {1}, на {2}.</DateRitualNoObligation>
+	<PreceptReplaceWith>Замініть на</PreceptReplaceWith>
+	<RitualSeatOf>Ритуальне місце {IDEOS}</RitualSeatOf>
+	<ExpectedLordJobQuality>Очікувана якість</ExpectedLordJobQuality>
+	<StartingQuality>Початкова якість</StartingQuality>
+	<RitualPredictedOutcomeDescPawnStat>{PAWN_labelShort} {1}</RitualPredictedOutcomeDescPawnStat>
+	<RitualPredictedOutcomeDescRoomBeauty>Кімната краса</RitualPredictedOutcomeDescRoomBeauty>
+	<RitualPredictedOutcomeDescPawnExpectations>{PAWN_labelShort}Очікування</RitualPredictedOutcomeDescPawnExpectations>
+	<RitualOutcomeLovedOnePresentLabel>Подарунок коханої людини</RitualOutcomeLovedOnePresentLabel>
+	<RitualOutcomeLovedOnePresentTip>Будь-яка особа, яку {PAWN_labelShort} вважає своїм другом або більше.</RitualOutcomeLovedOnePresentTip>
+	<RitualOutcomeLabelAnyOfThese>Будь-який із цих</RitualOutcomeLabelAnyOfThese>
+	<RitualRoleReplaces>Замінює {PAWN_labelShort}</RitualRoleReplaces>
+	<Present>присутній</Present>
+	<Used>{0} використовуваний</Used>
+	<StartingRitualQuality>{0}, починаючи з якість</StartingRitualQuality>
+	<OutcomeBonusDesc_Quality>до {0} якість</OutcomeBonusDesc_Quality>
+	<OutcomeBonusDesc_QualitySingleOffset>{0} якість</OutcomeBonusDesc_QualitySingleOffset>
+	<OutcomeLetterLabel>{OUTCOMELABEL} {RITUALLABEL}</OutcomeLetterLabel>
+	<MaxValue>Максимум: {0}</MaxValue>
+	<ThingOf>{0} з</ThingOf>
+	<ThingOfSource>{0} з {1}</ThingOfSource>
+	<ThingOfTwoSources>{0} з {1} і {2}</ThingOfTwoSources>
+	<BlindSmoke>сліпий дим</BlindSmoke>
+	<ToxGas>токсичний газ</ToxGas>
+	<RotStink>сморід гниття</RotStink>
+	<DeadlifeDust>мертвий пил</DeadlifeDust>
+	<AbilityDisabledUndrafted>необхідно створити проект.</AbilityDisabledUndrafted>
+	<AbilityOnCooldown>здатність під час охолодження. Він буде доступний у {0}.</AbilityOnCooldown>
+	<AbilityNoCharges>можливість поза платою.</AbilityNoCharges>
+	<AbilityAlreadyQueued>можливість уже в черзі.</AbilityAlreadyQueued>
+	<AbilityReadyLabel>Можливість, готова для {PAWN_nameDef}: {0}</AbilityReadyLabel>
+	<AbilitiesReadyLabel>Здібності, готові для {PAWN_nameDef}: {0}</AbilitiesReadyLabel>
+	<AbilityReadyText>{0_nameDef} готова до використовуйте {1}.</AbilityReadyText>
+	<AbilityDisabledInRitual>{0_labelShort} бере участь у {1}.</AbilityDisabledInRitual>
+	<Charges>Заряди</Charges>
+	<PawnIsInMentalState>{0_nameDef} перебуває в психічному стані.</PawnIsInMentalState>
+	<PawnIsInAggroMentalState>{0_nameDef} перебуває в агресивному психічному стані.</PawnIsInAggroMentalState>
+	<DisabledWorkLabel>Інваліди роботи</DisabledWorkLabel>
+	<DisabledNeedsLabel>Інваліди потребують</DisabledNeedsLabel>
+	<GlowerChangeColor>змінити колір</GlowerChangeColor>
+	<GlowerChangeColorDescription>Змінити колір світла.</GlowerChangeColorDescription>
+	<GlowerChangeColorNeedsResearch>Ви повинні дослідити {0}, щоб змінити колір світла.</GlowerChangeColorNeedsResearch>
+	<ShieldPersonalTip>Особистий щит, який намагатиметься зупинити вхідні снаряди чи осколки. Він запобігає вистрілу власника та миттєво вимикається, якщо в нього потрапляє EMP.</ShieldPersonalTip>
+	<UnrecruitableDesc>{PAWN_nameDef} настільки відданий дому {PAWN_possessive}, що {PAWN_pronoun} відмовиться бути вербованим, якщо його потрапить у полон.</UnrecruitableDesc>
+	<Random>Випадкове</Random>
+	<PlantThing>Завод {0_label}</PlantThing>
+	<PlantThingDesc>Завод a {0_label} у вибраній місцевості.</PlantThingDesc>
+	<CancelPlantThing>Скасувати посадку {0_label}</CancelPlantThing>
+	<CancelPlantThingDesc>Скасувати посадку {0_label}.</CancelPlantThingDesc>
+	<AbilitySpeechDisabledAnotherGatheringInProgress>Триває ще одне зібрання.</AbilitySpeechDisabledAnotherGatheringInProgress>
+	<AbilitySpeechCooldown>Наступна промова готова в</AbilitySpeechCooldown>
+	<AbilitySpeechTargetsLabel>Почато в</AbilitySpeechTargetsLabel>
+	<Benefits>Переваги</Benefits>
+	<Dangers>Небезпеки</Dangers>
+	<AlreadyUnlocked>уже розблоковано</AlreadyUnlocked>
+	<WhenDiscovered>при виявленні</WhenDiscovered>
+	<BookMentalBreakMessage>Після прочитання {0}.</BookMentalBreakMessage>
+	<BookReadProgress>{0} виконано (завершено через {1} годин)</BookReadProgress>
+	<BookLearningModifier>швидкість навчання</BookLearningModifier>
+	<BookMentalBreak>Шанс психічного розриву</BookMentalBreak>
+	<BookNotReadable>{BOOK_labelShort} не читається</BookNotReadable>
+	<BookCantRead>{PAWN_nameDef} не може читати</BookCantRead>
+	<BookCantBeStage>{PAWN_nameDef} має бути {STAGES}</BookCantBeStage>
+	<BookBlind>{PAWN_nameDef} сліпий</BookBlind>
+	<BookMaxLevel>максимальний рівень {0}</BookMaxLevel>
+	<ReadingReportHeader>Читання {0}: {1} виконано (завершено в {2} годин)</ReadingReportHeader>
+	<ReadingDialogTitle>Призначити читання</ReadingDialogTitle>
+	<ReadingAssignTo>Призначити {0}</ReadingAssignTo>
+	<ReadingAssign>Призначити</ReadingAssign>
+	<ContainedBooksDesc>Книги, які зараз знаходяться на цій книжковій полиці.</ContainedBooksDesc>
+	<BookshelfStoredInspect>Книги, що зберігаються</BookshelfStoredInspect>
+	<BookshelfReadingBonusInspect>Бонус за читання в кімнаті</BookshelfReadingBonusInspect>
+	<EjectBookTooltip>Видалити цю книгу з книжкової полиці.</EjectBookTooltip>
+	<CommandPushTo>Надіслати до...</CommandPushTo>
+	<RequiredCapacity>потрібно {0}</RequiredCapacity>
+	<UnableToEnterPortal>Неможливо ввести {0}, пункт призначення заблоковано</UnableToEnterPortal>
+	<ResearchNotDiscovered>Ця категорія досліджень не виявлена.</ResearchNotDiscovered>
+	<Emergence>Виникнення</Emergence>
+	<RemovePart>видалити {0}</RemovePart>
+	<DoWorkAtThing>{GERUND} {TARGETLABEL} в</DoWorkAtThing>
+	<CanBeStudiedInDuration>можна вивчати в {0}</CanBeStudiedInDuration>
+	<AboutToExplode>Про вибух</AboutToExplode>
+	<RefuelableNoFuelToEject>Немає палива для викиду</RefuelableNoFuelToEject>
+	<MainScreen_AnomalyAvailableNow>Тепер доступне нове розширення аномалії!</MainScreen_AnomalyAvailableNow>
+	<DisabledByScenario>Відключено сценарій</DisabledByScenario>
+	<BlockedByRoof>заблоковано дахом</BlockedByRoof>
+	<BlockedByTerrain>Заблоковано місцевістю (потрібна {0_label} підтримка місцевості)</BlockedByTerrain>
+	<DesignatorFillIn>Заповнити</DesignatorFillIn>
+	<DesignatorFillInDesc>Призначити цей кратер для заповнення. Колоніст, призначений для будівництва, заповнить його.</DesignatorFillInDesc>
+	<HackProgress>Прогрес злому</HackProgress>
+	<HackingSpeed>злом швидкість</HackingSpeed>
+	<HackingLastUser>{0}'s</HackingLastUser>
+	<Hacked>зламаний</Hacked>
+	<TerminalsHacked>Зламаний термінал</TerminalsHacked>
+	<IntellectualSkillPrerequisite>Потрібний інтелектуальний</IntellectualSkillPrerequisite>
+	<AutoHack>Автоматичний злом</AutoHack>
+	<AutoHackDesc>Якщо ввімкнено, дослідники автоматично зламають це.</AutoHackDesc>
+	<WorldSelectLayer>Переглянути {LAYER_label}</WorldSelectLayer>
+	<WorldJumpTo>Перейти до місця</WorldJumpTo>
+	<WorldJumpToDesc>Знайти колонію, караван або локацію у світі карта.</WorldJumpToDesc>
+	<NothingToJumpTo>Немає перейти.</NothingToJumpTo>
+	<CannotFunctionOnLayer>не працює в {0}</CannotFunctionOnLayer>
+	<NewSettlement>Нове поселення</NewSettlement>
+	<Settled>Оселе</Settled>
+	<Abandoned>Покинуте</Abandoned>
+	<CannotPerformPlanetLayer>Неможливо виконати {GERUND} {LAYER}</CannotPerformPlanetLayer>
+	<ThisWillNotAffectLayer>Це не вплине на вас {GERUND} {LAYER}.</ThisWillNotAffectLayer>
+	<EnterPortal>Вхід {0}</EnterPortal>
+	<EnteringPortal>Вхід {0}</EnteringPortal>
+	<CommandEnterPortalDesc>Виберіть людей і предмети для входу в {0}.</CommandEnterPortalDesc>
+	<CommandCancelEnterPortal>Скасувати вхід</CommandCancelEnterPortal>
+	<CommandCancelExitPortal>Скасувати вихід</CommandCancelExitPortal>
+	<CommandCancelEnterPortalDesc>Скасувати завантаження людей або предметів у це.</CommandCancelEnterPortalDesc>
+	<ExitPortal>Вийти {0}</ExitPortal>
+	<ShieldEnergy>Енергія щита</ShieldEnergy>
+	<ShieldTimeToRecovery>Зарядка щита</ShieldTimeToRecovery>
+	<ShieldDuration>Тривалість щита</ShieldDuration>
+	<ShieldOnCooldown>Під час відновлення</ShieldOnCooldown>
+	<ShieldBelowMinHitpoints>Нижче мінімальної енергії</ShieldBelowMinHitpoints>
+	<ProjectileInterceptorTip>Проекційний щит під низьким кутом, який намагатиметься зупинити вхідні снаряди чи осколки. Він миттєво вимикається, якщо його влучає EMP.</ProjectileInterceptorTip>
+	<MaxOf>макс. {0}</MaxOf>
+	<CannotUseDueToHediff>Не можна використовувати {TARGETABLE_label}: {TARGET_nameDef} уже має {2}.</CannotUseDueToHediff>
+	<CannotUseScannerRoofed>Заблоковано дахом</CannotUseScannerRoofed>
+	<CannotUseScannerNoBedrock>Біом не містить ресурсів, які можна бурити</CannotUseScannerNoBedrock>
+	<CannotAcceptQuestFromLayer>Не можна прийняти цей квест {GERUND} {LAYER}.</CannotAcceptQuestFromLayer>
+	<CannotAcceptQuestNoMap>Неможливо прийняти цей квест без постійної колонії.</CannotAcceptQuestNoMap>
+	<GuildTradeShipName>{0} з {1}</GuildTradeShipName>
+</LanguageData>

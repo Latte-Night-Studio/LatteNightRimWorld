@@ -1,73 +1,38 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-  <FullCredits>
-      <![CDATA[--Ludomancer--
-    Tynan Sylvester
-
-    --Ігрова графіка--
-    Rhopunzel
-
-    --Графіка меню--
-    Ricardo Tomé
-
-    --Музика та звукові ефекти--
-    Alistair Lindsay
-
-    --Модерація творчого контенту--
-    Joshua Grant
-    Conor Robinson
-
-    --Система творчого контенту--
-    Benjamin 'Hypolite' Lorteau
-
-    --Перекладачі--
-    TheEisbaer (German)
-    Haplo (German)
-    Hiztaar (French)
-    Neone (Polish)
-    AlyxMS (Chinese)
-    AcDie (Russian)
-    joeyeti (Slovak)
-    Vhiden (Spanish)
-    Ribas (Portuguese)
-    Ser-Geeves (Dutch)
-    ConfusedWings (Dutch)
-    
-    --Перекладачі, що долучилися--
-    GlobusGames (Polish)
-    John Fucking Rambo (Polish)
-
-    --Тестувальники--
-    Semmy
-    Erik Nystrom
-    ItchyFlea
-    Pheanox
-    Haplo
-    Many others!
-
-    --Безкоштовні звуки люб’язно надали--
-    Research bubbling: Glaneur de sons
-    Click: TicTacShutUp
-    Shovel hits: shall555
-    Pick hits: cameronmusic
-    Building placement: joedeshon and HazMatt
-    Flesh impacts: harri
-    Food drop: JustinBW
-    Nutrient paste dispenser: raywilson
-    Weapon handling: S_Dij, KNO_SFX
-    Corpse drop: CosmicEmbers and Sauron974
-    Growing done pop: yottasounds
-    Flame burst: JoelAudio (Joel Azzopardi)
-    Interface pops: Volterock, patchen, broumbroum
-    Melee miss: yuval
-    Construction drill A: cmusounddesign
-    Construction drill B: AGFX
-    Construction ratchet: gelo_papas
-    Construction rummaging: D W
-    Eating: zebraphone
-    Grenade pin: ryanconway]]>
-  </FullCredits>
-  
-  
+	<MainPageCredit>Генератор історій від Tynan Sylvester</MainPageCredit>
+	<Credits_Design>Дизайн</Credits_Design>
+	<Credits_Developers>Інженерія</Credits_Developers>
+	<Credit_MusicAndSound>Аудіо</Credit_MusicAndSound>
+	<Credit_GameArt>Мистецтво</Credit_GameArt>
+	<Credit_Testers>Тестувальники</Credit_Testers>
+	<Credits_AdditionalDevelopment>Додаткова розробка</Credits_AdditionalDevelopment>
+	<Credit_SpecialThanks>Окрема подяка</Credit_SpecialThanks>
+	<Credits_TitleTester>Тестувальники-волонтери</Credits_TitleTester>
+	<Credits_TitleMods>Моди</Credits_TitleMods>
+	<Credits_TitleLanguage>{0} ({1}) мова</Credits_TitleLanguage>
+	<Credits_Localization_Anomaly>Локалізація аномалій</Credits_Localization_Anomaly>
+	<Credits_Localization_Odyssey>Локалізація Odyssey</Credits_Localization_Odyssey>
+	<Credits_LeadLocalizationProjectManager>Провідний менеджер проекту локалізації</Credits_LeadLocalizationProjectManager>
+	<Credits_LocalizationProjectManager>Менеджер проекту локалізації</Credits_LocalizationProjectManager>
+	<Credits_ProjectManager>Проект Менеджер</Credits_ProjectManager>
+	<Credits_Translator>Перекладач</Credits_Translator>
+	<Credits_Editor>Редактор</Credits_Editor>
+	<Credits_French>Французька</Credits_French>
+	<Credits_Japanese>Японська</Credits_Japanese>
+	<Credits_Korean>Корейська</Credits_Korean>
+	<Credits_Polish>Польська</Credits_Polish>
+	<Credits_Russian>Російська</Credits_Russian>
+	<Credits_Dutch>Голландська</Credits_Dutch>
+	<Credits_Turkish>Турецька</Credits_Turkish>
+	<Credits_Ukrainian>Українська</Credits_Ukrainian>
+	<Credits_ChineseSimplified>Спрощена китайська</Credits_ChineseSimplified>
+	<Credits_ChineseTraditional>Традиційна китайська</Credits_ChineseTraditional>
+	<AndOtherVolunteers>та багато інших чудових волонтери!</AndOtherVolunteers>
+	<Credit_TestLead>Тестовий лідер</Credit_TestLead>
+	<Credits_TitleCommunity>Пожертви спільноти</Credits_TitleCommunity>
+	<Credit_ModDonation>Донори мод</Credit_ModDonation>
+	<Credit_WritingDonation>Донор для написання</Credit_WritingDonation>
+	<ThanksForPlaying>Дякуємо за гру!</ThanksForPlaying>
+	<SkipCredits>Пропустити кредити</SkipCredits>
 </LanguageData>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Ship_Beam.label>корабельна конструкційна балка</Ship_Beam.label>
+	<Ship_Beam.description>Конструктивна балка, навколо якої можна побудувати зореліт. Включає всі необхідні канали та транспортні труби для зв'язку, енергії та транспортування матеріалів.</Ship_Beam.description>
+	<Ship_ComputerCore.label>ядро комп'ютера корабля</Ship_ComputerCore.label>
+	<Ship_ComputerCore.description>Комп’ютерне ядро, що містить персоналію машини, яка може керувати зорельотом через будь-які труднощі під час багаторічного космічного польоту.</Ship_ComputerCore.description>
+	<Ship_CryptosleepCasket.label>корабельний криптосонний труна</Ship_CryptosleepCasket.label>
+	<Ship_CryptosleepCasket.description>Криптосонна труна, зміцнена проти небезпек космосу. Здатна підтримувати людину у криптосні протягом століть та виживати при вході в атмосферу.</Ship_CryptosleepCasket.description>
+	<Ship_Engine.label>двигун корабля</Ship_Engine.label>
+	<Ship_Engine.description>Реакціонний двигун Джонсона-Танаки, здатний виводити корабель на орбіту та повзати по широких просторах між зорями.</Ship_Engine.description>
+	<Ship_Reactor.label>корабельний реактор</Ship_Reactor.label>
+	<Ship_Reactor.description>Живить корабель під час його подорожі між зірками. Зліт вимагає тривалого процесу запуску, який, ймовірно, приверне рейдерів.</Ship_Reactor.description>
+	<Ship_SensorCluster.label>кластер сенсорів</Ship_SensorCluster.label>
+	<Ship_SensorCluster.description>Багатофункціональний сенсорний модуль. Може сканувати та передавати сигнали через порожнечу для зв’язку, виявлення загроз, обману, глушіння та інших цілей.</Ship_SensorCluster.description>
+</LanguageData>

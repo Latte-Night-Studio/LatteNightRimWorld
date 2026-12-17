@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Chemical.label>споживання хімікатів</Chemical.label>
+	<Gaming_Cerebral.label>церебральна гра</Gaming_Cerebral.label>
+	<Gaming_Dexterity.label>гра на спритність</Gaming_Dexterity.label>
+	<Gluttonous.label>споживання їжі</Gluttonous.label>
+	<HighCulture.label>музика</HighCulture.label>
+	<Meditative.label>відпочинок на самоті</Meditative.label>
+	<Reading.label>читання</Reading.label>
+	<Social.label>соціальна взаємодія</Social.label>
+	<Telescope.label>дослідження в телескоп</Telescope.label>
+	<Television.label>перегляд телепередач</Television.label>
+</LanguageData>

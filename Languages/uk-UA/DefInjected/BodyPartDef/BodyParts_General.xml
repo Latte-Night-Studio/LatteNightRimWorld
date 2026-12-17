@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Brain.label>мозок</Brain.label>
+	<Ear.label>вухо</Ear.label>
+	<Eye.label>око</Eye.label>
+	<Foot.label>стопа</Foot.label>
+	<Head.label>голова</Head.label>
+	<Jaw.label>щелепа</Jaw.label>
+	<Leg.label>нога</Leg.label>
+	<Neck.label>шия</Neck.label>
+	<Nose.label>ніс</Nose.label>
+	<Ribcage.label>реберна клітка</Ribcage.label>
+	<Skull.label>череп</Skull.label>
+	<Spine.label>хребет</Spine.label>
+	<Tongue.label>язик e</Tongue.label>
+	<Tongue.removeRecipeLabelOverride>видалити</Tongue.removeRecipeLabelOverride>
+</LanguageData>

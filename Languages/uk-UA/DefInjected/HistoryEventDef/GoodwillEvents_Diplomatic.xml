@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GaveGift.label>дарував</GaveGift.label>
+	<PeaceTalksBackfire.label>мирні переговори протидія</PeaceTalksBackfire.label>
+	<PeaceTalksDisaster.label>мирні переговори катастрофа</PeaceTalksDisaster.label>
+	<PeaceTalksSuccess.label>успіх мирних переговорів</PeaceTalksSuccess.label>
+	<PeaceTalksTriumph.label>мирні переговори тріумф</PeaceTalksTriumph.label>
+	<RequestedMilitaryAid.label>запит на військову допомогу</RequestedMilitaryAid.label>
+	<RequestedOrbitalTrader.label>запитаний орбітальний торговець</RequestedOrbitalTrader.label>
+	<RequestedTrader.label>запитаний торговець</RequestedTrader.label>
+	<Traded.label>обмінений</Traded.label>
+</LanguageData>

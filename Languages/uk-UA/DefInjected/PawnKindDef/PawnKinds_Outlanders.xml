@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!-- Source: Core/Defs/PawnKindDefs/PawnKinds_Outlanders.xml -->
-  <Slave.label>Раб</Slave.label>
-  <Villager.label>Селянин</Villager.label>
-  <TownGuard.label>Міський страж</TownGuard.label>
-</LanguageData>

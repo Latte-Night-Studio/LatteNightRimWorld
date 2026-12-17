@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AnimalChat.label>чат з тваринами</AnimalChat.label>
+	<AnimalChat.logRulesInitiator.rulesStrings>
+		<li>r_logentry(p=5)-&gt;[INITIATOR_nameDef] [tamed] [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] сидів біля [RECIPIENT_nameDef] і говорив із [INITIATOR_objective]про себе [TalkTopicAny].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] підійшов до [RECIPIENT_nameDef], шепочучи [INITIATOR_objective]собі про [TalkTopicAny].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] підійшов до [RECIPIENT_nameDef], розмовляючи з [INITIATOR_objective]самим собою про [TalkTopicAny].</li>
+		<li>tamed-&gt;видавав заспокійливі звуки в бік</li>
+		<li>tamed-&gt;пропонував повільні, дружні жести до</li>
+		<li>tamed-&gt;видавав шиплячі звуки на</li>
+		<li>tamed-&gt;видавав щасливі клацаючі звуки на</li>
+		<li>tamed-&gt;м'яко жестикулював і підійшов</li>
+		<li>tamed-&gt;повільно підійшов</li>
+		<li>tamed-&gt;обережно торкнувся</li>
+		<li>tamed-&gt;заспокоїв і підбадьорив</li>
+		<li>tamed-&gt;співставив дихання з</li>
+		<li>tamed-&gt;взяв низький стояв під час наближення</li>
+		<li>tamed-&gt;не виявляв страху чи злості до</li>
+		<li>tamed-&gt;удавав неувагу до</li>
+		<li>tamed-&gt;обережно наспівував пісню на</li>
+		<li>tamed-&gt;співав стару колискову на</li>
+		<li>tamed-&gt;твердо, але тихо торкнувся</li>
+		<li>tamed-&gt;демонстрував невимушене ставлення до</li>
+		<li>tamed-&gt;терпляче сидів поруч</li>
+		<li>tamed-&gt;шепотів історію про [TalkTopicAny] до</li>
+	</AnimalChat.logRulesInitiator.rulesStrings>
+	<Nuzzle.label>притискався</Nuzzle.label>
+	<Nuzzle.logRulesInitiator.rulesStrings>
+		<li>r_logentry(p=2)-&gt;[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [nuzzleadverb] потерся носом [INITIATOR_possessive] об [RECIPIENT_nameDef] [rubbedpart].</li>
+		<li>nuzzled(p=2)-&gt;пригорнувся</li>
+		<li>nuzzled-&gt;пригорнувся до</li>
+		<li>nuzzleadverb(p=4)-&gt;</li>
+		<li>nuzzleadverb-&gt;м'яко</li>
+		<li>nuzzleadverb-&gt;підбадьорливо</li>
+		<li>nuzzleadverb-&gt;радісно</li>
+		<li>nuzzleadverb-&gt;м'яко</li>
+		<li>nuzzleadverb-&gt;підтримуючи</li>
+		<li>nuzzleadverb-&gt;легко</li>
+		<li>nuzzleadverb-&gt;тепло</li>
+		<li>nuzzleadverb-&gt;жалібно</li>
+		<li>nuzzleadverb-&gt;любовно</li>
+		<li>nuzzleadverb-&gt;лагідно</li>
+		<li>rubbedpart-&gt;нога</li>
+		<li>rubbedpart-&gt;коліно</li>
+		<li>rubbedpart-&gt;стопа</li>
+		<li>rubbedpart-&gt;лікоть</li>
+		<li>rubbedpart-&gt;стегно</li>
+		<li>rubbedpart-&gt;плече</li>
+		<li>rubbedpart-&gt;рука</li>
+		<li>rubbedpart-&gt;бік</li>
+		<li>rubbedpart-&gt;рука</li>
+	</Nuzzle.logRulesInitiator.rulesStrings>
+	<ReleaseToWild.label>випустити на волю</ReleaseToWild.label>
+	<ReleaseToWild.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[farewell] [released]</li>
+		<li>farewell-&gt;[INITIATOR_nameDef] ніжно погладьте [RECIPIENT_nameDef] востаннє</li>
+		<li>farewell-&gt;[INITIATOR_nameDef] сказав кілька теплих слів [RECIPIENT_nameDef]</li>
+		<li>farewell-&gt;[INITIATOR_nameDef] знято нашийник [RECIPIENT_nameDef]</li>
+		<li>farewell-&gt;[INITIATOR_nameDef] згадав про те, як [INITIATOR_pronoun] добре провів час з [RECIPIENT_nameDef]</li>
+		<li>released-&gt;і випустив [RECIPIENT_objective] у дику природу.</li>
+		<li>released-&gt;і звільніть [RECIPIENT_objective].</li>
+		<li>released-&gt;та відправив [RECIPIENT_objective].</li>
+		<li>released-&gt;і відпустіть [RECIPIENT_objective].</li>
+		<li>released-&gt;потім відвернувся і дозволив [RECIPIENT_objective] залишити колонію.</li>
+		<li>released-&gt;, перш ніж відпустити [RECIPIENT_objective] жити на волі.</li>
+	</ReleaseToWild.logRulesInitiator.rulesStrings>
+	<TameAttempt.label>приручити спробу</TameAttempt.label>
+	<TameAttempt.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] намагався приборкати [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] намагався взяти [RECIPIENT_nameDef] під контроль.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] намагався встановити нашийник [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] вимагав покори від [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] викликав [RECIPIENT_nameDef], щоб прийти до [INITIATOR_objective].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] намагався змусити [RECIPIENT_nameDef] сидіти спокійно.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] різко схопив [RECIPIENT_nameDef] і гавкнув команду.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] намагався утримати [RECIPIENT_nameDef] нерухомо.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] прокричав команду [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] дав ляпаса [RECIPIENT_nameDef], демонструючи домінування.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] направив [RECIPIENT_nameDef] назад до спільноти.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] закликав [RECIPIENT_nameDef] повернутися до спільноти.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] торкнувся вразливої ​​частини тіла [RECIPIENT_nameDef], вимагаючи послуху.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] показав на землю, вимагаючи, щоб [RECIPIENT_nameDef] прийшов.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] надав [RECIPIENT_nameDef] першу команду.</li>
+	</TameAttempt.logRulesInitiator.rulesStrings>
+	<TrainAttempt.label>спроба поїзда</TrainAttempt.label>
+	<TrainAttempt.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [trained] [RECIPIENT_nameDef].</li>
+		<li>trained(p=2)-&gt;[tried] для навчання</li>
+		<li>trained-&gt;[tried] для показу нового трюку для</li>
+		<li>trained-&gt;[tried] для дисципліна</li>
+		<li>trained-&gt;[tried] інструктувати</li>
+		<li>trained-&gt;[tried] заохочувати новий навик у</li>
+		<li>trained-&gt;продемонстрував навик</li>
+		<li>trained-&gt;заохочувати нову відповідь від</li>
+		<li>tried-&gt;пробував</li>
+		<li>tried-&gt;спробував</li>
+	</TrainAttempt.logRulesInitiator.rulesStrings>
+</LanguageData>

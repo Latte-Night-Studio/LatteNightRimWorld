@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<InstallCochlearImplant.label>Установити кохлеарний імплант</InstallCochlearImplant.label>
+	<InstallCochlearImplant.description>Установити кохлеарний імплант.</InstallCochlearImplant.description>
+	<InstallCochlearImplant.jobString>Встановлення кохлеарного імплантату.</InstallCochlearImplant.jobString>
+	<InstallJoywire.label>Встановлення джойстика</InstallJoywire.label>
+	<InstallJoywire.description>Встановлення джойстика.</InstallJoywire.description>
+	<InstallJoywire.jobString>Встановлення джойстика.</InstallJoywire.jobString>
+	<InstallPainstopper.label>Встановлення пейнстопера</InstallPainstopper.label>
+	<InstallPainstopper.description>Встановлення пейнстопера.</InstallPainstopper.description>
+	<InstallPainstopper.jobString>Встановлення пейнстопера.</InstallPainstopper.jobString>
+	<InstallPowerClaw.label>Встановлення силового затискача</InstallPowerClaw.label>
+	<InstallPowerClaw.description>Установлення силового затискача.</InstallPowerClaw.description>
+	<InstallPowerClaw.jobString>Встановлення живлення кіготь.</InstallPowerClaw.jobString>
+	<InstallSimpleProstheticArm.label>Установити протез руки</InstallSimpleProstheticArm.label>
+	<InstallSimpleProstheticArm.description>Установити протез руки.</InstallSimpleProstheticArm.description>
+	<InstallSimpleProstheticArm.jobString>Установити протез руки.</InstallSimpleProstheticArm.jobString>
+	<InstallSimpleProstheticHeart.label>Установити протез серця</InstallSimpleProstheticHeart.label>
+	<InstallSimpleProstheticHeart.description>Установити протез серця.</InstallSimpleProstheticHeart.description>
+	<InstallSimpleProstheticHeart.jobString>Установити протез серця.</InstallSimpleProstheticHeart.jobString>
+	<InstallSimpleProstheticLeg.label>Установити протез ноги</InstallSimpleProstheticLeg.label>
+	<InstallSimpleProstheticLeg.description>Установити протез ноги.</InstallSimpleProstheticLeg.description>
+	<InstallSimpleProstheticLeg.jobString>Установити протез ніжки.</InstallSimpleProstheticLeg.jobString>
+	<RemovePainstopper.label>видалити пейнстоппер</RemovePainstopper.label>
+	<RemovePainstopper.description>Видалити пейнстоппер.</RemovePainstopper.description>
+	<RemovePainstopper.jobString>Видалення пейнстопера.</RemovePainstopper.jobString>
+</LanguageData>

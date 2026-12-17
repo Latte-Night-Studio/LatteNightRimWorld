@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BuildRapport.label>спробував познайомитися</BuildRapport.label>
+	<BuildRapport.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [toldastoryabout] [subject] до [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] розповів [RECIPIENT_nameDef] про [subject].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] описав [subject] до [RECIPIENT_nameDef].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] заохочував [RECIPIENT_nameDef] до [talkabout] [subject].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] запропонував шанс для [RECIPIENT_nameDef] до [talkabout] [subject].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] висловив інтерес до [RECIPIENT_nameDef] [PersonalCharacteristic].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] запитав [RECIPIENT_nameDef] про [RECIPIENT_possessive] [PersonalCharacteristic].</li>
+		<li>toldastoryabout(p=2)-&gt;розповів історію про</li>
+		<li>toldastoryabout-&gt;розказав смішну історію про</li>
+		<li>toldastoryabout-&gt;розказав щира історія про</li>
+		<li>toldastoryabout-&gt;розповіла стару історію про</li>
+		<li>toldastoryabout-&gt;розповіла сімейну історію про</li>
+		<li>toldastoryabout-&gt;розповіла історію дитинства про</li>
+		<li>toldastoryabout-&gt;згадала анекдот про</li>
+		<li>talkabout-&gt;розмова про</li>
+		<li>talkabout-&gt;обговорити</li>
+		<li>talkabout-&gt;обговорити про</li>
+		<li>talkabout-&gt;запитати про</li>
+		<li>talkabout-&gt;подумати про</li>
+		<li>talkabout-&gt;знайти спільну мову навколо</li>
+		<li>subject-&gt; колонія</li>
+		<li>subject-&gt;спільнота</li>
+		<li>subject-&gt;приєднання до колонії</li>
+		<li>subject-&gt;зміна команд</li>
+		<li>subject-&gt;пошук друзів</li>
+		<li>subject-&gt;знайомство з новими людьми</li>
+		<li>subject-&gt;перегляд [RECIPIENT_possessive] ідеї</li>
+		<li>subject-&gt;переосмислення [RECIPIENT_possessive] відданість</li>
+		<li>subject-&gt;здоров'я</li>
+		<li>subject-&gt;майбутнє</li>
+		<li>subject-&gt;відпуск</li>
+		<li>subject(p=4)-&gt;[ConceptPositive]</li>
+		<li>subject(p=2)-&gt;[INITIATOR_possessive] [PersonalCharacteristic]</li>
+		<li>subject(p=8)-&gt;[TalkTopicLight]</li>
+	</BuildRapport.logRulesInitiator.rulesStrings>
+	<RecruitAttempt.label>спроба вербування</RecruitAttempt.label>
+	<RecruitAttempt.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] попросив [RECIPIENT_nameDef] приєднатися.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] пообіцяв [goodthing] [RECIPIENT_nameDef], і попросив [RECIPIENT_objective] приєднатися.</li>
+		<li>goodthing(p=15)-&gt;[ConceptPositive]</li>
+		<li>goodthing-&gt;безкоштовний, свіжий [Vegetable]s</li>
+	</RecruitAttempt.logRulesInitiator.rulesStrings>
+	<SparkJailbreak.label>іскра втечі</SparkJailbreak.label>
+	<SparkJailbreak.logRulesInitiator.rulesStrings>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] розповів про радість [freedom] і запропонував засіб втечу.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] говорив про те, який гарний [TerrainFeature], і запропонував свободу.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] продемонстрував спосіб втечі [RECIPIENT_nameDef] і пообіцяв [freedom].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] сказав [RECIPIENT_nameDef], що безпека слабка, і заохочував втеча.</li>
+		<li>freedom-&gt;свобода</li>
+		<li>freedom-&gt;можливість</li>
+		<li>freedom-&gt;дім</li>
+		<li>freedom-&gt;самовизначення</li>
+	</SparkJailbreak.logRulesInitiator.rulesStrings>
+</LanguageData>

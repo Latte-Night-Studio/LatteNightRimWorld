@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ApplyTechprint.reportString>застосовування TargetB.</ApplyTechprint.reportString>
+	<AttackMelee.reportString>ближній бій, атакуючи TargetA.</AttackMelee.reportString>
+	<AttackStatic.reportString>атака TargetA.</AttackStatic.reportString>
+	<BeatFire.reportString>гасіння вогню.</BeatFire.reportString>
+	<Carried.reportString>Щось робити.</Carried.reportString>
+	<CastAbilityOnThing.reportString>Щось робити.</CastAbilityOnThing.reportString>
+	<CastAbilityOnThingMelee.reportString>Щось робити.</CastAbilityOnThingMelee.reportString>
+	<CastAbilityOnThingUninterruptible.reportString>Щось робити.</CastAbilityOnThingUninterruptible.reportString>
+	<CastAbilityOnWorldTile.reportString>Щось робити.</CastAbilityOnWorldTile.reportString>
+	<CastAbilityTouch.reportString>Щось робити.</CastAbilityTouch.reportString>
+	<CastJump.reportString>Щось робити.</CastJump.reportString>
+	<ClearSnow.reportString>прибирання снігу.</ClearSnow.reportString>
+	<DeliverToBed.reportString>доставка TargetA.</DeliverToBed.reportString>
+	<DeliverToCell.reportString>доставка TargetA.</DeliverToCell.reportString>
+	<DismissTrader.reportString>звільнення трейдера.</DismissTrader.reportString>
+	<DropEquipment.reportString>скидання TargetA.</DropEquipment.reportString>
+	<EjectFuel.reportString>Викидання палива з TargetA.</EjectFuel.reportString>
+	<EmptyThingContainer.reportString>випорожнення TargetA.</EmptyThingContainer.reportString>
+	<EnterCryptosleepCasket.reportString>вхід у криптосну.</EnterCryptosleepCasket.reportString>
+	<EnterPortal.reportString>вхід у TargetA.</EnterPortal.reportString>
+	<EnterTransporter.reportString>вхід у TargetA.</EnterTransporter.reportString>
+	<Equip.reportString>оснащення TargetA.</Equip.reportString>
+	<ExtinguishFiresNearby.reportString>гасіння пожеж поблизу.</ExtinguishFiresNearby.reportString>
+	<ExtinguishSelf.reportString>гасіння самостійно.</ExtinguishSelf.reportString>
+	<FillFermentingBarrel.reportString>заповнення Цілі A.</FillFermentingBarrel.reportString>
+	<Flee.reportString>втеча.</Flee.reportString>
+	<FleeAndCower.reportString>втеча.</FleeAndCower.reportString>
+	<Flick.reportString>клацання перемикачем.</Flick.reportString>
+	<Follow.reportString>слідування за ЦіллюA.</Follow.reportString>
+	<FollowClose.reportString>слідування за ЦіллюA.</FollowClose.reportString>
+	<FollowRoper.reportString>слідування за ЦіллюA.</FollowRoper.reportString>
+	<ForceTargetWear.reportString>роблення Цілі A носити ЦільB.</ForceTargetWear.reportString>
+	<GiveToPackAnimal.reportString>захоплення Цілі A.</GiveToPackAnimal.reportString>
+	<Goto.reportString>переміщення.</Goto.reportString>
+	<GotoMindControlled.reportString>переміщення.</GotoMindControlled.reportString>
+	<GotoSafeTemperature.reportString>пошук безпечної температури.</GotoSafeTemperature.reportString>
+	<GotoWander.reportString>блукання.</GotoWander.reportString>
+	<HaulCorpseToPublicPlace.reportString>переміщення Ціль A.</HaulCorpseToPublicPlace.reportString>
+	<HaulToPortal.reportString>переміщення Ціль A.</HaulToPortal.reportString>
+	<HaulToTransporter.reportString>переміщення Ціль A.</HaulToTransporter.reportString>
+	<IdleWhileDespawned.reportString>бездіяльність.</IdleWhileDespawned.reportString>
+	<Ignite.reportString>запалювання цілі A.</Ignite.reportString>
+	<InducePrisonerToEscape.reportString>спонукання цілі A до втечі.</InducePrisonerToEscape.reportString>
+	<Ingest.reportString>споживання цілі A.</Ingest.reportString>
+	<InstallImplant.reportString>встановлення цілі B у цілі A.</InstallImplant.reportString>
+	<Insult.reportString>образа цілі A.</Insult.reportString>
+	<InteractThing.reportString>активація цілі A.</InteractThing.reportString>
+	<LayDown.reportString>лежання.</LayDown.reportString>
+	<LayDownAwake.reportString>лежання.</LayDownAwake.reportString>
+	<LayDownResting.reportString>лежання.</LayDownResting.reportString>
+	<Lovin.reportString>любов'.</Lovin.reportString>
+	<ManTurret.reportString>працює турель.</ManTurret.reportString>
+	<OfferHelp.reportString>допомога ЦіліA.</OfferHelp.reportString>
+	<Open.reportString>відкриття TargetA.</Open.reportString>
+	<PickupToHold.reportString>підбирання TargetA.</PickupToHold.reportString>
+	<Reading.reportString>зчитування TargetA</Reading.reportString>
+	<RearmTurret.reportString>переозброєння TargetA.</RearmTurret.reportString>
+	<RearmTurretAtomic.reportString>переозброєння TargetA.</RearmTurretAtomic.reportString>
+	<Refuel.reportString>заправка TargetA.</Refuel.reportString>
+	<RefuelAtomic.reportString>заправка TargetA.</RefuelAtomic.reportString>
+	<Reload.reportString>перезарядження TargetA.</Reload.reportString>
+	<RemoveApparel.reportString>видалення TargetA.</RemoveApparel.reportString>
+	<Resurrect.reportString>воскресіння TargetA.</Resurrect.reportString>
+	<SocialFight.reportString>бій з TargetA.</SocialFight.reportString>
+	<StandAndStare.reportString>дивлячись.</StandAndStare.reportString>
+	<Strip.reportString>роздягання TargetA.</Strip.reportString>
+	<TakeBeerOutOfFermentingBarrel.reportString>вилучення пива з TargetA.</TakeBeerOutOfFermentingBarrel.reportString>
+	<TakeCountToInventory.reportString>перенесення TargetA до інвентарю.</TakeCountToInventory.reportString>
+	<TakeFromOtherInventory.reportString>захоплення TargetA з TargetB.</TakeFromOtherInventory.reportString>
+	<TakeInventory.reportString>перенесення TargetA до інвентарю.</TakeInventory.reportString>
+	<TradeWithPawn.reportString>торгівля з TargetA.</TradeWithPawn.reportString>
+	<TriggerObject.reportString>ініціювання TargetA.</TriggerObject.reportString>
+	<UnloadInventory.reportString>розвантаження TargetA.</UnloadInventory.reportString>
+	<UnloadYourInventory.reportString>розвантаження інвентарю.</UnloadYourInventory.reportString>
+	<UseArtifact.reportString>активація артефакту.</UseArtifact.reportString>
+	<UseItem.reportString>використання Ціль A.</UseItem.reportString>
+	<UseNeurotrainer.reportString>використання нейротренажера.</UseNeurotrainer.reportString>
+	<UseVerbOnThing.reportString>Щось робити.</UseVerbOnThing.reportString>
+	<UseVerbOnThingStatic.reportString>Щось робити.</UseVerbOnThingStatic.reportString>
+	<UseVerbOnThingStaticReserve.reportString>Щось робити.</UseVerbOnThingStaticReserve.reportString>
+	<Vomit.reportString>блювота.</Vomit.reportString>
+	<Wait.reportString>стоячи.</Wait.reportString>
+	<Wait_Asleep.reportString>сон.</Wait_Asleep.reportString>
+	<Wait_AsleepDormancy.reportString>сон.</Wait_AsleepDormancy.reportString>
+	<Wait_Combat.reportString>спостереження за цілями.</Wait_Combat.reportString>
+	<Wait_Downed.reportString>збитий.</Wait_Downed.reportString>
+	<Wait_MaintainPosture.reportString>стоячи.</Wait_MaintainPosture.reportString>
+	<Wait_SafeTemperature.reportString>очікування безпечної температури.</Wait_SafeTemperature.reportString>
+	<Wait_Wander.reportString>блукання.</Wait_Wander.reportString>
+	<Wear.reportString>носіння цілі A.</Wear.reportString>
+</LanguageData>

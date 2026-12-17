@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BionicArm.label>біонічна рука</BionicArm.label>
+	<BionicArm.description>Встановлена ​​біонічна рука. Міні-сервоприводи з глушником забезпечують велику міцність, а нервова ланка з біогелю забезпечує чудовий контроль. Система загоєння решітчастого пилу дозволяє відновлюватися після пошкоджень. Це краще, ніж біологічна рука майже в усіх відношеннях.</BionicArm.description>
+	<BionicArm.comps.HediffComp_VerbGiver.tools.fist.label>кулак</BionicArm.comps.HediffComp_VerbGiver.tools.fist.label>
+	<BionicArm.labelNoun>а біонічна рука</BionicArm.labelNoun>
+	<BionicEar.label>біонічне вухо</BionicEar.label>
+	<BionicEar.description>Встановлене біонічне вухо. Колекція невидимих ​​підшкірних мікрофонів вловлює звук і передає його на нервовий інтерфейс біогелю, який з’єднується безпосередньо зі слуховим нервом. Він достатньо чутливий, щоб почути кота, перш ніж його побачити, його не може пошкодити гучний шум і автоматично налаштовується, щоб вибирати значущі звуки в шумному середовищі.</BionicEar.description>
+	<BionicEar.labelNoun>біонічне вухо</BionicEar.labelNoun>
+	<BionicEye.label>біонічне око</BionicEye.label>
+	<BionicEye.description>Встановлене біонічне око. З його біогелевим нервовим зв’язком, внутрішнім препроцесором сигналу та датчиками широкого спектру, він кращий за біологічне око майже в усіх відношеннях. Система загоєння решітчастого пилу дозволяє відновлюватися після пошкоджень.</BionicEye.description>
+	<BionicEye.labelNoun>біонічне око</BionicEye.labelNoun>
+	<BionicHeart.label>біонічне серце</BionicHeart.label>
+	<BionicHeart.description>Встановлене біонічне серце. Він має синтетичні м’язові волокна для реалістичного серцебиття, а також потужний насос для швидкої циркуляції під час сильного стресу. Це краще, ніж біологічне серце майже в усіх відношеннях.</BionicHeart.description>
+	<BionicHeart.labelNoun>біонічне серце</BionicHeart.labelNoun>
+	<BionicJaw.label>біонічна щелепа</BionicJaw.label>
+	<BionicJaw.description>Встановлена ​​біонічна щелепа. Виготовлена ​​з біосинтетичної кістки, із пластмасовими замінниками зубів і набором мікросервомоторів для повного діапазону рухів.</BionicJaw.description>
+	<BionicJaw.labelNoun>біонічна щелепа</BionicJaw.labelNoun>
+	<BionicLeg.label>біонічна нога</BionicLeg.label>
+	<BionicLeg.description>Встановлена ​​біонічна нога. З його біогелевим нервовим зв’язком, потужними міні-сервоприводами та системою загоєння решітчастого пилу він кращий за біологічну ногу майже в усіх відношеннях.</BionicLeg.description>
+	<BionicLeg.labelNoun>біонічна нога</BionicLeg.labelNoun>
+	<BionicSpine.label>біонічний хребет</BionicSpine.label>
+	<BionicSpine.description>Встановлений біонічний хребет. Нервовий пучок біогелю проходить по зчленованому пластальному сердечнику, оточеному системою решітки-пилу. Це відповідає характеристикам біологічного хребта.</BionicSpine.description>
+	<BionicSpine.labelNoun>біонічний хребет</BionicSpine.labelNoun>
+	<BionicStomach.label>біонічний шлунок</BionicStomach.label>
+	<BionicStomach.description>Встановлений біонічний шлунок. Людина з цим має набагато менший шанс отримати харчове отруєння та має імунітет до деяких захворювань шлунка. Інтегрована система загоєння решітчастого пилу автоматично усуває будь-які пошкодження штучного органу. Він кращий за біологічний шлунок майже в усіх відношеннях.</BionicStomach.description>
+	<BionicStomach.labelNoun>біонічний шлунок</BionicStomach.labelNoun>
+	<BionicTongue.label>біонічний язик</BionicTongue.label>
+	<BionicTongue.description>Встановлений біонічний язик. Виготовлений із синтетичних гладких волокон і з’єднаний через інтерфейс нейрогелю, він може зрівнятися з природним язиком у розмові, їжі та смакуванні.</BionicTongue.description>
+	<BionicTongue.labelNoun>біонічний язик</BionicTongue.labelNoun>
+	<DeathAcidifier.label>підкислювач смерті</DeathAcidifier.label>
+	<DeathAcidifier.description>Встановлений підкислювач смерті. Після смерті користувача він виділяє потужні хімічні речовини, які розчиняють спорядження при контакті з тілом користувача. Це не шкодить іншим.</DeathAcidifier.description>
+	<DeathAcidifier.labelNoun>смертельний підкислювач</DeathAcidifier.labelNoun>
+</LanguageData>

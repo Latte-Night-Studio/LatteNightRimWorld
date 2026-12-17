@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Human.label>людина</Human.label>
+	<Human.description>Базова людина, переважно не змінена генетичною інженерією і переважно незмінена еволюційним тиском на планетах, що не є Землею.</Human.description>
+	<Human.tools.left_fist.label>ліворуч кулак</Human.tools.left_fist.label>
+	<Human.tools.left_fist.labelNoLocation>кулак</Human.tools.left_fist.labelNoLocation>
+	<Human.tools.right_fist.label>правий кулак</Human.tools.right_fist.label>
+	<Human.tools.right_fist.labelNoLocation>кулак</Human.tools.right_fist.labelNoLocation>
+	<Human.tools.teeth.label>зуби</Human.tools.teeth.label>
+	<Human.tools.head.label>голова</Human.tools.head.label>
+</LanguageData>

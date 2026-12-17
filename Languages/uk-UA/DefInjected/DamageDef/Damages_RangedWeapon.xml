@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Arrow.label>стріла</Arrow.label>
+	<Arrow.deathMessage>{0} застрелено з лука.</Arrow.deathMessage>
+	<ArrowHighVelocity.label>стріла</ArrowHighVelocity.label>
+	<ArrowHighVelocity.deathMessage>{0} застрелено з лука.</ArrowHighVelocity.deathMessage>
+	<Bullet.label>куля</Bullet.label>
+	<Bullet.deathMessage>{0} застрелено.</Bullet.deathMessage>
+	<RangedStab.label>нож</RangedStab.label>
+	<RangedStab.deathMessage>{0} заколото.</RangedStab.deathMessage>
+</LanguageData>

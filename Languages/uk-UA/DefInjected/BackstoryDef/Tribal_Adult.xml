@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Archer25.description>[PAWN_nameDef] воював за плем'я [PAWN_possessive]. [PAWN_pronoun] і спеціалізувався на використанні луків, пил та іншої зброї дальнього бою.</Archer25.description>
+	<Archer25.title>лучник</Archer25.title>
+	<Archer25.titleFemale>лучник</Archer25.titleFemale>
+	<Archer25.titleShort>лучник</Archer25.titleShort>
+	<Archer25.titleShortFemale>лучник</Archer25.titleShortFemale>
+	<Banished68.description>Плем'я [PAWN_nameDef] вигнало [PAWN_objective] після кривавої суперечки. [PAWN_pronoun] довгий час виживав у дикій природі.</Banished68.description>
+	<Banished68.title>вигнаний</Banished68.title>
+	<Banished68.titleFemale>вигнаний</Banished68.titleFemale>
+	<Banished68.titleShort>вигнаний</Banished68.titleShort>
+	<Banished68.titleShortFemale>вигнаний</Banished68.titleShortFemale>
+	<Brave88.description>[PAWN_nameDef] володів іквами, сокирами, палицями та іншою зброєю близької дистанції в боях за плем'я [PAWN_possessive].</Brave88.description>
+	<Brave88.title>хоробрий</Brave88.title>
+	<Brave88.titleFemale>хоробрий</Brave88.titleFemale>
+	<Brave88.titleShort>хоробрий</Brave88.titleShort>
+	<Brave88.titleShortFemale>хоробрий</Brave88.titleShortFemale>
+	<Butcher40.description>Основною роботою [PAWN_nameDef] у мисливській дружині було різання тварин. [PAWN_pronoun] став майстром володіння ножем, здатним за короткий час витягти кожну цінність із туші.</Butcher40.description>
+	<Butcher40.title>м’ясник</Butcher40.title>
+	<Butcher40.titleShort>м’ясник</Butcher40.titleShort>
+	<Carver1.description>[PAWN_nameDef] різьблені твори мистецтва для племені [PAWN_possessive] з дерева, каменю та іноді з більш екзотичних матеріалів. Роботи іноді продавалися, а іноді зберігалися, щоб прикрасити поселення та стати центром для ритуалів.</Carver1.description>
+	<Carver1.title>різьбяр</Carver1.title>
+	<Carver1.titleFemale>різьбяр</Carver1.titleFemale>
+	<Carver1.titleShort>різьбяр</Carver1.titleShort>
+	<Carver1.titleShortFemale>різьбяр</Carver1.titleShortFemale>
+	<CaveBuilder81.description>[PAWN_nameDef] спеціалізується на розкопках та будівництві печерного комплексу.</CaveBuilder81.description>
+	<CaveBuilder81.title>печерний будівельник</CaveBuilder81.title>
+	<CaveBuilder81.titleFemale>печерний будівельник</CaveBuilder81.titleFemale>
+	<CaveBuilder81.titleShort>печерний будівельник</CaveBuilder81.titleShort>
+	<CaveBuilder81.titleShortFemale>печерний будівельник</CaveBuilder81.titleShortFemale>
+	<Digger31.description>[PAWN_nameDef] працював у шахтах і печерах, викопуючи місця для зберігання предметів і ховаючись від загроз. Робота [PAWN_possessive] неодноразово забезпечувала схованки для друзів [PAWN_possessive].</Digger31.description>
+	<Digger31.title>копач</Digger31.title>
+	<Digger31.titleFemale>копач</Digger31.titleFemale>
+	<Digger31.titleShort>копач</Digger31.titleShort>
+	<Digger31.titleShortFemale>копач</Digger31.titleShortFemale>
+	<Digger66.description>[PAWN_nameDef] вирізав житлові приміщення та видобував мінерали зі схилів пагорбів і гір. [PAWN_pronoun] навчився почуватися як вдома, продираючись крізь скелі та зміцнюючи стіни печер.</Digger66.description>
+	<Digger66.title>копач</Digger66.title>
+	<Digger66.titleFemale>копач</Digger66.titleFemale>
+	<Digger66.titleShort>копач</Digger66.titleShort>
+	<Digger66.titleShortFemale>копач</Digger66.titleShortFemale>
+	<Excavator55.description>[PAWN_nameDef] працював на місцях розкопок, витягуючи цінні предмети та матеріали з древніх ущільнених руїн. [PAWN_pronoun] навчився виявляти цінні речі в землі та використовувати різноманітні інструменти для земляних робіт.</Excavator55.description>
+	<Excavator55.title>екскаватор</Excavator55.title>
+	<Excavator55.titleFemale>екскаватор</Excavator55.titleFemale>
+	<Excavator55.titleShort>екскаватор</Excavator55.titleShort>
+	<Excavator55.titleShortFemale>екскаватор</Excavator55.titleShortFemale>
+	<Framer37.description>[PAWN_nameDef] відповідав за зведення споруд, у яких жили [PAWN_possessive] одноплемінники. Це включало як тимчасові споруди для кочового життя, так і постійні поселення. Збирання будівельних матеріалів із місцевих рослин було частиною роботи.</Framer37.description>
+	<Framer37.title>рамник</Framer37.title>
+	<Framer37.titleFemale>рамник</Framer37.titleFemale>
+	<Framer37.titleShort>рамник</Framer37.titleShort>
+	<Framer37.titleShortFemale>рамник</Framer37.titleShortFemale>
+	<Gatherer70.description>Використовуючи знання [PAWN_possessive] про рослини, коріння та ягоди, [PAWN_nameDef] міг знайти їжу навіть у найбільш безплідних ландшафтах. [PAWN_pronoun] тримався подалі від тварин.</Gatherer70.description>
+	<Gatherer70.title>збирач</Gatherer70.title>
+	<Gatherer70.titleFemale>збирач</Gatherer70.titleFemale>
+	<Gatherer70.titleShort>збирач</Gatherer70.titleShort>
+	<Gatherer70.titleShortFemale>збирач</Gatherer70.titleShortFemale>
+	<Healer46.description>Після того, як під час набігу було вбито старшого цілителя племені [PAWN_possessive], роль взяв на себе [PAWN_nameDef]. [PAWN_pronoun] провів [PAWN_possessive] дні, шукаючи трави та мінеральні сполуки з сусідньої місцевості, щоб використовувати їх у напрочуд ефективних засобах.</Healer46.description>
+	<Healer46.title>цілитель</Healer46.title>
+	<Healer46.titleFemale>цілитель</Healer46.titleFemale>
+	<Healer46.titleShort>цілитель</Healer46.titleShort>
+	<Healer46.titleShortFemale>цілитель</Healer46.titleShortFemale>
+	<HearthTender66.description>Поки інші були на полюванні та пошуку їжі, [PAWN_nameDef] залишався вдома, щоб готувати їжу та доглядати за дитинчатами та хворими.</HearthTender66.description>
+	<HearthTender66.title>вогнище ніжне</HearthTender66.title>
+	<HearthTender66.titleFemale>вогнище ніжне</HearthTender66.titleFemale>
+	<HearthTender66.titleShort>ніжний</HearthTender66.titleShort>
+	<HearthTender66.titleShortFemale>ніжний</HearthTender66.titleShortFemale>
+	<Herder33.description>[PAWN_nameDef] пас різноманітних тварин, щоб допомогти годувати та одягати плем'я [PAWN_possessive] під час руху. [PAWN_nameDef] навчився заспокоювати і направляти звірів, а також як полювати на [PAWN_possessive] власну їжу на стежці.</Herder33.description>
+	<Herder33.title>пастух</Herder33.title>
+	<Herder33.titleFemale>пастух</Herder33.titleFemale>
+	<Herder33.titleShort>пастух</Herder33.titleShort>
+	<Herder33.titleShortFemale>пастух</Herder33.titleShortFemale>
+	<Hunter74.description>[PAWN_nameDef] вистежував, ловив і вбивав тварин заради їхнього м’яса та шкіри.\n\n[PAWN_nameDef] використовував як зброю далекого бою, так і холодну. Іноді [PAWN_pronoun] полював разом із тваринами.</Hunter74.description>
+	<Hunter74.title>мисливець</Hunter74.title>
+	<Hunter74.titleFemale>мисливець</Hunter74.titleFemale>
+	<Hunter74.titleShort>мисливець</Hunter74.titleShort>
+	<Hunter74.titleShortFemale>мисливець</Hunter74.titleShortFemale>
+	<Logger16.description>[PAWN_nameDef] рубав дерева і відвозив їхні деревини назад до племені. [PAWN_pronoun] володів сокирою [PAWN_possessive] з витонченістю художника та силою атакуючого муффала.</Logger16.description>
+	<Logger16.title>лісоруб</Logger16.title>
+	<Logger16.titleShort>лісоруб</Logger16.titleShort>
+	<Loner61.description>[PAWN_nameDef] ніколи не любив племінної ради чи щорічних свят. [PAWN_pronoun] віддавав перевагу відкритій рівнині та свисту вітру крізь скелі.\n\n[PAWN_pronoun] час від часу відвідував плем'я [PAWN_possessive], але здебільшого піклувався про себе [PAWN_objective], використовуючи власні навички виживання [PAWN_possessive].</Loner61.description>
+	<Loner61.title>Самотник</Loner61.title>
+	<Loner61.titleFemale>Самотник</Loner61.titleFemale>
+	<Loner61.titleShort>Самотник</Loner61.titleShort>
+	<Loner61.titleShortFemale>Самотник</Loner61.titleShortFemale>
+	<LoreKeeper51.description>[PAWN_nameDef] був одним із довгої лінії хранителів знань у племені [PAWN_possessive]. Щовечора біля багаття [PAWN_pronoun] передавав стародавні знання та корисну мудрість через історії.</LoreKeeper51.description>
+	<LoreKeeper51.title>хранитель знань</LoreKeeper51.title>
+	<LoreKeeper51.titleFemale>хранитель знань</LoreKeeper51.titleFemale>
+	<LoreKeeper51.titleShort>охоронець</LoreKeeper51.titleShort>
+	<LoreKeeper51.titleShortFemale>охоронець</LoreKeeper51.titleShortFemale>
+	<Malingerer28.description>[PAWN_nameDef] часто вдавав хворобу, щоб уникнути обов'язків [PAWN_possessive]. Відпочиваючи в хатині хворих, [PAWN_pronoun] розповідав дітям історії.</Malingerer28.description>
+	<Malingerer28.title>симулятор</Malingerer28.title>
+	<Malingerer28.titleFemale>симулятор</Malingerer28.titleFemale>
+	<Malingerer28.titleShort>симулятор</Malingerer28.titleShort>
+	<Malingerer28.titleShortFemale>симулятор</Malingerer28.titleShortFemale>
+	<MuffaloShaman95.description>Завдяки тихій мудрості та великій силі [PAWN_possessive] [PAWN_nameDef] став духовним провідником племені [PAWN_possessive]. [PAWN_pronoun] мав особливий зв'язок із великим духом муффало.</MuffaloShaman95.description>
+	<MuffaloShaman95.title>шаман муффало</MuffaloShaman95.title>
+	<MuffaloShaman95.titleFemale>шаман муффало</MuffaloShaman95.titleFemale>
+	<MuffaloShaman95.titleShort>шаман</MuffaloShaman95.titleShort>
+	<MuffaloShaman95.titleShortFemale>шаман</MuffaloShaman95.titleShortFemale>
+	<PlankCutter72.description>[PAWN_nameDef] допомагав племені [PAWN_possessive] будувати величезні дерев'яні споруди, розрізаючи дерева на міцні дошки. [PAWN_nameDef] розвинув чудове розуміння того, як деревина росте та розколюється.</PlankCutter72.description>
+	<PlankCutter72.title>фреза для дощок</PlankCutter72.title>
+	<PlankCutter72.titleShort>фреза для дощок</PlankCutter72.titleShort>
+	<Scout59.description>Оскільки плем'я [PAWN_possessive] контактувало з місцевими прибульцями, [PAWN_nameDef] найняло [PAWN_possessive] послуги гіда. Частий контакт із стародавніми технологіями дозволив [PAWN_objective] почуватися комфортно з втраченими машинами.</Scout59.description>
+	<Scout59.title>скаут</Scout59.title>
+	<Scout59.titleFemale>скаут</Scout59.titleFemale>
+	<Scout59.titleShort>скаут</Scout59.titleShort>
+	<Scout59.titleShortFemale>скаут</Scout59.titleShortFemale>
+	<StewKeeper95.description>[PAWN_nameDef] готував їжу з рослин і тварин, привезених збирачами, фермерами та мисливцями племені [PAWN_possessive]. [PAWN_pronoun] повинен був переконатися, що він є калорійним, тривалим і здоровим. [PAWN_pronoun] часто обробляв і іноді збирав рослини [PAWN_objective]самостійно.</StewKeeper95.description>
+	<StewKeeper95.title>тримач тушонки</StewKeeper95.title>
+	<StewKeeper95.titleFemale>тримач тушонки</StewKeeper95.titleFemale>
+	<StewKeeper95.titleShort>тримач тушонки</StewKeeper95.titleShort>
+	<StewKeeper95.titleShortFemale>тримач тушонки</StewKeeper95.titleShortFemale>
+	<Tamer79.description>[PAWN_nameDef]. Роль у племені [PAWN_possessive] полягала в підключенні до навколишнього природного світу - особливо до світу тварин. Крім виконання духовної ролі, [PAWN_pronoun] також приборкував диких звірів і піклувався про них, коли вони служили племені.</Tamer79.description>
+	<Tamer79.title>приборкувач</Tamer79.title>
+	<Tamer79.titleFemale>приборкувач</Tamer79.titleFemale>
+	<Tamer79.titleShort>приборкувач</Tamer79.titleShort>
+	<Tamer79.titleShortFemale>приборкувач</Tamer79.titleShortFemale>
+	<TreehouseBuilder86.description>[PAWN_nameDef] будував будинки серед дерев, а іноді й підвішував їх, щоб люди [PAWN_possessive] використовували їх під час подорожей або пошуку їжі. [PAWN_nameDef] дізнався, як найкраще знаходити та використовувати дикі рослини, а також як боротися з дикими тваринами.</TreehouseBuilder86.description>
+	<TreehouseBuilder86.title>будівник будиночка на дереві</TreehouseBuilder86.title>
+	<TreehouseBuilder86.titleFemale>будівник будиночка на дереві</TreehouseBuilder86.titleFemale>
+	<TreehouseBuilder86.titleShort>будівник будиночка на дереві</TreehouseBuilder86.titleShort>
+	<TreehouseBuilder86.titleShortFemale>будівник будиночка на дереві</TreehouseBuilder86.titleShortFemale>
+	<VengefulHunter32.description>Після смерті близького друга від нападу тварини, [PAWN_nameDef] вполював на відповідального звіра. [PAWN_pronoun] вистежив його до сусіднього села, щоб знайти одного з жителів села, який носив його шкуру.</VengefulHunter32.description>
+	<VengefulHunter32.title>мстивий мисливець</VengefulHunter32.title>
+	<VengefulHunter32.titleFemale>мстивий мисливець</VengefulHunter32.titleFemale>
+	<VengefulHunter32.titleShort>мстивий</VengefulHunter32.titleShort>
+	<VengefulHunter32.titleShortFemale>мстивий</VengefulHunter32.titleShortFemale>
+	<Warrior94.description>[PAWN_nameDef] був грізним воїном, який вправно володів багатьма зброєю. [PAWN_pronoun] брав участь у багатьох битвах.</Warrior94.description>
+	<Warrior94.title>воїн</Warrior94.title>
+	<Warrior94.titleFemale>воїн</Warrior94.titleFemale>
+	<Warrior94.titleShort>воїн</Warrior94.titleShort>
+	<Warrior94.titleShortFemale>воїн</Warrior94.titleShortFemale>
+	<Weaver63.description>[PAWN_nameDef] був експертом у обробці вовни, рослинних волокон і природних барвників у красивий одяг для [PAWN_possessive] родичів. [PAWN_possessive] ремеслами часто торгували з іншими поселеннями.</Weaver63.description>
+	<Weaver63.title>ткач</Weaver63.title>
+	<Weaver63.titleFemale>ткач</Weaver63.titleFemale>
+	<Weaver63.titleShort>ткач</Weaver63.titleShort>
+	<Weaver63.titleShortFemale>ткач</Weaver63.titleShortFemale>
+</LanguageData>

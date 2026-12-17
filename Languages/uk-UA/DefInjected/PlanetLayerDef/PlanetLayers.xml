@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Surface.label>планета</Surface.label>
+	<Surface.elevationString>{0}m</Surface.elevationString>
+	<Surface.gerundLabel>на</Surface.gerundLabel>
+	<Surface.viewGizmoTooltip>Переглядайте місця, які знаходяться на поверхні.</Surface.viewGizmoTooltip>
+</LanguageData>

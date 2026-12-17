@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Ascetic.stages.ascetic_has_awful_bedroom.label>аскет має жахливу спальню</Ascetic.stages.ascetic_has_awful_bedroom.label>
+	<Ascetic.stages.ascetic_has_awful_bedroom.description>Моя спальня така, якою я хочу її бачити. Дуже скромна і проста.</Ascetic.stages.ascetic_has_awful_bedroom.description>
+	<Ascetic.stages.ascetic_has_dull_bedroom.label>аскет має нудну спальню</Ascetic.stages.ascetic_has_dull_bedroom.label>
+	<Ascetic.stages.ascetic_has_dull_bedroom.description>Моя спальня така, якою я хочу її бачити. Дуже скромна і проста.</Ascetic.stages.ascetic_has_dull_bedroom.description>
+	<Ascetic.stages.ascetic_has_mediocre_bedroom.label>аскет має посередню спальню</Ascetic.stages.ascetic_has_mediocre_bedroom.label>
+	<Ascetic.stages.ascetic_has_mediocre_bedroom.description>Моя спальня дуже скромна і проста. Мені це подобається.</Ascetic.stages.ascetic_has_mediocre_bedroom.description>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-0.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-0.label>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-0.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-0.description>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-1.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-1.label>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-1.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-1.description>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-2.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-2.label>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-2.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-2.description>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-3.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-3.label>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-3.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-3.description>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-4.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-4.label>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-4.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-4.description>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-5.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-5.label>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-5.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-5.description>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-6.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-6.label>
+	<Ascetic.stages.ascetic_has_impressive_bedroom-6.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-6.description>
+	<BrawlerUnhappy.stages.brawler_has_ranged_weapon.label>бійка має далекобійну зброю</BrawlerUnhappy.stages.brawler_has_ranged_weapon.label>
+	<BrawlerUnhappy.stages.brawler_has_ranged_weapon.description>Я ненавиджу стріляти здалеку. Я хочу підійти близько та особисто!</BrawlerUnhappy.stages.brawler_has_ranged_weapon.description>
+	<ClothedNudist.stages.constraining_clothes.label>обмежувальний одяг</ClothedNudist.stages.constraining_clothes.label>
+	<ClothedNudist.stages.constraining_clothes.description>Я нудист, але мушу носити цей одяг. Це не нестерпно, але я все одно відчуваю себе обмеженим і незручно.</ClothedNudist.stages.constraining_clothes.description>
+	<Greedy.stages.greedy_for_impressive_bedroom-0.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-0.label>
+	<Greedy.stages.greedy_for_impressive_bedroom-0.description>Я жадібний. Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-0.description>
+	<Greedy.stages.greedy_for_impressive_bedroom-1.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-1.label>
+	<Greedy.stages.greedy_for_impressive_bedroom-1.description>Я жадібний. Моя кімната жалюгідна! Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-1.description>
+	<Greedy.stages.greedy_for_impressive_bedroom-2.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-2.label>
+	<Greedy.stages.greedy_for_impressive_bedroom-2.description>Я жадібний. Моя кімната зовсім не достатньо хороша. Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-2.description>
+	<Greedy.stages.greedy_for_impressive_bedroom-3.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-3.label>
+	<Greedy.stages.greedy_for_impressive_bedroom-3.description>Я жадібний. Моя кімната недостатньо хороша. Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-3.description>
+	<Greedy.stages.greedy_for_impressive_bedroom-4.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-4.label>
+	<Greedy.stages.greedy_for_impressive_bedroom-4.description>Я жадібний. Моя кімната не зовсім підходить. Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-4.description>
+	<HappyNude.stages.happily_nude.label>щасливо голий</HappyNude.stages.happily_nude.label>
+	<HappyNude.stages.happily_nude.description>Я голий і мені це подобається! Я почуваюся таким вільним і необтяженим, відчуваю зв’язок із довколишнім середовищем!</HappyNude.stages.happily_nude.description>
+	<Jealous.stages.jealous_of_s_bedroom.label>ревную до спальні {0}</Jealous.stages.jealous_of_s_bedroom.label>
+	<Jealous.stages.jealous_of_s_bedroom.description>Мені потрібно мати найкращий!</Jealous.stages.jealous_of_s_bedroom.description>
+	<MasochistPain.stages.masochist_in_minor_pain.label>мазохіст у легкому болю</MasochistPain.stages.masochist_in_minor_pain.label>
+	<MasochistPain.stages.masochist_in_minor_pain.description>Ох... Хе-хе-хе... Я міг би до цього звикнути!</MasochistPain.stages.masochist_in_minor_pain.description>
+	<MasochistPain.stages.masochist_in_serious_pain.label>мазохіст у сильному болю</MasochistPain.stages.masochist_in_serious_pain.label>
+	<MasochistPain.stages.masochist_in_serious_pain.description>Уггг... Це боляче, але мені це подобається! Продовжуй у тому ж дусі!</MasochistPain.stages.masochist_in_serious_pain.description>
+	<MasochistPain.stages.masochist_in_intense_pain.label>мазохіст у сильному болю</MasochistPain.stages.masochist_in_intense_pain.label>
+	<MasochistPain.stages.masochist_in_intense_pain.description>Ой... Здається, щось зламалося... Але яке ж це чудове відчуття!</MasochistPain.stages.masochist_in_intense_pain.description>
+	<MasochistPain.stages.masochist_in_mindshattering_pain.label>мазохіст у болю, що розбиває розум</MasochistPain.stages.masochist_in_mindshattering_pain.label>
+	<MasochistPain.stages.masochist_in_mindshattering_pain.description>Аххх... Я на небі?</MasochistPain.stages.masochist_in_mindshattering_pain.description>
+	<NightOwlDuringTheDay.stages.night_owl_in_daytime.label>нічна сова вдень</NightOwlDuringTheDay.stages.night_owl_in_daytime.label>
+	<NightOwlDuringTheDay.stages.night_owl_in_daytime.description>я не люблю працювати вдень.</NightOwlDuringTheDay.stages.night_owl_in_daytime.description>
+	<NightOwlDuringTheNight.stages.night_owl_at_night.label>нічна сова вночі</NightOwlDuringTheNight.stages.night_owl_at_night.label>
+	<NightOwlDuringTheNight.stages.night_owl_at_night.description>Мені набагато краще вночі.</NightOwlDuringTheNight.stages.night_owl_at_night.description>
+	<ProsthophileHappy.stages.body_modder_pleased.label>модифікатор тіла задоволений</ProsthophileHappy.stages.body_modder_pleased.label>
+	<ProsthophileHappy.stages.body_modder_pleased.description>Це штучне покращення круте. Я хочу ще.</ProsthophileHappy.stages.body_modder_pleased.description>
+	<ProsthophileHappy.stages.body_modder_quite_pleased.label>модифікатор тіла вельми задоволений</ProsthophileHappy.stages.body_modder_quite_pleased.label>
+	<ProsthophileHappy.stages.body_modder_quite_pleased.description>Два штучні покращення кращі, ніж одне. Хотів би мати більше.</ProsthophileHappy.stages.body_modder_quite_pleased.description>
+	<ProsthophileHappy.stages.body_modder_delighted.label>модифікатор тіла в захваті</ProsthophileHappy.stages.body_modder_delighted.label>
+	<ProsthophileHappy.stages.body_modder_delighted.description>Три штучні покращення, і моя слабка людська плоть відступає. Але я все одно хочу більше потужності машини.</ProsthophileHappy.stages.body_modder_delighted.description>
+	<ProsthophileHappy.stages.body_modder_enchanted.label>модифікатор тіла зачарований</ProsthophileHappy.stages.body_modder_enchanted.label>
+	<ProsthophileHappy.stages.body_modder_enchanted.description>Чотири штучні удосконалення, і я стаю більше ніж людиною. Але ще є м'ясо, яке треба замінити.</ProsthophileHappy.stages.body_modder_enchanted.description>
+	<ProsthophileHappy.stages.body_modder_overjoyed.label>модифікатор тіла в нестямному захваті</ProsthophileHappy.stages.body_modder_overjoyed.label>
+	<ProsthophileHappy.stages.body_modder_overjoyed.description>П’ять штучних удосконалень! Як же може покращена істота як я коли-небудь відчувати сум?</ProsthophileHappy.stages.body_modder_overjoyed.description>
+	<ProsthophileHappy.stages.machine_body_is_complete.label>тіло машини завершене</ProsthophileHappy.stages.machine_body_is_complete.label>
+	<ProsthophileHappy.stages.machine_body_is_complete.description>Я сам цього хотів.</ProsthophileHappy.stages.machine_body_is_complete.description>
+	<ProsthophileNoProsthetic.stages.body_modder_frustrated.label>модер тіла розчарований</ProsthophileNoProsthetic.stages.body_modder_frustrated.label>
+	<ProsthophileNoProsthetic.stages.body_modder_frustrated.description>М'ясо так обмежує. Хотів би я мати якийсь штучний орган.</ProsthophileNoProsthetic.stages.body_modder_frustrated.description>
+	<ProsthophobeUnhappy.stages.body_purist_squeamish.label>пурист тіла зніяковілий</ProsthophobeUnhappy.stages.body_purist_squeamish.label>
+	<ProsthophobeUnhappy.stages.body_purist_squeamish.description>Я ненавиджу це неприродне удосконалення. Я відчуваю себе брудним!</ProsthophobeUnhappy.stages.body_purist_squeamish.description>
+	<ProsthophobeUnhappy.stages.body_purist_disgusted.label>пурист тіла огиджений</ProsthophobeUnhappy.stages.body_purist_disgusted.label>
+	<ProsthophobeUnhappy.stages.body_purist_disgusted.description>Два штучні удосконалення спотворюють моє природне, чисте тіло. Мені огидно навіть думати про це.</ProsthophobeUnhappy.stages.body_purist_disgusted.description>
+	<ProsthophobeUnhappy.stages.body_purist_violated.label>пурист тіла принищений</ProsthophobeUnhappy.stages.body_purist_violated.label>
+	<ProsthophobeUnhappy.stages.body_purist_violated.description>Три штучні удосконалення порушують чисту плоть мого тіла. Я здригаюся, коли думаю про це... і ці предмети здригаються разом зі мною.</ProsthophobeUnhappy.stages.body_purist_violated.description>
+	<ProsthophobeUnhappy.stages.body_purist_horrified.label>пурист тіла у жаху</ProsthophobeUnhappy.stages.body_purist_horrified.label>
+	<ProsthophobeUnhappy.stages.body_purist_horrified.description>У мене чотири штучні удосконалення; це ніби я стаю роботом. Яке жахливе відчуття.</ProsthophobeUnhappy.stages.body_purist_horrified.description>
+	<ProsthophobeUnhappy.stages.body_purist_nightmare.label>кошмар тілесного пуриста</ProsthophobeUnhappy.stages.body_purist_nightmare.label>
+	<ProsthophobeUnhappy.stages.body_purist_nightmare.description>П’ять штучних удосконалень... Чи щось від мене залишилося? Чи я просто робот, який думає, що він людина?</ProsthophobeUnhappy.stages.body_purist_nightmare.description>
+	<ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>Я став тим, що ненавиджу</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>
+	<ProsthophobeUnhappy.stages.I_have_become_what_I_hate.description>Я просив зовсім протилежне цьому!</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.description>
+	<PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>піроман має запальну зброю</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>
+	<PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>Це змушує мене думати про полум’я та вогонь. Я не можу дочекатися, щоб ним скористатися.</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>
+	<PyromaniacNearFire.stages.beautiful_fire.label>прекрасний вогонь</PyromaniacNearFire.stages.beautiful_fire.label>
+	<PyromaniacNearFire.stages.beautiful_fire.description>Хитке полум’я танцює, тепле, як любов, яскраве, як свобода, всепоглинаюче.</PyromaniacNearFire.stages.beautiful_fire.description>
+	<UndergrounderIndoors.stages.undergrounder_indoors.label>підземник в приміщенні</UndergrounderIndoors.stages.undergrounder_indoors.label>
+	<UndergrounderIndoors.stages.undergrounder_indoors.description>Мені подобається працювати або просто знаходитися в приміщенні.</UndergrounderIndoors.stages.undergrounder_indoors.description>
+	<UndergrounderOutdoors.stages.undergrounder_outdoors.label>підземник на вулиці</UndergrounderOutdoors.stages.undergrounder_outdoors.label>
+	<UndergrounderOutdoors.stages.undergrounder_outdoors.description>Мені не подобається бути на вулиці. Я хочу повернутися під землю.</UndergrounderOutdoors.stages.undergrounder_outdoors.description>
+	<UndergrounderUnderground.stages.underground.label>під землею</UndergrounderUnderground.stages.underground.label>
+	<UndergrounderUnderground.stages.underground.description>Мені подобається працювати або просто бути під землею.</UndergrounderUnderground.stages.underground.description>
+</LanguageData>

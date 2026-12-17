@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Marsh.label>болото</Marsh.label>
+	<Marsh.tools.water.label>води</Marsh.tools.water.label>
+	<Marsh.tools.mud.label>грязь</Marsh.tools.mud.label>
+	<WaterDeep.label>глибока вода</WaterDeep.label>
+	<WaterDeep.tools.water.label>води</WaterDeep.tools.water.label>
+	<WaterMovingChestDeep.label>вода по груди</WaterMovingChestDeep.label>
+	<WaterMovingChestDeep.tools.water.label>води</WaterMovingChestDeep.tools.water.label>
+	<WaterMovingShallow.label>мілка текуча вода</WaterMovingShallow.label>
+	<WaterMovingShallow.tools.water.label>води</WaterMovingShallow.tools.water.label>
+	<WaterOceanDeep.label>глибока океанська вода</WaterOceanDeep.label>
+	<WaterOceanDeep.tools.water.label>води</WaterOceanDeep.tools.water.label>
+	<WaterOceanShallow.label>мілка океанська вода</WaterOceanShallow.label>
+	<WaterOceanShallow.tools.water.label>води</WaterOceanShallow.tools.water.label>
+	<WaterShallow.label>мілка вода</WaterShallow.label>
+	<WaterShallow.tools.water.label>води</WaterShallow.tools.water.label>
+</LanguageData>

@@ -1,10 +1,32 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Source: Core/Defs/ThingDefs/Filth_Various.xml -->
-  <FilthBlood.label>Кров</FilthBlood.label>
-  <FilthDirt.label>Бруд</FilthDirt.label>
-  <FilthSand.label>Пісок</FilthSand.label>
-  <RockRubble.label>Кам’яні уламки</RockRubble.label>
-  <SlagRubble.label>Шлакові уламки</SlagRubble.label>
-  <SandbagRubble.label>Розкидані мішки з піском</SandbagRubble.label>
+	<Filth_AmnioticFluid.label>амніотична рідина</Filth_AmnioticFluid.label>
+	<Filth_AnimalFilth.label>тваринні відходи</Filth_AnimalFilth.label>
+	<Filth_Ash.label>зола</Filth_Ash.label>
+	<Filth_BlastMark.label>слід від вибуху</Filth_BlastMark.label>
+	<Filth_Blood.label>кров</Filth_Blood.label>
+	<Filth_BloodInsect.label>кров комах</Filth_BloodInsect.label>
+	<Filth_BloodSmear.label>мазок крові</Filth_BloodSmear.label>
+	<Filth_CorpseBile.label>жовч трупа</Filth_CorpseBile.label>
+	<Filth_Dirt.label>бруд</Filth_Dirt.label>
+	<Filth_FireFoam.label>піна</Filth_FireFoam.label>
+	<Filth_Fuel.label>калюжа хімічного палива</Filth_Fuel.label>
+	<Filth_Fuel.description>Калюжа легкозаймистого хімпалива.</Filth_Fuel.description>
+	<Filth_GestationFluid.label>плодова рідина</Filth_GestationFluid.label>
+	<Filth_Hair.label>волосся</Filth_Hair.label>
+	<Filth_LooseGround.label>розсипний ґрунт</Filth_LooseGround.label>
+	<Filth_MachineBits.label>деталі машини</Filth_MachineBits.label>
+	<Filth_MoldyUniform.label>рваний мундир</Filth_MoldyUniform.label>
+	<Filth_OilSmear.label>масляна пляма</Filth_OilSmear.label>
+	<Filth_RubbleBuilding.label>руїни будівлі</Filth_RubbleBuilding.label>
+	<Filth_RubbleRock.label>кам'яний щебінь</Filth_RubbleRock.label>
+	<Filth_Sand.label>пісок</Filth_Sand.label>
+	<Filth_ScatteredDocuments.label>розкидані документи</Filth_ScatteredDocuments.label>
+	<Filth_Slime.label>слизь</Filth_Slime.label>
+	<Filth_SpentAcid.label>витрачені кислоти</Filth_SpentAcid.label>
+	<Filth_Trash.label>сміття</Filth_Trash.label>
+	<Filth_Vomit.label>блювота</Filth_Vomit.label>
+	<Filth_Water.label>калюжа води</Filth_Water.label>
+	<SandbagRubble.label>розкидані мішки з піском</SandbagRubble.label>
+	<SlagRubble.label>розкидана шлак</SlagRubble.label>
 </LanguageData>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Snake.label>змія</Snake.label>
+	<Snake.corePart.parts.left_lung.customLabel>ліва легеня</Snake.corePart.parts.left_lung.customLabel>
+	<Snake.corePart.parts.right_lung.customLabel>права легеня</Snake.corePart.parts.right_lung.customLabel>
+	<Snake.corePart.parts.left_kidney.customLabel>ліва нирка</Snake.corePart.parts.left_kidney.customLabel>
+	<Snake.corePart.parts.right_kidney.customLabel>права нирка</Snake.corePart.parts.right_kidney.customLabel>
+	<Snake.corePart.parts.SnakeHead.parts.left_eye.customLabel>ліве око</Snake.corePart.parts.SnakeHead.parts.left_eye.customLabel>
+	<Snake.corePart.parts.SnakeHead.parts.right_eye.customLabel>праве око</Snake.corePart.parts.SnakeHead.parts.right_eye.customLabel>
+</LanguageData>

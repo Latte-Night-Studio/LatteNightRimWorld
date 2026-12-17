@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ChildInLaw.label>зять</ChildInLaw.label>
+	<ChildInLaw.labelFemale>невістка</ChildInLaw.labelFemale>
+	<ExLover.label>колишній коханий</ExLover.label>
+	<ExSpouse.label>колишній чоловік</ExSpouse.label>
+	<ExSpouse.labelFemale>колишня дружина</ExSpouse.labelFemale>
+	<Fiance.label>наречений</Fiance.label>
+	<Fiance.labelFemale>наречена</Fiance.labelFemale>
+	<Lover.label>коханець</Lover.label>
+	<ParentInLaw.label>свекор</ParentInLaw.label>
+	<ParentInLaw.labelFemale>свекруха</ParentInLaw.labelFemale>
+	<Spouse.label>чоловік</Spouse.label>
+	<Spouse.labelFemale>дружина</Spouse.labelFemale>
+	<Stepchild.label>пасинок</Stepchild.label>
+	<Stepchild.labelFemale>падчерка</Stepchild.labelFemale>
+	<Stepparent.label>вітчим</Stepparent.label>
+	<Stepparent.labelFemale>мачуха</Stepparent.labelFemale>
+</LanguageData>

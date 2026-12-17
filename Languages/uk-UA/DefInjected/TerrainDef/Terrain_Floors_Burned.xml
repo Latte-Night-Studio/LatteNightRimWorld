@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BurnedCarpet.label>згорілий килим</BurnedCarpet.label>
+	<BurnedCarpet.description>Згорілий килим.</BurnedCarpet.description>
+	<BurnedStrawMatting.label>згоріле солом'яне покриття</BurnedStrawMatting.label>
+	<BurnedStrawMatting.description>Солом'яне покриття, яке згоріло під час пожежі.</BurnedStrawMatting.description>
+	<BurnedWoodPlankFloor.label>згоріла дерев'яна підлога</BurnedWoodPlankFloor.label>
+	<BurnedWoodPlankFloor.description>Обвуглена дерев'яна дошка для підлоги.</BurnedWoodPlankFloor.description>
+</LanguageData>

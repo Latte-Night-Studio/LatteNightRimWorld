@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Category.label>категорія</Category.label>
+	<HitPointsPercentage.label>відсоток очок здоров'я</HitPointsPercentage.label>
+	<MarketValue.label>ринкова вартість</MarketValue.label>
+	<Mass.label>маса</Mass.label>
+	<Name.label>назва</Name.label>
+	<None.label>немає</None.label>
+	<Quality.label>якість</Quality.label>
+</LanguageData>

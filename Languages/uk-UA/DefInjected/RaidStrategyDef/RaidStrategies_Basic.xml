@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<EmergeFromWater.arrivalTextEnemy>Вони атакують негайно.</EmergeFromWater.arrivalTextEnemy>
+	<EmergeFromWater.arrivalTextFriendly>Вони рухаються, щоб допомогти вам негайно.</EmergeFromWater.arrivalTextFriendly>
+	<EmergeFromWater.letterLabelEnemy>Рейд</EmergeFromWater.letterLabelEnemy>
+	<EmergeFromWater.letterLabelFriendly>Дружні</EmergeFromWater.letterLabelFriendly>
+	<ImmediateAttack.arrivalTextEnemy>Вони атакують негайно.</ImmediateAttack.arrivalTextEnemy>
+	<ImmediateAttack.arrivalTextFriendly>Вони рухаються, щоб допомогти вам негайно.</ImmediateAttack.arrivalTextFriendly>
+	<ImmediateAttack.letterLabelEnemy>Рейд</ImmediateAttack.letterLabelEnemy>
+	<ImmediateAttack.letterLabelFriendly>Дружні</ImmediateAttack.letterLabelFriendly>
+	<ImmediateAttackFriendly.arrivalTextEnemy>Вони атакують негайно.</ImmediateAttackFriendly.arrivalTextEnemy>
+	<ImmediateAttackFriendly.arrivalTextFriendly>Вони рухаються, щоб допомогти вам негайно.</ImmediateAttackFriendly.arrivalTextFriendly>
+	<ImmediateAttackFriendly.letterLabelEnemy>Рейд</ImmediateAttackFriendly.letterLabelEnemy>
+	<ImmediateAttackFriendly.letterLabelFriendly>Дружні</ImmediateAttackFriendly.letterLabelFriendly>
+	<ImmediateAttackSmart.arrivalTextEnemy>Вони атакують негайно.\n\nОбережно - вони, здається, надзвичайно розумні у своїй тактиці. Вони уникатимуть полів вогню ваших турелей і помітять деякі ваші пастки.</ImmediateAttackSmart.arrivalTextEnemy>
+	<ImmediateAttackSmart.arrivalTextFriendly>Вони рухаються, щоб допомогти вам негайно.</ImmediateAttackSmart.arrivalTextFriendly>
+	<ImmediateAttackSmart.letterLabelEnemy>Рейд</ImmediateAttackSmart.letterLabelEnemy>
+	<ImmediateAttackSmart.letterLabelFriendly>Дружні</ImmediateAttackSmart.letterLabelFriendly>
+	<StageThenAttack.arrivalTextEnemy>Вони деякий час готуватимуться, а потім атакуватимуть.\n\nПідготуйте захист або атакуйте їх завчасно.</StageThenAttack.arrivalTextEnemy>
+	<StageThenAttack.arrivalTextFriendly>Вони готуватимуться деякий час, перш ніж підійти вам на допомогу.</StageThenAttack.arrivalTextFriendly>
+	<StageThenAttack.letterLabelEnemy>Рейд</StageThenAttack.letterLabelEnemy>
+	<StageThenAttack.letterLabelFriendly>Дружні</StageThenAttack.letterLabelFriendly>
+</LanguageData>

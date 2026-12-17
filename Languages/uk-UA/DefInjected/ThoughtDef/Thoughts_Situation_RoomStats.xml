@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<HospitalPatientRoomStats.stages.awful_hospital.label>жахлива лікарня</HospitalPatientRoomStats.stages.awful_hospital.label>
+	<HospitalPatientRoomStats.stages.awful_hospital.description>Ця лікарня жахлива.</HospitalPatientRoomStats.stages.awful_hospital.description>
+	<HospitalPatientRoomStats.stages.dull_hospital.label>нудна лікарня</HospitalPatientRoomStats.stages.dull_hospital.label>
+	<HospitalPatientRoomStats.stages.dull_hospital.description>Я застряг у нудній лікарні.</HospitalPatientRoomStats.stages.dull_hospital.description>
+	<HospitalPatientRoomStats.stages.slightly_impressive_hospital.label>трохи вражаюча лікарня</HospitalPatientRoomStats.stages.slightly_impressive_hospital.label>
+	<HospitalPatientRoomStats.stages.slightly_impressive_hospital.description>Моя лікарня трохи вражає. Це трохи піднімає мені настрій.</HospitalPatientRoomStats.stages.slightly_impressive_hospital.description>
+	<HospitalPatientRoomStats.stages.somewhat_impressive_hospital.label>дещо вражаюча лікарня</HospitalPatientRoomStats.stages.somewhat_impressive_hospital.label>
+	<HospitalPatientRoomStats.stages.somewhat_impressive_hospital.description>Моя лікарня вражає. Це покращує мені настрій.</HospitalPatientRoomStats.stages.somewhat_impressive_hospital.description>
+	<HospitalPatientRoomStats.stages.very_impressive_hospital.label>дуже вражаюча лікарня</HospitalPatientRoomStats.stages.very_impressive_hospital.label>
+	<HospitalPatientRoomStats.stages.very_impressive_hospital.description>Моя лікарня дуже вражає. Це покращує мені настрій.</HospitalPatientRoomStats.stages.very_impressive_hospital.description>
+	<HospitalPatientRoomStats.stages.extremely_impressive_hospital.label>надзвичайно вражаюча лікарня</HospitalPatientRoomStats.stages.extremely_impressive_hospital.label>
+	<HospitalPatientRoomStats.stages.extremely_impressive_hospital.description>Моя лікарня надзвичайно вражає. Це вже покращує мені настрій.</HospitalPatientRoomStats.stages.extremely_impressive_hospital.description>
+	<HospitalPatientRoomStats.stages.unbelievably_impressive_hospital.label>неймовірно вражаюча лікарня</HospitalPatientRoomStats.stages.unbelievably_impressive_hospital.label>
+	<HospitalPatientRoomStats.stages.unbelievably_impressive_hospital.description>Моя лікарня неймовірно вражає. Це вже покращує мені настрій.</HospitalPatientRoomStats.stages.unbelievably_impressive_hospital.description>
+	<HospitalPatientRoomStats.stages.wondrously_impressive_hospital.label>дивовижно вражаюча лікарня</HospitalPatientRoomStats.stages.wondrously_impressive_hospital.label>
+	<HospitalPatientRoomStats.stages.wondrously_impressive_hospital.description>Моя лікарня дивовижна! Це вже покращує мені настрій.</HospitalPatientRoomStats.stages.wondrously_impressive_hospital.description>
+	<PrisonBarracks.stages.awful_barracks.label>жахливі казарми</PrisonBarracks.stages.awful_barracks.label>
+	<PrisonBarracks.stages.awful_barracks.description>Мій в’язничний барак — жахливе місце.</PrisonBarracks.stages.awful_barracks.description>
+	<PrisonBarracks.stages.dull_barracks.label>нудні казарми</PrisonBarracks.stages.dull_barracks.label>
+	<PrisonBarracks.stages.dull_barracks.description>Я живу в нудному бараку.</PrisonBarracks.stages.dull_barracks.description>
+	<PrisonBarracks.stages.slightly_impressive_barracks.label>трохи вражаючі казарми</PrisonBarracks.stages.slightly_impressive_barracks.label>
+	<PrisonBarracks.stages.slightly_impressive_barracks.description>Моя в’язнична казарма трохи вражає.</PrisonBarracks.stages.slightly_impressive_barracks.description>
+	<PrisonBarracks.stages.somewhat_impressive_barracks.label>трохи вражаюча казарма</PrisonBarracks.stages.somewhat_impressive_barracks.label>
+	<PrisonBarracks.stages.somewhat_impressive_barracks.description>Моя в’язнична казарма вражає. Мені це подобається.</PrisonBarracks.stages.somewhat_impressive_barracks.description>
+	<PrisonBarracks.stages.very_impressive_barracks.label>дуже вражаючий казарми</PrisonBarracks.stages.very_impressive_barracks.label>
+	<PrisonBarracks.stages.very_impressive_barracks.description>Моя в’язнична казарма дуже вражає. Мені це подобається.</PrisonBarracks.stages.very_impressive_barracks.description>
+	<PrisonBarracks.stages.extremely_impressive_barracks.label>надзвичайно вражаючий казарми</PrisonBarracks.stages.extremely_impressive_barracks.label>
+	<PrisonBarracks.stages.extremely_impressive_barracks.description>Моя в’язнична казарма надзвичайно вражає. Не можу повірити, що вони тримають мене в такому місці.</PrisonBarracks.stages.extremely_impressive_barracks.description>
+	<PrisonBarracks.stages.unbelievably_impressive_barracks.label>неймовірно вражаючий казарми</PrisonBarracks.stages.unbelievably_impressive_barracks.label>
+	<PrisonBarracks.stages.unbelievably_impressive_barracks.description>Моя в’язнична казарма неймовірно вражає. Не можу повірити, що вони тримають мене в такому місці.</PrisonBarracks.stages.unbelievably_impressive_barracks.description>
+	<PrisonBarracks.stages.wondrously_impressive_barracks.label>чудово вражаючий казарми</PrisonBarracks.stages.wondrously_impressive_barracks.label>
+	<PrisonBarracks.stages.wondrously_impressive_barracks.description>Моя в’язнична казарма чудова! Не можу повірити, що вони тримають мене в такому місці.</PrisonBarracks.stages.wondrously_impressive_barracks.description>
+	<PrisonCell.stages.awful_prison_cell.label>жахлива тюремна камера</PrisonCell.stages.awful_prison_cell.label>
+	<PrisonCell.stages.awful_prison_cell.description>Моя тюремна камера - жахливе місце.</PrisonCell.stages.awful_prison_cell.description>
+	<PrisonCell.stages.mediocre_prison_cell.label>посередня тюремна камера</PrisonCell.stages.mediocre_prison_cell.label>
+	<PrisonCell.stages.mediocre_prison_cell.description>Моя тюремна камера нудна. Але могло бути гірше.</PrisonCell.stages.mediocre_prison_cell.description>
+	<PrisonCell.stages.decent_prison_cell.label>гідна тюремна камера</PrisonCell.stages.decent_prison_cell.label>
+	<PrisonCell.stages.decent_prison_cell.description>Моя тюремна камера досить гідна.</PrisonCell.stages.decent_prison_cell.description>
+	<PrisonCell.stages.slightly_impressive_prison_cell.label>трохи вражаюча тюремна камера</PrisonCell.stages.slightly_impressive_prison_cell.label>
+	<PrisonCell.stages.slightly_impressive_prison_cell.description>Моя тюремна камера здається приємним місцем.</PrisonCell.stages.slightly_impressive_prison_cell.description>
+	<PrisonCell.stages.impressive_prison_cell.label>вражаюча тюремна камера</PrisonCell.stages.impressive_prison_cell.label>
+	<PrisonCell.stages.impressive_prison_cell.description>Моя тюремна камера вражаюча. Я не можу повірити, що вони тримають мене в такій кімнаті.</PrisonCell.stages.impressive_prison_cell.description>
+	<PrisonCell.stages.very_impressive_prison_cell.label>дуже вражаюча тюремна камера</PrisonCell.stages.very_impressive_prison_cell.label>
+	<PrisonCell.stages.very_impressive_prison_cell.description>Моя тюремна камера дуже вражаюча. Я не можу повірити, що вони тримають мене в такій кімнаті. Мені це подобається!</PrisonCell.stages.very_impressive_prison_cell.description>
+	<PrisonCell.stages.extremely_impressive_prison_cell.label>надзвичайно вражаюча тюремна камера</PrisonCell.stages.extremely_impressive_prison_cell.label>
+	<PrisonCell.stages.extremely_impressive_prison_cell.description>Моя тюремна камера надзвичайно вражаюча. Я не можу повірити, що вони тримають мене в такій кімнаті. Мені це подобається!</PrisonCell.stages.extremely_impressive_prison_cell.description>
+	<PrisonCell.stages.unbelievably_impressive_prison_cell.label>неймовірно вражаюча тюремна камера</PrisonCell.stages.unbelievably_impressive_prison_cell.label>
+	<PrisonCell.stages.unbelievably_impressive_prison_cell.description>Моя тюремна камера неймовірно вражаюча. Це найкраще місце на світі!</PrisonCell.stages.unbelievably_impressive_prison_cell.description>
+	<PrisonCell.stages.wondrously_impressive_prison_cell.label>чудово вражаюча тюремна камера</PrisonCell.stages.wondrously_impressive_prison_cell.label>
+	<PrisonCell.stages.wondrously_impressive_prison_cell.description>Моя тюремна камера — найкраще місце, яке можна собі уявити. Я можу залишатися тут назавжди.</PrisonCell.stages.wondrously_impressive_prison_cell.description>
+</LanguageData>

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<EggCassowaryFertilized.label>яйце казуару (запліднене)</EggCassowaryFertilized.label>
+	<EggCassowaryFertilized.description>Запліднене яйце казуара. Якщо все піде добре, з нього має вилупитися малюк казуара. Його можна їсти сирим, але набагато смачніше, коли воно приготовлене.</EggCassowaryFertilized.description>
+	<EggCassowaryUnfertilized.label>яйце казуару (не запліднене)</EggCassowaryUnfertilized.label>
+	<EggCassowaryUnfertilized.description>Нерозплоджене яйце казуару. Його можна їсти сирим, але набагато смачніше вареним.</EggCassowaryUnfertilized.description>
+	<EggChickenFertilized.label>куряче яйце (запліднене)</EggChickenFertilized.label>
+	<EggChickenFertilized.description>Запліднене куряче яйце. Якщо все піде добре, з нього має вилупитися курча. Його можна їсти сирим, але набагато смачніше вареним.</EggChickenFertilized.description>
+	<EggChickenUnfertilized.label>куряче яйце (неоплоднене)</EggChickenUnfertilized.label>
+	<EggChickenUnfertilized.description>Нерозплоджене куряче яйце. Його можна їсти сирим, але набагато, набагато смачніше вареним.</EggChickenUnfertilized.description>
+	<EggCobraFertilized.label>яйце кобри (плодовите)</EggCobraFertilized.label>
+	<EggCobraFertilized.description>Запліднене яйце кобри. Якщо все піде добре, з нього має вилупитися маленька кобра. Його можна їсти сирим, але набагато смачніше вареним.</EggCobraFertilized.description>
+	<EggCobraUnfertilized.label>яйце кобри (незапліднене)</EggCobraUnfertilized.label>
+	<EggCobraUnfertilized.description>Нерозпліднене яйце кобри. Його можна їсти сирим, але набагато смачніше вареним.</EggCobraUnfertilized.description>
+	<EggDuckFertilized.label>качине яйце (запліднене)</EggDuckFertilized.label>
+	<EggDuckFertilized.description>Запліднене качине яйце. Якщо все піде добре, з нього має вилупитися каченя. Його можна їсти сирим, але набагато смачніше вареним.</EggDuckFertilized.description>
+	<EggDuckUnfertilized.label>качине яйце (незапліднене)</EggDuckUnfertilized.label>
+	<EggDuckUnfertilized.description>Незапліднене качине яйце. Його можна їсти сирим, але набагато, набагато смачніше вареним.</EggDuckUnfertilized.description>
+	<EggEmuFertilized.label>яйце ему (запліднене)</EggEmuFertilized.label>
+	<EggEmuFertilized.description>Запліднене яйце ему. Якщо все піде добре, з нього має вилупитися маленький ему. Його можна їсти сирим, але набагато смачніше вареним.</EggEmuFertilized.description>
+	<EggEmuUnfertilized.label>яйце ему (незапліднене)</EggEmuUnfertilized.label>
+	<EggEmuUnfertilized.description>Незапліднене яйце ему. Його можна їсти сирим, але набагато смачніше вареним.</EggEmuUnfertilized.description>
+	<EggGooseFertilized.label>гусине яйце (запліднене)</EggGooseFertilized.label>
+	<EggGooseFertilized.description>Запліднене гусине яйце. Якщо все піде добре, з нього має вилупитися гусеня. Його можна їсти сирим, але набагато смачніше вареним.</EggGooseFertilized.description>
+	<EggGooseUnfertilized.label>гусине яйце (незапліднене)</EggGooseUnfertilized.label>
+	<EggGooseUnfertilized.description>Незапліднене гусине яйце. Його можна їсти сирим, але набагато, набагато смачніше вареним.</EggGooseUnfertilized.description>
+	<EggIguanaFertilized.label>яйце ігуани (запліднене)</EggIguanaFertilized.label>
+	<EggIguanaFertilized.description>Запліднене яйце ігуани. Якщо все піде добре, з нього має вилупитися маленька ігуана. Його можна їсти сирим, але набагато смачніше вареним.</EggIguanaFertilized.description>
+	<EggIguanaUnfertilized.label>яйце ігуани (незапліднене)</EggIguanaUnfertilized.label>
+	<EggIguanaUnfertilized.description>Нерозплоджене яйце ігуани. Його можна їсти сирим, але набагато смачніше вареним.</EggIguanaUnfertilized.description>
+	<EggOstrichFertilized.label>яйце страуса (запліднене)</EggOstrichFertilized.label>
+	<EggOstrichFertilized.description>Запліднене яйце страуса. Якщо все піде добре, з нього має вилупитися маленький страус. Його можна їсти сирим, але набагато смачніше вареним.</EggOstrichFertilized.description>
+	<EggOstrichUnfertilized.label>яйце страуса (незапліднене)</EggOstrichUnfertilized.label>
+	<EggOstrichUnfertilized.description>Нерозпліднене яйце страуса. Його можна їсти сирим, але набагато смачніше вареним.</EggOstrichUnfertilized.description>
+	<EggTortoiseFertilized.label>яйце черепахи (запліднене)</EggTortoiseFertilized.label>
+	<EggTortoiseFertilized.description>Запліднене яйце черепахи. Якщо все піде добре, з нього повинна вилупитися маленька черепаха. Його можна їсти сирим, але набагато смачніше вареним.</EggTortoiseFertilized.description>
+	<EggTortoiseUnfertilized.label>яйце черепахи (нефертильне)</EggTortoiseUnfertilized.label>
+	<EggTortoiseUnfertilized.description>Нерозпліднене яйце черепахи. Його можна їсти сирим, але набагато смачніше вареним.</EggTortoiseUnfertilized.description>
+	<EggTurkeyFertilized.label>індиче яйце (запліднене)</EggTurkeyFertilized.label>
+	<EggTurkeyFertilized.description>Запліднене яйце індички. Якщо все піде добре, з нього має вилупитися маленька індичка. Його можна їсти сирим, але набагато смачніше приготованим.</EggTurkeyFertilized.description>
+	<EggTurkeyUnfertilized.label>індиче яйце (неоплоднене)</EggTurkeyUnfertilized.label>
+	<EggTurkeyUnfertilized.description>Нерозпліднене яйце індички. Його можна їсти сирим, але набагато смачніше вареним.</EggTurkeyUnfertilized.description>
+	<InsectJelly.label>комаховий желе</InsectJelly.label>
+	<InsectJelly.description>Желе, яке зберігають і використовують як їжу великі комахи. Воно гладке, багате і задовольняє потребу в розвагах тих, хто його споживає. Завдяки своїм унікальним біологічним властивостям воно може живити майже будь-яку істоту і ніколи не гниє.</InsectJelly.description>
+	<Milk.label>молоко</Milk.label>
+	<Milk.description>Молоко від тварини.</Milk.description>
+	<Skull.label>череп</Skull.label>
+	<Skull.description>Людський череп.</Skull.description>
+</LanguageData>

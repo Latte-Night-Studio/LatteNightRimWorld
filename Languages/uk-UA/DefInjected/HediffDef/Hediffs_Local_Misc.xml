@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ChemicalDamageModerate.label>хімічне пошкодження</ChemicalDamageModerate.label>
+	<ChemicalDamageModerate.description>Хімічне пошкодження на клітинному рівні.</ChemicalDamageModerate.description>
+	<ChemicalDamageSevere.label>хімічне пошкодження</ChemicalDamageSevere.label>
+	<ChemicalDamageSevere.description>Хімічне пошкодження на клітинному рівні.</ChemicalDamageSevere.description>
+	<Cirrhosis.label>цироз</Cirrhosis.label>
+	<Cirrhosis.description>Дегенеративне захворювання печінки, спричинене надмірним вживанням алкоголю.</Cirrhosis.description>
+	<ResurrectionPsychosis.label>психоз воскресіння</ResurrectionPsychosis.label>
+	<ResurrectionPsychosis.description>Хаотичні моделі мислення, викликані декогерентність механізмів воскресіння. Психоз воскресіння прогресує і зрештою викликає повний психоз і смерть.\n\nВоскреслим людям потрібні механіти, щоб відновити свої тілесні функції на клітинному рівні. У механітів завжди є шанс втратити злагодженість, і якщо це відбувається, вони сіють хаос у центральній нервовій системі. Чим старший труп, тим більша механічна дія потрібна для його воскресіння, і тим більша ймовірність остаточної декогеренції.</ResurrectionPsychosis.description>
+	<ResurrectionPsychosis.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} страждає на термінальний випадок психозу воскресіння, стан, спричинений декогеренцією механітів воскресіння. Стан повільно погіршуватиметься, зрештою призводячи до смерті.</ResurrectionPsychosis.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+	<ResurrectionPsychosis.descriptionShort>Хаотичні моделі мислення, викликані наслідками воскресіння. Психоз воскресіння є прогресуючим і з часом викликає психоз і смерть.</ResurrectionPsychosis.descriptionShort>
+	<ResurrectionPsychosis.stages.early-0.label>ранній</ResurrectionPsychosis.stages.early-0.label>
+	<ResurrectionPsychosis.stages.early-1.label>ранній</ResurrectionPsychosis.stages.early-1.label>
+	<ResurrectionPsychosis.stages.moderate.label>помірний</ResurrectionPsychosis.stages.moderate.label>
+	<ResurrectionPsychosis.stages.advanced.label>розвинений</ResurrectionPsychosis.stages.advanced.label>
+	<ResurrectionPsychosis.stages.severe.label>важкий</ResurrectionPsychosis.stages.severe.label>
+	<ResurrectionPsychosis.stages.total.label>загальний</ResurrectionPsychosis.stages.total.label>
+	<ResurrectionPsychosis.stages.catatonic.label>кататонічний</ResurrectionPsychosis.stages.catatonic.label>
+	<Scaria.label>скаріоз</Scaria.label>
+	<Scaria.description>Інфекційне захворювання, яке може привести людей і тварин до шаленої люті. Скаріоз можна вилікувати за допомогою спеціальної медичної операції, але спочатку істоту потрібно збити, щоб можна було оперувати. Хвороба отруює плоть, тому істоти, убиті скаріозом, після смерті часто виглядають гнилими, і їх не можна зарізати на м’ясо чи шкіру. Після початку люті скаріазу істота протримається кілька днів, перш ніж помре від виснаження. Тварин, уражених скаріозом, неможливо приборкати.</Scaria.description>
+	<Scaria.descriptionShort>Інфекційне захворювання, яке може привести людей і тварин до шаленої люті. Тварин, уражених лишаєм, неможливо приручити.</Scaria.descriptionShort>
+	<Scaria.inspectString>Уражені лишаєм.</Scaria.inspectString>
+	<Scaria.renderNodeProperties.0.debugLabel>Виразки лишаю</Scaria.renderNodeProperties.0.debugLabel>
+	<Scaria.renderNodeProperties.1.debugLabel>Виразки лишаю</Scaria.renderNodeProperties.1.debugLabel>
+	<Sterilized.label>стерилізовано</Sterilized.label>
+	<Sterilized.description>Репродуктивну систему цієї істоти було остаточно вимкнено.</Sterilized.description>
+	<TraumaSavant.label>травматичний савант</TraumaSavant.label>
+	<TraumaSavant.description>Винятковий стан, спричинений травмою мозку. Мозок перед обличчям травми розвинув екстремальні здібності в деяких областях, втрачаючи при цьому здатність говорити.</TraumaSavant.description>
+	<TraumaSavant.labelNoun>травма</TraumaSavant.labelNoun>
+</LanguageData>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bear_Grizzly.label>грізлі</Bear_Grizzly.label>
+	<Bear_Grizzly.description>Великий всеїдний ссавець, адаптований до холодного клімату. Товстий жир і хутро ведмедів зберігають їх тепло в зимовий період.\n\nХоча їх звичайний раціон складається з риби, ягід, меду та м'яса, знайденого на сміттєвищах, грізлі здатний використовувати свою величезну силу та смертельні кігті для вбивства живої здобичі. Вони дивовижно швидкі для таких громіздких істот.</Bear_Grizzly.description>
+	<Bear_Grizzly.race.meatLabel>м’ясо ведмедя</Bear_Grizzly.race.meatLabel>
+	<Bear_Grizzly.tools.left_claw.label>ліва лапа</Bear_Grizzly.tools.left_claw.label>
+	<Bear_Grizzly.tools.left_claw.labelNoLocation>кіготь</Bear_Grizzly.tools.left_claw.labelNoLocation>
+	<Bear_Grizzly.tools.right_claw.label>права лапа</Bear_Grizzly.tools.right_claw.label>
+	<Bear_Grizzly.tools.right_claw.labelNoLocation>кіготь</Bear_Grizzly.tools.right_claw.labelNoLocation>
+	<Bear_Grizzly.tools.head.label>голова</Bear_Grizzly.tools.head.label>
+	<Bear_Polar.label>полярний ведмідь</Bear_Polar.label>
+	<Bear_Polar.description>Великий білий ведмідь, пристосований до заморожених кліматів. Їх товстий шар жиру та хутро зберігають тепло взимку.\n\nЗазвичай вони харчуються рибою та залишками м'яса, але полярний ведмідь також може використати свою величезну силу та смертельні кігті для вбивства живої здобичі. Вони вражаюче швидкі для таких громіздких створінь.</Bear_Polar.description>
+	<Bear_Polar.tools.left_claw.label>ліва лапа</Bear_Polar.tools.left_claw.label>
+	<Bear_Polar.tools.left_claw.labelNoLocation>кіготь</Bear_Polar.tools.left_claw.labelNoLocation>
+	<Bear_Polar.tools.right_claw.label>права лапа</Bear_Polar.tools.right_claw.label>
+	<Bear_Polar.tools.right_claw.labelNoLocation>кіготь</Bear_Polar.tools.right_claw.labelNoLocation>
+	<Bear_Polar.tools.head.label>голова</Bear_Polar.tools.head.label>
+</LanguageData>

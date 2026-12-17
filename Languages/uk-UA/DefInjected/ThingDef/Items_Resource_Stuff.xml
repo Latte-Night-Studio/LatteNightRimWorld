@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Cloth.label>тканина</Cloth.label>
+	<Cloth.description>Тканина, виготовлена з органічних волокон.</Cloth.description>
+	<DevilstrandCloth.label>девільське пасмо</DevilstrandCloth.label>
+	<DevilstrandCloth.description>Тканина, пряжа з якої виготовлена, створена з мікрофібер, видобутих з грибів дівлстра́нд. Вона дуже міцна, добре зберігає тепло та надзвичайно ефективно захищає від полум’я.</DevilstrandCloth.description>
+	<Gold.label>золото</Gold.label>
+	<Gold.description>Найспокусливіший метал із усіх. Хоча він занадто м'який, щоб мати велике практичне застосування, він надзвичайно красивий і ніколи не тьмяніє. Мільйони загинули, намагаючись задовольнити невгасиму людську спрагу до золота.</Gold.description>
+	<Gold.stuffProps.stuffAdjective>золотий</Gold.stuffProps.stuffAdjective>
+	<Hyperweave.label>гіперв'язка</Hyperweave.label>
+	<Hyperweave.description>Нанофібри плетуться в листи молекула за молекулою за допомогою спеціалізованих виробничих механітів. Хоча вони зазвичай вільно гнуться, вони стають жорсткими, щоб поглинати удари в момент їхнього нанесення, і надзвичайно важко ламаються. Таємниці їхнього виробництва відомі лише найрозвинутішим культурам блискучих світів.</Hyperweave.description>
+	<Jade.label>нефрит</Jade.label>
+	<Jade.description>Твердий зелений камінь. Через свою красу та рідкість, нефрит часто використовують для прикрас та оздоблень. Його твердість та щільність також роблять його хорошим матеріалом для тупої зброї.</Jade.description>
+	<Plasteel.label>пластал</Plasteel.label>
+	<Plasteel.description>Передовий космічний технологічний структурний матеріал. Пластіл надзвичайно міцний завдяки своїй унікальній молекулярній структурі.</Plasteel.description>
+	<Silver.label>срібло</Silver.label>
+	<Silver.description>Цей метал здебільшого використовується як товарна валюта. Його також можна використовувати для виготовлення прикрас.</Silver.description>
+	<Steel.label>сталь</Steel.label>
+	<Steel.description>Залізовуглецевий металевий сплав, який використовується для будівництва великої різноманітності конструкцій, зброї та машин.</Steel.description>
+	<Synthread.label>синтетичний шовк</Synthread.label>
+	<Synthread.description>Синтетична тканина, створена для пошиття звичайного одягу за допомогою високих технологій. Вона м’яка, легка, міцна та добре зберігає тепло.</Synthread.description>
+	<Uranium.label>уран</Uranium.label>
+	<Uranium.description>Темний, важкий метал. Хоча він найвідоміший як паливо для ядерних пристроїв, його надзвичайна щільність і твердість також роблять його придатним для виготовлення певної зброї, броні та боєприпасів.</Uranium.description>
+	<WoodLog.label>дерево</WoodLog.label>
+	<WoodLog.description>Дерево з дерев або інших волокнистих рослин. Корисне для будівництва споруд та зброї. Це гарне паливо для вогнищ і генераторів, а також його можна перетворити на хімічне паливо. У скрутну хвилину шматок дерева можна використати як зброю або ногу.</WoodLog.description>
+	<WoodLog.stuffProps.stuffAdjective>дерев'яний</WoodLog.stuffProps.stuffAdjective>
+	<WoodLog.tools.log.label>журнал</WoodLog.tools.log.label>
+	<WoolAlpaca.label>вовна альпаки</WoolAlpaca.label>
+	<WoolAlpaca.description>Незвично м’яка шерсть альпаки. Вона тепла, добре захищає від холоду і коштує дорого.</WoolAlpaca.description>
+	<WoolBison.label>вовна бізона</WoolBison.label>
+	<WoolBison.description>Груба і щільна вовна бізона. Досить тепла.</WoolBison.description>
+	<WoolMegasloth.label>вовна мегаслота</WoolMegasloth.label>
+	<WoolMegasloth.description>Хоча дещо груба, довгі волокна вовни мегаслота роблять її дуже міцною. Вона надзвичайно тепла.</WoolMegasloth.description>
+	<WoolMuffalo.label>вовна муфало</WoolMuffalo.label>
+	<WoolMuffalo.description>М'який, легкий і забезпечує дуже хорошу ізоляцію. Одяг із вовни муфало може зберігати тепло тіла навіть у дуже холодних умовах.</WoolMuffalo.description>
+	<WoolSheep.label>вовна вівці</WoolSheep.label>
+	<WoolSheep.description>Вовна овець. Вона забезпечує хорошу ізоляцію.</WoolSheep.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Cat.label>кішка</Cat.label>
+	<Cat.lifeStages.kitten.label>кошеня</Cat.lifeStages.kitten.label>
+	<GuineaPig.label>гінея свиня</GuineaPig.label>
+	<Husky.label>хаскі</Husky.label>
+	<Husky.labelPlural>хаскі</Husky.labelPlural>
+	<Husky.lifeStages.husky_puppy.label>цуценята хаскі</Husky.lifeStages.husky_puppy.label>
+	<Husky.lifeStages.husky_puppy.labelPlural>цуценята хаскі</Husky.lifeStages.husky_puppy.labelPlural>
+	<LabradorRetriever.label>лабрадор ретрівер</LabradorRetriever.label>
+	<LabradorRetriever.lifeStages.labrador_puppy.label>лабрадор цуценята</LabradorRetriever.lifeStages.labrador_puppy.label>
+	<LabradorRetriever.lifeStages.labrador_puppy.labelPlural>лабрадор</LabradorRetriever.lifeStages.labrador_puppy.labelPlural>
+	<Monkey.label>мавпа</Monkey.label>
+	<YorkshireTerrier.label>йоркширський тер'єр</YorkshireTerrier.label>
+	<YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.label>йоркширський тер'єр</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.label>
+	<YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelPlural>йоркширський тер'єр цуценята</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelPlural>
+</LanguageData>

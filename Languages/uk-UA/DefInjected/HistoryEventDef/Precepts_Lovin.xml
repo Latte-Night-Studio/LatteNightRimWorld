@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GotLovin.label>отримав трохи любові</GotLovin.label>
+	<GotLovin_NonSpouse.label>любити поза шлюбом</GotLovin_NonSpouse.label>
+	<GotLovin_Spouse.label>любити з дружиною</GotLovin_Spouse.label>
+	<InitiatedLovin.label>почав любити</InitiatedLovin.label>
+	<SharedBed.label>спільне ліжко</SharedBed.label>
+	<SharedBed_NonSpouse.label>спільне ліжко поза шлюбом</SharedBed_NonSpouse.label>
+	<SharedBed_Spouse.label>спільне ліжко з чоловіком</SharedBed_Spouse.label>
+</LanguageData>

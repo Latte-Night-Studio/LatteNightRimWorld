@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<Bullet_MiniSlug.label>міні-черевичок</Bullet_MiniSlug.label>
+	<BurningPowerCell.label>палаюча енергетична комірка</BurningPowerCell.label>
+	<BurningPowerCell.description>Пошкоджений блок генерації енергії механоїда. Клітина була дестабілізована після загибелі механоїда і згоряє за секунди. При критичному пошкодженні ця клітина вибухне.</BurningPowerCell.description>
+	<Gloomlight.label>вузол меча</Gloomlight.label>
+	<Gloomlight.description>Самозапасний механоїдний вузол невідомої функції. Механоїдні вузли можна демонтувати для отримання цінних ресурсів — але тільки якщо вони будуть захоплені цілими. Внутрішня мікропотужна батарея перегорить і зіпсує матеріали, якщо блок отримає надто багато пошкоджень.</Gloomlight.description>
+	<Gloomlight.comps.CompInspectString.inspectString>Розбирайте для цінних ресурсів.</Gloomlight.comps.CompInspectString.inspectString>
+	<Gun_MiniTurretMech.label>міні-бейсболіст</Gun_MiniTurretMech.label>
+	<Gun_MiniTurretMech.description>Автоматична турельна гармата, що використовує дробові набої.</Gun_MiniTurretMech.description>
+	<Gun_MiniTurretMech.verbs.Verb_Shoot.label>міні-бейсболіст</Gun_MiniTurretMech.verbs.Verb_Shoot.label>
+	<Turret_AutoMiniTurret.label>башта міні-бійця</Turret_AutoMiniTurret.label>
+	<Turret_AutoMiniTurret.description>Самохідна оборонна турель, оснащена слабким, але далекобійним дробовиком. Може вибухнути при пошкодженні.</Turret_AutoMiniTurret.description>
+</LanguageData>

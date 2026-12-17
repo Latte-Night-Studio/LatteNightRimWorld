@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GameplayTips.DismissLetters>Ви можете відхиляти листи та повідомлення, клацнувши по них правою кнопкою миші.</GameplayTips.DismissLetters>
+	<GameplayTips.QueueOrders>Ви можете утримувати клавішу Shift, щоб ставити замовлення в чергу для ваших колоністів.</GameplayTips.QueueOrders>
+	<GameplayTips.ReorderColonistbar>Ви можете клацнути правою кнопкою миші та перетягнути, щоб змінити порядок колоністів на панелі колоністів.</GameplayTips.ReorderColonistbar>
+	<GameplayTips.SelectPrevNextColonist>Ви можете вибрати попереднього або наступного колоніста за допомогою клавіш , та .</GameplayTips.SelectPrevNextColonist>
+	<GameplayTips.SettingPainting>Багато меню дозволяють вам натискати і перетягувати налаштування, щоб «намалювати» його на багатьох елементах. Це навіть працює для таких речей, як одяг або харчові обмеження.</GameplayTips.SettingPainting>
+	<GameplayTips.ManualPriorities>У режимі ручного пріоритету на вкладці роботи 1 має перший пріоритет, а 4 — останній пріоритет.</GameplayTips.ManualPriorities>
+	<GameplayTips.ColonistMood>Настрій кожного колоніста відображається на фоні їх значка в панелі колоністів у верхній частині екрану.</GameplayTips.ColonistMood>
+	<GameplayTips.WorkTabChangeAllColonists>Утримання клавіші Shift під час клацання на назві типу роботи на вкладці «Робота» змінює налаштування для всіх колоністів одночасно.</GameplayTips.WorkTabChangeAllColonists>
+	<GameplayTips.WorkTabDecreasePriority>Клацання правою кнопкою миші на числі на вкладці «Робота» з використанням ручних пріоритетів зменшить пріоритет замість його збільшення.</GameplayTips.WorkTabDecreasePriority>
+	<GameplayTips.CellInspector>Ви можете утримувати клавішу Alt, щоб показати детальну інформацію про конкретну плитку.</GameplayTips.CellInspector>
+	<GameplayTips.GunfightCover>У перестрілці завжди знаходься за укриттям! Натисніть праву кнопку миші та перетягніть, щоб ваші призначені бійці стали в лінію.</GameplayTips.GunfightCover>
+	<GameplayTips.GunfightSpread>Клацніть правою кнопкою миші та перетягніть, щоб ваші підготовлені бійці вишикувалися в ряд. Скупчені цілі легко вражати!</GameplayTips.GunfightSpread>
+	<GameplayTips.ShootingAccuracySmoke>Дим повністю перешкоджає турелям виявляти цілі, але люди все ще можуть стріляти з пониженою точністю.</GameplayTips.ShootingAccuracySmoke>
+	<GameplayTips.DesignDefenses>При проєктуванні оборони передбачайте, що вороги можуть проникнути всередину за допомогою десантних капсул або тунелів. Будуйте внутрішні оборонні позиції.</GameplayTips.DesignDefenses>
+	<GameplayTips.ShootingAccuracyFogRain>Туманна або дощова погода знижує точність дальнобійної зброї.</GameplayTips.ShootingAccuracyFogRain>
+	<GameplayTips.ShootingTooltip>Ви можете проаналізувати ймовірність попадання пострілу, обравши стрільця та наведучи мишку на ціль.</GameplayTips.ShootingTooltip>
+	<GameplayTips.TurretsExplode>Вежі вибухають, коли отримують багато пошкоджень. Не ставте їх занадто близько одна до одної, і не ставте своїх людей занадто близько до них.</GameplayTips.TurretsExplode>
+	<GameplayTips.AnimalDeathExplosion>Деякі тварини вибухають після смерті. Ви можете використовувати транспортні капсули, щоб скидати тварин на ворогів. Подумайте про це.</GameplayTips.AnimalDeathExplosion>
+	<GameplayTips.CallAllies>Якщо вам потрібна допомога у бою, зателефонуйте своїм союзникам, використовуючи комунікаційну консоль.</GameplayTips.CallAllies>
+	<GameplayTips.MaddenedAnimals>Озлоблені тварини нападатимуть на будь-яку людину, включаючи ваших ворогів. Ви можете це використати.</GameplayTips.MaddenedAnimals>
+	<GameplayTips.EMPDisablesTurretsShields>Вибухи ЕМП тимчасово відключатимуть турелі та щити.</GameplayTips.EMPDisablesTurretsShields>
+	<GameplayTips.EMPDisablesPersonalShields>Вибухи ЕМП миттєво руйнують особисті щити.</GameplayTips.EMPDisablesPersonalShields>
+	<GameplayTips.HunterStealth>Показник скритності мисливця знижує ймовірність атак тварин. Він залежить від навичок мисливця у поводженні з тваринами та стрільбі.</GameplayTips.HunterStealth>
+	<GameplayTips.AnimalsAttackCloseRange>Тварини частіше нападають, коли їх травмують з близької відстані. Найбезпечнішими для полювання є далекобійна, повільна зброя.</GameplayTips.AnimalsAttackCloseRange>
+	<GameplayTips.AnimalsMayAttack>Повні зграї тварин можуть напасти на вас, коли ви намагаєтеся їх полювати. Прийміть ризик перед полюванням або оберіть слабшу здобич.</GameplayTips.AnimalsMayAttack>
+	<GameplayTips.AnimalDeathExplosionRain>Якщо ви полюєте на бумратів і бумалопів під час дощу, їхня смерть не спричинить лісових пожеж.</GameplayTips.AnimalDeathExplosionRain>
+	<GameplayTips.GreaterSlaughterYield>Тварини, вбиті обережно, дають більше м’яса та шкіри, ніж ті, яких вбили насильно.</GameplayTips.GreaterSlaughterYield>
+	<GameplayTips.CaravanHitchingSpot>Розташуйте місце причеплення караванів там, де ви хочете, щоб ваші каравани збиралися. Зазвичай краще розміщувати його поруч із вашими складами.</GameplayTips.CaravanHitchingSpot>
+	<GameplayTips.CaravanHitchingSpotRoamers>Під час зустрічей поза домом ви можете встановити місце для прив'язки каравану, щоб ваші тварини не розбіглися.</GameplayTips.CaravanHitchingSpotRoamers>
+	<GameplayTips.CaravanRideableAnimals>Каравани рухаються швидше, якщо в їх складі є їздові тварини, такі як коні, віслюки та дромадери.</GameplayTips.CaravanRideableAnimals>
+	<GameplayTips.CaravanSmallerLessVisible>Менші каравани зазвичай атакують рідше, тому що вони менш помітні.</GameplayTips.CaravanSmallerLessVisible>
+	<GameplayTips.CaravanStockpileNearPackingSpot>Перед тим як сформувати караван, зберіть речі, які хочете відправити, у запасах біля місця прив'язки каравану. Це значно пришвидшить пакування.</GameplayTips.CaravanStockpileNearPackingSpot>
+	<GameplayTips.CaravanUntrainedAnimals>Якщо у вас є невдресировані тварини у вашій каравані, ви можете розділити їх на окремий караван перед атакою на ворога, щоб тримати їх подалі від бою.</GameplayTips.CaravanUntrainedAnimals>
+	<GameplayTips.CaravanDontForgetMedicine>Не забудьте взяти ліки у ваші каравани.</GameplayTips.CaravanDontForgetMedicine>
+	<GameplayTips.StoryGenerator>RimWorld — це генератор історій, а не перевірка навичок. Руйнована колонія — це драматична трагедія, а не поразка.</GameplayTips.StoryGenerator>
+	<GameplayTips.BadAllies>Деякі колоністи гірші, ніж марні. Погані союзники є частиною виклику.</GameplayTips.BadAllies>
+	<GameplayTips.MakeCaravanRunBeforeDefeat>Якщо ви не можете захиститися від загрози, створіть караван і бігайте. Ви можете втратити свій дім, але ваша історія може продовжуватися.</GameplayTips.MakeCaravanRunBeforeDefeat>
+	<GameplayTips.FixedWealthMode>Коли у вас більше багатства, атакують більш могутні вороги. Якщо ви хочете, щоб складність зростала з часом замість цього, оберіть 'Режим прогресу незалежний від багатства' у налаштуваннях оповідача.</GameplayTips.FixedWealthMode>
+	<GameplayTips.StoneDoors>Уникайте використання каменю для дверей. Вони відкриваються дуже повільно, що витрачає час ваших колоністів.</GameplayTips.StoneDoors>
+	<GameplayTips.ChairsWorkbench>Розташуйте стільці перед верстатами, щоб працівники могли зручно сидіти під час роботи.</GameplayTips.ChairsWorkbench>
+	<GameplayTips.MechanicalBreakdown>Механічні структури виходять з ладу і потребують заміни компонентів. Не створюйте те, що вам не потрібно.</GameplayTips.MechanicalBreakdown>
+	<GameplayTips.CarefulConstructionOnBridges>Будьте обережні з тим, що ви будуєте на мостах. Мости легко руйнуються під час вибухів, і ваші будівлі підуть разом із ними.</GameplayTips.CarefulConstructionOnBridges>
+	<GameplayTips.CleanRooms>Чисті кімнати підвищують швидкість досліджень, покращують медичні результати та зменшують ризик харчових отруєнь. Стерильна плитка робить кімнати ще чистішими.</GameplayTips.CleanRooms>
+	<GameplayTips.ColonyOneStructure>Будівництво всієї вашої колонії в одній споруді економить ресурси, але також ускладнює локалізацію пожеж.</GameplayTips.ColonyOneStructure>
+	<GameplayTips.TerrainMovementSpeed>Рельєф впливає на швидкість пересування. Будуйте підлоги, щоб вашим колоністам було легше пересуватися.</GameplayTips.TerrainMovementSpeed>
+	<GameplayTips.TerrainCleanliness>Різна місцевість має різні вроджені рівні чистоти. Плитка вроджено чиста; бруд вроджено брудний.</GameplayTips.TerrainCleanliness>
+	<GameplayTips.TerrainCleanSpeed>Деякі типи підлоги чистяться швидше за інші. Прибирання килима займає набагато більше часу, ніж прибирання металевої плитки.</GameplayTips.TerrainCleanSpeed>
+	<GameplayTips.PrisonersAsGifts>Ви можете дарувати в’язнів як подарунки. Повернення в’язня назад до їхньої власної фракції буде дуже оцінене.</GameplayTips.PrisonersAsGifts>
+	<GameplayTips.RequestTradeCaravans>Ви можете запросити конкретні типи торгових караванів, використовуючи комунікаційну консоль.</GameplayTips.RequestTradeCaravans>
+	<GameplayTips.TransportPodsSendGift>Ви можете використовувати транспортні капсули, щоб надсилати подарунки безпосередньо на бази інших фракцій - навіть вашим ворогам. Це покращує відносини між фракціями.</GameplayTips.TransportPodsSendGift>
+	<GameplayTips.KeepingPrisonersTogether>Утримання в'язнів разом економить місце. Однак в'язні, які утримуються разом, будуть намагатися втекти разом.</GameplayTips.KeepingPrisonersTogether>
+	<GameplayTips.EnemyFactionBaseDefenses>Бази ворогуючої фракції добре захищені. Вам не обов’язково їх атакувати, але будьте добре підготовлені, якщо вирішите спробувати.</GameplayTips.EnemyFactionBaseDefenses>
+	<GameplayTips.AnimalNuzzle>Милі ручні тварини будуть тертися об ваших колоністів, покращуючи їхній настрій.</GameplayTips.AnimalNuzzle>
+	<GameplayTips.AnimalHerbivorousGrassArea>Розмістіть своїх травоїдних тварин у місцях з великою кількістю трави. Вони їстимуть траву і заощадять вам необхідність годувати їх.</GameplayTips.AnimalHerbivorousGrassArea>
+	<GameplayTips.RemoveLimbInfection>Якщо в когось серйозна інфекція в кінцівці, можна видалити кінцівку, щоб врятувати його життя.</GameplayTips.RemoveLimbInfection>
+	<GameplayTips.SloshingWater>Хлюпання по воді робить людей нещасними. Будуйте міст, коли можете.</GameplayTips.SloshingWater>
+	<GameplayTips.Luciferium>Люциферій може лікувати рубці — навіть ті, що на оці чи мозку. Проте це є постійним зобов’язанням.</GameplayTips.Luciferium>
+	<GameplayTips.WorkMovementSpeedLighting>Робота та швидкість руху залежать від освітлення. У темряві все йде повільніше.</GameplayTips.WorkMovementSpeedLighting>
+	<GameplayTips.DeepCavesTemperature>Глибокі підземні печери мають природно стабільну температуру, навіть якщо зовні дуже спекотно або холодно.</GameplayTips.DeepCavesTemperature>
+	<GameplayTips.MountainBases>Гірські бази легко захищати. Недоліком є те, що люди сходять з розуму, проводячи занадто багато часу під землею. І гігантські комахи.</GameplayTips.MountainBases>
+	<GameplayTips.PrisonersGoodMood>В'язні приєднуватимуться значно швидше і робитимуть менше втеч, коли вони у хорошому настрої.</GameplayTips.PrisonersGoodMood>
+	<GameplayTips.MultipleResearchers>Ви можете мати кількох дослідників, які працюють одночасно за кількома дослідницькими столами.</GameplayTips.MultipleResearchers>
+	<GameplayTips.GeysersHeatRooms>Гейзери нагрівають кімнати, якщо вони закриті. Це може бути небезпечно або корисно.</GameplayTips.GeysersHeatRooms>
+	<GameplayTips.ExtinguishFireArtillery>Вибухи гасить пожежі у своїй зоні ураження. Це робить артилерійські снаряди корисними для зупинки пожеж, коли немає іншого виходу.</GameplayTips.ExtinguishFireArtillery>
+	<GameplayTips.BestStoriesFromDarkestSituations>Навіть серйозні невдачі не означають, що гра має закінчитися. Спробуйте зіграти програну битву — часто найкращі історії приходять із найтемніших ситуацій.</GameplayTips.BestStoriesFromDarkestSituations>
+	<GameplayTips.KeepWeaponsAwayFromPrisoners>Тримайте запаси зброї подалі від ваших тюрем. Втечі з тюрем стають набагато небезпечнішими зі зброєю та вибухівкою.</GameplayTips.KeepWeaponsAwayFromPrisoners>
+	<GameplayTips.MakeSureYouHaveFoodForTamedAnimals>При прирученні тварин переконайтеся, що у вас достатньо їжі правильного типу, щоб їх нагодувати.</GameplayTips.MakeSureYouHaveFoodForTamedAnimals>
+	<GameplayTips.DroppingChunksWillForceDoorsOpen>Кинути камінь або шматок шлаку у дверний проріз змусить його відчинитися, залишаючи вас вразливими до ворожої диких тварин та рейдерів.</GameplayTips.DroppingChunksWillForceDoorsOpen>
+	<GameplayTips.CleanLabs>Чисті лабораторії з стерильною плиткою дають бонуси до швидкості досліджень.</GameplayTips.CleanLabs>
+	<GameplayTips.ChangeStoryteller>Ви можете змінити оповідача та стиль гри в будь-який час через меню опцій.</GameplayTips.ChangeStoryteller>
+	<GameplayTips.MoreAlliesMoreTraders>Чим більше фракцій є вашими союзниками, тим більше випадкових торговців і військової допомоги ви отримуватимете.</GameplayTips.MoreAlliesMoreTraders>
+	<GameplayTips.CombatDrugsFromInventory>Ви можете використовувати політику щодо наркотиків, щоб ваші бійці носили бойові препарати, такі як «go-juice». Швидка доза на початку бою може виграти битву.</GameplayTips.CombatDrugsFromInventory>
+	<GameplayTips.SchedulesSetLong>Встановлюйте графіки з тривалими періодами однієї діяльності, щоб мінімізувати час на подорожі.</GameplayTips.SchedulesSetLong>
+	<GameplayTips.StrawMatting>Солом'яні килими ігнорують бруд. Використовуйте їх як підлогу для свого сараю.</GameplayTips.StrawMatting>
+	<GameplayTips.AnimalFilth>Деякі тварини виробляють багато бруду. Тримайте своїх слонів і худобу на вулиці.</GameplayTips.AnimalFilth>
+	<GameplayTips.PredatorsAndFences>Хижаки не полюють на тварин, які знаходяться по інший бік огорож або барикад.</GameplayTips.PredatorsAndFences>
+	<GameplayTips.NeverGameOver>Це ніколи не кінець гри. Якщо всі мертві або пішли, ви можете створити нових блукачів, щоб взяти під контроль залишки вашої колонії.</GameplayTips.NeverGameOver>
+	<GameplayTips.StoreBooksInBookcases>Зберігайте книги в книжкових шафах. Це підвищує красу кімнати, прискорює роботу сусідніх дослідницьких столів і збільшує досвід та відпочинок, отриманий від читання.</GameplayTips.StoreBooksInBookcases>
+	<GameplayTips.TakeToShelves>Хочете, щоб новостворений предмет був доставлений на певну полицю? Після того як полицю названо або пов'язано з іншими полицями, вона з'явиться як місце призначення для транспортування у вікні «Деталі...» рахунку.</GameplayTips.TakeToShelves>
+	<GameplayTips.ChangeUnits>Ви можете змінити на 12-годинний формат часу або змінити температуру з Цельсія на Фаренгейт у меню налаштувань.</GameplayTips.ChangeUnits>
+	<GameplayTips.TargetColonistBar>Коли ви націлюєтесь на колоніста за допомогою здібності або предмета, ви також можете націлитись на його портрет у верхній панелі колоністів.</GameplayTips.TargetColonistBar>
+	<GameplayTips.WorkTableRoomRole>Деякі будівлі є більш ефективними, якщо вони знаходяться в спеціально відведеній кімнаті. Верстати у власній кімнаті створюють майстерню. Дослідні столи у власній кімнаті створюють лабораторію.</GameplayTips.WorkTableRoomRole>
+	<GameplayTips.RenamingBills>Ви можете перейменовувати рахунки у діалоговому вікні деталей рахунку.</GameplayTips.RenamingBills>
+	<GameplayTips.FriendlyFire>Дружній вогонь не може трапитися, якщо стрілець знаходиться близько до свого союзника. Ви можете безпечно ставити колоністів у рукопашному бою попереду колоністів зі зброєю.</GameplayTips.FriendlyFire>
+	<GameplayTips.RightClickGizmos>Клацніть правою кнопкою миші на певних кнопках у меню замовлень, щоб отримати додаткові опції. Наприклад, ви можете заборонити всі предмети на карті або скасувати всі мисливські завдання.</GameplayTips.RightClickGizmos>
+	<GameplayTips.FastScroll>Утримуйте клавішу Shift під час прокручування карти, щоб прокручувати швидше.</GameplayTips.FastScroll>
+	<GameplayTips.Shelves>Полички не лише для краси. Вони збільшують вашу місткість для зберігання, утримуючи кілька предметів в одному місці.</GameplayTips.Shelves>
+	<GameplayTips.MechanoidPsychicSensitivity>Механоіди мають певну психічну чутливість. Використайте психічне спис на одному з них, щоб виграти бій.</GameplayTips.MechanoidPsychicSensitivity>
+	<GameplayTips.InsectMeat>Більшість колоністів ненавидять їсти м'ясо комах. Перетворіть його на хімпаливо за допомогою біопаливного заводу.</GameplayTips.InsectMeat>
+	<GameplayTips.MapSearch>Натискання Z дозволить вам шукати на карті предмети, створіння, будівлі та інше. Ви також можете шукати на карті світу.</GameplayTips.MapSearch>
+</LanguageData>
