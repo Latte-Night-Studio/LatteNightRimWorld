@@ -12,7 +12,7 @@
 		<li>questName-&gt;Торгівля з [settlement_label]</li>
 		<li>questName-&gt;Продаю [settlement_label]</li>
 		<li>questName-&gt;Витратні матеріали для [settlement_label]</li>
-		<li>questName-&gt;A [special] [trade]</li>
+		<li>questName-&gt;[special] [trade]</li>
 		<li>special-&gt;Спеціальний</li>
 		<li>special-&gt;Унікальний</li>
 		<li>special-&gt;Нетрадиційний</li>

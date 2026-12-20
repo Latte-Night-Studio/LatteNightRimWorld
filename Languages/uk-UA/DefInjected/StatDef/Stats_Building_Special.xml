@@ -3,7 +3,7 @@
 	<BedRestEffectiveness.label>ефективність відпочинку</BedRestEffectiveness.label>
 	<BedRestEffectiveness.description>Як швидко люди, які сплять на цьому, отримують відпочинок.</BedRestEffectiveness.description>
 	<DoorOpenSpeed.label>швидкість відкривання дверей</DoorOpenSpeed.label>
-	<DoorOpenSpeed.description>Швидкість, з якою двері відкриваються без джерела живлення.\n\nПовільні двері уповільнюють всіх, хто їх використовує.</DoorOpenSpeed.description>
+	<DoorOpenSpeed.description>Швидкість, з якою відчиняється двері, коли немає живлення.\n\nПовільні двері уповільнюватимуть усіх, хто їх використовує.</DoorOpenSpeed.description>
 	<ImmunityGainSpeedFactor.label>швидкість приросту імунітету</ImmunityGainSpeedFactor.label>
 	<ImmunityGainSpeedFactor.description>Швидкість приросту імунітету множиться на це значення.</ImmunityGainSpeedFactor.description>
 	<JoyGainFactor.label>розваги</JoyGainFactor.label>
@@ -24,7 +24,7 @@
 	<SurgerySuccessChanceFactor.description>Множник ймовірності того, що операція буде успішною, якщо її проведено тут.\n\nЙмовірність успіху операції також залежить від багатьох інших факторів, включаючи здібності хірурга та використані ліки.</SurgerySuccessChanceFactor.description>
 	<SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>Чистота кімнати</SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>
 	<TrapMeleeDamage.label>шкода від ближнього бою пастки</TrapMeleeDamage.label>
-	<TrapMeleeDamage.description>Скільки пошкоджень ця пастка завдає в середньому за один удар. Кожна пастка атакує кілька разів.\n\nФактичні пошкодження в конкретному випадку будуть випадково відрізнятися.</TrapMeleeDamage.description>
+	<TrapMeleeDamage.description>Скільки пошкоджень ця пастка завдає в середньому за один удар. Кожна пастка атакує кілька разів.\n\nФактичні пошкодження в кожному випадку будуть випадково відрізнятися.</TrapMeleeDamage.description>
 	<TrapSpringChance.label>пастка пружина шанс</TrapSpringChance.label>
 	<TrapSpringChance.description>Ймовірність того, що пастка спрацює, коли неуважна істота пройде над нею.</TrapSpringChance.description>
 	<WorkTableEfficiencyFactor.label>коефіцієнт ефективності роботи</WorkTableEfficiencyFactor.label>

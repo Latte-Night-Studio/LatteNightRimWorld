@@ -1,29 +1,29 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<TalelessImages.rulePack.rulesStrings>
-		<li>image-&gt;a поодинокий [Character] [desc_pawn]</li>
-		<li>image-&gt;a поодинокий [Character] [desc_pawn] біля [TerrainFeature]</li>
-		<li>image-&gt;a самотній [Character] [desc_pawn] біля [Community]</li>
-		<li>image-&gt;a [Character] [desc_pawn] в оточенні [Character]s</li>
-		<li>image-&gt;[Character]s, що грають [Game]</li>
-		<li>image-&gt;a [Character] [desc_pawn] грає [Game] з [Quantity_adjphrase] [Character]s</li>
-		<li>image-&gt;a [Character] [desc_pawn], тримаючи [Weapon]</li>
-		<li>image-&gt;a [Character] [desc_pawn] їсть [Vegetable]</li>
-		<li>image-&gt;[Quantity_adjphrase] [PersonJob]s і [PersonJob]s їсть [Vegetable] разом</li>
+		<li>image-&gt;поодинокий [Character] [desc_pawn]</li>
+		<li>image-&gt;поодинокий [Character] [desc_pawn] біля [TerrainFeature]</li>
+		<li>image-&gt;самотній [Character] [desc_pawn] біля [Community]</li>
+		<li>image-&gt;[Character] [desc_pawn] в оточенні [Character]</li>
+		<li>image-&gt;[Character], що грають [Game]</li>
+		<li>image-&gt;[Character] [desc_pawn] грає [Game] з [Quantity_adjphrase] [Character]</li>
+		<li>image-&gt;[Character] [desc_pawn], тримаючи [Weapon]</li>
+		<li>image-&gt;[Character] [desc_pawn] їсть [Vegetable]</li>
+		<li>image-&gt;[Quantity_adjphrase] [PersonJob] і [PersonJob] їсть [Vegetable] разом</li>
 		<li>image-&gt;неповнолітня знаменитість [NamePerson] [desc_pawn]</li>
-		<li>image-&gt;a [Character] у [Apparel] [desc_pawn]</li>
-		<li>image-&gt;a [Community]</li>
-		<li>image-&gt;a [TerrainFeature]</li>
-		<li>image-&gt;a [Weapon]</li>
-		<li>image-&gt;a [TreeType] дерево</li>
-		<li>image-&gt;a [NaturalObject]</li>
-		<li>image-&gt;[Quantity_adjphrase] [Weapon]s</li>
-		<li>image-&gt;[Quantity_adjphrase] [Vegetable]s</li>
+		<li>image-&gt;[Character] у [Apparel] [desc_pawn]</li>
+		<li>image-&gt;[Community]</li>
+		<li>image-&gt;[TerrainFeature]</li>
+		<li>image-&gt;[Weapon]</li>
+		<li>image-&gt;[TreeType] дерево</li>
+		<li>image-&gt;[NaturalObject]</li>
+		<li>image-&gt;[Quantity_adjphrase] [Weapon]</li>
+		<li>image-&gt;[Quantity_adjphrase] [Vegetable]</li>
 		<li>image-&gt;порожній [Apparel]</li>
-		<li>image-&gt;a [Shape]</li>
-		<li>image-&gt;a [Shape] в оточенні [Shape]s</li>
+		<li>image-&gt;[Shape]</li>
+		<li>image-&gt;[Shape] в оточенні [Shape]</li>
 		<li>image-&gt;абстрактне зображення [ConceptAny]</li>
-		<li>image-&gt;a [AdjectiveAny] абстрактної фігури</li>
+		<li>image-&gt;[AdjectiveAny] абстрактної фігури</li>
 		<li>desc_pawn(p=12)-&gt;</li>
 		<li>desc_pawn-&gt;, що летить крізь повітря</li>
 		<li>desc_pawn-&gt;висить у повітрі</li>

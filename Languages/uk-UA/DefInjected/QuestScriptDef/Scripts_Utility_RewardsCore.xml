@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<Util_JoinerDropIn.questDescriptionRules.rulesStrings>
-		<li>rewardDescription-&gt;a [joiner_age]-річний [joiner_title] на ім'я [joiner_nameDef] прибуде в транспортній капсулі.[joinerFactionInfo][joiner_relationInfo]</li>
+		<li>rewardDescription-&gt;[joiner_age]-річний [joiner_title] на ім'я [joiner_nameDef] прибуде в транспортній капсулі.[joinerFactionInfo][joiner_relationInfo]</li>
 		<li>joinerFactionInfo(priority=1)-&gt; [joiner_pronoun] є членом [joiner_factionName].</li>
 		<li>joinerFactionInfo-&gt;</li>
 	</Util_JoinerDropIn.questDescriptionRules.rulesStrings>
 	<Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
-		<li>rewardDescription-&gt;a [joiner_age]-річний [joiner_title] на ім'я [joiner_nameDef] прибуде та приєднається до вас. [joiner_relationInfo]</li>
+		<li>rewardDescription-&gt;[joiner_age]-річний [joiner_title] на ім'я [joiner_nameDef] прибуде та приєднається до вас. [joiner_relationInfo]</li>
 	</Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
 	<Util_SendItemPods.questDescriptionRules.rulesStrings>
 		<li>rewardDescription-&gt;прибудуть транспортні контейнери з такими ресурсами (загальна вартість [itemPodsTotalMarketValue_money]):\n\n[itemPodsContents]</li>

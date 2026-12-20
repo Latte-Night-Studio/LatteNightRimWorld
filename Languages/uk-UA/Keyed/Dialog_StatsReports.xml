@@ -35,7 +35,7 @@
 	<StatsReport_MoodMultiplier>Множник для настрою {0}</StatsReport_MoodMultiplier>
 	<StatsReport_LightMultiplier>Множник для легкого {0}</StatsReport_LightMultiplier>
 	<StatsReport_DifficultyMultiplier>Множник для складності {0}</StatsReport_DifficultyMultiplier>
-	<StatsReport_InBed>In ліжко</StatsReport_InBed>
+	<StatsReport_InBed>У ліжку</StatsReport_InBed>
 	<StatsReport_Facilities>Об’єкти</StatsReport_Facilities>
 	<StatsReport_BodySize>Множник для розміру тіла {0}</StatsReport_BodySize>
 	<StatsReport_HasHediffExplanation>Пошкоджено</StatsReport_HasHediffExplanation>

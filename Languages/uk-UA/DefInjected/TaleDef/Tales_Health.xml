@@ -4,32 +4,32 @@
 	<Downed.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
 		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] з [WEAPON_label]</li>
-		<li>tale_noun-&gt; [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef]</li>
-		<li>tale_noun-&gt; [wound_name_present] [VICTIM_nameDef] з [WEAPON_label]</li>
-		<li>tale_noun-&gt; [wound_name_present] [VICTIM_nameDef]</li>
-		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] [KILLER_nameFull] [with_weapon_optional]</li>
+		<li>tale_noun-&gt;[wound_name_present] of [VICTIM_nameDef] by [KILLER_nameDef]</li>
+		<li>tale_noun-&gt;[wound_name_present] of [VICTIM_nameDef] з [WEAPON_label]</li>
+		<li>tale_noun-&gt;[wound_name_present] of [VICTIM_nameDef]</li>
+		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] by [KILLER_nameFull] [with_weapon_optional]</li>
 		<li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
 		<li>image-&gt;[KILLER_nameFull] жорстоко [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
 		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] [with_weapon_optional]</li>
-		<li>wound_name_past-&gt;непрацездатний</li>
-		<li>wound_name_past-&gt;каліка</li>
-		<li>wound_name_past-&gt;незабаром знепритомнів</li>
-		<li>wound_name_past-&gt;виведений з ладу</li>
-		<li>wound_name_present-&gt;паралізуючий</li>
-		<li>wound_name_present-&gt;шкодить</li>
-		<li>wound_name_present-&gt;приводячи до непритомності</li>
-		<li>wound_name_present-&gt;виводячи з ладу</li>
+		<li>wound_name_past-&gt;нездатним</li>
+		<li>wound_name_past-&gt;калікою</li>
+		<li>wound_name_past-&gt;втрачати свідомість</li>
+		<li>wound_name_past-&gt;інвалідом</li>
+		<li>wound_name_present-&gt;нездатним до дії</li>
+		<li>wound_name_present-&gt;завдаючи шкоди</li>
+		<li>wound_name_present-&gt;вибивати з тями</li>
+		<li>wound_name_present-&gt;паралізуючи</li>
 		<li>with_weapon_optional-&gt;з [WEAPON_label] [circumstance_group]</li>
 		<li>with_weapon_optional-&gt;[circumstance_group]</li>
-		<li>circumstance_phrase-&gt;здається без докорів сумління</li>
+		<li>circumstance_phrase-&gt;ніби без каяття</li>
 		<li>circumstance_phrase-&gt;з холодною ефективністю</li>
-		<li>circumstance_phrase-&gt;з пристрасною люттю</li>
-		<li>circumstance_phrase-&gt;швидкими, ефективними рухами</li>
+		<li>circumstance_phrase-&gt;з пристрасним гнівом</li>
+		<li>circumstance_phrase-&gt;з швидкими, ефективними рухами</li>
 		<li>circumstance_phrase-&gt;без емоцій або виразу обличчя</li>
-		<li>circumstance_phrase-&gt;з гнітючої необхідності</li>
-		<li>circumstance_phrase-&gt;в боязкий, напівсерйозний спосіб</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивляться.</li>
-		<li>desc_sentence-&gt;A [PersonJob] мовчки спостерігає [side_position].</li>
+		<li>circumstance_phrase-&gt;через сувору необхідність</li>
+		<li>circumstance_phrase-&gt;підлісно, неохоче</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]дивляться.</li>
+		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає[side_position].</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] дивиться [AdjectiveAngsty].</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] очі закриті.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] оголює [KILLER_possessive] зуби.</li>
@@ -44,97 +44,97 @@
 		<li>image-&gt;[PAWN_nameFull] падає на землю [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] лежить на землі [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] лежить у ліжку [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] впав у крісло [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] звалився на стілець [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] мирно спить [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;з закритими очима</li>
 		<li>circumstance_phrase-&gt;з видимим виглядом виснаження</li>
-		<li>circumstance_phrase-&gt;покритий потом</li>
-		<li>circumstance_phrase-&gt;і нездатний рухати жодним м’язом</li>
-		<li>desc_sentence-&gt;[PAWN_nameDef]останній проєкт лежить поруч, завершений.</li>
-		<li>desc_sentence-&gt;Навколо [PAWN_nameDef] стоїть дивовижна конструкція.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]виглядають вдячними за героїчні зусилля [PAWN_nameDef].</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]лежать поруч у подібному стані.</li>
+		<li>circumstance_phrase-&gt;у поту</li>
+		<li>circumstance_phrase-&gt;і нездатний рухати м’язами</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] останній проєкт лежить поруч, завершений.</li>
+		<li>desc_sentence-&gt;Навколо [PAWN_nameDef] росте чудова конструкція.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] виглядають вдячними за героїчні зусилля [PAWN_nameDef].</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] лежать поблизу в подібному стані.</li>
 		<li>desc_sentence-&gt;Сцена відбувається всередині новозбудованого [Community].</li>
 	</Exhausted.rulePack.rulesStrings>
 	<GaveBirth.label>народила</GaveBirth.label>
 	<GaveBirth.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[MOTHER_nameDef] народжуючи [CHILD_nameDef]</li>
-		<li>image-&gt;[MOTHER_nameFull] народжуючи [circumstance_group]</li>
-		<li>image-&gt;[MOTHER_nameFull] тримаючи [MOTHER_possessive] [baby], [circumstance_group]</li>
+		<li>tale_noun-&gt;[MOTHER_nameDef] народжує [CHILD_nameDef]</li>
+		<li>image-&gt;[MOTHER_nameFull] народжує [circumstance_group]</li>
+		<li>image-&gt;[MOTHER_nameFull] тримає [MOTHER_possessive] [baby], [circumstance_group]</li>
 		<li>image-&gt;[MOTHER_nameFull] лежить у ліжку поруч із [MOTHER_possessive] [baby], [circumstance_group]</li>
-		<li>image-&gt;[MOTHER_nameFull] впав у крісло з [MOTHER_possessive] [baby] [circumstance_group]</li>
+		<li>image-&gt;[MOTHER_nameFull] звалився в крісло з [MOTHER_possessive] [baby] [circumstance_group]</li>
 		<li>baby-&gt;немовля</li>
 		<li>baby-&gt;новонароджений</li>
 		<li>baby-&gt;дитина</li>
 		<li>circumstance_phrase-&gt;[CHILD_nameFull], який закривавлений і плаче</li>
 		<li>circumstance_phrase-&gt;[CHILD_nameFull], який м'яко світиться [Color]</li>
-		<li>circumstance_phrase-&gt;[CHILD_nameFull], який вже намагається піднятися [CHILD_objective]самостійно</li>
+		<li>circumstance_phrase-&gt;[CHILD_nameFull], який уже намагається тягнути [CHILD_objective]себе навкруги</li>
 		<li>circumstance_phrase-&gt;[CHILD_nameFull], який оглядається з виразом спокою</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]спокійно спить поруч.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]споглядає сцену.</li>
-		<li>desc_sentence-&gt;A [PersonJob]спостерігає здалеку.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] сплять поруч мирно.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] спостерігає за сценою.</li>
+		<li>desc_sentence-&gt;[PersonJob] спостерігає здалеку.</li>
 		<li>desc_sentence-&gt;Сцена відбувається всередині новозбудованого [Community].</li>
 	</GaveBirth.rulePack.rulesStrings>
 	<HeatstrokeRevealed.label>тепловий удар виявлено</HeatstrokeRevealed.label>
 	<HeatstrokeRevealed.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[PAWN_nameDef] отримує тепловий удар</li>
 		<li>tale_noun-&gt;[PAWN_nameDef] перегрівається</li>
-		<li>image-&gt;[PAWN_nameFull] просувається крізь пісок [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] зібралися в тіні [TerrainFeature] [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] шукаючи воду [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] шукаючи тіні [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] повзучи по розпеченій сонцем землі [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] пробирається крізь пісок [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] згорнувшись у тіні [TerrainFeature] [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] шукає воду [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] шукає тінь [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] повзає по розпеченій сонцем землі [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;з червоною сухою шкірою</li>
-		<li>circumstance_phrase-&gt;і вкриті потом</li>
+		<li>circumstance_phrase-&gt;і покритий потом</li>
 		<li>circumstance_phrase-&gt;з потрісканими сухими губами</li>
 		<li>circumstance_phrase-&gt;під час блювання</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] висохлі [Animal] трупи оточують місцевість.</li>
-		<li>desc_sentence-&gt;[PAWN_nameDef] одяг порваний і зношений.</li>
-		<li>desc_sentence-&gt;Палаюче сонце нависає на тлі.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef]'ї одяг порваний і зношений.</li>
+		<li>desc_sentence-&gt;Палаюче сонце височіє на задньому фоні.</li>
 		<li>desc_sentence-&gt;Сцена відбувається в палаючій пустелі.</li>
-		<li>desc_sentence-&gt;Сцена, здається, відбувається всередині, поруч з обігрівачем.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] непорушні [Animal] оточують сцену.</li>
+		<li>desc_sentence-&gt;Сцена, схоже, відбувається всередині, поряд з обігрівачем.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] нерухомі [Animal] оточують сцену.</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] загиблі [Animal] лежать на землі.</li>
 	</HeatstrokeRevealed.rulePack.rulesStrings>
 	<HypothermiaRevealed.label>гіпотермія виявлена</HypothermiaRevealed.label>
 	<HypothermiaRevealed.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] отримання гіпотермії</li>
-		<li>image-&gt;[PAWN_nameFull] пробиратися крізь сніг [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] присівши поруч із [TerrainFeature] [circumstance_group]</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] хворіють на гіпотермію</li>
+		<li>image-&gt;[PAWN_nameFull] пробираються крізь сніг [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] згорнувшись поруч з [TerrainFeature] [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] шукаючи теплий [Apparel] [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] присівши біля вогню [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] намагаючись розпалити вогонь [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] сидить на корточках біля вогню [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] намагається розпалити вогонь [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;поки [PAWN_possessive] обличчя повільно синіє</li>
-		<li>circumstance_phrase-&gt;і тремтіння неконтрольоване</li>
-		<li>circumstance_phrase-&gt;покрите інеєм</li>
-		<li>circumstance_phrase-&gt;видихаючи хмари пару</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] замерзлі [Animal] трупи оточують місцевість.</li>
-		<li>desc_sentence-&gt;[PAWN_nameDef] одяг порваний і зношений.</li>
-		<li>desc_sentence-&gt;Холодне блакитне місяць насувається на задньому фоні.</li>
-		<li>desc_sentence-&gt;Сцена відбувається в снігом покритому [TreeType] лісі.</li>
+		<li>circumstance_phrase-&gt;і тремтить неконтрольовано</li>
+		<li>circumstance_phrase-&gt;поки покритий інієм</li>
+		<li>circumstance_phrase-&gt;під час видиху хмар туману</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] навколо скупчилися замерзлі [Animal] трупи.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef]Його/її одяг розірваний і зношений.</li>
+		<li>desc_sentence-&gt;У фоні нависає холодне блакитне місяць.</li>
+		<li>desc_sentence-&gt;Сцена відбувається всередині засніженого [TreeType] лісу.</li>
 		<li>desc_sentence-&gt;Сцена, здається, відбувається всередині морозильної камери.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] тремтіння [Animal] охоплює сцену.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] тремтячі [Animal] оточують сцену.</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] загиблі [Animal] лежать на землі.</li>
 	</HypothermiaRevealed.rulePack.rulesStrings>
 	<IllnessRevealed.label>хвороба виявлена</IllnessRevealed.label>
 	<IllnessRevealed.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] бути ураженим [ILLNESS_label]</li>
-		<li>image-&gt;[PAWN_nameFull] йти хиткою ходою через поле [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] лежати на землі [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] лежати в ліжку [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] лежати в лікарняному ліжку [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] впав у крісло [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] присіли біля вогню [circumstance_group]</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] що зазнає удару [ILLNESS_label]</li>
+		<li>image-&gt;[PAWN_nameFull] спотикаючись через поле [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] лежачи на землі [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] лежачи в ліжку [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] лежачи в лікарняному ліжку [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] зруйнований у кріслі [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] присівши поруч із вогнем [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;і неконтрольовано пітніючи</li>
 		<li>circumstance_phrase-&gt;і неконтрольовано тремтячи</li>
-		<li>circumstance_phrase-&gt; одночасно пітніючи і тремтячи</li>
+		<li>circumstance_phrase-&gt;під час одночасного пітніння та тремтіння</li>
 		<li>circumstance_phrase-&gt;з потрісканими сухими губами</li>
 		<li>circumstance_phrase-&gt;під час блювання</li>
 		<li>circumstance_phrase-&gt;з видимою висипкою</li>
-		<li>circumstance_phrase-&gt;поки його оглядає лікар</li>
+		<li>circumstance_phrase-&gt;під час догляду лікарем</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] трупи, вкриті мухами, оточують місце.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase]спотворені [Color] [TerrainFeature] оточують сцену.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]страждають від тієї ж недуги.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] викривлені [Color] [TerrainFeature] оточують сцену.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] уражені тією ж хворобою.</li>
 		<li>desc_sentence-&gt;Сцена відбувається всередині [TreeType] лісу.</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] загиблі [Animal] лежать на землі.</li>
 	</IllnessRevealed.rulePack.rulesStrings>
@@ -142,105 +142,105 @@
 	<KilledCapacity.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
 		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] з [WEAPON_label]</li>
-		<li>image-&gt;[KILLER_nameFull] [cap_removal] [VICTIM_nameFull]'s здатність до [CAPACITY_label] [with_weapon_optional]</li>
+		<li>image-&gt;[KILLER_nameFull] [cap_removal] [VICTIM_nameFull] здатність [CAPACITY_label] [with_weapon_optional]</li>
 		<li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] від [cap_removal] [VICTIM_possessive] [CAPACITY_label] [with_weapon_optional]</li>
-		<li>cap_removal-&gt;знищення</li>
-		<li>cap_removal-&gt;ліквідації</li>
-		<li>cap_removal-&gt;припинення</li>
-		<li>wound_name_past-&gt;вбив</li>
-		<li>wound_name_past-&gt;карано</li>
+		<li>cap_removal-&gt;руйнування</li>
+		<li>cap_removal-&gt;ліквідація</li>
+		<li>cap_removal-&gt;завершення</li>
 		<li>wound_name_past-&gt;вбито</li>
+		<li>wound_name_past-&gt;страчено</li>
+		<li>wound_name_past-&gt;замучено</li>
 		<li>wound_name_past-&gt;ліквідовано</li>
 		<li>wound_name_present-&gt;вбивство</li>
-		<li>wound_name_present-&gt;карання</li>
-		<li>wound_name_present-&gt;вбивство</li>
-		<li>wound_name_present-&gt;ліквідація</li>
-		<li>with_weapon_optional-&gt;з [WEAPON_label] [circumstance_group]</li>
-		<li>with_weapon_optional-&gt;[circumstance_group]</li>
-		<li>circumstance_phrase-&gt;ніби без жалю</li>
-		<li>circumstance_phrase-&gt;з холодною ефективністю</li>
-		<li>circumstance_phrase-&gt;з швидкими, ефективними рухами</li>
-		<li>circumstance_phrase-&gt;без емоцій чи виразу обличчя</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивиться.</li>
-		<li>desc_sentence-&gt;[PersonJob] тихо спостерігає [side_position].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] виглядає [AdjectiveAngsty].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef]'s очі закриті.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] здається задоволеним.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає стурбованим через те, що робить [KILLER_pronoun].</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним ситуацією.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає тріумфально.</li>
-	</KilledCapacity.rulePack.rulesStrings>
-	<KilledLongRange.label>вбито на відстані</KilledLongRange.label>
-	<KilledLongRange.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] на великій відстані</li>
-		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] на великій відстані з [WEAPON_label]</li>
-		<li>tale_noun-&gt;довга дистанція [wound_name_present] [VICTIM_nameDef] під [KILLER_nameDef]</li>
-		<li>tale_noun-&gt;довга дистанція [wound_name_present] [VICTIM_nameDef] під [KILLER_nameDef] з [WEAPON_label]</li>
-		<li>image-&gt;[KILLER_nameFull], націлений на [VICTIM_nameFull] [with_weapon_optional]</li>
-		<li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-		<li>image-&gt;[KILLER_nameFull] холодно [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-		<li>wound_name_past-&gt;вбито</li>
-		<li>wound_name_past-&gt;вбитий</li>
-		<li>wound_name_past-&gt;забитий</li>
-		<li>wound_name_past-&gt;ліквідований</li>
-		<li>wound_name_present-&gt;вбивство</li>
+		<li>wound_name_present-&gt;страчання</li>
 		<li>wound_name_present-&gt;вбивання</li>
-		<li>wound_name_present-&gt;забивання</li>
 		<li>wound_name_present-&gt;ліквідація</li>
 		<li>with_weapon_optional-&gt;з [WEAPON_label] [circumstance_group]</li>
 		<li>with_weapon_optional-&gt;[circumstance_group]</li>
 		<li>circumstance_phrase-&gt;ніби без каяття</li>
 		<li>circumstance_phrase-&gt;з холодною ефективністю</li>
-		<li>circumstance_phrase-&gt;з далекої відстані</li>
+		<li>circumstance_phrase-&gt;з швидкими, ефективними рухами</li>
+		<li>circumstance_phrase-&gt;без емоцій або виразу обличчя</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивиться.</li>
+		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає [side_position].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] дивиться [AdjectiveAngsty].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] очі закриті.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] здається задоволеним.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає схвильованим через те, що робить [KILLER_pronoun].</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним ситуацією.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає переможним.</li>
+	</KilledCapacity.rulePack.rulesStrings>
+	<KilledLongRange.label>вбито на відстані</KilledLongRange.label>
+	<KilledLongRange.rulePack.rulesStrings>
+		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] на великій відстані</li>
+		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] на великій відстані з [WEAPON_label]</li>
+		<li>tale_noun-&gt;довга відстань [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef]</li>
+		<li>tale_noun-&gt;довга відстань [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef] з [WEAPON_label]</li>
+		<li>image-&gt;[KILLER_nameFull] цілиться на [VICTIM_nameFull] [with_weapon_optional]</li>
+		<li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+		<li>image-&gt;[KILLER_nameFull] холодно [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+		<li>wound_name_past-&gt;вбито</li>
+		<li>wound_name_past-&gt;знищено</li>
+		<li>wound_name_past-&gt;масово вбито</li>
+		<li>wound_name_past-&gt;ліквідовано</li>
+		<li>wound_name_present-&gt;вбивство</li>
+		<li>wound_name_present-&gt;знищення</li>
+		<li>wound_name_present-&gt;масове вбивство</li>
+		<li>wound_name_present-&gt;ліквідація</li>
+		<li>with_weapon_optional-&gt;з [WEAPON_label] [circumstance_group]</li>
+		<li>with_weapon_optional-&gt;[circumstance_group]</li>
+		<li>circumstance_phrase-&gt;ніби без жалю</li>
+		<li>circumstance_phrase-&gt;з холодною ефективністю</li>
+		<li>circumstance_phrase-&gt;зі значної відстані</li>
 		<li>circumstance_phrase-&gt;з великої висоти</li>
 		<li>circumstance_phrase-&gt;без емоцій або виразу</li>
-		<li>circumstance_phrase-&gt;налякливо, напівсерйозно</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]дивляться.</li>
+		<li>circumstance_phrase-&gt;трусливо, нерішуче</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивляться на.</li>
 		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає [side_position].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] виглядає [AdjectiveAngsty].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] дивиться [AdjectiveAngsty].</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] очі закриті.</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] покритий [Gore].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] вкрите [Gore].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] оголює [KILLER_possessive] зуби.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] здається задоволеним.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає стурбованим через те, що робить [KILLER_pronoun].</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає стурбованим тим, що [KILLER_pronoun] робить.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним ситуацією.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає тріумфально.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає переможним.</li>
 	</KilledLongRange.rulePack.rulesStrings>
 	<KilledMajorThreat.label>вбив головну загрозу</KilledMajorThreat.label>
 	<KilledMajorThreat.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
-		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] за допомогою [WEAPON_label]</li>
-		<li>tale_noun-&gt;[wound_name_present] [VICTIM_nameDef] [KILLER_nameDef]</li>
-		<li>tale_noun-&gt;[wound_name_present] [VICTIM_nameDef] [KILLER_nameDef] з [WEAPON_label]</li>
-		<li>image-&gt;[VICTIM_nameFull] бути [wound_name_past] за допомогою [KILLER_nameFull] [with_weapon_optional]</li>
+		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] з [WEAPON_label]</li>
+		<li>tale_noun-&gt;ка [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef]</li>
+		<li>tale_noun-&gt;ка [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef] з [WEAPON_label]</li>
+		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] від [KILLER_nameFull] [with_weapon_optional]</li>
 		<li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
 		<li>image-&gt;[KILLER_nameFull] жорстоко [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-		<li>image-&gt;[VICTIM_nameFull] бути [wound_name_past] [with_weapon_optional]</li>
-		<li>wound_name_past-&gt;вбито</li>
-		<li>wound_name_past-&gt;переможено</li>
-		<li>wound_name_past-&gt;подолано</li>
+		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] [with_weapon_optional]</li>
+		<li>wound_name_past-&gt;вбитим</li>
+		<li>wound_name_past-&gt;розбитим</li>
+		<li>wound_name_past-&gt;переможеним</li>
 		<li>wound_name_present-&gt;вбивство</li>
-		<li>wound_name_present-&gt;перемога</li>
+		<li>wound_name_present-&gt;поразка</li>
 		<li>wound_name_present-&gt;подолання</li>
 		<li>with_weapon_optional-&gt;з [WEAPON_label] [circumstance_group]</li>
 		<li>with_weapon_optional-&gt;[circumstance_group]</li>
 		<li>circumstance_phrase-&gt;з холодною ефективністю</li>
-		<li>circumstance_phrase-&gt;з швидкими, ефективними рухами</li>
-		<li>circumstance_phrase-&gt;без емоцій чи виразу обличчя</li>
-		<li>circumstance_phrase-&gt;з великою героїчністю</li>
+		<li>circumstance_phrase-&gt;швидкими, ефективними рухами</li>
+		<li>circumstance_phrase-&gt;без емоцій або виразу обличчя</li>
+		<li>circumstance_phrase-&gt;з великою героїзмом</li>
 		<li>circumstance_phrase-&gt;з неймовірною силою</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивиться.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] поглядом.</li>
 		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає [side_position].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] дивиться [AdjectiveAngsty].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef]'s очі закриті.</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] виглядає [AdjectiveAngsty].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] очі закриті.</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] покритий [Gore].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] і [KILLER_nameDef] обидва покриті [Gore].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef]'s тіло здіймається над [KILLER_nameDef].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef]'s величезне тіло покриває [TerrainFeature].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef]'s очі світяться [Color].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] та [KILLER_nameDef] обидва покриті [Gore].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] труп височіє над [KILLER_nameDef].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] величезний труп покриває [TerrainFeature].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] очі світяться [Color].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] покритий [Gore].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] оголює [KILLER_possessive] зуби.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] здається задоволеним.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає тріумфально.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає [AdjectiveBadass].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] світиться героїчною аурою.</li>
@@ -249,128 +249,128 @@
 	<KilledMelee.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] у ближньому бою</li>
 		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] у рукопашному бою з [WEAPON_label]</li>
-		<li>tale_noun-&gt;рукопашний бій [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef]</li>
-		<li>tale_noun-&gt;рукопашний бій [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef] з [WEAPON_label]</li>
-		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] від [KILLER_nameFull] [with_weapon_optional]</li>
+		<li>tale_noun-&gt;рукопашна [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef]</li>
+		<li>tale_noun-&gt;близький бій [wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef] з [WEAPON_label]</li>
+		<li>image-&gt;[VICTIM_nameFull], будучи [wound_name_past] від [KILLER_nameFull] [with_weapon_optional]</li>
 		<li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-		<li>image-&gt;[KILLER_nameFull] жорстоко [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] [with_weapon_optional]</li>
+		<li>image-&gt;[KILLER_nameFull]жорстоко [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+		<li>image-&gt;[VICTIM_nameFull], будучи [wound_name_past] [with_weapon_optional]</li>
 		<li>wound_name_past-&gt;вбитий</li>
-		<li>wound_name_past-&gt;убитий</li>
-		<li>wound_name_past-&gt;зарізаний</li>
-		<li>wound_name_past-&gt;спотворений</li>
+		<li>wound_name_past-&gt;вбито</li>
+		<li>wound_name_past-&gt;зарізано</li>
+		<li>wound_name_past-&gt;спотворено</li>
 		<li>wound_name_present-&gt;вбивання</li>
-		<li>wound_name_present-&gt;убивання</li>
+		<li>wound_name_present-&gt;вбивство</li>
 		<li>wound_name_present-&gt;зарізання</li>
 		<li>wound_name_present-&gt;спотворення</li>
 		<li>with_weapon_optional-&gt;з [WEAPON_label] [circumstance_group]</li>
 		<li>with_weapon_optional-&gt;[circumstance_group]</li>
-		<li>circumstance_phrase-&gt;здається без докорів сумління</li>
+		<li>circumstance_phrase-&gt;нібито без жалю</li>
 		<li>circumstance_phrase-&gt;з холодною ефективністю</li>
-		<li>circumstance_phrase-&gt;швидкими, ефективними рухами</li>
+		<li>circumstance_phrase-&gt;з швидкими, ефективними рухами</li>
 		<li>circumstance_phrase-&gt;без емоцій або виразу обличчя</li>
-		<li>circumstance_phrase-&gt;боягузливо, напівсерйозно</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивляться.</li>
-		<li>desc_sentence-&gt;A [PersonJob] мовчки спостерігає [side_position].</li>
+		<li>circumstance_phrase-&gt;підступно, без натхнення</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивиться.</li>
+		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає [side_position].</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] дивиться [AdjectiveAngsty].</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] очі закриті.</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] вкритий [Gore].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] та [KILLER_nameDef] обидва вкриті [Gore].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] і [KILLER_nameDef] обидва вкриті [Gore].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] вкритий [Gore].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] оголює [KILLER_possessive] зуби.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] здається задоволеним.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає стурбованим тим, що робить [KILLER_pronoun].</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає засмученим від того, що [KILLER_pronoun] робить.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним ситуацією.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає тріумфально.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] має звіриний вираз обличчя.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] має дикий вираз обличчя.</li>
 	</KilledMelee.rulePack.rulesStrings>
 	<KilledMortar.label>вбито з міномета</KilledMortar.label>
 	<KilledMortar.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] з міномета</li>
-		<li>tale_noun-&gt;[VICTIM_nameDef] вбито артилерією [KILLER_nameDef]</li>
-		<li>image-&gt;[KILLER_nameFull] уважно регулює трубку для стрільби [circumstance_group]</li>
-		<li>image-&gt;[KILLER_nameFull] дивиться в далечінь [circumstance_group]</li>
+		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] з мінометом</li>
+		<li>tale_noun-&gt;[VICTIM_nameDef] гине від артилерії [KILLER_nameDef]</li>
+		<li>image-&gt;[KILLER_nameFull] обережно налаштовує стрілецьку трубу [circumstance_group]</li>
+		<li>image-&gt;[KILLER_nameFull] дивиться вдалину [circumstance_group]</li>
 		<li>image-&gt;[KILLER_nameFull] робить розрахунки на папері [circumstance_group]</li>
 		<li>image-&gt;[KILLER_nameFull] перевіряє напрямок вітру [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;поки [VICTIM_nameFull] охоплений величезним вибухом</li>
-		<li>circumstance_phrase-&gt;як снаряд описує дугу вниз до [VICTIM_nameFull]</li>
-		<li>circumstance_phrase-&gt;поки [VICTIM_nameFull] прогулюється, нічого не помічаючи</li>
-		<li>circumstance_phrase-&gt;як [VICTIM_nameFull] мчить</li>
+		<li>circumstance_phrase-&gt;поки [VICTIM_nameFull] знищується у великому вибуху</li>
+		<li>circumstance_phrase-&gt;коли снаряд описує дугу до [VICTIM_nameFull]</li>
+		<li>circumstance_phrase-&gt;поки [VICTIM_nameFull] ходить навколо не підозрюючи</li>
+		<li>circumstance_phrase-&gt;коли [VICTIM_nameFull] мчить</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивляться.</li>
 		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає [side_position].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] виглядає [AdjectiveAngsty].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] дивиться на [AdjectiveAngsty].</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] покритий [Gore].</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] оточений вибухами.</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] оточений кратерами.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає розчарованим через те, що робить [KILLER_pronoun].</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає стурбованим через те, що робить [KILLER_pronoun].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним ситуацією.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає тріумфально.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає тріумфуючим.</li>
 	</KilledMortar.rulePack.rulesStrings>
 	<ToxicityRevealed.label>токсичність виявлено</ToxicityRevealed.label>
 	<ToxicityRevealed.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] тіло стає токсичним</li>
-		<li>tale_noun-&gt;[PAWN_nameDef] отруєний токсинами</li>
-		<li>image-&gt;[PAWN_nameFull] ледве стоїть на полі [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] лежить на землі [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] лежить у ліжку [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] присів біля вогню [circumstance_group]</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] тіло стає токсичним.</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] отруєний токсинами.</li>
+		<li>image-&gt;[PAWN_nameFull] хитро йде через поле [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] лежачи на землі [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] лежачи в ліжку [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] присівши біля вогню [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] намагаючись розпалити вогонь [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] бездумно знімаючи [PAWN_possessive] одяг [circumstance_group]</li>
-		<li>circumstance_phrase-&gt; і неконтрольовано потіючи</li>
-		<li>circumstance_phrase-&gt; і неконтрольовано тремтячи</li>
-		<li>circumstance_phrase-&gt; водночас потіючи і тремтячи</li>
-		<li>circumstance_phrase-&gt; із потрісканими сухими губами</li>
-		<li>circumstance_phrase-&gt; під час блювання</li>
-		<li>circumstance_phrase-&gt; із видимою висипкою</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] покручені [Animal] трупи оточують місце.</li>
-		<li>desc_sentence-&gt;[PAWN_nameDef] одяг розпадається.</li>
-		<li>desc_sentence-&gt;Небо каламутне [Color].</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] покручені [Color] [TerrainFeature] оточують сцену.</li>
-		<li>desc_sentence-&gt;Сцена відбувається всередині покрученого [TreeType] лісу.</li>
+		<li>image-&gt;[PAWN_nameFull] бездумно знімає [PAWN_possessive] одяг [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;і неконтрольовано пітніючи</li>
+		<li>circumstance_phrase-&gt;і неконтрольовано тремтячи</li>
+		<li>circumstance_phrase-&gt;під час одночасного пітніння та тремтіння</li>
+		<li>circumstance_phrase-&gt;зі сухими потрісканими губами</li>
+		<li>circumstance_phrase-&gt;під час блювання</li>
+		<li>circumstance_phrase-&gt;з видимою висипкою</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] викручені [Animal] трупи оточують місце.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef]одяг розвалюється.</li>
+		<li>desc_sentence-&gt;Небо мутне [Color].</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] викручені [Color] [TerrainFeature] оточують сцену.</li>
+		<li>desc_sentence-&gt;Сцена відбувається всередині викривленого [TreeType] лісу.</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] загиблі [Animal] лежать на землі.</li>
 	</ToxicityRevealed.rulePack.rulesStrings>
 	<Wounded.label>поранені</Wounded.label>
 	<Wounded.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
-		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] із [WEAPON_label]</li>
+		<li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] з [WEAPON_label]</li>
 		<li>tale_noun-&gt;[wound_name_present] [VICTIM_nameDef] від [KILLER_nameDef]</li>
-		<li>tale_noun-&gt;[wound_name_present] [VICTIM_nameDef] із [WEAPON_label]</li>
-		<li>tale_noun-&gt;[wound_name_present] [VICTIM_nameDef]</li>
-		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] від [KILLER_nameFull] [with_weapon_optional]</li>
+		<li>tale_noun-&gt;[wound_name_present] [VICTIM_nameDef] з [WEAPON_label]</li>
+		<li>tale_noun-&gt;те [wound_name_present] [VICTIM_nameDef]</li>
+		<li>image-&gt;[VICTIM_nameFull], будучи [wound_name_past] [KILLER_nameFull] [with_weapon_optional]</li>
 		<li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
 		<li>image-&gt;[KILLER_nameFull] жорстоко [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-		<li>image-&gt;[VICTIM_nameFull] будучи [wound_name_past] [with_weapon_optional]</li>
+		<li>image-&gt;[VICTIM_nameFull], будучи [wound_name_past] [with_weapon_optional]</li>
 		<li>wound_name_past-&gt;пораненим</li>
-		<li>wound_name_past-&gt;зараженим</li>
-		<li>wound_name_past-&gt;ушкодженим</li>
+		<li>wound_name_past-&gt;пошкодженим</li>
+		<li>wound_name_past-&gt;скаліченим</li>
 		<li>wound_name_past-&gt;нападеним</li>
 		<li>wound_name_past-&gt;атакованим</li>
 		<li>wound_name_present-&gt;поранення</li>
-		<li>wound_name_present-&gt;завдавання шкоди</li>
+		<li>wound_name_present-&gt;завдання шкоди</li>
 		<li>wound_name_present-&gt;болить</li>
 		<li>wound_name_present-&gt;нападання</li>
 		<li>wound_name_present-&gt;атакування</li>
 		<li>with_weapon_optional-&gt;з [WEAPON_label] [circumstance_group]</li>
 		<li>with_weapon_optional-&gt;[circumstance_group]</li>
-		<li>circumstance_phrase-&gt;здається без докорів сумління</li>
-		<li>circumstance_phrase-&gt;з холодною ефективністю</li>
-		<li>circumstance_phrase-&gt;з пристрасною люттю</li>
-		<li>circumstance_phrase-&gt;швидкими, ефективними рухами</li>
+		<li>circumstance_phrase-&gt;ніби без каяття</li>
+		<li>circumstance_phrase-&gt;із холодною ефективністю</li>
+		<li>circumstance_phrase-&gt;із пристрасним гнівом</li>
+		<li>circumstance_phrase-&gt;з швидкими, ефективними рухами</li>
 		<li>circumstance_phrase-&gt;без емоцій або виразу обличчя</li>
-		<li>circumstance_phrase-&gt;з суворої необхідності</li>
-		<li>circumstance_phrase-&gt;боязко, половинчасто</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивляться.</li>
+		<li>circumstance_phrase-&gt;через похмуру необхідність</li>
+		<li>circumstance_phrase-&gt;підло, напівсерйозно</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивиться.</li>
 		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає [side_position].</li>
-		<li>desc_sentence-&gt;Кров скупчується навколо тіла [VICTIM_nameDef].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] покритий [Gore].</li>
+		<li>desc_sentence-&gt;Навколо тіла [VICTIM_nameDef] збирається кров.</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] вкритий [Gore].</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] виглядає [AdjectiveAngsty].</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] корчиться від болю.</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] корчиться від страждання.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] оголює [KILLER_possessive] зуби.</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] сіпається від болю.</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] сіпається від муки.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] показує гострість [KILLER_possessive] зубів.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] здається задоволеним.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає схвильованим через те, що робить [KILLER_pronoun].</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає засмученим через те, що робить [KILLER_pronoun].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним ситуацією.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає переможним.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає тріумфально.</li>
 	</Wounded.rulePack.rulesStrings>
 </LanguageData>

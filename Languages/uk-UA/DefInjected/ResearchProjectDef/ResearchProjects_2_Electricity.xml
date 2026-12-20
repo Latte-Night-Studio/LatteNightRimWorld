@@ -14,10 +14,10 @@
 	<Autodoors.generalRules.rulesStrings>
 		<li>subject-&gt;автодвері</li>
 		<li>subject-&gt;автоматичні двері</li>
-		<li>subject_story-&gt;був найнятий робототехнічною охоронною фірмою, відкривши двері до кар'єри тестувальника автоматизації</li>
-		<li>subject_story-&gt;прототипів унікальних моделей autodoors</li>
+		<li>subject_story-&gt;був найнятий фірмою робототехнічної безпеки, що відкрило шлях до кар’єри тестувальника автоматизації</li>
+		<li>subject_story-&gt;створив прототипи унікальних моделей автодверей</li>
 		<li>subject_story-&gt;дуже наполегливо працювали над тим, щоб двері видавали задовільне «шипіння», коли вони відкривалися або закривалися</li>
-		<li>subject_gerund-&gt;складання автодверей</li>
+		<li>subject_gerund-&gt;будівництво автодверей</li>
 	</Autodoors.generalRules.rulesStrings>
 	<Batteries.label>акумулятор</Batteries.label>
 	<Batteries.description>Створюйте батареї для зберігання електрика.</Batteries.description>
@@ -34,7 +34,7 @@
 		<li>subject-&gt;біопаливо</li>
 		<li>subject_story-&gt;опинився в пастці, коли корабель-генератор втратив електроенергію. [ANYPAWN_pronoun] використовував [ANYPAWN_possessive] знання переробки, щоб перетворити людські останки на біопаливо та перезапустити двигуни</li>
 		<li>subject_story-&gt;використовував автоматизовані біопереробні заводи, щоб розпочати довгий процес тераформування в льодовому світі</li>
-		<li>subject_story-&gt;запустив спиртовий завод для виробництва самогону, але, зрозумівши, що його не можна пити, продав його як chemfuel замість цього</li>
+		<li>subject_story-&gt;запустив спиртовий завод для виготовлення самогону, але, зрозумівши, що його не можна пити, продав його як хімпаливо</li>
 		<li>subject_gerund-&gt;переробка біопалива</li>
 	</BiofuelRefining.generalRules.rulesStrings>
 	<BlowbackOperation.label>операція з зворотним ударом</BlowbackOperation.label>
@@ -182,9 +182,9 @@
 	<NutrientPaste.generalRules.rulesStrings>
 		<li>subject-&gt;поживна паста</li>
 		<li>subject_story-&gt;працював у фабричній їдальні та винайшов поживну пасту, щоб уникнути будь-якої праці</li>
-		<li>subject_story-&gt;втратив [ANYPAWN_possessive] смак через хворобу, тому винайшов дешеву поживну речовину без смаку paste</li>
+		<li>subject_story-&gt;втратив через хворобу [ANYPAWN_possessive] нюх, тому винайшов дешеву поживну пасту без смаку</li>
 		<li>subject_story-&gt;пропагує переробку всіх органічних речовин у поживну пасту, навіть трупів</li>
-		<li>subject_gerund-&gt;створення дозаторів поживних паст</li>
+		<li>subject_gerund-&gt;будівництво дозаторів поживної пасти</li>
 	</NutrientPaste.generalRules.rulesStrings>
 	<PackagedSurvivalMeal.label>упакована їжа для виживання</PackagedSurvivalMeal.label>
 	<PackagedSurvivalMeal.description>Виготовляйте упаковану їжу для виживання, яка ніколи не псується. Чудово підходить для подорожей.</PackagedSurvivalMeal.description>

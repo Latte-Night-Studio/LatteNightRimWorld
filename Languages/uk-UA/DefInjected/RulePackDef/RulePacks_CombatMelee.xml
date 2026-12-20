@@ -10,7 +10,7 @@
 		<li>skillAdvMaybe-&gt;</li>
 		<li>skillAdvMaybe-&gt;[skillAdv]</li>
 		<li>atMaybe-&gt;</li>
-		<li>atMaybe-&gt;at</li>
+		<li>atMaybe-&gt;у</li>
 		<li>deflected_result-&gt;, але [TOOL_label] [deflected] від [harmlessly_opt]</li>
 		<li>deflected_result-&gt;, [deflecting] від [RECIPIENT_possessive] броні [harmlessly_opt]</li>
 		<li>harmlessly_opt(p=4)-&gt;</li>
@@ -31,8 +31,8 @@
 		<li>deflecting-&gt;погляд</li>
 	</Combat_Deflect.rulePack.rulesStrings>
 	<Combat_Dodge.rulePack.rulesStrings>
-		<li>r_logentry(p=0.5)-&gt;[RECIPIENT_definite] [skillAdvMaybe] ухилився від [INITIATOR_definite]'s [damaged_inf] від [implement].</li>
-		<li>r_logentry(p=0.5)-&gt;[RECIPIENT_definite] [skillAdvMaybe] уникнув [INITIATOR_definite]'s [damaged_inf].</li>
+		<li>r_logentry(p=0.5)-&gt;[RECIPIENT_definite] [skillAdvMaybe] ухилився від [INITIATOR_possessive] [damaged_inf] від [implement].</li>
+		<li>r_logentry(p=0.5)-&gt;[RECIPIENT_definite] [skillAdvMaybe] уникнув [INITIATOR_possessive] [damaged_inf].</li>
 		<li>skillAdvMaybe-&gt;</li>
 		<li>skillAdvMaybe-&gt;[skillAdv]</li>
 		<li>result-&gt;але [RECIPIENT_definite] вискочив убік</li>
@@ -45,9 +45,9 @@
 		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] у [recipient_part0_label], [flavortext_consequence].</li>
 		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite] у [recipient_part0_label].</li>
 		<li>r_logentry(p=0.2)-&gt;[INITIATOR_definite], [skillDescMelee], [strikeAdv] [damaged_past] [RECIPIENT_definite] у [recipient_part0_label].</li>
-		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets].</li>
-		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets] [destroyed_suffix].</li>
-		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets] з [implement].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_possessive] [destroyed_targets].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_possessive] [destroyed_targets] [destroyed_suffix].</li>
+		<li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [RECIPIENT_possessive] [destroyed_targets] з [implement].</li>
 		<li>r_logentry(p=1,recipient_part_count==0)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] з [implement].</li>
 		<li>r_logentry(p=0.4,recipient_part_count==0)-&gt;[INITIATOR_definite] [skillAdv] [damaged_past] [RECIPIENT_definite] з [implement].</li>
 		<li>result(p=1,recipient_part_damaged_count==0)-&gt;[destroyed_present] [RECIPIENT_possessive] [destroyed_targets]</li>
@@ -62,7 +62,7 @@
 		<li>action(p=0.3)-&gt;[INITIATOR_definite] використав [implement] [skillAdv] щоб [damaged_inf] [RECIPIENT_definite]</li>
 	</Combat_Hit.rulePack.rulesStrings>
 	<Combat_Miss.rulePack.rulesStrings>
-		<li>r_logentry(p=0.3)-&gt;[RECIPIENT_definite] уникнув [INITIATOR_definite]'s [WEAPON_label] [damaged_inf].</li>
+		<li>r_logentry(p=0.3)-&gt;[RECIPIENT_definite] уникнув [INITIATOR_possessive] [WEAPON_label] [damaged_inf].</li>
 		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] пропустив [RECIPIENT_definite] від [damaged_inf] із [implement].</li>
 		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [failtype] під час спроби [damaged_inf] [RECIPIENT_definite] з [implement].</li>
 		<li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [failtype] під час спроби [damaged_inf] [RECIPIENT_definite].</li>

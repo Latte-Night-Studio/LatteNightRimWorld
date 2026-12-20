@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<NamerWorld.rulePack.rulesFiles>
-		<li>celestial_name-&gt;Імена/Небесні</li>
-		<li>celestial_suffix-&gt;Імена/НебесніСуфікс</li>
-		<li>celestial_prefix-&gt;Імена/НебесніПрефікс</li>
+		<li>celestial_name-&gt;Names/Celestial</li>
+		<li>celestial_suffix-&gt;Names/CelestialSuffix</li>
+		<li>celestial_prefix-&gt;Names/CelestialPrefix</li>
 	</NamerWorld.rulePack.rulesFiles>
 	<NamerWorld.rulePack.rulesStrings>
 		<li>r_name-&gt;[celestial_name]</li>
@@ -15,7 +15,7 @@
 		<li>r_name(p=0.5)-&gt;[celestial_name]-[RomanNumeral]</li>
 		<li>r_name(p=0.5)-&gt;[celestial_name]-[numbers]</li>
 		<li>r_name-&gt;[celestial_name] [celestial_name]</li>
-		<li>r_name-&gt;[NamePerson]'s [planet]</li>
+		<li>r_name-&gt;[planet] [NamePerson]</li>
 		<li>world_name_numeric-&gt;[letters]-[numbers]</li>
 		<li>world_name_numeric-&gt;[letters] [numbers]</li>
 		<li>letters-&gt;[Letter]</li>

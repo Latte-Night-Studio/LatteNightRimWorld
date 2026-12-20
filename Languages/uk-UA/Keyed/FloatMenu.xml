@@ -19,7 +19,7 @@
 	<IsIncapableOfViolenceLower>{1_labelShort} нездатний до насильства</IsIncapableOfViolenceLower>
 	<IncapableOfViolenceLower>нездатний до насильства</IncapableOfViolenceLower>
 	<IsIncapableOfShootingLower>{0_labelShort} не вміє стріляти</IsIncapableOfShootingLower>
-	<IsNotDraftedLower>не мобілізований</IsNotDraftedLower>
+	<IsNotDraftedLower>{1_labelShort} не мобілізований</IsNotDraftedLower>
 	<CannotOrderNonControlledLower>не можна наказувати персонажам, якими ви не керуєте</CannotOrderNonControlledLower>
 	<CannotAttack>не може атакувати</CannotAttack>
 	<CannotAttackSelf>не може атакувати себе</CannotAttackSelf>

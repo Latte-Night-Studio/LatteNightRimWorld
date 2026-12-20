@@ -21,7 +21,7 @@
 	<CoveredInFirefoam.label>покритий піною</CoveredInFirefoam.label>
 	<CoveredInFirefoam.description>Покритий вогнезахисною піною.</CoveredInFirefoam.description>
 	<CryptosleepSickness.label>криптосонна хвороба</CryptosleepSickness.label>
-	<CryptosleepSickness.description>Наслідки використання криптосонної капсули. Cryptosleep призупиняє та замінює багато функцій організму, щоб запобігти старінню та смерті. Після виходу з криптосну організму потрібен час, щоб перезапустити та відновити баланс природних метаболічних процесів. Поки це триває, пацієнт страждає від нудоти, запаморочення та відчуття нечіткості в свідомості.</CryptosleepSickness.description>
+	<CryptosleepSickness.description>Наслідки використання криптосонної капсули. Криптосон призупиняє та замінює багато функцій організму, щоб запобігти старінню та смерті. Після виходу з криптосну організму потрібен час, щоб перезапустити та відновити баланс природних метаболічних процесів. Поки це триває, пацієнт страждає від нудоти, запаморочення та відчуття нечіткості в свідомості.</CryptosleepSickness.description>
 	<CryptosleepSickness.descriptionShort>Наслідки використання криптосону, включаючи запаморочення, нудоту та блювання.</CryptosleepSickness.descriptionShort>
 	<DrugOverdose.label>Передозування ліків</DrugOverdose.label>
 	<DrugOverdose.description>Загальні токсичні ефекти внаслідок надмірної концентрації ліків у крові.</DrugOverdose.description>

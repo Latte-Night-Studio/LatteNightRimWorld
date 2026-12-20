@@ -2,254 +2,254 @@
 <LanguageData>
 	<Captured.label>пійману людину</Captured.label>
 	<Captured.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[CAPTURER_nameDef] захоплення [PRISONER_nameDef]</li>
-		<li>tale_noun-&gt;[PRISONER_nameDef] бути захопленим [CAPTURER_nameDef]</li>
+		<li>tale_noun-&gt;[CAPTURER_nameDef] захоплює [PRISONER_nameDef]</li>
+		<li>tale_noun-&gt;[PRISONER_nameDef] захоплений [CAPTURER_nameDef]</li>
 		<li>tale_noun-&gt;захоплення [PRISONER_nameDef]</li>
 		<li>image-&gt;[CAPTURER_nameFull] захоплення [PRISONER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[CAPTURER_nameFull] зв'язування [PRISONER_nameFull] рук [circumstance_group]</li>
+		<li>image-&gt;[CAPTURER_nameFull] зв'язування рук [PRISONER_nameFull] [circumstance_group]</li>
 		<li>image-&gt;[CAPTURER_nameFull] ляскання [PRISONER_nameFull] під час захоплення [PRISONER_objective] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;як [PRISONER_pronoun] корчиться на землі</li>
-		<li>circumstance_phrase-&gt;як [PRISONER_pronoun] скручується від болю</li>
+		<li>circumstance_phrase-&gt;поки [PRISONER_pronoun] корчиться на землі</li>
+		<li>circumstance_phrase-&gt;поки [PRISONER_pronoun] вигинається від болю</li>
 		<li>circumstance_phrase-&gt;з професійною ефективністю</li>
 		<li>circumstance_phrase-&gt;грубо та аматорськи</li>
-		<li>circumstance_phrase-&gt;з явно надмірною силою</li>
-		<li>circumstance_phrase-&gt;з очевидним задоволенням</li>
-		<li>circumstance_phrase-&gt;посміхаючись з відчуттям панування</li>
-		<li>desc_sentence-&gt;[CAPTURER_nameDef] дивиться в очі [PRISONER_nameDef] з відчуттям домінування.</li>
-		<li>desc_sentence-&gt;[PRISONER_nameDef] поранений і здається, що йому боляче.</li>
-		<li>desc_sentence-&gt;[PRISONER_nameDef] виглядає примиреним зі [PRISONER_possessive] долею.</li>
-		<li>desc_sentence-&gt;[PRISONER_nameDef] ричить від люті поразки.</li>
-		<li>desc_sentence-&gt;[CAPTURER_nameDef] ляпає [PRISONER_nameDef], щоб підкорити [PRISONER_objective].</li>
+		<li>circumstance_phrase-&gt;із явно надмірною силою</li>
+		<li>circumstance_phrase-&gt;із очевидним задоволенням</li>
+		<li>circumstance_phrase-&gt;посміхаючись з демонстрацією владності</li>
+		<li>desc_sentence-&gt;[CAPTURER_nameDef] дивиться в очі [PRISONER_nameDef] з відчуттям панування.</li>
+		<li>desc_sentence-&gt;[PRISONER_nameDef] поранений і здається, що відчуває біль.</li>
+		<li>desc_sentence-&gt;[PRISONER_nameDef] виглядає змиреним зі своєю долею [PRISONER_possessive].</li>
+		<li>desc_sentence-&gt;[PRISONER_nameDef] ричить із люттю поразки.</li>
+		<li>desc_sentence-&gt;[CAPTURER_nameDef] ляпає [PRISONER_nameDef], щоб приборкати [PRISONER_objective].</li>
 		<li>desc_sentence-&gt;[CAPTURER_nameDef] крутить вухо [PRISONER_nameDef].</li>
-		<li>desc_sentence-&gt;[CAPTURER_nameDef] тримає [PRISONER_nameDef] у замку для суглобів.</li>
+		<li>desc_sentence-&gt;[CAPTURER_nameDef] утримує [PRISONER_nameDef] у больовому замку.</li>
 		<li>desc_sentence-&gt;[CAPTURER_nameDef] плює в обличчя [PRISONER_nameDef].</li>
-		<li>desc_sentence-&gt;[CAPTURER_nameDef] сміється, коли на очі [PRISONER_nameDef] навертаються сльози.</li>
+		<li>desc_sentence-&gt;[CAPTURER_nameDef] сміється, поки в очах [PRISONER_nameDef] набігають сльози.</li>
 		<li>desc_sentence-&gt;[CAPTURER_nameDef] б'є ногами [PRISONER_nameDef] без очевидної причини.</li>
 	</Captured.rulePack.rulesStrings>
 	<DefeatedHostileFactionLeader.label>переможений ворожий лідер</DefeatedHostileFactionLeader.label>
 	<DidSurgery.label>операція виконана</DidSurgery.label>
 	<DidSurgery.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[SURGEON_nameDef] оперує [PATIENT_nameDef]</li>
-		<li>tale_noun-&gt;[SURGEON_nameDef] проводить медичну операцію на [PATIENT_nameDef]</li>
+		<li>tale_noun-&gt;[SURGEON_nameDef] проводить операцію на [PATIENT_nameDef]</li>
+		<li>tale_noun-&gt;[SURGEON_nameDef] виконує медичну операцію на [PATIENT_nameDef]</li>
 		<li>tale_noun-&gt;медична операція [PATIENT_nameDef]</li>
-		<li>image-&gt;[SURGEON_nameFull] вводить [PATIENT_nameFull] в сон за допомогою анестезії [circumstance_group]</li>
-		<li>image-&gt;[SURGEON_nameFull] рукою по лікоть у [PATIENT_nameFull] під час операції [circumstance_group]</li>
-		<li>image-&gt;[SURGEON_nameFull] розрізаючи [PATIENT_nameFull] під час операції [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;як [PATIENT_pronoun] тремтить від страху</li>
-		<li>circumstance_phrase-&gt;як кров збирається у ногах [SURGEON_nameDef]</li>
-		<li>circumstance_phrase-&gt;бути оточеним страшними хірургічними інструментами</li>
+		<li>image-&gt;[SURGEON_nameFull] вводить [PATIENT_nameFull] у сон анестезією [circumstance_group]</li>
+		<li>image-&gt;[SURGEON_nameFull] засовує лікоть в [PATIENT_nameFull] під час операції [circumstance_group]</li>
+		<li>image-&gt;[SURGEON_nameFull] розрізає [PATIENT_nameFull] під час операції [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;, поки [PATIENT_pronoun] тремтить від страху</li>
+		<li>circumstance_phrase-&gt;, поки кров збирається біля ніг [SURGEON_nameDef]</li>
+		<li>circumstance_phrase-&gt;, серед моторошно виглядаючих хірургічних інструментів</li>
 		<li>circumstance_phrase-&gt;з імпровізованими, але ефективними інструментами</li>
-		<li>desc_sentence-&gt;[SURGEON_nameDef] сильно потіє.</li>
+		<li>desc_sentence-&gt;[SURGEON_nameDef] сильно пітніє.</li>
 		<li>desc_sentence-&gt;[SURGEON_nameDef] виглядає надзвичайно зосередженим на завданні.</li>
-		<li>desc_sentence-&gt;[SURGEON_nameDef] має кров на обличчі [SURGEON_possessive].</li>
+		<li>desc_sentence-&gt;[SURGEON_nameDef] має кров на [SURGEON_possessive] обличчі.</li>
 		<li>desc_sentence-&gt;[PATIENT_nameDef] тремтить і корчиться.</li>
 	</DidSurgery.rulePack.rulesStrings>
 	<ExecutedPrisoner.label>ув'язнений страчений</ExecutedPrisoner.label>
 	<ExecutedPrisoner.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[EXECUTIONER_nameDef] суворе виконання [PRISONER_nameDef]</li>
-		<li>tale_noun-&gt;[PRISONER_nameDef] страчений [EXECUTIONER_nameDef]</li>
-		<li>tale_noun-&gt;виконання страти [PRISONER_nameDef]</li>
-		<li>image-&gt;[EXECUTIONER_nameFull] веде виконання [PRISONER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[EXECUTIONER_nameFull] приводять [PRISONER_nameFull] до смерті [circumstance_group]</li>
+		<li>tale_noun-&gt;[EXECUTIONER_nameDef] виконує [PRISONER_nameDef]</li>
+		<li>tale_noun-&gt;[PRISONER_nameDef] бути страченим [EXECUTIONER_nameDef]</li>
+		<li>tale_noun-&gt;виконання [PRISONER_nameDef]</li>
+		<li>image-&gt;[EXECUTIONER_nameFull] виконує [PRISONER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[EXECUTIONER_nameFull] стратити [PRISONER_nameFull] [circumstance_group]</li>
 		<li>image-&gt;[EXECUTIONER_nameFull] готується виконати [PRISONER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[EXECUTIONER_nameFull] входить до тюремної камери, збирається виконати [PRISONER_nameFull] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;як [PRISONER_pronoun] корчиться на землі</li>
-		<li>circumstance_phrase-&gt;як [PRISONER_pronoun] крутиться від болю</li>
-		<li>circumstance_phrase-&gt;як [PRISONER_pronoun] кричить від страху</li>
+		<li>image-&gt;[EXECUTIONER_nameFull] заходить до тюремної камери, щоб виконати [PRISONER_nameFull] [circumstance_group]</li>
+		<li>circumstance_phrase-&gt; коли [PRISONER_pronoun] корчиться на землі</li>
+		<li>circumstance_phrase-&gt; коли [PRISONER_pronoun] крутиться від болю</li>
+		<li>circumstance_phrase-&gt; коли [PRISONER_pronoun] кричить від страху</li>
 		<li>circumstance_phrase-&gt;з професійною ефективністю</li>
-		<li>circumstance_phrase-&gt;грубо та непрофесійно</li>
+		<li>circumstance_phrase-&gt;грубо та аматорськи</li>
 		<li>circumstance_phrase-&gt;з очевидно надмірною силою</li>
 		<li>circumstance_phrase-&gt;з явним задоволенням</li>
-		<li>circumstance_phrase-&gt;усміхаючись з демонстрацією влади</li>
-		<li>circumstance_phrase-&gt;з сльозами на очах у [EXECUTIONER_possessive]</li>
-		<li>circumstance_phrase-&gt;з виглядом повної байдужості</li>
+		<li>circumstance_phrase-&gt;посміхаючись з демонстрацією домінування</li>
+		<li>circumstance_phrase-&gt;зі сльозами на [EXECUTIONER_possessive] очах</li>
+		<li>circumstance_phrase-&gt;з виразом повної байдужості</li>
 		<li>circumstance_phrase-&gt;завдаючи непотрібного болю</li>
 		<li>circumstance_phrase-&gt;думаючи про щось інше</li>
 		<li>circumstance_phrase-&gt;для вищого блага</li>
-		<li>desc_sentence-&gt;[EXECUTIONER_nameDef] сильно пітніє.</li>
-		<li>desc_sentence-&gt;[EXECUTIONER_nameDef] трохи слинявіє.</li>
+		<li>desc_sentence-&gt;[EXECUTIONER_nameDef] сильно потіє.</li>
+		<li>desc_sentence-&gt;[EXECUTIONER_nameDef] трохи слиняє.</li>
 		<li>desc_sentence-&gt;[EXECUTIONER_nameDef] має кров на [EXECUTIONER_possessive] обличчі.</li>
 		<li>desc_sentence-&gt;[PRISONER_nameDef] тремтить і корчиться.</li>
-		<li>desc_sentence-&gt;[PRISONER_nameDef] здається, повністю здалося.</li>
+		<li>desc_sentence-&gt;[PRISONER_nameDef] здається, повністю здалася.</li>
 		<li>desc_sentence-&gt;[PRISONER_nameDef] заплющує [PRISONER_possessive] очі, ніби молиться вищій силі.</li>
-		<li>desc_sentence-&gt;[PRISONER_nameDef] виглядає виклично.</li>
+		<li>desc_sentence-&gt;[PRISONER_nameDef] виглядає викликом.</li>
 	</ExecutedPrisoner.rulePack.rulesStrings>
 	<Hunted.label>полювання на тварину</Hunted.label>
 	<Hunted.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[HUNTER_nameDef] полює на [PREY_nameDef]</li>
-		<li>tale_noun-&gt;[PREY_nameDef] полюють на [HUNTER_nameDef]</li>
+		<li>tale_noun-&gt;[PREY_nameDef] за ким полює [HUNTER_nameDef]</li>
 		<li>tale_noun-&gt;[HUNTER_nameDef] успішне полювання</li>
-		<li>image-&gt;[PREY_nameFull] полюють на [HUNTER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[HUNTER_nameFull] висліджує [PREY_nameFull] здалеку [circumstance_group]</li>
+		<li>image-&gt;[PREY_nameFull] за ким полює [HUNTER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[HUNTER_nameFull] вистежує [PREY_nameFull] здалеку [circumstance_group]</li>
 		<li>image-&gt;[HUNTER_nameFull] полює на [PREY_nameFull] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;як [PREY_nameDef] розслабляється</li>
-		<li>circumstance_phrase-&gt;як [PREY_nameDef] подорожує</li>
-		<li>circumstance_phrase-&gt;як [PREY_nameDef] їсть</li>
-		<li>desc_sentence-&gt;[PREY_nameDef] здається абсолютно неуважним.</li>
+		<li>circumstance_phrase-&gt;, коли [PREY_nameDef] розслабляється</li>
+		<li>circumstance_phrase-&gt;, коли [PREY_nameDef] подорожує</li>
+		<li>circumstance_phrase-&gt;, коли [PREY_nameDef] їсть</li>
+		<li>desc_sentence-&gt;[PREY_nameDef] здається зовсім не усвідомлює.</li>
 		<li>desc_sentence-&gt;[HUNTER_nameDef] міцно тримає [HUNTER_possessive] зброю.</li>
-		<li>desc_sentence-&gt;[PREY_nameDef] оглядається навколо так, ніби [PREY_pronoun] відчуває, що щось не так.</li>
+		<li>desc_sentence-&gt;[PREY_nameDef] озирається, ніби [PREY_pronoun] відчуває, що щось не так.</li>
 	</Hunted.rulePack.rulesStrings>
 	<KidnappedColonist.label>колоніст викрадений</KidnappedColonist.label>
 	<KidnappedColonist.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[KIDNAPPER_nameDef] викрадає [VICTIM_nameDef]</li>
-		<li>tale_noun-&gt;[VICTIM_nameDef] будучи викраденим [KIDNAPPER_nameDef]</li>
-		<li>tale_noun-&gt;викрадення [VICTIM_nameDef]</li>
-		<li>image-&gt;[KIDNAPPER_nameFull] несе [VICTIM_nameFull] геть до [KIDNAPPER_factionName] [circumstance_group]</li>
-		<li>image-&gt;[KIDNAPPER_nameFull] [KIDNAPPER_factionName] викрадення [VICTIM_nameFull] [circumstance_group]</li>
+		<li>tale_noun-&gt;[VICTIM_nameDef] бути викраденим [KIDNAPPER_nameDef]</li>
+		<li>tale_noun-&gt; викрадення [VICTIM_nameDef]</li>
+		<li>image-&gt;[KIDNAPPER_nameFull] відносити [VICTIM_nameFull] до [KIDNAPPER_factionName] [circumstance_group]</li>
+		<li>image-&gt;[KIDNAPPER_nameFull] з [KIDNAPPER_factionName] викрадення [VICTIM_nameFull] [circumstance_group]</li>
 		<li>image-&gt;[KIDNAPPER_nameFull] викрадення [VICTIM_nameFull] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;як [VICTIM_pronoun] корчиться від болю</li>
-		<li>circumstance_phrase-&gt;з професійною ефективністю</li>
-		<li>circumstance_phrase-&gt;грубо та аматорськи</li>
-		<li>circumstance_phrase-&gt;з очевидно надмірною силою</li>
-		<li>circumstance_phrase-&gt;з очевидним задоволенням</li>
-		<li>circumstance_phrase-&gt;усміхаючись з домінуванням</li>
-		<li>circumstance_phrase-&gt;покритий кров'ю та брудом</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] здається, що зовсім здалася.</li>
+		<li>circumstance_phrase-&gt; як [VICTIM_pronoun] корчиться від болю</li>
+		<li>circumstance_phrase-&gt; з професійною ефективністю</li>
+		<li>circumstance_phrase-&gt; грубо і аматорськи</li>
+		<li>circumstance_phrase-&gt; з явно надмірною силою</li>
+		<li>circumstance_phrase-&gt; з очевидним задоволенням</li>
+		<li>circumstance_phrase-&gt; посміхаючись з демонстрацією влади</li>
+		<li>circumstance_phrase-&gt; покритий кров'ю та брудом</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] здається, повністю здався.</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] закрив [VICTIM_possessive] очі, ніби молиться вищій силі.</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] виглядає зухвало.</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] виглядає викликом.</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] кричить від люті та страху.</li>
 		<li>desc_sentence-&gt;[VICTIM_nameDef] виглядає зломленим та виснаженим.</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] здається, що серйозно поранений.</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef], здається, тяжко поранений.</li>
 	</KidnappedColonist.rulePack.rulesStrings>
 	<KilledBy.label>смерть</KilledBy.label>
 	<KilledBy.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[KILLER_nameDef] убивство [VICTIM_nameDef]</li>
-		<li>tale_noun-&gt;[VICTIM_nameDef] бути вбитим [KILLER_nameDef]</li>
-		<li>tale_noun-&gt;вбивство [VICTIM_nameDef] від [KILLER_nameDef]</li>
-		<li>tale_noun-&gt;вбивство [VICTIM_nameDef]</li>
-		<li>image-&gt;[VICTIM_nameFull] бути вбитим [KILLER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[KILLER_nameFull] вбиваючи [VICTIM_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[KILLER_nameFull] закінчуючи життя [VICTIM_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[KILLER_nameFull] жорстоко вбиваючи [VICTIM_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[VICTIM_nameFull] бути вбитим [circumstance_group]</li>
+		<li>tale_noun-&gt;[KILLER_nameDef] вбиває [VICTIM_nameDef]</li>
+		<li>tale_noun-&gt;[VICTIM_nameDef] вмирає від рук [KILLER_nameDef]</li>
+		<li>tale_noun-&gt;убивство [VICTIM_nameDef] здійснене [KILLER_nameDef]</li>
+		<li>tale_noun-&gt;убивство [VICTIM_nameDef]</li>
+		<li>image-&gt;[VICTIM_nameFull] вмирає від рук [KILLER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[KILLER_nameFull] вбиває [VICTIM_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[KILLER_nameFull] закінчує життя [VICTIM_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[KILLER_nameFull] жорстоко вбиває [VICTIM_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[VICTIM_nameFull] вмирає [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;ніби без каяття</li>
 		<li>circumstance_phrase-&gt;з холодною ефективністю</li>
 		<li>circumstance_phrase-&gt;з пристрасною люттю</li>
 		<li>circumstance_phrase-&gt;швидкими, ефективними рухами</li>
-		<li>circumstance_phrase-&gt;без емоцій чи виразу</li>
-		<li>circumstance_phrase-&gt;із сумної необхідності</li>
-		<li>circumstance_phrase-&gt;підло, напівсерйозно</li>
-		<li>desc_sentence-&gt;Сонце заходить позаду них як символічне відлуння події.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивляться на це.</li>
-		<li>desc_sentence-&gt;[PersonJob] спостерігає мовчки [side_position].</li>
-		<li>desc_sentence-&gt;Навколо тіла [VICTIM_nameDef] збирається кров.</li>
-		<li>desc_sentence-&gt;[VICTIM_nameDef] очі відтворені реалістично бездушно.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] відкрита [KILLER_possessive] ротом, показуючи зуби.</li>
+		<li>circumstance_phrase-&gt;без емоцій або виразу обличчя</li>
+		<li>circumstance_phrase-&gt;з жалюгідної необхідності</li>
+		<li>circumstance_phrase-&gt;страхливо, напівсерйозно</li>
+		<li>desc_sentence-&gt;Сонце заходить позаду них у символічному відлунні події.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]дивляться.</li>
+		<li>desc_sentence-&gt;[PersonJob] мовчки спостерігає [side_position].</li>
+		<li>desc_sentence-&gt;Кров збирається навколо тіла [VICTIM_nameDef].</li>
+		<li>desc_sentence-&gt;[VICTIM_nameDef] очі зображені реалістично бездушно.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] оголює зуби [KILLER_possessive].</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] здається задоволеним.</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає стурбованим через те, що робить [KILLER_pronoun].</li>
-		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає задоволеним ситуацією.</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає схвильованим через те, що робить [KILLER_pronoun].</li>
+		<li>desc_sentence-&gt;[KILLER_nameDef] задоволений ситуацією.</li>
 		<li>desc_sentence-&gt;[KILLER_nameDef] виглядає тріумфально.</li>
 	</KilledBy.rulePack.rulesStrings>
 	<KilledColonist.label>поселенець убитий</KilledColonist.label>
 	<KilledColonyAnimal.label>тварина колонії вбита</KilledColonyAnimal.label>
 	<Recruited.label>людина рекрутована</Recruited.label>
 	<Recruited.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[RECRUITER_nameDef] рекрутує [JOINER_nameDef]</li>
-		<li>tale_noun-&gt;[JOINER_nameDef] рекрутується [RECRUITER_nameDef]</li>
-		<li>tale_noun-&gt;рекрутування [JOINER_nameDef]</li>
-		<li>image-&gt;[RECRUITER_nameFull] рекрутує [JOINER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[RECRUITER_nameFull] вітає [JOINER_nameFull], коли [JOINER_pronoun] стає поселенцем [circumstance_group]</li>
-		<li>image-&gt;[RECRUITER_nameFull] переконливо розмовляючи з [JOINER_nameFull] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;із очевидною доброзичливістю</li>
-		<li>circumstance_phrase-&gt;з міцним рукостисканням</li>
-		<li>circumstance_phrase-&gt;з усмішками всюди</li>
+		<li>tale_noun-&gt;[RECRUITER_nameDef] завербовує [JOINER_nameDef]</li>
+		<li>tale_noun-&gt;[JOINER_nameDef] вербує [RECRUITER_nameDef]</li>
+		<li>tale_noun-&gt;вербування [JOINER_nameDef]</li>
+		<li>image-&gt;[RECRUITER_nameFull] що вербує [JOINER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[RECRUITER_nameFull] вітає [JOINER_nameFull] як [JOINER_pronoun] стає колоністом [circumstance_group]</li>
+		<li>image-&gt;[RECRUITER_nameFull] переконує [JOINER_nameFull] [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;з очевидною доброзичливістю</li>
+		<li>circumstance_phrase-&gt;з сердечним рукостисканням</li>
+		<li>circumstance_phrase-&gt;з усмішками навколо</li>
 		<li>circumstance_phrase-&gt;перед усією колонією</li>
-		<li>circumstance_phrase-&gt;у в’язничній камері</li>
-		<li>desc_sentence-&gt;[JOINER_nameDef] киває, розуміючи.</li>
+		<li>circumstance_phrase-&gt;у тюремній камері</li>
+		<li>desc_sentence-&gt;[JOINER_nameDef] киває на знак згоди.</li>
 		<li>desc_sentence-&gt;[JOINER_nameDef] посміхається та встановлює зоровий контакт.</li>
 		<li>desc_sentence-&gt;[JOINER_nameDef] виглядає полегшено.</li>
-		<li>desc_sentence-&gt;[JOINER_nameDef] виглядає сподівально.</li>
+		<li>desc_sentence-&gt;[JOINER_nameDef] виглядає сподівано.</li>
 	</Recruited.rulePack.rulesStrings>
 	<SoldPrisoner.label>ув’язнений проданий</SoldPrisoner.label>
 	<SoldPrisoner.rulePack.rulesStrings>
-		<li>tale_noun-&gt;продаж [PRISONER_nameDef] торговцю</li>
+		<li>tale_noun-&gt;продаж [PRISONER_nameDef] торгівцю</li>
 		<li>tale_noun-&gt;[SELLER_nameDef] продаж [PRISONER_nameDef] як раба</li>
-		<li>tale_noun-&gt;[PRISONER_nameDef] продаж як раба [SELLER_nameDef]</li>
+		<li>tale_noun-&gt;[PRISONER_nameDef] бути проданим як раб [SELLER_nameDef]</li>
 		<li>image-&gt;[TRADER_nameFull] купівля [PRISONER_nameFull] у [SELLER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[SELLER_nameFull] продає [PRISONER_nameFull] [TRADER_nameFull] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;поки інші колоністи дивляться з осудом</li>
+		<li>image-&gt;[SELLER_nameFull] продаж [PRISONER_nameFull] [TRADER_nameFull] [circumstance_group]</li>
+		<li>circumstance_phrase-&gt; під здивованими поглядами інших поселенців</li>
 		<li>circumstance_phrase-&gt;поки [SELLER_nameDef] рахує [TRADER_possessive] гроші</li>
-		<li>circumstance_phrase-&gt;поки [PRISONER_nameDef] стогне сумно</li>
-		<li>circumstance_phrase-&gt;на превеликий жаль [PRISONER_nameDef]</li>
-		<li>desc_sentence-&gt;[TRADER_nameDef] посміхається дияволито.</li>
+		<li>circumstance_phrase-&gt;поки [PRISONER_nameDef] скаржиться стогоном</li>
+		<li>circumstance_phrase-&gt;на прикрість [PRISONER_nameDef]</li>
+		<li>desc_sentence-&gt;[TRADER_nameDef] злісно посміхається.</li>
 		<li>desc_sentence-&gt;[SELLER_nameDef] божевільно сміється.</li>
 		<li>desc_sentence-&gt;[SELLER_nameDef] неохоче передає [PRISONER_nameDef] торговцю.</li>
-		<li>desc_sentence-&gt;[PRISONER_nameDef] вперто дивиться на нового господаря [PRISONER_possessive].</li>
-		<li>desc_sentence-&gt;[TRADER_nameDef] тягне [PRISONER_nameDef] за [PRISONER_possessive] ланцюги.</li>
-		<li>desc_sentence-&gt;[PRISONER_nameDef] пильно дивиться на [SELLER_nameDef], плануючи [PRISONER_possessive] помсту.</li>
+		<li>desc_sentence-&gt;[PRISONER_nameDef] гнівно дивиться на нового господаря [PRISONER_possessive].</li>
+		<li>desc_sentence-&gt;[TRADER_nameDef] тягне [PRISONER_nameDef] за ланцюги [PRISONER_possessive].</li>
+		<li>desc_sentence-&gt;[PRISONER_nameDef] дивиться на [SELLER_nameDef], плануючи помсту [PRISONER_possessive].</li>
 		<li>desc_sentence-&gt;[PRISONER_nameDef] плаче.</li>
 		<li>desc_sentence-&gt;[PRISONER_nameDef] плює в обличчя [SELLER_nameDef].</li>
-		<li>desc_sentence-&gt;[PRISONER_nameDef] розтає на землі.</li>
-		<li>desc_sentence-&gt;[SELLER_nameDef] суне ланцюги [PRISONER_nameDef] у руки [TRADER_nameDef].</li>
-		<li>desc_sentence-&gt;У ситуації панує відчай.</li>
+		<li>desc_sentence-&gt;[PRISONER_nameDef] тане в землю.</li>
+		<li>desc_sentence-&gt;[SELLER_nameDef] встромляє ланцюги [PRISONER_nameDef] у руки [TRADER_nameDef].</li>
+		<li>desc_sentence-&gt; Атмосфера безнадійності наповнює ситуацію.</li>
 	</SoldPrisoner.rulePack.rulesStrings>
 	<TamedAnimal.label>приручена тварина</TamedAnimal.label>
 	<TamedAnimal.rulePack.rulesStrings>
-		<li>tale_noun-&gt;приручення [ANIMAL_nameDef] кимось [TAMER_nameDef]</li>
-		<li>tale_noun-&gt;[TAMER_nameDef]'s приручення [ANIMAL_nameDef]</li>
-		<li>image-&gt;[TAMER_nameFull] приручає [ANIMAL_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[TAMER_nameFull] пропонуючи шматочок їжі [ANIMAL_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[TAMER_nameFull] шепоче нервовому [ANIMAL_label] [circumstance_group]</li>
+		<li>tale_noun-&gt; приборкання [ANIMAL_nameDef] [TAMER_nameDef]</li>
+		<li>tale_noun-&gt;приручення [ANIMAL_nameDef] від [TAMER_nameDef]</li>
+		<li>image-&gt;[TAMER_nameFull] приборкає [ANIMAL_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[TAMER_nameFull] пропонує шматок їжі [ANIMAL_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[TAMER_nameFull] шепоче неспокійному [ANIMAL_label] [circumstance_group]</li>
 		<li>image-&gt;[TAMER_nameFull] заспокоює дику [ANIMAL_label] [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;з великою обережністю та увагою</li>
 		<li>circumstance_phrase-&gt;з посмішкою</li>
-		<li>circumstance_phrase-&gt;виснажений, але щасливий</li>
+		<li>circumstance_phrase-&gt;хоч і втомлений, але щасливий</li>
 		<li>desc_sentence-&gt;[ANIMAL_nameDef] гарчить агресивно.</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] виглядає сонним і п'яним від кохання.</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] здається, що він у якомусь гіпнотичному стані.</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] виглядає наляканим, але зацікавленим.</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] здається захопленим.</li>
-		<li>desc_sentence-&gt;[TAMER_nameDef] проявляє сильне почуття любові до [ANIMAL_nameDef].</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef] виглядає сонним і п’яним від кохання.</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef], здається, знаходиться в якомусь гіпнотичному стані.</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef], виглядає наляканим, але зацікавленим.</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef], виглядає захопленим.</li>
+		<li>desc_sentence-&gt;[TAMER_nameDef] виявляє сильне почуття любові до [ANIMAL_nameDef].</li>
 	</TamedAnimal.rulePack.rulesStrings>
 	<TradedWith.label>зіграв з кимось</TradedWith.label>
 	<TradedWith.rulePack.rulesStrings>
-		<li>tale_noun-&gt;обмін між [SELLER_nameFull] та [BUYER_nameFull]</li>
-		<li>image-&gt;[BUYER_nameFull] купує товари у [SELLER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[SELLER_nameFull] продає товари [BUYER_nameFull] [circumstance_group]</li>
+		<li>tale_noun-&gt; торгівля між [SELLER_nameFull] і [BUYER_nameFull]</li>
+		<li>image-&gt;[BUYER_nameFull] купівля товарів у [SELLER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[SELLER_nameFull] продаж товарів [BUYER_nameFull] [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;з жадібним наміром</li>
-		<li>circumstance_phrase-&gt;поки [SELLER_nameDef] посміхається [BUYER_shortNameDef]</li>
+		<li>circumstance_phrase-&gt;поки [SELLER_nameDef] усміхається [BUYER_shortNameDef]</li>
 		<li>desc_sentence-&gt;[BUYER_nameDef] оглядає товари [SELLER_nameDef].</li>
 		<li>desc_sentence-&gt;[SELLER_nameDef] розглядає предмет.</li>
 		<li>desc_sentence-&gt;[SELLER_nameDef] починає торгуватися.</li>
 		<li>desc_sentence-&gt;[BUYER_nameDef] сперечається з [SELLER_nameDef].</li>
-		<li>desc_sentence-&gt;[SELLER_nameDef] та [BUYER_nameDef] домовляються про ціну.</li>
-		<li>desc_sentence-&gt;[BUYER_nameDef] оплачує предмет.</li>
-		<li>desc_sentence-&gt;[SELLER_nameDef] рахує гроші [SELLER_possessive].</li>
-		<li>desc_sentence-&gt;[BUYER_nameDef] забирає [BUYER_possessive] товари.</li>
+		<li>desc_sentence-&gt;[SELLER_nameDef] і [BUYER_nameDef] домовляються про ціну.</li>
+		<li>desc_sentence-&gt;[BUYER_nameDef] сплачує за товар.</li>
+		<li>desc_sentence-&gt;[SELLER_nameDef] рахує [SELLER_possessive] гроші.</li>
+		<li>desc_sentence-&gt;[BUYER_nameDef] бере [BUYER_possessive] товари.</li>
 	</TradedWith.rulePack.rulesStrings>
 	<TrainedAnimal.label>тварина навчається</TrainedAnimal.label>
 	<TrainedAnimal.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[TRAINER_nameDef] тренування [ANIMAL_nameDef]</li>
+		<li>tale_noun-&gt;[TRAINER_nameDef] навчає [ANIMAL_nameDef]</li>
 		<li>tale_noun-&gt;навчання [ANIMAL_nameDef]</li>
 		<li>tale_noun-&gt;навчання [ANIMAL_nameDef] від [TRAINER_nameDef]</li>
 		<li>image-&gt;[TRAINER_nameFull] [train_syn] [ANIMAL_nameFull] у [TRAINABLE_label] [circumstance_group]</li>
-		<li>image-&gt;[TRAINER_nameFull] навчати [TRAINABLE_label] [ANIMAL_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[TRAINER_nameFull] практикувати [TRAINABLE_label] з [ANIMAL_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[TRAINER_nameFull] викладає [TRAINABLE_label] для [ANIMAL_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[TRAINER_nameFull] практикує [TRAINABLE_label] з [ANIMAL_nameFull] [circumstance_group]</li>
+		<li>train_syn-&gt;навчання</li>
 		<li>train_syn-&gt;тренування</li>
-		<li>train_syn-&gt;дроблення</li>
 		<li>train_syn-&gt;коучинг</li>
-		<li>train_syn-&gt;догматизація</li>
+		<li>train_syn-&gt;інструктування</li>
 		<li>train_syn-&gt;освіта</li>
-		<li>circumstance_phrase-&gt;поки інші дивляться</li>
-		<li>circumstance_phrase-&gt;поки дикі [Animal] дивляться з огидою</li>
-		<li>circumstance_phrase-&gt; як [ANIMAL_nameDef] згадує про простіші дні, коли [ANIMAL_pronoun] був дикуном</li>
-		<li>circumstance_phrase-&gt; як [TRAINER_nameDef] думає про обід</li>
-		<li>circumstance_phrase-&gt; як інші колоністи виконують реальну роботу</li>
-		<li>desc_sentence-&gt;[TRAINER_nameDef] проявляє задоволення.</li>
+		<li>circumstance_phrase-&gt;поки інші спостерігають</li>
+		<li>circumstance_phrase-&gt;поки дикі [Animal] спостерігають із огидою</li>
+		<li>circumstance_phrase-&gt;як [ANIMAL_nameDef] згадує про простіші дні, коли [ANIMAL_pronoun] був дикою твариною</li>
+		<li>circumstance_phrase-&gt;як [TRAINER_nameDef] думає про обід</li>
+		<li>circumstance_phrase-&gt;як інші колоністи справді працюють</li>
+		<li>desc_sentence-&gt;[TRAINER_nameDef] показує задоволення.</li>
 		<li>desc_sentence-&gt;[TRAINER_nameDef] посміхається.</li>
 		<li>desc_sentence-&gt;[TRAINER_nameDef] виглядає нудьгуючим.</li>
-		<li>desc_sentence-&gt;[TRAINER_nameDef] загрожуюче розмахуючи [TRAINER_possessive] кулаком.</li>
-		<li>desc_sentence-&gt;[TRAINER_nameDef] морщить [TRAINER_possessive] лоб у концентрації.</li>
+		<li>desc_sentence-&gt;[TRAINER_nameDef] загрожуюче розмахуючи кулаком [TRAINER_possessive].</li>
+		<li>desc_sentence-&gt;[TRAINER_nameDef] is wrinkling [TRAINER_possessive] brow in concentration.</li>
 		<li>desc_sentence-&gt;[ANIMAL_nameDef] виглядає здивованим.</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] тримає зброю в [ANIMAL_possessive] роті.</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef] тримає зброю у роті [ANIMAL_possessive].</li>
 		<li>desc_sentence-&gt;[ANIMAL_nameDef] видає напружені стогінні звуки.</li>
-		<li>desc_sentence-&gt;[TRAINER_nameDef] трясе [TRAINER_possessive] головою від роздратування.</li>
+		<li>desc_sentence-&gt;[TRAINER_nameDef] трясе головою від роздратування [TRAINER_possessive].</li>
 		<li>desc_sentence-&gt;[ANIMAL_nameDef] тремтить від страху.</li>
 		<li>desc_sentence-&gt;[ANIMAL_nameDef] здається, перетворюється на [Vegetable].</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] представлений як купа електроінструментів.</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef] зображений як купа електроінструментів.</li>
 		<li>desc_sentence-&gt;[ANIMAL_nameDef] на половину [Color] і на половину [Color].</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] вкритий лускою.</li>
-		<li>desc_sentence-&gt;[TRAINER_nameDef] зображений з [Quantity_adjphrase] руками.</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef] покритий лускою.</li>
+		<li>desc_sentence-&gt;[TRAINER_nameDef] зображений із [Quantity_adjphrase] руками.</li>
 		<li>desc_sentence-&gt;[TRAINER_nameDef] перетворюється на [ANIMAL_definite].</li>
 	</TrainedAnimal.rulePack.rulesStrings>
 </LanguageData>

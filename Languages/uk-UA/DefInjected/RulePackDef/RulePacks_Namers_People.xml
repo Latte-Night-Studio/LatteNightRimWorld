@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<EmpireNameUtility.rulePack.rulesFiles>
-		<li>ImperialNameFirstMale-&gt;Імена/Імперські_Чоловічі_Імена</li>
-		<li>ImperialNameFirstFemale-&gt;Імена/Імперські_Жіночі_Імена</li>
-		<li>ImperialNameLast-&gt;Імена/Імперські_Прізвища</li>
+		<li>ImperialNameFirstMale-&gt;Names/Imperial_First_Male</li>
+		<li>ImperialNameFirstFemale-&gt;Names/Imperial_First_Female</li>
+		<li>ImperialNameLast-&gt;Names/Imperial_Last</li>
 	</EmpireNameUtility.rulePack.rulesFiles>
 	<EmpireNameUtility.rulePack.rulesStrings>
 		<li>WordImperial(p=4)-&gt;[SylB][SylB]</li>

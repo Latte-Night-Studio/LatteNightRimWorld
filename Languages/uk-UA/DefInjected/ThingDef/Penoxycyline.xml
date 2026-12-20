@@ -3,5 +3,5 @@
 	<Penoxycyline.label>пеноксицилін</Penoxycyline.label>
 	<Penoxycyline.description>Ліки для запобігання інфекціям до того, як вони почнуть розвиватися. Блокує малярію, сонну хворобу, чуму. Потрібно приймати кожні п’ять днів, щоб залишатися ефективним.\n\nЦі ліки лише запобігають новим інфекціям. Вони не лікують вже наявні інфекції — навіть ті, що ще не виявлені.</Penoxycyline.description>
 	<Penoxycyline.ingestible.ingestCommandString>Візьміть {0}</Penoxycyline.ingestible.ingestCommandString>
-	<Penoxycyline.ingestible.ingestReportString>Взяття {0}.</Penoxycyline.ingestible.ingestReportString>
+	<Penoxycyline.ingestible.ingestReportString>Взявши {0}.</Penoxycyline.ingestible.ingestReportString>
 </LanguageData>

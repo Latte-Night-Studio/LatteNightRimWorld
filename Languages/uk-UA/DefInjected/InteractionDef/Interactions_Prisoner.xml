@@ -42,7 +42,7 @@
 		<li>r_logentry-&gt;[INITIATOR_nameDef] попросив [RECIPIENT_nameDef] приєднатися.</li>
 		<li>r_logentry-&gt;[INITIATOR_nameDef] пообіцяв [goodthing] [RECIPIENT_nameDef], і попросив [RECIPIENT_objective] приєднатися.</li>
 		<li>goodthing(p=15)-&gt;[ConceptPositive]</li>
-		<li>goodthing-&gt;безкоштовний, свіжий [Vegetable]s</li>
+		<li>goodthing-&gt;безкоштовний, свіжий [Vegetable]</li>
 	</RecruitAttempt.logRulesInitiator.rulesStrings>
 	<SparkJailbreak.label>іскра втечі</SparkJailbreak.label>
 	<SparkJailbreak.logRulesInitiator.rulesStrings>

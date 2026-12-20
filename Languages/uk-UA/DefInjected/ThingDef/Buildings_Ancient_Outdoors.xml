@@ -5,7 +5,7 @@
 	<AncientAPC.label>давній зруйнований БТР</AncientAPC.label>
 	<AncientAPC.description>Залишки стародавнього броньованого транспортера військ, який був знищений якоюсь важкою зброєю. Усі корисні компоненти були розграбовані або зіпсовані давно.</AncientAPC.description>
 	<AncientATM.label>давній банкомат</AncientATM.label>
-	<AncientATM.description>Стародавній банкомат. Побитий і заржавілий, зараз він абсолютно марний.\n\nСкладно сказати, як він тут опинився.</AncientATM.description>
+	<AncientATM.description>Стародавній банкомат. Побитий і заржавілий, зараз він абсолютно марний.\n\nЯк він тут опинився, важко сказати.</AncientATM.description>
 	<AncientDropshipEngine.label>давній двигун десантного корабля</AncientDropshipEngine.label>
 	<AncientDropshipEngine.description>Стародавній двигун десантного корабля. Ймовірно, він зійшов з військового транспортного засобу для військ. Його делікатні внутрішні частини заржавіли до стану марності, а цінні деталі були викрадені ще давно.</AncientDropshipEngine.description>
 	<AncientFence.label>стародавній паркан</AncientFence.label>
@@ -13,7 +13,7 @@
 	<AncientGiantWheel.label>давнє велике колесо</AncientGiantWheel.label>
 	<AncientGiantWheel.description>Велике колесо, яке відокремилося від великого транспортного засобу багато років тому. Гума розпалася, а метал зігнувся й заржавів.</AncientGiantWheel.description>
 	<AncientHydrant.label>стародавній гідрант</AncientHydrant.label>
-	<AncientHydrant.description>Стародавній гідрант. Сильно заржавілий, він тепер повністю непридатний.\n\nСказати, як він тут опинився, важко.</AncientHydrant.description>
+	<AncientHydrant.description>Стародавній гідрант. Сильно заржавілий, він тепер повністю непридатний.\n\nВажко сказати, як він сюди потрапив.</AncientHydrant.description>
 	<AncientJetEngine.label>давній реактивний двигун</AncientJetEngine.label>
 	<AncientJetEngine.description>Стародавній реактивний двигун, ймовірно відокремлений від великого літака. Його делікатні внутрішні частини заржавіли до стану марності, а цінні деталі були викрадені ще давно.</AncientJetEngine.description>
 	<AncientLargeContainer.label>стародавній контейнер</AncientLargeContainer.label>

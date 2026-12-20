@@ -2,12 +2,12 @@
 <LanguageData>
 	<Namer_Novel.rulePack.rulesStrings>
 		<li>title(p=3)-&gt;[titleNaked]</li>
-		<li>title-&gt;[ANYPAWN_nameIndef]'s [titleNaked]</li>
-		<li>title-&gt;[Character]'s [story]</li>
-		<li>title-&gt;[Character]'s [objectAny]</li>
+		<li>title-&gt;[ANYPAWN_possessive] [titleNaked]</li>
+		<li>title-&gt;[story] [Character]</li>
+		<li>title-&gt;[objectAny] [Character]</li>
 		<li>title-&gt;[Character] [linkagePlace] [place]</li>
-		<li>title-&gt;The [adjective] [Character]</li>
-		<li>title-&gt;The [adjective] [objectAny]</li>
+		<li>title-&gt;[adjective] [Character]</li>
+		<li>title-&gt;[adjective] [objectAny]</li>
 		<li>titleNaked-&gt;[ConceptAny]</li>
 		<li>titleNaked-&gt;[adjective] [ConceptAny]</li>
 		<li>titleNaked-&gt;[ConceptAny] [linkage] [ConceptAny]</li>
@@ -273,15 +273,15 @@
 		<li>titleTwoSubjects-&gt;Вступ до [subjectsTuple]</li>
 		<li>titleTwoSubjects-&gt;Аналіз [subjectsTuple]</li>
 		<li>maybe_authored_title-&gt;[author_gen]</li>
-		<li>author_gen-&gt;[ANYPAWN_nameIndef]'s Дослідження</li>
-		<li>author_gen-&gt;[ANYPAWN_nameIndef]'s Нотатки</li>
-		<li>author_gen-&gt;[ANYPAWN_nameIndef]'s Семінари</li>
+		<li>author_gen-&gt;[ANYPAWN_possessive] Дослідження</li>
+		<li>author_gen-&gt;[ANYPAWN_possessive] Нотатки</li>
+		<li>author_gen-&gt;[ANYPAWN_possessive] Семінари</li>
 		<li>maybe_authored_title(length_subject_primary[less_than]20,p=2)-&gt;[authored_title_gen]</li>
 		<li>maybe_authored_title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[authored_title_gen_two]</li>
-		<li>authored_title_gen-&gt;[ANYPAWN_nameIndef]'s Посібник до [subject_primary]</li>
-		<li>authored_title_gen-&gt;[ANYPAWN_nameIndef]'s Вступ до [subject_primary]</li>
-		<li>authored_title_gen_two-&gt;[ANYPAWN_nameIndef]'s Посібник з [subjectsTuple]</li>
-		<li>authored_title_gen_two-&gt;[ANYPAWN_nameIndef]'s Вступ до [subjectsTuple]</li>
+		<li>authored_title_gen-&gt;[ANYPAWN_possessive] Посібник до [subject_primary]</li>
+		<li>authored_title_gen-&gt;[ANYPAWN_possessive] Вступ до [subject_primary]</li>
+		<li>authored_title_gen_two-&gt;[ANYPAWN_possessive] Посібник з [subjectsTuple]</li>
+		<li>authored_title_gen_two-&gt;[ANYPAWN_possessive] Вступ до [subjectsTuple]</li>
 		<li>subjectsTuple(has_subject_secondary==true,p=2)-&gt;[subject_primary] та [subject_secondary]</li>
 		<li>subjectsTuple(has_subject_secondary==true)-&gt;[subject_secondary] та [randTheme]</li>
 		<li>subjectsTuple-&gt;[subject_primary] та [randTheme]</li>
@@ -350,19 +350,19 @@
 		<li>titleBasic-&gt;Секрети [subject_primary]</li>
 		<li>titleBasic-&gt;Оволодіння [subject_primary]</li>
 		<li>titleBasic-&gt;Глибоке вивчення [subject_primary]</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Дослідження</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s [randAdjective] Дослідження</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Щоденник</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Хроніки</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Мемуари</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Журнал</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Роздуми</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Пригоди</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Роздуми</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Дослідження</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Свідчення</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Одісея</li>
-		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_nameIndef]'s Подорож</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Дослідження</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] [randAdjective] Дослідження</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Щоденник</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Хроніки</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Мемуари</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Журнал</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Роздуми</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Пригоди</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Роздуми</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Дослідження</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Свідчення</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Одісея</li>
+		<li>titleAuthoredNoSubject-&gt;[ANYPAWN_possessive] Подорож</li>
 		<li>titleAuthoredNoSubject-&gt;Життя [ANYPAWN_nameIndef]</li>
 		<li>titleAuthoredNoSubject-&gt;Історія [ANYPAWN_nameIndef]</li>
 		<li>titleAuthoredNoSubject-&gt;Спадщина [ANYPAWN_nameIndef]</li>
@@ -374,35 +374,35 @@
 		<li>titleAuthoredNoSubject-&gt;Хроніки [ANYPAWN_nameIndef]</li>
 		<li>titleAuthoredNoSubject-&gt;Мемуари [ANYPAWN_nameIndef]</li>
 		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef] про [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Довідник з [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Вступ до [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Довідник з [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Вступ до [subject_primary]</li>
 		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef] Досліджує [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Погляди на [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Посібник з [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Перспективи на [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Керівництво для [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Аналіз [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Підхід до [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Відкриття в [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Роздуми про [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Дослідження [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Розслідування щодо [subject_primary]</li>
-		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef]'s Дослідження на тему [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Погляди на [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Посібник з [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Перспективи на [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Керівництво для [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Аналіз [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Підхід до [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Відкриття в [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Роздуми про [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Дослідження [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Розслідування щодо [subject_primary]</li>
+		<li>titleAuthoredOneSubject-&gt;[ANYPAWN_possessive] Дослідження на тему [subject_primary]</li>
 		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef] про [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Посібник з [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Вступ до [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Посібник з [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Вступ до [subjectsTuple]</li>
 		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef] Досліджує [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Погляди на [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Посібник з [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Перспективи щодо [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Довідник для [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Аналіз [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Підхід до [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Відкриття в [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Роздуми про [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Дослідження [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Розслідування [subjectsTuple]</li>
-		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef]'s Дослідження з [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Погляди на [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Посібник з [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Перспективи щодо [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Довідник для [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Аналіз [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Підхід до [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Відкриття в [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Роздуми про [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Дослідження [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Розслідування [subjectsTuple]</li>
+		<li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_possessive] Дослідження з [subjectsTuple]</li>
 		<li>titleBasicTwoSubjects-&gt;[subjectsTuple]</li>
 		<li>titleBasicTwoSubjects-&gt;Вступ до [subjectsTuple]</li>
 		<li>titleBasicTwoSubjects-&gt;Найкраще з [subjectsTuple]</li>

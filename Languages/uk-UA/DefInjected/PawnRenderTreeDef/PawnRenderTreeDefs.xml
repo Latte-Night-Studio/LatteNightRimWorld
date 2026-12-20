@@ -1,16 +1,29 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+	<Animal.root.debugLabel>Корінь</Animal.root.debugLabel>
+	<Animal.root.children.0.debugLabel>Тіло</Animal.root.children.0.debugLabel>
+	<Animal.root.children.0.children.0.debugLabel>Рани</Animal.root.children.0.children.0.debugLabel>
+	<Animal.root.children.0.children.1.debugLabel>Поклажа</Animal.root.children.0.children.1.debugLabel>
+	<Animal.root.children.0.children.2.debugLabel>Пожежогасна піна</Animal.root.children.0.children.2.debugLabel>
 	<Animal.root.children.1.debugLabel>Перенесена річ</Animal.root.children.1.debugLabel>
-	<Humanlike.root.children.0.children.0.debugLabel>Татуювання на тілі</Humanlike.root.children.0.children.0.debugLabel>
-	<Humanlike.root.children.0.children.1.debugLabel>Рани - пре одяг</Humanlike.root.children.0.children.1.debugLabel>
-	<Humanlike.root.children.0.children.2.debugLabel>Дитяче сповивання</Humanlike.root.children.0.children.2.debugLabel>
-	<Humanlike.root.children.0.children.3.debugLabel>Корінь одягу</Humanlike.root.children.0.children.3.debugLabel>
-	<Humanlike.root.children.0.children.4.debugLabel>Рани - поштовий одяг</Humanlike.root.children.0.children.4.debugLabel>
-	<Humanlike.root.children.1.debugLabel>Кукса голови</Humanlike.root.children.1.debugLabel>
-	<Humanlike.root.children.2.children.0.debugLabel>Татуювання на голові</Humanlike.root.children.2.children.0.debugLabel>
-	<Humanlike.root.children.2.children.3.debugLabel>Рани голови</Humanlike.root.children.2.children.3.debugLabel>
-	<Humanlike.root.children.2.children.4.debugLabel>Корінь одягу</Humanlike.root.children.2.children.4.debugLabel>
-	<Humanlike.root.children.2.children.6.debugLabel>Накладення стану</Humanlike.root.children.2.children.6.debugLabel>
-	<Humanlike.root.children.3.debugLabel>Зброя/речі</Humanlike.root.children.3.debugLabel>
-	<Misc.root.children.1.debugLabel>Зброя/речі</Misc.root.children.1.debugLabel>
+	<Humanlike.root.debugLabel>Корінь</Humanlike.root.debugLabel>
+	<Humanlike.root.children.0.debugLabel>Тіло</Humanlike.root.children.0.debugLabel>
+	<Humanlike.root.children.0.children.0.debugLabel>Рани до одягу</Humanlike.root.children.0.children.0.debugLabel>
+	<Humanlike.root.children.0.children.1.debugLabel>Корінь одягу</Humanlike.root.children.0.children.1.debugLabel>
+	<Humanlike.root.children.0.children.2.debugLabel>Рани після одягу</Humanlike.root.children.0.children.2.debugLabel>
+	<Humanlike.root.children.0.children.3.debugLabel>Пожежогасна піна</Humanlike.root.children.0.children.3.debugLabel>
+	<Humanlike.root.children.1.debugLabel>Обрубок голови</Humanlike.root.children.1.debugLabel>
+	<Humanlike.root.children.2.debugLabel>Голова</Humanlike.root.children.2.debugLabel>
+	<Humanlike.root.children.2.children.0.debugLabel>Борода</Humanlike.root.children.2.children.0.debugLabel>
+	<Humanlike.root.children.2.children.1.debugLabel>Волосся</Humanlike.root.children.2.children.1.debugLabel>
+	<Humanlike.root.children.2.children.2.debugLabel>Рани голови</Humanlike.root.children.2.children.2.debugLabel>
+	<Humanlike.root.children.2.children.3.debugLabel>Корінь одягу</Humanlike.root.children.2.children.3.debugLabel>
+	<Humanlike.root.children.2.children.4.debugLabel>Пожежогасна піна</Humanlike.root.children.2.children.4.debugLabel>
+	<Humanlike.root.children.2.children.5.debugLabel>Накладення стану</Humanlike.root.children.2.children.5.debugLabel>
+	<Humanlike.root.children.3.debugLabel>Зброя/перенесена річ</Humanlike.root.children.3.debugLabel>
+	<Misc.root.debugLabel>Корінь</Misc.root.debugLabel>
+	<Misc.root.children.0.debugLabel>Тіло</Misc.root.children.0.debugLabel>
+	<Misc.root.children.0.children.0.debugLabel>Рани</Misc.root.children.0.children.0.debugLabel>
+	<Misc.root.children.0.children.1.debugLabel>Пожежогасна піна</Misc.root.children.0.children.1.debugLabel>
+	<Misc.root.children.1.debugLabel>Зброя/перенесена річ</Misc.root.children.1.debugLabel>
 </LanguageData>

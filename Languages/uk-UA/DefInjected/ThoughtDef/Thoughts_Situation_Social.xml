@@ -8,9 +8,9 @@
 	<BodyPuristDisgust.stages.body_purist_disgust-2.label>огидь щодо тілесної чистоти</BodyPuristDisgust.stages.body_purist_disgust-2.label>
 	<BodyPuristDisgust.stages.body_purist_disgust-3.label>огидь щодо тілесної чистоти</BodyPuristDisgust.stages.body_purist_disgust-3.label>
 	<BodyPuristDisgust.stages.body_purist_disgust-4.label>огидь щодо тілесної чистоти</BodyPuristDisgust.stages.body_purist_disgust-4.label>
-	<BondedAnimalMaster.stages.s_master.label>{0}'s майстер</BondedAnimalMaster.stages.s_master.label>
+	<BondedAnimalMaster.stages.s_master.label>господар {0}</BondedAnimalMaster.stages.s_master.label>
 	<BondedAnimalMaster.stages.s_master.description>Перебування поруч із моїм зв'язаним тваринним змушує мене почуватись краще.</BondedAnimalMaster.stages.s_master.description>
-	<BondedAnimalMaster.stages.master_of.label>володар {0}</BondedAnimalMaster.stages.master_of.label>
+	<BondedAnimalMaster.stages.master_of.label>господар {0}</BondedAnimalMaster.stages.master_of.label>
 	<BondedAnimalMaster.stages.master_of.description>Перебування поруч із моїми зв'язаними тваринами змушує мене почуватись краще.</BondedAnimalMaster.stages.master_of.description>
 	<ChemicalInterestVsTeetotaler.stages.chemical_interest_vs_teetotaler.label>хімічний інтерес проти тверезника</ChemicalInterestVsTeetotaler.stages.chemical_interest_vs_teetotaler.label>
 	<CreepyBreathing.stages.creepy_breathing.label>моторошне дихання</CreepyBreathing.stages.creepy_breathing.label>
@@ -23,11 +23,11 @@
 	<KilledColonist.stages.killed_colonist.label>вбив колоніста</KilledColonist.stages.killed_colonist.label>
 	<KilledColonyAnimal.stages.killed_colony_animal.label>вбив колонійну тварину</KilledColonyAnimal.stages.killed_colony_animal.label>
 	<Man.stages.man.label>людина</Man.stages.man.label>
-	<NotBondedAnimalMaster.stages.not_s_master.label>не є {0} володарем</NotBondedAnimalMaster.stages.not_s_master.label>
+	<NotBondedAnimalMaster.stages.not_s_master.label>не {0}'s господар</NotBondedAnimalMaster.stages.not_s_master.label>
 	<NotBondedAnimalMaster.stages.not_s_master.description>Я повинен бути зі своїм зв'язаним тваринним.</NotBondedAnimalMaster.stages.not_s_master.description>
-	<NotBondedAnimalMaster.stages.not_master_of.label>не володар {0}</NotBondedAnimalMaster.stages.not_master_of.label>
+	<NotBondedAnimalMaster.stages.not_master_of.label>не господар {0}</NotBondedAnimalMaster.stages.not_master_of.label>
 	<NotBondedAnimalMaster.stages.not_master_of.description>Я повинен бути зі своїми зв'язаними тваринами.</NotBondedAnimalMaster.stages.not_master_of.description>
-	<OpinionOfMyLover.stages.opinion_of_my.label>думка про мій {0} {1}</OpinionOfMyLover.stages.opinion_of_my.label>
+	<OpinionOfMyLover.stages.opinion_of_my.label>думка мого {0} {1}</OpinionOfMyLover.stages.opinion_of_my.label>
 	<OpinionOfMyLover.stages.opinion_of_my.description>Бути з ними змушує мене відчувати це.</OpinionOfMyLover.stages.opinion_of_my.description>
 	<Pretty.stages.physically_appealing.label>фізично привабливий</Pretty.stages.physically_appealing.label>
 	<Pretty.stages.physically_stunning.label>фізично приголомшливий</Pretty.stages.physically_stunning.label>

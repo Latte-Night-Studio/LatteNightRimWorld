@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<SeedGenerator.rulePack.rulesFiles>
-		<li>businessname-&gt;Імена/Бізнес</li>
-		<li>businesstype-&gt;Слова/Іменники/Типи бізнесу</li>
+		<li>businessname-&gt;Names/Business</li>
+		<li>businesstype-&gt;Words/Nouns/BusinessTypes</li>
 	</SeedGenerator.rulePack.rulesFiles>
 	<SeedGenerator.rulePack.rulesStrings>
 		<li>r_seed(p=3)-&gt;[NamePerson]</li>

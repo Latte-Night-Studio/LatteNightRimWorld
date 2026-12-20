@@ -1,11 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<Apparel_ArmorRecon.label>розвідувальної броні</Apparel_ArmorRecon.label>
-	<Apparel_ArmorRecon.description>Костюм легкої частково підсиленої броні, призначений для забезпечення швидкого руху. Легкі плетені пластини з плостилю блокують атаки, не обмежуючи рухливість, а нейро-меметичні помічники в нижній частині тіла дозволяють людині носити броню й легко рухатися.\n\nПодібна броня часто використовується імперськими розвідувальними військами та поліцією світу-блиску.</Apparel_ArmorRecon.description>
+	<Apparel_ArmorRecon.description>Костюм легких частково енергозабезпечених обладунків, розроблений для швидкого руху. Легкі плстілеві пластини блокують атаки, не обмежуючи рухливість, а нейро-меметичні помічники в нижній частині тіла дозволяють людині носити обладунок і при цьому легко рухатися.\n\nПодібний обладунок часто використовується імперськими розвідувальними військами та поліційними силами світів-гліттерів.</Apparel_ArmorRecon.description>
 	<Apparel_BasicShirt.label>Футболка</Apparel_BasicShirt.label>
 	<Apparel_BasicShirt.description>Проста футболка.</Apparel_BasicShirt.description>
-	<Apparel_Cape.label>плащ</Apparel_Cape.label>
-	<Apparel_Cape.description>Довгий плащ елегантного дизайну. Він висить з одного боку тулуба.</Apparel_Cape.description>
 	<Apparel_CollarShirt.label>сорочка на ґудзиках</Apparel_CollarShirt.label>
 	<Apparel_CollarShirt.description>Приємна на вигляд сорочка з комірцем і ґудзиками.</Apparel_CollarShirt.description>
 	<Apparel_Duster.label>пилосос</Apparel_Duster.label>
@@ -25,7 +23,7 @@
 	<Apparel_PlateArmor.label>пластина броня</Apparel_PlateArmor.label>
 	<Apparel_PlateArmor.description>Накладені один на одного суцільні броньовані пластини, що покривають усе тіло від шиї до ніг.</Apparel_PlateArmor.description>
 	<Apparel_PowerArmor.label>морська броня</Apparel_PowerArmor.label>
-	<Apparel_PowerArmor.description>Костюм силової броні. Шаруваті пластилеві плетені пластини дуже ефективні у відбитті атак, з небагатьма уразливими ділянками в суглобах. Нейро-меметичні асистори дозволяють людині носити броню і при цьому рухатися легко.\n\nПодібна броня часто використовується космічними маринцями для швидких вторгнень.</Apparel_PowerArmor.description>
+	<Apparel_PowerArmor.description>Костюм силової броні. Шаруваті пластилеві плетені пластини дуже ефективні у відбитті атак, з небагатьма уразливими ділянками в суглобах. Нейро-меметичні асистори дозволяють людині носити броню і при цьому рухатися легко.\n\nБроня такого типу часто використовується космічними марінами швидкого вторгнення.</Apparel_PowerArmor.description>
 	<Apparel_Robe.label>халат</Apparel_Robe.label>
 	<Apparel_Robe.description>Довга, струмлива роба без капюшона.</Apparel_Robe.description>
 	<Apparel_TribalA.label>племінний одяг</Apparel_TribalA.label>

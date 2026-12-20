@@ -42,7 +42,7 @@
 		<li>r_logentry(p=0.1)-&gt;[damage_source] [RECIPIENT_nameDef].</li>
 	</DamageEvent_Include.rulePack.rulesStrings>
 	<DamageEvent_PowerBeam.rulePack.rulesStrings>
-		<li>damage_source-&gt;§Відкрило[sky]ся на</li>
+		<li>damage_source-&gt;Відкрило[sky]ся на</li>
 		<li>damage_source-&gt;Спрямований промінь неймовірного[power] [damaged_past]</li>
 		<li>damage_source-&gt;Стовп[light] [damaged_past]</li>
 		<li>sky-&gt;небо</li>
@@ -57,7 +57,7 @@
 		<li>light(p=0.2)-&gt;світіння</li>
 	</DamageEvent_PowerBeam.rulePack.rulesStrings>
 	<DamageEvent_Tornado.rulePack.rulesStrings>
-		<li>damage_source-&gt;A [spiraling]торнадо[enveloped]</li>
+		<li>damage_source-&gt;[spiraling]торнадо[enveloped]</li>
 		<li>destroyed_present(p=3)-&gt;відірваний</li>
 		<li>spiraling-&gt;закручування</li>
 		<li>spiraling-&gt;крутіння</li>
@@ -71,7 +71,7 @@
 		<li>damage_source-&gt;[spiketrap] заколов</li>
 		<li>damage_source-&gt;[spiketrap] вдарив</li>
 		<li>damage_source-&gt;[spiketrap] кинув у</li>
-		<li>spiketrap(p=3)-&gt;a пастка зі шипами</li>
+		<li>spiketrap(p=3)-&gt;пастка зі шипами</li>
 		<li>spiketrap(p=3)-&gt; пастка зі шипами</li>
 		<li>spiketrap-&gt;шипи</li>
 		<li>spiketrap-&gt;гостра пастка</li>

@@ -46,12 +46,12 @@
 	<Combat_MeleeIncludes.rulePack.rulesStrings>
 		<li>r_logentry-&gt;[action], [result].</li>
 		<li>r_logentry(priority=-10)-&gt;[action].</li>
-		<li>implement(IMPLEMENTOWNER_type==weapon,p=2)-&gt;[INITIATOR_possessive] [WEAPON_label]'s [TOOL_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==weapon,p=2)-&gt;[INITIATOR_possessive] [TOOL_label] [WEAPON_label]</li>
 		<li>implement(IMPLEMENTOWNER_type==weapon,p=1)-&gt;[INITIATOR_possessive] [WEAPON_label]</li>
-		<li>implement(IMPLEMENTOWNER_type==weapon,p=1)-&gt;a [WEAPON_label]'s [TOOL_label]</li>
-		<li>implement(IMPLEMENTOWNER_type==weapon,p=0.5)-&gt;a [WEAPON_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==weapon,p=1)-&gt;[TOOL_label] [WEAPON_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==weapon,p=0.5)-&gt;[WEAPON_label]</li>
 		<li>implement(IMPLEMENTOWNER_type==bodypart,p=2)-&gt;[INITIATOR_possessive] [TOOL_label]</li>
-		<li>implement(IMPLEMENTOWNER_type==hediff,p=2)-&gt;[INITIATOR_possessive] [WEAPON_label]'s [TOOL_label]</li>
+		<li>implement(IMPLEMENTOWNER_type==hediff,p=2)-&gt;[INITIATOR_possessive] [TOOL_label] [WEAPON_label]</li>
 		<li>implement(IMPLEMENTOWNER_type==hediff,p=1)-&gt;[INITIATOR_possessive] [WEAPON_label]</li>
 		<li>implement(IMPLEMENTOWNER_type==hediff,p=1)-&gt;[INITIATOR_possessive] [TOOL_label]</li>
 		<li>targetlist(recipient_part_count==1)-&gt;[recipient_part0_label]</li>

@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { polishLine } from './polish.mjs';
 
 // Writes Languages/uk-UA from translation-output.json.
 // The output is grouped by the source file recorded in each unit.
@@ -11,6 +12,7 @@ const outputPath = path.join(root, 'translation-output.json');
 const workPath = path.join(root, 'translation-work.json');
 const overridesPath = path.join(scriptDir, 'translation-overrides.json');
 const keyOverridesPath = path.join(scriptDir, 'translation-key-overrides.json');
+const exclusionsPath = path.join(scriptDir, 'translation-exclusions.json');
 const langDir = path.join(root, 'Languages', 'uk-UA');
 
 if (!fs.existsSync(outputPath)) {
@@ -36,6 +38,17 @@ const overrides = JSON.parse(stripBom(fs.readFileSync(overridesPath, 'utf8')));
 const keyOverrides = fs.existsSync(keyOverridesPath)
   ? JSON.parse(stripBom(fs.readFileSync(keyOverridesPath, 'utf8')))
   : {};
+// Entries from the official translation pack that reference defs or list
+// elements removed in RimWorld 1.7. Keep them out of the emitted language.
+const exclusions = new Set(
+  (fs.existsSync(exclusionsPath)
+    ? JSON.parse(stripBom(fs.readFileSync(exclusionsPath, 'utf8')))
+    : []
+  ).map((id) => id.replace(/\\/g, '/')),
+);
+function isExcluded(unit) {
+  return exclusions.has(unit.file.replace(/\\/g, '/') + '#' + unit.key);
+}
 const sourceQueues = new Map();
 for (const unit of work.units) {
   const id = unit.file + '\u0000' + unit.key;
@@ -47,6 +60,15 @@ for (const unit of output.units) {
   const queue = sourceQueues.get(unit.file + '\u0000' + unit.key);
   const sources = queue && queue.length > 0 ? queue.shift() : null;
   if (!sources || sources.length !== unit.lines.length) continue;
+  if (/\.rulePack\.rulesFiles$/.test(unit.key)) {
+    for (let i = 0; i < unit.lines.length; i++) {
+      if (unit.lines[i] !== sources[i]) {
+        unit.lines[i] = sources[i];
+        appliedOverrides++;
+      }
+    }
+    continue;
+  }
   const keyValue = keyOverrides[unit.file + '#' + unit.key];
   for (let i = 0; i < unit.lines.length; i++) {
     const specific = Array.isArray(keyValue) ? keyValue[i] : (unit.lines.length === 1 ? keyValue : undefined);
@@ -58,8 +80,17 @@ for (const unit of output.units) {
   }
 }
 
-function escapeXml(text) {
-  return String(text)
+function escapeXmlRaw(text) {
+  return text
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g, '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function escapeXml(text, raw = false) {
+  if (raw) return escapeXmlRaw(text);
+  return polishLine(text)
     .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g, '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
@@ -68,6 +99,7 @@ function escapeXml(text) {
 
 const files = new Map();
 for (const unit of output.units) {
+  if (isExcluded(unit)) continue;
   if (!files.has(unit.file)) files.set(unit.file, []);
   files.get(unit.file).push(unit);
 }
@@ -81,15 +113,16 @@ for (const [file, units] of files) {
   lines.push('<?xml version="1.0" encoding="utf-8"?>');
   lines.push('<LanguageData>');
   for (const unit of units) {
+    const raw = /\.rulePack\.rulesFiles$/.test(unit.key);
     if (unit.mode === 'list') {
       lines.push(`\t<${unit.key}>`);
       for (const value of unit.lines) {
-        lines.push(`\t\t<li>${escapeXml(value)}</li>`);
+        lines.push(`\t\t<li>${escapeXml(value, raw)}</li>`);
       }
       lines.push(`\t</${unit.key}>`);
     } else {
       const value = unit.lines.length > 0 ? unit.lines[0] : '';
-      lines.push(`\t<${unit.key}>${escapeXml(value)}</${unit.key}>`);
+      lines.push(`\t<${unit.key}>${escapeXml(value, raw)}</${unit.key}>`);
     }
   }
   lines.push('</LanguageData>');

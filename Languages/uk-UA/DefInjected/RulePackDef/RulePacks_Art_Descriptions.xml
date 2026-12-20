@@ -35,27 +35,27 @@
 		<li>artextra_clause-&gt;сцена відбувається в середині [Community]</li>
 		<li>artextra_clause-&gt;дія відбувається на околиці [Community]</li>
 		<li>artextra_clause-&gt;сцена відбувається всередині [Community], побудованого поблизу [TerrainFeature]</li>
-		<li>artextra_clause-&gt;a [Character] [idles] З’являється [side_position]</li>
-		<li>artextra_clause-&gt;a [pawn_adj] [Character] [idles] [side_position]</li>
-		<li>artextra_clause-&gt;[Quantity_adjphrase] [Character]s [side_position]</li>
-		<li>artextra_clause-&gt;[Quantity_adjphrase] [pawn_adj] [Character]s з'являться [side_position]</li>
-		<li>artextra_clause-&gt;a [Animal] [idles] [side_position]</li>
+		<li>artextra_clause-&gt;[Character] [idles] З’являється [side_position]</li>
+		<li>artextra_clause-&gt;[pawn_adj] [Character] [idles] [side_position]</li>
+		<li>artextra_clause-&gt;[Quantity_adjphrase] [Character] [side_position]</li>
+		<li>artextra_clause-&gt;[Quantity_adjphrase] [pawn_adj] [Character] з'являться [side_position]</li>
+		<li>artextra_clause-&gt;[Animal] [idles] [side_position]</li>
 		<li>artextra_clause-&gt;якщо ви примружте очі, композиція [composition] зображення розкриває контури [subimageany]</li>
 		<li>artextra_clause-&gt;голова [emotional_expression] [pawn_adj] [PersonJob] стежить за всім</li>
-		<li>artextra_clause-&gt;a [pawn_adj] [PersonJob] спостерігає за всім, тоді як [emotional_expression]</li>
+		<li>artextra_clause-&gt;[pawn_adj] [PersonJob] спостерігає за всім, тоді як [emotional_expression]</li>
 		<li>artextra_clause-&gt;голова [pawn_adj] [PersonJob] спостерігає за всім</li>
 		<li>artextra_clause-&gt;все зображення зображено завдяки ретельному розташуванню [subimageplural]</li>
 		<li>subimageany-&gt;[subimagesingle]</li>
 		<li>subimageany-&gt;[subimageplural]</li>
-		<li>subimagesingle(p=4)-&gt;a [Character]</li>
-		<li>subimagesingle-&gt;a [TerrainFeature]</li>
-		<li>subimagesingle-&gt;a [Community]</li>
-		<li>subimagesingle-&gt;a [TreeType] дерево</li>
-		<li>subimagesingle-&gt;a [Vegetable]</li>
-		<li>subimagesingle-&gt;a [AnimalGroup] з [Animal]s</li>
-		<li>subimageplural(p=3)-&gt;[Quantity_adjphrase] [Character]s</li>
-		<li>subimageplural-&gt;[Quantity_adjphrase] [Vegetable]s</li>
-		<li>subimageplural-&gt;[Quantity_adjphrase] [Shape]s</li>
+		<li>subimagesingle(p=4)-&gt;[Character]</li>
+		<li>subimagesingle-&gt;[TerrainFeature]</li>
+		<li>subimagesingle-&gt;[Community]</li>
+		<li>subimagesingle-&gt;[TreeType] дерево</li>
+		<li>subimagesingle-&gt;[Vegetable]</li>
+		<li>subimagesingle-&gt;[AnimalGroup] з [Animal]</li>
+		<li>subimageplural(p=3)-&gt;[Quantity_adjphrase] [Character]</li>
+		<li>subimageplural-&gt;[Quantity_adjphrase] [Vegetable]</li>
+		<li>subimageplural-&gt;[Quantity_adjphrase] [Shape]</li>
 		<li>pawn_adj-&gt;мертв</li>
 		<li>pawn_adj-&gt;вмирає</li>
 		<li>pawn_adj-&gt;поранений</li>
@@ -69,7 +69,7 @@
 		<li>pawn_adj-&gt;брудний</li>
 		<li>pawn_adj-&gt;[Apparel]-носити</li>
 		<li>pawn_adj-&gt;[Weapon]-володіти</li>
-		<li>pawn_adj-&gt;[Vegetable]-їсти ng</li>
+		<li>pawn_adj-&gt;[Vegetable]-їдний</li>
 		<li>emotional_expression-&gt;посміхається</li>
 		<li>emotional_expression-&gt;нахмурений</li>
 		<li>emotional_expression-&gt;хмуриться</li>

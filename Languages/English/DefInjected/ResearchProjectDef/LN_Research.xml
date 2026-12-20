@@ -3,14 +3,11 @@
 
 	<LN_StudioCraftsmanship.label>Studio craftsmanship</LN_StudioCraftsmanship.label>
 	<LN_StudioCraftsmanship.description>Colonists learn to stitch, dye and hang decorative cloth. Unlocks the studio banner.</LN_StudioCraftsmanship.description>
-	<LN_StudioCraftsmanship.descriptionDiscovered>Colonists learn to stitch, dye and hang decorative cloth. Unlocks the studio banner.</LN_StudioCraftsmanship.descriptionDiscovered>
 
 	<LN_MultiStoreyConstruction.label>Multi-storey construction</LN_MultiStoreyConstruction.label>
 	<LN_MultiStoreyConstruction.description>Colonists learn to build proper staircases and load-bearing upper floors. Unlocks the multi-storey stairs, which lead to real, separately saved storeys.</LN_MultiStoreyConstruction.description>
-	<LN_MultiStoreyConstruction.descriptionDiscovered>Colonists learn to build proper staircases and load-bearing upper floors. Unlocks the multi-storey stairs, which lead to real, separately saved storeys.</LN_MultiStoreyConstruction.descriptionDiscovered>
 
 	<LN_BlastingCharges.label>Blasting charges</LN_BlastingCharges.label>
 	<LN_BlastingCharges.description>Allows building blasting charges, triggered explosives made to quickly reduce rock to rubble.</LN_BlastingCharges.description>
-	<LN_BlastingCharges.descriptionDiscovered>Allows building blasting charges, triggered explosives made to quickly reduce rock to rubble.</LN_BlastingCharges.descriptionDiscovered>
 
 </LanguageData>

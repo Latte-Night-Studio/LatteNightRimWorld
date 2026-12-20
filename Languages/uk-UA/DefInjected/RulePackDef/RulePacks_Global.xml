@@ -1,44 +1,44 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<GlobalUtility.rulePack.rulesFiles>
-		<li>RomanNumeral-&gt;Слова/Різне/Числа_МаліРимські</li>
-		<li>Direction-&gt;Слова/Прикметники/СторониСвіту</li>
-		<li>Letter-&gt;ЧастиниСлів/ВеликіЛітери</li>
-		<li>SylE-&gt;ЧастиниСлів/Складові_Англійські</li>
-		<li>SylG-&gt;ЧастиниСлів/Складові_Галісійські</li>
-		<li>SylB-&gt;ЧастиниСлів/Складові_Візантійські</li>
-		<li>SylP-&gt;ЧастиниСлів/Складові_Свинячі</li>
-		<li>Color-&gt;Слова/Іменники/Кольори</li>
-		<li>ColorBadass-&gt;Слова/Іменники/Кольори_Круті</li>
-		<li>Vegetable-&gt;Слова/Іменники/Овочі</li>
-		<li>Game-&gt;Слова/Іменники/Ігри</li>
-		<li>Animal-&gt;Слова/Іменники/Тварини</li>
-		<li>AnimalBadass-&gt;Слова/Іменники/Тварини_Круті</li>
-		<li>AnimalGroup-&gt;Слова/Іменники/ГрупиТварин</li>
-		<li>Weapon-&gt;Слова/Іменники/Зброя</li>
-		<li>TerrainFeature-&gt;Слова/Іменники/Рельєф</li>
-		<li>NaturalObject-&gt;Слова/Іменники/ПриродніОб'єкти</li>
-		<li>TreeType-&gt;Слова/Іменники/ВидиДерев</li>
-		<li>PersonJob-&gt;Слова/Іменники/Люди_Професії</li>
-		<li>PersonFamily-&gt;Слова/Іменники/Люди_Сім'я</li>
-		<li>PersonAlly-&gt;Слова/Іменники/Люди_Союзники</li>
-		<li>PersonBadass-&gt;Слова/Іменники/Люди_Круті</li>
-		<li>Enemy-&gt;Слова/Іменники/Вороги</li>
-		<li>Apparel-&gt;Слова/Іменники/Одяг</li>
-		<li>Gore-&gt;Слова/Іменники/Кровопролиття</li>
-		<li>Mechanoid-&gt;Слова/Іменники/Механоїд</li>
-		<li>ConceptPositive-&gt;Слова/Іменники/Позитивні_Концепції</li>
-		<li>ConceptBadass-&gt;Слова/Іменники/Круті_Концепції</li>
-		<li>ConceptAngsty-&gt;Слова/Іменники/Тривожні_Концепції</li>
-		<li>Community-&gt;Слова/Іменники/Спільноти</li>
-		<li>BodyPart-&gt;Слова/Іменники/Частини_Тіла</li>
-		<li>AdjectiveLarge-&gt;Слова/Прикметники/Великі</li>
-		<li>AdjectiveBadass-&gt;Слова/Прикметники/Круті</li>
-		<li>AdjectiveAngsty-&gt;Слова/Прикметники/Тривожні</li>
-		<li>AdjectiveFriendly-&gt;Слова/Прикметники/Дружні</li>
-		<li>AdjectiveNatural-&gt;Слова/Прикметники/Природні</li>
-		<li>VerbFriendly-&gt;Слова/Дієслова/Дружні</li>
-		<li>PersonalCharacteristic-&gt;Слова/Іменники/Особистісні_Характеристики</li>
+		<li>RomanNumeral-&gt;Words/Misc/Numbers_SmallRoman</li>
+		<li>Direction-&gt;Words/Adjectives/CompassDirections</li>
+		<li>Letter-&gt;WordParts/CapitalLetters</li>
+		<li>SylE-&gt;WordParts/Syllables_English</li>
+		<li>SylG-&gt;WordParts/Syllables_Galician</li>
+		<li>SylB-&gt;WordParts/Syllables_Byzantinian</li>
+		<li>SylP-&gt;WordParts/Syllables_Pig</li>
+		<li>Color-&gt;Words/Nouns/Colors</li>
+		<li>ColorBadass-&gt;Words/Nouns/Colors_Badass</li>
+		<li>Vegetable-&gt;Words/Nouns/Vegetables</li>
+		<li>Game-&gt;Words/Nouns/Games</li>
+		<li>Animal-&gt;Words/Nouns/Animals</li>
+		<li>AnimalBadass-&gt;Words/Nouns/Animals_Badass</li>
+		<li>AnimalGroup-&gt;Words/Nouns/AnimalGroups</li>
+		<li>Weapon-&gt;Words/Nouns/Weapons</li>
+		<li>TerrainFeature-&gt;Words/Nouns/TerrainFeatures</li>
+		<li>NaturalObject-&gt;Words/Nouns/NaturalObject</li>
+		<li>TreeType-&gt;Words/Nouns/TreeTypes</li>
+		<li>PersonJob-&gt;Words/Nouns/People_Jobs</li>
+		<li>PersonFamily-&gt;Words/Nouns/People_Family</li>
+		<li>PersonAlly-&gt;Words/Nouns/People_Allies</li>
+		<li>PersonBadass-&gt;Words/Nouns/People_Badass</li>
+		<li>Enemy-&gt;Words/Nouns/Enemies</li>
+		<li>Apparel-&gt;Words/Nouns/Apparel</li>
+		<li>Gore-&gt;Words/Nouns/Gore</li>
+		<li>Mechanoid-&gt;Words/Nouns/Mechanoid</li>
+		<li>ConceptPositive-&gt;Words/Nouns/Concepts_Positive</li>
+		<li>ConceptBadass-&gt;Words/Nouns/Concepts_Badass</li>
+		<li>ConceptAngsty-&gt;Words/Nouns/Concepts_Angsty</li>
+		<li>Community-&gt;Words/Nouns/Communities</li>
+		<li>BodyPart-&gt;Words/Nouns/Bodyparts</li>
+		<li>AdjectiveLarge-&gt;Words/Adjectives/Large</li>
+		<li>AdjectiveBadass-&gt;Words/Adjectives/Badass</li>
+		<li>AdjectiveAngsty-&gt;Words/Adjectives/Angsty</li>
+		<li>AdjectiveFriendly-&gt;Words/Adjectives/Friendly</li>
+		<li>AdjectiveNatural-&gt;Words/Adjectives/Natural</li>
+		<li>VerbFriendly-&gt;Words/Verbs/Friendly</li>
+		<li>PersonalCharacteristic-&gt;Words/Nouns/PersonalCharacteristics</li>
 	</GlobalUtility.rulePack.rulesFiles>
 	<GlobalUtility.rulePack.rulesStrings>
 		<li>Trans-&gt;з</li>
@@ -82,10 +82,10 @@
 		<li>ConceptAny-&gt;[ConceptBadass]</li>
 		<li>ConceptAny-&gt;[ConceptAngsty]</li>
 		<li>PersonalCharacteristic(p=0.15)-&gt;геніталії</li>
-		<li>PersonalCharacteristic(p=0.15)-&gt;пубічне волосся</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;публічне волосся</li>
 		<li>PersonalCharacteristic(p=0.15)-&gt;волосся на тілі</li>
-		<li>PersonalCharacteristic(p=0.15)-&gt;звички у туалеті</li>
-		<li>PersonalCharacteristic(p=0.15)-&gt;сексуальна спритність</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;гігієнічні звички</li>
+		<li>PersonalCharacteristic(p=0.15)-&gt;сексуальна спроможність</li>
 		<li>PersonalCharacteristic(p=0.15)-&gt;сексуальні вподобання</li>
 		<li>PersonalCharacteristic(p=0.15)-&gt;сексуальний досвід</li>
 	</GlobalUtility.rulePack.rulesStrings>
@@ -93,38 +93,38 @@
 		<li>TalkTopicAny-&gt;[TalkTopicLight]</li>
 		<li>TalkTopicAny-&gt;[TalkTopicHeavy]</li>
 		<li>TalkTopicHeavy-&gt;[talktopicheavyfile]</li>
-		<li>TalkTopicHeavy(p=0.08)-&gt;зв'язок між [talktopicheavyfile] і [talktopicheavyfile]</li>
-		<li>TalkTopicHeavy(p=0.08)-&gt;зв'язок між [talktopicheavyfile] і [talktopicheavyfile]</li>
-		<li>TalkTopicHeavy(p=0.08)-&gt;взаємини між [talktopicheavyfile] і [talktopicheavyfile]</li>
+		<li>TalkTopicHeavy(p=0.08)-&gt;зв'язок між [talktopicheavyfile] та [talktopicheavyfile]</li>
+		<li>TalkTopicHeavy(p=0.08)-&gt;зв’язок між [talktopicheavyfile] та [talktopicheavyfile]</li>
+		<li>TalkTopicHeavy(p=0.08)-&gt;відносини між [talktopicheavyfile] та [talktopicheavyfile]</li>
 		<li>TalkTopicLight(p=25)-&gt;[talktopiclightfile]</li>
-		<li>TalkTopicLight-&gt;[Vegetable]s</li>
-		<li>TalkTopicLight-&gt;їсти [Vegetable]s</li>
-		<li>TalkTopicLight-&gt;готувати з [Vegetable]s</li>
+		<li>TalkTopicLight-&gt;[Vegetable]</li>
+		<li>TalkTopicLight-&gt;їсти [Vegetable]</li>
+		<li>TalkTopicLight-&gt;готувати з [Vegetable]</li>
 		<li>TalkTopicLight-&gt;[Game]</li>
 		<li>TalkTopicLight-&gt;грати [Game]</li>
 		<li>TalkTopicLight-&gt;практикувати [Game]</li>
 		<li>TalkTopicLight-&gt;вчитися [Game]</li>
-		<li>TalkTopicLight-&gt;[Animal]s</li>
-		<li>TalkTopicLight-&gt;тренування [Animal]s</li>
-		<li>TalkTopicLight-&gt;приручення [Animal]s</li>
-		<li>TalkTopicLight-&gt;бої [Animal]s</li>
-		<li>TalkTopicLight-&gt;божевільний [Animal]s</li>
-		<li>TalkTopicLight-&gt;[Weapon]s</li>
-		<li>TalkTopicLight-&gt;використання [Weapon]s</li>
-		<li>TalkTopicLight-&gt;практика з [Weapon]s</li>
-		<li>TalkTopicLight-&gt;[TerrainFeature]s</li>
-		<li>TalkTopicLight-&gt;[NaturalObject]s</li>
+		<li>TalkTopicLight-&gt;[Animal]</li>
+		<li>TalkTopicLight-&gt;тренування [Animal]</li>
+		<li>TalkTopicLight-&gt;вчити приручати [Animal]</li>
+		<li>TalkTopicLight-&gt;бій [Animal]</li>
+		<li>TalkTopicLight-&gt;божевільний [Animal]</li>
+		<li>TalkTopicLight-&gt;[Weapon]</li>
+		<li>TalkTopicLight-&gt;використання [Weapon]</li>
+		<li>TalkTopicLight-&gt;тренування з [Weapon]</li>
+		<li>TalkTopicLight-&gt;[TerrainFeature]</li>
+		<li>TalkTopicLight-&gt;[NaturalObject]</li>
 		<li>TalkTopicLight-&gt;[TreeType] дерева</li>
-		<li>TalkTopicLight-&gt;[PersonJob]s</li>
-		<li>TalkTopicLight-&gt;дружній [PersonJob]s</li>
-		<li>TalkTopicLight-&gt;ворожий [PersonJob]s</li>
-		<li>TalkTopicLight-&gt;[Enemy]s</li>
-		<li>TalkTopicLight-&gt;бійка [Enemy]s</li>
-		<li>TalkTopicLight-&gt;[Apparel]s</li>
-		<li>TalkTopicLight-&gt;носіння [Apparel]s</li>
-		<li>TalkTopicLight-&gt;виготовлення [Apparel]s</li>
+		<li>TalkTopicLight-&gt;[PersonJob]</li>
+		<li>TalkTopicLight-&gt;дружній [PersonJob]</li>
+		<li>TalkTopicLight-&gt;ворожий [PersonJob]</li>
+		<li>TalkTopicLight-&gt;[Enemy]</li>
+		<li>TalkTopicLight-&gt;боротьба [Enemy]</li>
+		<li>TalkTopicLight-&gt;[Apparel]</li>
+		<li>TalkTopicLight-&gt;ношення [Apparel]</li>
+		<li>TalkTopicLight-&gt;виготовлення [Apparel]</li>
 		<li>talktopicheavyfile(p=0.15)-&gt;секс</li>
-		<li>talktopicheavyfile(p=0.15)-&gt;спокушання</li>
+		<li>talktopicheavyfile(p=0.15)-&gt;зваблення</li>
 		<li>talktopicheavyfile(p=0.15)-&gt;тваринна сексуальність</li>
 		<li>talktopicheavyfile(p=0.15)-&gt;сексуальні фетиші</li>
 	</TalkTopicsUtility.rulePack.rulesStrings>

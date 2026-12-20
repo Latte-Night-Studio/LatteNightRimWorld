@@ -7,7 +7,7 @@
 	<Plant_Grass.label>трава</Plant_Grass.label>
 	<Plant_Grass.description>Дика трава. Росте будь-де, де є трохи світла та мінімально родючий ґрунт.</Plant_Grass.description>
 	<Plant_HealrootWild.label>дика цілюща корінь</Plant_HealrootWild.label>
-	<Plant_HealrootWild.description>Повільно зростаюча рослина, яка дає лікарські трави при зборі врожаю.\n\nЦей дикий сорт цілителя витриваліший за домашнього цілителя, але надто складний для вирощування. Його цінують племена в холоднішому кліматі.</Plant_HealrootWild.description>
+	<Plant_HealrootWild.description>Повільно зростаюча рослина, яка дає лікарські трави при зборі врожаю.\n\nЦей дикий сорт цілителя витриваліший за домашній цілитель, але його занадто важко вирощувати. Він цінується серед племен у холодніших кліматах.</Plant_HealrootWild.description>
 	<Plant_TallGrass.label>висока трава</Plant_TallGrass.label>
 	<Plant_TallGrass.description>Дика висока трава. Сповільнює всіх, хто рухається по ній.</Plant_TallGrass.description>
 </LanguageData>

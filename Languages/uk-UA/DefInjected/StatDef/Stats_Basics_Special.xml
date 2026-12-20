@@ -3,23 +3,18 @@
 	<CleaningTimeFactor.label>множник часу прибирання</CleaningTimeFactor.label>
 	<CleaningTimeFactor.description>Множник того, скільки часу потрібно, щоб очистити цю поверхню від бруду.</CleaningTimeFactor.description>
 	<ConstructionSpeedFactor.label>швидкість будівництва</ConstructionSpeedFactor.label>
-	<ConstructionSpeedFactor.description>Швидкість, з якою будуються будівлі з цього матеріалу, множиться на це значення.\n\nДеякі матеріали, як-от камінь, будуються повільно, тоді як інші, як-от дерево, швидко.</ConstructionSpeedFactor.description>
+	<ConstructionSpeedFactor.description>Швидкість, з якою будівлі з цього матеріалу будуються, множиться на це значення.\n\nДеякі матеріали, як-от камінь, будуються повільно, тоді як інші, як-от дерево, швидко.</ConstructionSpeedFactor.description>
 	<ConstructionSpeedFactor.labelForFullStatList>швидкість будівництва (матеріальний фактор)</ConstructionSpeedFactor.labelForFullStatList>
 	<FilthMultiplier.label>множник бруду</FilthMultiplier.label>
 	<FilthMultiplier.description>Наскільки ця поверхня схильна до бруду. Якщо це менше ніж 100%, частина осілих тут забруднень зникне при контакті. Це стосується лише органічного бруду.</FilthMultiplier.description>
 	<MedicalPotency.label>медична потужність</MedicalPotency.label>
-	<MedicalPotency.description>Наскільки ефективним це є при використанні для догляду за ранами та хворобами, або для проведення операцій.\n\nВища медична ефективність покращує якість догляду та діє як множник на ймовірність успіху під час операції.\nМедична ефективність — це лише один із факторів медичних результатів серед багатьох інших, включаючи здібності лікаря, обладнання, чистоту та удачу.</MedicalPotency.description>
+	<MedicalPotency.description>Наскільки ефективним це є при обробці ран і хвороб або проведенні операцій.\n\nВища медична потужність покращує якість лікування і діє як множник на ймовірність успіху під час операції.\nМедична потужність є лише одним із факторів результатів медичного лікування серед багатьох інших, включаючи здібності лікаря, обладнання, чистоту та удачу.</MedicalPotency.description>
 	<MedicalQualityMax.label>медичний догляд якість максимальна</MedicalQualityMax.label>
 	<MedicalQualityMax.description>Максимальна якість медичної допомоги, яку можна досягти при використанні цього.\n\nКраща якість догляду дозволяє досвідченим лікарям краще лікувати рани, а також більш надійно.</MedicalQualityMax.description>
 	<MeditationFocusStrength.label>медитація психофокус бонус</MeditationFocusStrength.label>
-	<MeditationFocusStrength.description>Кількість додаткової психофокусу, яку хтось отримує, концентруючись на цьому об'єкті під час медитації, крім власного базового рівня отримання психофокусу від медитації.\n\nДля деяких об'єктів це число може змінюватися залежно від оточення та особи, яка медитує.</MeditationFocusStrength.description>
+	<MeditationFocusStrength.description>Кількість додаткової психоенергії, яку хтось отримує, зосереджуючись на цьому об'єкті під час медитації, крім власної базової швидкості отримання психоенергії під час медитації.\n\nДля деяких об'єктів це число може змінюватися залежно від оточення та людини, що медитує.</MeditationFocusStrength.description>
 	<MeditationFocusStrength.formatString>{0} / день</MeditationFocusStrength.formatString>
 	<MeditationFocusStrength.formatStringUnfinalized>{0} / день</MeditationFocusStrength.formatStringUnfinalized>
-	<PsychicEntropyMaxOffset.label>зсув межі нейронного нагріву</PsychicEntropyMaxOffset.label>
-	<PsychicEntropyMaxOffset.description>Зсув, застосований до межі нейронного тепла користувача.</PsychicEntropyMaxOffset.description>
-	<PsychicEntropyRecoveryRateOffset.label>компенсація коефіцієнта відновлення тепла нейронів</PsychicEntropyRecoveryRateOffset.label>
-	<PsychicEntropyRecoveryRateOffset.description>Зміщення, застосоване до швидкості відновлення нейронного тепла користувача.</PsychicEntropyRecoveryRateOffset.description>
-	<PsychicEntropyRecoveryRateOffset.formatString>{0}/s</PsychicEntropyRecoveryRateOffset.formatString>
 	<PsychicSensitivityFactor.label>фактор психічної чутливості</PsychicSensitivityFactor.label>
 	<PsychicSensitivityFactor.description>Фактор, застосований до психічної чутливості користувача.</PsychicSensitivityFactor.description>
 	<PsychicSensitivityOffset.label>корекція психічної чутливості</PsychicSensitivityOffset.label>

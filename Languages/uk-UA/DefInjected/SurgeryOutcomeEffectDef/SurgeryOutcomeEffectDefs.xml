@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<SurgeryOutcomeBase.outcomes.1.letterLabel>Операція на {PATIENT_labelShort} зазнала невдачі</SurgeryOutcomeBase.outcomes.1.letterLabel>
-	<SurgeryOutcomeBase.outcomes.1.letterText>{SURGEON_labelShort} зробив фатальну помилку під час операції на {PATIENT_labelShort} через особливі труднощі: {RECIPE_label}.</SurgeryOutcomeBase.outcomes.1.letterText>
-	<SurgeryOutcomeBase.outcomes.2.letterLabel>Операція на {PATIENT_labelShort} зазнала невдачі</SurgeryOutcomeBase.outcomes.2.letterLabel>
-	<SurgeryOutcomeBase.outcomes.2.letterText>{SURGEON_labelShort} катастрофічно зазнав поразки під час операції на {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.2.letterText>
-	<SurgeryOutcomeBase.outcomes.3.letterLabel>Операція на {PATIENT_labelShort} зазнала невдачі</SurgeryOutcomeBase.outcomes.3.letterLabel>
-	<SurgeryOutcomeBase.outcomes.3.letterText>{SURGEON_labelShort} провалився смішним чином під час операції на {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.3.letterText>
-	<SurgeryOutcomeBase.outcomes.4.letterLabel>Операція на {PATIENT_labelShort} зазнала невдачі: Стерилізовано</SurgeryOutcomeBase.outcomes.4.letterLabel>
-	<SurgeryOutcomeBase.outcomes.4.letterText>{SURGEON_labelShort} зазнав невдачі під час операції на {PATIENT_labelShort} ({RECIPE_label}), залишивши {PATIENT_objective} стерильним.</SurgeryOutcomeBase.outcomes.4.letterText>
-	<SurgeryOutcomeBase.outcomes.5.letterLabel>Хірургічна операція не вдалася на {PATIENT_labelShort}: Стерилізований</SurgeryOutcomeBase.outcomes.5.letterLabel>
-	<SurgeryOutcomeBase.outcomes.5.letterText>{SURGEON_labelShort} зазнав невдачі під час операції на {PATIENT_labelShort} ({RECIPE_label}), залишивши {PATIENT_objective} стерильним.</SurgeryOutcomeBase.outcomes.5.letterText>
-	<SurgeryOutcomeBase.outcomes.6.letterLabel>Хірургічна операція не вдалася на {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.6.letterLabel>
-	<SurgeryOutcomeBase.outcomes.6.letterText>{SURGEON_labelShort} зазнав невдачі в дрібному випадку під час операції на {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.6.letterText>
-	<SurgeryOutcomeMinorFailure.outcomes.1.letterLabel>Хірургічна операція не вдалася на {PATIENT_labelShort}</SurgeryOutcomeMinorFailure.outcomes.1.letterLabel>
-	<SurgeryOutcomeMinorFailure.outcomes.1.letterText>{SURGEON_labelShort} зазнав невдачі в дрібному випадку під час операції на {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeMinorFailure.outcomes.1.letterText>
+	<SurgeryOutcomeBase.outcomes.1.letterLabel>Операція не вдалася на {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.1.letterLabel>
+	<SurgeryOutcomeBase.outcomes.1.letterText>{SURGEON_labelShort} допустив фатальну помилку під час роботи з {PATIENT_labelShort} через особливі труднощі: {RECIPE_label}.</SurgeryOutcomeBase.outcomes.1.letterText>
+	<SurgeryOutcomeBase.outcomes.2.letterLabel>Операція не вдалася на {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.2.letterLabel>
+	<SurgeryOutcomeBase.outcomes.2.letterText>{SURGEON_labelShort} зазнав катастрофічної невдачі під час роботи на {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.2.letterText>
+	<SurgeryOutcomeBase.outcomes.3.letterLabel>Операція не вдалася на {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.3.letterLabel>
+	<SurgeryOutcomeBase.outcomes.3.letterText>{SURGEON_labelShort} зазнав невдачі в смішний спосіб під час роботи на {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.3.letterText>
+	<SurgeryOutcomeBase.outcomes.4.letterLabel>Операція не вдалася на {PATIENT_labelShort}: Стерилізовано</SurgeryOutcomeBase.outcomes.4.letterLabel>
+	<SurgeryOutcomeBase.outcomes.4.letterText>{SURGEON_labelShort} не вдалося під час роботи на {PATIENT_labelShort} ({RECIPE_label}), залишивши {PATIENT_objective} стерильною.</SurgeryOutcomeBase.outcomes.4.letterText>
+	<SurgeryOutcomeBase.outcomes.5.letterLabel>Операція не вдалася на {PATIENT_labelShort}: Стерилізовано</SurgeryOutcomeBase.outcomes.5.letterLabel>
+	<SurgeryOutcomeBase.outcomes.5.letterText>{SURGEON_labelShort} зазнав невдачі під час роботи з {PATIENT_labelShort} ({RECIPE_label}), залишивши {PATIENT_objective} стерильним.</SurgeryOutcomeBase.outcomes.5.letterText>
+	<SurgeryOutcomeBase.outcomes.6.letterLabel>Операція не вдалася на {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.6.letterLabel>
+	<SurgeryOutcomeBase.outcomes.6.letterText>{SURGEON_labelShort} зазнав незначної несправності під час роботи на {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.6.letterText>
+	<SurgeryOutcomeMinorFailure.outcomes.1.letterLabel>Операція не вдалася на {PATIENT_labelShort}</SurgeryOutcomeMinorFailure.outcomes.1.letterLabel>
+	<SurgeryOutcomeMinorFailure.outcomes.1.letterText>{SURGEON_labelShort} зазнав незначної несправності під час роботи на {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeMinorFailure.outcomes.1.letterText>
 </LanguageData>

@@ -13,9 +13,9 @@
 	<SocialImpact.label>соціальний вплив</SocialImpact.label>
 	<SocialImpact.description>Множник того, наскільки інші люди впливаються соціальними взаємодіями цієї людини.</SocialImpact.description>
 	<TameAnimalChance.label>шанс ручної тварини</TameAnimalChance.label>
-	<TameAnimalChance.description>Базова ймовірність того, що ця особа успішно приручить тварину при будь-якій спробі.\n\nФактична ймовірність також залежить від дикості тварини.\nНевдала спроба приручення може викликати атаку тварини, особливо більш лютих тварин.</TameAnimalChance.description>
+	<TameAnimalChance.description>Базова ймовірність того, що ця особа успішно приручить тварину при будь-якій спробі.\n\nФактична ймовірність також залежить від дикості тварини.\nНевдала спроба приручення може викликати атаки тварин, особливо більш лютих тварин.</TameAnimalChance.description>
 	<TradePriceImprovement.label>покращення ціни угоди</TradePriceImprovement.label>
 	<TradePriceImprovement.description>Коли ця особа виступає в ролі торгового переговірника, ціни купівлі та продажу покращуються на цей відсоток.</TradePriceImprovement.description>
 	<TrainAnimalChance.label>тренувати тварину шанс</TrainAnimalChance.label>
-	<TrainAnimalChance.description>Базова ймовірність того, що ця особа зробить успіх у тренуванні тварини при даній спробі.\n\nФактична ймовірність для даної спроби також залежатиме від дикості тварини, чи є вона прив'язаною до тренера тощо.</TrainAnimalChance.description>
+	<TrainAnimalChance.description>Базова ймовірність того, що ця особа зробить успіх у дресируванні тварини при даній спробі.\n\nФактична ймовірність для конкретної спроби також залежатиме від дикості тварини, чи є вона прив'язаною до тренера тощо.</TrainAnimalChance.description>
 </LanguageData>

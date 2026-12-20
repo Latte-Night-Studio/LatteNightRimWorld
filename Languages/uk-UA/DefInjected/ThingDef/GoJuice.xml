@@ -4,6 +4,6 @@
 	<GoJuice.description>Синтетичний препарат для підвищення працездатності, розроблений для космічних піхотинців у ранні дні міжпланетних воєн. Го-сік приглушує біль, підвищує швидкість руху та покращує здібності користувача до ближнього бою і стрільби.
 
 Військові хіміки, які його створили, так і не змогли позбавити препарат звикання. Дехто вважав це недоліком, інші — перевагою.</GoJuice.description>
-	<GoJuice.ingestible.ingestCommandString>Ін'єкція {0}</GoJuice.ingestible.ingestCommandString>
-	<GoJuice.ingestible.ingestReportString>Введення ін'єкції {0}.</GoJuice.ingestible.ingestReportString>
+	<GoJuice.ingestible.ingestCommandString>Інʼєкція {0}</GoJuice.ingestible.ingestCommandString>
+	<GoJuice.ingestible.ingestReportString>Ін’єкція {0}.</GoJuice.ingestible.ingestReportString>
 </LanguageData>

@@ -774,8 +774,8 @@
 	<PawnTooltipPsychicEntropyLimit>Увімкнути нейронний обмежувач тепла. Перевищення ліміту тепла може спричинити психічний зрив на кілька днів. Це не завдасть постійних пошкоджень.</PawnTooltipPsychicEntropyLimit>
 	<PawnTooltipPsyfocus>Псифокус: {0}</PawnTooltipPsyfocus>
 	<PawnTooltipGenderAndKindLabel>{0} {1}</PawnTooltipGenderAndKindLabel>
-	<Reward_Pawn_DropPod>a {0_age}-річний {0_title} на ім'я {0_nameDef} прибуде в транспортній капсулі {0_relationInfoInParentheses}</Reward_Pawn_DropPod>
-	<Reward_Pawn_WalkIn>a {0_age}-річний {0_title} під назвою {0_nameDef} прибуде та приєднається до вас {0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
+	<Reward_Pawn_DropPod>{0_age}-річний {0_title} на ім'я {0_nameDef} прибуде в транспортній капсулі {0_relationInfoInParentheses}</Reward_Pawn_DropPod>
+	<Reward_Pawn_WalkIn>{0_age}-річний {0_title} під назвою {0_nameDef} прибуде та приєднається до вас {0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
 	<Reward_Pawn_Caravan>{0_age}-річний {0_title} на ім'я {0_nameDef} приєднається до вас {0_relationInfoInParentheses}</Reward_Pawn_Caravan>
 	<Reward_Items>прибудуть транспортні капсули з такими ресурсами (загальна вартість {1}):\n\n{0}</Reward_Items>
 	<Reward_Items_Caravan>ви отримаєте (загальна значення {1}):\n\n{0}</Reward_Items_Caravan>
@@ -867,7 +867,7 @@
 	<RitualSeatOf>Ритуальне місце {IDEOS}</RitualSeatOf>
 	<ExpectedLordJobQuality>Очікувана якість</ExpectedLordJobQuality>
 	<StartingQuality>Початкова якість</StartingQuality>
-	<RitualPredictedOutcomeDescPawnStat>{PAWN_labelShort} {1}</RitualPredictedOutcomeDescPawnStat>
+	<RitualPredictedOutcomeDescPawnStat>{1} — {PAWN_labelShort}</RitualPredictedOutcomeDescPawnStat>
 	<RitualPredictedOutcomeDescRoomBeauty>Кімната краса</RitualPredictedOutcomeDescRoomBeauty>
 	<RitualPredictedOutcomeDescPawnExpectations>{PAWN_labelShort}Очікування</RitualPredictedOutcomeDescPawnExpectations>
 	<RitualOutcomeLovedOnePresentLabel>Подарунок коханої людини</RitualOutcomeLovedOnePresentLabel>
@@ -908,7 +908,7 @@
 	<UnrecruitableDesc>{PAWN_nameDef} настільки відданий дому {PAWN_possessive}, що {PAWN_pronoun} відмовиться бути вербованим, якщо його потрапить у полон.</UnrecruitableDesc>
 	<Random>Випадкове</Random>
 	<PlantThing>Завод {0_label}</PlantThing>
-	<PlantThingDesc>Завод a {0_label} у вибраній місцевості.</PlantThingDesc>
+	<PlantThingDesc>Посадіть {0_label} у вибраній місцевості.</PlantThingDesc>
 	<CancelPlantThing>Скасувати посадку {0_label}</CancelPlantThing>
 	<CancelPlantThingDesc>Скасувати посадку {0_label}.</CancelPlantThingDesc>
 	<AbilitySpeechDisabledAnotherGatheringInProgress>Триває ще одне зібрання.</AbilitySpeechDisabledAnotherGatheringInProgress>
@@ -953,7 +953,7 @@
 	<DesignatorFillInDesc>Призначити цей кратер для заповнення. Колоніст, призначений для будівництва, заповнить його.</DesignatorFillInDesc>
 	<HackProgress>Прогрес злому</HackProgress>
 	<HackingSpeed>злом швидкість</HackingSpeed>
-	<HackingLastUser>{0}'s</HackingLastUser>
+	<HackingLastUser>{0}:</HackingLastUser>
 	<Hacked>зламаний</Hacked>
 	<TerminalsHacked>Зламаний термінал</TerminalsHacked>
 	<IntellectualSkillPrerequisite>Потрібний інтелектуальний</IntellectualSkillPrerequisite>

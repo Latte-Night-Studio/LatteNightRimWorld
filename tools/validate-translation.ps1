@@ -27,10 +27,7 @@ $russianOnly = @(
 
 $latinAllow = @(
     'RimWorld', 'Ludeon', 'Studios', 'Latte', 'Night', 'Studio',
-    'RoyalBed', 'BlastingCharges', 'Tynan', 'Sylvester',
-    'Urbworld', 'Urbworlds', 'Glitterworld', 'Rimworld', 'Coreworld', 'Steamworld', 'Midworld', 'Toxicworld', 'Glassworld', 'Transcendentworld', 'Indworld', 'Prisonworld', 'Feudalworld', 'Trashworld', 'Iceworld', 'Dinoworld', 'Warworld', 'Oceanicworld', 'Mineworld', 'Animalworld', 'Feralworld', 'Milworld', 'Medievalworld', 'Shellworld', 'Ruinsworld', 'Deadworld',
-    'Anthem', 'Anvil', 'Dung', 'Mucker', 'Thunder', 'Child', 'Rural', 'Pen', 'Wizards', 'Cormora', 'Prime', 'Bloch', 'Regis', 'Twig', 'Falls', 'Old', 'Boise', 'Boccoca', 'Tra', 'Age', 'Arcknight', 'Industries', 'Corestars', 'Entertainment', 'Company', 'Semantic', 'World', 'Rugby', 'Rampage', 'Novo', 'Mosteiro', 'Jeronimos', 'Aracena', 'Frame', 'Project', 'Doomben', 'Rats', 'Arcknight', 'Skyripper', 'Star', 'Yacht', 'Whitestone', 'Charlon',
-    'Doomben', 'Rats', 'The', 'Vidtube', 'AWOL', 'Starforce', 'HMS', 'EVA', 'Kalthas', 'Exile', 'Shift', 'Form', 'Caravan', 'Tame', 'Steam', 'Deck', 'SectionTitle', 'Anomaly', 'Archonexus', 'Cryptosleep', 'Psylink', 'psylink', 'Smokeleaf', 'GoJuice', 'Yayo', 'Joywire', 'Archotech', 'Bionic', 'Glitterpedia', 'Gnome', 'Gnom', 'Nim', 'Dos', 'Doomben', 'Rats'
+    'RoyalBed', 'BlastingCharges', 'Tynan', 'Sylvester'
 )
 
 function Get-TranslatableText([string]$text) {
@@ -69,6 +66,32 @@ function Get-TokenSignature([string]$text) {
     $list = New-Object System.Collections.Generic.List[string]
     foreach ($m in [regex]::Matches($text, '\[[^\]\n]+\]')) { $list.Add($m.Value) }
     $list.Sort()
+    return ($list -join ",")
+}
+
+function Get-NormalizedTokenSignature([string]$text) {
+    # A grammar rewrite may replace \"[ROOT_name]'s\" with \"[ROOT_possessive]\"
+    # (the shared polish step only does this for roots that expose a possessive
+    # grammar token). Accept that signature as an alternative, but do not require
+    # machine translation to use it everywhere.
+    $roots = @(
+        'ANIMAL', 'ANYPAWN', 'ATTACKER', 'BUYER', 'COLONIST', 'EXECUTIONER',
+        'HUMAN', 'HUNTER', 'INITIATOR', 'KILLER', 'MOTHER', 'PAWN', 'PRISONER',
+        'RECIPIENT', 'SELLER', 'SPOUSE1', 'STRIPPED', 'SURGEON', 'TRADER',
+        'TRAINER', 'VICTIM', 'asker', 'joiner'
+    )
+    $normalized = [regex]::Replace($text, '\[([A-Za-z0-9_]+)\](?:''s|\u2019s)', {
+        param($m)
+        $root = ($m.Groups[1].Value -split '_')[0]
+        if ($roots -contains $root) { return "[${root}_possessive]" }
+        return $m.Value
+    })
+    return (Get-TokenSignature $normalized)
+}
+
+function Get-TargetSignature([string]$text) {
+    $list = New-Object System.Collections.Generic.List[string]
+    foreach ($m in [regex]::Matches($text, 'Target[A-D]\b')) { $list.Add($m.Value) }
     return ($list -join ",")
 }
 
@@ -120,13 +143,16 @@ function Test-TextPair {
     if ((Get-TagSignature $Source) -ne (Get-TagSignature $Target)) {
         $errors.Add("TAGS: $Rel :: $Key")
     }
-    if ((Get-TokenSignature $Source) -ne (Get-TokenSignature $Target)) {
+    if ((Get-TokenSignature $Source) -ne (Get-TokenSignature $Target) -and (Get-NormalizedTokenSignature $Source) -ne (Get-TokenSignature $Target)) {
         if ($Source -match '->') {
             $errors.Add("BRACKET TOKENS: $Rel :: $Key")
         }
         else {
             $warnings.Add("BRACKET TOKENS: $Rel :: $Key")
         }
+    }
+    if ((Get-TargetSignature $Source) -ne (Get-TargetSignature $Target)) {
+        $errors.Add("TARGET PLACEHOLDERS: $Rel :: $Key")
     }
     if ((Get-MarkupSignature $Source) -ne (Get-MarkupSignature $Target)) {
         $errors.Add("INLINE MARKUP: $Rel :: $Key")

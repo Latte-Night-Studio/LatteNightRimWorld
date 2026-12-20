@@ -2,7 +2,7 @@
 <LanguageData>
 	<AteWithoutTable.stages.ate_without_table.label>їв без столу</AteWithoutTable.stages.ate_without_table.label>
 	<AteWithoutTable.stages.ate_without_table.description>Мені довелося їсти на землі. Хіба тут немає столу?</AteWithoutTable.stages.ate_without_table.description>
-	<BondedAnimalBanished.stages.bonded_animal_banished.label>прив’язанa тварина {0} вигнана</BondedAnimalBanished.stages.bonded_animal_banished.label>
+	<BondedAnimalBanished.stages.bonded_animal_banished.label>зв'язана тварина {0} вигнаний</BondedAnimalBanished.stages.bonded_animal_banished.label>
 	<BondedAnimalBanished.stages.bonded_animal_banished.description>Моя прив’язана тварина була вигнана!</BondedAnimalBanished.stages.bonded_animal_banished.description>
 	<ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.label>Мені довелося різати людиноподібного</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.label>
 	<ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>Я порізав кого-то як тварину.</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>
@@ -66,7 +66,7 @@
 	<ReleasedHealthyPrisoner.stages.prisoner_released.description>Ми звільнили здорового ув'язненого. Приємно знати, що ми навіть добре ставимося до ув'язнених.</ReleasedHealthyPrisoner.stages.prisoner_released.description>
 	<Rescued.stages.rescued.label>врятований</Rescued.stages.rescued.label>
 	<Rescued.stages.rescued.description>Мене врятували! Я майже думав, що все, кінець. Я так вдячний.</Rescued.stages.rescued.description>
-	<RescuedRelative.stages.rescued.label>врятований {0}</RescuedRelative.stages.rescued.label>
+	<RescuedRelative.stages.rescued.label>врятовано {0}</RescuedRelative.stages.rescued.label>
 	<RescuedRelative.stages.rescued.description>Ми врятували одного з моїх родичів. Нарешті я можу видихнути з полегшенням.</RescuedRelative.stages.rescued.description>
 	<SleepDisturbed.stages.disturbed_sleep.label>порушений сон</SleepDisturbed.stages.disturbed_sleep.label>
 	<SleepDisturbed.stages.disturbed_sleep.description>Мені заважали спати люди, що пересувалися поруч. Приватна кімната вирішила б цю проблему.</SleepDisturbed.stages.disturbed_sleep.description>

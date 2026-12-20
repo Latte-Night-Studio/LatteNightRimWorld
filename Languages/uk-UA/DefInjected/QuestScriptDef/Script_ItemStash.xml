@@ -8,13 +8,13 @@
 		<li>questName(priority=1)-&gt;[asker_nameDef] [stash] з [treasure]</li>
 		<li>questName-&gt;[stash] з [treasure]</li>
 		<li>stash-&gt;Схованка</li>
-		<li>stash-&gt;Кеш</li>
+		<li>stash-&gt;Тайник</li>
 		<li>stash-&gt;Колекція</li>
-		<li>stash-&gt;Shack</li>
-		<li>treasure-&gt; Скарб</li>
+		<li>stash-&gt;Халупа</li>
+		<li>treasure-&gt;Скарб</li>
 		<li>treasure-&gt;Цінності</li>
-		<li>treasure-&gt;Доля</li>
-		<li>treasure-&gt;Доброта</li>
+		<li>treasure-&gt;Багатство</li>
+		<li>treasure-&gt;Гостинці</li>
 		<li>treasure-&gt;Припаси</li>
 	</OpportunitySite_ItemStash.questNameRules.rulesStrings>
 	<OpportunitySite_ItemStash.LetterLabelQuestExpired.slateRef>Квест минув: [resolvedQuestName]</OpportunitySite_ItemStash.LetterLabelQuestExpired.slateRef>

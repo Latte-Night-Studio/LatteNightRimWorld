@@ -52,7 +52,7 @@
 	<SadisticRage.beginLetter>{0} впала в садистську лють.\n\n[PAWN_pronoun] збирається вилити [PAWN_possessive] злість на в'язнів.</SadisticRage.beginLetter>
 	<SadisticRage.recoveryMessage>{0} більше не перебуває в садистській люті.</SadisticRage.recoveryMessage>
 	<Slaughterer.label>бійник</Slaughterer.label>
-	<Slaughterer.baseInspectLine>Психічний стан: Slaughterer</Slaughterer.baseInspectLine>
+	<Slaughterer.baseInspectLine>Психічний стан: Різник</Slaughterer.baseInspectLine>
 	<Slaughterer.beginLetter>{0} пережив психічний зрив і збирається виплеснути [PAWN_possessive] гнів на ваших тварин.</Slaughterer.beginLetter>
 	<Slaughterer.recoveryMessage>{0} більше не вбиває випадкових тварин.</Slaughterer.recoveryMessage>
 	<Tantrum.label>істерика</Tantrum.label>

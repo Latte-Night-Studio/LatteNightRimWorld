@@ -5,7 +5,7 @@
 	<BrokeUpWithMeMood.stages.broken_up_with_by.label>розлучення з {0}</BrokeUpWithMeMood.stages.broken_up_with_by.label>
 	<BrokeUpWithMeMood.stages.broken_up_with_by.description>Мене просто викинули, як сміття.</BrokeUpWithMeMood.stages.broken_up_with_by.description>
 	<CheatedOnMe.stages.cheated_on_me.label>зрадив мене</CheatedOnMe.stages.cheated_on_me.label>
-	<CheatedOnMeMood.stages.cheated_on_by.label>було зрадено {0}</CheatedOnMeMood.stages.cheated_on_by.label>
+	<CheatedOnMeMood.stages.cheated_on_by.label>обманутий {0}</CheatedOnMeMood.stages.cheated_on_by.label>
 	<CheatedOnMeMood.stages.cheated_on_by.description>Як хтось міг зрадити мене!</CheatedOnMeMood.stages.cheated_on_by.description>
 	<Chitchat.stages.chitchat.label>балачки</Chitchat.stages.chitchat.label>
 	<CrashedTogether.stages.crashed_together.label>вразився разом</CrashedTogether.stages.crashed_together.label>
@@ -14,7 +14,7 @@
 	<DivorcedMeMood.stages.divorced_by.label>розлучений {0}</DivorcedMeMood.stages.divorced_by.label>
 	<DivorcedMeMood.stages.divorced_by.description>Ми дали обіцянку, а вони просто її порвали.</DivorcedMeMood.stages.divorced_by.description>
 	<FailedRomanceAttemptOnMe.stages.failed_to_romance_me.label>не вдалося мене закохати</FailedRomanceAttemptOnMe.stages.failed_to_romance_me.label>
-	<FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.label>довелося відштовхнути {0}</FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.label>
+	<FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.label>довелося відмовити {0}</FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.label>
 	<FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.description>Хтось, хто мені не подобається, намагався мене закохати.</FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.description>
 	<ForcedMeToTakeDrugs.stages.forced_me_to_take_drugs.label>змушений був приймати наркотики</ForcedMeToTakeDrugs.stages.forced_me_to_take_drugs.label>
 	<ForcedMeToTakeDrugsMood.stages.forced_to_take_drugs.label>змушений приймати наркотики</ForcedMeToTakeDrugsMood.stages.forced_to_take_drugs.label>
@@ -50,11 +50,11 @@
 	<KindWordsMood.stages.kind_words.description>Мені подарували добрі слова! Яка гарна людина!</KindWordsMood.stages.kind_words.description>
 	<RapportBuilt.stages.rapport_built.label>встановлено взаєморозуміння</RapportBuilt.stages.rapport_built.label>
 	<RebuffedMyRomanceAttempt.stages.rebuffed_me.label>відштовхнув мене</RebuffedMyRomanceAttempt.stages.rebuffed_me.label>
-	<RebuffedMyRomanceAttemptMood.stages.rebuffed_by.label>відштовхнув {0}</RebuffedMyRomanceAttemptMood.stages.rebuffed_by.label>
+	<RebuffedMyRomanceAttemptMood.stages.rebuffed_by.label>відмовлено {0}</RebuffedMyRomanceAttemptMood.stages.rebuffed_by.label>
 	<RebuffedMyRomanceAttemptMood.stages.rebuffed_by.description>Я намагався зав’язати роман, але отримав холодність. Погано відчуваюся.</RebuffedMyRomanceAttemptMood.stages.rebuffed_by.description>
 	<RecruitedMe.stages.recruited_me.label>найняв мене</RecruitedMe.stages.recruited_me.label>
 	<RejectedMyProposal.stages.rejected_my_proposal.label>відхилив мою пропозицію</RejectedMyProposal.stages.rejected_my_proposal.label>
-	<RejectedMyProposalMood.stages.my_proposal_was_rejected_by.label>мою пропозицію відхилили {0}</RejectedMyProposalMood.stages.my_proposal_was_rejected_by.label>
+	<RejectedMyProposalMood.stages.my_proposal_was_rejected_by.label>моя пропозиція була відхилена {0}</RejectedMyProposalMood.stages.my_proposal_was_rejected_by.label>
 	<RejectedMyProposalMood.stages.my_proposal_was_rejected_by.description>Я думав, що ми мали одружитися. Але мене просто відшили.</RejectedMyProposalMood.stages.my_proposal_was_rejected_by.description>
 	<RescuedMe.stages.rescued_me.label>врятував мене</RescuedMe.stages.rescued_me.label>
 	<RescuedMeByOfferingHelp.stages.rescued_me.label>врятував мене</RescuedMeByOfferingHelp.stages.rescued_me.label>

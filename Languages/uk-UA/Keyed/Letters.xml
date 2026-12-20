@@ -137,7 +137,7 @@
 	<LetterLabelPeaceTalks_Backfire>Мирні переговори мають протилежний результат</LetterLabelPeaceTalks_Backfire>
 	<LetterPeaceTalks_Backfire>Переговори мають зворотний результат. Незважаючи на обмін люб’язностями, делегати не досягли прогресу в суттєвих питаннях, а численні заяви були витлумачені як образи.\n\nВідносини з {0}: {1}.</LetterPeaceTalks_Backfire>
 	<LetterLabelPeaceTalks_TalksFlounder>Мирні переговори провалилися</LetterLabelPeaceTalks_TalksFlounder>
-	<LetterPeaceTalks_TalksFlounder>Переговори провалилися. Делегатам вдалося спілкуватися чітко та з елементарною повагою, але не змогли досягти прогресу щодо жодних справжніх питань.\n\nВідносини з {0} залишаються незмінними.</LetterPeaceTalks_TalksFlounder>
+	<LetterPeaceTalks_TalksFlounder>Переговори провалилися. Делегати змогли порозумітися чітко й з елементарною повагою, але їм не вдалося досягти прогресу щодо жодного справжнього питання.\n\nВідносини з {0} залишаються незмінними.</LetterPeaceTalks_TalksFlounder>
 	<LetterLabelPeaceTalks_Success>Успіх мирних переговорів</LetterLabelPeaceTalks_Success>
 	<LetterPeaceTalks_Success>Переговори були успішними. Делегати досягли нового взаєморозуміння з кількох істотних питань.\n\nВідносини з {0} покращилися завдяки {1}.</LetterPeaceTalks_Success>
 	<LetterLabelPeaceTalks_Triumph>Тріумф мирних переговорів</LetterLabelPeaceTalks_Triumph>
@@ -185,7 +185,7 @@
 	<QuestDiscoveredFromTrader>Під час розмови з трейдером {TRADER_nameDef}, {NEGOTIATOR_nameDef} дізналися про</QuestDiscoveredFromTrader>
 	<QuestDiscoveredFromBeggar>Щоб показати {RECEIVER_possessive} вдячність за вашу благодійність, жебрак {RECEIVER_nameDef} поділився таємницею з {GIVER_nameDef}.\n\nВи дізналися про</QuestDiscoveredFromBeggar>
 	<QuestDiscoveredFromDebug>Ви виявили</QuestDiscoveredFromDebug>
-	<LetterLabelQuestDropPodsArrived>Pods прибуло</LetterLabelQuestDropPodsArrived>
+	<LetterLabelQuestDropPodsArrived>Капсули прибули</LetterLabelQuestDropPodsArrived>
 	<LetterQuestDropPodsArrived>Прибули транспортні контейнери з наступним вмістом:\n\n{0}</LetterQuestDropPodsArrived>
 	<LetterLabelQuestItemsAddedToCaravanInventory>{CARAVAN_label} отримано предмети</LetterLabelQuestItemsAddedToCaravanInventory>
 	<LetterQuestItemsAddedToCaravanInventory>{CARAVAN_label} отримано наступне елементи:\n\n{THINGS}</LetterQuestItemsAddedToCaravanInventory>

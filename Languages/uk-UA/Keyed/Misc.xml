@@ -76,7 +76,7 @@
 	<StillWishContinue>Усе одно продовжити?</StillWishContinue>
 	<BabyTalk>ба,бах,бу,бух,га,гах,гу,ня,на,нах,ну,ву,ва,вух,ма,мах</BabyTalk>
 	<ThingMadeOfStuffLabel>{0} {1}</ThingMadeOfStuffLabel>
-	<SomeonesRoom>{PAWN_labelShort}'s {1}</SomeonesRoom>
+	<SomeonesRoom>{1} — {PAWN_labelShort}</SomeonesRoom>
 	<CouplesRoom>{PAWN1_labelShort} і {PAWN2_labelShort} {2}</CouplesRoom>
 	<StatRelatesToCurrentRoom>Важливо для цього типу приміщень.</StatRelatesToCurrentRoom>
 	<DeepResourceRemaining>{COUNT} {RESOURCE_label} тут під землею.</DeepResourceRemaining>

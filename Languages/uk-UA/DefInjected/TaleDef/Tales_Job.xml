@@ -2,59 +2,59 @@
 <LanguageData>
 	<AttendedParty.label>відвідана вечірка</AttendedParty.label>
 	<AttendedParty.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[ATTENDER_nameDef] відвідуючи вечірку [ORGANIZER_nameDef]</li>
-		<li>tale_noun-&gt;[ATTENDER_nameDef] відпочиваючи з [ORGANIZER_nameDef] на вечірці</li>
-		<li>image-&gt;[ATTENDER_nameFull] ведучи розмову з [ORGANIZER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[ATTENDER_nameFull] беручи напій у [ORGANIZER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[ATTENDER_nameFull] спілкуючись з [ORGANIZER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[ORGANIZER_nameFull] вітаючи [ATTENDER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[ORGANIZER_nameFull] представляючи [ATTENDER_nameFull] другу [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;з широкою усмішкою</li>
-		<li>circumstance_phrase-&gt;зі сміхом</li>
-		<li>circumstance_phrase-&gt;з [AdjectiveFriendly] усмішкою</li>
+		<li>tale_noun-&gt;[ATTENDER_nameDef] відвідують вечірку [ORGANIZER_nameDef].</li>
+		<li>tale_noun-&gt;[ATTENDER_nameDef] розслабляються з [ORGANIZER_nameDef] на вечірці.</li>
+		<li>image-&gt;[ATTENDER_nameFull] розмовляють з [ORGANIZER_nameFull] [circumstance_group].</li>
+		<li>image-&gt;[ATTENDER_nameFull] беруть напій від [ORGANIZER_nameFull] [circumstance_group].</li>
+		<li>image-&gt;[ATTENDER_nameFull] розмовляють з [ORGANIZER_nameFull] [circumstance_group].</li>
+		<li>image-&gt;[ORGANIZER_nameFull] вітають [ATTENDER_nameFull] [circumstance_group].</li>
+		<li>image-&gt;[ORGANIZER_nameFull] представляють [ATTENDER_nameFull] другові [circumstance_group].</li>
+		<li>circumstance_phrase-&gt;з широкою посмішкою</li>
+		<li>circumstance_phrase-&gt;з сміхом</li>
+		<li>circumstance_phrase-&gt;з [AdjectiveFriendly] посмішкою</li>
 		<li>circumstance_phrase-&gt;сміючись від душі</li>
 		<li>circumstance_phrase-&gt;під час [AdjectiveFriendly]</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] беруть участь у розмові.</li>
-		<li>desc_sentence-&gt;Площа прикрашена [Color] і [Color].</li>
+		<li>desc_sentence-&gt;Територія прикрашена [Color] та [Color].</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] грають неподалік.</li>
 	</AttendedParty.rulePack.rulesStrings>
 	<BuiltSnowman.label>збудований сніговик</BuiltSnowman.label>
 	<BuiltSnowman.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] будує сніговика</li>
-		<li>tale_noun-&gt;[PAWN_nameDef] грає у снігу</li>
-		<li>image-&gt;[PAWN_nameFull] формує сніжку [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] котить величезний сніговий шар по землі [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] розставляє [Vegetable] у приблизну форму людського обличчя [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] лежить у снігу [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;поки загорнутий у [Quantity_adjphrase] парки</li>
-		<li>circumstance_phrase-&gt;під час легкої заметілі</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] ліплять сніговика</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] грають у снігу</li>
+		<li>image-&gt;[PAWN_nameFull] формують сніжку [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] катають величезний сніговий шар по землі [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] розставляють [Vegetable] так, щоб утворилося приблизне людське обличчя [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] лежать у снігу [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;під час обгорнутості [Quantity_adjphrase] парками</li>
+		<li>circumstance_phrase-&gt;під час легкого снігового заметі</li>
 		<li>circumstance_phrase-&gt;поки [PAWN_possessive] друзі будують фортецю</li>
-		<li>circumstance_phrase-&gt;поки [PAWN_possessive] друзі будують сім’ю сніговиків</li>
-		<li>desc_sentence-&gt;У фоні сяє [Color] північне сяйво.</li>
-		<li>desc_sentence-&gt;Удалині [Community] вкрита снігом.</li>
+		<li>circumstance_phrase-&gt;поки [PAWN_possessive] друзі будують сімейного сніговика</li>
+		<li>desc_sentence-&gt;На задньому плані сяє [Color] полярне сяйво.</li>
+		<li>desc_sentence-&gt;Удалині [Community] покритий снігом.</li>
 		<li>desc_sentence-&gt;Поле [Vegetable] ледь видно крізь сніг.</li>
-		<li>desc_sentence-&gt;Снігом покриту [TerrainFeature] можна бачити здалеку.</li>
+		<li>desc_sentence-&gt;Далеко видно засніжене [TerrainFeature].</li>
 	</BuiltSnowman.rulePack.rulesStrings>
 	<BuriedCorpse.label>похований труп</BuriedCorpse.label>
 	<BuriedCorpse.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[DIGGER_nameDef] поховання [CORPSE_nameDef]</li>
-		<li>tale_noun-&gt;[DIGGER_nameDef] покладання [CORPSE_nameDef] на спочинок</li>
-		<li>image-&gt;[DIGGER_nameFull] стоячи біля могили [CORPSE_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[DIGGER_nameFull] сидячи біля могили [CORPSE_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[DIGGER_nameFull] прислоняючись до могили [CORPSE_nameFull] [circumstance_group]</li>
+		<li>tale_noun-&gt;[DIGGER_nameDef] ховаючи [CORPSE_nameDef]</li>
+		<li>tale_noun-&gt;[DIGGER_nameDef] кладучи [CORPSE_nameDef] спочивати</li>
+		<li>image-&gt;[DIGGER_nameFull] стоячи поруч із могилою [CORPSE_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[DIGGER_nameFull] сидячи поруч із могилою [CORPSE_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[DIGGER_nameFull] спираючись на могилу [CORPSE_nameFull] [circumstance_group]</li>
 		<li>image-&gt;[DIGGER_nameFull] пишучи текст на могилі [CORPSE_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[DIGGER_nameFull] малюючи мистецтво на могилі [CORPSE_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[DIGGER_nameFull] кладання тіла [CORPSE_nameFull] у могилу [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;з виразом [AdjectiveAngsty]</li>
-		<li>circumstance_phrase-&gt;і поглинутий роздумами</li>
-		<li>circumstance_phrase-&gt;дивлячись у далеку [TerrainFeature]</li>
+		<li>image-&gt;[DIGGER_nameFull] малюючи на могилі [CORPSE_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[DIGGER_nameFull] поміщаючи тіло [CORPSE_nameFull] у могилу [circumstance_group]</li>
+		<li>circumstance_phrase-&gt; з [AdjectiveAngsty] виразом</li>
+		<li>circumstance_phrase-&gt;і поглинутий у роздумах</li>
+		<li>circumstance_phrase-&gt;дивлячись на далеку [TerrainFeature]</li>
 		<li>circumstance_phrase-&gt;і тихо розмовляючи з меморіалом</li>
-		<li>desc_sentence-&gt;A [Color] аврора світиться на фоні.</li>
+		<li>desc_sentence-&gt;[Color] аврора світиться на фоні.</li>
 		<li>desc_sentence-&gt;Удалині [Community] покритий снігом.</li>
-		<li>desc_sentence-&gt; Примарне зображення [CORPSE_nameDef] спостерігає за сценою з [AdjectiveFriendly] виразом.</li>
-		<li>desc_sentence-&gt; Привид [CORPSE_nameDef] стоїть поруч із [DIGGER_nameDef], маючи [AdjectiveFriendly] вираз обличчя.</li>
-		<li>desc_sentence-&gt; Привидне зображення [CORPSE_nameDef] спостерігає за сценою з [AdjectiveAngsty] виразом.</li>
-		<li>desc_sentence-&gt; Духовне зображення [CORPSE_nameDef] стоїть поруч із [DIGGER_nameDef], з виразом [AdjectiveAngsty].</li>
+		<li>desc_sentence-&gt; Примарне зображення [CORPSE_nameDef] споглядає на сцену з [AdjectiveFriendly] виразом.</li>
+		<li>desc_sentence-&gt; Спектральне зображення [CORPSE_nameDef] стоїть поруч із [DIGGER_nameDef], з виразом [AdjectiveFriendly] на обличчі.</li>
+		<li>desc_sentence-&gt; Примарне зображення [CORPSE_nameDef] спостерігає за сценою з [AdjectiveAngsty] виразом.</li>
+		<li>desc_sentence-&gt; Примарне зображення [CORPSE_nameDef] стоїть поруч із [DIGGER_nameDef], маючи [AdjectiveAngsty] вираз обличчя.</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] відпочиває неподалік від місця події.</li>
 	</BuriedCorpse.rulePack.rulesStrings>
 	<CompletedLongConstructionProject.label>завершений довготривалий будівельний проект</CompletedLongConstructionProject.label>
@@ -63,71 +63,71 @@
 		<li>image-&gt;[PAWN_nameFull] будівництво [OBJECT_label] [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] складання [OBJECT_label] [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] полірування поверхні [OBJECT_label] [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] нанесення [PAWN_possessive] імені на [OBJECT_label] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;з блиском в [PAWN_possessive] оці</li>
-		<li>circumstance_phrase-&gt;витираючи піт з [PAWN_possessive] лоба</li>
-		<li>circumstance_phrase-&gt;поки в бруді</li>
-		<li>circumstance_phrase-&gt;поки пишно посміхається</li>
-		<li>circumstance_phrase-&gt;зі задоволеним виразом на [PAWN_possessive] обличчі</li>
-		<li>desc_sentence-&gt;[OBJECT_label] здається, що височіє над [PAWN_nameDef].</li>
+		<li>image-&gt;[PAWN_nameFull] надписуючи [PAWN_possessive] ім'я на [OBJECT_label] [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;з іскрою в [PAWN_possessive] оці</li>
+		<li>circumstance_phrase-&gt;витираючи піт з [PAWN_possessive] чола</li>
+		<li>circumstance_phrase-&gt;поки покритий брудом</li>
+		<li>circumstance_phrase-&gt;поки гордо посміхається</li>
+		<li>circumstance_phrase-&gt;з задоволеним виразом на [PAWN_possessive] обличчі</li>
+		<li>desc_sentence-&gt;[OBJECT_label] здається, що він височіє над [PAWN_nameDef].</li>
 		<li>desc_sentence-&gt;[OBJECT_label] світиться ніжним [Color].</li>
-		<li>desc_sentence-&gt;[OBJECT_label] витончено деталізовано.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] милуються [OBJECT_label].</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивляться з трепетом.</li>
+		<li>desc_sentence-&gt;[OBJECT_label] містить складні деталі.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] захоплюються [OBJECT_label].</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивляться з благоговінням.</li>
 	</CompletedLongConstructionProject.rulePack.rulesStrings>
 	<CompletedLongCraftingProject.label>завершено довгий проект виготовлення</CompletedLongCraftingProject.label>
 	<CompletedLongCraftingProject.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] завершення роботи над [OBJECT_label]</li>
-		<li>image-&gt;[PAWN_nameFull] працює над [OBJECT_label] [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] полірування поверхні [OBJECT_label] [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] додавання деталей поверхні до [OBJECT_label] [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] викарбовування ім'я [PAWN_possessive] на [OBJECT_label] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;з блиском в [PAWN_possessive] очах</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] завершуючи роботу над [OBJECT_label]</li>
+		<li>image-&gt;[PAWN_nameFull] працюючи над [OBJECT_label] [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] поліруючи поверхню [OBJECT_label] [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] додаючи деталі поверхні до [OBJECT_label] [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] написання [PAWN_possessive] імені на [OBJECT_label] [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;з блиском в [PAWN_possessive] оці</li>
 		<li>circumstance_phrase-&gt;витираючи піт з [PAWN_possessive] чола</li>
 		<li>circumstance_phrase-&gt;покритий брудом</li>
 		<li>circumstance_phrase-&gt;посміхаючись гордо</li>
-		<li>circumstance_phrase-&gt;з задоволеною мімікою на [PAWN_possessive] обличчі</li>
+		<li>circumstance_phrase-&gt;з задоволеним виразом на [PAWN_possessive] обличчі</li>
 		<li>desc_sentence-&gt;[OBJECT_label] світиться ніжним [Color].</li>
-		<li>desc_sentence-&gt;[OBJECT_label] має складну деталізацію.</li>
-		<li>desc_sentence-&gt;[PAWN_nameDef] піднімає [OBJECT_label], здавалося б, без зусиль.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивуються пристрою.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] захоплено дивляться.</li>
+		<li>desc_sentence-&gt;[OBJECT_label] детально опрацьоване.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] підіймає [OBJECT_label], здається, без зусиль.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] захоплюються пристроєм.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивляться з трепетом.</li>
 	</CompletedLongCraftingProject.rulePack.rulesStrings>
 	<EnteredCryptosleep.label>увійшов у криптосон</EnteredCryptosleep.label>
 	<EnteredCryptosleep.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] входить у криптосон</li>
-		<li>image-&gt;[PAWN_nameFull] лягає всередину катафалка для криптосну [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] відкриває порожній катафалк для криптосну [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] закриває себе всередині катафалка для криптосну [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] дивлячись крізь стіну крипто-сну над труною на світ, який вони збираються залишити [circumstance_group]</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] входячи у криптосон</li>
+		<li>image-&gt;[PAWN_nameFull] лежить всередині криптосонної труни [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] відкриваючи порожню криптосонну труну [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] запечативши себе всередині криптосонної труни [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] дивлячись крізь стіну крипто-сонної труни на світ, який вони збираються залишити [circumstance_group]</li>
 		<li>circumstance_phrase-&gt; з [AdjectiveAngsty] виразом</li>
-		<li>circumstance_phrase-&gt; занурений у роздуми</li>
-		<li>circumstance_phrase-&gt; дивлячись на далеку [TerrainFeature]</li>
+		<li>circumstance_phrase-&gt; поглинений думками</li>
+		<li>circumstance_phrase-&gt; дивлячись на далекі [TerrainFeature]</li>
 		<li>circumstance_phrase-&gt; і тихо розмовляючи сам з собою</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]s відпочиває поруч із місцем події.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy]s наближаються до території.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] відпочиває неподалік сцени.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] підходять до області.</li>
 		<li>desc_sentence-&gt;[PAWN_nameDef] випромінює рішучість.</li>
 		<li>desc_sentence-&gt;[PAWN_nameDef] помітно поранений.</li>
-		<li>desc_sentence-&gt;A [Color] аврора світить на тлі.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] навколо сцени розташовані заповнені крипто-сонні труни.</li>
+		<li>desc_sentence-&gt;[Color] північне сяйво світить на тлі.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] заповнені крипто-сонні труни оточують сцену.</li>
 	</EnteredCryptosleep.rulePack.rulesStrings>
 	<GainedMasterSkillWithoutPassion.label>опанував майстерну навичку</GainedMasterSkillWithoutPassion.label>
 	<GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[PAWN_nameDef] стаючи майстром у [SKILL_label] завданнях</li>
 		<li>image-&gt;[PAWN_nameFull] практикуючи [SKILL_label] навички [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] читаючи том про [SKILL_label] методи [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] проходження навчання навичкам [SKILL_label] [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] працюючи не покладаючи рук [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] завершення проєкту [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;під покриттям поту</li>
-		<li>circumstance_phrase-&gt;з видимою втомою</li>
-		<li>circumstance_phrase-&gt;з [AdjectiveAngsty] виразом обличчя</li>
-		<li>circumstance_phrase-&gt;з байдужим виразом обличчя</li>
+		<li>image-&gt;[PAWN_nameFull] отримуючи навчання у [SKILL_label] навичках [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] працюючи не покладаючи сил [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] закінчуючи проєкт [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;поки весь у поті</li>
+		<li>circumstance_phrase-&gt;із видимим виснаженням</li>
+		<li>circumstance_phrase-&gt;з [AdjectiveAngsty] виразом</li>
+		<li>circumstance_phrase-&gt;з байдужим виразом</li>
 		<li>desc_sentence-&gt;Сцена оточена [Quantity_adjphrase] невдалими експериментами.</li>
 		<li>desc_sentence-&gt;Сцена оточена [Quantity_adjphrase] книгами.</li>
-		<li>desc_sentence-&gt;[PAWN_possessive] в роботі видна майстерність.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивиться з подивом.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] дивиться з подивом.</li>
+		<li>desc_sentence-&gt;[PAWN_possessive] майстерність помітна у роботі.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] спостерігає з подивом.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] спостерігає з подивом.</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] ефірні духи давніх майстрів спостерігають згори.</li>
 	</GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
 	<GainedMasterSkillWithPassion.label>здобув майстерність з пристрастю</GainedMasterSkillWithPassion.label>
@@ -135,177 +135,177 @@
 		<li>tale_noun-&gt;[PAWN_nameDef] стаючи майстром у [SKILL_label] завданнях</li>
 		<li>image-&gt;[PAWN_nameFull] практикуючи [SKILL_label] навички [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] читаючи том про [SKILL_label] методи [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] отримуючи навчання для [SKILL_label] навичок [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] працюючи завзято [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] закінчуючи проєкт [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] отримання навчання для [SKILL_label] навичок [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] працюючи не покладаючи сил [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] завершення проєкту [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;з [AdjectiveFriendly] виразом</li>
 		<li>circumstance_phrase-&gt;з радісним виразом</li>
 		<li>circumstance_phrase-&gt;поки [VerbFriendly]</li>
-		<li>circumstance_phrase-&gt;з радісним вигуком</li>
-		<li>circumstance_phrase-&gt;під покриттям поту</li>
-		<li>circumstance_phrase-&gt;з видимою втомою</li>
+		<li>circumstance_phrase-&gt;з бадьорим криком</li>
+		<li>circumstance_phrase-&gt;поки в поті лиця</li>
+		<li>circumstance_phrase-&gt;з явною втомою</li>
 		<li>desc_sentence-&gt;Об’єкт оточений результатами [Quantity_adjphrase] невдалих експериментів.</li>
-		<li>desc_sentence-&gt;Об’єкт оточений [Quantity_adjphrase] книгами.</li>
+		<li>desc_sentence-&gt;Об’єкт оточений [Quantity_adjphrase] книжками.</li>
 		<li>desc_sentence-&gt;[PAWN_possessive] майстерність видна у роботі.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] захоплено спостерігає.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] спостерігає з подивом.</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] спостерігає з подивом.</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] ефірні духи давніх майстрів спостерігають згори.</li>
 	</GainedMasterSkillWithPassion.rulePack.rulesStrings>
 	<IncreasedMenagerie.label>збільшена менажерія</IncreasedMenagerie.label>
 	<IncreasedMenagerie.rulePack.rulesStrings>
-		<li>tale_noun(p=3)-&gt;[HUMAN_nameDef] вербування ще однієї тварини до [HUMAN_possessive] зростаючої [AnimalGroup]</li>
-		<li>tale_noun-&gt;[HUMAN_nameDef] за собою слідує [AnimalGroup]</li>
-		<li>tale_noun-&gt;[HUMAN_nameDef] приборкання [ANIMAL_nameDef]</li>
-		<li>image-&gt;[HUMAN_nameFull] приборкування [ANIMAL_nameFull] [circumstance_group]</li>
+		<li>tale_noun(p=3)-&gt;[HUMAN_nameDef] вербування ще однієї тварини до [HUMAN_possessive] вирощування [AnimalGroup]</li>
+		<li>tale_noun-&gt;[HUMAN_nameDef] бути переслідуваним [AnimalGroup]</li>
+		<li>tale_noun-&gt;[HUMAN_nameDef] приручення [ANIMAL_nameDef]</li>
+		<li>image-&gt;[HUMAN_nameFull] приручення [ANIMAL_nameFull] [circumstance_group]</li>
 		<li>image-&gt;[HUMAN_nameFull] пропонування шматочка їжі [ANIMAL_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[HUMAN_nameFull] пошепки до нервової [ANIMAL_label] [circumstance_group]</li>
-		<li>image-&gt;[HUMAN_nameFull] заспокоювання дикої [ANIMAL_label] [circumstance_group]</li>
+		<li>image-&gt;[HUMAN_nameFull] шепіт наляканому [ANIMAL_label] [circumstance_group]</li>
+		<li>image-&gt;[HUMAN_nameFull] заспокоєння дикої [ANIMAL_label] [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;з великою обережністю та увагою</li>
-		<li>circumstance_phrase-&gt;з усмішкою</li>
+		<li>circumstance_phrase-&gt;з посмішкою</li>
 		<li>circumstance_phrase-&gt;втомлений, але щасливий</li>
-		<li>circumstance_phrase-&gt;з [AnimalGroup] на фоні</li>
+		<li>circumstance_phrase-&gt;з [AnimalGroup] на задньому фоні</li>
 		<li>desc_sentence-&gt;[HUMAN_nameDef] оточений незліченними [Animal].</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] рухається, щоб приєднатися до [AnimalGroup] своїх родичів.</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef] прямує приєднатися до [AnimalGroup] своїх родичів.</li>
 		<li>desc_sentence-&gt;Сцена заповнена [Animal] та [Animal].</li>
-		<li>desc_sentence-&gt;Лінія незліченних [Animal] чекає, щоб їх приручив [HUMAN_nameDef].</li>
+		<li>desc_sentence-&gt;Лінія незліченних [Animal] чекає на приручення [HUMAN_nameDef].</li>
 	</IncreasedMenagerie.rulePack.rulesStrings>
 	<Meditated.label>медитував</Meditated.label>
 	<Meditated.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[PAWN_nameDef] медитуючи</li>
 		<li>image-&gt;[PAWN_nameFull] сидячи під [TreeType] деревом, [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] сидячи тихо, [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] вдивляючись у далечінь і [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] закриваючи [PAWN_possessive] очі і [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;випромінюючи спокій</li>
-		<li>circumstance_phrase-&gt;з тихою посмішкою</li>
-		<li>circumstance_phrase-&gt;з [VerbFriendly] посмішкою</li>
-		<li>circumstance_phrase-&gt;м’яко світиться</li>
-		<li>circumstance_phrase-&gt;оточений [Color] аурою</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивляться на [PAWN_objective].</li>
+		<li>image-&gt;[PAWN_nameFull] сидячи спокійно, [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] вдивляючись у далечінь та [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] закриваючи [PAWN_possessive] очі та [circumstance_group]</li>
+		<li>circumstance_phrase-&gt; випромінюючи спокій</li>
+		<li>circumstance_phrase-&gt; з тихою усмішкою</li>
+		<li>circumstance_phrase-&gt; з [VerbFriendly] усмішкою</li>
+		<li>circumstance_phrase-&gt; м'яко сяючий</li>
+		<li>circumstance_phrase-&gt; оточений [Color] аурою</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] погляд на [PAWN_objective].</li>
 		<li>desc_sentence-&gt;[PAWN_pronoun] оточений [Quantity_adjphrase] [Animal].</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] спокійно відпочивають.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] захоплено спостерігають за сценою.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] спочиває спокійно.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] захоплені сценою.</li>
 	</Meditated.rulePack.rulesStrings>
 	<MinedValuable.label>цінні шахти</MinedValuable.label>
 	<MinedValuable.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] видобувають багату жилу [MATERIAL_label]</li>
-		<li>image-&gt;[PAWN_nameFull] працюють на стіні [MATERIAL_label] за допомогою гірничих інструментів, [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] тримають шматок [MATERIAL_label], [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] спираються на стіну [MATERIAL_label], [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] координують команду розкопок біля багатої жили [MATERIAL_label], [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] уважно оглядають багату жилу [MATERIAL_label], [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;інтенсивно потіють</li>
-		<li>circumstance_phrase-&gt;мають [AdjectiveFriendly] вираз</li>
-		<li>circumstance_phrase-&gt;мають [AdjectiveFriendly] вираз</li>
-		<li>circumstance_phrase-&gt;гордо посміхаються</li>
-		<li>circumstance_phrase-&gt;задоволений вираз на обличчі [PAWN_possessive]</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [ally] допомагає.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] блукає територією.</li>
-		<li>desc_sentence-&gt;У фоні є [Community].</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] видніються подальші жилки на відстані.</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] видобуваючи багату жилу [MATERIAL_label]</li>
+		<li>image-&gt;[PAWN_nameFull] працює над [MATERIAL_label] стіною за допомогою гірничих інструментів, [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] тримає шматок [MATERIAL_label], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] спирається на стіну [MATERIAL_label], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] координує команду з розкопок біля багатої жилки [MATERIAL_label], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] ретельно оглядає багату жилку [MATERIAL_label], [circumstance_group]</li>
+		<li>circumstance_phrase-&gt; сильно пітніє</li>
+		<li>circumstance_phrase-&gt; має [AdjectiveFriendly] вираз обличчя</li>
+		<li>circumstance_phrase-&gt; має [AdjectiveFriendly] вираз обличчя</li>
+		<li>circumstance_phrase-&gt; гордо посміхається</li>
+		<li>circumstance_phrase-&gt; задоволений вираз обличчя [PAWN_possessive]</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [ally] допомагають.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] блукають цією територією.</li>
+		<li>desc_sentence-&gt;На задньому плані є [Community].</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] видніються далекі жилки.</li>
 		<li>desc_sentence-&gt;Віддалено видно [TerrainFeature].</li>
-		<li>desc_sentence-&gt;[PAWN_nameDef] спітнілий і брудний від роботи.</li>
+		<li>desc_sentence-&gt;[PAWN_nameDef] спітнілий та брудний від роботи.</li>
 	</MinedValuable.rulePack.rulesStrings>
 	<PlayedGame.label>грав у гру</PlayedGame.label>
 	<PlayedGame.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] розслабляється на [OBJECT_label].</li>
-		<li>tale_noun-&gt;[PAWN_nameDef] грає в ігри на [OBJECT_label].</li>
-		<li>tale_noun-&gt;[PAWN_nameDef] насолоджується [PAWN_objective] собою на [OBJECT_label].</li>
-		<li>image-&gt;[PAWN_nameFull] чекає на стільці, [circumstance_group].</li>
-		<li>image-&gt;[PAWN_nameFull] навис над [OBJECT_label], [circumstance_group].</li>
-		<li>image-&gt;[PAWN_nameFull] сидить поруч із [OBJECT_label], [circumstance_group].</li>
-		<li>image-&gt;[PAWN_nameFull] перемагає в [OBJECT_label], [circumstance_group].</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] відпочиває в [OBJECT_label]</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] грає в ігри в [OBJECT_label]</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] насолоджується [PAWN_objective] собою в [OBJECT_label]</li>
+		<li>image-&gt;[PAWN_nameFull] чекає на стільці, [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] націлений над [OBJECT_label], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] сидить поруч із [OBJECT_label], [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] виграє в [OBJECT_label], [circumstance_group]</li>
 		<li>image-&gt;[PAWN_nameFull] програє в [OBJECT_label], [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;напруга з енергією</li>
+		<li>circumstance_phrase-&gt;напружений енергією</li>
 		<li>circumstance_phrase-&gt;[PAWN_possessive] тіло розслаблене</li>
-		<li>circumstance_phrase-&gt;планування [PAWN_possessive] наступного кроку</li>
-		<li>circumstance_phrase-&gt;легкий масаж [PAWN_possessive] зап'ястків</li>
+		<li>circumstance_phrase-&gt;планує [PAWN_possessive] наступну дію</li>
+		<li>circumstance_phrase-&gt;легко масажує [PAWN_possessive] зап’ястя</li>
 		<li>circumstance_phrase-&gt;[angstyverb] з [AdjectiveAngsty] виразом</li>
-		<li>circumstance_phrase-&gt;носячи [AdjectiveAngsty] вигляд</li>
+		<li>circumstance_phrase-&gt;одягає [AdjectiveAngsty] вигляд</li>
 		<li>circumstance_phrase-&gt;[angstyverb]</li>
-		<li>desc_sentence-&gt;Сіяє [Color] північне сяйво на фоні.</li>
-		<li>desc_sentence-&gt;Вдалині видно [Community].</li>
-		<li>desc_sentence-&gt;Вдалині видно [TerrainFeature].</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] грають також.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] грають поруч.</li>
+		<li>desc_sentence-&gt;[Color] аврора світиться на тлі.</li>
+		<li>desc_sentence-&gt;Удалині видніється [Community].</li>
+		<li>desc_sentence-&gt;Удалині видніється [TerrainFeature].</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] також грають.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] грають неподалік.</li>
 		<li>desc_sentence-&gt;[PAWN_nameDef] світиться [Color] аурою.</li>
 		<li>desc_sentence-&gt;[PAWN_nameDef] риси перебільшені.</li>
 		<li>desc_sentence-&gt;[PAWN_nameDef] височіє над сценою.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] повалені у поразці.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] сидять, схилившись у поразці.</li>
 	</PlayedGame.rulePack.rulesStrings>
 	<Prayed.label>молився</Prayed.label>
 	<Prayed.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[PAWN_nameDef] молячись</li>
-		<li>tale_noun-&gt;[PAWN_nameDef] молячись до вищої сили</li>
-		<li>image-&gt;[PAWN_nameFull] вдивляючись у далечінь і [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] заплющуючи [PAWN_possessive] очі і [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] складаючи [PAWN_possessive] руки і [circumstance_group]</li>
-		<li>image-&gt;[PAWN_nameFull] вдивляючись у небо і [circumstance_group]</li>
-		<li>circumstance_phrase-&gt; випромінюючи спокій</li>
-		<li>circumstance_phrase-&gt; лагідно шепочучи</li>
-		<li>circumstance_phrase-&gt; з надією на обличчі</li>
-		<li>circumstance_phrase-&gt; ніжно світячись</li>
-		<li>circumstance_phrase-&gt; оточений [Color] аурою</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] погляд на [PersonJob].[PAWN_objective]</li>
-		<li>desc_sentence-&gt;[PAWN_pronoun] оточений [Quantity_adjphrase] [Animal].</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] моляться</li>
+		<li>tale_noun-&gt;[PAWN_nameDef] моляться вищій силі</li>
+		<li>image-&gt;[PAWN_nameFull] вдивляючись у далечінь та [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] закриваючи [PAWN_possessive] очі та [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] стискаючи [PAWN_possessive] руки та [circumstance_group]</li>
+		<li>image-&gt;[PAWN_nameFull] дивлячись у небо та [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;випромінюючи спокій</li>
+		<li>circumstance_phrase-&gt;м’яко шепочучи</li>
+		<li>circumstance_phrase-&gt;маючи на обличчі вираз надії</li>
+		<li>circumstance_phrase-&gt;м’яко світячись</li>
+		<li>circumstance_phrase-&gt;оточений [Color] аурою</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивиться на [PAWN_objective].</li>
+		<li>desc_sentence-&gt;[PAWN_pronoun] оточений(а) [Quantity_adjphrase] [Animal].</li>
 		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] спочиває мирно.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy]s в захваті від сцени.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] захоплено дивляться на сцену.</li>
 	</Prayed.rulePack.rulesStrings>
 	<PutIntoCryptosleep.label>переведено в кріптосон</PutIntoCryptosleep.label>
 	<PutIntoCryptosleep.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[CARRIER_nameDef] кладе [SLEEPER_nameDef] у кріптосон</li>
-		<li>image-&gt;[CARRIER_nameFull] поміщає [SLEEPER_nameDef] у саркофаг для кріптосну [circumstance_group]</li>
-		<li>image-&gt;[CARRIER_nameFull] відкриває порожній саркофаг для кріптосну, підтримуючи [SLEEPER_nameDef] [circumstance_group]</li>
-		<li>image-&gt;[CARRIER_nameFull] запечатує [SLEEPER_nameDef] у саркофазі для кріптосну [circumstance_group]</li>
-		<li>image-&gt;[CARRIER_nameFull] відходить, тоді як [SLEEPER_nameDef] дивиться крізь стінку саркофага для кріптосну [circumstance_group]</li>
-		<li>circumstance_phrase(p=3)-&gt;з виразом [AdjectiveAny]</li>
-		<li>circumstance_phrase-&gt;замислившись</li>
-		<li>circumstance_phrase-&gt;дивлячись на далеку [TerrainFeature]</li>
+		<li>tale_noun-&gt;[CARRIER_nameDef] поміщаючи [SLEEPER_nameDef] у криптосон</li>
+		<li>image-&gt;[CARRIER_nameFull] поміщаючи [SLEEPER_nameDef] всередину кришки криптосну [circumstance_group]</li>
+		<li>image-&gt;[CARRIER_nameFull] відкриваючи порожню кришку криптосну, підтримуючи [SLEEPER_nameDef] [circumstance_group]</li>
+		<li>image-&gt;[CARRIER_nameFull] запечатуючи [SLEEPER_nameDef] всередині кришки криптосну [circumstance_group]</li>
+		<li>image-&gt;[CARRIER_nameFull] відходячи, поки [SLEEPER_nameDef] дивиться через стінку кришки криптосну [circumstance_group]</li>
+		<li>circumstance_phrase(p=3)-&gt;з [AdjectiveAny] виразом</li>
+		<li>circumstance_phrase-&gt;занурений у роздуми</li>
+		<li>circumstance_phrase-&gt;пильно дивлячись у далечінь [TerrainFeature]</li>
 		<li>circumstance_phrase-&gt;з видимою напругою між двома</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]s відпочивають неподалік сцени.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy]s наближаються до місця події.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]відпочиває неподалік від сцени.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy]наближаються до місця.</li>
 		<li>desc_sentence-&gt;[CARRIER_nameDef] випромінює рішучість.</li>
-		<li>desc_sentence-&gt;[SLEEPER_nameDef] помітно поранений.</li>
+		<li>desc_sentence-&gt;[SLEEPER_nameDef] видно, що поранений.</li>
 		<li>desc_sentence-&gt;[SLEEPER_nameDef] виглядає виснаженим.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] наповнені криптоснімові труни оточують сцену.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] заповнені криптосонними контейнерами оточують сцену.</li>
 	</PutIntoCryptosleep.rulePack.rulesStrings>
 	<Stripped.label>роздягнений</Stripped.label>
 	<Stripped.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[TAKER_nameDef] роздягає [STRIPPED_nameDef]</li>
-		<li>image-&gt;[TAKER_nameFull] роздягнувши [STRIPPED_nameFull] на публіці [circumstance_group]</li>
-		<li>image-&gt;[TAKER_nameFull] знімаючи одяг [STRIPPED_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[TAKER_nameFull] тримає обійм одягу [Apparel], стоячи поруч із [STRIPPED_nameFull], який повністю голий [circumstance_group]</li>
-		<li>image-&gt;[TAKER_nameFull] терпляче чекає, поки [STRIPPED_nameFull] знімає [STRIPPED_possessive] одяг [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;з усвідомленою ціллю</li>
-		<li>circumstance_phrase-&gt;без найменшого натяку на сором</li>
-		<li>circumstance_phrase-&gt;поки інші спостерігають</li>
-		<li>circumstance_phrase-&gt;не з очевидної причини</li>
-		<li>circumstance_phrase-&gt;поки спостерігають спантелені тварини</li>
-		<li>desc_sentence-&gt;[STRIPPED_nameDef] помітно збуджений.</li>
-		<li>desc_sentence-&gt;[STRIPPED_nameDef] покритий необґрунтованою вологою.</li>
-		<li>desc_sentence-&gt;[STRIPPED_nameDef] важко дихає без очевидної причини.</li>
-		<li>desc_sentence-&gt;[STRIPPED_nameDef] пестить кущ.</li>
-		<li>desc_sentence-&gt;[STRIPPED_nameDef] має лише [AdjectiveAngsty] вираз обличчя.</li>
+		<li>tale_noun-&gt;[TAKER_nameDef] роздягаючи [STRIPPED_nameDef]</li>
+		<li>image-&gt;[TAKER_nameFull] роздягаючись [STRIPPED_nameFull] на публіці [circumstance_group]</li>
+		<li>image-&gt;[TAKER_nameFull] знімаючи одяг з [STRIPPED_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[TAKER_nameFull] тримаючи під руки [Apparel], стоячи поруч із [STRIPPED_nameFull], який зовсім голий [circumstance_group]</li>
+		<li>image-&gt;[TAKER_nameFull] терпляче чекаючи, поки [STRIPPED_nameFull] зніме [STRIPPED_possessive] одяг [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;з відчуттям мети</li>
+		<li>circumstance_phrase-&gt;без жодного сорому</li>
+		<li>circumstance_phrase-&gt;поки інші дивляться</li>
+		<li>circumstance_phrase-&gt;без очевидної причини</li>
+		<li>circumstance_phrase-&gt;поки спантеличені тварини дивляться</li>
+		<li>desc_sentence-&gt;[STRIPPED_nameDef]помітно збуджений.</li>
+		<li>desc_sentence-&gt;[STRIPPED_nameDef]покритий невідомою вологою.</li>
+		<li>desc_sentence-&gt;[STRIPPED_nameDef]дихає важко без видимої причини.</li>
+		<li>desc_sentence-&gt;[STRIPPED_nameDef]ласкає кущ.</li>
+		<li>desc_sentence-&gt;[STRIPPED_nameDef]має лише [AdjectiveAngsty] вираз обличчя.</li>
 	</Stripped.rulePack.rulesStrings>
 	<VisitedGrave.label>відвідана могила</VisitedGrave.label>
 	<VisitedGrave.rulePack.rulesStrings>
-		<li>tale_noun-&gt;[VISITOR_nameDef] відвідуючи могилу [CORPSE_nameDef]</li>
-		<li>tale_noun-&gt;[VISITOR_nameDef] відвідуючи могилу [CORPSE_nameDef]</li>
-		<li>image-&gt;[VISITOR_nameFull] стоячи поруч з могилою [CORPSE_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[VISITOR_nameFull] сидячи поруч з могилою [CORPSE_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[VISITOR_nameFull] спираючись на могилу [CORPSE_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[VISITOR_nameFull] читаючи напис на могилі [CORPSE_nameFull] [circumstance_group]</li>
+		<li>tale_noun-&gt;[VISITOR_nameDef]відвідуючи могилу [CORPSE_nameDef]</li>
+		<li>tale_noun-&gt;[VISITOR_nameDef]відвідуючи могилу [CORPSE_nameDef]</li>
+		<li>image-&gt;[VISITOR_nameFull]стоїть поруч з могилою [CORPSE_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[VISITOR_nameFull]сидить поруч з могилою [CORPSE_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[VISITOR_nameFull]припав до могили [CORPSE_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[VISITOR_nameFull]читає напис на могилі [CORPSE_nameFull] [circumstance_group]</li>
 		<li>image-&gt;[VISITOR_nameFull] дивлячись на мистецтво на могилі [CORPSE_nameFull] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt; з [AdjectiveAngsty] виразом обличчя</li>
-		<li>circumstance_phrase-&gt; і заглиблений у думки</li>
-		<li>circumstance_phrase-&gt;, дивлячись на далекого [TerrainFeature]</li>
-		<li>circumstance_phrase-&gt; і тихо розмовляючи з меморіалом</li>
-		<li>desc_sentence-&gt;A [Color] аврора світиться на тлі.</li>
-		<li>desc_sentence-&gt;Вдалині [Community] покритий снігом.</li>
-		<li>desc_sentence-&gt;Спектральне зображення [CORPSE_nameDef] спостерігає за сценою з [AdjectiveFriendly] виразом.</li>
-		<li>desc_sentence-&gt;Спектральне зображення [CORPSE_nameDef] стоїть поруч з [VISITOR_nameDef], маючи [AdjectiveFriendly] вираз.</li>
-		<li>desc_sentence-&gt;Спектральне зображення [CORPSE_nameDef] спостерігає за сценою з [AdjectiveAngsty] виразом.</li>
-		<li>desc_sentence-&gt;Спектральне зображення [CORPSE_nameDef] стоїть поруч з [VISITOR_nameDef], маючи [AdjectiveAngsty] вираз.</li>
-		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]s відпочивають біля сцени.</li>
+		<li>circumstance_phrase-&gt; із [AdjectiveAngsty] виразом</li>
+		<li>circumstance_phrase-&gt;і задумавшись</li>
+		<li>circumstance_phrase-&gt;поглядаючи на далеку [TerrainFeature]</li>
+		<li>circumstance_phrase-&gt;і тихо розмовляючи з меморіалом</li>
+		<li>desc_sentence-&gt;[Color] північне сяйво світиться на фоні.</li>
+		<li>desc_sentence-&gt;У далині [Community] покритий снігом.</li>
+		<li>desc_sentence-&gt; Примарне зображення [CORPSE_nameDef] спостерігає за сценою з [AdjectiveFriendly] виразом.</li>
+		<li>desc_sentence-&gt; Примарне зображення [CORPSE_nameDef] стоїть поруч із [VISITOR_nameDef], з виразом [AdjectiveFriendly].</li>
+		<li>desc_sentence-&gt; спектральне зображення [CORPSE_nameDef] спостерігає за сценою з [AdjectiveAngsty] виразом.</li>
+		<li>desc_sentence-&gt; спектральне зображення [CORPSE_nameDef] стоїть поруч із [VISITOR_nameDef], маючи [AdjectiveAngsty] вираз обличчя.</li>
+		<li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] відпочиває неподалік від місця події.</li>
 	</VisitedGrave.rulePack.rulesStrings>
 </LanguageData>

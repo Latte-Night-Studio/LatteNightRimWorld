@@ -17,7 +17,7 @@
 	<Mech_Lancer.tools.right_fist.labelNoLocation>кулак</Mech_Lancer.tools.right_fist.labelNoLocation>
 	<Mech_Lancer.tools.head.label>голова</Mech_Lancer.tools.head.label>
 	<Mech_Pikeman.label>пікінг</Mech_Pikeman.label>
-	<Mech_Pikeman.description>Незграбний багатоногий бойовий механоїд, спеціалізований на використанні дальньої зброї. Хоча ефективний на відстані, він слабкий у ближньому бою та рукопашних сутичках.\n\nВетерани війни з механоїдами знають, що часто найбезпечніше місце поруч зі пикинером — це торкатися його.</Mech_Pikeman.description>
+	<Mech_Pikeman.description>Корявий баганіжковий бойовий механоїд, спеціалізований як платформа для далекобійної зброї. Хоча він ефективний на дальній відстані, він слабкий у ближньому бою та рукопашних сутичках.\n\nВетерани війни механоїдів знають, що часто найбезпечніше біля пікінера — це торкатися його.</Mech_Pikeman.description>
 	<Mech_Pikeman.tools.front_left_leg.label>передня ліва нога</Mech_Pikeman.tools.front_left_leg.label>
 	<Mech_Pikeman.tools.front_left_leg.labelNoLocation>нога</Mech_Pikeman.tools.front_left_leg.labelNoLocation>
 	<Mech_Pikeman.tools.front_right_leg.label>передня права нога</Mech_Pikeman.tools.front_right_leg.label>
@@ -31,6 +31,6 @@
 	<Mech_Scyther.tools.right_blade.labelNoLocation>лезо</Mech_Scyther.tools.right_blade.labelNoLocation>
 	<Mech_Scyther.tools.head.label>голова</Mech_Scyther.tools.head.label>
 	<Mech_Termite.label>терміт</Mech_Termite.label>
-	<Mech_Termite.description>Механоїд середніх розмірів. Термiти спеціалізуються на ритті тунелів, копанні та прориві оборонних споруд. Захисники повинні вирішити, чи намагатися знищити термiта до того, як він прорве їхню оборону, чи чекати там, де він з’явиться.</Mech_Termite.description>
+	<Mech_Termite.description>Механоїд середніх розмірів. Терміти спеціалізуються на ритті тунелів, копанні та прориві оборонних споруд. Захисники повинні вирішити, чи намагатися знищити терміта до того, як він прорве їхню оборону, чи чекати там, де він з’явиться.</Mech_Termite.description>
 	<Mech_Termite.tools.head.label>голова</Mech_Termite.tools.head.label>
 </LanguageData>

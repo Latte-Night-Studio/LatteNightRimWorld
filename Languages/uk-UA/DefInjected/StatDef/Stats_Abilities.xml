@@ -4,10 +4,10 @@
 	<Ability_CastingTime.description>Скільки часу займає виконання цієї здібності.</Ability_CastingTime.description>
 	<Ability_CastingTime.formatString>{0} с</Ability_CastingTime.formatString>
 	<Ability_DetectChancePerEntropy.label>виявлення шанс</Ability_DetectChancePerEntropy.label>
-	<Ability_DetectChancePerEntropy.description>Імовірність того, що цей психічний вплив буде виявлений під час використання.\n\nДеякі фракції намагаються запроваджувати закони, які обмежують деякі здібності лише для тих, хто має певні титули. Коли ви використовуєте здібність, існує шанс, що психічний підпис буде виявлено на відстані, що призводить до дипломатичних наслідків.</Ability_DetectChancePerEntropy.description>
+	<Ability_DetectChancePerEntropy.description>Ймовірність того, що цей психічний дар буде виявлений під час його використання.\n\nДеякі фракції намагаються запроваджувати закони, які обмежують деякі здібності лише для тих, хто має певні титули. Коли ви використовуєте силу, існує шанс, що психічний підпис буде виявлений на відстані, що призводить до дипломатичних наслідків.</Ability_DetectChancePerEntropy.description>
 	<Ability_Duration.label>тривалість</Ability_Duration.label>
 	<Ability_Duration.description>Як довго тримаються ефекти цієї здібності.</Ability_Duration.description>
-	<Ability_Duration.formatString>{0} с</Ability_Duration.formatString>
+	<Ability_Duration.formatString>{0} s</Ability_Duration.formatString>
 	<Ability_EffectRadius.label>радіус дії</Ability_EffectRadius.label>
 	<Ability_EffectRadius.description>Радіус зони впливу цієї здібності.</Ability_EffectRadius.description>
 	<Ability_EntropyGain.label>приріст нейронного тепла</Ability_EntropyGain.label>

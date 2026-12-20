@@ -10,7 +10,7 @@
 	<ColdSnap.description>Незвичайне похолодання замерзає в регіоні.</ColdSnap.description>
 	<ColdSnap.descriptionFuture>фронт холодного повітря охолодить територію навколо [map_definite] для [gameConditionDuration_duration], завдаючи шкоди посівам і будь-якій людині чи тварині без належного захисту</ColdSnap.descriptionFuture>
 	<ColdSnap.endMessage>Похолодання минуло.</ColdSnap.endMessage>
-	<ColdSnap.letterText>Настало незвичайне похолодання in.\n\nПохолодання може швидко вбити від переохолодження. Обов’язково створіть приміщення з підігрівом, щоб вижити, одягніть відповідний одяг і спробуйте збирати врожай, перш ніж він замерзне та загине.</ColdSnap.letterText>
+	<ColdSnap.letterText>Почалося незвичайне похолодання.\n\nПохолодання може швидко вбивати від переохолодження. Обов’язково збудуйте приміщення з підігрівом, щоб вижити, вдягніть відповідний одяг і спробуйте зібрати врожай, перш ніж він замерзне й загине.</ColdSnap.letterText>
 	<Eclipse.label>темнення</Eclipse.label>
 	<Eclipse.description>Потемнення затьмарює поверхню. Буде темно, навіть удень.</Eclipse.description>
 	<Eclipse.endMessage>Затемнення закінчується.</Eclipse.endMessage>
@@ -28,7 +28,7 @@
 	<Planetkiller.description>Міжзоряна зброя вбивці планет наближається до цієї планети. Він рознесе планету на частини, як гвинтівкова куля, що влучила в яйце, знищивши все живе.</Planetkiller.description>
 	<PsychicDrone.label>екстрасенсорний дрон</PsychicDrone.label>
 	<PsychicDrone.description>Далекий архотехнік випромінює психічні сигнали через орбітальний підсилювач, доводячи людей до божевілля.</PsychicDrone.description>
-	<PsychicDrone.descriptionFuture>a [psychicDroneLevel] екстрасенсорний дрон буде гудіти навколо [map_definite] протягом [gameConditionDuration_duration], що штовхає всіх людей статі [psychicDroneGender] до божевілля</PsychicDrone.descriptionFuture>
+	<PsychicDrone.descriptionFuture>[psychicDroneLevel] екстрасенсорний дрон буде гудіти навколо [map_definite] протягом [gameConditionDuration_duration], що штовхає всіх людей статі [psychicDroneGender] до божевілля</PsychicDrone.descriptionFuture>
 	<PsychicDrone.endMessage>Психічний дрон закінчується.</PsychicDrone.endMessage>
 	<PsychicDrone.letterText>Кожен колоніст {0} відчуває хвилю тривоги та гніву!\n\nЯкийсь далекий двигун ненависті ворушиться. Він проектує психічний дрон на це місце через орбітальний підсилювач, налаштований на вплив лише на {0}s. Протягом кількох днів настрій деяких людей буде трохи гіршим.\n\nРівень дрона {1}.</PsychicDrone.letterText>
 	<PsychicSoothe.label>психічне заспокоєння</PsychicSoothe.label>

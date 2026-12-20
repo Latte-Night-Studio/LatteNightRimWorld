@@ -58,7 +58,7 @@
 	<Cut.comps.HediffComp_GetsPermanent.permanentLabel>різаний шрам</Cut.comps.HediffComp_GetsPermanent.permanentLabel>
 	<Cut.injuryProps.destroyedLabel>Поріз вимкнено</Cut.injuryProps.destroyedLabel>
 	<Cut.injuryProps.destroyedOutLabel>Вирізати</Cut.injuryProps.destroyedOutLabel>
-	<Cut.labelNoun>поріз</Cut.labelNoun>
+	<Cut.labelNoun>вирізати</Cut.labelNoun>
 	<Cut.labelNounPretty>{0} у {1}</Cut.labelNounPretty>
 	<Decayed.label>розпався орган</Decayed.label>
 	<Decayed.description>Цей орган повністю розпався.</Decayed.description>
@@ -76,7 +76,7 @@
 	<ExecutionCut.description>Поріз, зроблений під час виконання.</ExecutionCut.description>
 	<ExecutionCut.injuryProps.destroyedLabel>Поріз вимкнено</ExecutionCut.injuryProps.destroyedLabel>
 	<ExecutionCut.injuryProps.destroyedOutLabel>Вирізати</ExecutionCut.injuryProps.destroyedOutLabel>
-	<ExecutionCut.labelNoun>поріз</ExecutionCut.labelNoun>
+	<ExecutionCut.labelNoun>вирізати</ExecutionCut.labelNoun>
 	<ExecutionCut.labelNounPretty>{0} в {1}</ExecutionCut.labelNounPretty>
 	<Frostbite.label>обмороження</Frostbite.label>
 	<Frostbite.description>Заморожена тканина, викликана впливом холоду без належного захисту. Обмороження є дуже болісним, і обморожені частини тіла часто втрачаються.</Frostbite.description>
@@ -113,18 +113,18 @@
 	<Shredded.comps.HediffComp_GetsPermanent.permanentLabel>подрібнений шрам</Shredded.comps.HediffComp_GetsPermanent.permanentLabel>
 	<Shredded.injuryProps.destroyedLabel>Відірвано</Shredded.injuryProps.destroyedLabel>
 	<Shredded.injuryProps.destroyedOutLabel>Вирвано</Shredded.injuryProps.destroyedOutLabel>
-	<Shredded.labelNoun>подрібнена рана</Shredded.labelNoun>
+	<Shredded.labelNoun>розшматована рана</Shredded.labelNoun>
 	<Shredded.labelNounPretty>{0} в {1}</Shredded.labelNounPretty>
 	<Stab.label>нож</Stab.label>
 	<Stab.description>Ножова рана.</Stab.description>
 	<Stab.comps.HediffComp_GetsPermanent.permanentLabel>ножовий шрам</Stab.comps.HediffComp_GetsPermanent.permanentLabel>
 	<Stab.injuryProps.destroyedLabel>Поріз вимкнено</Stab.injuryProps.destroyedLabel>
 	<Stab.injuryProps.destroyedOutLabel>Вирізати</Stab.injuryProps.destroyedOutLabel>
-	<Stab.labelNoun>ножова рана</Stab.labelNoun>
+	<Stab.labelNoun>колота рана</Stab.labelNoun>
 	<Stab.labelNounPretty>{0} в {1}</Stab.labelNounPretty>
 	<SurgicalCut.label>хірургічний поріз</SurgicalCut.label>
 	<SurgicalCut.description>Поріз, зроблений під час операції.</SurgicalCut.description>
 	<SurgicalCut.comps.HediffComp_GetsPermanent.permanentLabel>хірургічний шрам</SurgicalCut.comps.HediffComp_GetsPermanent.permanentLabel>
-	<SurgicalCut.labelNoun>хірургічний поріз</SurgicalCut.labelNoun>
+	<SurgicalCut.labelNoun>хірургічний розріз</SurgicalCut.labelNoun>
 	<SurgicalCut.labelNounPretty>{0} в {1}</SurgicalCut.labelNounPretty>
 </LanguageData>

@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<AnalyzeItem.reportString>Аналіз ціліA.</AnalyzeItem.reportString>
-	<Arrest.reportString>затримання цілі.</Arrest.reportString>
+	<AnalyzeItem.reportString>аналіз TargetA.</AnalyzeItem.reportString>
+	<Arrest.reportString>затримання TargetA.</Arrest.reportString>
 	<BuildRoof.reportString>дах будівлі.</BuildRoof.reportString>
 	<Capture.reportString>захоплення TargetA.</Capture.reportString>
 	<CarryDownedPawnDrafted.reportString>перенесення TargetA.</CarryDownedPawnDrafted.reportString>
@@ -9,27 +9,27 @@
 	<CarryDownedPawnToPortal.reportString>перенесення TargetA.</CarryDownedPawnToPortal.reportString>
 	<CarryToCryptosleepCasket.reportString>перенесення TargetA до криптосну.</CarryToCryptosleepCasket.reportString>
 	<CarryToCryptosleepCasketDrafted.reportString>перенесення TargetA до криптосну.</CarryToCryptosleepCasketDrafted.reportString>
-	<CarryToPrisonerBedDrafted.reportString>затримання цілі.</CarryToPrisonerBedDrafted.reportString>
+	<CarryToPrisonerBedDrafted.reportString>затримання TargetA.</CarryToPrisonerBedDrafted.reportString>
 	<Clean.reportString>очищення TargetA.</Clean.reportString>
 	<CutPlant.reportString>різання TargetA.</CutPlant.reportString>
 	<CutPlantDesignated.reportString>різання TargetA.</CutPlantDesignated.reportString>
 	<Deconstruct.reportString>розбирання TargetA.</Deconstruct.reportString>
 	<DeconstructForBlueprint.reportString>розбирання TargetA.</DeconstructForBlueprint.reportString>
-	<DeliverFood.reportString>годування TargetA до TargetB.</DeliverFood.reportString>
-	<DoBill.reportString>виконання рахунків у TargetA.</DoBill.reportString>
+	<DeliverFood.reportString>годування TargetA для TargetB.</DeliverFood.reportString>
+	<DoBill.reportString>виконання завдання в TargetA.</DoBill.reportString>
 	<EscortPrisonerToBed.reportString>конвоювання в'язня TargetA.</EscortPrisonerToBed.reportString>
 	<ExtractSkull.reportString>вилучення черепа з TargetA.</ExtractSkull.reportString>
 	<ExtractTree.reportString>вилучення TargetA.</ExtractTree.reportString>
-	<FeedPatient.reportString>годування TargetA до TargetB.</FeedPatient.reportString>
+	<FeedPatient.reportString>годування TargetA для TargetB.</FeedPatient.reportString>
 	<FillIn.reportString>заповнення TargetA.</FillIn.reportString>
-	<FinishFrame.reportString>створення TargetA.</FinishFrame.reportString>
+	<FinishFrame.reportString>будівництво TargetA.</FinishFrame.reportString>
 	<FixBrokenDownBuilding.reportString>заміна зламаних компонентів у TargetA.</FixBrokenDownBuilding.reportString>
-	<GuiltyColonistExecution.reportString>виконання TargetA.</GuiltyColonistExecution.reportString>
+	<GuiltyColonistExecution.reportString>страта TargetA.</GuiltyColonistExecution.reportString>
 	<Hack.reportString>злом TargetA.</Hack.reportString>
 	<Harvest.reportString>збирання TargetA.</Harvest.reportString>
 	<HarvestDesignated.reportString>збирання TargetA.</HarvestDesignated.reportString>
-	<HaulToCell.reportString>переміщення Ціль A.</HaulToCell.reportString>
-	<HaulToContainer.reportString>переміщення Ціль A.</HaulToContainer.reportString>
+	<HaulToCell.reportString>переміщення TargetA.</HaulToCell.reportString>
+	<HaulToContainer.reportString>переміщення TargetA.</HaulToContainer.reportString>
 	<Hunt.reportString>полювання на TargetA.</Hunt.reportString>
 	<Kidnap.reportString>викрадення TargetA.</Kidnap.reportString>
 	<Milk.reportString>доїння TargetA.</Milk.reportString>
@@ -38,39 +38,39 @@
 	<OperateScanner.reportString>сканування в TargetA.</OperateScanner.reportString>
 	<PaintBuilding.reportString>фарбування TargetA.</PaintBuilding.reportString>
 	<PaintFloor.reportString>фарбування TargetA.</PaintFloor.reportString>
-	<PlaceNoCostFrame.reportString>створення TargetA.</PlaceNoCostFrame.reportString>
+	<PlaceNoCostFrame.reportString>будівництво TargetA.</PlaceNoCostFrame.reportString>
 	<PlantSeed.reportString>посадка TargetA.</PlantSeed.reportString>
 	<PrisonerAttemptRecruit.reportString>спроба завербувати TargetA.</PrisonerAttemptRecruit.reportString>
-	<PrisonerExecution.reportString>виконання TargetA.</PrisonerExecution.reportString>
+	<PrisonerExecution.reportString>страта TargetA.</PrisonerExecution.reportString>
 	<ReleaseAnimalToWild.reportString>випуск TargetA у дику природу.</ReleaseAnimalToWild.reportString>
-	<ReleasePrisoner.reportString>випуск TargetA.</ReleasePrisoner.reportString>
+	<ReleasePrisoner.reportString>звільнення TargetA.</ReleasePrisoner.reportString>
 	<RemoveFloor.reportString>видалення підлоги.</RemoveFloor.reportString>
 	<RemoveFoundation.reportString>видалення мостів.</RemoveFoundation.reportString>
-	<RemovePaintBuilding.reportString>видалення фарби з Ціль A.</RemovePaintBuilding.reportString>
-	<RemovePaintFloor.reportString>видалення фарби з Ціль A.</RemovePaintFloor.reportString>
+	<RemovePaintBuilding.reportString>видалення фарби з TargetA.</RemovePaintBuilding.reportString>
+	<RemovePaintFloor.reportString>видалення фарби з TargetA.</RemovePaintFloor.reportString>
 	<RemoveRoof.reportString>зняття даху.</RemoveRoof.reportString>
-	<Repair.reportString>ремонт Цілі A.</Repair.reportString>
-	<Replant.reportString>пересадка Цілі A.</Replant.reportString>
-	<Rescue.reportString>рятування Цілі A.</Rescue.reportString>
+	<Repair.reportString>ремонт TargetA.</Repair.reportString>
+	<Replant.reportString>пересадка TargetA.</Replant.reportString>
+	<Rescue.reportString>порятунок TargetA.</Rescue.reportString>
 	<Research.reportString>дослідження.</Research.reportString>
-	<RopeRoamerToHitchingPost.reportString>переведення Цілі A до місця зчеплення.</RopeRoamerToHitchingPost.reportString>
-	<RopeRoamerToUnenclosedPen.reportString>переведення Цілі A до Цілі C.</RopeRoamerToUnenclosedPen.reportString>
-	<RopeToPen.reportString>переведення Цілі A до Цілі C.</RopeToPen.reportString>
-	<Shear.reportString>стригання Цілі A.</Shear.reportString>
-	<Slaughter.reportString>забій Ціль A.</Slaughter.reportString>
+	<RopeRoamerToHitchingPost.reportString>ведення TargetA до місця прив’язі.</RopeRoamerToHitchingPost.reportString>
+	<RopeRoamerToUnenclosedPen.reportString>ведення TargetA до TargetC.</RopeRoamerToUnenclosedPen.reportString>
+	<RopeToPen.reportString>ведення TargetA до TargetC.</RopeToPen.reportString>
+	<Shear.reportString>стрижка TargetA.</Shear.reportString>
+	<Slaughter.reportString>забій TargetA.</Slaughter.reportString>
 	<SmoothFloor.reportString>згладжування підлоги.</SmoothFloor.reportString>
 	<SmoothWall.reportString>згладжування стіни.</SmoothWall.reportString>
-	<Sow.reportString>посів цілі A.</Sow.reportString>
-	<Steal.reportString>викрадення цілі A.</Steal.reportString>
-	<StudyInteract.reportString>вивчення цілі A.</StudyInteract.reportString>
-	<StudyItem.reportString>вивчення цілі A.</StudyItem.reportString>
-	<TakeDownedPawnToBedDrafted.reportString>відкладання цілі A в ліжко.</TakeDownedPawnToBedDrafted.reportString>
-	<TakeToBedToOperate.reportString>відкладання цілі A в ліжко.</TakeToBedToOperate.reportString>
-	<TakeWoundedPrisonerToBed.reportString>приймання пораненого в полон Ціль A.</TakeWoundedPrisonerToBed.reportString>
-	<Tame.reportString>приручення цілі A.</Tame.reportString>
-	<TendPatient.reportString>прагнення TargetA.</TendPatient.reportString>
+	<Sow.reportString>посів TargetA.</Sow.reportString>
+	<Steal.reportString>викрадення TargetA.</Steal.reportString>
+	<StudyInteract.reportString>вивчення TargetA.</StudyInteract.reportString>
+	<StudyItem.reportString>вивчення TargetA.</StudyItem.reportString>
+	<TakeDownedPawnToBedDrafted.reportString>перенесення TargetA до ліжка.</TakeDownedPawnToBedDrafted.reportString>
+	<TakeToBedToOperate.reportString>перенесення TargetA до ліжка.</TakeToBedToOperate.reportString>
+	<TakeWoundedPrisonerToBed.reportString>перенесення пораненого в’язня TargetA.</TakeWoundedPrisonerToBed.reportString>
+	<Tame.reportString>приручення TargetA.</Tame.reportString>
+	<TendPatient.reportString>догляд за TargetA.</TendPatient.reportString>
 	<Train.reportString>навчання TargetA.</Train.reportString>
-	<Uninstall.reportString>видалення TargetA.</Uninstall.reportString>
+	<Uninstall.reportString>демонтаж TargetA.</Uninstall.reportString>
 	<Unrope.reportString>роз'єднання TargetA.</Unrope.reportString>
 	<UseCommsConsole.reportString>за допомогою консолі зв’язку.</UseCommsConsole.reportString>
 </LanguageData>

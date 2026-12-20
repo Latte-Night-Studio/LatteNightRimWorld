@@ -3,7 +3,7 @@
 	<Bullet_DoomsdayRocket.label>ракета судного дня</Bullet_DoomsdayRocket.label>
 	<Bullet_Rocket.label>ракета</Bullet_Rocket.label>
 	<Gun_DoomsdayRocket.label>ракетниця судного дня</Gun_DoomsdayRocket.label>
-	<Gun_DoomsdayRocket.description>Одноразовий реактивний гранатомет, який випускає масивний вибуховий снаряд. Добре підходить проти великих груп м'яких цілей. Викликає пожежі.\n\nЧерез свою незручність, одноразовість і величезні руйнування, які він спричиняє, кажуть, що для використання цієї зброї потрібно бути трохи божевільним.</Gun_DoomsdayRocket.description>
+	<Gun_DoomsdayRocket.description>Одноразовий реактивний гранатомет, який випускає масивний вибуховий снаряд. Добре підходить проти великих груп м'яких цілей. Викликає пожежі.\n\nЧерез свою незручність, одноразове обмеження та величезні руйнування, які він спричиняє, кажуть, що для використання цієї зброї потрібно бути трохи божевільним.</Gun_DoomsdayRocket.description>
 	<Gun_DoomsdayRocket.tools.barrel.label>барабан</Gun_DoomsdayRocket.tools.barrel.label>
 	<Gun_DoomsdayRocket.verbs.Verb_ShootOneUse.label>ракетниця судного дня</Gun_DoomsdayRocket.verbs.Verb_ShootOneUse.label>
 	<Gun_TripleRocket.label>трьохзарядний ракетомет</Gun_TripleRocket.label>

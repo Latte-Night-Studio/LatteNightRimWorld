@@ -6,6 +6,6 @@
 	<CureScaria.successfullyRemovedHediffMessage>{0} успішно вилікував лишай {1}.</CureScaria.successfullyRemovedHediffMessage>
 	<Sterilize.label>стерилізувати</Sterilize.label>
 	<Sterilize.description>Стерилізувати істоту, щоб вона більше не могла відтворюватися.</Sterilize.description>
-	<Sterilize.jobString>стерилізація мішеніA.</Sterilize.jobString>
+	<Sterilize.jobString>стерилізація TargetA.</Sterilize.jobString>
 	<Sterilize.successfullyRemovedHediffMessage>{0} успішно стерилізував {1}.</Sterilize.successfullyRemovedHediffMessage>
 </LanguageData>

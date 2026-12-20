@@ -95,7 +95,7 @@
 	<Tailoring.labelShort>кравець</Tailoring.labelShort>
 	<Tailoring.pawnLabel>Кравець</Tailoring.pawnLabel>
 	<Tailoring.verb>Шити у</Tailoring.verb>
-	<Warden.description>Керувати, годувати, спілкуватися та вербувати ув'язнених.</Warden.description>
+	<Warden.description>Керувати в’язнями, годувати їх, розмовляти з ними та вербувати їх.</Warden.description>
 	<Warden.gerundLabel>нагляд за в'язнями</Warden.gerundLabel>
 	<Warden.labelShort>наглядач</Warden.labelShort>
 	<Warden.pawnLabel>Начальник в'язниці</Warden.pawnLabel>

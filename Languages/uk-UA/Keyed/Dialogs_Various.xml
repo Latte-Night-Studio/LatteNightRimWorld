@@ -18,7 +18,7 @@
 	<GameUpdatedToNewVersionSavesIncompatible>Це може спричинити припинення роботи збережених ігор і модів зі старої версії.</GameUpdatedToNewVersionSavesIncompatible>
 	<GameUpdatedToNewVersionSavesCompatible>Збережені ігри зі старої версії мають бути сумісними, однак деякі моди можуть перестати працювати.</GameUpdatedToNewVersionSavesCompatible>
 	<GameUpdatedToNewVersionNonSteam>Оскільки це копія без DRM, ви можете встановити гру двічі в дві різні папки, щоб мати можливість грати як у старі, так і в нові версії.</GameUpdatedToNewVersionNonSteam>
-	<GameUpdatedToNewVersionSteam>Якщо ви бажаєте продовжити роботу зі старою версією, ви можете ввімкнути функцію «Бета-версії» Steam.\n\n 1. У бібліотеці Steam клацніть правою кнопкою миші RimWorld.\n 2. Натисніть «Властивості».\n 3. Натисніть вкладку «Бета-версії».\n 4. Виберіть потрібну версію зі спадного меню.</GameUpdatedToNewVersionSteam>
+	<GameUpdatedToNewVersionSteam>Якщо ви бажаєте продовжити зі старою версією, увімкніть її через функцію Steam «Бета-версії».\n\n  1. У бібліотеці Steam клацніть правою кнопкою миші на RimWorld.\n  2. Натисніть «Властивості».\n  3. Перейдіть на вкладку «Бета-версії».\n  4. Виберіть потрібну версію зі спадного меню.</GameUpdatedToNewVersionSteam>
 	<GameUpdatedToNewVersionSteamController>Якщо ви бажаєте продовжити роботу зі старою версією, ви можете скористатися функцією «Бета-версії» Steam.</GameUpdatedToNewVersionSteamController>
 	<RecoveredFromErrorsDialogTitle>Відновлено після помилок несумісних або пошкоджених модів</RecoveredFromErrorsDialogTitle>
 	<RecoveredFromErrorsText>Схоже, що деякі з активних модів спричиняли помилки.\n\nВони були несумісні один з одним, розроблено для іншої версії RimWorld або пошкоджено.\n\nУсі моди вимкнено, і їх можна знову активувати в діалоговому вікні модів.</RecoveredFromErrorsText>
@@ -32,7 +32,7 @@
 	<ModsChanged>Список модів змінено. Тепер гра автоматично перезапуститься.</ModsChanged>
 	<FailedToRestart>Під час перезапуску гри сталася помилка. Гра не може повністю вивантажити модифікований код із дезактивованих модів, тому код із дезактивованих модів може все ще бути активним.\n\nРекомендується вийти та перезапустити гру зараз, щоб завантажити всі моди.</FailedToRestart>
 	<Restarting>Перезапуск</Restarting>
-	<SteamClientMissing>Не вдалося ініціалізувати Steam API. Можливі причини:\n\n-Steam не запущено.\n-Запущено ззовні Steam без steam_appid.txt.\n-Запущено з іншими привілеями, ніж у клієнта Steam (наприклад, «як адміністратор»).\n\nУ більшості випадків це вирішить перезавантаження комп’ютера. проблема.\n\nВи можете грати в будь-якому випадку, але статистика Steam не буде записана, а функції Steam будуть недоступні.</SteamClientMissing>
+	<SteamClientMissing>Не вдалося ініціалізувати Steam API. Можливі причини:\n\n- Steam не запущено.\n- Гра запущена поза Steam без файлу steam_appid.txt.\n- Гра працює з іншими правами, ніж клієнт Steam (наприклад, «від імені адміністратора»).\n\nУ більшості випадків проблему вирішує перезавантаження комп’ютера.\n\nВи можете грати й далі, але статистика Steam не записуватиметься, а функції Steam будуть недоступні.</SteamClientMissing>
 	<InitializingInterface>Ініціалізація інтерфейсу</InitializingInterface>
 	<UnloadingUnusedAssets>Видалення невикористаних активів</UnloadingUnusedAssets>
 	<LoadingAllActiveMods>Завантаження всіх активних модів</LoadingAllActiveMods>

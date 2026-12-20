@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<Beauty.label>краса</Beauty.label>
-	<Beauty.description>Наскільки приємно дивитися на об'єкт.\n\nКрасиві об'єкти задовольняють потребу персонажів у красі.</Beauty.description>
+	<Beauty.description>Наскільки приємно дивитися на об’єкт.\n\nКрасиві об’єкти задовольняють потребу персонажів у красі.</Beauty.description>
 	<BeautyOutdoors.label>краса на відкритому повітрі</BeautyOutdoors.label>
 	<BeautyOutdoors.description>Наскільки приємно щось дивитися, якщо це знаходиться зовні.\n\nКрасиві об'єкти задовольняють потребу людей у красі.</BeautyOutdoors.description>
 	<CaravanBonusSpeedFactor.label>коефіцієнт швидкості каравану</CaravanBonusSpeedFactor.label>
@@ -19,13 +19,13 @@
 	<FoodPoisonChanceFixedHuman.description>Ймовірність того, що ця їжа спричинить отруєння.</FoodPoisonChanceFixedHuman.description>
 	<FoodPoisonChanceFixedHuman.labelForFullStatList>ймовірність харчового отруєння (характеристика їжі)</FoodPoisonChanceFixedHuman.labelForFullStatList>
 	<MarketValue.label>ринкова вартість</MarketValue.label>
-	<MarketValue.description>Ринкова вартість об'єкта.\n\nФактична ціна торгу буде скоректована залежно від навичок переговорів, статусу взаємовідносин та інших контекстуальних факторів.</MarketValue.description>
+	<MarketValue.description>Ринкова вартість об’єкта.\n\nФактична торговельна ціна буде відрегульована в залежності від навичок ведення переговорів, статусу відносин та інших контекстуальних факторів.</MarketValue.description>
 	<MarketValueIgnoreHp.label>ринкова вартість без урахування очок здоров'я</MarketValueIgnoreHp.label>
 	<Mass.label>маса</Mass.label>
 	<Mass.description>Фізична маса об'єкта або істоти.</Mass.description>
 	<Mass.formatString>{0} кг</Mass.formatString>
 	<MaxHitPoints.label>максимальні очки здоров'я</MaxHitPoints.label>
-	<MaxHitPoints.description>Максимальні очки здоров'я об'єкта.\n\nЦе показує, скільки шкоди він може витримати перед знищенням.</MaxHitPoints.description>
+	<MaxHitPoints.description>Максимальні очки здоров'я об'єкта.\n\nЦе показує, скільки пошкоджень він може витримати перед знищенням.</MaxHitPoints.description>
 	<Nutrition.label>харчування</Nutrition.label>
 	<Nutrition.description>Наскільки поживна ця їжа.</Nutrition.description>
 	<RoyalFavorValue.label>цінність честі</RoyalFavorValue.label>

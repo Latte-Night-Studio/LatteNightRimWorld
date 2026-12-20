@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { polishLine } from './polish.mjs';
 
 // Machine-assisted translation of the extracted English source into Ukrainian.
 // Only translation-source / translation-work.json is read. The official
@@ -29,6 +30,7 @@ function argValue(name, fallback) {
 }
 const unitLimit = argValue('--limit', 0);
 const workerCount = Math.max(1, argValue('--workers', 2));
+const dryRun = args.includes('--dry-run');
 
 const BING_HOME = 'https://www.bing.com/translator';
 const BING_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -252,8 +254,13 @@ function onlyTokens(text) {
 
 for (const unit of units) {
   const preparedLines = [];
+  const literal = /\.rulePack\.rulesFiles$/.test(unit.key);
   for (const line of unit.lines) {
     report.lines++;
+    if (literal) {
+      preparedLines.push({ source: line, kind: 'literal' });
+      continue;
+    }
     const prepared = isRuleLine(line) ? prepareLine(line) : { ...prepareInline(line), kind: 'simple' };
     preparedLines.push(prepared);
     collectInline(prepared);
@@ -435,6 +442,11 @@ async function processBatch(batch) {
 const pending = templateList.filter((item) => !cache.templates[item.template]);
 const batches = makeBatches(pending);
 console.log(`Batches to translate: ${batches.length}`);
+if (dryRun) {
+  console.log(`Pending templates: ${pending.length}`);
+  console.log(pending.slice(0, 20).map((item) => `${item.source} => ${item.template}`).join('\n'));
+  process.exit(0);
+}
 
 let nextBatch = 0;
 let completedBatches = 0;
@@ -497,6 +509,10 @@ function stripTokens(text) {
   return text.replace(TOKEN_RE, '');
 }
 
+function targetSignature(text) {
+  return [...text.matchAll(/Target[A-D]\b/g)].map((m) => m[0]).join('');
+}
+
 // Google sometimes translates the tag names in RimWorld 1.7 inline markup
 // ((*Name)...(/Name)). Put the source tag names back in source order.
 function restoreMarkup(source, translated) {
@@ -539,14 +555,13 @@ function restoreInline(inline) {
 // section sign. Repair those shapes before restoring the original values.
 function repairTokens(text) {
   let result = String(text);
-  // Spaces inside a token: "§LNV98 16§" -> "§LNV9816§".
-  result = result.replace(/§\s*L\s*N\s*([TGV])\s*(\d[\d\s]*)\s*§/g, (match, kind, digits) => `§LN${kind}${digits.replace(/\s+/g, '')}§`);
-  // Missing leading section sign only.
-  result = result.replace(/(^|[^§])(LN[TGV]\d+)(?=§)/g, (match, prefix, body) => `${prefix}§${body}`);
-  // Missing trailing section sign only.
-  result = result.replace(/(§)(LN[TGV]\d+)(?![\d§])/g, (match, prefix, body) => `${prefix}${body}§`);
-  // Missing both section signs.
-  result = result.replace(/(^|[^§])(LN[TGV]\d+)(?![\d§])/g, (match, prefix, body) => `${prefix}§${body}§`);
+  // Bing sometimes inserts extra section signs between adjacent tokens, drops
+  // one, or adds whitespace inside a token. Normalize every token-shaped run
+  // (with or without surrounding section signs) back to the canonical shape.
+  result = result.replace(
+    /§*\s*L\s*N\s*([TGV])\s*(\d(?:\s*\d)*)\s*§*/g,
+    (match, kind, digits) => `§LN${kind}${digits.replace(/\s+/g, '')}§`,
+  );
   return result;
 }
 
@@ -557,7 +572,9 @@ function validate(source, translated) {  if (placeholders(source) !== placeholde
   if (/^[ \t]/.test(source) !== /^[ \t]/.test(translated)) return 'leading-space';
   if (/[ \t]$/.test(source) !== /[ \t]$/.test(translated)) return 'trailing-space';
   if (tokenSignature(source) !== tokenSignature(translated)) return 'tokens';
+  if (targetSignature(source) !== targetSignature(translated)) return 'targets';
   if (translated.includes('§LN')) return 'unrestored-token';
+  if (translated.includes('§')) return 'stray-token-marker';
   if (translated.includes('\uFFFD')) return 'replacement-character';
   return null;
 }
@@ -571,6 +588,7 @@ function keyOverride(unit, lineIndex) {
 
 function translatePrepared(prepared, unit, lineIndex) {
   const source = prepared.source;
+  if (prepared.kind === 'literal') return source;
   const specific = keyOverride(unit, lineIndex);
   if (specific !== undefined) {
     report.overriddenLines++;
@@ -609,7 +627,10 @@ function translatePrepared(prepared, unit, lineIndex) {
 
 const outputUnits = [];
 for (const entry of preparedByUnit) {
-  const lines = entry.preparedLines.map((prepared, index) => translatePrepared(prepared, entry.unit, index));
+  const literal = /\.rulePack\.rulesFiles$/.test(entry.unit.key);
+  const lines = entry.preparedLines.map((prepared, index) =>
+    literal ? prepared.source : polishLine(translatePrepared(prepared, entry.unit, index)),
+  );
   outputUnits.push({
     file: entry.unit.file,
     key: entry.unit.key,

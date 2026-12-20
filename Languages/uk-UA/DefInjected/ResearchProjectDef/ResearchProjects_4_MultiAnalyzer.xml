@@ -3,21 +3,21 @@
 	<AdvancedFabrication.label>розширене виготовлення</AdvancedFabrication.label>
 	<AdvancedFabrication.description>Виготовлення передових компонентів зі стандартних компонентів та інших матеріалів.</AdvancedFabrication.description>
 	<AdvancedFabrication.generalRules.rulesStrings>
-		<li>subject-&gt;розширений компонент виготовлення</li>
-		<li>subject_story-&gt;обміняв передові компоненти відчайдушним римським світам</li>
+		<li>subject-&gt;виготовлення вдосконалених компонентів</li>
+		<li>subject_story-&gt;обмінював передові компоненти з відчайдушними мешканцями Окраїни</li>
 		<li>subject_story-&gt;дізнався секретів виготовлення передових компонентів і помер, не розкривши їх</li>
-		<li>subject_story-&gt;відмовився від надзвичайних витрат на виготовлення передових компонентів і вибрав простіший lifestyle</li>
+		<li>subject_story-&gt;відмовився від надмірних витрат на виготовлення передових компонентів і обрав простіший спосіб життя</li>
 		<li>subject_gerund-&gt;виготовлення передових компонентів</li>
 	</AdvancedFabrication.generalRules.rulesStrings>
 	<Bionics.label>біонічні заміни</Bionics.label>
 	<Bionics.description>Створіть високотехнологічні біонічні частини тіла для заміни втрачених кінцівок і очей. Для прикріплення потрібен кваліфікований лікар.</Bionics.description>
 	<Bionics.generalRules.rulesStrings>
-		<li>subject-&gt;біонічний протез</li>
+		<li>subject-&gt;біонічні протези</li>
 		<li>subject_story-&gt;працював переважно зі спотвореними солдатами, створюючи індивідуальні біонічні елементи обличчя, щоб вони могли повернутися до своїх близьких</li>
-		<li>subject_story-&gt;вивчав уповільнені відео людських рухів для кращого створення біоніки prosthetics</li>
-		<li>subject_story-&gt;був добровільний імплантатор різних прототипів біоніки, що в кінцевому підсумку стало більше машиною, ніж людиною</li>
-		<li>subject_gerund-&gt;конструюванням біонічних протезів</li>
-		<li>subject_gerund-&gt;використанням біонічних частин тіла</li>
+		<li>subject_story-&gt;вивчав уповільнені відео людських рухів, щоб краще створювати біонічні протези</li>
+		<li>subject_story-&gt;добровільно погодився на імплантацію різних прототипів біоніки й зрештою став більше машиною, ніж людиною</li>
+		<li>subject_gerund-&gt;конструювання біонічних протезів</li>
+		<li>subject_gerund-&gt;використання біонічних частин тіла</li>
 	</Bionics.generalRules.rulesStrings>
 	<ChargedShot.label>зброї з імпульсним зарядом</ChargedShot.label>
 	<ChargedShot.description>Створення зброї, яка стріляє імпульсним зарядом боєприпаси для додаткової шкоди. Зауважте, що для цього також потрібні вдосконалені компоненти.</ChargedShot.description>

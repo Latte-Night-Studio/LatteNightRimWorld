@@ -30,6 +30,21 @@ if (Test-Path $WorkPath) { Remove-Item $WorkPath -Force }
 
 $units = New-Object System.Collections.Generic.List[object]
 
+$ExclusionsPath = Join-Path $PSScriptRoot "translation-exclusions.json"
+$exclusionSet = New-Object 'System.Collections.Generic.HashSet[string]'
+if (Test-Path $ExclusionsPath) {
+    $exclusionIds = Get-Content $ExclusionsPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    foreach ($id in $exclusionIds) {
+        [void]$exclusionSet.Add(([string]$id).Replace('\', '/'))
+    }
+}
+
+function Test-Excluded {
+    param([string]$File, [string]$Key)
+    $normalized = ([string]$File).Replace('\', '/').TrimStart('/')
+    return $exclusionSet.Contains("$normalized#$Key")
+}
+
 function Add-Unit {
     param(
         [string]$File,
@@ -44,6 +59,59 @@ function Add-Unit {
         mode  = $Mode
         lines = $Lines
     })
+}
+
+function Add-RenderNode {
+    param(
+        [System.Xml.XmlElement]$Node,
+        [string]$NodePath
+    )
+    $label = $null
+    $children = $null
+    foreach ($c in $Node.ChildNodes) {
+        if ($c.NodeType -ne 'Element') { continue }
+        if ($c.LocalName -eq 'debugLabel') { $label = $c.InnerText }
+        elseif ($c.LocalName -eq 'children') { $children = $c }
+    }
+    if (-not [string]::IsNullOrWhiteSpace($label)) {
+        $script:treeEntries.Add([pscustomobject]@{
+            Key  = "$NodePath.debugLabel"
+            Text = $label
+        })
+    }
+    if ($children) {
+        $index = 0
+        foreach ($li in $children.ChildNodes) {
+            if ($li.NodeType -ne 'Element' -or $li.LocalName -ne 'li') { continue }
+            if ($li.HasAttribute('MayRequire')) { continue }
+            Add-RenderNode $li "$NodePath.children.$index"
+            $index++
+        }
+    }
+}
+
+function Get-ActiveRenderTreeEntries {
+    param([string]$Core)
+    $treePath = Join-Path $Core "Defs\PawnRenderTreeDefs\PawnRenderTreeDefs.xml"
+    [xml]$treeDoc = Get-Content $treePath -Raw -Encoding UTF8
+    $defs = New-Object System.Collections.Generic.List[object]
+    foreach ($n in $treeDoc.DocumentElement.ChildNodes) {
+        if ($n.NodeType -ne 'Element' -or $n.LocalName -ne 'PawnRenderTreeDef') { continue }
+        $defName = $null
+        $root = $null
+        foreach ($c in $n.ChildNodes) {
+            if ($c.NodeType -ne 'Element') { continue }
+            if ($c.LocalName -eq 'defName') { $defName = $c.InnerText }
+            elseif ($c.LocalName -eq 'root') { $root = $c }
+        }
+        if (-not $defName -or -not $root) { continue }
+        $defs.Add([pscustomobject]@{ Name = $defName; Root = $root })
+    }
+    $script:treeEntries = New-Object System.Collections.Generic.List[object]
+    foreach ($def in ($defs | Sort-Object Name)) {
+        Add-RenderNode $def.Root "$($def.Name).root"
+    }
+    return $script:treeEntries
 }
 
 function Decode-Entities {
@@ -123,10 +191,30 @@ $defSkipped = 0
 
 Get-ChildItem $defSrc -Recurse -Filter *.xml | Sort-Object FullName | ForEach-Object {
     $rel = $_.FullName.Substring($defSrc.Length + 1)
+    $relNorm = $rel.Replace('\', '/')
+    $unitFile = "DefInjected/" + $rel
     $defFiles++
     [xml]$doc = Get-Content $_.FullName -Raw -Encoding UTF8
     $outDoc = New-SourceDocument
     $outRoot = $outDoc.DocumentElement
+
+    if ($relNorm -eq 'PawnRenderTreeDef/PawnRenderTreeDefs.xml') {
+        # Index keys in this pack predate 1.7. Rebuild them from the active
+        # Core render tree (skipping DLC-gated MayRequire nodes).
+        foreach ($entry in (Get-ActiveRenderTreeEntries $CorePath)) {
+            $el = $outDoc.CreateElement($entry.Key)
+            $el.InnerText = $entry.Text
+            [void]$outRoot.AppendChild($el)
+            $defEntries++
+            $defLines++
+            Add-Unit $unitFile $entry.Key "simple" @($entry.Text)
+        }
+        if ($outRoot.HasChildNodes) {
+            Save-XmlDocument $outDoc (Join-Path $defOut $rel)
+        }
+        return
+    }
+
     $lastEn = $null
 
     foreach ($n in $doc.DocumentElement.ChildNodes) {
@@ -139,6 +227,7 @@ Get-ChildItem $defSrc -Recurse -Filter *.xml | Sort-Object FullName | ForEach-Ob
 
         $en = $lastEn
         $lastEn = $null
+        if (Test-Excluded $unitFile $n.Name) { continue }
         if ([string]::IsNullOrWhiteSpace($en)) {
             $defSkipped++
             continue
@@ -243,11 +332,8 @@ Get-ChildItem (Join-Path $Root "Defs") -Recurse -Filter *.xml | Sort-Object Full
             $script:modDefFile = "DefInjected/ResearchProjectDef/LN_Research.xml"
             $label = Get-ChildElementText $def "label"
             $description = Get-ChildElementText $def "description"
-            $discovered = Get-ChildElementText $def "descriptionDiscovered"
-            if ([string]::IsNullOrWhiteSpace($discovered)) { $discovered = $description }
             Add-ModDefUnit $modResearchDoc $def $defName "label" $label
             Add-ModDefUnit $modResearchDoc $def $defName "description" $description
-            Add-ModDefUnit $modResearchDoc $def $defName "descriptionDiscovered" $discovered
         }
         elseif ($type -eq 'BiomeDef') {
             $script:modDefFile = "DefInjected/BiomeDef/LN_StoreyBiome.xml"

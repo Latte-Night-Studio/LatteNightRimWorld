@@ -1,18 +1,18 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<AccuracyLong.label>Точність (довга)</AccuracyLong.label>
-	<AccuracyLong.description>Точність зброї на відстані 40 клітин або більше.\n\nРеальна ймовірність попадання також залежатиме від інших факторів.</AccuracyLong.description>
+	<AccuracyLong.description>Точність зброї на відстані 40 клітин або більше.\n\nШанс попадання фактичного пострілу також буде впливати на інші фактори.</AccuracyLong.description>
 	<AccuracyMedium.label>Точність (середня)</AccuracyMedium.label>
-	<AccuracyMedium.description>Точність зброї на відстані 25 клітин.\n\nРеальна ймовірність попадання також залежатиме від інших факторів.</AccuracyMedium.description>
+	<AccuracyMedium.description>Точність зброї на відстані 25 клітин.\n\nШанс попадання реального пострілу також буде впливатися іншими факторами.</AccuracyMedium.description>
 	<AccuracyShort.label>Точність (коротка)</AccuracyShort.label>
-	<AccuracyShort.description>Точність зброї на відстані 12 клітин.\n\nРеальна ймовірність попадання також залежатиме від інших факторів.</AccuracyShort.description>
+	<AccuracyShort.description>Точність зброї на відстані 12 клітин.\n\nШанс попадання реального пострілу також буде впливатися іншими факторами.</AccuracyShort.description>
 	<AccuracyTouch.label>Точність (ближня)</AccuracyTouch.label>
-	<AccuracyTouch.description>Точність зброї на відстані 3 клітини або менше.\n\nРеальна ймовірність попадання також залежатиме від інших факторів.</AccuracyTouch.description>
+	<AccuracyTouch.description>Точність зброї на відстані 3 клітин або менше.\n\nРеальна ймовірність попадання під час пострілу також буде залежати від інших факторів.</AccuracyTouch.description>
 	<RangedWeapon_ArmorPenetrationMultiplier.label>множник пробивання броні</RangedWeapon_ArmorPenetrationMultiplier.label>
 	<RangedWeapon_ArmorPenetrationMultiplier.description>Множник, що застосовується до пробивання броні.</RangedWeapon_ArmorPenetrationMultiplier.description>
 	<RangedWeapon_Cooldown.label>перезарядка зброї на дальність</RangedWeapon_Cooldown.label>
 	<RangedWeapon_Cooldown.description>Час, необхідний для відновлення після пострілу з цієї зброї.</RangedWeapon_Cooldown.description>
-	<RangedWeapon_Cooldown.formatString>{0} с</RangedWeapon_Cooldown.formatString>
+	<RangedWeapon_Cooldown.formatString>{0} s</RangedWeapon_Cooldown.formatString>
 	<RangedWeapon_DamageMultiplier.label>множник шкоди</RangedWeapon_DamageMultiplier.label>
 	<RangedWeapon_DamageMultiplier.description>Множник, що застосовується до шкоди цієї зброї.</RangedWeapon_DamageMultiplier.description>
 	<RangedWeapon_RangeMultiplier.label>множник дальності</RangedWeapon_RangeMultiplier.label>

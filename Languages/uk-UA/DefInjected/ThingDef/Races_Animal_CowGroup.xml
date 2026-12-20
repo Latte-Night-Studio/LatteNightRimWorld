@@ -37,14 +37,14 @@
 	<Donkey.tools.right_hoof.label>права копито</Donkey.tools.right_hoof.label>
 	<Donkey.tools.right_hoof.labelNoLocation>копит</Donkey.tools.right_hoof.labelNoLocation>
 	<Dromedary.label>дромадер</Dromedary.label>
-	<Dromedary.description>Великий наземний ссавець, пристосований до посушливих умов. Доместикований з давніх часів, його шкіра надзвичайно добре ізолює від пустельної спеки, а молоко є досить поживним. Його можна використовувати як в’ючну тварину та для верхової їзди, але його стрибкоподібна хода робить його повільнішим для верхової їзди, ніж кінь.\n\nЗавдяки здатності зберігати воду у великих горбах і відновлювати вологу з дихання під час видиху, він може обходитися тижнями без води.\n\nКоли він в каравані, люди можуть їздити на дромадерах, щоб збільшити швидкість каравану.</Dromedary.description>
+	<Dromedary.description>Великий наземний ссавець, пристосований до посушливих умов. Доместикований з давніх часів, його шкіра надзвичайно добре ізолює від пустельної спеки, а молоко є досить поживним. Його можна використовувати як в’ючну тварину та для верхової їзди, але його стрибкоподібна хода робить його повільнішим для верхової їзди, ніж кінь.\n\nЗберігаючи воду у великих горбах і відновлюючи вологу з дихання під час видиху, він може обходитися тижнями без пиття.\n\nКоли він в каравані, люди можуть їздити на дромедарах, щоб збільшити швидкість каравану.</Dromedary.description>
 	<Dromedary.tools.left_hoof.label>ліва копито</Dromedary.tools.left_hoof.label>
 	<Dromedary.tools.left_hoof.labelNoLocation>копит</Dromedary.tools.left_hoof.labelNoLocation>
 	<Dromedary.tools.right_hoof.label>права копито</Dromedary.tools.right_hoof.label>
 	<Dromedary.tools.right_hoof.labelNoLocation>копит</Dromedary.tools.right_hoof.labelNoLocation>
 	<Dromedary.tools.head.label>голова</Dromedary.tools.head.label>
 	<Elephant.label>слон</Elephant.label>
-	<Elephant.description>Найбільша немодифікована наземна тварина. Слони мають довгий хобот, яким вони маніпулюють об'єктами, та гострі бивні, які використовують для того, щоб пробивати атакуючих. Цінні бивні мертвого слона можна отримати, розбираючи його на частини.\n\nРозумні істоти з складними соціальними взаємовідносинами, слонів можна використовувати як вантажних тварин або навчати виконувати найскладніші завдання. Вони живуть довго і відомі тим, що пам'ятають події та взаємини багатьох десятиліть тому.</Elephant.description>
+	<Elephant.description>Найбільша немодифікована наземна тварина. Слони мають довгий хобот, який вони використовують для маніпулювання предметами, і гострі бивні, які використовують для поранення нападників. Цінні бивні мертвого слона можна отримати, розібравши його на частини.\n\nРозумні істоти з складними соціальними стосунками, слонів можна використовувати як в'ючних тварин або навчати виконувати найскладніші завдання. Вони живуть довго і відомо, що пам'ятають події та стосунки, що відбулися багато десятиліть тому.</Elephant.description>
 	<Elephant.tools.tusk.label>бивень</Elephant.tools.tusk.label>
 	<Elephant.tools.left_foot.label>ліва ступня</Elephant.tools.left_foot.label>
 	<Elephant.tools.left_foot.labelNoLocation>стопа</Elephant.tools.left_foot.labelNoLocation>
@@ -62,7 +62,7 @@
 	<Goat.description>Природно допитливі до світу, кози є одними з найдружелюбніших домашніх тварин, вирощених людиною.</Goat.description>
 	<Goat.tools.head.label>голова</Goat.tools.head.label>
 	<Horse.label>кінь</Horse.label>
-	<Horse.description>Великий копитний ссавець з коротким хутром, довгою гривою та довгим хвостом. Коней приручали з давніх-давен.\n\nКоли в каравані, люди можуть їздити на конях, щоб збільшити швидкість каравану.</Horse.description>
+	<Horse.description>Великий копитний ссавець з коротким хутром, довгою гривою та довгим хвостом. Коней приручали з давніх-давен.\n\nКоли в каравані, люди можуть їздити на конях, щоб збільшити швидкість руху каравану.</Horse.description>
 	<Horse.race.meatLabel>кінське м'ясо</Horse.race.meatLabel>
 	<Horse.tools.head.label>голова</Horse.tools.head.label>
 	<Horse.tools.left_hoof.label>ліва копито</Horse.tools.left_hoof.label>
@@ -70,7 +70,7 @@
 	<Horse.tools.right_hoof.label>права копито</Horse.tools.right_hoof.label>
 	<Horse.tools.right_hoof.labelNoLocation>копит</Horse.tools.right_hoof.labelNoLocation>
 	<Muffalo.label>муффало</Muffalo.label>
-	<Muffalo.description>Великий травоїдний стадний звір, що походить від буйволів і адаптований до як холодного, так і теплого середовища. Хоча розлючені муффало смертельно небезпечні, приручені муффало доволі лагідні і можуть використовуватися як тяглові тварини.\n\nНіхто точно не знає, чому вони сині - можливо, це навіть якийсь ранній тест генетичної модифікації, який так і не змінили.</Muffalo.description>
+	<Muffalo.description>Великий травоїдний стадний звір, що походить від буйволів і пристосований як до холодного, так і до теплого середовища. У стані люті муффало надзвичайно небезпечні, проте приручені муффало досить спокійні і можуть використовуватися як вантажні тварини.\n\nНіхто точно не знає, чому вони сині — можливо, це навіть якийсь ранній тест генетичної модифікації, який так і не був змінений.</Muffalo.description>
 	<Muffalo.tools.head.label>голова</Muffalo.tools.head.label>
 	<Muffalo.tools.left_hoof.label>ліва копито</Muffalo.tools.left_hoof.label>
 	<Muffalo.tools.left_hoof.labelNoLocation>копит</Muffalo.tools.left_hoof.labelNoLocation>

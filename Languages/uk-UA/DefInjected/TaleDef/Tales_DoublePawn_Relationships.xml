@@ -3,19 +3,19 @@
 	<BecameLover.label>став коханцем</BecameLover.label>
 	<BecameLover.rulePack.rulesStrings>
 		<li>tale_noun-&gt;[PURSUER_nameDef] і [ACCEPTER_nameDef] стають коханцями</li>
-		<li>image-&gt;[PURSUER_nameFull] шепочучи солодкі пустощі на вухо [ACCEPTER_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[PURSUER_nameFull] веде за руку [ACCEPTER_nameFull] в ліжко [circumstance_group]</li>
-		<li>image-&gt;[PURSUER_nameFull] резвляться в ліжку з [ACCEPTER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[PURSUER_nameFull] шепочуть ніжності на вухо [ACCEPTER_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[PURSUER_nameFull] веде за руку [ACCEPTER_nameFull] у ліжко [circumstance_group]</li>
+		<li>image-&gt;[PURSUER_nameFull] пустують у ліжку з [ACCEPTER_nameFull] [circumstance_group]</li>
 		<li>image-&gt;[PURSUER_nameFull] глибоко цілує [ACCEPTER_nameFull] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt; на нереально великому ліжку</li>
+		<li>circumstance_phrase-&gt; у несправедливо величезному ліжку</li>
 		<li>circumstance_phrase-&gt; між простирадлами</li>
-		<li>circumstance_phrase-&gt; з малою кількістю одягу на очі</li>
-		<li>circumstance_phrase-&gt; поки обидва вмоклі від поту</li>
-		<li>desc_sentence-&gt;[PURSUER_nameDef] притискається до [ACCEPTER_nameDef].</li>
-		<li>desc_sentence-&gt;[PURSUER_nameDef] дивиться в очі [ACCEPTER_nameDef].</li>
-		<li>desc_sentence-&gt;[PURSUER_nameDef] дує на [ACCEPTER_nameDef].</li>
+		<li>circumstance_phrase-&gt; із малою кількістю одягу на очі</li>
+		<li>circumstance_phrase-&gt; поки обоє промокли від поту</li>
+		<li>desc_sentence-&gt;[PURSUER_nameDef] прижимається до [ACCEPTER_nameDef].</li>
+		<li>desc_sentence-&gt;[PURSUER_nameDef] зустрічається поглядами з [ACCEPTER_nameDef].</li>
+		<li>desc_sentence-&gt;[PURSUER_nameDef] дує повітрям на [ACCEPTER_nameDef].</li>
 		<li>desc_sentence-&gt;[PURSUER_nameDef] стилістично пов’язаний з [ACCEPTER_nameDef].</li>
-		<li>desc_sentence-&gt;[PURSUER_nameDef] майже дзеркальне відображення [ACCEPTER_nameDef].</li>
+		<li>desc_sentence-&gt;[PURSUER_nameDef] є майже дзеркальним відображенням [ACCEPTER_nameDef].</li>
 		<li>desc_sentence-&gt;[PURSUER_nameDef] торкається [ACCEPTER_nameDef] агресивно.</li>
 	</BecameLover.rulePack.rulesStrings>
 	<BondedWithAnimal.label>виник зв’язок</BondedWithAnimal.label>
@@ -25,45 +25,45 @@
 		<li>image-&gt;[HUMAN_nameFull] формує глибокий зв’язок з [ANIMAL_nameFull] [circumstance_group]</li>
 		<li>image-&gt;[HUMAN_nameFull] усвідомлюючи, що [HUMAN_possessive] справді любить [ANIMAL_nameFull] [circumstance_group]</li>
 		<li>circumstance_phrase-&gt;поки інші тварини дивляться</li>
-		<li>circumstance_phrase-&gt;поки дивляться в очі [ANIMAL_nameDef]</li>
-		<li>circumstance_phrase-&gt;з відчуттям задоволення</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] притуляється до [HUMAN_nameDef].</li>
+		<li>circumstance_phrase-&gt;пока дивлячись у очі [ANIMAL_nameDef]</li>
+		<li>circumstance_phrase-&gt;зі відчуттям задоволення</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef] прижимається до [HUMAN_nameDef].</li>
 		<li>desc_sentence-&gt;[ANIMAL_nameDef] виглядає сонним і п’яним від любові.</li>
-		<li>desc_sentence-&gt;[ANIMAL_nameDef] стоїть високо і виглядає велично.</li>
+		<li>desc_sentence-&gt;[ANIMAL_nameDef] стоїть високо і виглядає благородно.</li>
 		<li>desc_sentence-&gt;[ANIMAL_nameDef] реагує позитивно.</li>
 	</BondedWithAnimal.rulePack.rulesStrings>
 	<Breakup.label>розпад</Breakup.label>
 	<Breakup.rulePack.rulesStrings>
 		<li>tale_noun-&gt;розрив [DUMPER_nameDef] і [REJECTED_nameDef]</li>
-		<li>image-&gt;[DUMPER_nameFull] сидить [REJECTED_nameFull] для неприємної розмови [circumstance_group]</li>
-		<li>image-&gt;[DUMPER_nameFull] стоїть на відстані від [REJECTED_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[DUMPER_nameFull] виштовхує [REJECTED_nameFull] з ліжка [circumstance_group]</li>
-		<li>image-&gt;[DUMPER_nameFull] відмовляється від обіймів [REJECTED_nameFull] [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;у момент великого смутку</li>
-		<li>circumstance_phrase-&gt;коли інші дивляться вбік ніяково</li>
+		<li>image-&gt;[DUMPER_nameFull] сидіння [REJECTED_nameFull] для неприємної розмови [circumstance_group]</li>
+		<li>image-&gt;[DUMPER_nameFull] стояння на відстані від [REJECTED_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[DUMPER_nameFull] витіснення [REJECTED_nameFull] з ліжка [circumstance_group]</li>
+		<li>image-&gt;[DUMPER_nameFull] відмова від обіймів [REJECTED_nameFull] [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;в момент великого смутку</li>
+		<li>circumstance_phrase-&gt;коли інші дивляться у бік незручно</li>
 		<li>circumstance_phrase-&gt;коли інші спостерігають</li>
-		<li>desc_sentence-&gt;[REJECTED_nameDef] неконтрольовано ридає.</li>
-		<li>desc_sentence-&gt;[REJECTED_nameDef] кривляється і плаче одночасно.</li>
-		<li>desc_sentence-&gt;[REJECTED_nameDef] залишається кам'яним від шоку.</li>
+		<li>desc_sentence-&gt;[REJECTED_nameDef] ридає неконтрольовано.</li>
+		<li>desc_sentence-&gt;[REJECTED_nameDef] глузливо сміється і плаче одночасно.</li>
+		<li>desc_sentence-&gt;[REJECTED_nameDef] обличчям, як камінь, від шоку.</li>
 		<li>desc_sentence-&gt;[DUMPER_nameDef] стилістично відокремлений від [REJECTED_nameDef].</li>
-		<li>desc_sentence-&gt;[REJECTED_nameDef] звалився на підлогу у тремтячій купі.</li>
+		<li>desc_sentence-&gt;[REJECTED_nameDef] впав на підлогу, тремтячий грудкою.</li>
 		<li>desc_sentence-&gt;[REJECTED_nameDef] сердито жестикулює на [DUMPER_nameDef].</li>
 	</Breakup.rulePack.rulesStrings>
 	<Marriage.label>шлюб</Marriage.label>
 	<Marriage.rulePack.rulesStrings>
 		<li>tale_noun-&gt;шлюб [SPOUSE1_nameDef] і [SPOUSE2_nameDef]</li>
-		<li>image-&gt;[SPOUSE1_nameFull] одружується з [SPOUSE2_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[SPOUSE1_nameFull] виголошує шлюбні обітниці [SPOUSE1_possessive] [SPOUSE2_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[SPOUSE1_nameFull] йде по проходу разом із [SPOUSE2_nameFull] [circumstance_group]</li>
-		<li>image-&gt;[SPOUSE1_nameFull] тримається за руки з [SPOUSE2_nameFull] під час церемонії шлюбу [circumstance_group]</li>
-		<li>circumstance_phrase-&gt;на гідній церемонії</li>
+		<li>image-&gt;[SPOUSE1_nameFull] одруження з [SPOUSE2_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[SPOUSE1_nameFull] вимовляючи [SPOUSE1_possessive] шлюбні обітниці перед [SPOUSE2_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[SPOUSE1_nameFull] йдучи по проходу з [SPOUSE2_nameFull] [circumstance_group]</li>
+		<li>image-&gt;[SPOUSE1_nameFull] тримаючись за руки з [SPOUSE2_nameFull] під час церемонії шлюбу [circumstance_group]</li>
+		<li>circumstance_phrase-&gt;у гідній церемонії</li>
 		<li>circumstance_phrase-&gt;поки обидва весело сміються</li>
 		<li>circumstance_phrase-&gt;поки інші спостерігають урочисто</li>
-		<li>desc_sentence-&gt;[SPOUSE1_nameDef] притуляється до [SPOUSE2_nameDef].</li>
-		<li>desc_sentence-&gt;[SPOUSE1_nameDef] зустрічається поглядом з [SPOUSE2_nameDef].</li>
+		<li>desc_sentence-&gt;[SPOUSE1_nameDef] пригортається до [SPOUSE2_nameDef].</li>
+		<li>desc_sentence-&gt;[SPOUSE1_nameDef] зосереджено дивиться на [SPOUSE2_nameDef].</li>
 		<li>desc_sentence-&gt;[SPOUSE1_nameDef] дує на [SPOUSE2_nameDef].</li>
-		<li>desc_sentence-&gt;[SPOUSE1_nameDef] стильово пов'язаний з [SPOUSE2_nameDef].</li>
+		<li>desc_sentence-&gt;[SPOUSE1_nameDef] стилістично пов’язаний з [SPOUSE2_nameDef].</li>
 		<li>desc_sentence-&gt;[SPOUSE1_nameDef] є майже дзеркальним відображенням [SPOUSE2_nameDef].</li>
-		<li>desc_sentence-&gt;[SPOUSE1_nameDef] торкається [SPOUSE2_nameDef] агресивно.</li>
+		<li>desc_sentence-&gt;[SPOUSE1_nameDef] агресивно торкається [SPOUSE2_nameDef].</li>
 	</Marriage.rulePack.rulesStrings>
 </LanguageData>

@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<Description_Novel.rulePack.rulesStrings>
-		<li>desc-&gt;Цей [writingQualityAdjective] [bookType] [follows] a [PersonJob] як [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]</li>
+		<li>desc-&gt;Цей [writingQualityAdjective] [bookType] [follows] [PersonJob] як [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]</li>
 		<li>desc-&gt;У цьому [writingQualityAdjective] [bookType], [author] [tellsAStoryOf] [ANYPAWN_possessive] [storySource]. [writingQualitySentence]. [maybe_date]</li>
 		<li>follows-&gt;слідує</li>
 		<li>follows-&gt;обкладинки</li>
@@ -31,7 +31,7 @@
 		<li>seeks-&gt;обшукує землю</li>
 		<li>seeks-&gt;полює</li>
 		<li>seeks-&gt;навмисно переслідує</li>
-		<li>seeks-&gt;витрачає всі зусилля, щоб find</li>
+		<li>seeks-&gt;докладає всіх зусиль, щоб знайти</li>
 		<li>seeks-&gt;наполегливо переслідує</li>
 		<li>seeks-&gt;не залишає каменя на камені в пошуках</li>
 		<li>seeks-&gt;вирушає в пошуки</li>
@@ -46,7 +46,7 @@
 		<li>seekObjective-&gt;новий блиск [Weapon]</li>
 		<li>seekObjective-&gt;[protagHis] втрачена тварина [Animal]</li>
 		<li>seekObjective-&gt;частини для відновлення зруйнованого [Mechanoid]</li>
-		<li>seekObjective-&gt;a [TerrainFeature], що [protagHe] побачив уві сні</li>
+		<li>seekObjective-&gt;[TerrainFeature], що [protagHe] побачив уві сні</li>
 		<li>seekObjective-&gt;старе полум'я</li>
 		<li>seekObjective-&gt;романтичне задоволення</li>
 		<li>seekObjective-&gt;нова нирка на заміну [protagHis]власна хвора нирка</li>
@@ -77,7 +77,7 @@
 		<li>tellsAStoryOf-&gt;досліджує історію про</li>
 		<li>tellsAStoryOf-&gt;розповідає історію про</li>
 		<li>tellsAStoryOf-&gt;розповідає про</li>
-		<li>tellsAStoryOf-&gt;малює картину of</li>
+		<li>tellsAStoryOf-&gt;малює картину</li>
 		<li>tellsAStoryOf-&gt;заглиблюється в</li>
 		<li>tellsAStoryOf-&gt;розгадує історію</li>
 		<li>tellsAStoryOf-&gt;розкриває подорож</li>
@@ -87,12 +87,12 @@
 		<li>tellsAStoryOf-&gt;зображує досвід</li>
 		<li>tellsAStoryOf-&gt;початок розповіді</li>
 		<li>tellsAStoryOf-&gt;зображує історію</li>
-		<li>tellsAStoryOf-&gt;зачіпає історію of</li>
+		<li>tellsAStoryOf-&gt;торкається історії про</li>
 		<li>tellsAStoryOf-&gt;представляє історію</li>
 		<li>tellsAStoryOf-&gt;передає подорож</li>
 		<li>tellsAStoryOf-&gt;заглиблюється в історію</li>
 		<li>tellsAStoryOf-&gt;висвітлює розповідь</li>
-		<li>tellsAStoryOf-&gt;захоплює сагу of</li>
+		<li>tellsAStoryOf-&gt;передає сагу про</li>
 		<li>tellsAStoryOf-&gt;змальовує яскраву картину</li>
 		<li>tellsAStoryOf-&gt;тче гобелен</li>
 		<li>tellsAStoryOf-&gt;досліджує літопис</li>
@@ -114,10 +114,10 @@
 		<li>storySource-&gt;переживання війни</li>
 		<li>storySource-&gt;найглибші страхи</li>
 		<li>storySource-&gt;мрії про подорож до зірки</li>
-		<li>storySource-&gt;любов до свіжого [Vegetable]s</li>
+		<li>storySource-&gt;любов до свіжого [Vegetable]</li>
 		<li>storySource-&gt;час як [PersonJob]</li>
 		<li>storySource-&gt;улюблений [Weapon]</li>
-		<li>storySource-&gt;досвід боротьби з [Mechanoid]s</li>
+		<li>storySource-&gt;досвід боротьби з [Mechanoid]</li>
 		<li>storySource-&gt;молодь зростала в [Community]</li>
 		<li>storySource-&gt;гігантському [BodyPart]</li>
 		<li>storySource-&gt;спогади про втраченого друга</li>
@@ -131,7 +131,7 @@
 		<li>storySource-&gt;прихильність до певного ландшафту</li>
 		<li>storySource-&gt;прагнення стати відомим [PersonJob]</li>
 		<li>storySource-&gt;боротьба з соціальними тривога</li>
-		<li>storySource-&gt;прагнення до пригод за горизонт</li>
+		<li>storySource-&gt;прагнення пригод за обрієм</li>
 		<li>storySource-&gt;зв'язок із роботом-компаньйоном</li>
 		<li>storySource-&gt;пригоди пірата в минулому</li>
 		<li>storySource-&gt;тісний зв'язок із таємним товариством</li>
@@ -199,7 +199,7 @@
 		<li>date_form-&gt;нещодавно</li>
 		<li>date_form-&gt;багато століть тому</li>
 		<li>date_form-&gt;на [date]</li>
-		<li>date_form-&gt;in [date_season]</li>
+		<li>date_form-&gt;у [date_season]</li>
 		<li>bookType(p=4)-&gt;роман</li>
 		<li>bookType(p=2)-&gt;повість</li>
 		<li>bookType-&gt;оповідання</li>
@@ -227,47 +227,47 @@
 		<li>maybe_physical_adjective-&gt;[physical_adjective] </li>
 		<li>maybe_date(p=3)-&gt;</li>
 		<li>maybe_date-&gt;[dates]</li>
-		<li>subject_intro-&gt;[schematic_synonym] [shows_synonym_verb]s і [state_adjective] [diagram_type] про [subject]</li>
-		<li>subject_intro-&gt;у цьому [schematic_synonym], [author] [shows_synonym_verb]s [ANYPAWN_possessive] [theory_synonym_adj] з [subject]</li>
-		<li>subject_intro-&gt;це [physical_adjective] [schematic_synonym] [contain_verb]s [schematic_synonym]s зосереджено на [subject]</li>
-		<li>subject_intro-&gt;[author] використав [notable_adjective] [image_types], щоб передати [ANYPAWN_possessive] [theory_synonym_adj] про [subject]</li>
-		<li>subject_intro-&gt;[device_synonym], пов'язані з [subject_primary], [shows_synonym_verb1]опубліковано в цьому [maybe_physical_adjective][schematic_synonym]</li>
-		<li>subject_intro-&gt;[schematic_synonym] [shows_synonym_verb]s a [state_adjective] [diagram_type] про [subject_primary] і [subject_secondary]</li>
-		<li>subject_intro-&gt;[device_synonym], пов'язані з [subject_primary] і [subject_secondary], [shows_synonym_verb1]наведені в цьому [maybe_physical_adjective][schematic_synonym]</li>
+		<li>subject_intro-&gt;[schematic_synonym] [shows_synonym_verb] [state_adjective] [diagram_type] про [subject]</li>
+		<li>subject_intro-&gt;у цій [schematic_synonym] [author] [shows_synonym_verb] [ANYPAWN_possessive] [theory_synonym_adj] про [subject]</li>
+		<li>subject_intro-&gt;ця [schematic_synonym] має [physical_adjective] вигляд і [contain_verb] [schematic_synonym] про [subject]</li>
+		<li>subject_intro-&gt;[author] використав [image_types], що мають [notable_adjective] статус, щоб передати [ANYPAWN_possessive] [theory_synonym_adj] про [subject]</li>
+		<li>subject_intro-&gt;ця [maybe_physical_adjective] [schematic_synonym] [shows_synonym_verb1] [device_synonym], пов’язаний із [subject_primary]</li>
+		<li>subject_intro-&gt;[schematic_synonym] [shows_synonym_verb] [state_adjective] [diagram_type] про [subject_primary] і [subject_secondary]</li>
+		<li>subject_intro-&gt;ця [maybe_physical_adjective] [schematic_synonym] [shows_synonym_verb1] [device_synonym], пов’язаний із [subject_primary] і [subject_secondary]</li>
 		<li>schematic_desc-&gt;[schematic_desc_first][schematic_desc_second]</li>
-		<li>schematic_desc_first-&gt;давня технологія, описана тут для [subject_primary_gerund], є [negative_adjective] порівняно з поточними системами</li>
-		<li>schematic_desc_first-&gt;це лише фрагмент повного [schematic_synonym] для [subject_primary_gerund] </li>
-		<li>schematic_desc_first-&gt;цей [schematic_synonym] є [negative_adjective] у кількох місцях</li>
-		<li>schematic_desc_first-&gt;[schematic_synonym] для [subject_primary_gerund] є неповним</li>
-		<li>schematic_desc_first-&gt;[subject_primary_gerund] з цими [schematic_synonym]s ускладнюється суперечливими анотаціями</li>
-		<li>schematic_desc_first-&gt;авторське [negative_adjective] розуміння [subject_primary_gerund] є очевидним у всьому</li>
-		<li>schematic_desc_first-&gt;частина [schematic_synonym] була розірвана далеко</li>
+		<li>schematic_desc_first-&gt;давня технологія, описана тут для [subject_primary_gerund], має [negative_adjective] вигляд порівняно з поточними системами</li>
+		<li>schematic_desc_first-&gt;це лише фрагмент: [schematic_synonym] для [subject_primary_gerund] не містить усього</li>
+		<li>schematic_desc_first-&gt;ця [schematic_synonym] має [negative_adjective] вигляд у кількох місцях</li>
+		<li>schematic_desc_first-&gt;[schematic_synonym] для [subject_primary_gerund] має прогалини</li>
+		<li>schematic_desc_first-&gt;[schematic_synonym] містить суперечливі анотації, що ускладнюють [subject_primary_gerund]</li>
+		<li>schematic_desc_first-&gt;[negative_adjective] характер розуміння [subject_primary_gerund] помітний у всьому</li>
+		<li>schematic_desc_first-&gt;[schematic_synonym] має відірвану частину</li>
 		<li>schematic_desc_first-&gt;вогонь і кіптява зіпсували папір</li>
-		<li>schematic_desc_first-&gt;[schematic_synonym] для [subject_primary_gerund] занадто [negative_adjective]</li>
+		<li>schematic_desc_first-&gt;[schematic_synonym] для [subject_primary_gerund] має занадто [negative_adjective] вигляд</li>
 		<li>schematic_desc_first-&gt;обмежений [other_subject] для [subject_primary_gerund] скомпрометував це [schematic_synonym]</li>
 		<li>schematic_desc_first-&gt;неточні відомості про [subject_primary_gerund] ускладнюють реалізацію цього [schematic_synonym]</li>
-		<li>schematic_desc_first-&gt;цей [negative_adjective] [schematic_synonym] іноді викликає помилки, коли [subject_primary_gerund]</li>
-		<li>schematic_desc_first-&gt;цей [schematic_synonym] для [subject_primary_gerund] не відповідає естетично</li>
-		<li>schematic_desc_first-&gt;брак уяви щодо [subject_primary_gerund] обмежив цей [schematic_synonym]</li>
-		<li>schematic_desc_first-&gt;це [schematic_container] містить багато суперечливих специфікацій для [subject_primary_gerund]</li>
-		<li>schematic_desc_first-&gt;розбіжності щодо [other_subject] залишили неоднозначності в цьому [schematic_synonym] для [subject_primary_gerund]</li>
-		<li>schematic_desc_first-&gt;неакуратне креслення підриває Ретельні плани [author] щодо [subject_primary_gerund]</li>
+		<li>schematic_desc_first-&gt;ця [schematic_synonym] іноді викликає помилки під час [subject_primary_gerund] через [negative_adjective] стан</li>
+		<li>schematic_desc_first-&gt;ця [schematic_synonym] для [subject_primary_gerund] не відповідає естетичним вимогам</li>
+		<li>schematic_desc_first-&gt;брак уяви щодо [subject_primary_gerund] обмежив цю [schematic_synonym]</li>
+		<li>schematic_desc_first-&gt;цей [schematic_container] містить багато суперечливих специфікацій для [subject_primary_gerund]</li>
+		<li>schematic_desc_first-&gt;розбіжності щодо [other_subject] залишили неоднозначності в цій [schematic_synonym] для [subject_primary_gerund]</li>
+		<li>schematic_desc_first-&gt;неакуратне креслення підриває ретельні плани [author] щодо [subject_primary_gerund]</li>
 		<li>schematic_desc_first-&gt;турботи про [other_subject] для [subject_primary_gerund] обмежили цей [schematic_synonym]</li>
-		<li>schematic_desc_first-&gt;цей [schematic_synonym] для [subject_primary_gerund] неодноразово копіювався, приховуючи його вміст</li>
-		<li>schematic_desc_first-&gt;цей [schematic_synonym] не встановлює реального зв'язку між [subject_primary_gerund] і [subject_secondary_gerund]</li>
-		<li>schematic_desc_first-&gt;[subject_primary_gerund] і [subject_secondary_gerund] непросто парний</li>
-		<li>schematic_desc_first-&gt;цей [schematic_container] має [schematic_synonym]s на обох [subject_primary_gerund] і [subject_secondary_gerund]</li>
-		<li>schematic_desc_first-&gt;цей [schematic_container] має [schematic_synonym]s на обох [subject_tertiary_gerund] і [subject_secondary_gerund]</li>
-		<li>schematic_desc_first-&gt;цей [schematic_container] має [schematic_synonym]s на [subject_primary_gerund] і [subject_tertiary_gerund]</li>
-		<li>schematic_desc_first-&gt;цей [schematic_container] має [schematic_synonym]s на [subject_primary_gerund], [subject_secondary_gerund] і [subject_tertiary_gerund]</li>
+		<li>schematic_desc_first-&gt;ця [schematic_synonym] для [subject_primary_gerund] неодноразово копіювалася, приховуючи її вміст</li>
+		<li>schematic_desc_first-&gt;ця [schematic_synonym] не встановлює реального зв’язку між [subject_primary_gerund] і [subject_secondary_gerund]</li>
+		<li>schematic_desc_first-&gt;[subject_primary_gerund] і [subject_secondary_gerund] непросто поєднати</li>
+		<li>schematic_desc_first-&gt;цей [schematic_container] містить [schematic_synonym] щодо [subject_primary_gerund] і [subject_secondary_gerund]</li>
+		<li>schematic_desc_first-&gt;цей [schematic_container] містить [schematic_synonym] щодо [subject_tertiary_gerund] і [subject_secondary_gerund]</li>
+		<li>schematic_desc_first-&gt;цей [schematic_container] містить [schematic_synonym] щодо [subject_primary_gerund] і [subject_tertiary_gerund]</li>
+		<li>schematic_desc_first-&gt;цей [schematic_container] містить [schematic_synonym] щодо [subject_primary_gerund], [subject_secondary_gerund] і [subject_tertiary_gerund]</li>
 		<li>schematic_desc_second(quality[less_than]2)-&gt;. Це розчаровує тих, хто вивчає предмет</li>
-		<li>schematic_desc_second(quality[less_than]2)-&gt;, роблячи його безцінним для більшості цілей</li>
+		<li>schematic_desc_second(quality[less_than]2)-&gt;, що робить його марним для більшості цілей</li>
 		<li>schematic_desc_second(quality[less_than]2)-&gt;, підриваючи уроки, які він передає</li>
 		<li>schematic_desc_second(quality[less_than]2)-&gt;. Тільки початківці отримають користь від його уроків</li>
 		<li>schematic_desc_second(quality[less_than]2)-&gt;. Оманлива схема може бути гіршою за відсутність схеми взагалі</li>
-		<li>schematic_desc_second(quality[less_than]2)-&gt;, що робить її сумнівною корисністю</li>
+		<li>schematic_desc_second(quality[less_than]2)-&gt;, що ставить її корисність під сумнів</li>
 		<li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;, але основи присутні</li>
-		<li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;, але в [contain_verb] достатньо даних, щоб надати розуміння</li>
+		<li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;, але [contain_verb] достатньо даних, щоб надати розуміння</li>
 		<li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;. Однак це не применшує його корисність для досвідчених практиків</li>
 		<li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;, хоча він все ще має певну цінність для більшості студентів</li>
 		<li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;. Початківці все одно отримають користь від його вчень</li>
@@ -278,97 +278,97 @@
 		<li>schematic_desc_second(quality[greater_than]4)-&gt;. Незважаючи на це, кожен студент отримає користь від прочитання, незалежно від того, наскільки досвідчений</li>
 		<li>schematic_desc_second(quality[greater_than]4)-&gt;, але проблеми незначні порівняно з багатством знань, які він містить</li>
 		<li>schematic_desc_second(quality[greater_than]4)-&gt;. Проте уроки, які він викладає, є позачасовими</li>
-		<li>medium-&gt;Вбудована сенсорна система [tells_verb]s для слухачів [schematic_origin]</li>
-		<li>medium-&gt;Усередині згорнуто пачку особистих паперів, [tells_verb]ing [schematic_origin]</li>
-		<li>medium-&gt;Наклейка [tells_verb]s обмежена інформація про [schematic_origin]</li>
-		<li>medium-&gt;Включений інформаційний буклет [tells_verb]s [schematic_origin]</li>
-		<li>medium-&gt;Вкладні листи з пергамент [tells_verb] [schematic_origin]</li>
-		<li>medium-&gt;Другий аркуш паперу [tells_verb]s [schematic_origin]</li>
-		<li>medium-&gt;Кам'яні таблички з написами [tells_verb] [schematic_origin]</li>
-		<li>medium-&gt;На пласталеві [schematic_container] написано [schematic_origin]</li>
-		<li>medium-&gt;Нацарапана купюра випадає, яка [tells_verb]s [schematic_origin]</li>
-		<li>medium-&gt; зворотна сторона документа [tells_verb]s докладніше про [schematic_origin]</li>
-		<li>medium-&gt;Відтворення записів, [tells_verb]інг [schematic_origin]</li>
-		<li>medium-&gt;[schematic_origin] було б предметом припущень, якби не примітки щодо документ</li>
-		<li>medium(p=4)-&gt;[schematic_origin] відомий, але включений до приміток до документа</li>
+		<li>medium-&gt;Вбудована сенсорна система [tells_verb] слухачам [schematic_origin]</li>
+		<li>medium-&gt;Усередині згорнута пачка особистих паперів, що [tells_verb] [schematic_origin]</li>
+		<li>medium-&gt;Наклейка [tells_verb] обмежену інформацію про [schematic_origin]</li>
+		<li>medium-&gt;Включений інформаційний буклет [tells_verb] [schematic_origin]</li>
+		<li>medium-&gt;Окремі аркуші пергаменту [tells_verb] [schematic_origin]</li>
+		<li>medium-&gt;Другий аркуш паперу [tells_verb] [schematic_origin]</li>
+		<li>medium-&gt;Кам’яні таблички з написами [tells_verb] [schematic_origin]</li>
+		<li>medium-&gt;На пласталевому [schematic_container] написано [schematic_origin]</li>
+		<li>medium-&gt;Випадає нацарапана записка, яка [tells_verb] [schematic_origin]</li>
+		<li>medium-&gt;Зворотний бік документа [tells_verb] більше про [schematic_origin]</li>
+		<li>medium-&gt;Відтворюється запис, який [tells_verb] [schematic_origin]</li>
+		<li>medium-&gt;Про [schematic_origin] можна було б лише здогадуватися, якби не примітки на документі</li>
+		<li>medium(p=4)-&gt;[schematic_origin] уже відомо з приміток документа</li>
 		<li>medium-&gt;Доданий щоденник розповідає про [schematic_origin]</li>
-		<li>medium-&gt;Про архаїчний механізм [tells_verb]s [schematic_origin]</li>
+		<li>medium-&gt;Архаїчний механізм [tells_verb] [schematic_origin]</li>
 		<li>medium-&gt;Мініатюрний механоїд оживає, розповідаючи [schematic_origin]</li>
-		<li>tells_verb-&gt;розповісти</li>
-		<li>tells_verb-&gt;реле</li>
-		<li>tells_verb-&gt;перерахувати</li>
-		<li>tells_verb-&gt;звіт</li>
-		<li>schematic_origin-&gt;історію [notable_adjective] схеми створення</li>
+		<li>tells_verb-&gt;розповідає</li>
+		<li>tells_verb-&gt;передає</li>
+		<li>tells_verb-&gt;переповідає</li>
+		<li>tells_verb-&gt;повідомляє</li>
+		<li>schematic_origin-&gt;історію створення схеми та її [notable_adjective] статус</li>
 		<li>schematic_origin-&gt;як автор прийшов до створення схеми</li>
 		<li>schematic_origin-&gt;життєвий шлях [notable_adjective] автора схеми</li>
 		<li>schematic_origin-&gt;розповідь про створення цієї схеми</li>
-		<li>schematic_origin-&gt;походження цього [notable_adjective] діаграма</li>
-		<li>schematic_origin-&gt;a [notable_adjective] розповідь про життя автора</li>
-		<li>schematic_origin-&gt;чутки про те, чому цей документ [notable_adjective] опинився на Rim і хто його написав</li>
+		<li>schematic_origin-&gt;походження цієї діаграми та її [notable_adjective] статус</li>
+		<li>schematic_origin-&gt;[notable_adjective] розповідь про життя автора</li>
+		<li>schematic_origin-&gt;чутку про те, чому цей [notable_adjective] документ опинився на Окраїні й хто його написав</li>
 		<li>author_story-&gt;[author_storyname][author_intent]</li>
 		<li>author_story-&gt;[author_storyname][learning_story]</li>
 		<li>author_story-&gt;[author_storyname][calltoadventure]</li>
 		<li>author_storyname(p=3)-&gt;[ANYPAWN_nameFull]</li>
 		<li>author_storyname-&gt;неназваний [authorTitle]</li>
 		<li>author_intent-&gt; змалечку жадав знань про [subject] і розпитував усіх у рідному місті [ANYPAWN_possessive]</li>
-		<li>author_intent-&gt;, мріяв омолодити [subject], очоливши наукову революцію на Kuhn[worldname]</li>
+		<li>author_intent-&gt; мріяв про омолодження [subject] і очолив наукову революцію на Кун[worldname]</li>
 		<li>author_intent-&gt; зробив [subject] [ANYPAWN_possessive] справою всього життя</li>
 		<li>author_intent-&gt; поділився [ANYPAWN_possessive] поглядами на [subject] у книзі [physical_adjective], написаній [written_when]</li>
-		<li>author_intent-&gt; не знав нічого виклик кращий, ніж дослідження [subject], і створив цю схему [written_when]</li>
-		<li>author_intent-&gt; сталося через секрети [subject] в [ANYPAWN_possessive] дослідження [physical_adjective] матері</li>
-		<li>author_intent-&gt; була важко хвора в дитинстві, але використала час, щоб дослідження [subject]</li>
-		<li>author_intent-&gt; хотіло, щоб світ знав про [subject] і, [written_when], створив цю схему</li>
-		<li>author_intent-&gt; потрібно, щоб галактика дізналася про [subject]</li>
+		<li>author_intent-&gt; не знав ліпшого покликання, ніж вивчення [subject], і створив цю схему [written_when]</li>
+		<li>author_intent-&gt; натрапив на таємниці [subject] у кабінеті [ANYPAWN_possessive] матері, що мав [physical_adjective] вигляд</li>
+		<li>author_intent-&gt; була важко хвора в дитинстві, але використала цей час, щоб вивчати [subject]</li>
+		<li>author_intent-&gt; хотів, щоб світ дізнався про [subject], і [written_when] створив цю схему</li>
+		<li>author_intent-&gt; прагнув, щоб галактика дізналася про [subject]</li>
 		<li>author_intent-&gt; був спокушений любов'ю до [subject] із серії дитячих книжок</li>
 		<li>author_intent-&gt; ніколи не любив вивчати [subject], але був зобов’язаний це робити</li>
-		<li>author_intent-&gt; відчував, що [subject] [ANYPAWN_possessive] закликав</li>
-		<li>learning_story-&gt; мандрував далеко й уздовж, шукаючи мудрість про [subject]</li>
+		<li>author_intent-&gt; відчував, що [subject] — [ANYPAWN_possessive] поклик</li>
+		<li>learning_story-&gt; мандрував далеко й широко, шукаючи мудрості про [subject]</li>
 		<li>learning_story-&gt; кожен день проживав один і той самий день, працюючи над [subject] у циклічних містах [midworld]</li>
-		<li>learning_story-&gt;, виникла через [subject]-зосереджену школу нетрі на [urbworld]</li>
-		<li>learning_story-&gt; закінчив з відзнакою [subject] Академію [worldname]</li>
-		<li>learning_story-&gt;, навчав [ANYPAWN_objective]самостійно про [subject] про дикий світ [animalworld]</li>
+		<li>learning_story-&gt; навчався в школі нетрів на [urbworld], де зосереджувалися на [subject]</li>
+		<li>learning_story-&gt; закінчив з відзнакою Академію [worldname] зі спеціальності [subject]</li>
+		<li>learning_story-&gt; [ANYPAWN_objective] довелося самотужки вивчати [subject] на дикому світі [animalworld]</li>
 		<li>learning_story-&gt; виявив скарбницю втрачених схем про [subject] в руїнах [ruinworld]</li>
-		<li>learning_story-&gt; перетинав почорнілі вулиці [steamworld], переслідуючи [subject] серед сажа</li>
-		<li>learning_story-&gt; якимось чином пережила токсинові болота [toxicworld], де поширювалися чутки про [subject] експерти</li>
-		<li>learning_story-&gt; нишпорили розплавленими околицями заскленого світу [glassworld], шукаючи знання про [subject]</li>
+		<li>learning_story-&gt; перетинав почорнілі вулиці [steamworld], переслідуючи [subject] серед сажі</li>
+		<li>learning_story-&gt; якимось чином пережила токсинові болота [toxicworld], де ходили чутки про експертів із [subject]</li>
+		<li>learning_story-&gt; обнишпорив розплавлені передмістя заскленого світу [glassworld], шукаючи знань про [subject]</li>
 		<li>learning_story-&gt; обертався навколо трансцендентної сфери [transcendentworld], дізнавшись про [subject] шляхом перехоплення комунікаційного трафіку</li>
 		<li>learning_story-&gt; пішов з мулами в глибини [mineworld], слухаючи розповіді старих шахтарів про [subject] і дізнався його секрети</li>
-		<li>learning_story-&gt; був [subject] експертом з основного світу [coreworld]</li>
+		<li>learning_story-&gt; був законтрактованим фахівцем із [subject] на ядросвіті [coreworld]</li>
 		<li>learning_story-&gt;, володів фабриками у внутрішньому світі [indworld], потураючи [ANYPAWN_possessive] любові до [subject], поки [ANYPAWN_possessive] робітники були рабами</li>
-		<li>learning_story-&gt; дізнався про [subject] ув'язнений у Cellcity V на [prisonworld], назавжди протестуючи проти невинності [ANYPAWN_possessive]</li>
-		<li>learning_story-&gt; зібрав це разом [subject] схематично зображений у вуликах сміттєвого світу [trashworld], збираючи фрагменти, викинуті бездіяльними громадянами блискучого світу</li>
-		<li>learning_story-&gt;, вирощували клонованих апатових тварин на [dinoworld] і обмінювали їхнє м'ясо на знання про [subject]</li>
-		<li>learning_story-&gt; жив у skyrippers [urbworld], де знання [subject] було звичайним</li>
-		<li>learning_story-&gt; був вирощений у зовнішніх мертвих зонах [ruinworld], вивчаючи [subject] до вижити</li>
-		<li>calltoadventure-&gt; відчував [ANYPAWN_possessive] життя застою. Потім одного разу [ANYPAWN_pronoun] виявив, що [subject]</li>
-		<li>calltoadventure-&gt; було доручено заснувати нову колонію на [ANYPAWN_possessive], зосереджену на тому, що старший брат [subject]</li>
-		<li>calltoadventure-&gt; помер, залишивши [ANYPAWN_objective] сім'єю Спеціаліст [subject]</li>
-		<li>calltoadventure-&gt; дізнався про покинуту колонію Glitterworld, яка зосереджена на [subject]</li>
-		<li>calltoadventure-&gt;, перебувала на сонячному крейсері, коли її захопили пірати [feudalworld]. Як експерта [subject], вони викупили його за високу ціну</li>
+		<li>learning_story-&gt; дізнався про [subject], ув’язненого в Селлсіті V на [prisonworld], який вічно протестував, заявляючи про [ANYPAWN_possessive] невинність</li>
+		<li>learning_story-&gt; склав цю схему [subject] у вуликах сміттєвого світу [trashworld], збираючи фрагменти, викинуті безтурботними громадянами блискучого світу</li>
+		<li>learning_story-&gt; вирощував клонованих апатофагів на [dinoworld] і обмінював їхнє м’ясо на знання про [subject]</li>
+		<li>learning_story-&gt; жив у висотках [urbworld], де знання про [subject] було звичайним</li>
+		<li>learning_story-&gt; виріс у зовнішніх пустках світу руїн [ruinworld], вивчаючи [subject], щоб вижити</li>
+		<li>calltoadventure-&gt; відчував, що [ANYPAWN_possessive] життя застійне. Потім одного разу [ANYPAWN_pronoun] натрапив на [subject]</li>
+		<li>calltoadventure-&gt; отримав завдання заснувати нову колонію — [ANYPAWN_possessive] власний проєкт, зосереджений на [subject]</li>
+		<li>calltoadventure-&gt; старший брат чи сестра померли, тож [ANYPAWN_objective] залишилося бути фахівцем родини з [subject]</li>
+		<li>calltoadventure-&gt; дізнався про покинуту колонію ґліттерсвіту, яка зосередилася на [subject]</li>
+		<li>calltoadventure-&gt; перебував на сонячному крейсері, коли його захопили пірати [feudalworld]. Як експерта з [subject], його взяли в заручники за високий викуп</li>
 		<li>calltoadventure-&gt; був збитий з курсу до мертвого світу [deadworld], де [ANYPAWN_pronoun] дізнався про [subject]</li>
 		<li>calltoadventure-&gt; знайшов файл даних про [subject] у зламаному механоїді та дізнався з нього</li>
-		<li>calltoadventure-&gt; слідував за брудним кротом у його нору, де він навчив [ANYPAWN_objective] про [subject]</li>
-		<li>calltoadventure-&gt; був вихований [subject]-люблячим кланом Ітакінів на [iceworld]</li>
+		<li>calltoadventure-&gt; слідував за брудним кротом у його нору, де він навчив [ANYPAWN_objective] розуміти [subject]</li>
+		<li>calltoadventure-&gt; виховувався в клані Іттакінів на [iceworld], де любили [subject]</li>
 		<li>calltoadventure-&gt; був створений клонувальниками сангвофагів і знайшов задоволення в [subject]</li>
-		<li>calltoadventure-&gt; був вирощений на [warworld], втікаючи у викраденій вантажній капсулі. Єдиним прочитаним протягом кількох місяців був посібник [subject]</li>
-		<li>calltoadventure-&gt;, протягом життя [ANYPAWN_possessive] подорожував шарами світу оболонок [shellworld], переслідуючи несправний механоїд [subject]</li>
+		<li>calltoadventure-&gt; виріс на [warworld], утік у викраденій вантажній капсулі. Єдиною книжкою за ці місяці був посібник із [subject]</li>
+		<li>calltoadventure-&gt; [ANYPAWN_possessive] усе життя мандрував угору шарами світу-оболонки [shellworld], переслідуючи несправного механоїда, пов’язаного з [subject]</li>
 		<li>calltoadventure-&gt; уникнув кріпацтва в селах [medievalworld], сховавшись на зоряному кораблі торговця, який був експертом у [subject]</li>
-		<li>calltoadventure-&gt;, подорожував до краю і назад, дізнавшись про [subject] на [rimworld]</li>
+		<li>calltoadventure-&gt; подорожував до краю і назад, вивчаючи [subject] на [rimworld]</li>
 		<li>calltoadventure-&gt; плавав морями [oceanicworld], стверджуючи, що дізнався таємниці [subject] від самих живих океанів</li>
-		<li>calltoadventure-&gt; був сміттяром нульової g через пояс астероїдів [worldname], знаходячи таємниці [subject] на [asteroid] A3 або [asteroid] 7DD</li>
+		<li>calltoadventure-&gt; був збирачем у невагомості в поясі астероїдів [worldname], знайшовши таємниці [subject] на [asteroid] A3 або [asteroid] 7DD</li>
 		<li>written_when-&gt; в ніч перед стратою [ANYPAWN_possessive]</li>
-		<li>written_when-&gt; у [ANYPAWN_possessive] ранні роки</li>
-		<li>written_when-&gt; під час Блакитного Період [worldname]</li>
-		<li>written_when-&gt; як частини [ANYPAWN_possessive] пост-докторської дисертації</li>
+		<li>written_when-&gt; у ранні роки [ANYPAWN_possessive]</li>
+		<li>written_when-&gt; під час Блакитного періоду [worldname]</li>
+		<li>written_when-&gt; як частину [ANYPAWN_possessive] постдокторської дисертації</li>
 		<li>written_when-&gt; в [ANYPAWN_possessive] мандри по краю</li>
-		<li>written_when-&gt; в клоні ur-[worldname] об’єкти</li>
-		<li>written_when-&gt; як завершальна частина [notable_adjective] ka'[worldname] ритуалу</li>
-		<li>written_when-&gt; бездіяльно, на звороті листового аркуша від [ANYPAWN_possessive] батьків</li>
-		<li>written_when-&gt; через багато років після того, як вони вперше зачали it</li>
+		<li>written_when-&gt; у клональних установах пра-[worldname]</li>
+		<li>written_when-&gt; як завершальна частина ритуалу ka'[worldname], що мав [notable_adjective] статус</li>
+		<li>written_when-&gt; нашвидкоруч, на звороті клаптя листа від [ANYPAWN_possessive] батьків</li>
+		<li>written_when-&gt; через багато років після того, як було вперше задумано</li>
 		<li>written_when-&gt; в [ANYPAWN_possessive] старість</li>
-		<li>written_when-&gt; вечорами, вчасно вирваний зі сну</li>
-		<li>written_when-&gt;, коли не дбає про [ANYPAWN_possessive] дітей</li>
-		<li>written_when-&gt; в поспіху, на шляху до спереду</li>
+		<li>written_when-&gt; вечорами, уриваючи час від сну</li>
+		<li>written_when-&gt; коли не дбав про [ANYPAWN_possessive] дітей</li>
+		<li>written_when-&gt; поспіхом, дорогою на фронт</li>
 		<li>written_when-&gt; на дозвіллі, попиваючи прохолодні напої на [ANYPAWN_possessive] веранді</li>
 		<li>written_when-&gt; у молодому віці, працюючи на самоті, поки [ANYPAWN_possessive] однолітки грали</li>
 		<li>subject_consequence(p=18)-&gt;[subject_primary_story]</li>
@@ -376,35 +376,35 @@
 		<li>digression-&gt;В один момент історія переходить у заплутану дискусію про [digression_subject]</li>
 		<li>digression-&gt;Розповідь схеми втрачається тут, переходячи до [digression_subject]</li>
 		<li>digression-&gt;[author] вставив тут виноску про [digression_subject]</li>
-		<li>digression-&gt;це незрозуміло, чому історія повертається до [digression_subject]</li>
-		<li>digression-&gt;Дивно, що схематична інформація [contain_verb]s про [digression_subject]</li>
+		<li>digression-&gt;Незрозуміло, чому історія звертається до [digression_subject]</li>
+		<li>digression-&gt;Дивно, що схема [contain_verb] інформацію про [digression_subject]</li>
 		<li>digression-&gt;Розділ про [digression_subject] є нерелевантним</li>
 		<li>digression_subject-&gt;любов і війна</li>
 		<li>digression_subject-&gt;безкінечні, дедалі менші політичні розбіжності</li>
-		<li>digression_subject-&gt;Блискучі світові тенденції кухні</li>
+		<li>digression_subject-&gt;кулінарні тренди ґліттерсвіту</li>
 		<li>digression_subject-&gt;ринки моди [animalworld] і [urbworld]</li>
 		<li>digression_subject-&gt;злобні плітки про широке використання підсилювачів любові</li>
-		<li>digression_subject-&gt;військовий склад флоту [glitterworld] століття тому</li>
-		<li>digression_subject-&gt;таємничі зв'язки основного світу з надмасивними чорними дірами</li>
-		<li>digression_subject-&gt;мертвий світ [deadworld] і чутки про його доля</li>
+		<li>digression_subject-&gt;військові розташування флоту [glitterworld] сторіччя тому</li>
+		<li>digression_subject-&gt;таємничі зв’язки ядросвіту з надмасивними чорними дірами</li>
+		<li>digression_subject-&gt;мертвий світ [deadworld] і чутки про його долю</li>
 		<li>digression_subject-&gt;видові варіанти на планеті динозаврів [dinoworld]</li>
 		<li>digression_subject-&gt;[ANYPAWN_possessive] досвід феодалізму на [feudalworld]</li>
 		<li>digression_subject-&gt;відсутність мікробів у зруйнованих містах [glassworld]</li>
 		<li>digression_subject-&gt;коротке життя жебраків [indworld]</li>
-		<li>digression_subject-&gt;пристосування сміттярів у післявоєнних [worldname]військових світах</li>
-		<li>digression_subject-&gt;нейтроаміновий бартер у багатих skyrippers [coreworld]</li>
+		<li>digression_subject-&gt;пристосування сміттярів високих руїн в урбсвітах після війни [worldname]</li>
+		<li>digression_subject-&gt;бартер нейтроаміну в багатих висотках [coreworld]</li>
 		<li>aftermath-&gt;Сторінки більше нічого не повідомляють про історію [author]</li>
-		<li>aftermath-&gt;A [note] іншою рукою говорить, що [author] востаннє бачили, прямуючи до [deathworld]</li>
+		<li>aftermath-&gt;Іншою рукою хтось залишив ось що: [note]. [author] востаннє бачили, коли він прямував до [deathworld]</li>
 		<li>aftermath-&gt;Тут вирвано сторінки</li>
-		<li>aftermath-&gt;Листя поцятковане коричневим кольором плями</li>
+		<li>aftermath-&gt;На аркушах розкидані коричневі плями</li>
 		<li>aftermath-&gt;Незважаючи на пригоди [ANYPAWN_possessive], [ANYPAWN_pronoun] вдалося створити цю схему</li>
-		<li>aftermath-&gt;[ANYPAWN_pronoun], присвячену [ANYPAWN_possessive] останні роки цій схемі</li>
+		<li>aftermath-&gt;[ANYPAWN_pronoun] присвятив [ANYPAWN_possessive] останні роки цій схемі</li>
 		<li>aftermath-&gt;Пізніше, [ANYPAWN_pronoun] знайшов спокій у цій роботі. [subject_chat]</li>
-		<li>aftermath-&gt;[ANYPAWN_possessive] історія закінчується тут, технічним описом роботи [ANYPAWN_possessive] над [worldname]. [subject_chat]</li>
-		<li>subject_chat-&gt;робота [author] доводить [ANYPAWN_objective] авторитетність щодо [subject]</li>
-		<li>subject_chat-&gt;Мало хто заперечує висновки в цьому [subject] документ</li>
+		<li>aftermath-&gt;[ANYPAWN_possessive] історія закінчується тут технічним описом [ANYPAWN_possessive] роботи над [worldname]. [subject_chat]</li>
+		<li>subject_chat-&gt;робота [author] доводить авторитетність [ANYPAWN_objective] щодо [subject]</li>
+		<li>subject_chat-&gt;Мало хто заперечує висновки в цьому документі про [subject]</li>
 		<li>subject_chat-&gt;Цей документ буде надихаючим для всіх, хто цікавиться [subject]</li>
-		<li>subject_chat-&gt;Хоча діаграми вицвіли, уроки [author] щодо [subject] є цінний</li>
+		<li>subject_chat-&gt;Хоча діаграми вицвіли, уроки [author] щодо [subject] є цінними</li>
 		<li>authorTitle-&gt;автор</li>
 		<li>authorTitle-&gt;писець</li>
 		<li>authorTitle-&gt;письменник</li>
@@ -413,7 +413,7 @@
 		<li>linkage-&gt;використовуючи ці знання, [ANYPAWN_pronoun] </li>
 		<li>linkage-&gt;[ANYPAWN_pronoun] знайшов це корисним, коли [ANYPAWN_pronoun] </li>
 		<li>linkage-&gt;ось чому [ANYPAWN_pronoun] </li>
-		<li>linkage-&gt;на [worldname], [ANYPAWN_pronoun] використовував [ANYPAWN_possessive] insight і </li>
+		<li>linkage-&gt;на [worldname] [ANYPAWN_pronoun] використовував [ANYPAWN_possessive] знання і </li>
 		<li>linkage-&gt;, щоб освоїти його, [ANYPAWN_pronoun] подорожував до [worldname], де [ANYPAWN_pronoun] </li>
 		<li>notable_adjective-&gt;відомий</li>
 		<li>notable_adjective-&gt;невідомий</li>
@@ -421,20 +421,20 @@
 		<li>notable_adjective-&gt;класичний</li>
 		<li>notable_adjective-&gt;загальний</li>
 		<li>notable_adjective-&gt;знайомий</li>
-		<li>negative_adjective-&gt;ru ментар</li>
+		<li>negative_adjective-&gt;примітивний</li>
 		<li>negative_adjective-&gt;спрощений</li>
 		<li>negative_adjective-&gt;примітивний</li>
 		<li>negative_adjective-&gt;посередній</li>
 		<li>negative_adjective-&gt;неточний</li>
-		<li>negative_adjective-&gt;дефіцит</li>
+		<li>negative_adjective-&gt;неповноцінний</li>
 		<li>appearance(p=3)-&gt;[phys_desc]</li>
 		<li>appearance-&gt;[nonphys_desc]</li>
 		<li>phys_desc(quality[less_than]5,quality[greater_than]1)-&gt;[physical_yet_statement]</li>
 		<li>phys_desc(quality[less_than]4)-&gt;[negative_physical_statement1]</li>
 		<li>phys_desc(quality[greater_than]3)-&gt;[positive_physical_statement1]</li>
 		<li>phys_desc(p=2)-&gt;[physical_yet_statement]</li>
-		<li>phys_desc(quality[less_than]3)-&gt;це документ [badsmells] з [stink]</li>
-		<li>phys_desc(quality[greater_than]4)-&gt;цей документ [smells] з [scent]</li>
+		<li>phys_desc(quality[less_than]3)-&gt;цей документ [badsmells] [stink]</li>
+		<li>phys_desc(quality[greater_than]4)-&gt;цей документ [smells] [scent]</li>
 		<li>nonphys_desc-&gt;[otherwordly_nonphys_desc]</li>
 		<li>nonphys_desc-&gt;[technical_nonphys_desc]</li>
 		<li>nonphys_desc-&gt;[academic_nonphys_desc]</li>
@@ -446,92 +446,92 @@
 		<li>negative_physical_statement-&gt;[negative_physical_statement2]</li>
 		<li>negative_physical_statement1-&gt;нерівні розриви псують покриття з телячої шкіри</li>
 		<li>negative_physical_statement1-&gt;один з учнів [author] підписав передній аркуш</li>
-		<li>negative_physical_statement1-&gt;їхор покриває його кислим смаком</li>
+		<li>negative_physical_statement1-&gt;її вкриває їхор із кислим смаком</li>
 		<li>negative_physical_statement2-&gt;згнила обкладинка прилипає до рук читача</li>
-		<li>negative_physical_statement2-&gt;личинки зробили свій дім під ковпачком і мухи пурхають, коли книгу відкривають</li>
+		<li>negative_physical_statement2-&gt;личинки оселилися під аркушами, і мухи вилітають, коли книгу відкривають</li>
 		<li>negative_physical_statement2-&gt;здається, що сторінки написані на розсипленому пергаменті</li>
 		<li>negative_physical_statement2-&gt;сторінки насичені червоним чорнилом</li>
 		<li>positive_physical_statement-&gt;[positive_physical_statement1]</li>
 		<li>positive_physical_statement-&gt;[positive_physical_statement2]</li>
-		<li>positive_physical_statement1-&gt;всередині сторінки незаймані</li>
-		<li>positive_physical_statement1-&gt; сторінки складаються з тонкого похідного пласталю</li>
+		<li>positive_physical_statement1-&gt;усередині сторінки незаймані</li>
+		<li>positive_physical_statement1-&gt;сторінки складаються з тонкого похідного пласталю</li>
 		<li>positive_physical_statement1-&gt;кожна сторінка виготовлена з гнучкої діамантоподібної структури</li>
 		<li>positive_physical_statement1-&gt;вона тепла на дотик</li>
-		<li>positive_physical_statement2-&gt;має знак змія шанованого видавництва coreworld - [coreworld] Схеми</li>
+		<li>positive_physical_statement2-&gt;вона має знак якості шанованого видавництва ядросвіту — «Схеми [coreworld]»</li>
 		<li>positive_physical_statement2-&gt;краї сторінки ще не обрізані</li>
 		<li>positive_physical_statement2-&gt;напівкоштовний пластик блищить на її поверхні</li>
 		<li>otherwordly_nonphys_desc-&gt;тримаючи схему [author], кімната плаває</li>
-		<li>otherwordly_nonphys_desc-&gt;просто дивлячись на схема викликає біль у читача</li>
+		<li>otherwordly_nonphys_desc-&gt;один лише погляд на схему викликає біль голови в читача</li>
 		<li>otherwordly_nonphys_desc-&gt;дивлячись на схему, руни, здається, рухаються в куточку ока читача</li>
 		<li>otherwordly_nonphys_desc-&gt;шепіт пронизує область навколо схеми [author]</li>
-		<li>otherwordly_nonphys_desc-&gt; Схема [author] несе психічний відбиток чогось неймовірно стародавнього</li>
-		<li>technical_nonphys_desc-&gt;складність схеми виходить за рамки пересічного читача</li>
+		<li>otherwordly_nonphys_desc-&gt;схема [author] несе психічний відбиток чогось неймовірно стародавнього</li>
+		<li>technical_nonphys_desc-&gt;складність схеми перевищує розуміння пересічного читача</li>
 		<li>technical_nonphys_desc-&gt;позначення незвичайне, взяте з вимерлого імпідського діалекту</li>
-		<li>technical_nonphys_desc-&gt;дроти проходять по сторінках книги схема, хоча пристрій майже не існує</li>
-		<li>technical_nonphys_desc-&gt;той самий механізм пояснюється в [author] трьома різними мовами</li>
+		<li>technical_nonphys_desc-&gt;дроти проходять сторінками схеми, хоча пристрій майже не функціонує</li>
+		<li>technical_nonphys_desc-&gt;той самий механізм пояснює [author] трьома різними мовами</li>
 		<li>academic_nonphys_desc-&gt;ця схема присвячена джину, який надихнув [author]</li>
-		<li>academic_nonphys_desc-&gt;цей документ позначено емблема установи, яка спонсорувала [author]</li>
-		<li>badsmells-&gt;смердить</li>
-		<li>badsmells-&gt;має сморід</li>
-		<li>badsmells-&gt;смердить слабко</li>
-		<li>badsmells-&gt;пахне</li>
-		<li>badsmells-&gt;смердить</li>
+		<li>academic_nonphys_desc-&gt;цей документ позначено емблемою установи, яка спонсорувала [author]</li>
+		<li>badsmells-&gt;смердить —</li>
+		<li>badsmells-&gt;має сморід —</li>
+		<li>badsmells-&gt;ледь тхне —</li>
+		<li>badsmells-&gt;тхне —</li>
+		<li>badsmells-&gt;смердить —</li>
 		<li>stink-&gt;трупний слиз</li>
-		<li>stink-&gt;сірка і тухлі яйця</li>
-		<li>stink-&gt;повільна, давня смерть</li>
-		<li>stink-&gt;щось схоже на піт Yttakin</li>
-		<li>stink-&gt;Дихання</li>
-		<li>stink-&gt;a Гусарська роздягальня</li>
-		<li>smells-&gt;має п'янкий запах</li>
-		<li>smells-&gt;має запах</li>
-		<li>smells-&gt;має парфум</li>
-		<li>smells-&gt;має аромат</li>
-		<li>scent-&gt;мусить, як дно виноградної бочки</li>
-		<li>scent-&gt;Highmate феромони</li>
+		<li>stink-&gt;сірка й тухлі яйця</li>
+		<li>stink-&gt;повільна давня смерть</li>
+		<li>stink-&gt;щось схоже на піт іттакінів</li>
+		<li>stink-&gt;подих Пустошника</li>
+		<li>stink-&gt;гусарська роздягальня</li>
+		<li>smells-&gt;має п’янкий запах —</li>
+		<li>smells-&gt;має запах —</li>
+		<li>smells-&gt;відгонить парфумами —</li>
+		<li>smells-&gt;має аромат —</li>
+		<li>scent-&gt;муст, як дно виноградної бочки</li>
+		<li>scent-&gt;феромони хаймейтів</li>
 		<li>scent-&gt;ладан</li>
-		<li>scent-&gt;сандалове дерево</li>
-		<li>scent-&gt;солодкий сік бумрат</li>
-		<li>scent-&gt;Приправа Glitterworld</li>
-		<li>scent-&gt;свіже насіння Gauranlen</li>
+		<li>scent-&gt;сандал</li>
+		<li>scent-&gt;солодкий сік бумратів</li>
+		<li>scent-&gt;приправа ґліттерсвіту</li>
+		<li>scent-&gt;свіже насіння Ґауранлена</li>
 		<li>conjunction-&gt;і </li>
 		<li>conjunction-&gt;але </li>
 		<li>conjunction-&gt;ще </li>
 		<li>conjunction-&gt;проте </li>
 		<li>conjunction-&gt;крім того </li>
 		<li>conjunction-&gt;. Крім того,</li>
-		<li>author(p=4)-&gt;авт</li>
+		<li>author(p=4)-&gt;автор</li>
 		<li>author(p=4)-&gt;письменник</li>
 		<li>author-&gt;винахідник</li>
 		<li>author-&gt;творець</li>
 		<li>author(p=2)-&gt;розробник</li>
 		<li>author(p=4)-&gt;конструктор</li>
 		<li>author-&gt;інженер</li>
-		<li>author-&gt;артифікатор</li>
-		<li>author-&gt;бофін</li>
-		<li>§ЛНВ11064§спец</li>
-		<li>author-&gt;тех</li>
+		<li>author-&gt;умілець</li>
+		<li>author-&gt;науковець</li>
+		<li>author-&gt;фахівець</li>
+		<li>author-&gt;технік</li>
 		<li>author-&gt;експерт</li>
-		<li>§ЛНВ11067§ремісник</li>
-		<li>anAuthorDesc(p=2)-&gt;a</li>
-		<li>anAuthorDesc-&gt;а молод</li>
+		<li>author-&gt;майстер</li>
+		<li>anAuthorDesc(p=2)-&gt;</li>
+		<li>anAuthorDesc-&gt;молодий</li>
 		<li>anAuthorDesc-&gt;старий</li>
-		<li>anAuthorDesc-&gt;a нажаханий</li>
-		<li>anAuthorDesc-&gt;a скорботний</li>
+		<li>anAuthorDesc-&gt;нажаханий</li>
+		<li>anAuthorDesc-&gt;скорботний</li>
 		<li>anAuthorDesc-&gt;людина похилого віку</li>
-		<li>anAuthorDesc-&gt;а мудрий</li>
+		<li>anAuthorDesc-&gt;мудрий</li>
 		<li>anAuthorDesc-&gt;свавільний</li>
 		<li>anAuthorDesc-&gt;нерозумний</li>
 		<li>anAuthorDesc-&gt;невинний</li>
-		<li>anAuthorDesc-&gt;a порушений</li>
-		<li>anAuthorDesc-&gt;ан eldritch</li>
-		<li>anAuthorDesc-&gt;обурливо</li>
-		<li>anAuthorDesc-&gt;архетип</li>
-		<li>anAuthorDesc-&gt;а нудний</li>
-		<li>anAuthorDesc-&gt;a божевільний</li>
+		<li>anAuthorDesc-&gt;порушений</li>
+		<li>anAuthorDesc-&gt;химерний</li>
+		<li>anAuthorDesc-&gt;обурливий</li>
+		<li>anAuthorDesc-&gt;архетиповий</li>
+		<li>anAuthorDesc-&gt;нудний</li>
+		<li>anAuthorDesc-&gt;божевільний</li>
 		<li>anAuthorDesc-&gt;аморальний</li>
-		<li>anAuthorDesc-&gt;a моральний</li>
+		<li>anAuthorDesc-&gt;моральний</li>
 		<li>anAuthorDesc-&gt;аморальний</li>
-		<li>anAuthorDesc-&gt;якийсь таємничий</li>
+		<li>anAuthorDesc-&gt;таємничий</li>
 		<li>worldname-&gt;[glitterworld]</li>
 		<li>worldname-&gt;[urbworld]</li>
 		<li>worldname-&gt;[deadworld]</li>
@@ -564,7 +564,7 @@
 		<li>animalworld-&gt;Zoutera</li>
 		<li>animalworld-&gt;Thylacine</li>
 		<li>animalworld-&gt;Jiai</li>
-		<li>animalworld-&gt;Steller's Світ</li>
+		<li>animalworld-&gt;Світ Стеллера</li>
 		<li>animalworld-&gt;Aukton</li>
 		<li>asteroid-&gt;Iwamura</li>
 		<li>asteroid-&gt;Atura</li>
@@ -572,7 +572,7 @@
 		<li>asteroid-&gt;Ranomi</li>
 		<li>asteroid-&gt;Aesh 265</li>
 		<li>asteroid-&gt;Taxlos</li>
-		<li>asteroid-&gt;Арин Sigma</li>
+		<li>asteroid-&gt;Aryn Sigma</li>
 		<li>coreworld-&gt;Novaroma</li>
 		<li>coreworld-&gt;Lutuni</li>
 		<li>coreworld-&gt;Zeglar</li>
@@ -591,7 +591,7 @@
 		<li>deathworld-&gt;Zartza</li>
 		<li>deathworld-&gt;Rayth</li>
 		<li>deathworld-&gt;Spectra</li>
-		<li>deathworld-&gt;JNovahex</li>
+		<li>deathworld-&gt;ДжНовахекс</li>
 		<li>deathworld-&gt;Carthago</li>
 		<li>deathworld-&gt;Grimcore</li>
 		<li>dinoworld-&gt;Oubanyen</li>
@@ -600,7 +600,7 @@
 		<li>dinoworld-&gt;Баріонікс</li>
 		<li>dinoworld-&gt;N'cilo</li>
 		<li>dinoworld-&gt;Венатор</li>
-		<li>dinoworld-&gt;Гілка</li>
+		<li>dinoworld-&gt;Брах</li>
 		<li>feudalworld-&gt;Арасена VI</li>
 		<li>feudalworld-&gt;Nuchadus</li>
 		<li>feudalworld-&gt;Філсон</li>
@@ -623,7 +623,7 @@
 		<li>glitterworld-&gt;Каспій</li>
 		<li>glitterworld-&gt;Kenerella</li>
 		<li>iceworld-&gt;Yttak</li>
-		<li>§ЛНВ11206§Дедченко</li>
+		<li>iceworld-&gt;Дедченко</li>
 		<li>iceworld-&gt;Балторо</li>
 		<li>iceworld-&gt;Фуртвале</li>
 		<li>iceworld-&gt;Jaqua</li>
@@ -646,7 +646,7 @@
 		<li>midworld-&gt;Халдерія</li>
 		<li>midworld-&gt;Elsin</li>
 		<li>midworld-&gt;Хайхан</li>
-		<li>midworld-&gt;Захист</li>
+		<li>midworld-&gt;Сеолюр</li>
 		<li>midworld-&gt;Панга</li>
 		<li>midworld-&gt;Новий Лондон CXI </li>
 		<li>midworld-&gt;Сан-Деленда</li>
@@ -666,17 +666,17 @@
 		<li>oceanicworld-&gt;Моауї</li>
 		<li>prisonworld-&gt;Yttak</li>
 		<li>prisonworld-&gt;Aldgate</li>
-		<li>prisonworld-&gt;Народжений</li>
+		<li>prisonworld-&gt;Боррен</li>
 		<li>prisonworld-&gt;Hoalo</li>
 		<li>prisonworld-&gt;Casmina</li>
-		<li>prisonworld-&gt;Портвейн</li>
+		<li>prisonworld-&gt;Порт-Базіл</li>
 		<li>prisonworld-&gt;Шато Д'Уен</li>
 		<li>rimworld-&gt;Філсон</li>
 		<li>rimworld-&gt;La Grand</li>
 		<li>rimworld-&gt;Даллес</li>
 		<li>rimworld-&gt;Twig Falls</li>
 		<li>rimworld-&gt;Old Boise</li>
-		<li>rimworld-&gt;Devil's Ворота</li>
+		<li>rimworld-&gt;Брама Диявола</li>
 		<li>rimworld-&gt;Laramiere</li>
 		<li>ruinworld-&gt;Земля</li>
 		<li>ruinworld-&gt;Ilwaba</li>
@@ -685,7 +685,7 @@
 		<li>ruinworld-&gt;Perdida</li>
 		<li>ruinworld-&gt;Hisarlik</li>
 		<li>ruinworld-&gt;Helike</li>
-		<li>shellworld-&gt;Boccoca rro</li>
+		<li>shellworld-&gt;Boccocarro</li>
 		<li>shellworld-&gt;Дестрія</li>
 		<li>shellworld-&gt;Трофічний</li>
 		<li>shellworld-&gt;Матріо</li>
@@ -698,7 +698,7 @@
 		<li>steamworld-&gt;Heron</li>
 		<li>steamworld-&gt;Malmesburi</li>
 		<li>steamworld-&gt;Architonnerre</li>
-		<li>steamworld-&gt;E скелет</li>
+		<li>steamworld-&gt;Ескейпмент</li>
 		<li>toxicworld-&gt;Scylla</li>
 		<li>toxicworld-&gt;Mauro</li>
 		<li>toxicworld-&gt;Cerospor</li>
@@ -736,111 +736,111 @@
 		<li>warworld-&gt;Баркітос</li>
 		<li>schematic_container-&gt;посібник</li>
 		<li>schematic_container-&gt;компендіум</li>
-		<li>schematic_container-&gt;палітурка</li>
-		<li>schematic_container-&gt;папка</li>
+		<li>schematic_container-&gt;том</li>
+		<li>schematic_container-&gt;портфель</li>
 		<li>schematic_container-&gt;буклет</li>
-		<li>schematic_container-&gt;обгортка</li>
+		<li>schematic_container-&gt;конверт</li>
 		<li>schematic_container-&gt;тримач</li>
 		<li>schematic_container-&gt;пучок</li>
-		<li>schematic_container-&gt;досьє</li>
+		<li>schematic_container-&gt;опис</li>
 		<li>schematic_container-&gt;пакет</li>
-		<li>schematic_container-&gt;корпус</li>
+		<li>schematic_container-&gt;футляр</li>
 		<li>schematic_container-&gt;контейнер</li>
-		<li>physical_adjective-&gt;грудий</li>
+		<li>physical_adjective-&gt;засмальцьований</li>
 		<li>physical_adjective-&gt;маленький</li>
-		<li>physical_adjective-&gt;чорновий</li>
+		<li>physical_adjective-&gt;грубий</li>
 		<li>physical_adjective-&gt;великий</li>
 		<li>physical_adjective-&gt;елегантний</li>
 		<li>physical_adjective-&gt;простий</li>
 		<li>physical_adjective-&gt;новий</li>
 		<li>physical_adjective-&gt;делікатний</li>
-		<li>physical_adjective-&gt;давн</li>
+		<li>physical_adjective-&gt;стародавній</li>
 		<li>physical_adjective-&gt;занедбаний</li>
-		<li>physical_adjective-&gt;пошкоджено</li>
+		<li>physical_adjective-&gt;пошкоджений</li>
 		<li>physical_adjective-&gt;ношений</li>
 		<li>physical_adjective-&gt;викривлений</li>
-		<li>physical_adjective-&gt;архаїч</li>
+		<li>physical_adjective-&gt;архаїчний</li>
 		<li>physical_adjective-&gt;жирний</li>
 		<li>physical_adjective-&gt;теплий</li>
-		<li>§ЛНВ11345§люмпен</li>
+		<li>physical_adjective-&gt;безформний</li>
 		<li>physical_adjective-&gt;дерев'яний</li>
-		<li>§ЛНВ11347§колючий</li>
-		<li>physical_adjective-&gt;підпал</li>
-		<li>physical_adjective-&gt;гладка</li>
-		<li>physical_adjective-&gt;рустик</li>
+		<li>physical_adjective-&gt;колючий</li>
+		<li>physical_adjective-&gt;обпалений</li>
+		<li>physical_adjective-&gt;гладкий</li>
+		<li>physical_adjective-&gt;простакуватий</li>
 		<li>physical_adjective-&gt;функціональний</li>
 		<li>physical_adjective-&gt;застарілий</li>
 		<li>physical_adjective-&gt;спантеличений</li>
 		<li>physical_adjective-&gt;дорогоцінний</li>
 		<li>shows_synonym_verb-&gt;[shows_synonym_verb1]</li>
 		<li>shows_synonym_verb-&gt;[shows_synonym_verb2]</li>
-		<li>shows_synonym_verb1-&gt;зображ</li>
-		<li>shows_synonym_verb1-&gt;зобразити</li>
-		<li>shows_synonym_verb1-&gt;присутній</li>
-		<li>shows_synonym_verb1-&gt;експонат</li>
-		<li>shows_synonym_verb1-&gt;дисплей</li>
-		<li>shows_synonym_verb2-&gt;показ</li>
-		<li>shows_synonym_verb2-&gt;схема</li>
-		<li>shows_synonym_verb2-&gt;описати</li>
-		<li>contain_verb-&gt;містять</li>
-		<li>contain_verb-&gt;утримувати</li>
-		<li>contain_verb-&gt;ведмідь</li>
-		<li>contain_verb-&gt;магазин</li>
-		<li>contain_verb-&gt;докласти</li>
+		<li>shows_synonym_verb1-&gt;зображує</li>
+		<li>shows_synonym_verb1-&gt;змальовує</li>
+		<li>shows_synonym_verb1-&gt;подає</li>
+		<li>shows_synonym_verb1-&gt;демонструє</li>
+		<li>shows_synonym_verb1-&gt;показує</li>
+		<li>shows_synonym_verb2-&gt;показує</li>
+		<li>shows_synonym_verb2-&gt;окреслює</li>
+		<li>shows_synonym_verb2-&gt;описує</li>
+		<li>contain_verb-&gt;містить</li>
+		<li>contain_verb-&gt;вміщує</li>
+		<li>contain_verb-&gt;несе</li>
+		<li>contain_verb-&gt;зберігає</li>
+		<li>contain_verb-&gt;включає</li>
 		<li>schematic_synonym-&gt;схема</li>
-		<li>schematic_synonym-&gt;схема</li>
-		<li>schematic_synonym-&gt;проект</li>
-		<li>schematic_synonym-&gt;дизайн</li>
-		<li>schematic_synonym-&gt;прототип</li>
+		<li>schematic_synonym-&gt;діаграма</li>
+		<li>schematic_synonym-&gt;проєктна документація</li>
+		<li>schematic_synonym-&gt;розробка</li>
+		<li>schematic_synonym-&gt;дослідна модель</li>
 		<li>schematic_synonym-&gt;специфікація продукту</li>
-		<li>schematic_synonym-&gt;набір інструкцій</li>
-		<li>state_adjective-&gt;проект</li>
-		<li>state_adjective-&gt;завершено</li>
-		<li>state_adjective-&gt;розробка</li>
-		<li>state_adjective-&gt;завершено</li>
-		<li>diagram_type-&gt;ілюстрація</li>
-		<li>diagram_type-&gt;зображення</li>
-		<li>diagram_type-&gt;діаграма</li>
-		<li>diagram_type-&gt;схема</li>
-		<li>diagram_type-&gt;інфографіка</li>
-		<li>diagram_type-&gt;схема</li>
+		<li>schematic_synonym-&gt;інструкція</li>
+		<li>state_adjective-&gt;чорновий</li>
+		<li>state_adjective-&gt;завершений</li>
+		<li>state_adjective-&gt;незавершений</li>
+		<li>state_adjective-&gt;повний</li>
+		<li>diagram_type-&gt;малюнок</li>
+		<li>diagram_type-&gt;рисунок</li>
+		<li>diagram_type-&gt;графік</li>
+		<li>diagram_type-&gt;кресленик</li>
+		<li>diagram_type-&gt;постер</li>
+		<li>diagram_type-&gt;план</li>
 		<li>diagram_type-&gt;розріз</li>
 		<li>diagram_type-&gt;граф</li>
-		<li>diagram_type-&gt;схема</li>
-		<li>theory_synonym_adj-&gt;теорія</li>
+		<li>diagram_type-&gt;діаграмний план</li>
+		<li>theory_synonym_adj-&gt;теорію</li>
 		<li>theory_synonym_adj-&gt;поняття</li>
-		<li>theory_synonym_adj-&gt;поняття</li>
-		<li>theory_synonym_adj-&gt;гіпо теза</li>
-		<li>theory_synonym_adj-&gt;ідея</li>
+		<li>theory_synonym_adj-&gt;уявлення</li>
+		<li>theory_synonym_adj-&gt;гіпотезу</li>
+		<li>theory_synonym_adj-&gt;ідею</li>
 		<li>device_synonym-&gt;механізм</li>
 		<li>device_synonym-&gt;пристрій</li>
 		<li>device_synonym-&gt;пристрій</li>
-		<li>device_synonym-&gt;i nvention</li>
+		<li>device_synonym-&gt;винахід</li>
 		<li>device_synonym-&gt;віджет</li>
 		<li>device_synonym-&gt;створення</li>
 		<li>device_synonym-&gt;гаджет</li>
 		<li>device_synonym-&gt;пристосування</li>
-		<li>device_synonym-&gt;mo dule</li>
+		<li>device_synonym-&gt;модуль</li>
 		<li>image_types-&gt;фотографії</li>
 		<li>image_types-&gt;малюнки</li>
 		<li>image_types-&gt;гравюри</li>
 		<li>image_types-&gt;акварелі</li>
-		<li>image_types-&gt;креслення</li>
+		<li>image_types-&gt;кресленики</li>
 		<li>image_types-&gt;ескізи</li>
-		<li>image_types-&gt;мультфільми</li>
+		<li>image_types-&gt;карикатури</li>
 		<li>other_subject-&gt;інфраструктура</li>
-		<li>other_subject-&gt;особа el</li>
+		<li>other_subject-&gt;персонал</li>
 		<li>other_subject-&gt;зв'язок</li>
 		<li>other_subject-&gt;сфера</li>
 		<li>other_subject-&gt;бюджет</li>
 		<li>other_subject-&gt;ресурси</li>
-		<li>dates-&gt;The схема була опублікована [date_form]</li>
+		<li>dates-&gt;Цю схему було опубліковано [date_form]</li>
 		<li>dates-&gt;Схема була вперше надрукована [date_form]</li>
 		<li>dates-&gt;Неясно, коли саме була створена схема</li>
 		<li>date_form-&gt;нещодавно</li>
 		<li>date_form-&gt;багато століть тому</li>
 		<li>date_form-&gt;на [date]</li>
-		<li>date_form-&gt;в [date_season]</li>
+		<li>date_form-&gt;у [date_season]</li>
 	</Description_Schematic.rulePack.rulesStrings>
 	<Description_SkillBook.rulePack.rulesStrings>
 		<li>subject-&gt;[subject_primary]</li>
@@ -867,7 +867,7 @@
 		<li>production-&gt;[precis_synonym] говорить, що університет [worldname] зробив це набір тексту</li>
 		<li>production-&gt;У [precis_synonym] сказано, що хоча ці нотатки були зроблені для особистого користування [ANYPAWN_label], вони були широко поширені</li>
 		<li>production-&gt;Корисні частини цього [textbook] приховані серед біографічних деталей</li>
-		<li>production-&gt;A рукописний [note] на [note_location] говорить, що друкарню [worldname] закрили після бунтів [worldname], тому ці пізніші видання є рідкісними</li>
+		<li>production-&gt;рукописний [note] на [note_location] говорить, що друкарню [worldname] закрили після бунтів [worldname], тому ці пізніші видання є рідкісними</li>
 		<li>production-&gt;Напис [note] говорить, що більшість примірників цього [textbook] було втрачено під час інциденту [worldname]</li>
 		<li>production-&gt;[precis_synonym] чітко пояснює, що читачі, які знають техніку розповсюдження архотехнічної інформації, як правило, уникають цієї серії [textbook] - але не чому</li>
 		<li>production-&gt;З [note_location] стає зрозуміло, що Прозеліти [subject] з [worldname] витратили цілий стан на друк копій цієї книги, а потім на її широке розповсюдження</li>
@@ -961,8 +961,8 @@
 		<li>notable_adjective-&gt;елегантний</li>
 		<li>notable_adjective-&gt;простий</li>
 		<li>notable_adjective-&gt;функціональний</li>
-		<li>notable_adjective-&gt;urbworld</li>
-		<li>notable_adjective-&gt;Glitterworld</li>
+		<li>notable_adjective-&gt;урбсвітній</li>
+		<li>notable_adjective-&gt;ґліттерсвітній</li>
 		<li>notable_adjective-&gt;примітивний</li>
 		<li>notable_adjective-&gt;декоративний</li>
 		<li>exterior_quality(quality[greater_than]4)-&gt;Зовнішній вигляд цієї книги в тонкій палітурці і</li>
@@ -1026,7 +1026,7 @@
 		<li>animalworld-&gt;Zoutera</li>
 		<li>animalworld-&gt;Thylacine</li>
 		<li>animalworld-&gt;Jiai</li>
-		<li>animalworld-&gt;Steller's Світ</li>
+		<li>animalworld-&gt;Світ Стеллера</li>
 		<li>animalworld-&gt;Aukton</li>
 		<li>asteroid-&gt;Iwamura</li>
 		<li>asteroid-&gt;Atura</li>
@@ -1034,7 +1034,7 @@
 		<li>asteroid-&gt;Раномі</li>
 		<li>asteroid-&gt;Еш 265</li>
 		<li>asteroid-&gt;Такслос</li>
-		<li>asteroid-&gt;Арін Сігма</li>
+		<li>asteroid-&gt;Aryn Sigma</li>
 		<li>coreworld-&gt;Новорама</li>
 		<li>coreworld-&gt;Лутуні</li>
 		<li>coreworld-&gt;Зеглар</li>
@@ -1053,7 +1053,7 @@
 		<li>deathworld-&gt;Зартца</li>
 		<li>deathworld-&gt;Рейт</li>
 		<li>deathworld-&gt;Спектра</li>
-		<li>deathworld-&gt;ДжНоваhex</li>
+		<li>deathworld-&gt;ДжНовахекс</li>
 		<li>deathworld-&gt;Картхаго</li>
 		<li>deathworld-&gt;Грімкор</li>
 		<li>dinoworld-&gt;Убаньєн</li>
@@ -1108,7 +1108,7 @@
 		<li>midworld-&gt;Халдерія</li>
 		<li>midworld-&gt;Елсін</li>
 		<li>midworld-&gt;Гайхан</li>
-		<li>midworld-&gt;Сеолуре</li>
+		<li>midworld-&gt;Сеолюр</li>
 		<li>midworld-&gt;Панґа</li>
 		<li>midworld-&gt;Нью-Лондон CXI </li>
 		<li>midworld-&gt;Сан Деленда</li>
@@ -1128,17 +1128,17 @@
 		<li>oceanicworld-&gt;Moaui</li>
 		<li>prisonworld-&gt;Yttak</li>
 		<li>prisonworld-&gt;Aldgate</li>
-		<li>prisonworld-&gt;Borren</li>
+		<li>prisonworld-&gt;Боррен</li>
 		<li>prisonworld-&gt;Hoalo</li>
 		<li>prisonworld-&gt;Casmina</li>
-		<li>prisonworld-&gt;Порт Бейзіл</li>
+		<li>prisonworld-&gt;Порт-Базіл</li>
 		<li>prisonworld-&gt;Шато Д'Уен</li>
 		<li>rimworld-&gt;Філсон</li>
 		<li>rimworld-&gt;Ла Ґран</li>
 		<li>rimworld-&gt;Даллс</li>
 		<li>rimworld-&gt;Твіг Фолз</li>
 		<li>rimworld-&gt;Старий Бойзі</li>
-		<li>rimworld-&gt;Ворота Диявола</li>
+		<li>rimworld-&gt;Брама Диявола</li>
 		<li>rimworld-&gt;Ларам'єр</li>
 		<li>ruinworld-&gt;Земля</li>
 		<li>ruinworld-&gt;Ілваба</li>
@@ -1147,7 +1147,7 @@
 		<li>ruinworld-&gt;Пердіда</li>
 		<li>ruinworld-&gt;Гісарлік</li>
 		<li>ruinworld-&gt;Геліке</li>
-		<li>shellworld-&gt;БоккоКарро</li>
+		<li>shellworld-&gt;Boccocarro</li>
 		<li>shellworld-&gt;Дестрія</li>
 		<li>shellworld-&gt;Трофік</li>
 		<li>shellworld-&gt;Матріо</li>
@@ -1160,7 +1160,7 @@
 		<li>steamworld-&gt;Герон</li>
 		<li>steamworld-&gt;Малмесбурі</li>
 		<li>steamworld-&gt;Архітоннер</li>
-		<li>steamworld-&gt;Ескапемент</li>
+		<li>steamworld-&gt;Ескейпмент</li>
 		<li>toxicworld-&gt;Скілла</li>
 		<li>toxicworld-&gt;Мауро</li>
 		<li>toxicworld-&gt;Цероспор</li>

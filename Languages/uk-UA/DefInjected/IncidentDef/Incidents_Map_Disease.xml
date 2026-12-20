@@ -2,10 +2,10 @@
 <LanguageData>
 	<Disease_AnimalFlu.label>грип (тварин)</Disease_AnimalFlu.label>
 	<Disease_AnimalFlu.letterLabel>Захворювання тварин: Грип</Disease_AnimalFlu.letterLabel>
-	<Disease_AnimalFlu.letterText>{0} ваших тварин захворіли на {2}.\n\nПереконайтеся, що вони отримують належне лікування та відпочивають, наскільки це можливо.\n\nЦі тварини захворіли</Disease_AnimalFlu.letterText>
+	<Disease_AnimalFlu.letterText>{0} ваших тварин захворіли на {2}.\n\nПереконайтеся, що вони отримують належне лікування й відпочивають якомога більше.\n\nЦі тварини захворіли:</Disease_AnimalFlu.letterText>
 	<Disease_AnimalPlague.label>чума (тварини)</Disease_AnimalPlague.label>
 	<Disease_AnimalPlague.letterLabel>Хвороба тварин: Чума</Disease_AnimalPlague.letterLabel>
-	<Disease_AnimalPlague.letterText>{0} ваших тварин захворіли на {2}.\n\nПереконайтеся, що вони отримують належне лікування та відпочивають, наскільки це можливо.\n\nЦі тварини захворіли</Disease_AnimalPlague.letterText>
+	<Disease_AnimalPlague.letterText>{0} ваших тварин захворіли на {2}.\n\nПереконайтеся, що вони отримують належне лікування й відпочивають якомога більше.\n\nЦі тварини захворіли:</Disease_AnimalPlague.letterText>
 	<Disease_FibrousMechanites.label>волокнисті механіти</Disease_FibrousMechanites.label>
 	<Disease_FibrousMechanites.letterLabel>Захворювання: Фіброзні механізми</Disease_FibrousMechanites.letterLabel>
 	<Disease_FibrousMechanites.letterText>{0} вашого {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко та лікар. Переконайтеся, що вони отримують належне лікування та проводять якомога більше часу в ліжку.\n\nЦі {1} захворіли</Disease_FibrousMechanites.letterText>

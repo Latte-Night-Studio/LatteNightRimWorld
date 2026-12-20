@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<NamerTraderGeneral.rulePack.rulesFiles>
-		<li>businessname-&gt;Назви/Бізнес</li>
-		<li>businesstype-&gt;Слова/Іменники/Типи бізнесу</li>
+		<li>businessname-&gt;Names/Business</li>
+		<li>businesstype-&gt;Words/Nouns/BusinessTypes</li>
 	</NamerTraderGeneral.rulePack.rulesFiles>
 	<NamerTraderGeneral.rulePack.rulesStrings>
 		<li>r_name(p=4)-&gt;[businessname] [businesstype]</li>

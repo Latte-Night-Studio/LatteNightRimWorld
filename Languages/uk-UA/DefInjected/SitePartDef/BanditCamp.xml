@@ -2,7 +2,7 @@
 <LanguageData>
 	<BanditCamp.label>табір бандитів</BanditCamp.label>
 	<BanditCamp.description>Табір бандитів.</BanditCamp.description>
-	<BanditCamp.approachingReportString>Атакуючи {0}.</BanditCamp.approachingReportString>
-	<BanditCamp.approachOrderString>Атакувати {0}</BanditCamp.approachOrderString>
+	<BanditCamp.approachingReportString>Атакую {0}.</BanditCamp.approachingReportString>
+	<BanditCamp.approachOrderString>Атака {0}</BanditCamp.approachOrderString>
 	<BanditCamp.arrivedLetter>У цій місцевості є ворожий пункт.</BanditCamp.arrivedLetter>
 </LanguageData>

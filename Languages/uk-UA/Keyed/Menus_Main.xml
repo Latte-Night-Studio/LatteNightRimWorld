@@ -170,8 +170,8 @@
 	<TooMany>Забагато (макс. {0}): </TooMany>
 	<CanBeUpdatedOnWorkshop>Можна оновити на Workshop, оскільки ви є автором.</CanBeUpdatedOnWorkshop>
 	<ScenarioChangedSavePrompt>Цей сценарій було відредаговано.\n\nВи хочете зберегти його, перш ніж продовжити?</ScenarioChangedSavePrompt>
-	<ChooseAIStoryteller>Виберіть AI Storyteller</ChooseAIStoryteller>
-	<HowStorytellersWork>ШІ Storyteller створює такі події, як піратські набіги, випадання ресурсів або напади тварин. Їхній вибір вплине на історію вашої колонії. Ви можете будь-коли змінити ці налаштування.</HowStorytellersWork>
+	<ChooseAIStoryteller>Виберіть ШІ-оповідача</ChooseAIStoryteller>
+	<HowStorytellersWork>ШІ-оповідач створює такі події, як піратські набіги, випадання ресурсів або напади тварин. Його рішення впливатимуть на історію вашої колонії. Ви можете будь-коли змінити ці налаштування.</HowStorytellersWork>
 	<MustChooseDifficulty>Будь ласка, виберіть рівень складності.</MustChooseDifficulty>
 	<Difficulty>Складність</Difficulty>
 	<CommitmentMode>Режим зобов’язань</CommitmentMode>

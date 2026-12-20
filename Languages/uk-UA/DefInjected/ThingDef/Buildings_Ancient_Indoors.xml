@@ -15,7 +15,7 @@
 	<AncientGenerator.label>давній генератор</AncientGenerator.label>
 	<AncientGenerator.description>Древній електричний генератор. Його придатні частини були розбиті або пограбовані давно, а решта проржавіла до безкорисності.</AncientGenerator.description>
 	<AncientKitchenSink.label>стародавня кухонна мийка</AncientKitchenSink.label>
-	<AncientKitchenSink.description>Стародавня кухонна мийка з якогось неметалевого матеріалу з волокнистих листів. Вона сильно зруйнована, і немає жодного способу врятувати щось із неї.\n\nЯк вона тут опинилася, мабуть, має довгу історію.</AncientKitchenSink.description>
+	<AncientKitchenSink.description>Стародавня кухонна мийка з якогось неметалевого матеріалу з волокнистої плити. Вона сильно зруйнована, і немає жодного способу врятувати з неї щось.\n\nЯк вона тут опинилася, мабуть, має довгу історію.</AncientKitchenSink.description>
 	<AncientLamp.label>стародавня лампа</AncientLamp.label>
 	<AncientLamp.description>Стародавня лампа з автономним живленням. Її внутрішнє джерело енергії сильно виснажене, але вона все ще випромінює слабке світло.</AncientLamp.description>
 	<AncientLargeMechGestator.label>давній великий механічний носій</AncientLargeMechGestator.label>
@@ -30,15 +30,15 @@
 	<AncientMechGestator.description>Стародавній механічний гестатор. Цінні частини відсутні, а все інше зруйноване до непридатності.</AncientMechGestator.description>
 	<AncientMechGestatorTank.label>стародавній механічний чан</AncientMechGestatorTank.label>
 	<AncientMechGestatorTank.description>Стародавній пристрій, здатний створювати нових механоїдів та підтримувати поранених механоїдів під час їх відновлення.</AncientMechGestatorTank.description>
-	<AncientMechGestatorTank.comps.CompMechGestatorTank.triggeredMessage>{0_labelShort} вийшов із механічного резервуара.</AncientMechGestatorTank.comps.CompMechGestatorTank.triggeredMessage>
+	<AncientMechGestatorTank.comps.CompMechGestatorTank.triggeredMessage>{0_labelShort} з’явився з мех-ванни.</AncientMechGestatorTank.comps.CompMechGestatorTank.triggeredMessage>
 	<AncientMicrowave.label>давня мікрохвильова піч</AncientMicrowave.label>
-	<AncientMicrowave.description>Стародавній пристрій для нагрівання їжі. Збите та заржавіле, він тепер повністю марний.\n\nЯк він тут опинився, важко сказати.</AncientMicrowave.description>
+	<AncientMicrowave.description>Стародавній пристрій для нагрівання їжі. Збите та заржавіле, він тепер повністю марний.\n\nСкладно сказати, як він тут опинився.</AncientMicrowave.description>
 	<AncientMilitaryCrate.label>стародавній військовий ящик</AncientMilitaryCrate.label>
 	<AncientMilitaryCrate.description>Стародавній ящик, що виглядає військово. Він був зламаний давно, а всі цінності, які він колись містив, були викрадені.</AncientMilitaryCrate.description>
 	<AncientOperatingTable.label>стародавній операційний стіл</AncientOperatingTable.label>
 	<AncientOperatingTable.description>Стіл, який колись використовувався для хірургічних операцій. Він давно зіпсувався і тепер марний.</AncientOperatingTable.description>
 	<AncientOven.label>стародавня піч</AncientOven.label>
-	<AncientOven.description>Стародавня піч. Розбита й іржава, тепер повністю марна.\n\nТочно сказати, як вона тут опинилася, важко.</AncientOven.description>
+	<AncientOven.description>Стародавня піч. Розбита та заржавіла, вона тепер зовсім непридатна.\n\nЯк вона тут опинилася, важко сказати.</AncientOven.description>
 	<AncientRefrigerator.label>стародавній холодильник</AncientRefrigerator.label>
 	<AncientRefrigerator.description>Стародавній холодильник. Цікаві деталі давно зняли.</AncientRefrigerator.description>
 	<AncientSecurityTurret.label>стародавня охоронна турель</AncientSecurityTurret.label>

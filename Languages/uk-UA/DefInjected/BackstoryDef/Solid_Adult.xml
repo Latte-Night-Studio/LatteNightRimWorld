@@ -97,7 +97,7 @@
 	<Assassin7.titleFemale>убивця</Assassin7.titleFemale>
 	<Assassin7.titleShort>убивця</Assassin7.titleShort>
 	<AWOLSoldier49.description>[PAWN_nameDef] був піхотинцем. Коли [PAWN_pronoun] повідомили про призначення [PAWN_possessive] на війну Ксенноа-Зарца, [PAWN_pronoun] вирішив, що [PAWN_pronoun] не хоче бути солдатом. [PAWN_pronoun] зміг втекти на військовому космічному реактивному літаку.</AWOLSoldier49.description>
-	<AWOLSoldier49.title>AWOL солдат</AWOLSoldier49.title>
+	<AWOLSoldier49.title>солдат-самовільник</AWOLSoldier49.title>
 	<AWOLSoldier49.titleShort>солдат</AWOLSoldier49.titleShort>
 	<AWOLSoldier49.titleShortFemale>солдат</AWOLSoldier49.titleShortFemale>
 	<BanditLeader74.description>[PAWN_nameDef] піднявся в рядах злочинної організації, зрештою став лідером одного з найвіддаленіших осередків бандитів. [PAWN_possessive] собака Відпочинок ніколи не залишав [PAWN_possessive] осторонь.</BanditLeader74.description>
@@ -163,7 +163,7 @@
 	<BountyHunter93.titleFemale>мисливець за головами</BountyHunter93.titleFemale>
 	<BountyHunter93.titleShort>мисливець</BountyHunter93.titleShort>
 	<BountyHunter93.titleShortFemale>мисливець</BountyHunter93.titleShortFemale>
-	<Brigand68.description>[PAWN_nameDef] летів із групою розбійників [PAWN_pronoun], яких називали друзями. [PAWN_pronoun] навіть мав власний корабель [PAWN_possessive] - The Dung Mucker 2000.</Brigand68.description>
+	<Brigand68.description>[PAWN_nameDef] літав із загоном розбійників, яких [PAWN_pronoun] називав друзями. [PAWN_pronoun] навіть мав власний корабель — «Гноєзбирач 2000».</Brigand68.description>
 	<Brigand68.title>розбійник</Brigand68.title>
 	<Brigand68.titleFemale>розбійник</Brigand68.titleFemale>
 	<Brigand68.titleShort>розбійник</Brigand68.titleShort>
@@ -307,7 +307,7 @@
 	<CostumeCrafter41.titleFemale>Майстер костюмів</CostumeCrafter41.titleFemale>
 	<CostumeCrafter41.titleShort>костюмер</CostumeCrafter41.titleShort>
 	<CostumeCrafter41.titleShortFemale>костюмер</CostumeCrafter41.titleShortFemale>
-	<CraftShaper37.description>[PAWN_nameDef] роками замкнув [PAWN_objective]себе в студії [PAWN_possessive], замовляючи доставку їжі, щоб заощадити час на кулінарія.\n\nЗрештою творіння [PAWN_possessive] принесли [PAWN_objective] найвищу нагороду в Semantic World: дозвіл матеріалізувати будь-який дизайн за лічені хвилини за допомогою найпередовіших технологій.</CraftShaper37.description>
+	<CraftShaper37.description>[PAWN_nameDef] на роки замкнувся у [PAWN_possessive] студії, замовляючи доставку їжі, щоб заощадити час на приготуванні.\n\nЗрештою [PAWN_possessive] творіння принесли [PAWN_objective] найвищу нагороду на Семантичному світі: дозвіл матеріалізувати будь-який проєкт за лічені хвилини за допомогою найпередовіших технологій.</CraftShaper37.description>
 	<CraftShaper37.title>формувальник ремесел</CraftShaper37.title>
 	<CraftShaper37.titleShort>формувальник</CraftShaper37.titleShort>
 	<CrimeLord10.description>Через жорстокість і жорстокість [PAWN_nameDef] став злочином лорд.\n\n[PAWN_pronoun] покладався менше на кулаки [PAWN_possessive], а більше на рушниці [PAWN_possessive]. Репутація [PAWN_possessive] швидко поширилася завдяки холоднокровності та безжальним методам [PAWN_possessive].</CrimeLord10.description>
@@ -520,7 +520,7 @@
 	<Healer35.titleFemale>цілитель</Healer35.titleFemale>
 	<Healer35.titleShort>цілитель</Healer35.titleShort>
 	<Healer35.titleShortFemale>цілитель</Healer35.titleShortFemale>
-	<HedgeFundManager54.description>Провідний менеджер хедж-фонду на переповненому урбсвіті, портфель [PAWN_nameDef] швидко зростав, бо [PAWN_pronoun] зачаровував клієнтів приємним голосом і підступними намірами. Коли угода виявилася надто хорошою, щоб бути правдою, [PAWN_pronoun] був змушений втекти з планеті з винагородою за голову [PAWN_possessive].\n\nПід час подорожей зірок [PAWN_pronoun] знайшов пристрасть до мистецтва, створюючи шедеври для клієнтів вищого суспільства.</HedgeFundManager54.description>
+	<HedgeFundManager54.description>Провідний менеджер хедж-фондів у багатолюдному урбсвіті, [PAWN_nameDef] швидко примножив портфель, зачаровуючи клієнтів солодким голосом і підступними намірами. Коли угода виявилася надто доброю, щоб бути правдою, [PAWN_pronoun] був змушений утекти з планети з винагородою за [PAWN_possessive] голову.\n\nМандруючи зорями, [PAWN_pronoun] знайшов пристрасть у мистецтві й створював шедеври для клієнтів із вищого суспільства.</HedgeFundManager54.description>
 	<HedgeFundManager54.title>хедж-фонд менеджер</HedgeFundManager54.title>
 	<HedgeFundManager54.titleFemale>хедж-фонд менеджер</HedgeFundManager54.titleFemale>
 	<HedgeFundManager54.titleShort>банкір</HedgeFundManager54.titleShort>
@@ -624,7 +624,7 @@
 	<MadAccountant61.titleFemale>Божевільний бухгалтер</MadAccountant61.titleFemale>
 	<MadAccountant61.titleShort>бухгалтер</MadAccountant61.titleShort>
 	<MadAccountant61.titleShortFemale>бухгалтер</MadAccountant61.titleShortFemale>
-	<MadScientist2.description>[PAWN_nameDef] прагнення до знань зрівнявся лише зневагою [PAWN_possessive] до будь-кого, хто став би на шляху [PAWN_possessive] дослідження.\n\nПодорожуючи від світу до світу, [PAWN_pronoun] шукав відповіді на запитання, які мало хто наважувався поставити.</MadScientist2.description>
+	<MadScientist2.description>[PAWN_nameDef] прагнув знань не менше, ніж зневажав тих, хто став би на заваді [PAWN_possessive] дослідженням.\n\nПодорожуючи від світу до світу, [PAWN_pronoun] шукав відповіді на запитання, які мало хто наважувався поставити.</MadScientist2.description>
 	<MadScientist2.title>божевільний вчений</MadScientist2.title>
 	<MadScientist2.titleFemale>божевільний вчений</MadScientist2.titleFemale>
 	<MadScientist2.titleShort>науковець</MadScientist2.titleShort>
@@ -971,7 +971,7 @@
 	<RocketPioneer19.titleFemale>ракетний піонер</RocketPioneer19.titleFemale>
 	<RocketPioneer19.titleShort>ракетник</RocketPioneer19.titleShort>
 	<RocketPioneer19.titleShortFemale>ракетник</RocketPioneer19.titleShortFemale>
-	<RugbyPlayer71.description>Після багатьох років залежності від ігор у віртуальній реальності, [PAWN_nameDef] був врятований, коли лікарі відключили його.\n\nНа жаль, вони відключили [PAWN_objective] під час матчу Rugby Rampage 4. Психічна реакція поєднала реальну ідентичність [PAWN_possessive] і [PAWN_possessive] віртуальну ідентичність, залишивши [PAWN_objective] з особистістю та навичками регбіст.</RugbyPlayer71.description>
+	<RugbyPlayer71.description>Після багатьох років залежності від ігор у віртуальній реальності [PAWN_nameDef] врятували, коли лікарі від’єднали його.\n\nНа жаль, вони від’єднали [PAWN_objective] під час матчу «Регбійна буря 4». Психічний відкат злив [PAWN_possessive] справжню особистість і [PAWN_possessive] віртуальну особистість, залишивши [PAWN_objective] з характером і навичками регбіста.</RugbyPlayer71.description>
 	<RugbyPlayer71.title>регбіст</RugbyPlayer71.title>
 	<RugbyPlayer71.titleFemale>регбіст</RugbyPlayer71.titleFemale>
 	<RugbyPlayer71.titleShort>вінгер</RugbyPlayer71.titleShort>
@@ -980,7 +980,7 @@
 	<RunawayDancer35.titleFemale>танцівниця-утікачка</RunawayDancer35.titleFemale>
 	<RunawayDancer35.titleShort>танцюрист</RunawayDancer35.titleShort>
 	<RunawayDancer35.titleShortFemale>танцюрист</RunawayDancer35.titleShortFemale>
-	<SanitationCaptain29.description>Після закінчення офіцерської школи [PAWN_nameDef] був призначений на головну бойову палубу на Thunder-Child. [PAWN_pronoun] прослужив там протягом року, перш ніж [PAWN_possessive] «браво» вчинив, що [PAWN_objective] був перепризначений до корпусу технічного обслуговування.\n\nЦе було з корпусом технічного обслуговування [PAWN_pronoun] отримав назву [PAWN_nameDef] через [PAWN_possessive] ноги.</SanitationCaptain29.description>
+	<SanitationCaptain29.description>Після закінчення офіцерської школи [PAWN_nameDef] призначили на головну бойову палубу корабля «Грім-Дитя». [PAWN_pronoun] прослужив там рік, перш ніж [PAWN_possessive] «доблесні» вчинки призвели до переведення [PAWN_objective] в корпус технічного обслуговування.\n\nСаме в корпусі технічного обслуговування [PAWN_pronoun] отримав позивний [PAWN_nameDef] через [PAWN_possessive] ноги.</SanitationCaptain29.description>
 	<SanitationCaptain29.title>санітарний капітан</SanitationCaptain29.title>
 	<SanitationCaptain29.titleFemale>санітарний капітан</SanitationCaptain29.titleFemale>
 	<SanitationCaptain29.titleShort>двірник</SanitationCaptain29.titleShort>
@@ -1041,7 +1041,7 @@
 	<SpaceBartender0.titleFemale>простір бармен</SpaceBartender0.titleFemale>
 	<SpaceBartender0.titleShort>бармен</SpaceBartender0.titleShort>
 	<SpaceBartender0.titleShortFemale>бармен</SpaceBartender0.titleShortFemale>
-	<SpaceExplorer53.description>[PAWN_nameDef] провів роки в пастці, один на невідомій планеті. [PAWN_pronoun] швидко адаптувався до місцевого середовища та навчився спілкуватися з [PAWN_possessive] місцевими ворогами.\n\nЦей довгий період самотності залишив [PAWN_objective] без близьких друзів. Серце [PAWN_possessive] чутливе, але [PAWN_pronoun] навчився дуже добре приховувати емоції [PAWN_possessive].</SpaceExplorer53.description>
+	<SpaceExplorer53.description>[PAWN_nameDef] провів роки в пастці, сам на невідомій планеті. [PAWN_pronoun] швидко адаптувався до місцевого середовища й навчився спілкуватися з [PAWN_possessive] місцевими ворогами.\n\nЦей довгий період самотності залишив [PAWN_objective] без близьких друзів. [PAWN_possessive] серце чутливе, але [PAWN_pronoun] навчився дуже добре приховувати [PAWN_possessive] емоції.</SpaceExplorer53.description>
 	<SpaceExplorer53.title>дослідник космосу</SpaceExplorer53.title>
 	<SpaceExplorer53.titleFemale>дослідник космосу</SpaceExplorer53.titleFemale>
 	<SpaceExplorer53.titleShort>дослідник</SpaceExplorer53.titleShort>
@@ -1136,7 +1136,7 @@
 	<SpecialForces13.title>спеціаліст</SpecialForces13.title>
 	<SpecialForces13.titleShort>спеціаліст</SpecialForces13.titleShort>
 	<SpecialForces13.titleShortFemale>спеціаліст</SpecialForces13.titleShortFemale>
-	<Spiceminer81.description>[PAWN_nameDef] зробив позначку [PAWN_possessive] у всесвіті як шукач спецій, призначений до прибуткова шахтарська колонія Rural Pen'The.\n\n[PAWN_pronoun] навіть не здогадувався, що [PAWN_nameDef] збирався почати кар'єру, яка змінила б життя [PAWN_possessive].</Spiceminer81.description>
+	<Spiceminer81.description>[PAWN_nameDef] залишив [PAWN_possessive] слід у всесвіті як шукач спецій, призначений до прибуткової шахтарської колонії Рурал Пен’Те.\n\n[PAWN_pronoun] навіть не здогадувався, що [PAWN_nameDef] ось-ось ступить на кар’єрний шлях, який змінить [PAWN_possessive] життя.</Spiceminer81.description>
 	<Spiceminer81.title>копач спецій</Spiceminer81.title>
 	<Spiceminer81.titleFemale>копач спецій</Spiceminer81.titleFemale>
 	<Spiceminer81.titleShort>копач спецій</Spiceminer81.titleShort>
@@ -1258,7 +1258,7 @@
 	<TravelingBard93.title>Мандрівний бард</TravelingBard93.title>
 	<TravelingBard93.titleShort>Музикант</TravelingBard93.titleShort>
 	<TravelingBard93.titleShortFemale>Музикант</TravelingBard93.titleShortFemale>
-	<TreasureHunter82.description>[PAWN_nameDef] досліджував віддалені світи в надії пошуку рідкісних скарбів.\n\nПісля того, як вдалося знайти одну легендарну скульптуру, [PAWN_pronoun] був зраджений людьми [PAWN_possessive]. [PAWN_pronoun] пережив їхній зрадницький напад, але скульптуру забрали. \n\n[PAWN_pronoun] створив Компанію найманців Anvil, щоб допомогти [PAWN_objective] помститися.</TreasureHunter82.description>
+	<TreasureHunter82.description>[PAWN_nameDef] досліджував віддалені світи в надії знайти рідкісні скарби.\n\nПісля того, як йому вдалося знайти одну легендарну скульптуру, [PAWN_pronoun] був зраджений [PAWN_possessive] людьми. [PAWN_pronoun] пережив їхній зрадницький напад, але скульптуру забрали.\n\n[PAWN_pronoun] створив Компанію найманців «Енвіл», щоб допомогти [PAWN_objective] помститися.</TreasureHunter82.description>
 	<TreasureHunter82.title>Мисливець за скарбами</TreasureHunter82.title>
 	<TreasureHunter82.titleFemale>Мисливець за скарбами</TreasureHunter82.titleFemale>
 	<TreasureHunter82.titleShort>авантюрист</TreasureHunter82.titleShort>
@@ -1274,7 +1274,7 @@
 	<UnstableButcher31.description>[PAWN_nameDef] почав чути голоси. Тварини розмовляли з [PAWN_objective], ображаючи його. [PAWN_pronoun] зненавидів їх і зрештою вбив пухнастих колишніх друзів [PAWN_possessive]. [PAWN_pronoun] почав продавати м’ясо лише для спілкування з людьми.</UnstableButcher31.description>
 	<UnstableButcher31.title>нестабільний м’ясник</UnstableButcher31.title>
 	<UnstableButcher31.titleShort>м’ясник</UnstableButcher31.titleShort>
-	<UprightDiplomat49.description>Як дипломат, [PAWN_nameDef] було призначено виконувати дипломатичні завдання в закривавлених секторах зовнішнього краю.\n\n[PAWN_pronoun] сподівався покласти край нескінченності війни, доки [PAWN_possessive] консульство, St. Anthem, не було атаковано рейдерським флотом.</UprightDiplomat49.description>
+	<UprightDiplomat49.description>Як дипломат, [PAWN_nameDef] був призначений виконувати дипломатичні завдання в закривавлених секторах зовнішнього краю.\n\n[PAWN_pronoun] сподівався покласти край нескінченним війнам, доки [PAWN_possessive] консульський корабель «Святий Антем» не було атаковано рейдерським флотом.</UprightDiplomat49.description>
 	<UprightDiplomat49.title>Правий дипломат</UprightDiplomat49.title>
 	<UprightDiplomat49.titleFemale>Правий дипломат</UprightDiplomat49.titleFemale>
 	<UprightDiplomat49.titleShort>дипломат</UprightDiplomat49.titleShort>
@@ -1322,7 +1322,7 @@
 	<VersatileWorker13.titleFemale>універсальний працівник</VersatileWorker13.titleFemale>
 	<VersatileWorker13.titleShort>робітник</VersatileWorker13.titleShort>
 	<VersatileWorker13.titleShortFemale>робітник</VersatileWorker13.titleShortFemale>
-	<VideoProducer83.description>Надто незручно, щоб спілкуватися, [PAWN_nameDef] знайшов комфорт у створенні відео. Як не дивно, людям подобалися відео [PAWN_possessive], називаючи їх «ідеальними драмами ситкому».\n\n[PAWN_nameDef] скористався цим і транслював більше, сподіваючись, що Wizards зв’яжуться з [PAWN_pronoun].</VideoProducer83.description>
+	<VideoProducer83.description>Надто сором’язливий для спілкування, [PAWN_nameDef] знаходив розраду у створенні відео. Як не дивно, людям подобалися [PAWN_possessive] відео, які вони називали «ідеальними ситком-драмами».\n\n[PAWN_nameDef] скористався цим і транслював більше, сподіваючись, що [PAWN_pronoun] отримає звістку від Чарівників.</VideoProducer83.description>
 	<VideoProducer83.title>продюсер відео</VideoProducer83.title>
 	<VideoProducer83.titleFemale>продюсер відео</VideoProducer83.titleFemale>
 	<VideoProducer83.titleShort>продюсер</VideoProducer83.titleShort>

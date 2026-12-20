@@ -10,7 +10,7 @@
 	<AnimalTraining.helpText>Ви можете призначити приручену тварину для навчання певним навичкам на її вкладці НАВЧАННЯ або на вкладці ТВАРИНИ.\n\nТварин не можна навчати безперервно; їм потрібен час між тренуваннями.</AnimalTraining.helpText>
 	<CameraDolly.label>Каліска з камерою</CameraDolly.label>
 	<CameraDolly.helpText>Переміщайте камеру, натискаючи та перетягуючи КНОПКУ МИШІ 3 (середня кнопка) або за допомогою клавіш {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}.</CameraDolly.helpText>
-	<CameraDolly.helpTextController>Переміщуйте камеру за допомогою D-пада.</CameraDolly.helpTextController>
+	<CameraDolly.helpTextController>Переміщуйте камеру за допомогою хрестовини D-pad.</CameraDolly.helpTextController>
 	<CameraZoom.label>Збільшення камери</CameraZoom.label>
 	<CameraZoom.helpText>Збільшення та зменшення за допомогою КОЛЕСА МИШІ або клавіш {Key:MapZoom_In} та {Key:MapZoom_Out}.</CameraZoom.helpText>
 	<CameraZoom.helpTextController>Збільшення та зменшення за допомогою {Key:MapZoom_In} та {Key:MapZoom_Out}.</CameraZoom.helpTextController>

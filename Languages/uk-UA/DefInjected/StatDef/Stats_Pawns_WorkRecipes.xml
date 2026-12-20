@@ -15,10 +15,10 @@
 	<DrugSynthesisSpeed.label>швидкість синтезу наркотиків</DrugSynthesisSpeed.label>
 	<DrugSynthesisSpeed.description>Як швидко цей персонаж синтезує складні хімічні ліки.</DrugSynthesisSpeed.description>
 	<FoodPoisonChance.label>імовірність харчової отрути</FoodPoisonChance.label>
-	<FoodPoisonChance.description>Ймовірність того, що цей персонаж ненавмисно отруїть приготовану ними страву.\n\nКожен, хто з'їсть таку отруєну страву, тимчасово відчує біль, слабкість і блювання.</FoodPoisonChance.description>
+	<FoodPoisonChance.description>Ймовірність того, що цей персонаж ненавмисно отруїть приготовану ними страву.\n\nБудь-хто, хто з'їсть страву з харчовим отруєнням, тимчасово стане слабким із болем, слабкістю та блювотою.</FoodPoisonChance.description>
 	<FoodPoisonChance.labelForFullStatList>ймовірність отруєння їжею (ймовірність отруєння страви)</FoodPoisonChance.labelForFullStatList>
 	<GeneralLaborSpeed.label>загальна швидкість праці</GeneralLaborSpeed.label>
 	<GeneralLaborSpeed.description>Швидкість, з якою ця людина виконує загальні види праці, такі як виготовлення кам'яних блоків, виробництво хімпалива на рафінерії, спалювання предметів, пошиття одягу, створення мистецтва, ковальство броні та зброї або виплавка шлаку. Ця характеристика застосовується як до діяльності, що не потребує навичок, так і до тієї, де навичка впливає на якість продукту замість швидкості виробництва.</GeneralLaborSpeed.description>
 	<SmeltingSpeed.label>швидкість плавлення</SmeltingSpeed.label>
-	<SmeltingSpeed.description>Швидкість, з якою ця людина переплавляє речі.\n\nОскільки переплавлення є примітивною працею, швидкість переплавлення не залежить від жодних навичок.</SmeltingSpeed.description>
+	<SmeltingSpeed.description>Швидкість, з якою ця людина переплавляє речі.\n\nОскільки переплавлення є примітивною працею, швидкість переплавлення не залежить від жодної навички.</SmeltingSpeed.description>
 </LanguageData>

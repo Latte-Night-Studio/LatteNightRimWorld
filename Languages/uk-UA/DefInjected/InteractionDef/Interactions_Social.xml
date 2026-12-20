@@ -41,26 +41,26 @@
 	<Insult.logRulesInitiator.rulesStrings>
 		<li>r_logentry(p=3)-&gt;[INITIATOR_nameDef] [insulted] [target] [characteristic].</li>
 		<li>r_logentry-&gt;[INITIATOR_nameDef] порівнював [target] з [insultcomparison].</li>
-		<li>r_logentry-&gt;[INITIATOR_nameDef] називається [target] [insultcomparison].</li>
-		<li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] називається [target] фальшивий ідолопоклонник.</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] назвав [target] — [insultcomparison].</li>
+		<li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] назвав [target] фальшивим ідолопоклонником.</li>
 		<li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] мав на увазі, що [target] був зведений з розуму золотим кубом.</li>
 		<li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] [insulted] золотий куб.</li>
 		<li>characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]</li>
 		<li>characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]</li>
 		<li>target(p=4)-&gt;[RECIPIENT_nameDef]</li>
-		<li>target-&gt;[RECIPIENT_nameDef]'s [PersonFamily]</li>
-		<li>insulted(p=3)-&gt;ображений</li>
-		<li>insulted-&gt;відкрито ображений</li>
-		<li>insulted-&gt;голосно ображав</li>
-		<li>insulted-&gt;грубо ображав</li>
-		<li>insulted-&gt;прямо ображав</li>
-		<li>insulted-&gt;злісно ображав</li>
-		<li>insulted-&gt;грубо зневажливий</li>
-		<li>insulted-&gt;наклеп</li>
-		<li>insulted-&gt;кинув лайки з приводу</li>
-		<li>insulted-&gt;висміяний</li>
-		<li>insultcomparison(INITIATOR_cubeInterest==false,p=2)-&gt;a [Animal]</li>
-		<li>insultcomparison(INITIATOR_cubeInterest==false)-&gt;a [Enemy]</li>
+		<li>target-&gt;[RECIPIENT_possessive] [PersonFamily]</li>
+		<li>insulted(p=3)-&gt;образив</li>
+		<li>insulted-&gt;відкрито образив</li>
+		<li>insulted-&gt;голосно образив</li>
+		<li>insulted-&gt;зухвало образив</li>
+		<li>insulted-&gt;прямо образив</li>
+		<li>insulted-&gt;злісно образив</li>
+		<li>insulted-&gt;зухвало зневажив</li>
+		<li>insulted-&gt;обмовив</li>
+		<li>insulted-&gt;обсипав лайкою</li>
+		<li>insulted-&gt;висміяв</li>
+		<li>insultcomparison(INITIATOR_cubeInterest==false,p=2)-&gt;[Animal]</li>
+		<li>insultcomparison(INITIATOR_cubeInterest==false)-&gt;[Enemy]</li>
 		<li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;сфера</li>
 		<li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;щось абсолютно безглузде</li>
 		<li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;некубічний платонічний об'єкт</li>
@@ -86,22 +86,22 @@
 	</KindWords.logRulesInitiator.rulesStrings>
 	<Slight.label>легкий</Slight.label>
 	<Slight.logRulesInitiator.rulesStrings>
-		<li>r_logentry-&gt;[INITIATOR_nameDef] [madefunof] [target]'s [characteristic].</li>
+		<li>r_logentry-&gt;[INITIATOR_nameDef] [madefunof] [target]: [characteristic].</li>
 		<li>characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]</li>
 		<li>characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]</li>
 		<li>target(p=4)-&gt;[RECIPIENT_nameDef]</li>
-		<li>target-&gt;[RECIPIENT_nameDef]'s [PersonFamily]</li>
-		<li>madefunof-&gt;посмішився з</li>
-		<li>madefunof-&gt;зневажливий</li>
-		<li>madefunof-&gt;помітно зневажений</li>
-		<li>madefunof-&gt;помітно соромний</li>
+		<li>target-&gt;[RECIPIENT_possessive] [PersonFamily]</li>
+		<li>madefunof-&gt;поглузував із</li>
+		<li>madefunof-&gt;зневажив</li>
+		<li>madefunof-&gt;нишком зневажив</li>
+		<li>madefunof-&gt;нишком присоромив</li>
 		<li>madefunof-&gt;погано відгукувався про</li>
 		<li>madefunof-&gt;негативно відгукувався про</li>
-		<li>madefunof-&gt;сміявся у</li>
-		<li>madefunof-&gt;посміхався над</li>
-		<li>madefunof-&gt;припускав негативні речі щодо</li>
+		<li>madefunof-&gt;сміявся з</li>
+		<li>madefunof-&gt;хихикав із</li>
+		<li>madefunof-&gt;натякав на негативні риси</li>
 		<li>madefunof-&gt;применшував</li>
-		<li>madefunof-&gt;зробив зневажливе зауваження щодо</li>
-		<li>madefunof-&gt;запропонував комплімент навпроти</li>
+		<li>madefunof-&gt;зневажливо відгукнувся про</li>
+		<li>madefunof-&gt;зробив двозначний комплімент щодо</li>
 	</Slight.logRulesInitiator.rulesStrings>
 </LanguageData>

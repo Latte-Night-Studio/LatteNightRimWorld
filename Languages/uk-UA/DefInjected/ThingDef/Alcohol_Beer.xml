@@ -2,7 +2,7 @@
 <LanguageData>
 	<Beer.label>пиво</Beer.label>
 	<Beer.description>Перше напій, окрім води, який коли-небудь споживала людство. Пиво може мати приємний смак, але його основний ефект – сп'яніння. Надмірне споживання може призвести до алкогольних провалів у пам'яті і, з часом, залежності.</Beer.description>
-	<Beer.ingestible.ingestCommandString>Пити {0}</Beer.ingestible.ingestCommandString>
+	<Beer.ingestible.ingestCommandString>Пий {0}</Beer.ingestible.ingestCommandString>
 	<Beer.ingestible.ingestReportString>Пиття {0}.</Beer.ingestible.ingestReportString>
 	<Beer.tools.bottle.label>пляшка</Beer.tools.bottle.label>
 	<Beer.tools.neck.label>шия</Beer.tools.neck.label>

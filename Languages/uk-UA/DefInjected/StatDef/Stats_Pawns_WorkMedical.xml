@@ -3,9 +3,9 @@
 	<MedicalOperationSpeed.label>швидкість медичної операції</MedicalOperationSpeed.label>
 	<MedicalOperationSpeed.description>Швидкість, з якою персонаж виконує медичні операції.</MedicalOperationSpeed.description>
 	<MedicalSurgerySuccessChance.label>шанс успіху медичної операції</MedicalSurgerySuccessChance.label>
-	<MedicalSurgerySuccessChance.description>Базова ймовірність того, що персонаж досягне успіху при проведенні медичної операції.\n\nФактична ймовірність успіху також залежить від таких факторів, як оснащення, чистота приміщення, використовувані ліки, складність операції та натхнення.\n\nНезалежно від того, наскільки високий цей показник, завжди існує невелика ймовірність невдачі під час будь-якої операції.</MedicalSurgerySuccessChance.description>
+	<MedicalSurgerySuccessChance.description>Базова ймовірність того, що персонаж досягне успіху при проведенні медичної операції.\n\nСправжня ймовірність успіху також залежить від факторів, таких як обладнання, чистота приміщення, використовувані ліки, складність операції та натхнення.\n\nНезалежно від того, наскільки висока ця характеристика, завжди існує невелика ймовірність невдачі під час будь-якої операції.</MedicalSurgerySuccessChance.description>
 	<MedicalTendQuality.label>медична тенденція якості</MedicalTendQuality.label>
-	<MedicalTendQuality.description>Основна якість догляду, що надається під час обробки ран і хвороб.\n\nФактична якість догляду також буде залежати від таких факторів, як використані ліки, умови, удача тощо.</MedicalTendQuality.description>
+	<MedicalTendQuality.description>Основна якість догляду, що надається під час обробки ран та лікування хвороб.\n\nФактична якість догляду також буде залежати від таких факторів, як використані ліки, обладнання, удача тощо.</MedicalTendQuality.description>
 	<MedicalTendSpeed.label>медична тенденція швидкості</MedicalTendSpeed.label>
 	<MedicalTendSpeed.description>Швидкість, з якою персонаж схильний до поранень і хвороб.</MedicalTendSpeed.description>
 </LanguageData>

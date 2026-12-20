@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<IndefiniteArticle>a</IndefiniteArticle>
-	<DefiniteArticle>в</DefiniteArticle>
+	<IndefiniteArticle>якийсь</IndefiniteArticle>
+	<DefiniteArticle>цей</DefiniteArticle>
 	<IndefiniteForm>{0}</IndefiniteForm>
 	<DefiniteForm>{0}</DefiniteForm>
 	<Proits>його</Proits>
@@ -9,18 +9,18 @@
 	<Proher>її</Proher>
 	<ProitsCap>Його</ProitsCap>
 	<ProhisCap>Його</ProhisCap>
-	<ProherCap>її</ProherCap>
+	<ProherCap>Її</ProherCap>
 	<ProitObj>це</ProitObj>
 	<ProhimObj>його</ProhimObj>
 	<ProherObj>її</ProherObj>
 	<ProitObjCap>Це</ProitObjCap>
-	<ProhimObjCap>його</ProhimObjCap>
-	<ProherObjCap>її</ProherObjCap>
+	<ProhimObjCap>Його</ProhimObjCap>
+	<ProherObjCap>Її</ProherObjCap>
 	<Prohe>він</Prohe>
 	<Proshe>вона</Proshe>
 	<Proit>це</Proit>
-	<ProheCap>він</ProheCap>
-	<ProsheCap>вона</ProsheCap>
+	<ProheCap>Він</ProheCap>
+	<ProsheCap>Вона</ProsheCap>
 	<ProitCap>Це</ProitCap>
 	<ProHeNoun>людина</ProHeNoun>
 	<ProSheNoun>жінка</ProSheNoun>

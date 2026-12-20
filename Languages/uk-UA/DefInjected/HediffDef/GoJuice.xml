@@ -1,13 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<GoJuiceAddiction.label>залежність від го-джусу</GoJuiceAddiction.label>
-	<GoJuiceAddiction.description>Хімічна залежність від го-джусу. Тривала присутність го-джусу спричинила неврологічну адаптацію на клітинному рівні, тому мозок більше не може нормально функціонувати без препарату.\n\nБез регулярних доз го-джусу почнуться симптоми відміни. Однак тривале утримання змусить мозок адаптуватися до свого нормального стану, усуваючи залежність.</GoJuiceAddiction.description>
+	<GoJuiceAddiction.label>залежність від го-сіку</GoJuiceAddiction.label>
+	<GoJuiceAddiction.description>Хімічна залежність від го-сіку. Тривала присутність го-сіку спричинила неврологічну адаптацію на клітинному рівні, тому мозок більше не може нормально функціонувати без препарату.\n\nБез регулярних доз го-сіку почнуться симптоми відміни. Однак тривале утримання змусить мозок адаптуватися до свого нормального стану, усуваючи залежність.</GoJuiceAddiction.description>
 	<GoJuiceAddiction.stages.withdrawal.label>вилучення</GoJuiceAddiction.stages.withdrawal.label>
 	<GoJuiceHigh.label>під дією го-сіку</GoJuiceHigh.label>
 	<GoJuiceHigh.description>Го-сік у крові. Він різко посилює бойові здібності та миттєво підвищує психофокус після першої ін’єкції.</GoJuiceHigh.description>
 	<GoJuiceHigh.labelNoun>стан під го-сіком</GoJuiceHigh.labelNoun>
 	<GoJuiceTolerance.label>толерантність до го-сіку</GoJuiceTolerance.label>
-	<GoJuiceTolerance.description>Накопичена толерантність до го-сіку. Чим вищий цей рівень толерантності, тим більше го-сіку потрібно, щоб отримати той самий ефект.</GoJuiceTolerance.description>
+	<GoJuiceTolerance.description>Створена толерантність до го-сіку. Чим суворішим є цей допуск, тим більше енергії потрібно, щоб отримати той самий ефект.</GoJuiceTolerance.description>
 	<GoJuiceTolerance.stages.small.label>невеликий</GoJuiceTolerance.stages.small.label>
 	<GoJuiceTolerance.stages.large.label>великий</GoJuiceTolerance.stages.large.label>
 	<GoJuiceTolerance.stages.massive.label>великий</GoJuiceTolerance.stages.massive.label>

@@ -314,7 +314,7 @@
 	<MessageRitualRoleMustBePrisonerOrSlave>{0} повинен бути в'язнем або рабом.</MessageRitualRoleMustBePrisonerOrSlave>
 	<MessageRitualRoleMustBeCapableOfFighting>{0_labelShort} має бути боєздатним.</MessageRitualRoleMustBeCapableOfFighting>
 	<MessageRitualRoleCannotReplaceRequiredPawn>цю роль не може виконувати хтось інший.</MessageRitualRoleCannotReplaceRequiredPawn>
-	<MessageRitualRolePawnRecentlyTornConnection>{0_labelShort} не може підключитися до дерева Gauranlen, оскільки з'єднання {0_possessive} нещодавно було розірвано.</MessageRitualRolePawnRecentlyTornConnection>
+	<MessageRitualRolePawnRecentlyTornConnection>{0_labelShort} не може підключитися до дерева Ґауранлен, оскільки {0_possessive} зв’язок нещодавно було розірвано.</MessageRitualRolePawnRecentlyTornConnection>
 	<MessageRitualRolePawnHasSameIdeo>{0_labelShort} має ту саму ідеологію, що й конвертер.</MessageRitualRolePawnHasSameIdeo>
 	<MessageRitualRoleMustBeCapableOfWardening>{0_labelShort} повинен бути здатний охороняти.</MessageRitualRoleMustBeCapableOfWardening>
 	<MessageRitualRoleMustBeCapableOfGeneric>{0} має бути здатним до {1}.</MessageRitualRoleMustBeCapableOfGeneric>

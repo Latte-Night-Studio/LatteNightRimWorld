@@ -20,7 +20,7 @@
 	<EdgeWalkInGroups.textWillArrive>{0_pawnsPluralDef} прибуде пішки, наближаючись з кількох кутів одночасно.</EdgeWalkInGroups.textWillArrive>
 	<EmergeFromWater.textEnemy>Декілька {0} виходять із води.</EmergeFromWater.textEnemy>
 	<EmergeFromWater.textWillArrive>{0_pawnsPluralDef} з'явиться з води.</EmergeFromWater.textWillArrive>
-	<MechClusterDrop.textEnemy>Кластер {0} приземлився в десантних контейнерах неподалік.</MechClusterDrop.textEnemy>
+	<MechClusterDrop.textEnemy>Скупчення {0} приземлилося неподалік у десантних капсулах.</MechClusterDrop.textEnemy>
 	<MechClusterDrop.textWillArrive>Механічний кластер прибуде в десантних контейнерах.</MechClusterDrop.textWillArrive>
 	<RandomDrop.textEnemy>Група {0} з {1} прибула в транспортних контейнерах. Їхні капсули зійшли з ладу та приземляються розкидано по всій території!</RandomDrop.textEnemy>
 	<RandomDrop.textFriendly>Група дружніх {0} з {1} прибула в транспортних капсулах. Їхні капсули забились і приземляються розкидано по всій території!</RandomDrop.textFriendly>

@@ -8,7 +8,6 @@
 	<CaveExit.description>Мотузковий маршрут, який веде на поверхню зверху.</CaveExit.description>
 	<CommsConsole.label>комунікаційна консоль</CommsConsole.label>
 	<CommsConsole.description>Дозволяє радіозв'язок з іншими фракціями та орбітальними торговцями.</CommsConsole.description>
-	<CommsConsole.comps.CompUsable.useLabel>Закликати загрозу диявола</CommsConsole.comps.CompUsable.useLabel>
 	<CraterLarge.label>кратер</CraterLarge.label>
 	<CraterLarge.description>Невелика яма, утворена сильним ударом або вибухом.</CraterLarge.description>
 	<CraterMedium.label>кратер</CraterMedium.label>

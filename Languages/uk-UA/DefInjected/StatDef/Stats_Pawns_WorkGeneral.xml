@@ -9,19 +9,19 @@
 	<ConstructionSpeed.label>швидкість будівництва</ConstructionSpeed.label>
 	<ConstructionSpeed.description>Швидкість, з якою ця людина будує та ремонтує будівлі.</ConstructionSpeed.description>
 	<ConstructSuccessChance.label>шанс успіху побудови</ConstructSuccessChance.label>
-	<ConstructSuccessChance.description>Ймовірність того, що ця людина зможе щось створити.\nНевдача означає марнування часу та ресурсів.</ConstructSuccessChance.description>
+	<ConstructSuccessChance.description>Ймовірність того, що ця людина зможе щось сконструювати.\nНевдача означає марнування часу та ресурсів.</ConstructSuccessChance.description>
 	<DeepDrillingSpeed.label>швидкість глибокого буріння</DeepDrillingSpeed.label>
 	<DeepDrillingSpeed.description>Швидкість, з якою ця людина використовує глибокий бур для видобутку підземних ресурсів.</DeepDrillingSpeed.description>
 	<DrugHarvestYield.label>наркотична культура врожайність</DrugHarvestYield.label>
 	<DrugHarvestYield.description>Врожай, який ця людина отримує під час збору наркотичних культур.\n\nНизькі врожаї підвищують ймовірність того, що ця людина випадково зіпсує врожай. Високі врожаї збільшують кількість продукції з кожної рослини.</DrugHarvestYield.description>
 	<FixBrokenDownBuildingSuccessChance.label>шанс успіху ремонту</FixBrokenDownBuildingSuccessChance.label>
-	<FixBrokenDownBuildingSuccessChance.description>Ймовірність того, що ця особа успішно відремонтує зруйновану будівлю з використанням компонента.\n\nНевдача означає марнування часу та ресурсів.\nЗверніть увагу, що це застосовується лише до ремонту поломок, що відрізняється від ремонту ушкоджень.</FixBrokenDownBuildingSuccessChance.description>
+	<FixBrokenDownBuildingSuccessChance.description>Ймовірність того, що ця особа успішно відремонтує зруйновану будівлю з використанням компонента.\n\nНевдача означає марнування часу та ресурсів.\nЗауважте, що це застосовується лише до ремонту поломок, що відрізняється від ремонту пошкоджень.</FixBrokenDownBuildingSuccessChance.description>
 	<HackingSpeed.label>злом швидкість</HackingSpeed.label>
 	<HackingSpeed.description>Наскільки швидко ця людина може зламати комп’ютерні термінали.</HackingSpeed.description>
 	<HackingStealth.label>стелс-злам</HackingStealth.label>
 	<HackingStealth.description>Середньо, який прогрес у зломі можна досягти, перш ніж ця особа тимчасово буде заблокована в комп’ютерній системі. Лише деякі системи здатні виявляти злом.</HackingStealth.description>
 	<HuntingStealth.label>мисливська прихованість</HuntingStealth.label>
-	<HuntingStealth.description>Ця характеристика зменшує ймовірність того, що полювані тварини будуть атакувати мисливця.\n\nОцінка 0% означає відсутність зменшення.\nОцінка 100% означає, що тварини ніколи не атакують.</HuntingStealth.description>
+	<HuntingStealth.description>Ця характеристика зменшує ймовірність того, що полювані тварини будуть атакувати мисливця.\n\n0% означає відсутність зменшення.\n100% означає, що тварини ніколи не атакують.</HuntingStealth.description>
 	<MiningSpeed.label>швидкість видобутку</MiningSpeed.label>
 	<MiningSpeed.description>Швидкість, з якою ця людина розсікає стіни.</MiningSpeed.description>
 	<MiningYield.label>видобуток</MiningYield.label>
@@ -38,5 +38,4 @@
 	<SmoothingSpeed.description>Множник швидкості, з якою ця людина вирівнює грубі кам'яні підлоги та стіни.</SmoothingSpeed.description>
 	<WorkSpeedGlobal.label>глобальна швидкість роботи</WorkSpeedGlobal.label>
 	<WorkSpeedGlobal.description>Множник швидкості персонажа при виконанні будь-якої роботи.</WorkSpeedGlobal.description>
-	<WorkSpeedGlobal.parts.2.label>Зсув від механітора</WorkSpeedGlobal.parts.2.label>
 </LanguageData>

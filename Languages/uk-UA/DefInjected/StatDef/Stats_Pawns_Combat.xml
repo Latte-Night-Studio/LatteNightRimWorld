@@ -13,9 +13,9 @@
 	<MeleeDodgeChance.label>шанс ухилення в ближньому бою</MeleeDodgeChance.label>
 	<MeleeDodgeChance.description>Можливість уникнути ближнього бою, який інакше влучив би.\n\nПерсонажі не будуть ухилятися під час прицілювання або стрільби з далекобійної зброї.</MeleeDodgeChance.description>
 	<MeleeDPS.label>ближній бій DPS</MeleeDPS.label>
-	<MeleeDPS.description>Середній збиток за секунду в ближньому бою.\n\nЦя характеристика ігнорує захист цілі, такий як ухилення та броня.</MeleeDPS.description>
+	<MeleeDPS.description>Середній збиток за секунду у ближньому бою.\n\nЦя характеристика ігнорує захист цілі, такий як ухилення та броня.</MeleeDPS.description>
 	<MeleeHitChance.label>шанс удару в ближньому бою</MeleeHitChance.label>
-	<MeleeHitChance.description>Шанс влучити по цілі в ближньому бою.\n\nЦіль все одно може ухилитися, навіть якщо ми б влучили.</MeleeHitChance.description>
+	<MeleeHitChance.description>Шанс влучити у ціль у ближньому бою.\n\nЦіль все одно може уникнути, навіть якщо ми б влучили.</MeleeHitChance.description>
 	<MortarMissRadiusFactor.label>Множник радіусу промаху міномета</MortarMissRadiusFactor.label>
 	<MortarMissRadiusFactor.description>Множник на радіус промаху міномета, що використовується цією особою. Менші числа означають більш точні мінометні снаряди.</MortarMissRadiusFactor.description>
 	<MortarMissRadiusFactor.labelForFullStatList>Множник радіусу промаху міномета</MortarMissRadiusFactor.labelForFullStatList>

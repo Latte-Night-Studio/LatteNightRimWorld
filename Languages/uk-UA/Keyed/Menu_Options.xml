@@ -72,7 +72,7 @@
 	<TextureCompressionAlwaysOn_Tooltip>Стиснення текстури в механізмі Waylith є вищим і завжди ввімкнено.</TextureCompressionAlwaysOn_Tooltip>
 	<SmoothCameraJumps>Плавні стрибки камери</SmoothCameraJumps>
 	<SmoothCameraJumpsDesc>Якщо ввімкнено, камера швидко панорамуватиметься, коли зосередившись на новому місці. Якщо вимкнено, камера миттєво стрибне.</SmoothCameraJumpsDesc>
-	<GravshipCutscenes>Роздільні сцени Gravship</GravshipCutscenes>
+	<GravshipCutscenes>Відеовставки Gravship</GravshipCutscenes>
 	<GravshipCutscenesDesc>Якщо вимкнено, гравкорабелі миттєво злітатимуть і приземлятимуться.</GravshipCutscenesDesc>
 	<Resolution>Роздільна здатність</Resolution>
 	<Fullscreen>На весь екран</Fullscreen>
@@ -86,7 +86,7 @@
 	<Gpu_Automatic>Автоматично</Gpu_Automatic>
 	<Gpu_InUse>{0} (використовується)</Gpu_InUse>
 	<GpuChangedRestart>Зміна відеокарти вимагає перезавантаження. Незбережений прогрес буде втрачено.\n\nПерезапустити зараз?</GpuChangedRestart>
-	<BorderlessFullscreenInstructions>Щоб запустити RimWorld у повноекранному режимі без полів:\n\n1) Відкрийте Steam\n2) Перейдіть на вкладку «Бібліотека» вгорі\n3) Знайдіть RimWorld на список і клацніть його правою кнопкою миші\n4) Виберіть «Властивості...»\n5) Додайте «-popupwindow» без лапок до «Параметрів запуску» на вкладці «Загальні»\n6) Перезапустіть гру\n7) Якщо все зроблено правильно, ви не побачите це вікно\n\nПідказка: використовуйте Windows Клавіша + Shift + ліворуч/праворуч, щоб перемістити вікно між вашими моніторами.</BorderlessFullscreenInstructions>
+	<BorderlessFullscreenInstructions>Щоб запустити RimWorld у повноекранному режимі без рамок:\n\n1) Відкрийте Steam\n2) Перейдіть на вкладку «Бібліотека» вгорі\n3) Знайдіть RimWorld у списку й клацніть правою кнопкою миші\n4) Виберіть «Властивості...»\n5) Додайте «-popupwindow» без лапок до «Параметрів запуску» на вкладці «Загальні»\n6) Перезапустіть гру\n7) Якщо все зроблено правильно, ви не побачите це вікно\n\nПідказка: використовуйте Windows Key + Shift + ліва/права стрілка, щоб перемістити вікно між моніторами.</BorderlessFullscreenInstructions>
 	<SelectMod>Виберіть мод...</SelectMod>
 	<NoConfigurableMods>Немає налаштованих модів, завантажених.</NoConfigurableMods>
 	<RestoreToDefaultSettingsLabel>Відновити всі параметри до стандартних</RestoreToDefaultSettingsLabel>
