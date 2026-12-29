@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MainPageCredit>Гра-генератор історій від Тайнана Сильвестра</MainPageCredit>
+  <Credits_Design>Дизайн</Credits_Design>
+  <Credits_Developers>Інженерія</Credits_Developers>
+  <Credit_MusicAndSound>Аудіо</Credit_MusicAndSound>
+  <Credit_GameArt>Мистецтво</Credit_GameArt>
+  <Credit_Testers>Тестувальники</Credit_Testers>
+  <Credits_AdditionalDevelopment>Додаткова розробка</Credits_AdditionalDevelopment>
+  <Credit_SpecialThanks>Особлива подяка</Credit_SpecialThanks>
+  <Credits_TitleTester>Добровільні тестувальники</Credits_TitleTester>
+  <Credits_TitleMods>Моди</Credits_TitleMods>
+  <Credits_TitleLanguage>Мова: {0} ({1})</Credits_TitleLanguage>
+  <Credits_Localization_Anomaly>Локалізація Anomaly</Credits_Localization_Anomaly>
+  <Credits_Localization_Odyssey>Локалізація Odyssey</Credits_Localization_Odyssey>
+  <Credits_LeadLocalizationProjectManager>Провідний менеджер проєкту локалізації</Credits_LeadLocalizationProjectManager>
+  <Credits_LocalizationProjectManager>Менеджер проєкту локалізації</Credits_LocalizationProjectManager>
+  <Credits_ProjectManager>Менеджер проєкту</Credits_ProjectManager>
+  <Credits_Translator>Перекладач</Credits_Translator>
+  <Credits_Editor>Редактор</Credits_Editor>
+  <Credits_French>Французька</Credits_French>
+  <Credits_Japanese>Японська</Credits_Japanese>
+  <Credits_Korean>Корейська</Credits_Korean>
+  <Credits_Polish>Польська</Credits_Polish>
+  <Credits_Russian>Російська</Credits_Russian>
+  <Credits_Dutch>Нідерландська</Credits_Dutch>
+  <Credits_Turkish>Турецька</Credits_Turkish>
+  <Credits_Ukrainian>Українська</Credits_Ukrainian>
+  <Credits_ChineseSimplified>Спрощена китайська</Credits_ChineseSimplified>
+  <Credits_ChineseTraditional>Традиційна китайська</Credits_ChineseTraditional>
+  <AndOtherVolunteers>та багато інших люб'язних добровольців!</AndOtherVolunteers>
+  <Credit_TestLead>Провідний тестувальник</Credit_TestLead>
+  <Credits_TitleCommunity>Пожертви спільноти</Credits_TitleCommunity>
+  <Credit_ModDonation>Донори модів</Credit_ModDonation>
+  <Credit_WritingDonation>Донор текстів</Credit_WritingDonation>
+  <ThanksForPlaying>Дякуємо за гру!</ThanksForPlaying>
+  <SkipCredits>Пропустити титри</SkipCredits>
+</LanguageData>

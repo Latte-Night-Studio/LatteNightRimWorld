@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClockTime>Час</ClockTime>
+  <ClockDate>Дата</ClockDate>
+  <ClockYear>Рік</ClockYear>
+  <DateReadoutTip>Днів від вашого прибуття: {0}\nПоточний квартал: {4}\nМісцевий сезон: {2}\n\nРік поділено на 4 квартали по {3} днів кожен. Квартали всюди однакові, а сезони в різних місцях різні.\n\nМісцеві сезони для кожного кварталу:\n{5}</DateReadoutTip>
+  <FullDate>{0} {1} {2}</FullDate>
+  <ShortDate>{0} {1} {2}</ShortDate>
+  <MonthYearDate>{0} {1}</MonthYearDate>
+  <DateReadout>{0} {1} {2}</DateReadout>
+  <SeasonFullDate>{0} {1}</SeasonFullDate>
+  <WholeYear>Цілий рік</WholeYear>
+</LanguageData>

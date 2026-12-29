@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClickToJumpToProblem>Натисніть, щоб перейти до проблеми</ClickToJumpToProblem>
+  <BreakRiskMinor>Ризик легкого зриву</BreakRiskMinor>
+  <BreakRiskMajor>Ризик сильного зриву</BreakRiskMajor>
+  <BreakRiskExtreme>Ризик критичного зриву</BreakRiskExtreme>
+  <BreakRiskMinorDesc>Ці колоністи в поганому настрої й будь-якої миті можуть пережити легкий нервовий зрив:\n{0}</BreakRiskMinorDesc>
+  <BreakRiskMajorDesc>Ці колоністи в дуже поганому настрої й будь-якої миті можуть пережити сильний нервовий зрив:\n{0}</BreakRiskMajorDesc>
+  <BreakRiskExtremeDesc>Ці колоністи критично виснажені й будь-якої миті можуть пережити критичний (і, можливо, насильницький) нервовий зрив:\n{0}</BreakRiskExtremeDesc>
+  <BreakRiskDescEnding>Перевірте вкладку потреб цих колоністів, щоб дізнатися, що їх турбує.\n\nЩоб колоністи почувалися краще, ви можете, наприклад, готувати їм вишукані страви, давати більше годин відпочинку на день і кращі розважальні об'єкти, поміщати їх у гарне оточення, дозволяти їм пити й курити та багато іншого.</BreakRiskDescEnding>
+  <ColonistNeedsRescue>Колоніст потребує порятунку</ColonistNeedsRescue>
+  <ColonistsNeedRescue>Колоністи потребують порятунку</ColonistsNeedRescue>
+  <ColonistsNeedRescueDesc>Ці колоністи лежать без сил:\n{0}\nНадішліть іншого колоніста, щоб урятувати їх і віднести до ліжка.\n\n(Щоб урятувати, виберіть іншого колоніста, клацніть правою кнопкою на потерпілому й виберіть «Урятувати».)</ColonistsNeedRescueDesc>
+  <ColonistsNeedRescueDescController>Ці колоністи лежать без сил:\n{0}\n\nНадішліть іншого колоніста, щоб урятувати їх і віднести до ліжка.\n\n(Щоб урятувати, виберіть іншого колоніста, натисніть лівий тригер на потерпілому й виберіть «Урятувати».)</ColonistsNeedRescueDescController>
+  <NeedDefenses>Потрібен захист</NeedDefenses>
+  <NeedDefensesDesc>Ви тут уже деякий час, і вас, імовірно, помітили. Незабаром почнуться піратські набіги.\n\nВам слід підготувати захист, як-от мішки з піском чи пастки.</NeedDefensesDesc>
+  <NeedDoctor>Потрібен лікар</NeedDoctor>
+  <NeedDoctorDesc>Ці колоністи потребують медичної допомоги, але у вас немає призначених лікарів серед здорових колоністів.\n{0}\n\nПризначте здорового колоніста на тип роботи «Лікар». Якщо рани не лікувати, вони можуть ніколи не загоїтися належним чином і стати постійними.</NeedDoctorDesc>
+  <NeedMiner>Потрібен гірник</NeedMiner>
+  <NeedMinerDesc>Ви позначили деякі породи для видобутку, але жоден колоніст не має типу роботи «Гірництво».\n\nПризначте колоніста на тип роботи «Гірництво».</NeedMinerDesc>
+  <NeedWarden>Потрібен наглядач</NeedWarden>
+  <NeedWardenDesc>У вас є полонений, але жоден колоніст не має типу роботи «Наглядач».\n\nПризначте колоніста на тип роботи «Наглядач».</NeedWardenDesc>
+  <LowFood>Мало їжі</LowFood>
+  <LowFoodDesc>У вас небезпечно мало їжі.\n\n    Запасів їжі на складі (повних смуг): {0}\n    Колоністів і полонених, які отримують їжу: {1}\n    Запасів їжі на складі (днів): {2}\n\nВиростіть, купіть, знайдіть або вбийте якусь їжу.</LowFoodDesc>
+  <LowMedicine>Мало ліків</LowMedicine>
+  <LowMedicineDesc>На складі залишилося лише {0} одиниць ліків.\n\nКупуйте більше ліків у торговців.</LowMedicineDesc>
+  <NoMedicineDesc>На складі не залишилося ліків.\n\nКупуйте більше ліків у торговців.</NoMedicineDesc>
+  <NeedColonistBeds>Потрібні ліжка для колоністів</NeedColonistBeds>
+  <NeedColonistBedsDesc>У вас більше колоністів, ніж ліжок для них. Комусь бракуватиме місця для сну.\n\nАбо зробіть більше ліжок, або змініть ліжко для полонених на ліжко для колоністів.\n\nЯкщо у вас немає ресурсів, спальні місця безкоштовні й розміщуються миттєво.</NeedColonistBedsDesc>
+  <AlertColonistLeftUnburied>Колоніст залишився непохованим</AlertColonistLeftUnburied>
+  <AlertColonistLeftUnburiedDesc>Колоніста залишено непохованим.\n\nЦе може негативно вплинути на настрій ваших колоністів.</AlertColonistLeftUnburiedDesc>
+  <AlertTatteredApparel>Обшарпаний одяг</AlertTatteredApparel>
+  <AlertTatteredApparelDesc>Ці колоністи носять обшарпаний одяг, що їх засмучує:\n{0}\n\nДайте їм одяг, не настільки сильно пошкоджений.\n\nОдяг можна пошити на місці для ремесла чи кравецькому столі або купити в торговців.</AlertTatteredApparelDesc>
+  <AlertUnhappyNudity>Незадоволення наготою</AlertUnhappyNudity>
+  <AlertUnhappyNudityDesc>Ці колоністи голі й незадоволені цим:\n{0}\n\nДайте їм якийсь одяг.\n\nОдяг можна пошити на місці для ремесла чи кравецькому столі або купити в торговців.</AlertUnhappyNudityDesc>
+  <Starvation>Голодування</Starvation>
+  <StarvationDesc>Ці колоністи голодують:\n{0}\n\nДайте їм їжі.</StarvationDesc>
+  <StarvationAnimals>Голодування тварин</StarvationAnimals>
+  <StarvationAnimalsDesc>Ці тварини колонії голодують:\n{0}\n\nДайте їм їжі.</StarvationAnimalsDesc>
+  <Exhaustion>Виснаження</Exhaustion>
+  <ExhaustionDesc>Ці колоністи виснажені й потребують відпочинку:\n{0}\n\nДайте їм відпочити. Їм знадобиться ліжко, позначене для колоністів. Також переконайтеся, що вони не мобілізовані.</ExhaustionDesc>
+  <NeedFoodHopper>Потрібен бункер для їжі</NeedFoodHopper>
+  <NeedFoodHopperDesc>У вас є роздавач поживної пасти, але поруч із ним немає бункера.\n\nЩоб працювати, роздавачі пасти мають брати сиру їжу із сусіднього бункера.\n\nЗбудуйте бункер поруч із роздавачем.</NeedFoodHopperDesc>
+  <NeedMealSource>Потрібне джерело страв</NeedMealSource>
+  <NeedMealSourceDesc>Ви не маєте способу готувати повноцінні страви із сирої їжі.\n\nЗбудуйте плиту, багаття або роздавач поживної пасти.\n\n(Він не може бути в тюремній камері, інакше колоністи не зможуть ним користуватися.)</NeedMealSourceDesc>
+  <NeedJoySource>Потрібна різноманітність відпочинку</NeedJoySource>
+  <NeedJoySourceDesc>Доступно лише {0} різних типів відпочинку в {1}, але за поточного рівня очікувань ({2}) колоністам потрібно {3} різних видів відпочинку, щоб залишатися задоволеними. Забезпечте різноманітність відпочинку, додавши новий, інший його тип.\n\n{4}\n\n{5}\n\nПримітка: тип відпочинку будь-якого предмета можна переглянути на його сторінці характеристик, доступній через кнопку «i».</NeedJoySourceDesc>
+  <AvailableRecreationTypes>Доступні типи відпочинку</AvailableRecreationTypes>
+  <MissingRecreationTypes>Відсутні типи відпочинку</MissingRecreationTypes>
+  <CurrentExpectationsAndRecreation>За поточних очікувань ({0}) кожен рівень терпимості спадає на {1} за день неспання. Рекомендовано мати {2} типи відпочинку.</CurrentExpectationsAndRecreation>
+  <bored>нудиться</bored>
+  <Boredom>Нудьга</Boredom>
+  <BoredomDesc>Ці люди або потребують відпочинку, або призначені на відпочинок, але їм набридло кожне доступне джерело розваг:\n\n{0}\n\nДайте їм більше різноманітності.\n\nЗараз доступні типи відпочинку для {PAWN_labelShort}:\n{2}</BoredomDesc>
+  <NeedBatteries>Потрібні батареї</NeedBatteries>
+  <NeedBatteriesDesc>У вас є сонячний чи вітровий генератор, але немає батарей. Ви втрачатимете енергію щоразу, коли сідатиме сонце чи стихатиме вітер.</NeedBatteriesDesc>
+  <NeedBatteriesResearchedDesc>Збудуйте одну-дві батареї, щоб гарантувати безперебійне живлення.</NeedBatteriesResearchedDesc>
+  <NeedBatteriesNotResearchedDesc>Дослідіть батареї й збудуйте кілька, щоб гарантувати безперебійне живлення.</NeedBatteriesNotResearchedDesc>
+  <BrawlerHasRangedWeapon>Боєць має зброю дальнього бою</BrawlerHasRangedWeapon>
+  <BrawlerHasRangedWeaponDesc>Один із ваших колоністів має рису характеру «Боєць», але носить зброю дальнього бою. Це зробить його дуже нещасним.</BrawlerHasRangedWeaponDesc>
+  <ShieldUserHasRangedWeapon>Користувач щита має зброю дальнього бою</ShieldUserHasRangedWeapon>
+  <ShieldUserHasRangedWeaponDesc>Один із ваших колоністів має щитовий пояс і носить зброю дальнього бою. Він не зможе стріляти крізь щит (крім цілей, які вже торкаються його).</ShieldUserHasRangedWeaponDesc>
+  <NeedResearchProject>Потрібен проєкт дослідження</NeedResearchProject>
+  <NeedResearchProjectDesc>У вас є обладнання для досліджень, але не вибрано проєкт.\n\n(Натисніть, щоб відкрити меню досліджень.)</NeedResearchProjectDesc>
+  <ColonistIdle>1 колоніст без діла</ColonistIdle>
+  <ColonistsIdle>{0} колоністів без діла</ColonistsIdle>
+  <ColonistsIdleDesc>Ці колоністи тиняються без діла:\n{0}\n\nМабуть, варто знайти їм якесь корисне заняття.</ColonistsIdleDesc>
+  <CaravanIdle>Караван без діла</CaravanIdle>
+  <CaravanIdleDesc>Ці каравани чекають, поки ви вкажете їм наступний пункт призначення:\n{0}</CaravanIdleDesc>
+  <ColonistNeedsTreatment>Потрібне медичне лікування</ColonistNeedsTreatment>
+  <ColonistNeedsTreatmentDesc>Ці люди потребують медичного лікування. Без нього вони можуть померти від ран або їхні рани можуть стати постійними.\n{0}\n\nЛікуйте їх, відправивши до лікарняного ліжка.\n\n(Спершу призначте лікарняне ліжко: виберіть його й перемкніть у режим лікарняного ліжка. Потім виберіть пораненого й клацніть правою кнопкою на лікарняному ліжку, щоб зробити його пацієнтом.)</ColonistNeedsTreatmentDesc>
+  <ColonistNeedsTreatmentDescController>Ці люди потребують медичного лікування. Без нього вони можуть померти від ран або їхні рани можуть стати постійними.\n{0}\n\nЛікуйте їх, відправивши до лікарняного ліжка.\n\n(Спершу призначте лікарняне ліжко: виберіть його й перемкніть у режим лікарняного ліжка. Потім виберіть пораненого й натисніть лівий тригер на лікарняному ліжку, щоб зробити його пацієнтом.)</ColonistNeedsTreatmentDescController>
+  <AlertHypothermia>Гіпотермія</AlertHypothermia>
+  <AlertHypothermiaDesc>Ці колоністи страждають від гіпотермії:\n{0}\n\nПереконайтеся, що їхній одяг відповідає сезону, а приміщення належно опалюються.</AlertHypothermiaDesc>
+  <PatientsAwaitingMedicalOperation>{0} пацієнтів очікують медичної операції</PatientsAwaitingMedicalOperation>
+  <PatientsAwaitingMedicalOperationDesc>Ці пацієнти очікують медичної операції:\n{0}\n\nПереконайтеся, що у вас є всі потрібні медичні інструменти й вільний лікар.</PatientsAwaitingMedicalOperationDesc>
+  <FireInHomeArea>Пожежа!</FireInHomeArea>
+  <FireInHomeAreaDesc>У житловій зоні пожежа.</FireInHomeAreaDesc>
+  <PawnsWithLifeThreateningDisease>Медична надзвичайна ситуація</PawnsWithLifeThreateningDisease>
+  <PawnsWithLifeThreateningDiseaseDesc>Люди ризикують загинути через тяжку хворобу:\n{0}\n\nПереконайтеся, що вони отримують якнайкращий можливий медичний догляд.</PawnsWithLifeThreateningDiseaseDesc>
+  <PawnsWithLifeThreateningDiseaseAmputationDesc>Люди ризикують загинути через тяжку хворобу:\n{0}\n\nЯкщо можливо, розгляньте ампутацію або заміну інфікованих кінцівок, щоб зберегти життя колоністів.</PawnsWithLifeThreateningDiseaseAmputationDesc>
+  <BilliardsNeedsSpace>Більярду потрібен простір</BilliardsNeedsSpace>
+  <BilliardsNeedsSpaceDesc>Один із ваших більярдних столів стоїть поруч із перепоною, що заважатиме колоністам ним користуватися.\n\nБільярдному столу потрібен вільний простір з усіх боків, щоб бути придатним до використання.</BilliardsNeedsSpaceDesc>
+  <ChessTablesNeedChairs>Шаховому столу потрібні стільці</ChessTablesNeedChairs>
+  <ChessTablesNeedChairsDesc>Один із ваших шахових столів не має жодного стільця поруч.\n\nЗбудуйте поруч стільці або табурети, щоб колоністи могли користуватися шаховим столом. За ним одночасно можуть грати до двох людей.</ChessTablesNeedChairsDesc>
+  <PokerTablesNeedChairs>Покерному столу потрібні стільці</PokerTablesNeedChairs>
+  <PokerTablesNeedChairsDesc>Один із ваших покерних столів не має жодного стільця поруч.\n\nЗбудуйте поруч стільці або табурети, щоб колоністи могли користуватися покерним столом. За ним одночасно можуть грати до восьми людей.</PokerTablesNeedChairsDesc>
+  <HunterHasShieldAndRangedWeapon>Мисливець має щит і зброю дальнього бою</HunterHasShieldAndRangedWeapon>
+  <HunterHasShieldAndRangedWeaponDesc>Один із ваших мисливців використовує зброю дальнього бою й носить щитовий пояс, який унеможливлює стрільбу на відстані.\n\nВін не зможе полювати, доки щит не знімуть.</HunterHasShieldAndRangedWeaponDesc>
+  <NeedWarmClothes>Потрібен теплий одяг</NeedWarmClothes>
+  <NeedWarmClothesDesc1>Принаймні {0} ваших колоністів не матимуть теплого одягу, коли прийде холодний сезон.</NeedWarmClothesDesc1>
+  <NeedWarmClothesDesc1All>Усі ваші колоністи не матимуть теплого одягу, коли прийде холодний сезон.</NeedWarmClothesDesc1All>
+  <NeedWarmClothesDesc2>Температура надворі опуститься до {0}.\n\nТеплий одяг можна пошити на кравецькому столі або купити в торговців.</NeedWarmClothesDesc2>
+  <ImmobileCaravan>Нерухомий караван</ImmobileCaravan>
+  <ImmobileCaravanDesc>Один із ваших караванів нерухомий, бо несе занадто багато.\n\nВи можете знову зробити караван рухомими, залишивши частину предметів на вкладці ПРЕДМЕТИ.</ImmobileCaravanDesc>
+  <BuildingCantBeUsedRoofed>Будівля недоступна через дах</BuildingCantBeUsedRoofed>
+  <BuildingCantBeUsedRoofedDesc>Одна чи більше ваших будівель можуть використовуватися лише без даху, але над нею є дах. Будівля (будівлі) не працюватимуть, доки ви не приберете дах.</BuildingCantBeUsedRoofedDesc>
+  <AlertHeatstroke>Тепловий удар</AlertHeatstroke>
+  <AlertHeatstrokeDesc>Такі люди страждають від теплового удару:\n{0}\n\nПеремістіть їх у прохолодніше місце. Охолоджувати кімнати можна пасивними або електричними охолоджувачами. Глибокі підземні приміщення також природно прохолодні, якщо відокремити їх від вулиці дверима.</AlertHeatstrokeDesc>
+  <QuestPartMoodBelowThreshold>Гість незадоволений</QuestPartMoodBelowThreshold>
+  <QuestPartMoodBelowThresholdDesc>Завдання {0} вимагає, щоб ця людина була в доброму настрої. Однак її настрій поганий. Вживіть заходів, щоб їй стало краще:\n{1}</QuestPartMoodBelowThresholdDesc>
+  <QuestPartShuttleLeaveDelay>Шатл відлітає через {0}</QuestPartShuttleLeaveDelay>
+  <QuestPartShuttleLeaveDelayDesc>Шатл відлетить через {1}. Завдання {0} вимагає, щоб ви завантажили на шатл таких людей або предмети до його відльоту:\n{2}</QuestPartShuttleLeaveDelayDesc>
+  <QuestPartShuttleLeaveDelayDescHidden>Шатл відлетить через {0}.</QuestPartShuttleLeaveDelayDescHidden>
+  <QuestPartShuttleArriveDelay>Шатл прибуде через {0}</QuestPartShuttleArriveDelay>
+  <QuestPartShuttleArriveDelayDesc>Шатл прибуде через {1}. Завдання {0} вимагає, щоб ви завантажили на шатл таких людей або предмети до його відльоту:\n{2}</QuestPartShuttleArriveDelayDesc>
+  <QuestPartShuttleArriveDelayDescHidden>Шатл прибуде через {0}.</QuestPartShuttleArriveDelayDescHidden>
+  <DisallowedBuildingInsideMonument>Монумент буде знищено</DisallowedBuildingInsideMonument>
+  <DisallowedBuildingInsideMonumentDesc>Ви збудували заборонену будівлю всередині одного з ваших монументів. Монумент вважатиметься знищеним через {0}.</DisallowedBuildingInsideMonumentDesc>
+  <ActivatorCountdown>Активатор зворотного відліку {0}</ActivatorCountdown>
+  <ActivatorCountdownDesc>Є активатор зворотного відліку, що цокає й готується розбудити сусідніх механоїдів.</ActivatorCountdownDesc>
+  <ActivatorCountdownMultiple>{0} активаторів зворотного відліку</ActivatorCountdownMultiple>
+  <ActivatorCountdownDescMultiple>Є {0} активаторів зворотного відліку, що цокають і готуються розбудити сусідніх механоїдів.</ActivatorCountdownDescMultiple>
+  <QuestExpiresSoon>Завдання спливає через {0}</QuestExpiresSoon>
+  <QuestExpiresSoonDesc>Завдання «{0}» спливе через {1}.</QuestExpiresSoonDesc>
+  <AlertAnimalFilth>Тваринний бруд</AlertAnimalFilth>
+  <AlertAnimalFilthDesc>Тварина, що залишає бруд, перебуває в приміщенні на чистій підлозі.\n\nТварини залишають дуже багато бруду, пересуваючись по звичайній підлозі. Тримайте таких тварин надворі або на солом'яному покритті, де вони залишатимуть значно менше бруду.\n\nШвидкість утворення бруду твариною можна переглянути в її характеристиках, натиснувши кнопку «i».\n\nПроблемні тварини:\n{0}</AlertAnimalFilthDesc>
+  <AlertAnimalPenNeeded>Потрібен загін</AlertAnimalPenNeeded>
+  <AlertAnimalPenNeededDesc>Деякі з ваших свійських тварин схильні блукати. Якщо тримати їх не в загоні й не прив'язаними до стовпця для караванів, вони підуть геть.</AlertAnimalPenNeededDesc>
+  <AlertAnimalPenNeededNoHandlers>У вас немає доглядачів, щоб відводити тварин у загін.\n\nПризначте колоніста на тип роботи «Поводження з тваринами».</AlertAnimalPenNeededNoHandlers>
+  <AlertAnimalPenNeededDescExplanation>Створіть загін для тварин, збудувавши маркер загону всередині огородженої, забарикадованої або обмурованої стінами території. Виберіть маркер загону, щоб побачити, яких тварин він приймає й скількох може утримувати.\n\nВаші доглядачі тварин автоматично відводитимуть тварин до призначеного загону.\n\nЗагону потрібні двері або ворота, щоб впускати тварин.</AlertAnimalPenNeededDescExplanation>
+  <AlertAnimalPenNotEnclosed>Загін не огороджено</AlertAnimalPenNotEnclosed>
+  <AlertAnimalPenNotEnclosedDesc>Маркер загону для тварин не огороджено.\n\nОгородіть загін парканами, барикадами, воротами, стінами або дверима, щоб тварини не виходили.\n\nЯкщо у вас є лише неогороджені маркери загонів, ваші доглядачі все одно можуть приводити блукаючих тварин додому — але це доведеться повторювати час від часу, коли тварини знову підуть блукати.</AlertAnimalPenNotEnclosedDesc>
+  <AlertPredatorInAnimalPen>{ANIMAL_labelShort} у загоні для тварин</AlertPredatorInAnimalPen>
+  <AlertPredatorInAnimalPenDesc>Хижий {ANIMAL_labelShort} забрів у загін для тварин.\n\nВін може вирішити полювати на ваших тварин.\n\nВи можете вбити його або зачекати й сподіватися, що він піде.</AlertPredatorInAnimalPenDesc>
+  <AlertAnimalIsRoaming>Тварина блукає геть</AlertAnimalIsRoaming>
+  <AlertAnimalIsRoamingDesc>Деякі з ваших свійських тварин схильні блукати й уже почали блукати. Якщо вони дійдуть до краю мапи, то з часом підуть.\n\nЯкщо у вас є огороджений загін для тварин, ваші доглядачі можуть привести тварину назад. Тварини в загоні не блукають.\n\nБлукають такі тварини:\n{0}</AlertAnimalIsRoamingDesc>
+  <AlertPennedAnimalHungry>Голодні тварини в загоні</AlertPennedAnimalHungry>
+  <AlertPennedAnimalHungryDesc>Деякі з ваших тварин у загоні голодні.\n\nВиберіть маркер загону й перейдіть на вкладку «Їжа», щоб побачити більше подробиць.\n\nТваринам, що їдять траву, може знадобитися більший загін, щоб трави вистачало. Іншим тваринам може знадобитися сіно або подібна їжа на складі.\n\nГолодні тварини в загоні:\n{0}</AlertPennedAnimalHungryDesc>
+  <AlertHitchedAnimalHungryNoFood>Голодна прив'язана тварина</AlertHitchedAnimalHungryNoFood>
+  <AlertHitchedAnimalHungryNoFoodDesc>Деякі тварини, прив'язані до стовпців, голодні. Можливо, у межах їхньої досяжності немає придатної їжі.\n\nПринесіть їм їжу або приберіть стовпець, щоб вони могли самостійно знайти їжу.\n\nГолодні прив'язані тварини:\n{0}</AlertHitchedAnimalHungryNoFoodDesc>
+  <AlertTimedRaidsArrivingIn>Набіги прибудуть через {0}</AlertTimedRaidsArrivingIn>
+  <AlertTimedRaidsArrivingInDesc>Ворогів привабили такі локації, і незабаром вони почнуть прибувати великими силами.\n\n{0}</AlertTimedRaidsArrivingInDesc>
+  <AlertTimedRaidsArrivingAt>Прибуття до {0} через {1}</AlertTimedRaidsArrivingAt>
+  <FactionWillBecomeHostileIfNotLeavingWithin>Фракція стане ворожою, якщо ви залишитеся</FactionWillBecomeHostileIfNotLeavingWithin>
+  <FactionWillBecomeHostileIfNotLeavingWithinDesc>Ці фракції стануть ворожими, якщо ви затримаєтеся довше в їхньому поселенні або форпості:\n{0}</FactionWillBecomeHostileIfNotLeavingWithinDesc>
+  <AlertMinifiedTreeAboutToDie>Гине {0} дерев</AlertMinifiedTreeAboutToDie>
+  <AlertMinifiedTreeAboutToDieDesc>{0} вилучених дерев загинуть менш ніж за день. Це засмутить деяких колоністів через їхні вірування.\n\nВи можете запобігти цьому, пересадивши ці дерева.</AlertMinifiedTreeAboutToDieDesc>
+  <NeedResearchBench>Потрібен дослідницький стіл</NeedResearchBench>
+  <NeedResearchBenchDesc>У вас є активний проєкт дослідження «{0}». Для цього проєкту потрібно збудувати {1}.</NeedResearchBenchDesc>
+</LanguageData>
