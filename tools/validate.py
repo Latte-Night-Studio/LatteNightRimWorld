@@ -90,7 +90,7 @@ def main() -> int:
             parts = path.relative_to(UK).parts
             def_type = parts[1] if len(parts) >= 3 else "?"
         for key, text in entries:
-            if not text.strip():
+            if not text.strip() and key not in {"IndefiniteArticle", "DefiniteArticle"}:
                 errors.append(f"{rel}: empty translation for {key}")
             if is_keyed:
                 if key in out_keyed:
