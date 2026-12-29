@@ -1,0 +1,8 @@
+translation-source/
+translation-work/
+translation-cache.json
+translation-report.json
+*.tmp
+__pycache__/
+.vs/
+.idea/
