@@ -47,11 +47,12 @@ def parse_output(path: Path):
 
 
 def token_signature(text: str):
+    normalized = text.replace("\r\n", "\\n").replace("\n", "\\n")
     return (
-        sorted(PLACEHOLDER_RE.findall(text)),
-        sorted(BRACKET_RE.findall(text)),
-        sorted(MARKUP_RE.findall(text)),
-        text.count("\\n"),
+        sorted(PLACEHOLDER_RE.findall(normalized)),
+        sorted(BRACKET_RE.findall(normalized)),
+        sorted(MARKUP_RE.findall(normalized)),
+        normalized.count("\\n"),
     )
 
 
