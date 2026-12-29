@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FactionGreetingHostile>{0} кидає в мікрофон кілька образ і відключається.</FactionGreetingHostile>
+  <FactionGreetingHostileAppreciative>{0} вимагає, щоб ви зробили жест доброї волі: принесли подарунки до одного з {0_possessive} поселень або звільнили полонених {0_possessive} фракції неушкодженими. Доти {0_pronoun} не бажає говорити.\n\nБурмочучи образу, {0_pronoun} відключається.</FactionGreetingHostileAppreciative>
+  <FactionGreetingWary>{0} вітає {NEGOTIATOR_labelShort} і запитує, у якій справі ви хотіли б домовитися.</FactionGreetingWary>
+  <FactionGreetingWarm>{0} тепло вітає {NEGOTIATOR_labelShort} і запитує, чим {LEADER_pronoun} може вам допомогти.</FactionGreetingWarm>
+  <WorkTypeDisablesOption>не виконує: {0}</WorkTypeDisablesOption>
+  <Disconnect>Відключитися</Disconnect>
+  <OfferGift>Запропонувати подарунок</OfferGift>
+  <MustBeAlly>потрібен союз</MustBeAlly>
+  <NeedGoodwill>потрібна добра воля {0}</NeedGoodwill>
+  <NeedSilverLaunchable>потрібно {0} срібла біля торговельних маяків</NeedSilverLaunchable>
+  <NotEnoughSilver>недостатньо срібла</NotEnoughSilver>
+  <SilverForGoodwill>{0} срібла за {1} доброї волі</SilverForGoodwill>
+  <SilverGiftSent>{0} дякує вам.\n\n(Добру волю покращено на {1})</SilverGiftSent>
+  <RequestTrader>Запросити торговельний караван (ціна: {0} доброї волі)</RequestTrader>
+  <ChooseTraderKind>{0} запитує, який тип торговельного каравану ви хочете.</ChooseTraderKind>
+  <TraderSent>{0} погоджується надіслати вам торговельний караван. Він прибуде протягом кількох днів.</TraderSent>
+  <WaitTime>чекати {0}</WaitTime>
+  <RequestOrbitalTrader>Запросити орбітального торговця (ціна: {0} доброї волі)</RequestOrbitalTrader>
+  <ChooseOrbitalTraderKind>{0} запитує, який тип орбітального торговця ви хочете.</ChooseOrbitalTraderKind>
+  <OrbitalTraderSent>{0} попросить орбітального торговця відвідати вас. Він прибуде протягом кількох годин.</OrbitalTraderSent>
+  <RequestAICoreInformation>Запросити місцезнаходження {0} (ціна: {1} срібла)</RequestAICoreInformation>
+  <RequestAICoreInformationResult>{0} надсилає запитану інформацію й бажає вам удачі.</RequestAICoreInformationResult>
+  <NoKnownAICore>більше немає відомих місць</NoKnownAICore>
+  <RequestMilitaryAid>Запросити негайну військову допомогу (ціна: {0} доброї волі)</RequestMilitaryAid>
+  <MilitaryAidConfirmMutualEnemy>{0} не допомагатиме вам воювати з іншими фракціями, які не є їхніми ворогами. Це стосується й деяких тих, хто зараз загрожує вам: {1}. Ви все одно хочете покликати допомогу?</MilitaryAidConfirmMutualEnemy>
+  <CallConfirm>Так, усе одно покликати.</CallConfirm>
+  <CallCancel>Ні, скасувати.</CallCancel>
+  <MilitaryAidSent>{0} погоджується надіслати бійців вам на допомогу.</MilitaryAidSent>
+  <CantSendMilitaryAidInTime>{0} вибачається й каже, що не встигне прибути вчасно.\n\n(Технологічний рівень цієї фракції занадто низький для транспортних капсул)</CantSendMilitaryAidInTime>
+  <HostileVisitorsPresent>присутні ворожі відвідувачі</HostileVisitorsPresent>
+</LanguageData>
