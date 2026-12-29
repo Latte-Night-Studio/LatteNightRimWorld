@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MessageSiegersAssaulting>{0} із {1}, що тримають в облозі, штурмують колонію.</MessageSiegersAssaulting>
+  <MessageRaidersBeginningAssault>{0} із {1} починають штурм.</MessageRaidersBeginningAssault>
+  <MessageRaidersDetectedEarlyAssault>{0} із {1} виявили вас і почали штурм достроково.</MessageRaidersDetectedEarlyAssault>
+  <MessageRaidersKidnapping>{0} із {1} вирішили викрасти, кого зможуть, і піти.</MessageRaidersKidnapping>
+  <MessageRaidersStealing>{0} із {1} вирішили вкрасти, що зможуть, і піти.</MessageRaidersStealing>
+  <MechanoidsMovingOn>Механоїди більше не бачать цілей і рухаються далі.</MechanoidsMovingOn>
+  <MessageCaravanDetectedRaidArrived>{0} із {1} прибули й атакують! Ще більше в дорозі й прибудуть через {2}.</MessageCaravanDetectedRaidArrived>
+  <MessageRaidersLeaving>{0} із {1} ідуть.</MessageRaidersLeaving>
+  <MessageRaidersGivenUpLeaving>{0} із {1} здалися й ідуть.</MessageRaidersGivenUpLeaving>
+  <MessageRaidersSatisfiedLeaving>{0} із {1} задоволені завданою шкодою й ідуть.</MessageRaidersSatisfiedLeaving>
+  <MessageFightersFleeing>{0} із {1} тікають.</MessageFightersFleeing>
+  <MessageFriendlyFightersLeaving>Дружні {0} із {1} ідуть.</MessageFriendlyFightersLeaving>
+  <MessageVisitorsTakingWounded>{0} із {1} забирають пораненого гостя.</MessageVisitorsTakingWounded>
+  <MessageVisitorsTrappedLeaving>{0} із {1} опинилися в пастці й прорубують вихід.</MessageVisitorsTrappedLeaving>
+  <MessageVisitorsDangerousTemperature>{0} із {1} залишають мапу через небезпечну температуру.</MessageVisitorsDangerousTemperature>
+  <MessageVisitorsAnomalousWeather>{0} із {1} залишають мапу через небезпечну погоду.</MessageVisitorsAnomalousWeather>
+  <MessageVisitorsDangerousConditions>{0} із {1} залишають мапу через небезпечні умови.</MessageVisitorsDangerousConditions>
+  <MessageWornApparelDeterioratedAway>{0} на {1_nameFull} зносився дощенту.</MessageWornApparelDeterioratedAway>
+  <MessageDeterioratedAway>{0} зіпсувався на складі дощенту.</MessageDeterioratedAway>
+  <MessageSeasonBegun>Почався сезон: {0}.</MessageSeasonBegun>
+  <MessageShipHasLeftCommsRange>{0} вийшов із зони зв'язку.</MessageShipHasLeftCommsRange>
+  <MessageNeedBeaconToTradeWithShip>Щоб торгувати з кораблем, потрібен орбітальний торговельний маяк із живленням.</MessageNeedBeaconToTradeWithShip>
+  <MessageNeedRoyalTitleToCallWithShip>Той, хто викликає, повинен мати титул {0_label} або вищий.</MessageNeedRoyalTitleToCallWithShip>
+  <MessageConditionCauserDespawned>{0} знищено.</MessageConditionCauserDespawned>
+  <MessageBillComplete>Замовлення виконано: {0}.</MessageBillComplete>
+  <MessageFullyHealed>{1_label} повністю одужав.</MessageFullyHealed>
+  <MessagePrisonerIsEscaping>Полонений {1_labelShort} тікає.</MessagePrisonerIsEscaping>
+  <MessageOutOfNearbyShellsFor>{PAWN_labelShort} не знайшов поблизу незарезервованих снарядів для {GUN_label}.</MessageOutOfNearbyShellsFor>
+  <MessageOutOfNearbyFuelFor>{PAWN_labelShort} не знайшов поблизу незарезервованого {FUEL} для {GUN_label}.</MessageOutOfNearbyFuelFor>
+  <MessageAnimalsGoPsychoHunted>Увага: у {ANIMAL_kindBasePlural} базовий шанс напасти в разі поранення становить {1}. Шанс залежить від відстані й потайності мисливця.</MessageAnimalsGoPsychoHunted>
+  <MessageAnimalManhuntsOnTameFailed>Увага: {ANIMAL_kindBasePlural} можуть напасти після невдалої спроби приборкання (шанс {1}).</MessageAnimalManhuntsOnTameFailed>
+  <MessageInsectTameDesignated>Приборкати {INSECT_indefinite} можуть лише ті, хто має рису співчуття до комах.</MessageInsectTameDesignated>
+  <MessageNoHuntersAvailable>Жодного колоніста не призначено на полювання.</MessageNoHuntersAvailable>
+  <MessageNoHuntersWithProperWeapon>У жодного мисливця немає придатної зброї для полювання. Озбройте мисливця відповідною зброєю дальнього бою.</MessageNoHuntersWithProperWeapon>
+  <MessageInsectsHostileOnTaming>Увага: {PAWN_labelShort} ворожий і нападе, поки ваш колоніст намагається його приборкати.</MessageInsectsHostileOnTaming>
+  <LetterLabelMessageRecruitSuccess>Новий рекрут</LetterLabelMessageRecruitSuccess>
+  <MessageRecruitSuccess>{RECRUITER_nameFull} успішно завербував {RECRUITEE_nameFull}.</MessageRecruitSuccess>
+  <MessageTameSuccess>{RECRUITER_labelShort} успішно приборкав {1}.</MessageTameSuccess>
+  <MessageTameAndNameSuccess>{RECRUITER_labelShort} успішно приборкав {1}. Тепер його звати {RECRUITEE_nameFull}.</MessageTameAndNameSuccess>
+  <MessageTameNoSuitablePens>Немає відповідного загону для тварин для {ANIMAL_labelShort}. Із часом вона піде блукати геть.</MessageTameNoSuitablePens>
+  <MessageRecruitJoinOfferAccepted>{RECRUITEE} приєднався до вашої колонії.</MessageRecruitJoinOfferAccepted>
+  <MessageColonyCannotAfford>Колонія не може дозволити собі цю угоду.</MessageColonyCannotAfford>
+  <MessageColonyNotEnoughSilver>У вас недостатньо підготовленого срібла для торгівлі.</MessageColonyNotEnoughSilver>
+  <MessageCriticalAlert>Критичне попередження: {0}</MessageCriticalAlert>
+  <MessageMustDesignateHarvestable>Потрібно позначити достатньо вирощені рослини для збору врожаю.</MessageMustDesignateHarvestable>
+  <MessageMustDesignateHarvestableWood>Потрібно позначити достатньо вирощені рослини, що дають деревину.</MessageMustDesignateHarvestableWood>
+  <MessageMustPlantCuttingForbidden>Для цієї рослини увімкнено заборону на рубання.</MessageMustPlantCuttingForbidden>
+  <MessageMustDesignatePlants>Потрібно позначити рослини.</MessageMustDesignatePlants>
+  <MessageMustDesignateHaulable>Потрібно позначити предмети для перенесення. Деякі предмети завжди можна переносити, і їх не можна позначати.</MessageMustDesignateHaulable>
+  <MessageMustDesignateMineable>Потрібно позначити непрохідні видобувні породи.</MessageMustDesignateMineable>
+  <MessageMustDesignateHuntable>Потрібно позначити тварин для полювання.</MessageMustDesignateHuntable>
+  <MessageMustDesignateTameable>Потрібно позначити тварин для приборкання.</MessageMustDesignateTameable>
+  <MessageMustDesignateClaimable>Потрібно позначити покинуті структури або предмети, на які можна заявити права.</MessageMustDesignateClaimable>
+  <MessageMustDesignatePaintableBuildings>Потрібно позначити будівлі, які можна пофарбувати й які ще не пофарбовані в {0_label}.</MessageMustDesignatePaintableBuildings>
+  <MessageMustDesignatePaintableFloors>Потрібно позначити підлоги, які можна пофарбувати й які ще не пофарбовані в {0_label}.</MessageMustDesignatePaintableFloors>
+  <MessageMustDesignatePainted>Потрібно позначити пофарбовані будівлі або підлоги.</MessageMustDesignatePainted>
+  <MessageMustDesignateDeconstructibleMechCluster>Спочатку потрібно перемогти скупчення мехів, і лише потім його можна розібрати.</MessageMustDesignateDeconstructibleMechCluster>
+  <MessageMustDesignateSmoothableSurface>Потрібно позначити нерівні кам'яні поверхні.</MessageMustDesignateSmoothableSurface>
+  <MessageMustDesignateSmoothableFloor>Потрібно позначити нерівну кам'яну місцевість.</MessageMustDesignateSmoothableFloor>
+  <MessageMustDesignateSmoothableWall>Потрібно позначити нерівну кам'яну стіну.</MessageMustDesignateSmoothableWall>
+  <MessageNothingCanRemoveThickRoofs>Товсті дахи нічим не можна прибрати.</MessageNothingCanRemoveThickRoofs>
+  <MessageAlreadyInStorage>Це вже на складі й за потреби буде переміщено до високопріоритетного складу.</MessageAlreadyInStorage>
+  <MessageMustDesignateStrippable>Потрібно позначити труп або повержену людину зі спорядженням, яке можна зняти.</MessageMustDesignateStrippable>
+  <MessageMustDesignateSlaughterable>Потрібно позначити свійську тварину, що належить колонії.</MessageMustDesignateSlaughterable>
+  <MessageMustDesignateOpenable>Потрібно позначити повні могили або контейнери.</MessageMustDesignateOpenable>
+  <MessageMustDesignateForbiddable>Потрібно позначити дозволені предмети.</MessageMustDesignateForbiddable>
+  <MessageMustDesignateUnforbiddable>Потрібно позначити заборонені предмети.</MessageMustDesignateUnforbiddable>
+  <MessageCannotClaimWhenPawnThreatsAreNear>Не можна заявити права на {CLAIMABLE_labelShort}, поки поруч є боєздатні {THREAT_factionPawnsPlural}.</MessageCannotClaimWhenPawnThreatsAreNear>
+  <MessageCannotAdoptWhilePawnThreatsAreNear>Не можна привласнити {CLAIMABLE_labelShort}, поки поруч є боєздатні {THREAT_factionPawnsPlural}.</MessageCannotAdoptWhilePawnThreatsAreNear>
+  <MessageCannotClaimWhenThreatsAreNear>Не можна заявити права на {CLAIMABLE_labelShort}, поки поруч є {THREAT}.</MessageCannotClaimWhenThreatsAreNear>
+  <MessageCannotAdoptWhileThreatsAreNear>Не можна привласнити {CLAIMABLE_labelShort}, поки поруч є {THREAT}.</MessageCannotAdoptWhileThreatsAreNear>
+  <MessageCannotRemoveSupportingFoundation>Не можна прибрати фундамент, що підтримує будівлю.</MessageCannotRemoveSupportingFoundation>
+  <MessageRefusedArrest>{1_labelShort} не дається заарештувати себе!</MessageRefusedArrest>
+  <MessageNoMedicalBeds>Немає доступних лікарняних ліжок.</MessageNoMedicalBeds>
+  <MessageNoAnimalBeds>Немає доступних ліжок для тварин.</MessageNoAnimalBeds>
+  <MessageWarningNoMedicineForRestriction>Увага: обмеження ліків {PAWN_nameDef} ({RESTRICTIONLABEL}) не дозволяє виконати цю операцію. Подумайте про зміну {PAWN_possessive} обмеження ліків.</MessageWarningNoMedicineForRestriction>
+  <PawnDiedBecauseOf>{PAWN_labelShort} помер. Причина: {1}.</PawnDiedBecauseOf>
+  <PawnDied>{1_labelShort} помер.</PawnDied>
+  <MessageNoLongerDowned>{1_label} знову може ходити.</MessageNoLongerDowned>
+  <MessageInvoluntarySleep>{1_labelShort} знепритомнів через крайню втому.</MessageInvoluntarySleep>
+  <MessageMedicalOperationWillAngerFaction>Ця операція розлютить {0}.</MessageMedicalOperationWillAngerFaction>
+  <MessageAnimalIsPregnant>{PAWN_nameDef} вагітна!</MessageAnimalIsPregnant>
+  <MessageMiscarriedStarvation>У {0} стався викидень через голод.</MessageMiscarriedStarvation>
+  <MessageMiscarriedPoorHealth>У {0} стався викидень через погане здоров'я.</MessageMiscarriedPoorHealth>
+  <MessageGaveBirth>{0} народила.</MessageGaveBirth>
+  <MessagePsylinkNoSensitivity>Поки {PAWN_pronoun} має нульову психічну чутливість, {PAWN_labelShort} не зможе користуватися психозв'язком.</MessagePsylinkNoSensitivity>
+  <MessageLostImplantLevelFromHediff>{PAWN_labelShort} втратив рівень імпланта {1} через {2}.</MessageLostImplantLevelFromHediff>
+  <MessageReceivedBrainDamageFromHediff>{PAWN_labelShort} отримав {1} одиниць ушкодження мозку через {2}.</MessageReceivedBrainDamageFromHediff>
+  <MessageWentOverPsychicEntropyLimit>{PAWN_labelShort} перевищив звичайну межу нейронного тепла.</MessageWentOverPsychicEntropyLimit>
+  <MessageNoHandlerSkilledEnough>Немає доглядача, здатного приборкати {ANIMAL_kindBase} (потрібен рівень {1} у {2}, найкращий здібний доглядач {HANDLER_labelShort} має {4}).</MessageNoHandlerSkilledEnough>
+  <MessageEatenByPredator>{EATEN_labelShort} з'їв {PREDATOR}.</MessageEatenByPredator>
+  <MessageAttackedByPredator>На {PREY_labelShort} нападає {PREDATOR}!</MessageAttackedByPredator>
+  <MessageRoamerLeaving>{PAWN_labelShort} почав блукати геть! {PAWN_pronoun} покине мапу, якщо доглядач тварин не заарканить {PAWN_objective} і не відведе до загону.</MessageRoamerLeaving>
+  <MessageHiveReproduced>Гніздо комах розмножилося.</MessageHiveReproduced>
+  <MessageTraderCaravanLeaving>Торговельний караван із {0} іде.</MessageTraderCaravanLeaving>
+  <MessageTraderCaravanDismissed>Торговельний караван із {0} відпущено.</MessageTraderCaravanDismissed>
+  <MessageCantSelectDeadPawn>{1_labelShort} мертвий.</MessageCantSelectDeadPawn>
+  <MessageCantSelectOffMapPawn>{1_labelShort} поза мапою.</MessageCantSelectOffMapPawn>
+  <MessageSocialFight>{PAWN1_labelShort} почав бійку з {PAWN2_labelShort}.</MessageSocialFight>
+  <MessageNewMarriageCeremony>Колоністи збираються, щоб відсвяткувати шлюб {PAWN1_labelShort} і {PAWN2_labelShort}.</MessageNewMarriageCeremony>
+  <MessageMarriageCeremonyStarts>{PAWN1_labelShort} і {PAWN2_labelShort} починають весільну церемонію!</MessageMarriageCeremonyStarts>
+  <MessageMarriageCeremonyCalledOff>Весільної церемонії {PAWN1_labelShort} і {PAWN2_labelShort} скасовано.</MessageMarriageCeremonyCalledOff>
+  <MessageNewlyMarried>{PAWN1_labelShort} і {PAWN2_labelShort} одружилися. Колоністи святкують цю подію.</MessageNewlyMarried>
+  <MessageMarriageCeremonyAfterPartyFinished>Весілля {PAWN1_labelShort} і {PAWN2_labelShort} завершилося.</MessageMarriageCeremonyAfterPartyFinished>
+  <MessageNewBondRelation>{HUMAN_labelShort} і {ANIMAL_labelShort} утворили зв'язок.</MessageNewBondRelation>
+  <MessageNewBondRelationNewName>{HUMAN_labelShort} і {1} утворили зв'язок. {HUMAN_labelShort} дав {ANIMAL_objective} ім'я {ANIMAL_nameFull}.</MessageNewBondRelationNewName>
+  <MessageBondedAnimalMentalBreak>{ANIMAL} пережив нервовий зрив через смерть {HUMAN_labelShort}.</MessageBondedAnimalMentalBreak>
+  <MessageNamedBondedAnimalMentalBreak>{ANIMAL_kindIndef} на ім'я {ANIMAL_label} пережив нервовий зрив через смерть {HUMAN_labelShort}.</MessageNamedBondedAnimalMentalBreak>
+  <MessageBondedAnimalsMentalBreak>{0} тварин пережили нервовий зрив через смерть {HUMAN_labelShort}.</MessageBondedAnimalsMentalBreak>
+  <MessageSuccessfullyRemovedHediff>{SURGEON_labelShort} успішно видалив {HEDIFF} у {PATIENT_labelShort}.</MessageSuccessfullyRemovedHediff>
+  <MessageShipChunkDrop>Поблизу впали уламки космічного корабля. Ви можете розібрати їх, щоб отримати ресурси.</MessageShipChunkDrop>
+  <MessageCannotSellItemsReason>Деякі предмети не можна продати через: </MessageCannotSellItemsReason>
+  <MessageConstructionFailed>{WORKER_labelShort} не зміг звести {0}. Частину ресурсів втрачено.</MessageConstructionFailed>
+  <MessageScreenshotSavedAs>Знімок екрана збережено як: {0}</MessageScreenshotSavedAs>
+  <MessageNoLongerSocialFighting>{PAWN1_labelShort} і {PAWN2_labelShort} більше не б'ються.</MessageNoLongerSocialFighting>
+  <MessageNoLongerBingingOnDrug>{2_labelShort} більше не перебуває в запої від {1}.</MessageNoLongerBingingOnDrug>
+  <MessageNoLongerOnTargetedInsultingSpree>{PAWN_labelShort} більше не сипле образами на {TARGET_label}.</MessageNoLongerOnTargetedInsultingSpree>
+  <MessageRottedAwayInStorage>{1_label} згнив на складі.</MessageRottedAwayInStorage>
+  <MessageFoodPoisoning>{PAWN_labelShort} отруївся їжею: {FOOD_labelShort}. Причина: {2}.</MessageFoodPoisoning>
+  <MessagePawnLostWhileFormingCaravan>{0} вилучено з каравану.</MessagePawnLostWhileFormingCaravan>
+  <MessagePawnLostWhileFormingCaravan_AllLost>Процес формування каравану перервано.</MessagePawnLostWhileFormingCaravan_AllLost>
+  <MessageForceSendingCaravan_AllLost>Немає колоніста, здатного сформувати караван. Процес формування каравану перервано.</MessageForceSendingCaravan_AllLost>
+  <MessageCaravanFormationPaused>Формування каравану продовжиться, коли всі оговтаються від нервового зриву.</MessageCaravanFormationPaused>
+  <MessageCaravanFormationUnpaused>Ваші колоністи тепер продовжать формування каравану.</MessageCaravanFormationUnpaused>
+  <MessageCaravanMemberHasExtremeMentalBreak>Один із членів каравану пережив нервовий зрив.</MessageCaravanMemberHasExtremeMentalBreak>
+  <MessageMaxPlanetCoveragePerformanceWarning>Увага: генерація цілої планети може тривати дуже довго.</MessageMaxPlanetCoveragePerformanceWarning>
+  <MessagePlantDiedOfCold>{0} загинула через холод.</MessagePlantDiedOfCold>
+  <MessagePlantDiedOfRot_LeftUnharvested>{0} загинула через гниття, бо її не зібрали.</MessagePlantDiedOfRot_LeftUnharvested>
+  <MessagePlantDiedOfRot_ExposedToLight>{0} загинула через вплив світла.</MessagePlantDiedOfRot_ExposedToLight>
+  <MessagePlantDiedOfRot>{0} загинула через гниття.</MessagePlantDiedOfRot>
+  <MessagePlantDiedOfPoison>{0} загинула через отруту.</MessagePlantDiedOfPoison>
+  <MessagePlantDiedOfBlight>{1_label} загинула через плісняву.</MessagePlantDiedOfBlight>
+  <MessagePawnBeingBurned>{1_labelShort} обпікається перегрітим повітрям!</MessagePawnBeingBurned>
+  <MessageAccidentalOverdose>{INGESTER} випадково перевищив дозу, вживаючи {DRUG_labelShort}!</MessageAccidentalOverdose>
+  <MessageCaravanArrivedAtDestination>{0} прибув до пункту призначення.</MessageCaravanArrivedAtDestination>
+  <MessagePawnLeftMapAndCreatedCaravan>{1_labelShort} покинув місцевість і сформував караван.</MessagePawnLeftMapAndCreatedCaravan>
+  <MessagePawnLeftMapAndCreatedCaravan_AnimalsWantToJoin>Ваші тварини рухаються, щоб приєднатися до нього.</MessagePawnLeftMapAndCreatedCaravan_AnimalsWantToJoin>
+  <MessageSettledInExistingMap>Ви успішно оселилися в новій місцевості.</MessageSettledInExistingMap>
+  <MessagePermanentWoundHealed>{PAWN_labelShort}: {2} загоїлося. Причина: {0}</MessagePermanentWoundHealed>
+  <MessageRescueeDidntJoin>[PAWN_nameDef] одужав і вирішив піти.</MessageRescueeDidntJoin>
+  <MessageTransporterUnreachable>Деякі транспортні капсули недосяжні.</MessageTransporterUnreachable>
+  <MessageTransportersNotAdjacent>Усі пускові установки, підключені до вибраних транспортних капсул, мають бути поруч.</MessageTransportersNotAdjacent>
+  <MessageTransportersLoadCanceled_TransporterDestroyed>Завантаження скасовано, бо одну з транспортних капсул знищено.</MessageTransportersLoadCanceled_TransporterDestroyed>
+  <MessageTransporterSingleLoadCanceled_TransporterDestroyed>Завантаження скасовано, бо шатл знищено.</MessageTransporterSingleLoadCanceled_TransporterDestroyed>
+  <MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>Завантаження скасовано, бо одну з пускових установок знищено.</MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>
+  <MessageTransportersLoadingProcessStarted>Призначені предмети й люди тепер завантажуватимуться в транспортні капсули.</MessageTransportersLoadingProcessStarted>
+  <MessageTransporterSingleLoadingProcessStarted>Призначені предмети й люди тепер завантажуватимуться в транспортну капсулу.</MessageTransporterSingleLoadingProcessStarted>
+  <MessageShuttleLoadingProcessStarted>Призначені предмети й люди тепер завантажуватимуться в шатл.</MessageShuttleLoadingProcessStarted>
+  <MessageTransportPodsArrived>Ваші транспортні капсули прибули.</MessageTransportPodsArrived>
+  <MessageTransportPodsArrivedAndLost>Ваші транспортні капсули прибули, але оскільки всередині не було колоністів, вміст втрачено.</MessageTransportPodsArrivedAndLost>
+  <MessageTransportPodsArrivedAndAddedToCaravan>Ваші транспортні капсули прибули. Вміст додано до {0}.</MessageTransportPodsArrivedAndAddedToCaravan>
+  <MessageFinishedLoadingTransporters>Завантаження транспортних капсул завершено. Запускайте, коли будете готові.</MessageFinishedLoadingTransporters>
+  <MessageFinishedLoadingShuttle>{SHUTTLE_label} завантажено потрібним вантажем, і його можна відправити, коли будете готові.</MessageFinishedLoadingShuttle>
+  <MessageCantLoadMoreIntoTransporters>Ваші {1} не можуть завершити завантаження транспортних капсул, бо деякі предмети чи люди стали недоступні ({2_labelShort}).</MessageCantLoadMoreIntoTransporters>
+  <MessageCantLoadMoreIntoShuttle>Ваші {1} не можуть завершити завантаження шатла, бо деякі предмети чи люди стали недоступні ({2_labelShort}).</MessageCantLoadMoreIntoShuttle>
+  <MessageCantLoadMoreIntoPortal>Ваші {1} не можуть завершити вхід у {0}, бо деякі предмети чи люди стали недоступні ({2_labelShort}).</MessageCantLoadMoreIntoPortal>
+  <MessageTransportPodsDestinationIsInvalid>Вибрана ціль недійсна.</MessageTransportPodsDestinationIsInvalid>
+  <MessageWorldObjectIsInvalid>{OBJECT_labelCap} не є дійсною ціллю.</MessageWorldObjectIsInvalid>
+  <MessageTransportPodsDestinationIsTooFar>Кожній пусковій установці знадобиться щонайменше {0}x хімпалива, щоб відправити транспортні капсули так далеко.</MessageTransportPodsDestinationIsTooFar>
+  <MessageReformedCaravan>Караван переформовано.</MessageReformedCaravan>
+  <MessageCantBanishLastColonist>Не можна вигнати останнього колоніста.</MessageCantBanishLastColonist>
+  <MessageCantEquipCustom>Неможливо екіпірувати: {0}.</MessageCantEquipCustom>
+  <MessageCantEquipIncapableOfViolence>Неможливо екіпірувати: {1_labelShort} не здатний до насильства.</MessageCantEquipIncapableOfViolence>
+  <MessageCantEquipIncapableOfShooting>Неможливо екіпірувати: {1_labelShort} не здатний стріляти.</MessageCantEquipIncapableOfShooting>
+  <MessageCantEquipIncapableOfManipulation>Неможливо екіпірувати: нездатний до маніпуляцій.</MessageCantEquipIncapableOfManipulation>
+  <MessageCantWearApparelMissingBodyParts>Неможливо вдягнути: у {1_labelShort} бракує потрібних частин тіла.</MessageCantWearApparelMissingBodyParts>
+  <MessageCantUnequipLockedApparel>Ця людина відмовляється це знімати.</MessageCantUnequipLockedApparel>
+  <MessageWouldReplaceLockedApparel>Неможливо вдягнути: це замінить одяг, який {1_labelShort} відмовляється знімати.</MessageWouldReplaceLockedApparel>
+  <MessageSlaughteringBondedAnimal>Оскільки вони прив'язані одне до одного, забиття {DESIGNATED_labelShort} засмутить {BONDED_labelShort}.</MessageSlaughteringBondedAnimal>
+  <MessageReleaseBondedAnimal>Оскільки вони прив'язані одне до одного, випуск {DESIGNATED_labelShort} засмутить {BONDED_labelShort}.</MessageReleaseBondedAnimal>
+  <MessageCaravanRanOutOfFood>У {0} закінчилася їжа.</MessageCaravanRanOutOfFood>
+  <MessageCaravanDeathCorpseAddedToInventory>Труп {PAWN_definite} підібрано до каравану. Він важкий і може скувати караван, але його можна залишити на вкладці предметів каравану.</MessageCaravanDeathCorpseAddedToInventory>
+  <MessageSelectOwnBaseToFormCaravan>Щоб сформувати караван, виберіть власну колонію або місцевість, де є ваші люди.</MessageSelectOwnBaseToFormCaravan>
+  <MessageScreenResTooSmallForUIScale>За цієї роздільної здатності й масштабу інтерфейсу ігровий інтерфейс не вміщується на екрані. Будь ласка, зменште масштаб інтерфейсу або підвищте роздільну здатність.</MessageScreenResTooSmallForUIScale>
+  <MessageYouHaveToReformCaravanNow>Зараз потрібно переформувати караван. Усіх, хто залишиться, буде покинуто.</MessageYouHaveToReformCaravanNow>
+  <MessageDefendersAttacking>{0} із {1} атакують ваших {2}.</MessageDefendersAttacking>
+  <MessageMechanoidsAssembled>Механоїдів гестатовано, і вони захищатимуть своє скупчення.</MessageMechanoidsAssembled>
+  <MessageMechanoidsLeftToAssemble>Залишилося гестатувати механоїдів</MessageMechanoidsLeftToAssemble>
+  <MessageMechanoidsReinforcementsDrop>Маяк скидання мехів викликав підкріплення в скидальних капсулах неподалік.</MessageMechanoidsReinforcementsDrop>
+  <MessageSelfTendUnsatisfied>Щоб самостійно обробляти рани, {1_labelShort} має також бути призначений на роботу лікаря.</MessageSelfTendUnsatisfied>
+  <MessageCannotSelfTendEver>{1_labelShort} не здатний виконувати роботу лікаря, тож ніколи не зможе самостійно обробляти свої рани.</MessageCannotSelfTendEver>
+  <MessageCantAddWaypointBecauseImpassable>Ця клітинка непрохідна.</MessageCantAddWaypointBecauseImpassable>
+  <MessageCantAddWaypointBecauseUnreachable>До цієї клітинки неможливо дістатися від останньої точки маршруту.</MessageCantAddWaypointBecauseUnreachable>
+  <MessageCantAddWaypointBecauseLimit>Не можна додати більше {0} точок маршруту.</MessageCantAddWaypointBecauseLimit>
+  <MessageCantRemoveWaypointBecauseFirst>Не можна видалити цю точку маршруту.</MessageCantRemoveWaypointBecauseFirst>
+  <MessageCantDoExecutionBecauseNoWardenCapableOfViolence>Жоден із ваших наглядачів не здатний до насильства. Страту не буде виконано.</MessageCantDoExecutionBecauseNoWardenCapableOfViolence>
+  <MessageCanReformCaravanNowNoMoreEnemies>Місцевість тепер безпечна. Ви можете переформувати караван на мапі світу.</MessageCanReformCaravanNowNoMoreEnemies>
+  <MessageCanReformCaravanNowNoMoreEnemiesButUnexploredAreas>Місцевість тепер безпечна, але залишилися деякі недосліджені кімнати. Ви можете дослідити далі або переформувати караван на мапі світу.</MessageCanReformCaravanNowNoMoreEnemiesButUnexploredAreas>
+  <MessageCantBanishDownedPawn>Не можна вигнати {1_labelShort}, оскільки {1_pronoun} не може ходити.</MessageCantBanishDownedPawn>
+  <MessageSleepingPawnsWokenUp>{0} прокинулися.</MessageSleepingPawnsWokenUp>
+  <MessageMechClusterDefeated>Будівлі скупчення мехів знищено.</MessageMechClusterDefeated>
+  <MessageCompSpawnerSpawnedItem>Створено предмет: {0}.</MessageCompSpawnerSpawnedItem>
+  <MessageHediffCuredByItem>Стан здоров'я вилікувано: {0}.</MessageHediffCuredByItem>
+  <MessageBodyPartCuredByItem>Частину тіла відновлено: {0}.</MessageBodyPartCuredByItem>
+  <MessageResearchProjectFinishedByItem>Надано технологію: {0}.</MessageResearchProjectFinishedByItem>
+  <MessagePawnResurrected>{0} повернуто до життя!</MessagePawnResurrected>
+  <MessageFailedToRescueRelative>Вам не вдалося врятувати {PAWN_labelShort}. Це засмутить {RELATIVE_labelShort}.</MessageFailedToRescueRelative>
+  <MessageRescuedRelative>Ви врятували {PAWN_labelShort}. Це потішить {RELATIVE_labelShort}.</MessageRescuedRelative>
+  <MessageTornadoLeftMap>Смерч залишив мапу.</MessageTornadoLeftMap>
+  <MessageTornadoDissipated>Смерч розсіявся.</MessageTornadoDissipated>
+  <MessagePeaceTalksNoDiplomat>Немає притомного й дієздатного дипломата.</MessagePeaceTalksNoDiplomat>
+  <MessageWarningCavePlantsExposedToLight>Увага: {0} не може жити під дією світла.</MessageWarningCavePlantsExposedToLight>
+  <MessageTargetedTantrumChangedTarget>{PAWN_labelShort} не зміг дістатися до {OLDTARGET_label}, тож {PAWN_pronoun} вирішив спрямувати {PAWN_possessive} гнів на {TARGET_label}.</MessageTargetedTantrumChangedTarget>
+  <MessageTargetedInsultingSpreeChangedTarget>{PAWN_labelShort} не зміг дістатися до {OLDTARGET_label}, тож {PAWN_pronoun} вирішив спрямувати {PAWN_possessive} гнів на {TARGET_label}.</MessageTargetedInsultingSpreeChangedTarget>
+  <MessageMurderousRageChangedTarget>{PAWN_labelShort} вирішив спрямувати {PAWN_possessive} гнів на {TARGET_label}.</MessageMurderousRageChangedTarget>
+  <MessagePlantIncompatibleWithRoof>{0} не може рости під дахом.</MessagePlantIncompatibleWithRoof>
+  <MessageRoofIncompatibleWithPlant>Не можна збудувати дах над {0}.</MessageRoofIncompatibleWithPlant>
+  <MessagePlayerTriedToLeaveMapViaExitGrid_CanReform>Щоб залишити місцевість, скористайтеся кнопкою «Переформувати караван» на екрані світу.</MessagePlayerTriedToLeaveMapViaExitGrid_CanReform>
+  <MessagePlayerTriedToLeaveMapViaExitGrid_CantReform>Зараз не можна залишити мапу.</MessagePlayerTriedToLeaveMapViaExitGrid_CantReform>
+  <MessageGoodwillChanged>Відносини з {0} змінилися з {1} на {2}.</MessageGoodwillChanged>
+  <MessageGoodwillChangedWithReason>Відносини з {0} змінилися з {1} на {2} ({3}).</MessageGoodwillChangedWithReason>
+  <GoodwillChangedReason_AttackedPawn>атакував {1_labelShort}</GoodwillChangedReason_AttackedPawn>
+  <GoodwillChangedReason_UsedItem>використав {ITEM_labelShort} на {TARGET_labelShort}</GoodwillChangedReason_UsedItem>
+  <GoodwillChangedReason_UsedAbility>використав {0} на {1}</GoodwillChangedReason_UsedAbility>
+  <GoodwillChangedReason_RemovedBodyPart>вирізав {0}</GoodwillChangedReason_RemovedBodyPart>
+  <GoodwillChangedReason_RemovedImplant>видалив {0}</GoodwillChangedReason_RemovedImplant>
+  <GoodwillChangedReason_DowngradedImplant>погіршив {0}</GoodwillChangedReason_DowngradedImplant>
+  <GoodwillChangedReason_NeedlesslyInstalledWorseBodyPart>без потреби встановив {0}</GoodwillChangedReason_NeedlesslyInstalledWorseBodyPart>
+  <GoodwillChangedReason_CapturedPawn>захопив {1_labelShort}</GoodwillChangedReason_CapturedPawn>
+  <GoodwillChangedReason_PawnCrushed>{1_labelShort} розчавлено</GoodwillChangedReason_PawnCrushed>
+  <GoodwillChangedReason_PawnDied>{1_labelShort} помер</GoodwillChangedReason_PawnDied>
+  <GoodwillChangedReason_PawnStripped>з {0_labelShort} знято спорядження</GoodwillChangedReason_PawnStripped>
+  <GoodwillChangedReason_Traded>торгував</GoodwillChangedReason_Traded>
+  <GoodwillChangedReason_AttackedCaravan>атакував караван</GoodwillChangedReason_AttackedCaravan>
+  <GoodwillChangedReason_ExitedMapHealthy>{1_labelShort} залишив мапу здоровим</GoodwillChangedReason_ExitedMapHealthy>
+  <GoodwillChangedReason_Tended>обробив рани {1_labelShort}</GoodwillChangedReason_Tended>
+  <GoodwillChangedReason_ReceivedGift>отримав подарунок</GoodwillChangedReason_ReceivedGift>
+  <GoodwillChangedReason_FulfilledTradeRequest>виконав торгову пропозицію</GoodwillChangedReason_FulfilledTradeRequest>
+  <GoodwillChangedReason_FinishedQuest>завершив завдання</GoodwillChangedReason_FinishedQuest>
+  <GoodwillChangedReason_UsedForbiddenThing>{PAWN_labelShort} використав {CULPRIT}</GoodwillChangedReason_UsedForbiddenThing>
+  <GoodwillChangedReason_SoldPawn>продав {0_labelShort}</GoodwillChangedReason_SoldPawn>
+  <GoodwillChangedReason_EuthanizedPawn>евтаназував {PAWN_labelShort}</GoodwillChangedReason_EuthanizedPawn>
+  <GoodwillChangedReason_RequestedMilitaryAid>запросив військову допомогу</GoodwillChangedReason_RequestedMilitaryAid>
+  <GoodwillChangedReason_RequestedTrader>запросив торговельний караван</GoodwillChangedReason_RequestedTrader>
+  <GoodwillChangedReason_CausedNeuroquakeEcho>спричинив відлуння нейроземлетрусу</GoodwillChangedReason_CausedNeuroquakeEcho>
+  <GoodwillChangedReason_CausedBerserk>спричинив сказ {PAWN_labelShort}</GoodwillChangedReason_CausedBerserk>
+  <GoodwillChangeReason_AttackedFaction>атакував {0_name}</GoodwillChangeReason_AttackedFaction>
+  <GoodwillChangeReason_ShuttleDestroyed>шатл знищено</GoodwillChangeReason_ShuttleDestroyed>
+  <GoodwillChangeReason_CiviliansLost>втрачено цивільних</GoodwillChangeReason_CiviliansLost>
+  <GoodwillChangeReason_CommanderLost>втрачено командира</GoodwillChangeReason_CommanderLost>
+  <MessageGiftGivenButNotAppreciated>{0} приймають ваш подарунок, але не цінують його.</MessageGiftGivenButNotAppreciated>
+  <MessageCantGiveGiftBecauseCantCarryEncumbered>Караван уже перевантажений і не може нести більше нічого.</MessageCantGiveGiftBecauseCantCarryEncumbered>
+  <MessageCantGiveGiftBecauseCantCarry>Караван не може нести стільки. Подарунки важать {0}, а караван може нести ще лише {1}.</MessageCantGiveGiftBecauseCantCarry>
+  <MessageFormedCaravan>{0} сформовано, і тепер він подорожує мапою світу.</MessageFormedCaravan>
+  <MessageFormedCaravan_Orders>Призначення</MessageFormedCaravan_Orders>
+  <MessageBillValidationStoreZoneDeleted>Замовлення «{0}» ({1}) більше не може доставляти до видаленого сховища {2}.</MessageBillValidationStoreZoneDeleted>
+  <MessageBillValidationStoreZoneUnavailable>Замовлення «{0}» ({1}) більше не може доставляти до недоступного сховища {2}.</MessageBillValidationStoreZoneUnavailable>
+  <MessageBillValidationPawnUnavailable>{0} більше не може працювати над «{1}» у {2}. Обмеження знято.</MessageBillValidationPawnUnavailable>
+  <MessageBillValidationIncludeZoneDeleted>Замовлення «{0}» ({1}) більше не може рахувати предмети у видаленому сховищі {2}.</MessageBillValidationIncludeZoneDeleted>
+  <MessageBillValidationIncludeBuildingDeleted>Замовлення «{0}» ({1}) більше не може рахувати предмети у видаленій будівлі {2}.</MessageBillValidationIncludeBuildingDeleted>
+  <MessageBillValidationIncludeStorageGroupDeleted>Замовлення «{0}» ({1}) більше не може рахувати предмети у видаленій групі сховищ {2}.</MessageBillValidationIncludeStorageGroupDeleted>
+  <MessageBillValidationIncludeZoneUnavailable>Замовлення «{0}» ({1}) більше не може рахувати предмети в недоступному сховищі {2}.</MessageBillValidationIncludeZoneUnavailable>
+  <MessageBillValidationStoreZoneInsufficient>Замовлення «{0}» ({1}) більше не може доставляти всі продукти до сховища {2}.</MessageBillValidationStoreZoneInsufficient>
+  <MessageAnimalReturnedWild>Через брак підтримувального дресирування {1_labelShort} повернувся в дику природу.</MessageAnimalReturnedWild>
+  <MessageAnimalReturnedWildReleased>{1_labelShort} повернуто в дику природу.</MessageAnimalReturnedWildReleased>
+  <MessageAnimalLostSkill>Через брак підтримувального дресирування {ANIMAL_labelShort} втратив навичку: {1}</MessageAnimalLostSkill>
+  <MessageTranslationReportSaved>Звіт про переклад записано до {0}</MessageTranslationReportSaved>
+  <MessageCaravanArrivalActionNoLongerValid>{0} не зміг дістатися до пункту призначення.</MessageCaravanArrivalActionNoLongerValid>
+  <MessageEnterCooldownBlocksEntering>Занадто небезпечно повертатися ще {0}.</MessageEnterCooldownBlocksEntering>
+  <MessagePermitCooldownFinished>{0_labelShort} тепер може вільно використовувати «{1}».</MessagePermitCooldownFinished>
+  <MessagePredatorHuntingPlayerAnimal>{PREDATOR} полює на {PREY_definite} ({PREY_kindBase}), щоб з'їсти!</MessagePredatorHuntingPlayerAnimal>
+  <MessagePrisonerResistanceBroken>Опір полоненого {PRISONER_labelShort} зламав {WARDEN_labelShort}.</MessagePrisonerResistanceBroken>
+  <MessagePrisonerResistanceBroken_RecruitAttempsWillBegin>Почнуться спроби вербування.</MessagePrisonerResistanceBroken_RecruitAttempsWillBegin>
+  <MessageModWithPackageIdAlreadyEnabled>Інший мод з ID пакета {0} уже активний. Деактивуйте {1}, перш ніж намагатися активувати цей.</MessageModWithPackageIdAlreadyEnabled>
+  <MessageDisableModsBeforeCleaningTranslationFiles>Вимкніть усі моди, перш ніж користуватися цим інструментом.</MessageDisableModsBeforeCleaningTranslationFiles>
+  <MessageUnpackBeforeCleaningTranslationFiles>Розпакуйте, а потім видаліть усі стиснені файли перекладу для цієї мови, перш ніж користуватися цим інструментом.</MessageUnpackBeforeCleaningTranslationFiles>
+  <MessageTranslationFilesCleanupDone>Готово. Зачеплені теки: {0}</MessageTranslationFilesCleanupDone>
+  <MessageCantCleanupTranslationFilesBeucaseOfXmlError>Не вдалося завантажити один із файлів перекладу ({0}). Спочатку потрібно виправити всі помилки розбору XML.</MessageCantCleanupTranslationFilesBeucaseOfXmlError>
+  <MessageCapturingWillAngerFaction>Увага: захоплення {PAWN_nameDef} розлютить {PAWN_possessive} фракцію {PAWN_factionName}.</MessageCapturingWillAngerFaction>
+  <MessageStrippingWillAngerFaction>Увага: зняття спорядження з {PAWN_nameDef} розлютить {PAWN_factionName}.</MessageStrippingWillAngerFaction>
+  <MessageCantShootInMelee>Не можна стріляти в ближньому бою.</MessageCantShootInMelee>
+  <MessageNoColonistCanAcceptQuest>Жоден із ваших {0} не може зараз прийняти це завдання.</MessageNoColonistCanAcceptQuest>
+  <MessageCannotAcceptQuest>Неможливо прийняти це завдання.</MessageCannotAcceptQuest>
+  <MessageQuestAccepted>{0_definite} прийняв завдання: {1}</MessageQuestAccepted>
+  <MessagePawnLeaving>{0} іде.</MessagePawnLeaving>
+  <MessagePawnsLeaving>{0} ідуть.</MessagePawnsLeaving>
+  <MessageMonumentDestroyedBecauseOfDisallowedBuilding>Монумент знищено, бо ви збудували всередині заборонену будівлю.</MessageMonumentDestroyedBecauseOfDisallowedBuilding>
+  <MessageNoResearchBenchForTechprint>Неможливо застосувати: немає доступного, незарезервованого дослідницького стола.</MessageNoResearchBenchForTechprint>
+  <NoValidDestinationFound>Не знайдено дійсної цілі для {0}</NoValidDestinationFound>
+  <MessageMinifiedTreeDied>Вилучене дерево щойно загинуло.</MessageMinifiedTreeDied>
+  <MessageResearchMenuWithoutBench>Увага: дослідження не почнуться, доки ви не збудуєте дослідницький стіл.</MessageResearchMenuWithoutBench>
+  <MessageActivatorProximityTriggered>{0_indefinite} активував датчик наближення.</MessageActivatorProximityTriggered>
+  <MessageCannotSelectInvisibleStat>{0_label} зараз приховано.</MessageCannotSelectInvisibleStat>
+  <MessagePrisonerCannotEquipWeapon>{PAWN_nameDef} — полонений</MessagePrisonerCannotEquipWeapon>
+  <MessageIdeoOpposedWorkTypeSelected>Увага: переконання {0_nameDef} суперечать роботі {1}. {0_pronoun} може засмутитися.</MessageIdeoOpposedWorkTypeSelected>
+  <MessageBedLostAssignment>{0} більше не призначено для {1_nameDef}.</MessageBedLostAssignment>
+  <MessageBedDestroyed>{0}, призначене для {1_nameDef}, знищено.</MessageBedDestroyed>
+  <MessageLordJobNeedsAtLeastOneRolePawn>Потрібно: {0_indefinite}.</MessageLordJobNeedsAtLeastOneRolePawn>
+  <MessageLordJobNeedsAtLeastNumRolePawn>Потрібно щонайменше {1} {0}.</MessageLordJobNeedsAtLeastNumRolePawn>
+  <Spectate>спостерігати</Spectate>
+  <AssignToRole>Призначити на {0}</AssignToRole>
+  <RitualBegun>Розпочато: {0}.</RitualBegun>
+  <MaxPawnsPerRole>Максимальна кількість для ролі {0} — {1}.</MaxPawnsPerRole>
+  <RoleIsLocked>Роль {0} заблоковано.</RoleIsLocked>
+  <MessageRitualNeedsAtLeastOnePerson>Потрібен принаймні один учасник.</MessageRitualNeedsAtLeastOnePerson>
+  <MessageRitualNeedsAtLeastOneSpectator>Потрібен принаймні один глядач.</MessageRitualNeedsAtLeastOneSpectator>
+  <MessageRitualPawnDowned>{0_labelShort} лежить без сил.</MessageRitualPawnDowned>
+  <MessageRitualPawnPrisonerNotSecured>{0_labelShort} зараз тікає.</MessageRitualPawnPrisonerNotSecured>
+  <MessageRitualPawnSlaveNotSecured>{0_labelShort} зараз бунтує.</MessageRitualPawnSlaveNotSecured>
+  <MessageRitualPawnReleased>{0_labelShort} зараз звільняють.</MessageRitualPawnReleased>
+  <MessageRitualPawnInjured>{0_labelShort} поранений.</MessageRitualPawnInjured>
+  <MessageRitualRoleRequired>{0_labelShort} має обіймати одну з цих ролей</MessageRitualRoleRequired>
+  <MessageRitualRoleMustBePrisoner>{0} має бути полоненим.</MessageRitualRoleMustBePrisoner>
+  <MessageRitualRoleMustBeAnimal>{0} має бути твариною.</MessageRitualRoleMustBeAnimal>
+  <MessageRitualRoleMustBeHumanlike>{0} має бути людиною.</MessageRitualRoleMustBeHumanlike>
+  <MessageRitualRoleCannotBeABaby>{0} не може бути немовлям.</MessageRitualRoleCannotBeABaby>
+  <MessageRitualNoRolesAvailable>Немає доступних ролей для {0_labelShort}.</MessageRitualNoRolesAvailable>
+  <MessageRitualNotOfPlayerIdeo>{0_labelShort} не належить до жодної ідеології колонії.</MessageRitualNotOfPlayerIdeo>
+  <MessageRitualRoleMustHaveEyes>{0} має мати очі</MessageRitualRoleMustHaveEyes>
+  <MessageRitualRoleMustRequireScarification>{0_labelShort} не потребує подальшого шрамування.</MessageRitualRoleMustRequireScarification>
+  <MessageRitualRoleMustRequireBlinding>{0_labelShort} не потребує засліплення.</MessageRitualRoleMustRequireBlinding>
+  <MessageRitualRoleMustBePrisonerOrSlave>{0} має бути полоненим або рабом.</MessageRitualRoleMustBePrisonerOrSlave>
+  <MessageRitualRoleMustBeCapableOfFighting>{0_labelShort} має бути здатний битися.</MessageRitualRoleMustBeCapableOfFighting>
+  <MessageRitualRoleCannotReplaceRequiredPawn>цю роль не може виконати хтось інший.</MessageRitualRoleCannotReplaceRequiredPawn>
+  <MessageRitualRolePawnRecentlyTornConnection>{0_labelShort} не може з'єднатися з деревом Гауранлен, бо {0_possessive} зв'язок нещодавно розірвано.</MessageRitualRolePawnRecentlyTornConnection>
+  <MessageRitualRolePawnHasSameIdeo>{0_labelShort} має ту саму ідеологію, що й навернений.</MessageRitualRolePawnHasSameIdeo>
+  <MessageRitualRoleMustBeCapableOfWardening>{0_labelShort} має бути здатний наглядати.</MessageRitualRoleMustBeCapableOfWardening>
+  <MessageRitualRoleMustBeCapableOfGeneric>{0} має бути здатний до: {1}.</MessageRitualRoleMustBeCapableOfGeneric>
+  <MessageRitualRoleMustBeCapableOfViolence>{0} має бути здатний до насильства.</MessageRitualRoleMustBeCapableOfViolence>
+  <MessageRitualRoleMustNotBePrisonerToSpectate>полонені не можуть {0}.</MessageRitualRoleMustNotBePrisonerToSpectate>
+  <MessageRitualRoleMustHaveIdeoToSpectate>лише {0} можуть {1}.</MessageRitualRoleMustHaveIdeoToSpectate>
+  <MessageRitualRoleMustHaveIdeoToDoRole>лише {0} можуть обіймати роль {1}.</MessageRitualRoleMustHaveIdeoToDoRole>
+  <MessageRitualRoleMustBeColonist>має бути колоністом для ролі {0}.</MessageRitualRoleMustBeColonist>
+  <MessageRitualRoleMustBeFree>не має бути полоненим для ролі {0}.</MessageRitualRoleMustBeFree>
+  <MessageRitualWontAttendExtremeTemperature>{0_labelShort} не прийде через екстремальну температуру в зоні ритуалу.</MessageRitualWontAttendExtremeTemperature>
+  <MessageRitualRoleMustBeFreeColonist>має бути колоністом і не рабом для ролі {0}.</MessageRitualRoleMustBeFreeColonist>
+  <MessageRitualRoleMustHaveLargerBodySize>Для {0} потрібна тварина з мінімальним розміром тіла {1}.</MessageRitualRoleMustHaveLargerBodySize>
+  <MessageRitualPawnMentalState>{0_labelShort} перебуває в особливому психічному стані.</MessageRitualPawnMentalState>
+  <MessageRitualPawnIsAlreadyBelievingIdeo>{0_labelShort} уже {1}.</MessageRitualPawnIsAlreadyBelievingIdeo>
+  <MessageRitualCannotAssignAnyRoleFromSpectating>{0_labelShort} не може обіймати жодної іншої ролі, крім глядача.</MessageRitualCannotAssignAnyRoleFromSpectating>
+  <MessageRitualRoleMustNotBeImprisonedWildMan>{0} не може бути полоненим дикуном.</MessageRitualRoleMustNotBeImprisonedWildMan>
+  <MessageRitualRoleMustNotBeImprisoned>{0} має бути вільним.</MessageRitualRoleMustNotBeImprisoned>
+  <MessageRitualRoleCannotBeChild>{0} не може бути дитиною.</MessageRitualRoleCannotBeChild>
+  <MessageRitualRoleCannotBeBaby>{0} не може бути немовлям.</MessageRitualRoleCannotBeBaby>
+  <MessageRitualRoleBusy>{0} зайнятий.</MessageRitualRoleBusy>
+  <MessagePlayerMustSelectTile>Щоб продовжити, потрібно вибрати місцевість.</MessagePlayerMustSelectTile>
+  <CannotPlantThing>Неможливо посадити {0_labelShort}</CannotPlantThing>
+  <MessageWarningNotEnoughFertility>Потрібна родючіша земля.</MessageWarningNotEnoughFertility>
+  <CannotPlantExtremeTemp>Температура занадто екстремальна.</CannotPlantExtremeTemp>
+  <CannotPlantMissingTerrainTag>Рослини не можуть рости на цій місцевості.</CannotPlantMissingTerrainTag>
+  <BlockedBy>заблоковано {0_label}.</BlockedBy>
+  <AdjacentSowBlocker>Не можна садити поруч із {0_label}.</AdjacentSowBlocker>
+  <TooCloseToOtherPlant>Занадто близько до {0_label}.</TooCloseToOtherPlant>
+  <TooCloseToOtherSeedPlantCell>Занадто близько до місця садіння {0}.</TooCloseToOtherSeedPlantCell>
+  <MessageCannotBePlacedOn>Не можна розмістити на {0}.</MessageCannotBePlacedOn>
+  <MessageWarningCutImportantPlant>Увага: {0} позначено на вирубку.</MessageWarningCutImportantPlant>
+  <MessageIncapableOfManipulation>{0_labelShort} нездатний до маніпуляцій.</MessageIncapableOfManipulation>
+  <MessageActivationCanceled>Активацію {0_labelShort} скасовано</MessageActivationCanceled>
+  <NothingAvailableInCategory>У цій категорії зараз нічого не можна побудувати</NothingAvailableInCategory>
+  <SettingsLinkedFor>Налаштування зберігання пов'язано для {0} будівель.</SettingsLinkedFor>
+  <SettingsLinkedForSingular>Налаштування зберігання пов'язано для 1 будівлі.</SettingsLinkedForSingular>
+  <SettingsUnlinkedFor>Налаштування зберігання відв'язано для {0} будівель.</SettingsUnlinkedFor>
+  <SettingsUnlinkedForSingular>Налаштування зберігання відв'язано для 1 будівлі.</SettingsUnlinkedForSingular>
+  <StorageSettingsCopiedToClipboard>Налаштування зберігання скопійовано в буфер обміну.</StorageSettingsCopiedToClipboard>
+  <StorageSettingsPastedFromClipboard>Налаштування зберігання вставлено з буфера обміну.</StorageSettingsPastedFromClipboard>
+  <MessageBuildingRequiresAdjacentWalls>{0_label} потребує сусідніх стін для роботи.</MessageBuildingRequiresAdjacentWalls>
+  <MessageLodgersCantFarskip>Неможливо стрибнути: біженець</MessageLodgersCantFarskip>
+  <MessageHackerLockedOut>Злам {HACKER_nameDef} виявлено. {HACKER_pronoun} заблоковано на {DURATION}.</MessageHackerLockedOut>
+  <MessageHackerLockedOutPermanently>Злам {HACKER_nameDef} виявлено. {HACKER_pronoun} заблоковано назавжди.</MessageHackerLockedOutPermanently>
+  <MessageHackableUnlocked>{0_labelShort} знову можна зламати.</MessageHackableUnlocked>
+  <ShuttleCannotLand>Шатл не може тут приземлитися</ShuttleCannotLand>
+  <MessageShuttleArrived>Шатл прибув.</MessageShuttleArrived>
+  <MessageGroundPenetratingScannerNoBedrock>Увага: {THING_labelCap} не працюватиме в цьому біомі</MessageGroundPenetratingScannerNoBedrock>
+</LanguageData>
