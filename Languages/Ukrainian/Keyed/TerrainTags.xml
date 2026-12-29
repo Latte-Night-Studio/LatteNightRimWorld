@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TerrainTagWater>вода й болото</TerrainTagWater>
+  <TerrainTagRiver>річка</TerrainTagRiver>
+  <TerrainTagOcean>океан</TerrainTagOcean>
+  <TerrainTagIce>лід</TerrainTagIce>
+  <TerrainTagFineFloor>оброблена підлога</TerrainTagFineFloor>
+  <TerrainTagSoil>ґрунт</TerrainTagSoil>
+  <TerrainTagRoad>дорога</TerrainTagRoad>
+  <TerrainTagFloor>підлога</TerrainTagFloor>
+  <TerrainTagSubstructure>субструктура</TerrainTagSubstructure>
+  <TerrainTagInsect>комахи</TerrainTagInsect>
+</LanguageData>

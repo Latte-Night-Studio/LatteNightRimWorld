@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BorealForest.label>бореальний ліс</BorealForest.label>
+  <BorealForest.description>Ліси хвойних дерев. Попри суворі зими, бореальні ліси підтримують різноманітну популяцію дрібних і великих тварин, а літо тут тепле.</BorealForest.description>
+  <ColdBog.label>холодне болото</ColdBog.label>
+  <ColdBog.description>Вологі угіддя, рясно вкриті деревами й лозами. Значна частина тутешньої багнистої землі не витримує важких споруд, а пересуватися повільно через густу рослинність. Хвороби ендемічні в цій щільній, вологій екосистемі.</ColdBog.description>
+  <IceSheet.label>крижана рівнина</IceSheet.label>
+  <IceSheet.description>Крижані щити завтовшки в кілометри. Тут немає ґрунту, щоб рослини могли рости. Єдині тварини тут — ті, що мігрують кудись інде, або безнадійно заблукали.</IceSheet.description>
+  <IceSheet.settleWarning>Крижана рівнина вкрай непридатна для життя. Тут немає ґрунту для рослин і майже немає тваринного життя. Довгострокове виживання — справжній виклик.</IceSheet.settleWarning>
+  <SeaIce.label>морський лід</SeaIce.label>
+  <SeaIce.description>Вічні крижані щити, що плавають на воді. Тут немає ґрунту для рослин, немає мінералів для видобутку й майже немає тваринного життя.</SeaIce.description>
+  <SeaIce.settleWarning>Морський лід украй непридатний для життя. Тут немає ґрунту для рослин і майже немає тваринного життя. Довгострокове виживання — справжній виклик.</SeaIce.settleWarning>
+  <Tundra.label>тундра</Tundra.label>
+  <Tundra.description>Ці переважно замерзлі рівнини майже без дерев і з мізерною рослинністю. Тут є кілька дрібних тварин, а також великі стада міграційних копитних і їхні хижаки.</Tundra.description>
+  <Underground.label>підземелля</Underground.label>
+  <Underground.description>Темний простір взаємопов'язаних печер і тунелів.</Underground.description>
+  <TemperateForest.label>помірний ліс</TemperateForest.label>
+  <TemperateForest.description>Ліси листяних дерев, перемішані з родючими галявинами. Багато видів тварин рухаються поміж деревами й рівнинами.</TemperateForest.description>
+  <TemperateSwamp.label>помірне болото</TemperateSwamp.label>
+  <TemperateSwamp.description>Вологі угіддя, задушені рослинністю й хворобами. Густі зарості ускладнюють пересування, а розчищення ділянок під будівництво триває довго. Значна частина місцевості надто багниста для важких споруд.</TemperateSwamp.description>
+  <TropicalRainforest.label>тропічні джунглі</TropicalRainforest.label>
+  <TropicalRainforest.description>Густі вологі джунглі, сповнені тваринного життя й уражені хворобами. Попри візуальну красу, це вкрай небезпечний біом. Задушливі зарості, агресивні тварини й постійні хвороби — ось чому деякі дослідники називають його «зеленим пеклом».</TropicalRainforest.description>
+  <TropicalSwamp.label>тропічне болото</TropicalSwamp.label>
+  <TropicalSwamp.description>Заросле рослинами, задушливе болото, що кишить паразитами й патогенами. Значна частина землі надто багниста для будівництва. Важке пересування, агресивні тварини й шалені хвороби роблять життя тут кошмаром.</TropicalSwamp.description>
+  <AridShrubland.label>сухі чагарники</AridShrubland.label>
+  <AridShrubland.description>Сухий регіон, але не настільки сухий, щоб стати справжньою пустелею. Відкриті рівнини з травою й кущами переходять у розсіяні гаї. Рослини витривалі, а щільність тварин помірна, але орної землі знайти важко.</AridShrubland.description>
+  <Desert.label>пустеля</Desert.label>
+  <Desert.description>Дуже сухий край, що підтримує мало життя. Тут дуже мало орної землі, а тваринне життя рідкісне. Пустелі можуть бути спекотними або досить холодними.</Desert.description>
+  <ExtremeDesert.label>надзвичайна пустеля</ExtremeDesert.label>
+  <ExtremeDesert.description>Надзвичайно спекотний сухий край, позбавлений майже всього живого. Пекельна спека й майже повна відсутність орної землі роблять виживання тут дуже важким.</ExtremeDesert.description>
+  <ExtremeDesert.settleWarning>Пекельна спека й майже повна відсутність орної землі роблять виживання тут справжнім викликом.</ExtremeDesert.settleWarning>
+  <Lake.label>озеро</Lake.label>
+  <Lake.description>Велике озеро. Поруч із ним гарно жити. У ньому жити не так гарно.</Lake.description>
+  <Ocean.label>океан</Ocean.label>
+  <Ocean.description>Відкритий океан. Чудово для риби. Не так чудово для вас.</Ocean.description>
+</LanguageData>

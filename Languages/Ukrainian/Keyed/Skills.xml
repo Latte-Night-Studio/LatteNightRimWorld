@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Level>Рівень</Level>
+  <SkillLevel>рівень навички</SkillLevel>
+  <ProgressToNextLevel>Прогрес до наступного вивченого рівня</ProgressToNextLevel>
+  <Experience>Досвід</Experience>
+  <Passion>Зацікавленість</Passion>
+  <PassionNone>Без зацікавленості</PassionNone>
+  <PassionMinor>Зацікавленість</PassionMinor>
+  <PassionMajor>Палка зацікавленість</PassionMajor>
+  <LearningSpeed>Швидкість навчання</LearningSpeed>
+  <LearnedMaxToday>Вивчено максимум за сьогодні ({0}/{1}, подальше навчання множиться на {2})</LearnedMaxToday>
+  <ChildrenLearn>Діти вчаться навичкам, спостерігаючи за роботою дорослих і беручи уроки за навчальною партою.</ChildrenLearn>
+  <EffectsAtLevel>Ефекти на рівні {0}</EffectsAtLevel>
+  <SkillMax>МАКС</SkillMax>
+  <LearnedLevel>Вивчений рівень</LearnedLevel>
+  <NegativeLevelAdjustedToZero>Від'ємний рівень приведено до нуля.</NegativeLevelAdjustedToZero>
+  <LevelCappedAtMax>Рівень обмежено до {0}.</LevelCappedAtMax>
+  <GeneLabelWithDesc>ген {GENE_label}</GeneLabelWithDesc>
+  <TraitLabelWithDesc>риса характеру {TRAITLABEL}</TraitLabelWithDesc>
+  <Skill0>Ледве чув(-ла) про це</Skill0>
+  <Skill1>Цілковитий(-а) початківець</Skill1>
+  <Skill2>Початківець</Skill2>
+  <Skill3>Базове знайомство</Skill3>
+  <Skill4>Деяке знайомство</Skill4>
+  <Skill5>Помітне знайомство</Skill5>
+  <Skill6>Здібний(-а) аматор</Skill6>
+  <Skill7>Слабкий(-а) професіонал</Skill7>
+  <Skill8>Працевлаштовний(-а) професіонал</Skill8>
+  <Skill9>Ґрунтовний(-а) професіонал</Skill9>
+  <Skill10>Вправний(-а) професіонал</Skill10>
+  <Skill11>Дуже вправний(-а) професіонал</Skill11>
+  <Skill12>Експерт</Skill12>
+  <Skill13>Сильний(-а) експерт</Skill13>
+  <Skill14>Майстер</Skill14>
+  <Skill15>Сильний(-а) майстер</Skill15>
+  <Skill16>Майстер, відомий у регіоні</Skill16>
+  <Skill17>Майстер, що веде регіон</Skill17>
+  <Skill18>Майстер, відомий на планеті</Skill18>
+  <Skill19>Майстер, що веде планету</Skill19>
+  <Skill20>Легендарний(-а) майстер</Skill20>
+</LanguageData>

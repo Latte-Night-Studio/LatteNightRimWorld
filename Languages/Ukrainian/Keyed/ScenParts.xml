@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ScenarioTitle>Назва</ScenarioTitle>
+  <ScenPart_PlayerFaction>Вашою фракцією буде {0}.</ScenPart_PlayerFaction>
+  <ScenPart_StartWithPawn>Почати з 1 людиною.</ScenPart_StartWithPawn>
+  <ScenPart_StartWithPawns>Почати з {0} людьми.</ScenPart_StartWithPawns>
+  <ScenPart_StartWithPawns_OutOf>обрано з</ScenPart_StartWithPawns_OutOf>
+  <RandomPet>випадкова тварина</RandomPet>
+  <ScenPart_StartingResearchFinished>Почати з дослідженням: {0}</ScenPart_StartingResearchFinished>
+  <ScenPart_ArriveInDropPods>Прибути в скидальних капсулах.</ScenPart_ArriveInDropPods>
+  <ScenPart_StatFactor>Показник «{0}» буде всюди помножено на {1}.</ScenPart_StatFactor>
+  <ScenPart_SelectQuestDef>Вибрати</ScenPart_SelectQuestDef>
+  <ScenPart_PawnsHaveHediff>{0} мають шанс {1} почати з {2}.</ScenPart_PawnsHaveHediff>
+  <ConfigurableSeverity>тяжкість: {0}</ConfigurableSeverity>
+  <ScenPart_SetNeed>{0} мають шанс {1}, що їхню потребу «{2}» буде встановлено в межах від {3} до {4}.</ScenPart_SetNeed>
+  <ConfigurableLevel>рівень: {0}</ConfigurableLevel>
+  <ScenPart_PawnsHaveTrait>{0} мають шанс {1} почати з рисою характеру: {2}</ScenPart_PawnsHaveTrait>
+  <ScenPart_OnPawnDeathExplode>Персонажі й істоти вибухають після смерті ({0}, радіус {1}).</ScenPart_OnPawnDeathExplode>
+  <ScenPart_PawnsAreNaked>{0} мають шанс {1} почати голими.</ScenPart_PawnsAreNaked>
+  <ScenPart_StartingPawnAgeMin>Вашим людям буде щонайменше {0} років.</ScenPart_StartingPawnAgeMin>
+  <ScenPart_StartingPawnAgeMax>Вашим людям буде щонайбільше {0} років.</ScenPart_StartingPawnAgeMax>
+  <ScenPart_StartingPawnAgeRange>Вашим людям буде від {0} до {1} років.</ScenPart_StartingPawnAgeRange>
+  <ScenPart_StartWithSpecificColonists>Почати з: {0}.</ScenPart_StartWithSpecificColonists>
+  <PawnCount>{COUNT} {KINDLABEL}</PawnCount>
+  <ScenPart_Error>Один або кілька елементів цього сценарію не вдалося завантажити через відсутній модовий вміст.\n\nВи можете завантажити сценарій з усіма потрібними модами або завантажити його без відсутніх частин.</ScenPart_Error>
+  <ScenPart_StartWith>Почати з</ScenPart_StartWith>
+  <ScenPart_MapScatteredWith>Мапа всіяна</ScenPart_MapScatteredWith>
+  <ScenPart_PermaGameCondition>Постійні ігрові умови</ScenPart_PermaGameCondition>
+  <ScenPart_DisableIncident>Вимкнені події</ScenPart_DisableIncident>
+  <ScenPart_CreateIncident>Створена подія</ScenPart_CreateIncident>
+  <ScenPart_DisallowBuilding>Ніколи не можна будувати</ScenPart_DisallowBuilding>
+  <ScenPart_PlanetLayerTag>Мітка</ScenPart_PlanetLayerTag>
+  <ScenPart_PlanetLayerTag_Error>Потрібна унікальна мітка</ScenPart_PlanetLayerTag_Error>
+  <ScenPart_PlanetLayerSettings>Налаштування</ScenPart_PlanetLayerSettings>
+  <ScenPart_PlanetLayerSettings_UseDef>Використовувати визначення налаштувань</ScenPart_PlanetLayerSettings_UseDef>
+  <ScenPart_PlanetLayerSettings_SelectDef>Вибрати</ScenPart_PlanetLayerSettings_SelectDef>
+  <ScenPart_PlanetLayerSettings_Position>Позиція</ScenPart_PlanetLayerSettings_Position>
+  <ScenPart_PlanetLayerSettings_Radius>Радіус</ScenPart_PlanetLayerSettings_Radius>
+  <ScenPart_PlanetLayerSettings_UseSurfaceViewAngle>Використовувати кут огляду поверхні</ScenPart_PlanetLayerSettings_UseSurfaceViewAngle>
+  <ScenPart_PlanetLayerSettings_ViewAngle>Кут огляду</ScenPart_PlanetLayerSettings_ViewAngle>
+  <ScenPart_PlanetLayerSettings_ExtraCameraAltitude>Додаткова висота камери</ScenPart_PlanetLayerSettings_ExtraCameraAltitude>
+  <ScenPart_PlanetLayerSettings_Subdivisions>Підрозділи</ScenPart_PlanetLayerSettings_Subdivisions>
+  <ScenPart_PlanetLayerSettings_BackgroundOffset>Зміщення фонової камери</ScenPart_PlanetLayerSettings_BackgroundOffset>
+  <ScenPart_PlanetLayerSettings_BackgroundParallaxPerHundred>Фоновий паралакс на 100 клітинок</ScenPart_PlanetLayerSettings_BackgroundParallaxPerHundred>
+  <ScenPart_PlanetLayerConnections>З'єднання</ScenPart_PlanetLayerConnections>
+  <ScenPart_PlanetLayerConnections_Add>Додати з'єднання</ScenPart_PlanetLayerConnections_Add>
+  <ScenPart_PlanetLayerConnections_Zoom>Без масштабування</ScenPart_PlanetLayerConnections_Zoom>
+  <ScenPart_PlanetLayerConnections_ZoomIn>Наблизити</ScenPart_PlanetLayerConnections_ZoomIn>
+  <ScenPart_PlanetLayerConnections_ZoomOut>Віддалити</ScenPart_PlanetLayerConnections_ZoomOut>
+  <ScenPart_PlanetLayerConnections_Fuel>Витрата пального</ScenPart_PlanetLayerConnections_Fuel>
+  <ScenPart_ForcedMapPlanetLayer>Шар планети</ScenPart_ForcedMapPlanetLayer>
+</LanguageData>

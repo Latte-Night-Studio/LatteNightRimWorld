@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TabTerrain>Місцевість</TabTerrain>
+  <TabPlanet>Планета</TabPlanet>
+  <TabCaravanFeeding>Харчування</TabCaravanFeeding>
+  <TabCaravanSocial>Соціум</TabCaravanSocial>
+  <TabCaravanHealth>Здоров'я</TabCaravanHealth>
+  <TabCaravanNeeds>Потреби</TabCaravanNeeds>
+  <TabCaravanGear>Спорядження</TabCaravanGear>
+  <TabCaravanItems>Предмети</TabCaravanItems>
+  <AbandonSliderText>Покинути {{0}}x {0}</AbandonSliderText>
+  <ConfirmAbandonItemDialog>Ви справді хочете покинути {0}?\n\nПокинуті предмети зникають і ніколи не повертаються.</ConfirmAbandonItemDialog>
+  <AbandonTip>Покинути</AbandonTip>
+  <BanishTip>Вигнати</BanishTip>
+  <AbandonSpecificCountTip>Покинути певну кількість</AbandonSpecificCountTip>
+  <AbandonAllTip>Покинути (все)</AbandonAllTip>
+  <AbandonItemTipExtraText>Покинуті предмети зникають і ніколи не повертаються.</AbandonItemTipExtraText>
+  <BanishTipWillDie>{1_labelShort}, найімовірніше, загине.</BanishTipWillDie>
+  <CaravanColonists>Колоністи</CaravanColonists>
+  <CaravanPrisonersAndAnimals>Полонені й тварини</CaravanPrisonersAndAnimals>
+  <CaravanItems>Інвентар</CaravanItems>
+  <OpenSpecificTabButtonTip>Натисніть, щоб відкрити вкладку з докладнішою інформацією.</OpenSpecificTabButtonTip>
+  <CaravanPrisoners>Полонені</CaravanPrisoners>
+  <CaravanWeaponsAndApparel>Екіпіровані предмети</CaravanWeaponsAndApparel>
+  <NoneCapable>Ніхто не здатен</NoneCapable>
+  <GainingJoyBecauseCaravanNotMoving>Караван не рухається</GainingJoyBecauseCaravanNotMoving>
+  <DragToRearrange>Перетягніть, щоб змінити порядок.</DragToRearrange>
+  <AssignDrugPolicies>Призначити політики наркотиків</AssignDrugPolicies>
+  <BeCarriedIfSickTip>Чи мають інші члени каравану нести цю людину або тварину, коли вона хвора.\n\nЧлени каравану, яких несуть, можуть відпочивати навіть під час руху каравану, але сповільнюють його.</BeCarriedIfSickTip>
+  <PlanetSeed>Сід</PlanetSeed>
+  <PlanetCoverageShort>Покриття</PlanetCoverageShort>
+</LanguageData>

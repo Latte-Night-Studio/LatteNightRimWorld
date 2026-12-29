@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Forever.label>робити завжди</Forever.label>
+  <RepeatCount.label>робити X разів</RepeatCount.label>
+  <TargetCount.label>робити, доки не буде X</TargetCount.label>
+</LanguageData>

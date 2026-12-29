@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WorkTagNone>немає</WorkTagNone>
+  <WorkTagIntellectual>інтелектуальна праця</WorkTagIntellectual>
+  <WorkTagManualDumb>проста фізична праця</WorkTagManualDumb>
+  <WorkTagManualSkilled>кваліфікована фізична праця</WorkTagManualSkilled>
+  <WorkTagViolent>насильство</WorkTagViolent>
+  <WorkTagShooting>стрільба</WorkTagShooting>
+  <WorkTagCaring>догляд</WorkTagCaring>
+  <WorkTagSocial>соціальна взаємодія</WorkTagSocial>
+  <WorkTagAnimals>тварини</WorkTagAnimals>
+  <WorkTagArtistic>мистецтво</WorkTagArtistic>
+  <WorkTagCrafting>ремесло</WorkTagCrafting>
+  <WorkTagCooking>готування</WorkTagCooking>
+  <WorkTagFirefighting>гасіння пожеж</WorkTagFirefighting>
+  <WorkTagCleaning>прибирання</WorkTagCleaning>
+  <WorkTagHauling>перенесення</WorkTagHauling>
+  <WorkTagPlantWork>рослинництво</WorkTagPlantWork>
+  <WorkTagMining>гірництво</WorkTagMining>
+  <WorkTagHunting>полювання</WorkTagHunting>
+  <WorkTagConstructing>будівництво</WorkTagConstructing>
+  <WorkTagCommoner>проста робота</WorkTagCommoner>
+  <WorkTagAllWork>будь-яка робота</WorkTagAllWork>
+</LanguageData>
