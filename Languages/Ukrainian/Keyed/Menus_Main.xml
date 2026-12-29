@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Tutorial>Навчання</Tutorial>
+  <NewColony>Нова колонія</NewColony>
+  <BackToGame>Повернутися до гри</BackToGame>
+  <ReviewScenario>Переглянути сценарій</ReviewScenario>
+  <Save>Зберегти</Save>
+  <LoadGame>Завантажити гру</LoadGame>
+  <Options>Налаштування</Options>
+  <Mod>Мод</Mod>
+  <Mods>Моди</Mods>
+  <SaveTranslationReport>Зберегти звіт про переклад</SaveTranslationReport>
+  <GeneratingTranslationReport>Створення звіту про переклад</GeneratingTranslationReport>
+  <CleanupTranslationFiles>Очистити файли перекладу</CleanupTranslationFiles>
+  <TranslationFilesTKeyUpdate>Оновити файли перекладу (TKey)</TranslationFilesTKeyUpdate>
+  <CleaningTranslationFiles>Очищення файлів перекладу</CleaningTranslationFiles>
+  <DevQuickTest>Швидкий тест розробника</DevQuickTest>
+  <Credits>Титри</Credits>
+  <QuitToMainMenu>Вийти до головного меню</QuitToMainMenu>
+  <SaveAndQuitToMainMenu>Зберегти й вийти до меню</SaveAndQuitToMainMenu>
+  <QuitToOS>Вийти в систему</QuitToOS>
+  <SaveAndQuitToOS>Зберегти й вийти в систему</SaveAndQuitToOS>
+  <FictionPrimer>Посібник із художньої літератури</FictionPrimer>
+  <LudeonBlog>Блог Ludeon</LudeonBlog>
+  <Subreddit>Subreddit</Subreddit>
+  <OfficialWiki>Офіційна вікі</OfficialWiki>
+  <TynansX>X Тайнана</TynansX>
+  <TynansDesignBook>Книга Тайнана про дизайн</TynansDesignBook>
+  <HelpTranslate>Допомогти перекласти RimWorld</HelpTranslate>
+  <CreateWorld>Створити світ</CreateWorld>
+  <BuySoundtrack>Купити саундтрек</BuySoundtrack>
+  <BuySoundtrack_Classic>Саундтрек RimWorld</BuySoundtrack_Classic>
+  <BuySoundtrack_Royalty>Саундтрек RimWorld — Royalty</BuySoundtrack_Royalty>
+  <BuySoundtrack_Anomaly>Саундтрек RimWorld — Anomaly</BuySoundtrack_Anomaly>
+  <BuySoundtrack_Odyssey>Саундтрек RimWorld — Odyssey</BuySoundtrack_Odyssey>
+  <TranslationThanks>Усі переклади RimWorld створили фанати. Цей фанатський переклад створили такі чудові добровольці:\n\n{0}</TranslationThanks>
+  <TranslationHowToContribute>Ви теж можете долучитися. Натисніть нижче, щоб дізнатися більше (відкриється веббраузер).</TranslationHowToContribute>
+  <LearnMore>Дізнатися більше</LearnMore>
+  <DevBuildWarning>Увага: це нестабільна збірка для розробки. Це означає, що ми проводимо експерименти з дизайном і технічну розробку.\n\nДеякі речі навмисно тимчасово незбалансовані. Це класичний метод геймдизайну: ми навмисно заходимо занадто далеко зі зміною балансу, щоб краще зрозуміти його межі. Потім цю інформацію використовуємо, щоб визначити остаточні точки балансу.\n\nТакож будуть помилки, зокрема ті, що ламають гру. Сумісність збережень може будь-коли порушитися.\n\nЯкщо вас це влаштовує, дякуємо за тестування! Якщо ви не хочете бути учасником наших експериментів, грайте в останню стабільну версію.</DevBuildWarning>
+  <ReviewWorld>Переглянути світ</ReviewWorld>
+  <WorldGenerate>Згенерувати</WorldGenerate>
+  <WorldSaveAndFinish>Зберегти й завершити</WorldSaveAndFinish>
+  <ResetFactions>Скинути фракції</ResetFactions>
+  <PlanetCoverage>Покриття глобуса</PlanetCoverage>
+  <PlanetRainfall>Загальна кількість опадів</PlanetRainfall>
+  <PlanetTemperature>Загальна температура</PlanetTemperature>
+  <PlanetPopulation>Населення</PlanetPopulation>
+  <PlanetRainfall_Low>Низька</PlanetRainfall_Low>
+  <PlanetRainfall_Normal>Звичайна</PlanetRainfall_Normal>
+  <PlanetRainfall_High>Висока</PlanetRainfall_High>
+  <PlanetTemperature_Low>Низька</PlanetTemperature_Low>
+  <PlanetTemperature_Normal>Звичайна</PlanetTemperature_Normal>
+  <PlanetTemperature_High>Висока</PlanetTemperature_High>
+  <PlanetPopulation_Low>Рідкісне</PlanetPopulation_Low>
+  <PlanetPopulation_Normal>Звичайне</PlanetPopulation_Normal>
+  <PlanetPopulation_High>Щільне</PlanetPopulation_High>
+  <WorldSeed>Зерно</WorldSeed>
+  <RandomizeSeed>Випадкове зерно</RandomizeSeed>
+  <PlanetCoverageTip>Діаметр планети завжди однаковий, але оскільки вона набагато більша, ніж потрібно для гри, ми не генеруємо всю поверхню, бо це може тривати дуже довго. Це відсоток поверхні, який ви хочете згенерувати.</PlanetCoverageTip>
+  <WorldFactionsTab>Фракції</WorldFactionsTab>
+  <AdvancedSettings>Додаткові налаштування</AdvancedSettings>
+  <SelectWorld>Вибрати світ</SelectWorld>
+  <WorldChooseButton>Вибрати</WorldChooseButton>
+  <NoWorldsFilesFound>Файлів світів не знайдено. Спочатку створіть світ.</NoWorldsFilesFound>
+  <BuildNowAvailable>Тепер доступна версія {0}. Докладніше на ludeon.com.</BuildNowAvailable>
+  <BuildUpToDate>Це остання версія.</BuildUpToDate>
+  <ErrorGettingVersionInfo>Помилка отримання інформації про версію: {0}</ErrorGettingVersionInfo>
+  <LoadingVersionInfo>Завантаження інформації про версію...</LoadingVersionInfo>
+  <GenerateWorld>Згенерувати світ</GenerateWorld>
+  <OpenSteamWorkshop>Відкрити Steam Workshop</OpenSteamWorkshop>
+  <GetModsFromForum>Отримати моди з форуму</GetModsFromForum>
+  <OpenModsDataFolder>Відкрити теку даних модів</OpenModsDataFolder>
+  <ShowModsDataLocation>Показати розташування даних модів</ShowModsDataLocation>
+  <ConfirmDisableCoreMod>Ви впевнені, що хочете вимкнути основний мод? Гра взагалі не працюватиме, якщо у вас немає іншого мода, який замінює всю основну функціональність.\n\nПам'ятайте, інші моди можуть перевизначати defs в основному моді, використовуючи однаковий defName.</ConfirmDisableCoreMod>
+  <ConfirmDeleteMod>Ви впевнені, що хочете видалити весь вміст {0}?</ConfirmDeleteMod>
+  <ResolveModOrder>Автосортування модів</ResolveModOrder>
+  <SaveModChanges>Зберегти й застосувати зміни</SaveModChanges>
+  <DiscardModChanges>Зміни модів не збережено. Ви впевнені, що хочете продовжити?</DiscardModChanges>
+  <ModReorderConflict_MustLoadAfter>Не можна перемістити {0}: він має завантажуватися після {1}.</ModReorderConflict_MustLoadAfter>
+  <ModReorderConflict_MustLoadBefore>Не можна перемістити {0}: він має завантажуватися перед {1}.</ModReorderConflict_MustLoadBefore>
+  <Unsubscribe>Відписатися</Unsubscribe>
+  <ConfirmUnsubscribe>Ви впевнені, що хочете відписатися?</ConfirmUnsubscribe>
+  <ConfirmUnsubscribeFrom>Ви впевнені, що хочете відписатися від {0}?</ConfirmUnsubscribeFrom>
+  <ConfirmUnsubscribeFromMultiple>Ви впевнені, що хочете відписатися від:\n\n{0}</ConfirmUnsubscribeFromMultiple>
+  <Author>Автор</Author>
+  <Enabled>Увімкнено</Enabled>
+  <Disabled>Вимкнено</Disabled>
+  <Enable>Увімкнути</Enable>
+  <Disable>Вимкнути</Disable>
+  <GetMods>Отримати моди з...</GetMods>
+  <UnsubscribeMultiple>Відписатися від...</UnsubscribeMultiple>
+  <SaveLoadList>Зберегти / завантажити список...</SaveLoadList>
+  <SaveModList>Зберегти список модів</SaveModList>
+  <LoadModList>Завантажити список модів</LoadModList>
+  <AddedModsList>Додані моди</AddedModsList>
+  <MissingModsList>Відсутні моди</MissingModsList>
+  <SharedModsList>Спільні моди</SharedModsList>
+  <ModWebsite>Вебсайт</ModWebsite>
+  <ModFolder>Відкрити теку</ModFolder>
+  <ModOptions>Налаштування мода</ModOptions>
+  <FromWorkshop>Майстерня</FromWorkshop>
+  <FromForum>Форум</FromForum>
+  <MoreActions>Додатково...</MoreActions>
+  <AllSelectedMods>Усі вибрані моди</AllSelectedMods>
+  <AllDisabledMods>Усі вимкнені моди</AllDisabledMods>
+  <AllIncompatibleMods>Усі несумісні моди</AllIncompatibleMods>
+  <WorkshopPage>Сторінка майстерні</WorkshopPage>
+  <UploadToSteamWorkshop>Завантажити до Steam Workshop</UploadToSteamWorkshop>
+  <UpdateOnSteamWorkshop>Оновити в Steam Workshop</UpdateOnSteamWorkshop>
+  <UploadAlreadyInProgress>Завантаження вже триває.</UploadAlreadyInProgress>
+  <WorkshopSubmissionFailed>Не вдалося надіслати до майстерні.\n\nПричина: {0}</WorkshopSubmissionFailed>
+  <WorkshopUploadSucceeded>Успішно завантажено {0}.</WorkshopUploadSucceeded>
+  <Downloading>Завантаження</Downloading>
+  <WorkshopId>ID майстерні</WorkshopId>
+  <ModDisplayFulfilledRequirements>Показати виконані вимоги</ModDisplayFulfilledRequirements>
+  <ModClickToSelect>Натисніть, щоб вибрати.</ModClickToSelect>
+  <ModClickToGoToWebsite>Натисніть, щоб перейти на вебсайт.</ModClickToGoToWebsite>
+  <Source>Джерело</Source>
+  <ModTargetVersion>Версії гри</ModTargetVersion>
+  <ModVersion>Версія мода</ModVersion>
+  <ModPackageId>ID</ModPackageId>
+  <ModMustLoadBefore>Має завантажуватися перед: {0}.</ModMustLoadBefore>
+  <ModMustLoadAfter>Має завантажуватися після: {0}.</ModMustLoadAfter>
+  <ModDependsOn>Залежить від: {0}</ModDependsOn>
+  <ModIncompatibleWith>Несумісний із: {0}</ModIncompatibleWith>
+  <ModIncompatibleWithTip>Цей мод несумісний із: {0}.</ModIncompatibleWithTip>
+  <ModOrderingWarning>Цей мод завантажується в неправильному порядку щодо іншого мода. Скористайтеся кнопкою «автосортування» або змініть порядок модів вручну.</ModOrderingWarning>
+  <ModWithSameIdAlreadyActive>Інший активний мод використовує той самий ID: {0}.</ModWithSameIdAlreadyActive>
+  <ModCyclicDependency>Існує циклічна залежність модів, що починається з {0}.</ModCyclicDependency>
+  <ModUnsatisfiedDependency>Для роботи потрібні такі моди: {0}.</ModUnsatisfiedDependency>
+  <ModNotMadeForThisVersion>Цей мод створено не для цієї версії RimWorld, тож він, імовірно, працюватиме неправильно.</ModNotMadeForThisVersion>
+  <ModNotMadeForThisVersionShort>Цей мод не створено для цієї версії RimWorld.</ModNotMadeForThisVersionShort>
+  <ModNotMadeForThisVersion_Newer>Цей мод створено для новішої версії RimWorld, ніж ця, тож він, імовірно, працюватиме неправильно.</ModNotMadeForThisVersion_Newer>
+  <MessageModNeedsWellFormattedTargetVersion>Мод потребує належно відформатованої інформації про підтримувані версії в About.xml. Ось так: &lt;supportedVersions&gt;&lt;li&gt;{0}&lt;/li&gt;&lt;/supportedVersions&gt; — &lt;targetVersion&gt; застаріло. Перевірте журнал, щоб дізнатися більше.</MessageModNeedsWellFormattedTargetVersion>
+  <MessageModNeedsWellFormattedPackageId>Мод потребує унікального, належно відформатованого packageId в About.xml. Він має відповідати таким вимогам:\n\n  - Лише літери, цифри й крапки.\n  - Без пробілів.\n  - Принаймні одна крапка.\n  - Без повторюваних крапок поспіль, а також на початку чи в кінці.\n  - Не більше 60 символів.\n  - Не може містити слово «Ludeon».\n\nНаприклад:\n&lt;packageId&gt;AuthorName.ModName&lt;/packageId&gt;\n&lt;packageId&gt;AuthorName.ModName.Specific&lt;/packageId&gt;</MessageModNeedsWellFormattedPackageId>
+  <ModHadLoadFolderIssues>Цей мод має проблеми в LoadFolders.xml, які вам потрібно вирішити перед завантаженням:</ModHadLoadFolderIssues>
+  <ModLoadFolderDoesntExist>Тека {0}, указана для версії {1}, не існує.</ModLoadFolderDoesntExist>
+  <ModLoadFolderMalformedVersion>Неправильний формат рядка версії «{0}». Правильний формат — Major.Minor (наприклад, 1.1)</ModLoadFolderMalformedVersion>
+  <ModLoadFolderListEmpty>Список тек завантаження для версії {0} порожній.</ModLoadFolderListEmpty>
+  <ModLoadFolderRepeatingFolder>Версія {0} містить ту саму теку більше одного разу: {1}.</ModLoadFolderRepeatingFolder>
+  <ModLoadFolderOutOfOrder>Неправильний порядок версій: {0} має бути перед {1}.</ModLoadFolderOutOfOrder>
+  <ModLoadFolderOutOfOrderDefault>Неправильний порядок версій: «default» має бути визначено першим.</ModLoadFolderOutOfOrderDefault>
+  <ModLoadFolderDefaultDeprecated>Використання «default» у теках завантаження застаріло. Будь ласка, визначте теки для кожної версії за допомогою тегів &lt;v...&gt;.</ModLoadFolderDefaultDeprecated>
+  <ModLoadFolderDefinesUnsupportedGameVersion>Версію {0} визначено в теках завантаження, але її немає в «supportedVersions» у About.xml мода.</ModLoadFolderDefinesUnsupportedGameVersion>
+  <DragToReorder>Перетягніть, щоб змінити порядок</DragToReorder>
+  <ChooseScenario>Вибрати сценарій</ChooseScenario>
+  <ScenariosCustom>Власний</ScenariosCustom>
+  <ScenariosSteamWorkshop>Steam Workshop</ScenariosSteamWorkshop>
+  <ScenarioEditor>Редактор сценаріїв</ScenarioEditor>
+  <Delete>Видалити</Delete>
+  <Seed>зерно</Seed>
+  <Load>Завантажити</Load>
+  <EditMode>режим редагування</EditMode>
+  <Summary>Опис</Summary>
+  <AddPart>Додати частину</AddPart>
+  <TextFieldsMustBeFilled>Усі текстові поля мають бути заповнені.</TextFieldsMustBeFilled>
+  <ConfirmSteamWorkshopUpload>Ви впевнені, що хочете завантажити це до Steam Workshop?\n\nВи маєте погодитися з умовами обслуговування Steam Workshop. Повні умови тут:\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement</ConfirmSteamWorkshopUpload>
+  <ConfirmContentAuthor>Очевидно, ви маєте завантажувати лише вміст, який створили самі.\n\nВи створили цей вміст самостійно?</ConfirmContentAuthor>
+  <Incompatible>Несумісний</Incompatible>
+  <TagAsTranslation>Позначити як переклад</TagAsTranslation>
+  <UploadBuildAssetPack>Зібрати пакет ресурсів</UploadBuildAssetPack>
+  <UploadBuildAssetPackTip>Перед завантаженням пакує текстури та звуки в пакет ресурсів у кожній теці завантаження, щоб покращити швидкість завантаження й гри. Зніміть прапорець, щоб завантажити теку мода як є.</UploadBuildAssetPackTip>
+  <UploadSkipSourceTextures>Не завантажувати вихідні текстури</UploadSkipSourceTextures>
+  <UploadSkipSourceTexturesTip>Пропускає завантаження оригінальних файлів зображень і звуків, які були включені в пакети ресурсів. Залиште цей прапорець знятим, якщо вам потрібна сумісність із RimWorld 1.6 або старішими.</UploadSkipSourceTexturesTip>
+  <BakingModAssetPacks>Збирання пакетів ресурсів мода</BakingModAssetPacks>
+  <BakingModAssetPacksFor>Збирання пакетів ресурсів для {0}</BakingModAssetPacksFor>
+  <ModAssetPackBakeFailed>Не вдалося зібрати пакети ресурсів для {0}, мод не завантажено:</ModAssetPackBakeFailed>
+  <PreparingWorkshopUpload>Підготовка до завантаження</PreparingWorkshopUpload>
+  <WorkshopUploadStagingFailed>Не вдалося підготувати {0} до завантаження, мод не завантажено:</WorkshopUploadStagingFailed>
+  <TooMany>Занадто багато (макс. {0}): </TooMany>
+  <CanBeUpdatedOnWorkshop>Можна оновити в майстерні, оскільки ви автор.</CanBeUpdatedOnWorkshop>
+  <ScenarioChangedSavePrompt>Цей сценарій було відредаговано.\n\nХочете зберегти його перед продовженням?</ScenarioChangedSavePrompt>
+  <ChooseAIStoryteller>Вибрати ШІ-оповідача</ChooseAIStoryteller>
+  <HowStorytellersWork>ШІ-оповідач створює події, як-от набіги піратів, випадіння ресурсів чи напади тварин. Його вибір впливатиме на історію вашої колонії. Ви можете будь-коли змінити ці налаштування.</HowStorytellersWork>
+  <MustChooseDifficulty>Будь ласка, виберіть рівень складності.</MustChooseDifficulty>
+  <Difficulty>Складність</Difficulty>
+  <CommitmentMode>Режим зобов'язань</CommitmentMode>
+  <ReloadAnytimeMode>Режим перезавантаження будь-коли</ReloadAnytimeMode>
+  <MustChoosePermadeath>Будь ласка, виберіть режим зобов'язань або режим перезавантаження будь-коли.</MustChoosePermadeath>
+  <ReloadAnytimeModeInfo>Ви можете зберігати й завантажувати гру в будь-який момент.\n\nЦе хороший вибір, якщо ви ще вчитеся грати, якщо це пасує вашому стилю гри, якщо ви використовуєте моди, які можуть зламати гру, або якщо ви маєте намір дотримуватися режиму зобов'язань самі.</ReloadAnytimeModeInfo>
+  <PermadeathModeInfo>Ви можете зберігати лише під час виходу з гри.\n\nОскільки RimWorld — це генератор історій, навіть втрата всіх, крім однієї людини, не є кінцем гри — це частина історії. Гра створена так, щоб дозволяти відновлення після втрат.\n\nПроживання таких жахливих ситуацій створює історію з трагедією й тріумфом водночас. Саме так RimWorld задумано грати.\n\nНедарма Люк Скайвокер не виходив із гри й не перезавантажувався, коли вбили його родину — втрата й відновлення драматичні.</PermadeathModeInfo>
+  <CanChangeStorytellerSettingsDuringPlay>Оповідача й стиль гри можна змінювати будь-коли.</CanChangeStorytellerSettingsDuringPlay>
+  <DifficultyCustomSectionLabel>Власні налаштування стилю гри</DifficultyCustomSectionLabel>
+  <DifficultyReset>Установити стандартний стиль гри...</DifficultyReset>
+  <DifficultyThreatSection>Загрози</DifficultyThreatSection>
+  <Difficulty_ThreatScale_Label>Масштаб загроз</Difficulty_ThreatScale_Label>
+  <Difficulty_ThreatScale_Info>Регулює масштаб загроз, як-от набігів та інфікувань, і складність завдань.</Difficulty_ThreatScale_Info>
+  <Difficulty_AllowBigThreats_Label>Великі загрози</Difficulty_AllowBigThreats_Label>
+  <Difficulty_AllowBigThreats_Info>Дозволяти великі загрози, як-от набіги, інфікування, зграї мисливців, уламки механоїдських кораблів та інші.</Difficulty_AllowBigThreats_Info>
+  <Difficulty_AllowViolentQuests_Label>Загрози в завданнях</Difficulty_AllowViolentQuests_Label>
+  <Difficulty_AllowViolentQuests_Info>Дозволяти завдання з насильницькими загрозами й випробуваннями. Якщо вимкнено, завдання буде змінено на ненасильницькі.</Difficulty_AllowViolentQuests_Info>
+  <Difficulty_AllowIntroThreats_Label>Початкові загрози</Difficulty_AllowIntroThreats_Label>
+  <Difficulty_AllowIntroThreats_Info>Увімкнути фіксовані початкові загрози, що з'являються незабаром після початку гри.</Difficulty_AllowIntroThreats_Info>
+  <Difficulty_PredatorsHuntHumanlikes_Label>Хижаки полюють на людей</Difficulty_PredatorsHuntHumanlikes_Label>
+  <Difficulty_PredatorsHuntHumanlikes_Info>Дозволяти диким хижакам полювати на людей.</Difficulty_PredatorsHuntHumanlikes_Info>
+  <Difficulty_AllowExtremeWeatherIncidents_Label>Екстремальна погода</Difficulty_AllowExtremeWeatherIncidents_Label>
+  <Difficulty_AllowExtremeWeatherIncidents_Info>Дозволяти інциденти екстремальної погоди, як-от токсичні опади, вулканічні зими й спалахи блискавок.</Difficulty_AllowExtremeWeatherIncidents_Info>
+  <DifficultyEconomySection>Економіка</DifficultyEconomySection>
+  <Difficulty_TradePriceFactorLoss_Label>Невигідні ціни торгівлі</Difficulty_TradePriceFactorLoss_Label>
+  <Difficulty_TradePriceFactorLoss_Info>Під час торгівлі ціни купівлі підвищуються, а ціни продажу знижуються на цю величину.</Difficulty_TradePriceFactorLoss_Info>
+  <Difficulty_CropYieldFactor_Label>Врожайність</Difficulty_CropYieldFactor_Label>
+  <Difficulty_CropYieldFactor_Info>Регулює кількість матеріалів, отриманих під час збору врожаю з рослин і культур. Це включає збір врожаю з рослин і рубання дерев.</Difficulty_CropYieldFactor_Info>
+  <Difficulty_MineYieldFactor_Label>Видобуток</Difficulty_MineYieldFactor_Label>
+  <Difficulty_MineYieldFactor_Info>Регулює кількість матеріалів, отриманих під час гірництва.</Difficulty_MineYieldFactor_Info>
+  <Difficulty_ButcherYieldFactor_Label>Вихід під час обробки</Difficulty_ButcherYieldFactor_Label>
+  <Difficulty_ButcherYieldFactor_Info>Регулює кількість матеріалів, отриманих під час обробки туш. Це включає м'ясо, шкіру та вихід від розбирання механоїдів.</Difficulty_ButcherYieldFactor_Info>
+  <Difficulty_ResearchSpeedFactor_Label>Швидкість досліджень</Difficulty_ResearchSpeedFactor_Label>
+  <Difficulty_ResearchSpeedFactor_Info>Регулює швидкість досліджень.</Difficulty_ResearchSpeedFactor_Info>
+  <Difficulty_QuestRewardValueFactor_Label>Винагороди за завдання</Difficulty_QuestRewardValueFactor_Label>
+  <Difficulty_QuestRewardValueFactor_Info>Регулює цінність винагород за завдання.\n\nПримітка: цінність винагороди також автоматично масштабується відповідно до масштабу загроз. Якщо ви зміните це налаштування, то додасте ще один множник.</Difficulty_QuestRewardValueFactor_Info>
+  <Difficulty_RaidLootPointsFactor_Label>Здобич із набігів</Difficulty_RaidLootPointsFactor_Label>
+  <Difficulty_RaidLootPointsFactor_Info>Регулює цінність здобичі, яку несуть рейдери.\n\nПримітка: цінність здобичі з набігів також автоматично масштабується відповідно до масштабу загроз. Якщо ви зміните це налаштування, то додасте ще один множник.</Difficulty_RaidLootPointsFactor_Info>
+  <Difficulty_MaintenanceCostFactor_Label>Вартість переозброєння турелей</Difficulty_MaintenanceCostFactor_Label>
+  <Difficulty_MaintenanceCostFactor_Info>Регулює вартість переозброєння турелей.</Difficulty_MaintenanceCostFactor_Info>
+  <Difficulty_ScariaRotChance_Label>Шанс гниття від сказу</Difficulty_ScariaRotChance_Label>
+  <Difficulty_ScariaRotChance_Info>Імовірність того, що труп одразу згниє після смерті, якщо істота хворіла на сказ.\n\nПримітка: стандартні налаштування розраховані так, щоб точно збалансувати збільшення кількості тварин на вищих складностях, тож усі гравці отримують однакову кількість м'яса.</Difficulty_ScariaRotChance_Info>
+  <Difficulty_EnemyDeathOnDownedChanceFactor_Label>Смерть ворога після падіння</Difficulty_EnemyDeathOnDownedChanceFactor_Label>
+  <Difficulty_EnemyDeathOnDownedChanceFactor_Info>Регулює додатковий шанс, що ворог одразу помре, коли впаде. Це впливає на шанси взяти полонених, а отже, й на темпи зростання населення колонії.</Difficulty_EnemyDeathOnDownedChanceFactor_Info>
+  <DifficultyGeneralSection>Загальне</DifficultyGeneralSection>
+  <Difficulty_ColonistMoodOffset_Label>Настрій колоністів</Difficulty_ColonistMoodOffset_Label>
+  <Difficulty_ColonistMoodOffset_Info>Постійний зсув настрою, що застосовується до кожного колоніста й полоненого. Базовий настрій колоністів — 50%.</Difficulty_ColonistMoodOffset_Info>
+  <Difficulty_FoodPoisonChanceFactor_Label>Шанс харчового отруєння</Difficulty_FoodPoisonChanceFactor_Label>
+  <Difficulty_FoodPoisonChanceFactor_Info>Регулює шанс, що людина отруїться їжею з потенційно зіпсованої страви.</Difficulty_FoodPoisonChanceFactor_Info>
+  <Difficulty_ManhunterChanceOnDamageFactor_Label>Шанс помсти тварини</Difficulty_ManhunterChanceOnDamageFactor_Label>
+  <Difficulty_ManhunterChanceOnDamageFactor_Info>Регулює шанс, що поранення дикої тварини змусить її напасти.</Difficulty_ManhunterChanceOnDamageFactor_Info>
+  <Difficulty_FriendlyFireChanceFactor_Label>Вогонь по своїх</Difficulty_FriendlyFireChanceFactor_Label>
+  <Difficulty_FriendlyFireChanceFactor_Info>Регулює шанс вогню по своїх.\n\nПримітка: це налаштування впливає лише на прямі постріли, які мали влучити в ціль. Воно не запобігає шкоді від вибухів або від пострілів, які мали промахнутися.</Difficulty_FriendlyFireChanceFactor_Info>
+  <Difficulty_AllowInstantKillChance_Label>Миттєва смерть колоністів</Difficulty_AllowInstantKillChance_Label>
+  <Difficulty_AllowInstantKillChance_Info>Регулює шанс, що колоніст може миттєво померти внаслідок атаки. Вхідну шкоду буде скориговано так, щоб колоніст натомість упав.\n\nЦе запобігає лише деяким видам миттєвої смерті — колоністи все ще можуть упасти й стікати кров'ю, загинути від вогню, вибухів, хвороб тощо.</Difficulty_AllowInstantKillChance_Info>
+  <Difficulty_PlayerPawnInfectionChanceFactor_Label>Шанс інфекції</Difficulty_PlayerPawnInfectionChanceFactor_Label>
+  <Difficulty_PlayerPawnInfectionChanceFactor_Info>Регулює шанс, що рана інфікується.</Difficulty_PlayerPawnInfectionChanceFactor_Info>
+  <Difficulty_DiseaseIntervalFactor_Inverted_Label>Частота хвороб</Difficulty_DiseaseIntervalFactor_Inverted_Label>
+  <Difficulty_DiseaseIntervalFactor_Inverted_Info>Регулює частоту випадкових подій із хворобами.</Difficulty_DiseaseIntervalFactor_Inverted_Info>
+  <Difficulty_EnemyReproductionRateFactor_Label>Швидкість розмноження комах</Difficulty_EnemyReproductionRateFactor_Label>
+  <Difficulty_EnemyReproductionRateFactor_Info>Регулює швидкість, із якою наявні гнізда комах породжують нових комах. Нижчі значення означають більше часу між появами комах.\n\nЦе не впливає на те, чи можуть траплятися інфікування, — лише на швидкість, із якою активні гнізда виробляють комах.</Difficulty_EnemyReproductionRateFactor_Info>
+  <Difficulty_DeepDrillInfestationChanceFactor_Label>Інфікування під час глибокого буріння</Difficulty_DeepDrillInfestationChanceFactor_Label>
+  <Difficulty_DeepDrillInfestationChanceFactor_Info>Регулює шанс, що глибоке буріння спричинить інфікування.</Difficulty_DeepDrillInfestationChanceFactor_Info>
+  <Difficulty_PeacefulTemples_Inverted_Label>Стародавні загрози під час генерації мапи</Difficulty_PeacefulTemples_Inverted_Label>
+  <Difficulty_PeacefulTemples_Inverted_Info>Стародавні споруди можуть містити небезпечні загрози.</Difficulty_PeacefulTemples_Inverted_Info>
+  <Difficulty_AllowCaveHives_Label>Природні гнізда під час генерації мапи</Difficulty_AllowCaveHives_Label>
+  <Difficulty_AllowCaveHives_Info>У природних печерах можуть з'являтися дрімотні гнізда комах.\n\nЦе налаштування стосується лише генерації мапи й не впливає на активних комах, які можуть прокопатися під час гри.</Difficulty_AllowCaveHives_Info>
+  <Difficulty_UnwaveringPrisoners_Label>Додавати незламних полонених</Difficulty_UnwaveringPrisoners_Label>
+  <Difficulty_UnwaveringPrisoners_Info>Ця опція додає в гру додаткових полонених, яких не можна завербувати через непохитну відданість.\n\nНезламних полонених додають понад звичайних, тож вимкнення цієї опції не дасть більше полонених, яких можна завербувати, — вона просто прибирає незламних.\n\nНезламних полонених усе ще можна звільнити для дипломатичних переваг, продати, поневолити, пустити на органи чи якось інакше використати. Загалом вони дають більше варіантів і ресурсів, роблячи гру трохи багатшою та легшою.</Difficulty_UnwaveringPrisoners_Info>
+  <Difficulty_NomadicMineableResourcesFactor_Label>Родовища для кочових колоній</Difficulty_NomadicMineableResourcesFactor_Label>
+  <Difficulty_NomadicMineableResourcesFactor_Info>Регулює, скільки видобувних ресурсів генерується на мапах після вашої першої.\n\nПримітка: на мапі вашої першої колонії завжди буде стандартна кількість ресурсів.</Difficulty_NomadicMineableResourcesFactor_Info>
+  <DifficultyPlayerToolsSection>Інструменти гравця</DifficultyPlayerToolsSection>
+  <Difficulty_AllowTraps_Label>Гравець може будувати пастки</Difficulty_AllowTraps_Label>
+  <Difficulty_AllowTraps_Info>Гравець може будувати пастки, як-от шипові пастки й СВУ-пастки.</Difficulty_AllowTraps_Info>
+  <Difficulty_AllowTurrets_Label>Гравець може будувати турелі</Difficulty_AllowTurrets_Label>
+  <Difficulty_AllowTurrets_Info>Гравець може будувати стаціонарні турелі, як-от мінітурелі, автоматичні гармати й уранові гармати.\n\nВи все ще можете використовувати захоплені турелі, навіть якщо цю опцію вимкнено.</Difficulty_AllowTurrets_Info>
+  <Difficulty_AllowMortars_Label>Гравець може будувати міномети</Difficulty_AllowMortars_Label>
+  <Difficulty_AllowMortars_Info>Гравець може будувати міномети.\n\nВи все ще можете використовувати захоплені міномети, навіть якщо цю опцію вимкнено.</Difficulty_AllowMortars_Info>
+  <Difficulty_ClassicMortars_Label>Класичні міномети</Difficulty_ClassicMortars_Label>
+  <Difficulty_ClassicMortars_Info>Міномети не потребуватимуть посилених стволів для будівництва чи перезарядження й збалансовані з урахуванням цієї простоти доступу.</Difficulty_ClassicMortars_Info>
+  <DifficultyAdaptationSection>Адаптація</DifficultyAdaptationSection>
+  <Difficulty_AdaptationGrowthRateFactorOverZero_Label>Швидкість зростання адаптації</Difficulty_AdaptationGrowthRateFactorOverZero_Label>
+  <Difficulty_AdaptationGrowthRateFactorOverZero_Info>Адаптація означає, що оповідач робить гру складнішою, коли у вас усе добре. Показник адаптації зростає з часом і знижується, коли ви зазнаєте втрат.\n\nЦе налаштування регулює, як швидко показник адаптації зростає з часом.</Difficulty_AdaptationGrowthRateFactorOverZero_Info>
+  <Difficulty_AdaptationEffectFactor_Label>Вплив адаптації</Difficulty_AdaptationEffectFactor_Label>
+  <Difficulty_AdaptationEffectFactor_Info>Адаптація означає, що оповідач робить гру складнішою, коли у вас усе добре. Показник адаптації зростає з часом і знижується, коли ви зазнаєте втрат.\n\nЦе налаштування регулює, наскільки показник адаптації впливає на складність.</Difficulty_AdaptationEffectFactor_Info>
+  <Difficulty_FixedWealthMode_Label>Режим прогресу без залежності від багатства</Difficulty_FixedWealthMode_Label>
+  <Difficulty_FixedWealthMode_Info>Грайте в режимі прогресу без залежності від багатства.\n\nУ звичайному режимі оповідач масштабує загрози залежно від кількості колоністів, багатства гравця та багатьох інших чинників. Режим без залежності від багатства прибирає чинник багатства й замінює його фіксованою кривою прогресу залежно від часу. Час відраховується від заснування кожної колонії.\n\nЦе рекомендовано лише тим, хто шукає суто випробування майстерності. У режимі без залежності від багатства відновитися після серйозних втрат може бути майже неможливо, якщо ви не заснуєте нове поселення. Також можна занадто далеко вирватися вперед за кривою й відчути, що гра стала занадто легкою.</Difficulty_FixedWealthMode_Info>
+  <Difficulty_FixedWealthTimeFactor_Label>Років до максимальної загрози</Difficulty_FixedWealthTimeFactor_Label>
+  <Difficulty_FixedWealthTimeFactor_Info>Кількість ігрових років, за які режим без залежності від багатства сягає максимального рівня загрози.\n\nЗауважте, що оповідач усе одно масштабуватиме загрози залежно від кількості колоністів та багатьох інших чинників.</Difficulty_FixedWealthTimeFactor_Info>
+  <DifficultyIdeologySection>Ідеологія</DifficultyIdeologySection>
+  <Difficulty_LowPopConversionBoost_Label>Підсилення навернення за малої кількості</Difficulty_LowPopConversionBoost_Label>
+  <Difficulty_LowPopConversionBoost_Info>Якщо у гравця лише один колоніст початкової ідеології, шанс навернення до цієї ідеології множиться на цю величину. Вплив спроб навернути його ділиться на цю величину.\n\nЯкщо у гравця два колоністи початкової ідеології, ефект вдвічі менший.\n\nЯкщо у гравця три або більше колоністів початкової ідеології, це не має жодного ефекту.</Difficulty_LowPopConversionBoost_Info>
+  <SelectStartingSite>Вибрати стартову місцевість</SelectStartingSite>
+  <SelectRandomSite>Вибрати випадкову місцевість</SelectRandomSite>
+  <SelectSite>Вибрати місцевість</SelectSite>
+  <MustSelectStartingSite>Будь ласка, виберіть місцевість.</MustSelectStartingSite>
+  <CannotLandBiome>Ви не можете висадитися в цьому біомі: {0}</CannotLandBiome>
+  <BiomeNotImplemented>Біом не реалізовано</BiomeNotImplemented>
+  <CannotLandImpassableMountains>Ви не можете висадитися на непрохідних горах.</CannotLandImpassableMountains>
+  <BaseAlreadyThere>У {0} уже є база там.</BaseAlreadyThere>
+  <YourBaseAlreadyThere>У вас уже є база там.</YourBaseAlreadyThere>
+  <TileOccupied>Ця клітинка зайнята.</TileOccupied>
+  <FactionBaseAdjacent>Поселення не можуть бути безпосередньо поруч одне з одним.</FactionBaseAdjacent>
+  <Biome>Біом</Biome>
+  <Terrain>Місцевість</Terrain>
+  <Road>Дорога</Road>
+  <River>Річка</River>
+  <Elevation>Висота</Elevation>
+  <TileMutators>Особливості</TileMutators>
+  <Fertility>Родючість</Fertility>
+  <FertilityLower>родючість</FertilityLower>
+  <AvgTemp>Середня температура</AvgTemp>
+  <Rainfall>Опади</Rainfall>
+  <SpecialFeatures>Особливі риси</SpecialFeatures>
+  <HasCoast0>північне узбережжя</HasCoast0>
+  <HasCoast1>східне узбережжя</HasCoast1>
+  <HasCoast2>південне узбережжя</HasCoast2>
+  <HasCoast3>західне узбережжя</HasCoast3>
+  <HasCaves>печери</HasCaves>
+  <FactionBase>База фракції</FactionBase>
+  <StoneTypesHere>Типи каменю</StoneTypesHere>
+  <TimeZone>Часовий пояс</TimeZone>
+  <MovementDifficulty>Складність пересування</MovementDifficulty>
+  <AnimalsCanGrazeNow>Тварини можуть пастися зараз</AnimalsCanGrazeNow>
+  <AverageDiseaseFrequency>Середня частота хвороб</AverageDiseaseFrequency>
+  <PerYear>на рік</PerYear>
+  <Forageability>Кормова здатність</Forageability>
+  <ConfirmRequiredWorkTypeDisabledForEveryone>Жодна з вибраних людей не може виконувати такі роботи:\n\n{0}\n\nЦе може зробити гру складнішою, ніж зазвичай. Ви впевнені, що хочете продовжити?</ConfirmRequiredWorkTypeDisabledForEveryone>
+  <TemperatureLower>температура</TemperatureLower>
+  <LightLower>освітлення</LightLower>
+  <CreateCharacters>Створити персонажів</CreateCharacters>
+  <FirstNameDesc>Ім'я персонажа.\n\nВідображається лише в певних меню.</FirstNameDesc>
+  <ShortIdentifierDesc>Короткий ідентифікатор персонажа.\n\nВідображається завжди. Це може бути ім'я або прізвище, або цілком окреме прізвисько.</ShortIdentifierDesc>
+  <LastNameDesc>Прізвище персонажа.\n\nВідображається лише в певних меню.</LastNameDesc>
+  <Randomize>Випадково</Randomize>
+  <AgeIndicator>вік {0}</AgeIndicator>
+  <PawnSummary>{PAWN_race}, вік {PAWN_ageFull}</PawnSummary>
+  <PawnSummaryWithGender>{PAWN_gender} {PAWN_race}, вік {PAWN_ageFull}</PawnSummaryWithGender>
+  <Backstory>Передісторія</Backstory>
+  <IncapableOf>Не здатний до</IncapableOf>
+  <Abilities>Здібності</Abilities>
+  <IncapableOfTooltipHediff>Спричинено</IncapableOfTooltipHediff>
+  <IncapableOfTooltipWorkTypes>Вимкнені типи робіт:</IncapableOfTooltipWorkTypes>
+  <IncapableOfTooltipBackstory>Спричинено передісторією</IncapableOfTooltipBackstory>
+  <IncapableOfTooltipTitle>Спричинено титулом</IncapableOfTooltipTitle>
+  <IncapableOfTooltipTrait>Спричинено рисою</IncapableOfTooltipTrait>
+  <IncapableOfTooltipQuest>Спричинено статусом завдання</IncapableOfTooltipQuest>
+  <IncapableOfTooltipRole>Спричинено роллю</IncapableOfTooltipRole>
+  <IncapableOfTooltipGene>Спричинено геном</IncapableOfTooltipGene>
+  <IncapableOfTooltipMutant>Спричинено</IncapableOfTooltipMutant>
+  <Traits>Риси</Traits>
+  <PermanentMoodEffect>Постійний вплив на настрій</PermanentMoodEffect>
+  <Skills>Навички</Skills>
+  <NoneLower>немає</NoneLower>
+  <Adulthood>Доросле життя</Adulthood>
+  <Childhood>Дитинство</Childhood>
+  <Male>чоловіча</Male>
+  <Female>жіноча</Female>
+  <MaleAndFemale>чоловіча та жіноча</MaleAndFemale>
+  <MaleAnimal>самець</MaleAnimal>
+  <FemaleAnimal>самиця</FemaleAnimal>
+  <Pain>Біль</Pain>
+  <Health>Здоров'я</Health>
+  <Relations>Стосунки</Relations>
+  <Possessions>Майно</Possessions>
+  <TeamSkills>Навички загону</TeamSkills>
+  <StartingPawnsSelected>Вибрано</StartingPawnsSelected>
+  <StartingPawnsLeftBehind>Залишено</StartingPawnsLeftBehind>
+  <GuiltyDesc>Цю людину вважають винною. Іншим буде байдуже, якщо ви виженете, стратите її або заарештуєте.\n\nВинуватість спливе через</GuiltyDesc>
+  <Start>Почати</Start>
+  <Advanced>Додатково</Advanced>
+  <Next>Далі</Next>
+  <Back>Назад</Back>
+  <ShowMaterials>Змінити матеріал...</ShowMaterials>
+  <Gameplay>Ігровий процес</Gameplay>
+  <ConfirmQuit>Справді вийти? Ви втратите незбережений прогрес.</ConfirmQuit>
+  <EveryoneNeedsValidName>Кожна людина має мати дійсне ім'я.</EveryoneNeedsValidName>
+  <RequiredWorkTypeDisabledForEveryone>Жодна з вибраних людей не може виконувати такі роботи</RequiredWorkTypeDisabledForEveryone>
+  <Quit>Вийти</Quit>
+  <Ignore>Ігнорувати</Ignore>
+  <GeneratingWorld>Створення світу</GeneratingWorld>
+  <GeneratingPlanet>Створення планети</GeneratingPlanet>
+  <GeneratingMap>Створення мапи</GeneratingMap>
+  <GeneratingMapForNewEncounter>Створення мапи для нової зустрічі</GeneratingMapForNewEncounter>
+  <ClickForMoreInfo>Натисніть, щоб дізнатися більше.</ClickForMoreInfo>
+  <NoMoreInfoAvailable>Більше інформації немає.</NoMoreInfoAvailable>
+  <BestSkillLabel>Найкраща навичка</BestSkillLabel>
+  <BestSkillLetterLabel>Найкраща характеристика: {PAWN_nameDef}</BestSkillLetterLabel>
+  <BestSkillInfoLevel>рівень навички {0}</BestSkillInfoLevel>
+  <Factions>Фракції</Factions>
+  <TotalFactionsAllowed>макс. {0} базових фракцій дозволено</TotalFactionsAllowed>
+  <MaxFactionsForType>макс. {0}</MaxFactionsForType>
+  <FactionSelectionDesc>Виберіть фракції у світі. Загалом можна вибрати до {0} фракцій.</FactionSelectionDesc>
+  <FactionDisabledContentWarning>Вимкнення {0} означає меншу різноманітність завдань та іншого вмісту.</FactionDisabledContentWarning>
+  <InsectsDisabledContentWarning>Вимкнення {0} означає меншу різноманітність спонтанних загроз.</InsectsDisabledContentWarning>
+  <MechanoidsDisabledContentWarning>Вимкнення {0} означає меншу різноманітність завдань і спонтанних загроз.</MechanoidsDisabledContentWarning>
+  <FactionsDisabledWarning>Без інших фракцій набіги, торгівля й завдання не відбуватимуться як зазвичай.</FactionsDisabledWarning>
+  <FactionRemovalDisabled>Неможливо видалити для цього сценарію.</FactionRemovalDisabled>
+</LanguageData>
