@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MechanicalTermiteBodyFirstRing.label>перший сегмент тіла</MechanicalTermiteBodyFirstRing.label>
+  <MechanicalTermiteBodyFirstRing.labelShort>сегмент тіла</MechanicalTermiteBodyFirstRing.labelShort>
+  <MechanicalTermiteBodySecondRing.label>другий сегмент тіла</MechanicalTermiteBodySecondRing.label>
+  <MechanicalTermiteBodySecondRing.labelShort>сегмент тіла</MechanicalTermiteBodySecondRing.labelShort>
+  <MechanicalTermiteBodyThirdRing.label>третій сегмент тіла</MechanicalTermiteBodyThirdRing.label>
+  <MechanicalTermiteBodyThirdRing.labelShort>сегмент тіла</MechanicalTermiteBodyThirdRing.labelShort>
+  <AnimalJaw.label>щелепа</AnimalJaw.label>
+  <Antenna.label>вусик</Antenna.label>
+  <Beak.label>дзьоб</Beak.label>
+  <Body.label>тіло</Body.label>
+  <Elytra.label>надкрило</Elytra.label>
+  <FrontClaw.label>передній кіготь</FrontClaw.label>
+  <FrontClaw.labelShort>кіготь</FrontClaw.labelShort>
+  <HeadClaw.label>кіготь голови</HeadClaw.label>
+  <HeadWithEarHoles.label>голова</HeadWithEarHoles.label>
+  <Hoof.label>копито</Hoof.label>
+  <Horn.label>ріг</Horn.label>
+  <Hump.label>горб</Hump.label>
+  <InsectHead.label>голова</InsectHead.label>
+  <InsectHeart.label>серце</InsectHeart.label>
+  <InsectLeg.label>нога</InsectLeg.label>
+  <InsectMouth.label>рот</InsectMouth.label>
+  <InsectNostril.label>ніздря</InsectNostril.label>
+  <Jowl.label>підборіддя</Jowl.label>
+  <Paw.label>лапа</Paw.label>
+  <Plastron.label>пластрон</Plastron.label>
+  <Pronotum.label>передньоспинка</Pronotum.label>
+  <RearClaw.label>задній кіготь</RearClaw.label>
+  <RearClaw.labelShort>кіготь</RearClaw.labelShort>
+  <Shell.label>панцир</Shell.label>
+  <SnakeBody.label>тіло</SnakeBody.label>
+  <SnakeHead.label>голова</SnakeHead.label>
+  <SnakeMouth.label>рот</SnakeMouth.label>
+  <Tail.label>хвіст</Tail.label>
+  <Trunk.label>хобот</Trunk.label>
+  <Tusk.label>бивень</Tusk.label>
+  <TurtleBeak.label>дзьоб</TurtleBeak.label>
+  <TurtleShell.label>панцир</TurtleShell.label>
+  <Brain.label>мозок</Brain.label>
+  <Ear.label>вухо</Ear.label>
+  <Eye.label>око</Eye.label>
+  <Foot.label>стопа</Foot.label>
+  <Head.label>голова</Head.label>
+  <Jaw.label>щелепа</Jaw.label>
+  <Leg.label>нога</Leg.label>
+  <Neck.label>шия</Neck.label>
+  <Nose.label>ніс</Nose.label>
+  <Ribcage.label>грудна клітка</Ribcage.label>
+  <Skull.label>череп</Skull.label>
+  <Spine.label>хребет</Spine.label>
+  <Tongue.label>язик</Tongue.label>
+  <Tongue.removeRecipeLabelOverride>видалити</Tongue.removeRecipeLabelOverride>
+  <Arm.label>рука</Arm.label>
+  <Clavicle.label>ключиця</Clavicle.label>
+  <Femur.label>стегнова кістка</Femur.label>
+  <Finger.label>палець</Finger.label>
+  <Hand.label>кисть</Hand.label>
+  <Humerus.label>плечова кістка</Humerus.label>
+  <Pelvis.label>таз</Pelvis.label>
+  <Radius.label>променева кістка</Radius.label>
+  <Shoulder.label>плече</Shoulder.label>
+  <Sternum.label>грудина</Sternum.label>
+  <Tibia.label>великогомілкова кістка</Tibia.label>
+  <Toe.label>палець стопи</Toe.label>
+  <Torso.label>тулуб</Torso.label>
+  <Waist.label>слот спорядження</Waist.label>
+  <ArtificialBrain.label>штучний мозок</ArtificialBrain.label>
+  <Blade.label>лезо</Blade.label>
+  <FluidReprocessor.label>переробник рідини</FluidReprocessor.label>
+  <HearingSensor.label>сенсор звуку</HearingSensor.label>
+  <MechanicalArm.label>рука</MechanicalArm.label>
+  <MechanicalCentipedeBodyFifthRing.label>п’ятий сегмент тіла</MechanicalCentipedeBodyFifthRing.label>
+  <MechanicalCentipedeBodyFifthRing.labelShort>сегмент тіла</MechanicalCentipedeBodyFifthRing.labelShort>
+  <MechanicalCentipedeBodyFirstRing.label>перший сегмент тіла</MechanicalCentipedeBodyFirstRing.label>
+  <MechanicalCentipedeBodyFirstRing.labelShort>сегмент тіла</MechanicalCentipedeBodyFirstRing.labelShort>
+  <MechanicalCentipedeBodyFourthRing.label>четвертий сегмент тіла</MechanicalCentipedeBodyFourthRing.label>
+  <MechanicalCentipedeBodyFourthRing.labelShort>сегмент тіла</MechanicalCentipedeBodyFourthRing.labelShort>
+  <MechanicalCentipedeBodySecondRing.label>другий сегмент тіла</MechanicalCentipedeBodySecondRing.label>
+  <MechanicalCentipedeBodySecondRing.labelShort>сегмент тіла</MechanicalCentipedeBodySecondRing.labelShort>
+  <MechanicalCentipedeBodySixthRing.label>шостий сегмент тіла</MechanicalCentipedeBodySixthRing.label>
+  <MechanicalCentipedeBodySixthRing.labelShort>сегмент тіла</MechanicalCentipedeBodySixthRing.labelShort>
+  <MechanicalCentipedeBodyThirdRing.label>третій сегмент тіла</MechanicalCentipedeBodyThirdRing.label>
+  <MechanicalCentipedeBodyThirdRing.labelShort>сегмент тіла</MechanicalCentipedeBodyThirdRing.labelShort>
+  <MechanicalFinger.label>палець</MechanicalFinger.label>
+  <MechanicalFoot.label>стопа</MechanicalFoot.label>
+  <MechanicalHand.label>кисть</MechanicalHand.label>
+  <MechanicalHead.label>голова</MechanicalHead.label>
+  <MechanicalLeg.label>нога</MechanicalLeg.label>
+  <MechanicalNeck.label>шия</MechanicalNeck.label>
+  <MechanicalShoulder.label>плече</MechanicalShoulder.label>
+  <MechanicalThorax.label>груди</MechanicalThorax.label>
+  <MechanicalThoraxCanManipulate.label>груди</MechanicalThoraxCanManipulate.label>
+  <Reactor.label>реактор</Reactor.label>
+  <SightSensor.label>сенсор зору</SightSensor.label>
+  <SmellSensor.label>хімічний аналізатор</SmellSensor.label>
+  <Heart.label>серце</Heart.label>
+  <Kidney.label>нирка</Kidney.label>
+  <Liver.label>печінка</Liver.label>
+  <Lung.label>легеня</Lung.label>
+  <Stomach.label>шлунок</Stomach.label>
+</LanguageData>
