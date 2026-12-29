@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SchematicPolicy>Схеми</SchematicPolicy>
+  <NovelPolicy>Романи</NovelPolicy>
+  <MapPolicy>Карти</MapPolicy>
+  <DefaultMedicineSettings>Стандартні налаштування лікування</DefaultMedicineSettings>
+  <DefaultMedicineSettingsDesc>Ці налаштування лікування призначаються істотам, коли вони вперше приєднуються до певної групи. Ви можете вручну призначити налаштування окремій особі на вкладці її здоров'я.\n\nПримітка: якщо істота приєднується до нової групи, вона завжди отримає налаштування цієї групи, навіть якщо ви раніше призначили їй інше налаштування.</DefaultMedicineSettingsDesc>
+  <MedGroupDefaults>Стандартні</MedGroupDefaults>
+  <MedGroupColonists>Колоністи</MedGroupColonists>
+  <MedGroupColonistsDesc>Вільні члени вашої колонії</MedGroupColonistsDesc>
+  <MedGroupPrisoners>Полонені</MedGroupPrisoners>
+  <MedGroupPrisonersDesc>Полонені у вашій колонії, незалежно від фракції.</MedGroupPrisonersDesc>
+  <MedGroupTamedAnimals>Приручені тварини</MedGroupTamedAnimals>
+  <MedGroupTamedAnimalsDesc>Тварини, приручені вашою колонією.</MedGroupTamedAnimalsDesc>
+  <MedGroupFriendlyFaction>Члени дружньої фракції</MedGroupFriendlyFaction>
+  <MedGroupFriendlyFactionDesc>Люди або тварини, які належать до фракції, дружньої з вашою фракцією (добра воля понад 75).</MedGroupFriendlyFactionDesc>
+  <MedGroupNeutralFaction>Члени нейтральної фракції</MedGroupNeutralFaction>
+  <MedGroupNeutralFactionDesc>Люди або тварини, які належать до фракції, нейтральної з вашою фракцією (добра воля від -75 до 75).</MedGroupNeutralFactionDesc>
+  <MedGroupHostileFaction>Члени ворожої фракції</MedGroupHostileFaction>
+  <MedGroupHostileFactionDesc>Люди або тварини, які належать до фракції, ворожої з вашою фракцією (добра воля нижче -75).</MedGroupHostileFactionDesc>
+  <MedGroupNoFaction>Інші люди</MedGroupNoFaction>
+  <MedGroupNoFactionDesc>Люди, які не належать до жодної фракції.</MedGroupNoFactionDesc>
+  <MedGroupWildlife>Дика природа</MedGroupWildlife>
+  <MedGroupWildlifeDesc>Тварини та інші істоти, які не належать до жодної фракції.</MedGroupWildlifeDesc>
+  <NoGrowerCanPlant>{0} потребує навичку {1} у Рослинництві, щоб посіяти.\n\nЖоден із ваших дієздатних рослинників не має цієї навички, тож цю рослину не буде посіяно.</NoGrowerCanPlant>
+  <ConfirmAbandonHomeWithColonyPawns>Деякі з ваших колоністів або тварин перебувають у цій області. Ви впевнені, що хочете покинути її?\n\nНаступні люди та тварини залишаться:\n\n{0}</ConfirmAbandonHomeWithColonyPawns>
+  <ConfirmAbandonHomeNegativeThoughts>Покинуття {0} спричинить у наступних людей такі думки:</ConfirmAbandonHomeNegativeThoughts>
+  <ConfirmAbandonHomeNegativeThoughts_Everyone>Усі:</ConfirmAbandonHomeNegativeThoughts_Everyone>
+  <ConfirmMoveAutoJoinableCaravan>Деякі тварини або полонені намагаються приєднатися до цього каравану. Якщо ви рушите, вони більше не зможуть цього зробити.\n\nТварини, полонені та повалені колоністи, залишені на карті без жодного неповаленого колоніста, вважаються покинутими і можуть бути захоплені ворогами.\n\nВи впевнені, що хочете рушити караваном?</ConfirmMoveAutoJoinableCaravan>
+  <ConfirmBanishPawnDialog>Ви справді хочете вигнати {1_label}?</ConfirmBanishPawnDialog>
+  <ConfirmBanishPawnDialog_LeftToDie>{1_labelShort}, найімовірніше, загине.</ConfirmBanishPawnDialog_LeftToDie>
+  <ConfirmBanishPawnDialog_Items>{1_labelShort} візьме із собою такі предмети {1_objective}:</ConfirmBanishPawnDialog_Items>
+  <ConfirmBanishPawnDialog_AllColonistsThoughts>Усі колоністи отримають такі думки:</ConfirmBanishPawnDialog_AllColonistsThoughts>
+  <ConfirmBanishPawnDialog_IndividualThoughts>Вигнання {1_labelShort} спричинить у наступних людей такі думки:</ConfirmBanishPawnDialog_IndividualThoughts>
+  <ConfirmSendNotCompletelyLoadedLaunchable>Ще потрібно завантажити:</ConfirmSendNotCompletelyLoadedLaunchable>
+  <ConfirmSendLaunchAnyway>Все одно запустити?</ConfirmSendLaunchAnyway>
+  <ConfirmSettleNearFactionBase>Оскільки це місце розташоване в межах {0} клітинок від бази іншої фракції, вони вважатимуть, що ви зазіхаєте на їхню землю, і відносини з цими фракціями погіршуватимуться кожні {1} днів.</ConfirmSettleNearFactionBase>
+  <ConfirmCleanupTranslationFiles>Ви впевнені, що хочете очистити всі файли перекладу для мови {0}?\n\nЦе:\n  - Додасть шаблони для відсутніх перекладів ключів, перекладів def-injected і передісторій\n  - Додасть або оновить коментарі з оригінальним, неперекладеним текстом\n  - Перемістить усі переклади ключів і def-injected до відповідних XML-файлів\n  - Застосує автоматичне форматування до всіх XML-файлів\n  - Оновить сумісні назви def\n  - Видалить усі наявні XML-коментарі (крім повних списків ін'єкцій)\n\nНе-XML файли не буде видалено або змінено.\n\nНе забудьте перезапустити гру після зміни мовних файлів, перш ніж запускати цей інструмент, щоб перезавантажити всі дані.\n\nОбов'язково зробіть резервну копію всіх файлів перекладу перед використанням цього інструмента.</ConfirmCleanupTranslationFiles>
+  <ConfirmCleanupTranslationFiles_Confirm>Так, у мене є резервна копія</ConfirmCleanupTranslationFiles_Confirm>
+  <TransportersCaravanWillBeImmobile>Караван буде нерухомим, якщо ви запустите транспорт на порожню клітинку. Все одно продовжити?</TransportersCaravanWillBeImmobile>
+  <ConfirmCancelMonumentMarker>Ви справді хочете видалити цей маркер пам'ятника?</ConfirmCancelMonumentMarker>
+  <CannotUseAbility>Не вдається використати {0}</CannotUseAbility>
+  <AbilityRequiresLOS>Потрібна лінія видимості</AbilityRequiresLOS>
+  <AbilityEntropyGain>Приріст нейронного тепла</AbilityEntropyGain>
+  <AbilityPsyfocusCost>Вартість пси-фокусу</AbilityPsyfocusCost>
+  <AbilityDuration>Тривалість ефекту</AbilityDuration>
+  <AbilityEffectRadius>Радіус дії</AbilityEffectRadius>
+  <AbilityCastingTime>Час застосування</AbilityCastingTime>
+  <AbilityCannotHitTarget>Немає лінії видимості до цілі.</AbilityCannotHitTarget>
+  <AbilityOutOfRange>Ціль поза межами дії.</AbilityOutOfRange>
+  <AbilityCannotReachTarget>Неможливо дістатися до цілі.</AbilityCannotReachTarget>
+  <AbilityNotEnoughFreeSpace>Недостатньо вільного простору.</AbilityNotEnoughFreeSpace>
+  <AbilityOccupiedCells>Потрібно вказати порожню область.</AbilityOccupiedCells>
+  <AbilityUnwalkable>Потрібно вказати прохідну область.</AbilityUnwalkable>
+  <AbilityRoofed>Потрібно вказати область без даху.</AbilityRoofed>
+  <AbilityCantApplyToMentallyBroken>{0_labelShort} у стані нервового зриву.</AbilityCantApplyToMentallyBroken>
+  <AbilityCanOnlyApplyToMentallyBroken>{0_labelShort} не в стані нервового зриву.</AbilityCanOnlyApplyToMentallyBroken>
+  <AbilityCanOnlyApplyToManhunter>{0_labelShort} не перебуває в стані шалу.</AbilityCanOnlyApplyToManhunter>
+  <AbilityCantApplyToScaria>{0_labelShort} має скарію, яку можна лікувати лише медично.</AbilityCantApplyToScaria>
+  <AbilityDoesntWorkOnMentalState>{0} не діє на психічний стан '{1}'.</AbilityDoesntWorkOnMentalState>
+  <AbilityCantApplyNoResistance>{0_labelShort} має нульовий опір.</AbilityCantApplyNoResistance>
+  <AbilityCantApplyDowned>{0_labelShort} повалений.</AbilityCantApplyDowned>
+  <AbilityCantApplyOnAsexual>Неможливо використати: {0} — асексуальна особа.</AbilityCantApplyOnAsexual>
+  <AbilityCannotCastNoHealableInjury>{PAWN_labelShort} не має виліковних травм.</AbilityCannotCastNoHealableInjury>
+  <AbilityCantApplyWrongAttractionGender>{1_labelShort} має непідходящу стать для {0_labelShort}.</AbilityCantApplyWrongAttractionGender>
+  <AbilityCantApplyTooYoung>{0_labelShort} занадто молодий.</AbilityCantApplyTooYoung>
+  <AbilityCantApplyOnBaby>Не можна вибрати ціллю немовля.</AbilityCantApplyOnBaby>
+  <PsyfocusCostPerMentalBreakIntensity>Вартість пси-фокусу за інтенсивність нервового зриву</PsyfocusCostPerMentalBreakIntensity>
+  <AbilityAlreadyInspired>{0_labelShort} уже натхненний.</AbilityAlreadyInspired>
+  <AbilityCantGetInspiredNow>{0_labelShort} зараз не може отримати натхнення.</AbilityCantGetInspiredNow>
+  <AbilityMustBeNotSameIdeo>{0_labelShort} повинен мати іншу ідеологію, ніж {1_labelShort}.</AbilityMustBeNotSameIdeo>
+  <AbilityMustBeSameIdeo>{0_labelShort} повинен мати ту саму ідеологію, що й {1_labelShort}.</AbilityMustBeSameIdeo>
+  <AbilityMustBeSickOrInjured>{0_labelShort} повинен бути хворим або пораненим.</AbilityMustBeSickOrInjured>
+  <AbilityMustBeSameIdeoCounsel>{0} може наставляти лише представників ідеології {1}.</AbilityMustBeSameIdeoCounsel>
+  <AbilityMustBeNotGuilty>{0_labelShort} уже вважається винним.</AbilityMustBeNotGuilty>
+  <AbilityMustBeHuman>Потрібно вибрати ціллю людину.</AbilityMustBeHuman>
+  <AbilityMustBeHumanNonWild>Потрібно вибрати ціллю людину, яка не є дикуном.</AbilityMustBeHumanNonWild>
+  <AbilityMustBeAnimal>Потрібно вибрати ціллю тварину.</AbilityMustBeAnimal>
+  <AbilityCantApplyUnconscious>{0_labelShort} без свідомості.</AbilityCantApplyUnconscious>
+  <AbilityCantApplyAsleep>{0_labelShort} спить.</AbilityCantApplyAsleep>
+  <AbilityWorldTileImpassable>Ця клітинка непрохідна.</AbilityWorldTileImpassable>
+  <AbilitySkipToRandomAlly>Стрибок до випадкового союзника</AbilitySkipToRandomAlly>
+  <AbilitySkipToJoinCaravan>Стрибок, щоб приєднатися до каравану</AbilitySkipToJoinCaravan>
+  <AbilityNeedAllyToSkip>Для навігації потрібен союзник у цілі</AbilityNeedAllyToSkip>
+  <AbilityNoChunkToSkip>Немає уламків для стрибка.</AbilityNoChunkToSkip>
+  <PsychicLoveInduceIn>Викликати психічне кохання в</PsychicLoveInduceIn>
+  <PsychicLoveFor>Психічне кохання до</PsychicLoveFor>
+  <FarskipConfirmTeleportingLodger>Якщо ви стрибнете з {PAWN_labelShort} на іншу карту або до каравану, пов'язане завдання провалиться, і {PAWN_pronoun} негайно піде.\n\nВи справді хочете далеко стрибнути з {PAWN_labelShort}?</FarskipConfirmTeleportingLodger>
+  <MentalBreakIntensityMinor>легкий</MentalBreakIntensityMinor>
+  <MentalBreakIntensityMajor>сильний</MentalBreakIntensityMajor>
+  <MentalBreakIntensityExtreme>критичний</MentalBreakIntensityExtreme>
+  <AutoSlaugtherHeaderColLabel>Тварина</AutoSlaugtherHeaderColLabel>
+  <AutoSlaugtherHeaderColCurrent>Поточна</AutoSlaugtherHeaderColCurrent>
+  <AutoSlaugtherHeaderColMax>Макс.</AutoSlaugtherHeaderColMax>
+  <AutoSlaugtherHeaderColTotal>Усього</AutoSlaugtherHeaderColTotal>
+  <AutoSlaugtherHeaderColOther>Інші</AutoSlaugtherHeaderColOther>
+  <AutoSlaugtherTip>Колоністи спершу забивають невагітних тварин від найстаріших до наймолодших, а потім вагітних — від найпізнішої вагітності до найранішої.</AutoSlaugtherTip>
+  <AnimalMaleAdult>Дорослий самець</AnimalMaleAdult>
+  <AnimalMaleYoung>Молодий самець</AnimalMaleYoung>
+  <AnimalFemaleAdult>Доросла самиця</AnimalFemaleAdult>
+  <AnimalFemaleYoung>Молода самиця</AnimalFemaleYoung>
+  <AnimalPregnant>Вагітна</AnimalPregnant>
+  <AnimalBonded>Зв'язана</AnimalBonded>
+  <AllowSlaughter>Забій</AllowSlaughter>
+  <AutoSlaugtherHeaderTooltipLabel>Тварина, яку буде автоматично забито.</AutoSlaugtherHeaderTooltipLabel>
+  <AutoSlaugtherHeaderTooltipCurrentTotal>Поточна кількість тварин у колонії, як самців, так і самиць.</AutoSlaugtherHeaderTooltipCurrentTotal>
+  <AutoSlaugtherHeaderTooltipMaxTotal>Максимальна кількість тварин у колонії, як самців, так і самиць.\n\nТваринники автоматично забиватимуть усіх надлишкових.</AutoSlaugtherHeaderTooltipMaxTotal>
+  <AutoSlaugtherHeaderTooltipCurrentMales>Поточна кількість самців репродуктивного віку в колонії.</AutoSlaugtherHeaderTooltipCurrentMales>
+  <AutoSlaughterHeaderTooltipCurrentMalesYoung>Поточна кількість самців-малюків і молодняку в колонії.</AutoSlaughterHeaderTooltipCurrentMalesYoung>
+  <AutoSlaugtherHeaderTooltipMaxMales>Максимальна кількість самців репродуктивного віку в колонії.\n\nТваринники автоматично забиватимуть усіх надлишкових.</AutoSlaugtherHeaderTooltipMaxMales>
+  <AutoSlaughterHeaderTooltipMaxMalesYoung>Максимальна кількість самців-малюків і молодняку в колонії.\n\nТваринники автоматично забиватимуть усіх надлишкових.</AutoSlaughterHeaderTooltipMaxMalesYoung>
+  <AutoSlaugtherHeaderTooltipCurrentFemales>Поточна кількість самиць репродуктивного віку в колонії.</AutoSlaugtherHeaderTooltipCurrentFemales>
+  <AutoSlaugtherHeaderTooltipCurrentFemalesYoung>Поточна кількість самиць-малюків і молодняку в колонії.</AutoSlaugtherHeaderTooltipCurrentFemalesYoung>
+  <AutoSlaugtherHeaderTooltipMaxFemales>Максимальна кількість самиць у колонії.\n\nТваринники автоматично забиватимуть усіх надлишкових.</AutoSlaugtherHeaderTooltipMaxFemales>
+  <AutoSlaughterHeaderTooltipMaxFemalesYoung>Максимальна кількість самиць-малюків і молодняку в колонії.\n\nТваринники автоматично забиватимуть усіх надлишкових.</AutoSlaughterHeaderTooltipMaxFemalesYoung>
+  <AutoSlaughterHeaderTooltipCurrentPregnant>Поточна кількість вагітних тварин у колонії.</AutoSlaughterHeaderTooltipCurrentPregnant>
+  <AutoSlaughterHeaderTooltipAllowSlaughterPregnant>Дозволяти забивати вагітних тварин разом з іншими самицями того самого виду.</AutoSlaughterHeaderTooltipAllowSlaughterPregnant>
+  <AutoSlaughterHeaderTooltipCurrentBonded>Поточна кількість зв'язаних тварин у колонії.</AutoSlaughterHeaderTooltipCurrentBonded>
+  <AutoSlaughterHeaderTooltipAllowSlaughterBonded>Дозволяти забивати зв'язаних тварин.</AutoSlaughterHeaderTooltipAllowSlaughterBonded>
+  <AutoSlaughterTooltipSetLimit>Натисніть, щоб встановити обмеження кількості тварин.</AutoSlaughterTooltipSetLimit>
+  <RoomRequirementNoBeds>ліжка не дозволені</RoomRequirementNoBeds>
+  <RoomRequirementArea>площа кімнати: {0} клітинок</RoomRequirementArea>
+  <RoomRequirementImpressiveness>вражаючість кімнати</RoomRequirementImpressiveness>
+  <RoomRequirementAllFloored>уся підлога встелена</RoomRequirementAllFloored>
+  <RoomRequirementAllBraziersMustBeLit>усі жаровні мають бути запалені</RoomRequirementAllBraziersMustBeLit>
+  <RoomRequirementAllFineFloored>уся підлога з якісного покриття</RoomRequirementAllFineFloored>
+  <RoomRequirementNoProductionFacilities>виробничі споруди не дозволені</RoomRequirementNoProductionFacilities>
+  <RoomRequirementNoAltars>вівтарі не дозволені</RoomRequirementNoAltars>
+  <LifeStageMaxFood>Максимальний коефіцієнт їжі для стадії розвитку</LifeStageMaxFood>
+  <ExpandAllCategories>Розгорнути всі</ExpandAllCategories>
+  <CollapseAllCategories>Згорнути всі</CollapseAllCategories>
+  <TooltipDyeExplanation>Барвник можна вирощувати з тинкторії або купувати в торговців.</TooltipDyeExplanation>
+  <ZoomRange>Діапазон масштабу {0}</ZoomRange>
+  <ColorTemperature>колірна температура</ColorTemperature>
+  <ChooseAColor>виберіть колір</ChooseAColor>
+  <Red>червоний</Red>
+  <Green>зелений</Green>
+  <Blue>синій</Blue>
+  <Hue>відтінок</Hue>
+  <Saturation>насич.</Saturation>
+  <ColorValue>значення</ColorValue>
+  <Darklight>темне світло</Darklight>
+  <NotDarklight>не темне світло</NotDarklight>
+  <CurrentColor>поточний колір</CurrentColor>
+  <OldColor>старий колір</OldColor>
+  <CommandCopyColorLabel>Копіювати колір</CommandCopyColorLabel>
+  <CommandCopyColorDesc>Копіює поточний колір до буфера обміну.</CommandCopyColorDesc>
+  <CommandPasteColorLabel>Вставити колір</CommandPasteColorLabel>
+  <CommandPasteColorDesc>Замінює колір на колір із буфера обміну.</CommandPasteColorDesc>
+  <ClipboardInvalidColor>У буфері обміну немає дійсного кольору.</ClipboardInvalidColor>
+  <ColorCopiedSuccessfully>Колір скопійовано до буфера обміну.</ColorCopiedSuccessfully>
+  <ColorPastedSuccessfully>Колір оновлено з буфера обміну.</ColorPastedSuccessfully>
+  <ToggleDarklightOff>Змінити на звичайне світло</ToggleDarklightOff>
+  <ToggleDarklightOffDesc>Змінює колір світла на його звичайний колір.</ToggleDarklightOffDesc>
+  <ToggleDarklightOn>Змінити на темне світло</ToggleDarklightOn>
+  <ToggleDarklightOnDesc>Змінює колір світла на темний.</ToggleDarklightOnDesc>
+  <ColorTemperatureTooltip>Виберіть колір, встановивши колірну температуру. Примітка: це впливає лише на видимий колір, а не на тепловіддачу.</ColorTemperatureTooltip>
+  <CannotShootPawnIsPsychicallyDeaf>{0_labelShort} психічно глухий.</CannotShootPawnIsPsychicallyDeaf>
+  <SearchTheMap>Пошук на поточній карті.</SearchTheMap>
+  <SearchTheMapDesc>Шукайте на поточній карті предмети, будівлі, людей, тварин, рослини та інше.</SearchTheMapDesc>
+  <SearchTheWorld>Пошук у світі</SearchTheWorld>
+  <SearchTheWorldDesc>Шукайте у світі певні особливості, пам'ятки, завдання або поселення.</SearchTheWorldDesc>
+  <MapSearchResults>Знайдено результатів: {0}</MapSearchResults>
+  <MapSearchResultSingular>Знайдено 1 результат</MapSearchResultSingular>
+  <Searching>Пошук</Searching>
+</LanguageData>

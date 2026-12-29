@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_Wort.label>зробити сусло</Make_Wort.label>
+  <Make_Wort.description>Зробити сусло з хмелю.</Make_Wort.description>
+  <Make_Wort.jobString>Приготування сусла.</Make_Wort.jobString>
+  <InstallArchotechArm.label>встановити архотехнічну руку</InstallArchotechArm.label>
+  <InstallArchotechArm.description>Встановити архотехнічну руку.</InstallArchotechArm.description>
+  <InstallArchotechArm.jobString>Встановлення архотехнічної руки.</InstallArchotechArm.jobString>
+  <InstallArchotechEye.label>встановити архотехнічне око</InstallArchotechEye.label>
+  <InstallArchotechEye.description>Встановити архотехнічне око.</InstallArchotechEye.description>
+  <InstallArchotechEye.jobString>Встановлення архотехнічного ока.</InstallArchotechEye.jobString>
+  <InstallArchotechLeg.label>встановити архотехнічну ногу</InstallArchotechLeg.label>
+  <InstallArchotechLeg.description>Встановити архотехнічну ногу.</InstallArchotechLeg.description>
+  <InstallArchotechLeg.jobString>Встановлення архотехнічної ноги.</InstallArchotechLeg.jobString>
+  <InstallBionicArm.label>встановити біонічну руку</InstallBionicArm.label>
+  <InstallBionicArm.description>Встановити біонічну руку.</InstallBionicArm.description>
+  <InstallBionicArm.jobString>Встановлення біонічної руки.</InstallBionicArm.jobString>
+  <InstallBionicEar.label>встановити біонічне вухо</InstallBionicEar.label>
+  <InstallBionicEar.description>Встановити біонічне вухо.</InstallBionicEar.description>
+  <InstallBionicEar.jobString>Встановлення біонічного вуха.</InstallBionicEar.jobString>
+  <InstallBionicEye.label>встановити біонічне око</InstallBionicEye.label>
+  <InstallBionicEye.description>Встановити біонічне око.</InstallBionicEye.description>
+  <InstallBionicEye.jobString>Встановлення біонічного ока.</InstallBionicEye.jobString>
+  <InstallBionicHeart.label>встановити біонічне серце</InstallBionicHeart.label>
+  <InstallBionicHeart.description>Встановити біонічне серце.</InstallBionicHeart.description>
+  <InstallBionicHeart.jobString>Встановлення біонічного серця.</InstallBionicHeart.jobString>
+  <InstallBionicJaw.label>встановити біонічну щелепу</InstallBionicJaw.label>
+  <InstallBionicJaw.description>Встановити біонічну щелепу.</InstallBionicJaw.description>
+  <InstallBionicJaw.jobString>Встановлення біонічної щелепи.</InstallBionicJaw.jobString>
+  <InstallBionicLeg.label>встановити біонічну ногу</InstallBionicLeg.label>
+  <InstallBionicLeg.description>Встановити біонічну ногу.</InstallBionicLeg.description>
+  <InstallBionicLeg.jobString>Встановлення біонічної ноги.</InstallBionicLeg.jobString>
+  <InstallBionicSpine.label>встановити біонічний хребет</InstallBionicSpine.label>
+  <InstallBionicSpine.description>Встановити біонічний хребет.</InstallBionicSpine.description>
+  <InstallBionicSpine.jobString>Встановлення біонічного хребта.</InstallBionicSpine.jobString>
+  <InstallBionicStomach.label>встановити біонічний шлунок</InstallBionicStomach.label>
+  <InstallBionicStomach.description>Встановити біонічний шлунок.</InstallBionicStomach.description>
+  <InstallBionicStomach.jobString>Встановлення біонічного шлунка.</InstallBionicStomach.jobString>
+  <InstallBionicTongue.label>встановити біонічний язик</InstallBionicTongue.label>
+  <InstallBionicTongue.description>Встановити біонічний язик.</InstallBionicTongue.description>
+  <InstallBionicTongue.jobString>Встановлення біонічного язика.</InstallBionicTongue.jobString>
+  <InstallDeathAcidifier.label>встановити розчинник смерті</InstallDeathAcidifier.label>
+  <InstallDeathAcidifier.description>Встановити розчинник смерті.</InstallDeathAcidifier.description>
+  <InstallDeathAcidifier.jobString>Встановлення розчинника смерті.</InstallDeathAcidifier.jobString>
+  <InstallDenture.label>встановити зубний протез</InstallDenture.label>
+  <InstallDenture.description>Встановити зубний протез.</InstallDenture.description>
+  <InstallDenture.jobString>Встановлення зубного протеза.</InstallDenture.jobString>
+  <InstallPegLeg.label>встановити дерев'яний протез-колодку</InstallPegLeg.label>
+  <InstallPegLeg.description>Встановити дерев'яний протез-колодку.</InstallPegLeg.description>
+  <InstallPegLeg.jobString>Встановлення дерев'яного протеза-колодки.</InstallPegLeg.jobString>
+  <InstallWoodenFoot.label>встановити дерев'яну ступню</InstallWoodenFoot.label>
+  <InstallWoodenFoot.description>Встановити дерев'яну ступню.</InstallWoodenFoot.description>
+  <InstallWoodenFoot.jobString>Встановлення дерев'яної ступні.</InstallWoodenFoot.jobString>
+  <InstallWoodenHand.label>встановити дерев'яну кисть</InstallWoodenHand.label>
+  <InstallWoodenHand.description>Встановити дерев'яну кисть.</InstallWoodenHand.description>
+  <InstallWoodenHand.jobString>Встановлення дерев'яної кисті.</InstallWoodenHand.jobString>
+  <InstallNaturalHeart.label>встановити серце</InstallNaturalHeart.label>
+  <InstallNaturalHeart.description>Встановити біологічне серце.</InstallNaturalHeart.description>
+  <InstallNaturalHeart.jobString>Встановлення серця.</InstallNaturalHeart.jobString>
+  <InstallNaturalKidney.label>встановити нирку</InstallNaturalKidney.label>
+  <InstallNaturalKidney.description>Встановити біологічну нирку.</InstallNaturalKidney.description>
+  <InstallNaturalKidney.jobString>Встановлення нирки.</InstallNaturalKidney.jobString>
+  <InstallNaturalLiver.label>встановити печінку</InstallNaturalLiver.label>
+  <InstallNaturalLiver.description>Встановити біологічну печінку.</InstallNaturalLiver.description>
+  <InstallNaturalLiver.jobString>Встановлення печінки.</InstallNaturalLiver.jobString>
+  <InstallNaturalLung.label>встановити легеню</InstallNaturalLung.label>
+  <InstallNaturalLung.description>Встановити легеню.</InstallNaturalLung.description>
+  <InstallNaturalLung.jobString>Встановлення легені.</InstallNaturalLung.jobString>
+  <InstallCochlearImplant.label>встановити кохлеарний імплант</InstallCochlearImplant.label>
+  <InstallCochlearImplant.description>Встановити кохлеарний імплант.</InstallCochlearImplant.description>
+  <InstallCochlearImplant.jobString>Встановлення кохлеарного імпланта.</InstallCochlearImplant.jobString>
+  <InstallJoywire.label>встановити імплант радості</InstallJoywire.label>
+  <InstallJoywire.description>Встановити імплант радості.</InstallJoywire.description>
+  <InstallJoywire.jobString>Встановлення імпланта радості.</InstallJoywire.jobString>
+  <InstallPainstopper.label>встановити блокатор болю</InstallPainstopper.label>
+  <InstallPainstopper.description>Встановити блокатор болю.</InstallPainstopper.description>
+  <InstallPainstopper.jobString>Встановлення блокатора болю.</InstallPainstopper.jobString>
+  <InstallPowerClaw.label>встановити силовий кіготь</InstallPowerClaw.label>
+  <InstallPowerClaw.description>Встановити силовий кіготь.</InstallPowerClaw.description>
+  <InstallPowerClaw.jobString>Встановлення силового кігтя.</InstallPowerClaw.jobString>
+  <InstallSimpleProstheticArm.label>встановити протез руки</InstallSimpleProstheticArm.label>
+  <InstallSimpleProstheticArm.description>Встановити протез руки.</InstallSimpleProstheticArm.description>
+  <InstallSimpleProstheticArm.jobString>Встановлення протеза руки.</InstallSimpleProstheticArm.jobString>
+  <InstallSimpleProstheticHeart.label>встановити протез серця</InstallSimpleProstheticHeart.label>
+  <InstallSimpleProstheticHeart.description>Встановити протез серця.</InstallSimpleProstheticHeart.description>
+  <InstallSimpleProstheticHeart.jobString>Встановлення протеза серця.</InstallSimpleProstheticHeart.jobString>
+  <InstallSimpleProstheticLeg.label>встановити протез ноги</InstallSimpleProstheticLeg.label>
+  <InstallSimpleProstheticLeg.description>Встановити протез ноги.</InstallSimpleProstheticLeg.description>
+  <InstallSimpleProstheticLeg.jobString>Встановлення протеза ноги.</InstallSimpleProstheticLeg.jobString>
+  <RemovePainstopper.label>зняти блокатор болю</RemovePainstopper.label>
+  <RemovePainstopper.description>Зняти блокатор болю.</RemovePainstopper.description>
+  <RemovePainstopper.jobString>Зняття блокатора болю.</RemovePainstopper.jobString>
+  <ExciseCarcinoma.label>вирізати карциному</ExciseCarcinoma.label>
+  <ExciseCarcinoma.description>Вирізати карциному.</ExciseCarcinoma.description>
+  <ExciseCarcinoma.jobString>Вирізання карциноми.</ExciseCarcinoma.jobString>
+  <ExciseCarcinoma.successfullyRemovedHediffMessage>{0} успішно вирізав карциному в {1}.</ExciseCarcinoma.successfullyRemovedHediffMessage>
+  <CureScaria.label>вилікувати скарію</CureScaria.label>
+  <CureScaria.description>Ця особлива медична операція виліковує скарію.</CureScaria.description>
+  <CureScaria.jobString>Лікування скарії.</CureScaria.jobString>
+  <CureScaria.successfullyRemovedHediffMessage>{0} успішно вилікував {1} від скарії.</CureScaria.successfullyRemovedHediffMessage>
+  <Sterilize.label>стерилізувати</Sterilize.label>
+  <Sterilize.description>Стерилізувати істоту, щоб вона більше не могла розмножуватися.</Sterilize.description>
+  <Sterilize.jobString>Стерилізація TargetA.</Sterilize.jobString>
+  <Sterilize.successfullyRemovedHediffMessage>{0} успішно стерилізував {1}.</Sterilize.successfullyRemovedHediffMessage>
+  <AdministerMechSerumHealer.label>ввести механічну сироватку зцілення</AdministerMechSerumHealer.label>
+  <AdministerMechSerumHealer.description>Ввести механічну сироватку зцілення.</AdministerMechSerumHealer.description>
+  <AdministerMechSerumHealer.jobString>Введення механічної сироватки зцілення.</AdministerMechSerumHealer.jobString>
+  <ButcherCorpseFlesh.label>обробити тушу істоти</ButcherCorpseFlesh.label>
+  <ButcherCorpseFlesh.description>Обробити тушу істоти, щоб отримати м'ясо, шкіру та інші продукти з її тіла.</ButcherCorpseFlesh.description>
+  <ButcherCorpseFlesh.jobString>Обробка туші.</ButcherCorpseFlesh.jobString>
+  <ButcherCorpseMechanoid.label>порізати механоїда на брухт</ButcherCorpseMechanoid.label>
+  <ButcherCorpseMechanoid.description>Порізати загиблого механоїда на брухт, сподіваючись врятувати придатний матеріал.</ButcherCorpseMechanoid.description>
+  <ButcherCorpseMechanoid.jobString>Порізка механоїда на брухт.</ButcherCorpseMechanoid.jobString>
+  <SmashCorpseMechanoid.label>розбити механоїда</SmashCorpseMechanoid.label>
+  <SmashCorpseMechanoid.description>Розбити загиблого механоїда простими ручними інструментами, щоб врятувати придатний матеріал.</SmashCorpseMechanoid.description>
+  <SmashCorpseMechanoid.jobString>Розбиття механоїда.</SmashCorpseMechanoid.jobString>
+  <BurnApparel.label>спалити одяг</BurnApparel.label>
+  <BurnApparel.description>Спалити непотрібний одяг, щоб повністю його знищити.</BurnApparel.description>
+  <BurnApparel.jobString>Спалення одягу.</BurnApparel.jobString>
+  <BurnDrugs.label>спалити препарати</BurnDrugs.label>
+  <BurnDrugs.description>Спалити непотрібні препарати, щоб повністю їх знищити.</BurnDrugs.description>
+  <BurnDrugs.jobString>Спалення препаратів.</BurnDrugs.jobString>
+  <BurnWeapon.label>спалити зброю</BurnWeapon.label>
+  <BurnWeapon.description>Спалити непотрібну зброю, щоб повністю її знищити.</BurnWeapon.description>
+  <BurnWeapon.jobString>Спалення зброї.</BurnWeapon.jobString>
+  <CremateCorpse.label>кремувати труп</CremateCorpse.label>
+  <CremateCorpse.description>Кремувати труп, щоб повністю його знищити.</CremateCorpse.description>
+  <CremateCorpse.jobString>Кремація.</CremateCorpse.jobString>
+  <Make_Kibble.label>зробити корм для тварин</Make_Kibble.label>
+  <Make_Kibble.description>Виготовити корм для тварин, поєднавши сире м'ясо та рослини.</Make_Kibble.description>
+  <Make_Kibble.ingredients.0.filter.customSummary>білок</Make_Kibble.ingredients.0.filter.customSummary>
+  <Make_Kibble.ingredients.1.filter.customSummary>зелень</Make_Kibble.ingredients.1.filter.customSummary>
+  <Make_Kibble.jobString>Виготовлення корму для тварин.</Make_Kibble.jobString>
+  <Make_Pemmican.label>зробити пемікан</Make_Pemmican.label>
+  <Make_Pemmican.description>Приготувати пемікан — консервовану суміш м'яса та рослинної їжі. Він не надто смачний, але довго зберігається без охолодження.</Make_Pemmican.description>
+  <Make_Pemmican.jobString>Приготування пемікану.</Make_Pemmican.jobString>
+  <Make_PemmicanBulk.label>зробити пемікан x4</Make_PemmicanBulk.label>
+  <Make_PemmicanBulk.description>Приготувати пемікан гуртом — консервовану суміш м'яса та рослинної їжі. Він не надто смачний, але довго зберігається без охолодження.</Make_PemmicanBulk.description>
+  <Make_PemmicanBulk.jobString>Приготування пемікану гуртом.</Make_PemmicanBulk.jobString>
+  <CookMealFine.label>приготувати вишукану страву</CookMealFine.label>
+  <CookMealFine.description>Приготувати доволі складну страву з поєднання м'ясних і рослинних складників.</CookMealFine.description>
+  <CookMealFine.ingredients.0.filter.customSummary>білок</CookMealFine.ingredients.0.filter.customSummary>
+  <CookMealFine.jobString>Приготування вишуканої страви.</CookMealFine.jobString>
+  <CookMealFine_Meat.label>приготувати вишукану страву з м'яса</CookMealFine_Meat.label>
+  <CookMealFine_Meat.description>Приготувати доволі складну страву з м'ясних складників.</CookMealFine_Meat.description>
+  <CookMealFine_Meat.jobString>Приготування вишуканої страви з м'яса.</CookMealFine_Meat.jobString>
+  <CookMealFine_Veg.label>приготувати вишукану вегетаріанську страву</CookMealFine_Veg.label>
+  <CookMealFine_Veg.description>Приготувати доволі складну страву з рослинних складників.</CookMealFine_Veg.description>
+  <CookMealFine_Veg.ingredients.0.filter.customSummary>вегетаріанські складники</CookMealFine_Veg.ingredients.0.filter.customSummary>
+  <CookMealFine_Veg.jobString>Приготування вишуканої вегетаріанської страви.</CookMealFine_Veg.jobString>
+  <CookMealFineBulk.label>приготувати вишукану страву x4</CookMealFineBulk.label>
+  <CookMealFineBulk.description>Приготувати 4 доволі складні страви з поєднання м'ясних і рослинних складників. Частину складників витрачено, щоб страва була по-справжньому смачною.</CookMealFineBulk.description>
+  <CookMealFineBulk.ingredients.0.filter.customSummary>білок</CookMealFineBulk.ingredients.0.filter.customSummary>
+  <CookMealFineBulk.jobString>Приготування 4 вишуканих страв.</CookMealFineBulk.jobString>
+  <CookMealFineBulk_Meat.label>приготувати вишукану страву з м'яса x4</CookMealFineBulk_Meat.label>
+  <CookMealFineBulk_Meat.description>Приготувати 4 доволі складні страви з м'ясних складників. Частину складників витрачено, щоб страва була по-справжньому смачною. Різноманітні смаки з самого лише м'яса потребують додаткових витрат.</CookMealFineBulk_Meat.description>
+  <CookMealFineBulk_Meat.jobString>Приготування 4 вишуканих страв з м'яса.</CookMealFineBulk_Meat.jobString>
+  <CookMealFineBulk_Veg.label>приготувати вишукану вегетаріанську страву x4</CookMealFineBulk_Veg.label>
+  <CookMealFineBulk_Veg.description>Приготувати 4 доволі складні страви з рослинних складників. Частину складників витрачено, щоб страва була по-справжньому смачною. Різноманітні смаки з самих лише рослин потребують додаткових витрат.</CookMealFineBulk_Veg.description>
+  <CookMealFineBulk_Veg.ingredients.0.filter.customSummary>вегетаріанські складники</CookMealFineBulk_Veg.ingredients.0.filter.customSummary>
+  <CookMealFineBulk_Veg.jobString>Приготування 4 вишуканих вегетаріанських страв.</CookMealFineBulk_Veg.jobString>
+  <CookMealLavish.label>приготувати розкішну страву</CookMealLavish.label>
+  <CookMealLavish.description>Приготувати дуже складну страву з поєднання м'ясних і рослинних складників. Більшість складників витрачено, щоб страва була якнайсмачнішою.</CookMealLavish.description>
+  <CookMealLavish.ingredients.0.filter.customSummary>білок</CookMealLavish.ingredients.0.filter.customSummary>
+  <CookMealLavish.jobString>Приготування розкішної страви.</CookMealLavish.jobString>
+  <CookMealLavish_Meat.label>приготувати розкішну страву з м'яса</CookMealLavish_Meat.label>
+  <CookMealLavish_Meat.description>Приготувати дуже складну страву з м'ясних складників. Більшість складників витрачено, щоб страва була якнайсмачнішою. Різноманітні смаки з самого лише м'яса потребують додаткових витрат.</CookMealLavish_Meat.description>
+  <CookMealLavish_Meat.jobString>Приготування розкішної страви з м'яса.</CookMealLavish_Meat.jobString>
+  <CookMealLavish_Veg.label>приготувати розкішну вегетаріанську страву</CookMealLavish_Veg.label>
+  <CookMealLavish_Veg.description>Приготувати дуже складну страву з рослинних складників. Більшість складників витрачено, щоб страва була якнайсмачнішою. Різноманітні смаки з самих лише рослин потребують додаткових витрат.</CookMealLavish_Veg.description>
+  <CookMealLavish_Veg.ingredients.0.filter.customSummary>вегетаріанські складники</CookMealLavish_Veg.ingredients.0.filter.customSummary>
+  <CookMealLavish_Veg.jobString>Приготування розкішної вегетаріанської страви.</CookMealLavish_Veg.jobString>
+  <CookMealLavishBulk.label>приготувати розкішну страву x4</CookMealLavishBulk.label>
+  <CookMealLavishBulk.description>Приготувати 4 дуже складні страви з поєднання м'ясних і рослинних складників. Більшість складників витрачено, щоб страва була якнайсмачнішою.</CookMealLavishBulk.description>
+  <CookMealLavishBulk.ingredients.0.filter.customSummary>білок</CookMealLavishBulk.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk.jobString>Приготування 4 розкішних страв.</CookMealLavishBulk.jobString>
+  <CookMealLavishBulk_Meat.label>приготувати розкішну страву з м'яса x4</CookMealLavishBulk_Meat.label>
+  <CookMealLavishBulk_Meat.description>Приготувати 4 дуже складні страви з м'ясних складників. Більшість складників витрачено, щоб страва була якнайсмачнішою. Різноманітні смаки з самого лише м'яса потребують додаткових витрат.</CookMealLavishBulk_Meat.description>
+  <CookMealLavishBulk_Meat.jobString>Приготування 4 розкішних страв з м'яса.</CookMealLavishBulk_Meat.jobString>
+  <CookMealLavishBulk_Veg.label>приготувати розкішну вегетаріанську страву x4</CookMealLavishBulk_Veg.label>
+  <CookMealLavishBulk_Veg.description>Приготувати 4 дуже складні страви з рослинних складників. Більшість складників витрачено, щоб страва була якнайсмачнішою. Різноманітні смаки з самих лише рослин потребують додаткових витрат.</CookMealLavishBulk_Veg.description>
+  <CookMealLavishBulk_Veg.ingredients.0.filter.customSummary>вегетаріанські складники</CookMealLavishBulk_Veg.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk_Veg.jobString>Приготування 4 розкішних вегетаріанських страв.</CookMealLavishBulk_Veg.jobString>
+  <CookMealSimple.label>приготувати просту страву</CookMealSimple.label>
+  <CookMealSimple.description>Приготувати просту страву з одного складника.</CookMealSimple.description>
+  <CookMealSimple.jobString>Приготування простої страви.</CookMealSimple.jobString>
+  <CookMealSimpleBulk.label>приготувати просту страву x4</CookMealSimpleBulk.label>
+  <CookMealSimpleBulk.description>Приготувати 4 прості страви з одного складника.</CookMealSimpleBulk.description>
+  <CookMealSimpleBulk.jobString>Приготування 4 простих страв.</CookMealSimpleBulk.jobString>
+  <CookMealSurvival.label>приготувати упакований пайок виживання</CookMealSurvival.label>
+  <CookMealSurvival.description>Приготувати упакований пайок виживання з поєднання м'ясних і рослинних складників. Під час консервування багато складників витрачається.</CookMealSurvival.description>
+  <CookMealSurvival.ingredients.0.filter.customSummary>білок</CookMealSurvival.ingredients.0.filter.customSummary>
+  <CookMealSurvival.jobString>Приготування пайка виживання.</CookMealSurvival.jobString>
+  <CookMealSurvivalBulk.label>приготувати упакований пайок виживання x4</CookMealSurvivalBulk.label>
+  <CookMealSurvivalBulk.description>Приготувати 4 упаковані пайки виживання з поєднання м'ясних і рослинних складників. Під час консервування багато складників витрачається.</CookMealSurvivalBulk.description>
+  <CookMealSurvivalBulk.ingredients.0.filter.customSummary>білок</CookMealSurvivalBulk.ingredients.0.filter.customSummary>
+  <CookMealSurvivalBulk.jobString>Приготування 4 пайків виживання.</CookMealSurvivalBulk.jobString>
+  <DestroyApparel.label>знищити одяг</DestroyApparel.label>
+  <DestroyApparel.description>Знищити непотрібний одяг за допомогою жару. Цей процес швидший за переплавку і працює навіть із речами, які не можна переплавити, але не дає ресурсів.</DestroyApparel.description>
+  <DestroyApparel.jobString>Знищення одягу.</DestroyApparel.jobString>
+  <DestroyWeapon.label>знищити зброю</DestroyWeapon.label>
+  <DestroyWeapon.description>Знищити непотрібну зброю за допомогою жару. Цей процес швидший за переплавку і працює навіть із речами, які не можна переплавити, але не дає ресурсів.</DestroyWeapon.description>
+  <DestroyWeapon.jobString>Знищення зброї.</DestroyWeapon.jobString>
+  <ExtractMetalFromSlag.label>виплавити метал зі шлаку</ExtractMetalFromSlag.label>
+  <ExtractMetalFromSlag.description>За допомогою жару та потужних електромагнітів видобути корисний метал зі шматків шлаку.</ExtractMetalFromSlag.description>
+  <ExtractMetalFromSlag.jobString>Виплавка металу зі шлаку.</ExtractMetalFromSlag.jobString>
+  <Make_ChemfuelFromOrganics.label>виготовити хімпаливо з органіки</Make_ChemfuelFromOrganics.label>
+  <Make_ChemfuelFromOrganics.description>Виготовити партію хімпалива, видобувши біопаливо з органічної сировини.</Make_ChemfuelFromOrganics.description>
+  <Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>сировина</Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>
+  <Make_ChemfuelFromOrganics.jobString>Очищення хімпалива з органіки.</Make_ChemfuelFromOrganics.jobString>
+  <Make_ChemfuelFromWood.label>виготовити хімпаливо з деревини</Make_ChemfuelFromWood.label>
+  <Make_ChemfuelFromWood.description>Виготовити партію хімпалива, видобувши та сконденсувавши деревний газ з колод.</Make_ChemfuelFromWood.description>
+  <Make_ChemfuelFromWood.jobString>Очищення хімпалива з деревини.</Make_ChemfuelFromWood.jobString>
+  <Make_ComponentIndustrial.label>виготовити компонент</Make_ComponentIndustrial.label>
+  <Make_ComponentIndustrial.description>Виготовити компонент.</Make_ComponentIndustrial.description>
+  <Make_ComponentIndustrial.jobString>Виготовлення компонента.</Make_ComponentIndustrial.jobString>
+  <Make_ComponentSpacer.label>виготовити вдосконалений компонент</Make_ComponentSpacer.label>
+  <Make_ComponentSpacer.description>Виготовити вдосконалений компонент.</Make_ComponentSpacer.description>
+  <Make_ComponentSpacer.jobString>Виготовлення вдосконаленого компонента.</Make_ComponentSpacer.jobString>
+  <Make_Patchleather.label>виготовити клаптеву шкіру</Make_Patchleather.label>
+  <Make_Patchleather.description>Поєднати різні види шкіри, щоб створити неміцну клаптеву шкіру.</Make_Patchleather.description>
+  <Make_Patchleather.jobString>Виготовлення клаптевої шкіри.</Make_Patchleather.jobString>
+  <Make_StoneBlocksAny.label>виготовити будь-які кам'яні блоки</Make_StoneBlocksAny.label>
+  <Make_StoneBlocksAny.description>Розрізати шматки каменю на придатні кам'яні блоки.</Make_StoneBlocksAny.description>
+  <Make_StoneBlocksAny.jobString>Різання кам'яних блоків зі шматка.</Make_StoneBlocksAny.jobString>
+  <SmeltApparel.label>переплавити одяг</SmeltApparel.label>
+  <SmeltApparel.description>За допомогою жару та потужних електромагнітів розібрати металевий одяг, як-от броню, на корисні ресурси.</SmeltApparel.description>
+  <SmeltApparel.jobString>Переплавка одягу.</SmeltApparel.jobString>
+  <SmeltOrDestroyThing.label>переплавити або знищити річ</SmeltOrDestroyThing.label>
+  <SmeltOrDestroyThing.description>За допомогою жару та потужних електромагнітів розібрати металеві речі, як-от зброю та броню, на корисні ресурси або знищити їх, якщо їх не можна переплавити.</SmeltOrDestroyThing.description>
+  <SmeltOrDestroyThing.jobString>Переплавка/знищення речей.</SmeltOrDestroyThing.jobString>
+  <SmeltWeapon.label>переплавити зброю</SmeltWeapon.label>
+  <SmeltWeapon.description>За допомогою жару та потужних електромагнітів розібрати зброю на корисні ресурси.</SmeltWeapon.description>
+  <SmeltWeapon.jobString>Переплавка зброї.</SmeltWeapon.jobString>
+  <Anesthetize.label>ввести наркоз</Anesthetize.label>
+  <Anesthetize.description>Зробити істоту непритомною, ввівши загальний наркоз.</Anesthetize.description>
+  <Anesthetize.jobString>Введення наркозу.</Anesthetize.jobString>
+  <Euthanize.label>евтаназувати розрізом</Euthanize.label>
+  <Euthanize.description>Провести евтаназію істоти шляхом розрізу.</Euthanize.description>
+  <Euthanize.jobString>Евтаназія розрізом.</Euthanize.jobString>
+  <RemoveBodyPart.label>видалити частину тіла</RemoveBodyPart.label>
+  <RemoveBodyPart.description>Видалити частину тіла.</RemoveBodyPart.description>
+  <RemoveBodyPart.jobString>Видалення частини тіла.</RemoveBodyPart.jobString>
+  <Make_StoneBlocksGranite.label>виготовити гранітні блоки</Make_StoneBlocksGranite.label>
+  <Make_StoneBlocksGranite.description>Розрізає гранітні шматки на придатні блоки.</Make_StoneBlocksGranite.description>
+  <Make_StoneBlocksGranite.jobString>Різання кам'яних блоків зі шматка.</Make_StoneBlocksGranite.jobString>
+  <Make_StoneBlocksLimestone.label>виготовити вапнякові блоки</Make_StoneBlocksLimestone.label>
+  <Make_StoneBlocksLimestone.description>Розрізає вапнякові шматки на придатні блоки.</Make_StoneBlocksLimestone.description>
+  <Make_StoneBlocksLimestone.jobString>Різання кам'яних блоків зі шматка.</Make_StoneBlocksLimestone.jobString>
+  <Make_StoneBlocksMarble.label>виготовити мармурові блоки</Make_StoneBlocksMarble.label>
+  <Make_StoneBlocksMarble.description>Розрізає мармурові шматки на придатні блоки.</Make_StoneBlocksMarble.description>
+  <Make_StoneBlocksMarble.jobString>Різання кам'яних блоків зі шматка.</Make_StoneBlocksMarble.jobString>
+  <Make_StoneBlocksSandstone.label>виготовити пісковикові блоки</Make_StoneBlocksSandstone.label>
+  <Make_StoneBlocksSandstone.description>Розрізає пісковикові шматки на придатні блоки.</Make_StoneBlocksSandstone.description>
+  <Make_StoneBlocksSandstone.jobString>Різання кам'яних блоків зі шматка.</Make_StoneBlocksSandstone.jobString>
+  <Make_StoneBlocksSlate.label>виготовити сланцеві блоки</Make_StoneBlocksSlate.label>
+  <Make_StoneBlocksSlate.description>Розрізає сланцеві шматки на придатні блоки.</Make_StoneBlocksSlate.description>
+  <Make_StoneBlocksSlate.jobString>Різання кам'яних блоків зі шматка.</Make_StoneBlocksSlate.jobString>
+</LanguageData>

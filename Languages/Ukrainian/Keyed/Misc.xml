@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Autosaving>Автозбереження</Autosaving>
+  <GameStartDialog>Ви втрьох прокидаєтеся у своїх кріосаркофагах під звуки сирен і тріск металу. Ви ледве встигаєте дістатися до рятувальних капсул, перш ніж корабель розриває на шматки.\n\nДеякий час потому ви приземляєтеся на цьому невідомому окраїнному світі.\n\nПоки навколо вас падають уламки розтрощеного зоряного корабля, ви починаєте будувати плани, як вижити.</GameStartDialog>
+  <Colony>Колонія</Colony>
+  <ChangeLanguageFromMainMenu>Змінити мову можна лише на екрані параметрів у головному меню.</ChangeLanguageFromMainMenu>
+  <AndLower>та</AndLower>
+  <DisabledLower>вимкнено</DisabledLower>
+  <VersionIndicator>Версія {0}</VersionIndicator>
+  <GameVersionIndicator>Версія гри</GameVersionIndicator>
+  <DevelopmentBuildLower>розробницька збірка</DevelopmentBuildLower>
+  <CompiledOn>Скомпільовано {0}</CompiledOn>
+  <LoggedIntoSteamAs>Ви увійшли в Steam як {0}</LoggedIntoSteamAs>
+  <ToCommaListAnd>{0} та {1}</ToCommaListAnd>
+  <ToCommaListOr>{0} або {1}</ToCommaListOr>
+  <Yes>Так</Yes>
+  <No>Ні</No>
+  <NoSubject>Немає {0}</NoSubject>
+  <New>нове</New>
+  <Gender>Стать</Gender>
+  <Sex>Стать</Sex>
+  <min>хв</min>
+  <max>макс</max>
+  <chance>шанс</chance>
+  <context>контекст</context>
+  <multiplier>множник</multiplier>
+  <damage>шкода</damage>
+  <radius>радіус</radius>
+  <expired>прострочено</expired>
+  <durationDays>тривалість (дні)</durationDays>
+  <intervalDays>інтервал (дні)</intervalDays>
+  <delayDays>затримка (дні)</delayDays>
+  <repeat>повтор</repeat>
+  <default>за замовчуванням</default>
+  <distance>відстань</distance>
+  <YesUppercase>ТАК</YesUppercase>
+  <NoUppercase>НІ</NoUppercase>
+  <kg>кг</kg>
+  <Day>День</Day>
+  <day>день</day>
+  <Default>За замовчуванням</Default>
+  <Average>Середнє</Average>
+  <Cause>Причина</Cause>
+  <Etc>тощо</Etc>
+  <MoneyFormat>${0}</MoneyFormat>
+  <Factors>Чинники</Factors>
+  <Uses>Використання</Uses>
+  <Translation>Переклад</Translation>
+  <minDays>мін(дні)</minDays>
+  <maxDays>макс(дні)</maxDays>
+  <Processing>Обробка</Processing>
+  <Inspect>Оглянути</Inspect>
+  <Edit>Редагувати</Edit>
+  <MeatLabel>м'ясо ({0})</MeatLabel>
+  <MeatDesc>Сире оббіловане м'ясо. Його можна приготувати в страви або їсти сирим.</MeatDesc>
+  <MeatInsectDesc>Сире оббіловане м'ясо. За потреби його можна приготувати в страви або навіть їсти сирим. Надзвичайно несмачно.</MeatInsectDesc>
+  <MeatHumanDesc>Сире оббіловане м'ясо. Його можна приготувати в страви або їсти сирим, хоча більшості людей сама думка про це неприємна.</MeatHumanDesc>
+  <TechprintLabel>технодрук ({PROJECT_label})</TechprintLabel>
+  <TechprintDesc>Це технодрук для дослідницького проєкту '{PROJECT_label}'.
+\nФізична форма технодруків може бути різною: від клаптиків паперу зі схемами аж до вдосконалених автономних навчальних машин. Хоч би якою була форма, роль у них одна. Вони переконують ваших дослідників, що ідея можлива, і дають приблизне уявлення про рішення, які використовують у розвиненіших суспільствах.
+\nВашим дослідникам потрібні базові знання з технодруків, щоб знати, з чого почати роботу над певною технологією. Лише після застосування достатньої кількості технодруків ваші дослідники зможуть розібратися в тонкощах того, як використати технологію у вашій конкретній ситуації.
+\nЗастосування технодруків до відповідного проєкту виконує половину залишкового прогресу дослідження. Крім того, дослідники завжди отримують приріст інтелектуальних навичок, коли застосовують технодруки, навіть для вже завершених технологій.</TechprintDesc>
+  <Unlocks>Відкриває</Unlocks>
+  <CorpseLabel>труп ({0})</CorpseLabel>
+  <CorpseDesc>Мертве тіло: {0}.</CorpseDesc>
+  <DeadLabel>{1_label} (мертвий)</DeadLabel>
+  <RoughStoneTerrainLabel>шорсткий {0}</RoughStoneTerrainLabel>
+  <RoughStoneTerrainDesc>Шорстка природна поверхня ({0}).</RoughStoneTerrainDesc>
+  <RoughHewnStoneTerrainLabel>грубо тесаний {0}</RoughHewnStoneTerrainLabel>
+  <RoughHewnStoneTerrainDesc>Грубо обтесана природна підлога ({0}).</RoughHewnStoneTerrainDesc>
+  <SmoothStoneTerrainLabel>гладенький {0}</SmoothStoneTerrainLabel>
+  <SmoothStoneTerrainDesc>Вигладжена природна підлога ({0}).</SmoothStoneTerrainDesc>
+  <BlueprintLabelExtra> (креслення)</BlueprintLabelExtra>
+  <FrameLabelExtra> (будівництво)</FrameLabelExtra>
+  <FactionUnaffiliated>Без фракції</FactionUnaffiliated>
+  <StillWishContinue>Все одно продовжити?</StillWishContinue>
+  <BabyTalk>ба,бах,бу,бух,га,гах,гу,ня,на,нах,ну,ву,ва,вух,ма,мах</BabyTalk>
+  <ThingMadeOfStuffLabel>{0} {1}</ThingMadeOfStuffLabel>
+  <SomeonesRoom>{1} {PAWN_labelShort}</SomeonesRoom>
+  <CouplesRoom>{2} {PAWN1_labelShort} і {PAWN2_labelShort}</CouplesRoom>
+  <StatRelatesToCurrentRoom>Важливо для цього типу кімнати.</StatRelatesToCurrentRoom>
+  <DeepResourceRemaining>Під землею тут: {COUNT} {RESOURCE_label}.</DeepResourceRemaining>
+  <VariousLabel>(різне)</VariousLabel>
+  <ColonistDied>Загинув колоніст</ColonistDied>
+  <North>Північ</North>
+  <South>Південь</South>
+  <West>Захід</West>
+  <East>Схід</East>
+  <ApplyingTechprint>застосування технодруку ({0})</ApplyingTechprint>
+  <VariantOf>варіант</VariantOf>
+  <BornOfParents>народжений від {0}</BornOfParents>
+  <ParentsUnknown>батьки невідомі</ParentsUnknown>
+  <Colonist>колоніст</Colonist>
+</LanguageData>
