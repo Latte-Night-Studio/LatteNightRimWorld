@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SaveButton>Зберегти</SaveButton>
+  <ClearBinding>Очистити</ClearBinding>
+  <ResetBinding>Скинути до типових</ResetBinding>
+  <BindingButtonToolTip>Клацніть лівою кнопкою, щоб призначити клавішу, або правою — для додаткових дій</BindingButtonToolTip>
+  <BindingButtonToolTipController>Натисніть, щоб призначити кнопку, або лівий тригер — для додаткових дій</BindingButtonToolTipController>
+  <PressAnyKeyOrEsc>Натисніть будь-яку клавішу або Esc для скасування...</PressAnyKeyOrEsc>
+  <PressAnyKeyOrEscController>Натисніть будь-яку кнопку або {Key:Cancel} для скасування...</PressAnyKeyOrEscController>
+  <KeyBindingOverwritten>Призначення клавіші перезаписано: {0}</KeyBindingOverwritten>
+</LanguageData>
