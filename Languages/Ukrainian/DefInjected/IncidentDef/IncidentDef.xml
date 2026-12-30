@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Ambush.label>засідка</Ambush.label>
+  <Ambush.letterLabel>Караван у засідці</Ambush.letterLabel>
+  <Ambush.letterText>{0} потрапляє в засідку: {1} із {2}!</Ambush.letterText>
+  <CaravanDemand.label>вимога оплати</CaravanDemand.label>
+  <CaravanMeeting.label>зустріч караванів</CaravanMeeting.label>
+  <ManhunterAmbush.label>засідка лютих тварин</ManhunterAmbush.label>
+  <ManhunterAmbush.letterLabel>Караван у засідці (заражені тварини)</ManhunterAmbush.letterLabel>
+  <ManhunterAmbush.letterText>{0} потрапляє в засідку: {1}, заражені скарією та охочі до полювання!</ManhunterAmbush.letterText>
+  <Disease_AnimalFlu.label>грип (тварини)</Disease_AnimalFlu.label>
+  <Disease_AnimalFlu.letterLabel>Хвороба тварин: грип</Disease_AnimalFlu.letterLabel>
+  <Disease_AnimalFlu.letterText>{0} з ваших тварин захворіли на {2}.\n\nПодбайте про належне лікування й максимальний відпочинок.\n\nЗахворіли такі тварини</Disease_AnimalFlu.letterText>
+  <Disease_AnimalPlague.label>чума (тварини)</Disease_AnimalPlague.label>
+  <Disease_AnimalPlague.letterLabel>Хвороба тварин: чума</Disease_AnimalPlague.letterLabel>
+  <Disease_AnimalPlague.letterText>{0} з ваших тварин захворіли на {2}.\n\nПодбайте про належне лікування й максимальний відпочинок.\n\nЗахворіли такі тварини</Disease_AnimalPlague.letterText>
+  <Disease_FibrousMechanites.label>фіброзні механіти</Disease_FibrousMechanites.label>
+  <Disease_FibrousMechanites.letterLabel>Хвороба: фіброзні механіти</Disease_FibrousMechanites.letterLabel>
+  <Disease_FibrousMechanites.letterText>{0} з ваших {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко й лікар. Подбайте про належне лікування й проводьте в ліжку якомога більше часу.\n\nЗахворіли такі {1}</Disease_FibrousMechanites.letterText>
+  <Disease_Flu.label>грип</Disease_Flu.label>
+  <Disease_Flu.letterLabel>Хвороба: грип</Disease_Flu.letterLabel>
+  <Disease_Flu.letterText>{0} з ваших {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко й лікар. Подбайте про належне лікування й проводьте в ліжку якомога більше часу.\n\nЗахворіли такі {1}</Disease_Flu.letterText>
+  <Disease_GutWorms.label>кишкові черви</Disease_GutWorms.label>
+  <Disease_GutWorms.letterLabel>Хвороба: кишкові черви</Disease_GutWorms.letterLabel>
+  <Disease_GutWorms.letterText>{0} з ваших {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко й лікар. Подбайте про належне лікування й проводьте в ліжку якомога більше часу.\n\nЗахворіли такі {1}</Disease_GutWorms.letterText>
+  <Disease_Malaria.label>малярія</Disease_Malaria.label>
+  <Disease_Malaria.letterLabel>Хвороба: малярія</Disease_Malaria.letterLabel>
+  <Disease_Malaria.letterText>{0} з ваших {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко й лікар. Подбайте про належне лікування й проводьте в ліжку якомога більше часу.\n\nЗахворіли такі {1}</Disease_Malaria.letterText>
+  <Disease_MuscleParasites.label>м'язові паразити</Disease_MuscleParasites.label>
+  <Disease_MuscleParasites.letterLabel>Хвороба: м'язові паразити</Disease_MuscleParasites.letterLabel>
+  <Disease_MuscleParasites.letterText>{0} з ваших {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко й лікар. Подбайте про належне лікування й проводьте в ліжку якомога більше часу.\n\nЗахворіли такі {1}</Disease_MuscleParasites.letterText>
+  <Disease_OrganDecay.label>розпад органів</Disease_OrganDecay.label>
+  <Disease_OrganDecay.diseaseLethalLetterText>Без ліків або якоїсь заміни {PAWN_labelShort} помре.</Disease_OrganDecay.diseaseLethalLetterText>
+  <Disease_OrganDecay.letterLabel>Розпад органів: {PAWN_labelShort}</Disease_OrganDecay.letterLabel>
+  <Disease_OrganDecay.letterText>У {PAWN_labelShort} розвинулася плотожерна інфекція, відома як розпад органів, у {PAWN_possessive} {2}!\n\nУражений орган повільно втрачатиме функції протягом наступних {3} днів, а потім повністю відмре.\n\nЯкщо ви хочете, щоб {PAWN_labelShort} залишався(-лася) здоровою, встановіть заміну: {2}. Це може бути біонічний орган або природний орган, узятий у донора.</Disease_OrganDecay.letterText>
+  <Disease_Plague.label>чума</Disease_Plague.label>
+  <Disease_Plague.letterLabel>Хвороба: чума</Disease_Plague.letterLabel>
+  <Disease_Plague.letterText>{0} з ваших {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко й лікар. Подбайте про належне лікування й проводьте в ліжку якомога більше часу.\n\nЗахворіли такі {1}</Disease_Plague.letterText>
+  <Disease_SensoryMechanites.label>сенсорні механіти</Disease_SensoryMechanites.label>
+  <Disease_SensoryMechanites.letterLabel>Хвороба: сенсорні механіти</Disease_SensoryMechanites.letterLabel>
+  <Disease_SensoryMechanites.letterText>{0} з ваших {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко й лікар. Подбайте про належне лікування й проводьте в ліжку якомога більше часу.\n\nЗахворіли такі {1}</Disease_SensoryMechanites.letterText>
+  <Disease_SleepingSickness.label>сонна хвороба</Disease_SleepingSickness.label>
+  <Disease_SleepingSickness.letterLabel>Хвороба: сонна хвороба</Disease_SleepingSickness.letterLabel>
+  <Disease_SleepingSickness.letterText>{0} з ваших {1} захворіли на {2}.\n\nПереконайтеся, що у вас є медичне ліжко й лікар. Подбайте про належне лікування й проводьте в ліжку якомога більше часу.\n\nЗахворіли такі {1}</Disease_SleepingSickness.letterText>
+  <Alphabeavers.label>альфабобри</Alphabeavers.label>
+  <AmbrosiaSprout.label>поява амброзії</AmbrosiaSprout.label>
+  <AmbrosiaSprout.letterLabel>Пагін амброзії</AmbrosiaSprout.letterLabel>
+  <AmbrosiaSprout.letterText>Поруч виріс гай таємничих кущів амброзії! Якщо зачекати, поки рослини виростуть, можна буде зібрати смачні, приємні плоди, що трохи викликають звикання.</AmbrosiaSprout.letterText>
+  <ColdSnap.label>різке похолодання</ColdSnap.label>
+  <ColdSnap.letterLabel>Різке похолодання</ColdSnap.letterLabel>
+  <CropBlight.label>ураження врожаю</CropBlight.label>
+  <FarmAnimalsWanderIn.label>заходять свійські тварини</FarmAnimalsWanderIn.label>
+  <Flashstorm.label>блискавична буря</Flashstorm.label>
+  <Flashstorm.letterLabel>Блискавична буря</Flashstorm.letterLabel>
+  <HeatWave.label>спека</HeatWave.label>
+  <HeatWave.letterLabel>Спека</HeatWave.letterLabel>
+  <HerdMigration.label>міграція стада</HerdMigration.label>
+  <HerdMigration.letterLabel>Міграція тварин: {0}</HerdMigration.letterLabel>
+  <HerdMigration.letterText>Група {0} проходить через цю місцевість.\n\nВони не нападуть, якщо їх не спровокувати.</HerdMigration.letterText>
+  <MeteoriteImpact.label>падіння метеорита</MeteoriteImpact.label>
+  <MeteoriteImpact.letterLabel>Метеорит</MeteoriteImpact.letterLabel>
+  <MeteoriteImpact.letterText>У цій місцевості впав великий метеорит. Він залишив після себе брилу {0}.</MeteoriteImpact.letterText>
+  <PsychicDrone.label>психічний дрон</PsychicDrone.label>
+  <PsychicSoothe.label>психічний спокій</PsychicSoothe.label>
+  <RansomDemand.label>вимога викупу</RansomDemand.label>
+  <RansomDemand.letterLabel>Вимога викупу</RansomDemand.letterLabel>
+  <RefugeePodCrash.label>падіння транспортної капсули</RefugeePodCrash.label>
+  <ResourcePodCrash.label>падіння капсули з ресурсами</ResourcePodCrash.label>
+  <SelfTame.label>самоприручення</SelfTame.label>
+  <ShortCircuit.label>коротке замикання</ShortCircuit.label>
+  <ThrumboPasses.label>проходять трумбо</ThrumboPasses.label>
+  <ToxicFallout.label>токсичні опади</ToxicFallout.label>
+  <ToxicFallout.letterLabel>Токсичні опади</ToxicFallout.letterLabel>
+  <VolcanicWinter.label>вулканічна зима</VolcanicWinter.label>
+  <VolcanicWinter.letterLabel>Вулканічна зима</VolcanicWinter.letterLabel>
+  <WandererJoin.label>приєднання мандрівника</WandererJoin.label>
+  <WildManWandersIn.label>заходить дикун</WildManWandersIn.label>
+  <WildManWandersIn.letterLabel>{0} заходить</WildManWandersIn.letterLabel>
+  <WildManWandersIn.letterText>Дикун {1}, що живе серед диких тварин, зайшов у цю місцевість. {PAWN_pronoun} звуть {0}.\n\nВи можете спробувати приручити {PAWN_objective}.</WildManWandersIn.letterText>
+  <GameEndedWanderersJoin.label>приєднання мандрівників</GameEndedWanderersJoin.label>
+  <GameEndedWanderersJoin.letterLabel>Мандрівники приєднуються</GameEndedWanderersJoin.letterLabel>
+  <GameEndedWanderersJoin.letterText>Кілька мандрівників натрапили на рештки колонії й вирішили залишитися.\n\nМожливо, їм вдасться продовжити її історію.</GameEndedWanderersJoin.letterText>
+  <OrbitalTraderArrival.label>прибуття орбітального торговця</OrbitalTraderArrival.label>
+  <RaidFriendly.label>дружній рейд</RaidFriendly.label>
+  <ShipChunkDrop.label>падіння уламка корабля</ShipChunkDrop.label>
+  <StrangerInBlackJoin.label>людина в чорному</StrangerInBlackJoin.label>
+  <StrangerInBlackJoin.letterLabel>Людина в чорному</StrangerInBlackJoin.letterLabel>
+  <StrangerInBlackJoin.letterText>Відчувши біду, прибув таємничий [PAWN_kind].\n\nЧи зможе [PAWN_pronoun] усе виправити в цих краях?</StrangerInBlackJoin.letterText>
+  <TraderCaravanArrival.label>прибуття каравану торговців</TraderCaravanArrival.label>
+  <TravelerGroup.label>група мандрівників</TravelerGroup.label>
+  <VisitorGroup.label>група відвідувачів</VisitorGroup.label>
+  <AnimalInsanityMass.label>масове скаженіння тварин</AnimalInsanityMass.label>
+  <AnimalInsanitySingle.label>скаженіння однієї тварини</AnimalInsanitySingle.label>
+  <DeepDrillInfestation.label>зараження глибинного бура</DeepDrillInfestation.label>
+  <DeepDrillInfestation.letterLabel>Занадто глибоко: зараження</DeepDrillInfestation.letterLabel>
+  <DeepDrillInfestation.letterText>Вібрації від ваших глибинних бурів розлютили підземних комах. Тепер вони прокопують тунелі вгору, щоб помститися!\n\nОбережно: комахи розлючені й намагатимуться знищити вашу базу.</DeepDrillInfestation.letterText>
+  <DefoliatorShipPartCrash.label>падіння уламка корабля (дефоліатор)</DefoliatorShipPartCrash.label>
+  <DefoliatorShipPartCrash.letterLabel>Корабель-дефоліатор</DefoliatorShipPartCrash.letterLabel>
+  <DefoliatorShipPartCrash.letterText>Поруч упав великий уламок стародавнього корабля.\n\nЙого таємничий вплив убиватиме всі рослини в колі, що розширюється.\n\nЗнищте його якнайшвидше. Але обережно: він, імовірно, захищатиметься.</DefoliatorShipPartCrash.letterText>
+  <Infestation.label>нашестя</Infestation.label>
+  <Infestation.letterLabel>Нашестя</Infestation.letterLabel>
+  <Infestation.letterText>Гігантські комахи прокопують тунелі до вас! Вони прорвуться за кілька секунд і заснують вулики.\n\nВулики народжуватимуть більше комах і більше вуликів.\n\nЯкщо ви не хочете, щоб комахи заполонили всю місцевість, знищте вулики. Але обережно: комахи захищатимуть свій дім.</Infestation.letterText>
+  <ManhunterPack.label>зграя розлючених тварин</ManhunterPack.label>
+  <PsychicEmanatorShipPartCrash.label>падіння уламка корабля (психічний)</PsychicEmanatorShipPartCrash.label>
+  <PsychicEmanatorShipPartCrash.letterLabel>Психічний корабель</PsychicEmanatorShipPartCrash.letterLabel>
+  <PsychicEmanatorShipPartCrash.letterText>Поруч упав великий уламок стародавнього корабля.\n\nВаші колоністи відчувають його в глибині свідомості: він підбурює до неймовірних учинків. Вочевидь, на борту є машинна особистість із психічною проєкцією. І ця особистість недружня.\n\nЗнищте його якнайшвидше. Але обережно: він, імовірно, захищатиметься.</PsychicEmanatorShipPartCrash.letterText>
+  <RaidEnemy.label>ворожий рейд</RaidEnemy.label>
+  <Aurora.label>полярне сяйво</Aurora.label>
+  <Aurora.letterLabel>Полярне сяйво</Aurora.letterLabel>
+  <Eclipse.label>затемнення</Eclipse.label>
+  <Eclipse.letterLabel>Затемнення</Eclipse.letterLabel>
+  <SolarFlare.label>сонячний спалах</SolarFlare.label>
+  <SolarFlare.letterLabel>Сонячний спалах</SolarFlare.letterLabel>
+  <GiveQuest_EndGame_ShipEscape.label>пропозиція подорожі</GiveQuest_EndGame_ShipEscape.label>
+  <GiveQuest_EndGame_ShipEscape.letterLabel>Пропозиція подорожі</GiveQuest_EndGame_ShipEscape.letterLabel>
+  <GiveQuest_Random.label>завдання</GiveQuest_Random.label>
+  <GiveQuest_Random.letterLabel>Доступне завдання</GiveQuest_Random.letterLabel>
+</LanguageData>

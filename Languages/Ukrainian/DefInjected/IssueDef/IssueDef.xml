@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NutrientPasteEating.label>вживання поживної пасти</NutrientPasteEating.label>
+  <Cannibalism.label>канібалізм</Cannibalism.label>
+  <Corpses.label>трупи</Corpses.label>
+  <InsectMeat.label>м'ясо комах</InsectMeat.label>
+  <Lovin.label>фізична любов</Lovin.label>
+  <MarriageName.label>шлюбне прізвище</MarriageName.label>
+  <OrganUse.label>використання органів</OrganUse.label>
+  <Execution.label>страта</Execution.label>
+  <Ritual.label>ритуал</Ritual.label>
+  <SlaveTrading.label>работоргівля</SlaveTrading.label>
+  <SpouseCount_Female.label>подружжя жінки</SpouseCount_Female.label>
+  <SpouseCount_Male.label>подружжя чоловіка</SpouseCount_Male.label>
+</LanguageData>

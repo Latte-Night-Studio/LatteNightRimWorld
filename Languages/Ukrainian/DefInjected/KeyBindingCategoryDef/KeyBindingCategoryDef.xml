@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Architect.label>архітектор</Architect.label>
+  <Architect.description>Загальні елементи керування для меню режиму архітектора.</Architect.description>
+  <DebugMenu.label>меню налагодження</DebugMenu.label>
+  <DebugMenu.description>Елементи керування для меню налагодження. Активні лише в режимі розробки.</DebugMenu.description>
+  <Development.label>інструменти розробника</Development.label>
+  <Development.description>Елементи керування для розробників і моддерів. Активні лише в режимі розробки.</Development.description>
+  <Game.label>глобальні ігрові</Game.label>
+  <Game.description>Елементи керування режимом колонії, що діють у більшості ситуацій.</Game.description>
+  <GameMapCamera.label>камера</GameMapCamera.label>
+  <GameMapCamera.description>Елементи керування камерою.</GameMapCamera.description>
+  <MainTabs.label>головні вкладки</MainTabs.label>
+  <MainTabs.description>Елементи керування головними вкладками.</MainTabs.description>
+  <Modifiers.label>модифікатори</Modifiers.label>
+  <Modifiers.description>Елементи керування для зміни інших дій.</Modifiers.description>
+  <SelectionMisc.label>різне</SelectionMisc.label>
+  <SelectionMisc.description>Загальні елементи керування, що повторно використовуються багатьма предметами й об'єктами в грі.</SelectionMisc.description>
+  <SelectionSpecial.label>спеціальне</SelectionSpecial.label>
+  <SelectionSpecial.description>Спеціальні елементи керування, призначені для окремих функцій певних об'єктів.</SelectionSpecial.description>
+</LanguageData>
