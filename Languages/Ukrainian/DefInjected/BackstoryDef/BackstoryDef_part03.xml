@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BehaviourResearch74.description>[PAWN_nameDef] був(-ла) дикуном(-кою), якого(-у) захопили й змусили жити за законами сучасного суспільства. [PAWN_pronoun] швидко адаптувався(-лася) й став(-ла) дослідником(-цею) поведінки, зрештою отримавши(-ла) власну приватну установу.\n\n[PAWN_pronoun] спеціалізувався(-лася) на псових, але чимало дізнався(-лася) про всіх тварин. Однак [PAWN_pronoun] ніколи не цікавився(-лася) рослинами.</BehaviourResearch74.description>
+  <BehaviourResearch74.title>дослідник поведінки</BehaviourResearch74.title>
+  <BehaviourResearch74.titleFemale>дослідниця поведінки</BehaviourResearch74.titleFemale>
+  <BehaviourResearch74.titleShort>науковець</BehaviourResearch74.titleShort>
+  <BehaviourResearch74.titleShortFemale>науковиця</BehaviourResearch74.titleShortFemale>
+  <Blacksmith7.description>[PAWN_nameDef] як коваль на середньовічному світі здобув(-ла) славу за високу якість [PAWN_possessive] роботи. [PAWN_pronoun] також непогано володів(-ла) мечами, які [PAWN_pronoun] кував(-ла).</Blacksmith7.description>
+  <Blacksmith7.title>коваль</Blacksmith7.title>
+  <Blacksmith7.titleShort>коваль</Blacksmith7.titleShort>
+  <BlacksmithShooter21.description>Коли [PAWN_nameDef] був(-ла) юним(-ою) ковалем(-кою), поліція влаштувала наліт на сімейну крамницю. [PAWN_pronoun] застрелив(-ла) двох офіцерів, перш ніж вони вирубали [PAWN_objective] й заарештували.\n\nЗасуджений(-а) до довічного ув'язнення, [PAWN_nameDef] навчився(-лася) мандрувати й грабувати в інших злочинців.</BlacksmithShooter21.description>
+  <BlacksmithShooter21.title>коваль-стрілець</BlacksmithShooter21.title>
+  <BlacksmithShooter21.titleShort>зброяр</BlacksmithShooter21.titleShort>
+  <BlacksmithShooter21.titleShortFemale>зброярка</BlacksmithShooter21.titleShortFemale>
+  <BloodgameSurvivor6.description>[PAWN_nameDef] продали корпорації Corestars Entertainment й використали як м'ясо в одному з її всесистемних телешоу.\n\n[PAWN_possessive] маніпулятивна вдача зробила [PAWN_objective] справжнім кошмаром навіть для глядачів. [PAWN_pronoun] згодом опинився(-лася) вигнаним(-ою) на планету, повну смертоносних тварин, злочинців і озброєних дронів-камер.</BloodgameSurvivor6.description>
+  <BloodgameSurvivor6.title>вцілілий у кривавій грі</BloodgameSurvivor6.title>
+  <BloodgameSurvivor6.titleFemale>вціліла у кривавій грі</BloodgameSurvivor6.titleFemale>
+  <BloodgameSurvivor6.titleShort>учасник кривавої гри</BloodgameSurvivor6.titleShort>
+  <BloodgameSurvivor6.titleShortFemale>учасниця кривавої гри</BloodgameSurvivor6.titleShortFemale>
+  <BloodyDentist9.description>Після навчання в престижному коледжі слабка вдача [PAWN_nameDef] зрештою не витримала тиску розлючених адміністраторів і скигліїв-пацієнтів. [PAWN_pronoun] влаштував(-ла) таємну серію вбивств, знищивши багатьох із тих, хто був під [PAWN_possessive] опікою.\n\nПісля переслідування [PAWN_pronoun] зумів(-ла) втекти з [PAWN_possessive] планети й вирушити на новий світ.</BloodyDentist9.description>
+  <BloodyDentist9.title>кривавий дантист</BloodyDentist9.title>
+  <BloodyDentist9.titleFemale>кривава дантистка</BloodyDentist9.titleFemale>
+  <BloodyDentist9.titleShort>дантист</BloodyDentist9.titleShort>
+  <BloodyDentist9.titleShortFemale>дантистка</BloodyDentist9.titleShortFemale>
+  <BloodyWanderer28.description>[PAWN_nameDef] був(-ла) волоцюгою, мандрував(-ла) з міста в місто, брався(-лася) за випадкову роботу й крала, щоб вижити.\n\nОдного дня [PAWN_pronoun] пережив(-ла) нервовий зрив і вирушив(-ла) у довгу розправу, зруйнувавши кілька міст і вбивши багатьох. [PAWN_pronoun] зрештою заспокоївся(-лася), але [PAWN_possessive] жага крові ніколи не полишала [PAWN_objective].</BloodyWanderer28.description>
+  <BloodyWanderer28.title>кривавий волоцюга</BloodyWanderer28.title>
+  <BloodyWanderer28.titleFemale>кривава волоцюга</BloodyWanderer28.titleFemale>
+  <BloodyWanderer28.titleShort>волоцюга</BloodyWanderer28.titleShort>
+  <BloodyWanderer28.titleShortFemale>волоцюга</BloodyWanderer28.titleShortFemale>
+  <BountyHunter17.description>[PAWN_nameDef] був(-ла) приватним(-ою) мисливцем(-цею) за головами. [PAWN_pronoun] проводив(-ла) [PAWN_possessive] дні, полюючи на космічних піратів і збираючи грошові винагороди.</BountyHunter17.description>
+  <BountyHunter17.title>мисливець за головами</BountyHunter17.title>
+  <BountyHunter17.titleFemale>мисливиця за головами</BountyHunter17.titleFemale>
+  <BountyHunter17.titleShort>мисливець</BountyHunter17.titleShort>
+  <BountyHunter17.titleShortFemale>мисливиця</BountyHunter17.titleShortFemale>
+  <BountyHunter41.description>[PAWN_nameDef] був(-ла) мисливцем(-цею) за головами на величезному сяйносвіті. [PAWN_pronoun] виконував(-ла) делікатні доручення для надзвичайно багатих клієнтів і славився(-лася) тихим виконанням вироків та цілковитою скритністю.</BountyHunter41.description>
+  <BountyHunter41.title>мисливець за головами</BountyHunter41.title>
+  <BountyHunter41.titleFemale>мисливиця за головами</BountyHunter41.titleFemale>
+  <BountyHunter41.titleShort>мисливець</BountyHunter41.titleShort>
+  <BountyHunter41.titleShortFemale>мисливиця</BountyHunter41.titleShortFemale>
+  <BountyHunter93.description>[PAWN_nameDef] довелося шукати новий спосіб застосувати [PAWN_possessive] бойові навички після закінчення громадянської війни. [PAWN_pronoun] вирішив(-ла) полювати на воєнних злочинців і невдовзі усвідомив(-ла), що [PAWN_pronoun] отримує задоволення, ловлячи поганих хлопців будь-якими засобами.</BountyHunter93.description>
+  <BountyHunter93.title>мисливець за головами</BountyHunter93.title>
+  <BountyHunter93.titleFemale>мисливиця за головами</BountyHunter93.titleFemale>
+  <BountyHunter93.titleShort>мисливець</BountyHunter93.titleShort>
+  <BountyHunter93.titleShortFemale>мисливиця</BountyHunter93.titleShortFemale>
+  <Brigand68.description>[PAWN_nameDef] літав(-ла) з ватагою розбійників, яких [PAWN_pronoun] називав(-ла) друзями. [PAWN_pronoun] навіть мав(-ла) [PAWN_possessive] власний корабель — «Гноєшльоп 2000».</Brigand68.description>
+  <Brigand68.title>розбійник</Brigand68.title>
+  <Brigand68.titleFemale>розбійниця</Brigand68.titleFemale>
+  <Brigand68.titleShort>розбійник</Brigand68.titleShort>
+  <Brigand68.titleShortFemale>розбійниця</Brigand68.titleShortFemale>
+  <BushSniper94.description>Мирне життя [PAWN_nameDef] обірвалося, коли [PAWN_possessive] країну жорстоко захопили.\n\n[PAWN_nameDef] пішов(-шла) на службу, щойно [PAWN_pronoun] досяг(-ла) повноліття, і швидко виявив(-ла) хист до гвинтівок. [PAWN_pronoun] місяцями жив(-ла) в лісах, відстрілюючи солдатів, які наважувалися перетнути кордон.</BushSniper94.description>
+  <BushSniper94.title>лісовий снайпер</BushSniper94.title>
+  <BushSniper94.titleFemale>лісова снайперка</BushSniper94.titleFemale>
+  <BushSniper94.titleShort>снайпер</BushSniper94.titleShort>
+  <BushSniper94.titleShortFemale>снайперка</BushSniper94.titleShortFemale>
+  <BusinessGangster58.description>Тримаючись на крок попереду закону, [PAWN_nameDef] став(-ла) цілком легальним(-ою) бізнесменом(-кою) й змушував(-ла) замовкнути кожного, хто наважувався казати інакше. Як власник(-ця) борделів, підпільних шинків і закусочних, [PAWN_nameDef] процвітав(-ла), поки [PAWN_possessive] конкуренти страждали від серії нещасних і нез'ясованих випадків.</BusinessGangster58.description>
+  <BusinessGangster58.title>бізнес-гангстер</BusinessGangster58.title>
+  <BusinessGangster58.titleFemale>бізнес-гангстерка</BusinessGangster58.titleFemale>
+  <BusinessGangster58.titleShort>гангстер</BusinessGangster58.titleShort>
+  <BusinessGangster58.titleShortFemale>гангстерка</BusinessGangster58.titleShortFemale>
+  <Caravaneer53.description>[PAWN_nameDef] був(-ла) ватажком(-жею) каравану. [PAWN_pronoun] відповідав(-ла) за безпеку [PAWN_possessive] каравану й очолював(-ла) незліченні торгові угоди.\n\n[PAWN_pronoun] і [PAWN_possessive] люди процвітали, але їхні статки зробили їх мішенню для розбійників. Їм часто доводилося братися за зброю, щоб відбиватися від бандитів і розбійників на дорогах.</Caravaneer53.description>
+  <Caravaneer53.title>караванник</Caravaneer53.title>
+  <Caravaneer53.titleFemale>караванниця</Caravaneer53.titleFemale>
+  <Caravaneer53.titleShort>караванник</Caravaneer53.titleShort>
+  <Caravaneer53.titleShortFemale>караванниця</Caravaneer53.titleShortFemale>
+  <CargoPilot58.description>[PAWN_nameDef] виріс(-ла) серед вантажників на далекобійному рудовозі. [PAWN_pronoun] відточив(-ла) [PAWN_possessive] навички торгівлі й маніпулювання людьми, перевозячи зброю між системами.</CargoPilot58.description>
+  <CargoPilot58.title>вантажний пілот</CargoPilot58.title>
+  <CargoPilot58.titleShort>пілот</CargoPilot58.titleShort>
+  <CasketBuilder52.description>[PAWN_nameDef] захоплювався(-лася) кріосном і провів(-ла) [PAWN_possessive] життя, вивчаючи цю таємничу технологію.\n\nПрацюючи складальником(-цею) на середньосвіті, [PAWN_nameDef] збудував(-ла) експериментальний прототип капсули з викинутих деталей. На жаль, поки [PAWN_pronoun] шукав(-ла) останній компонент, [PAWN_possessive] дім зрівняли з землею вибухівкою.</CasketBuilder52.description>
+  <CasketBuilder52.title>будівельник капсул</CasketBuilder52.title>
+  <CasketBuilder52.titleFemale>будівельниця капсул</CasketBuilder52.titleFemale>
+  <CasketBuilder52.titleShort>будівельник</CasketBuilder52.titleShort>
+  <CasketBuilder52.titleShortFemale>будівельниця</CasketBuilder52.titleShortFemale>
+  <Castaway81.description>[PAWN_nameDef] був(-ла) пасажиром(-кою) звичайного міжзоряного рейсу. Коли [PAWN_possessive] корабель знищили, [PAWN_pronoun] кілька років прожив(-ла) як покинутий(-а) на безлюдній планеті.</Castaway81.description>
+  <Castaway81.title>покинутий(-а)</Castaway81.title>
+  <Castaway81.titleShort>покинутий(-а)</Castaway81.titleShort>
+  <Chemist73.description>[PAWN_nameDef] був(-ла) науковцем-хіміком. [PAWN_pronoun] працював(-ла) з хімікатами — від фармацевтики до вибухівки — щоб розробляти нові речовини й методи лікування.</Chemist73.description>
+  <Chemist73.title>хімік</Chemist73.title>
+  <Chemist73.titleShort>хімік</Chemist73.titleShort>
+  <Chemist78.description>[PAWN_nameDef] був(-ла) відомим(-ою) хіміком(-инею) на процвітаючому середньосвіті.\n\nПісля проведення нелюдських експериментів, що перетворювали людей на звірів, [PAWN_pronoun] був(-ла) заарештований(-а) й засланий(-а) на далекий крайсвіт.</Chemist78.description>
+  <Chemist78.title>хімік</Chemist78.title>
+  <Chemist78.titleShort>хімік</Chemist78.titleShort>
+  <ChiefEngineer62.description>[PAWN_nameDef] як головний(-а) інженер(-ка) на борту великого зорельота був(-ла) експертом(-кою) у всьому мудрому й складному.\n\n[PAWN_pronoun] покладався(-лася) на інших членів екіпажу в деяких базових життєвих потребах. [PAWN_pronoun] і [PAWN_possessive] корабель зрештою зникли в тривалому сні-подорожі дослідження.</ChiefEngineer62.description>
+  <ChiefEngineer62.title>головний інженер</ChiefEngineer62.title>
+  <ChiefEngineer62.titleFemale>головна інженерка</ChiefEngineer62.titleFemale>
+  <ChiefEngineer62.titleShort>інженер</ChiefEngineer62.titleShort>
+  <ChiefEngineer62.titleShortFemale>інженерка</ChiefEngineer62.titleShortFemale>
+  <CivilEngineer2.description>[PAWN_nameDef] був(-ла) відомим(-ою) цивільним(-ою) інженером(-кою). [PAWN_possessive] робота полягала в проєктуванні й обслуговуванні скельних укріплень. [PAWN_pronoun] виконував(-ла) достатньо статистичного аналізу, щоб тримати [PAWN_possessive] розум гострим.</CivilEngineer2.description>
+  <CivilEngineer2.title>цивільний інженер</CivilEngineer2.title>
+  <CivilEngineer2.titleFemale>цивільна інженерка</CivilEngineer2.titleFemale>
+  <CivilEngineer2.titleShort>інженер</CivilEngineer2.titleShort>
+  <CivilEngineer2.titleShortFemale>інженерка</CivilEngineer2.titleShortFemale>
+  <CivilServant25.description>[PAWN_nameDef] був(-ла) чиновником(-цею) на державній службі.\n\nХоч [PAWN_possessive] родинні зв'язки просунули [PAWN_objective] далеко, [PAWN_possessive] відкритий опір планам [PAWN_possessive] керівників гальмував [PAWN_possessive] кар'єрне зростання. Дехто називав [PAWN_nameDef] «червоним принцом», а співчуття бідним зрештою призвело до ганьби в [PAWN_possessive] кар'єрі.</CivilServant25.description>
+  <CivilServant25.title>держслужбовець</CivilServant25.title>
+  <CivilServant25.titleFemale>держслужбовиця</CivilServant25.titleFemale>
+  <CivilServant25.titleShort>бюрократ</CivilServant25.titleShort>
+  <CivilServant25.titleShortFemale>бюрократка</CivilServant25.titleShortFemale>
+  <ClanChief14.description>[PAWN_nameDef] керував(-ла) невеликим злочинним кланом на віддаленому торговому вузлі.</ClanChief14.description>
+  <ClanChief14.title>ватажок клану</ClanChief14.title>
+  <ClanChief14.titleFemale>ватажка клану</ClanChief14.titleFemale>
+  <ClanChief14.titleShort>ватажок</ClanChief14.titleShort>
+  <ClanChief14.titleShortFemale>ватажка</ClanChief14.titleShortFemale>
+  <CloneFarmer58.description>Збирати продукцію клон-ферм здебільшого доводиться самим клонам — особливо тим, чиї симуляції мали соціальний нахил. Цей клон був саме таким: він утік із ферм і вирушив до зірок.</CloneFarmer58.description>
+  <CloneFarmer58.title>клон-фермер</CloneFarmer58.title>
+  <CloneFarmer58.titleShort>клон</CloneFarmer58.titleShort>
+  <ColiseumFighter22.description>Застосувавши знання, які [PAWN_pronoun] здобув(-ла) за роки серед бійців, [PAWN_pronoun] став(-ла) успішним(-ою) гладіатором(-кою) на арені, яку [PAWN_pronoun] колись прибирав(-ла).</ColiseumFighter22.description>
+  <ColiseumFighter22.title>гладіатор</ColiseumFighter22.title>
+  <ColiseumFighter22.titleFemale>гладіаторка</ColiseumFighter22.titleFemale>
+  <ColiseumFighter22.titleShort>боєць</ColiseumFighter22.titleShort>
+  <ColiseumFighter22.titleShortFemale>бійчиня</ColiseumFighter22.titleShortFemale>
+  <ColonialGovernor78.description>Розчарувавшись у корумпованій владі, [PAWN_nameDef] балотувався(-лася) на посаду губернатора й переміг(-ла). Однак місцеві банди та їхні кишенькові чиновники невдовзі витіснили [PAWN_objective] з влади.\n\n[PAWN_pronoun] залишив(-ла) громаду, щоб повернутися до [PAWN_possessive] життя маршала.</ColonialGovernor78.description>
+  <ColonialGovernor78.title>колоніальний губернатор</ColonialGovernor78.title>
+  <ColonialGovernor78.titleFemale>колоніальна губернаторка</ColonialGovernor78.titleFemale>
+  <ColonialGovernor78.titleShort>губернатор</ColonialGovernor78.titleShort>
+  <ColonialGovernor78.titleShortFemale>губернаторка</ColonialGovernor78.titleShortFemale>
+  <ColonyEngineer7.description>Діти захопили установу й проголосили незалежність від корпорації.\n\n[PAWN_nameDef] використав(-ла) систему VR, щоб стати майстром-інженером(-кою), і [PAWN_pronoun] старанно працював(-ла) над підготовкою колонії до неминучого повернення корпорації.</ColonyEngineer7.description>
+  <ColonyEngineer7.title>інженер колонії</ColonyEngineer7.title>
+  <ColonyEngineer7.titleFemale>інженерка колонії</ColonyEngineer7.titleFemale>
+  <ColonyEngineer7.titleShort>інженер</ColonyEngineer7.titleShort>
+  <ColonyEngineer7.titleShortFemale>інженерка</ColonyEngineer7.titleShortFemale>
+  <CombatEngineer30.description>[PAWN_nameDef] був(-ла) завербований(-а) військовими як інженер(-ка) й залучений(-а) до вдосконалення флотських шатлів. Жорстка підготовка навчила [PAWN_objective] будувати й ремонтувати військову техніку та споруди.\n\nОдна місія залишила [PAWN_nameDef] із пірофобією й стійким бажанням уникати рослин.</CombatEngineer30.description>
+  <CombatEngineer30.title>бойовий інженер</CombatEngineer30.title>
+  <CombatEngineer30.titleFemale>бойова інженерка</CombatEngineer30.titleFemale>
+  <CombatEngineer30.titleShort>інженер</CombatEngineer30.titleShort>
+  <CombatEngineer30.titleShortFemale>інженерка</CombatEngineer30.titleShortFemale>
+  <CombatEngineer4.description>[PAWN_nameDef] став(-ла) бойовим(-ою) інженером(-кою). [PAWN_pronoun] будував(-ла) бази, лагодив(-ла) гармати й ремонтував(-ла) машини для армії — коли [PAWN_pronoun] не стріляв(-ла) по людях, звісно.</CombatEngineer4.description>
+  <CombatEngineer4.title>бойовий інженер</CombatEngineer4.title>
+  <CombatEngineer4.titleFemale>бойова інженерка</CombatEngineer4.titleFemale>
+  <CombatEngineer4.titleShort>інженер</CombatEngineer4.titleShort>
+  <CombatEngineer4.titleShortFemale>інженерка</CombatEngineer4.titleShortFemale>
+  <CombatMedic82.description>Після того як [PAWN_possessive] батьківщина вступила у масштабну війну, [PAWN_nameDef] був(-ла) призваний(-а) до армії як бойовий(-а) медик(-киня).\n\n[PAWN_possessive] кілька років в окопах, витрачених на порятунок [PAWN_possessive] побратимів, дали [PAWN_objective] загострене відчуття першої допомоги. Втрата багатьох друзів зробила [PAWN_objective] стійким(-ою) й стриманим(-ою).</CombatMedic82.description>
+  <CombatMedic82.title>бойовий медик</CombatMedic82.title>
+  <CombatMedic82.titleFemale>бойова медикиня</CombatMedic82.titleFemale>
+  <CombatMedic82.titleShort>медик</CombatMedic82.titleShort>
+  <CombatMedic82.titleShortFemale>медикиня</CombatMedic82.titleShortFemale>
+  <CombatMedtech59.description>Як військовий(-а) медтехнік(-киня), [PAWN_nameDef] мав(-ла) лагодити й будувати все, до чого [PAWN_pronoun] міг(-ла) дістати [PAWN_possessive] руки — від живих людей до машин і мехів.\n\nВідправлений(-а) в небезпечні райони, [PAWN_pronoun] ніколи не мав(-ла) проблем із порятунком життів солдатів і створенням технологій та машин, потрібних для перемоги.</CombatMedtech59.description>
+  <CombatMedtech59.title>бойовий медтехнік</CombatMedtech59.title>
+  <CombatMedtech59.titleShort>медик</CombatMedtech59.titleShort>
+  <CombatNegotiator31.description>Утікши з [PAWN_possessive] рідного світу, [PAWN_nameDef] вирушив(-ла) зі [PAWN_possessive] навичками до зірок.\n\n[PAWN_pronoun] вирішив(-ла) працювати найманим(-ою) стрільцем(-ем), служачи різним повстанським організаціям, поневоленим групам і торговим анклавам. [PAWN_possessive] фахом були переговори в бойових ситуаціях.</CombatNegotiator31.description>
+  <CombatNegotiator31.title>бойовий переговорник</CombatNegotiator31.title>
+  <CombatNegotiator31.titleFemale>бойова переговорниця</CombatNegotiator31.titleFemale>
+  <CombatNegotiator31.titleShort>переговорник</CombatNegotiator31.titleShort>
+  <CombatNegotiator31.titleShortFemale>переговорниця</CombatNegotiator31.titleShortFemale>
+  <CommonerLord45.description>Після років навчання бойовим мистецтвам і дипломатії [PAWN_nameDef] зрештою отримав(-ла) землю й підданих [PAWN_possessive] під владу.\n\nЧерез простонародне походження [PAWN_nameDef] інші лорди не схвалювали цього. Вони підставили [PAWN_objective] під жахливий злочин, і імператор не мав вибору, крім як вислати [PAWN_objective].</CommonerLord45.description>
+  <CommonerLord45.title>лорд-простолюдин</CommonerLord45.title>
+  <CommonerLord45.titleFemale>леді-простолюдинка</CommonerLord45.titleFemale>
+  <CommonerLord45.titleShort>лорд</CommonerLord45.titleShort>
+  <CommonerLord45.titleShortFemale>леді</CommonerLord45.titleShortFemale>
+  <ComputerEngineer10.description>Знудьгувавшись від [PAWN_possessive] офісної роботи програміста й сумучи за славними днями Академії, [PAWN_nameDef] побачив(-ла) рекламу фронтиру, де «виживають лише сильні».\n\nРазом із [PAWN_possessive] дружиною Морган [PAWN_nameDef] вирушив(-ла) у подорож у невідоме.</ComputerEngineer10.description>
+  <ComputerEngineer10.title>комп'ютерний інженер</ComputerEngineer10.title>
+  <ComputerEngineer10.titleShort>технар</ComputerEngineer10.titleShort>
+  <ComputerEngineer36.description>Спираючись на [PAWN_possessive] дитячий досвід, [PAWN_nameDef] став(-ла) комп'ютерним(-ою) інженером(-кою). [PAWN_pronoun] також навчився(-лася) створювати витончені скульптури й різноманітну електроніку задля розваги.\n\n[PAWN_nameDef] полюбив(-ла) технології й здебільшого полишив(-ла) спілкування з людьми. Використання комп'ютерів як друзів залишило [PAWN_nameDef] нездатним(-ою) піклуватися про інших.</ComputerEngineer36.description>
+  <ComputerEngineer36.title>комп'ютерний інженер</ComputerEngineer36.title>
+  <ComputerEngineer36.titleFemale>комп'ютерна інженерка</ComputerEngineer36.titleFemale>
+  <ComputerEngineer36.titleShort>інженер</ComputerEngineer36.titleShort>
+  <ComputerEngineer36.titleShortFemale>інженерка</ComputerEngineer36.titleShortFemale>
+  <CoreworldJeweler19.description>Після того як [PAWN_nameDef] завершив(-ла) всі [PAWN_possessive] операції, [PAWN_pronoun] виявив(-ла), що [PAWN_pronoun] має багато часу й енергії для [PAWN_possessive] пристрасті: виготовлення дрібничок. [PAWN_pronoun] роками вдосконалював(-ла) [PAWN_possessive] мистецтво ювеліра, а потім залишив(-ла) [PAWN_possessive] рідний світ, щоб продавати [PAWN_possessive] вироби по всій галактиці.</CoreworldJeweler19.description>
+  <CoreworldJeweler19.title>ювелір ядросвіту</CoreworldJeweler19.title>
+  <CoreworldJeweler19.titleFemale>ювелірка ядросвіту</CoreworldJeweler19.titleFemale>
+  <CoreworldJeweler19.titleShort>ювелір</CoreworldJeweler19.titleShort>
+  <CoreworldJeweler19.titleShortFemale>ювелірка</CoreworldJeweler19.titleShortFemale>
+  <CorporateBuilder58.description>Навіть коли [PAWN_pronoun] киснув(-ла) у [PAWN_possessive] власному змарнованому потенціалі, [PAWN_nameDef] виявив(-ла), що [PAWN_pronoun] має хист швидко переносити предмети. Саме цього хотіли планетарні мегакорпорації в своїх будівельних відділах.\n\nНа жаль, монотонна робота стерла [PAWN_possessive] решту творчих поривів.</CorporateBuilder58.description>
+  <CorporateBuilder58.title>корпоративний будівельник</CorporateBuilder58.title>
+  <CorporateBuilder58.titleFemale>корпоративна будівельниця</CorporateBuilder58.titleFemale>
+  <CorporateBuilder58.titleShort>будівельник</CorporateBuilder58.titleShort>
+  <CorporateBuilder58.titleShortFemale>будівельниця</CorporateBuilder58.titleShortFemale>
+  <CorpResearcher71.description>[PAWN_nameDef] був(-ла) проданий(-а) корпорації й змушений(-а) працювати корпоративним(-ою) рабом(-инею), займаючись науковими дослідженнями.\n\nНе зумівши пристосуватися до соціальних ігор [PAWN_possessive] робочого місця, [PAWN_pronoun] закопав(-ла) [PAWN_objective] у [PAWN_possessive] роботу й не зміг(-ла) просунутися корпоративними сходами. Щодня [PAWN_pronoun] мріяв(-ла), щоб його/її залишили в спокої.</CorpResearcher71.description>
+  <CorpResearcher71.title>корпоративний дослідник</CorpResearcher71.title>
+  <CorpResearcher71.titleFemale>корпоративна дослідниця</CorpResearcher71.titleFemale>
+  <CorpResearcher71.titleShort>дослідник</CorpResearcher71.titleShort>
+  <CorpResearcher71.titleShortFemale>дослідниця</CorpResearcher71.titleShortFemale>
+  <CorpResearcher93.description>[PAWN_nameDef] був(-ла) провідним(-ою) дослідником(-цею) великої корпорації з дослідження космосу.</CorpResearcher93.description>
+  <CorpResearcher93.title>корпоративний дослідник</CorpResearcher93.title>
+  <CorpResearcher93.titleFemale>корпоративна дослідниця</CorpResearcher93.titleFemale>
+  <CorpResearcher93.titleShort>дослідник</CorpResearcher93.titleShort>
+  <CorpResearcher93.titleShortFemale>дослідниця</CorpResearcher93.titleShortFemale>
+  <CosmeticReject64.description>Публіка сяйносвіту ще не була готова до [PAWN_nameDef] серіалу на Vidtube з усіма його гайковими ключами, молотками й кресленнями — мовляв, така робота для механоїдів! Не збентежившись, [PAWN_pronoun] вирушив(-ла) до зірок у пошуках людей, які оцінять [PAWN_possessive] навички. Щоправда, тутешня дика природа виглядає страшно...</CosmeticReject64.description>
+  <CosmeticReject64.title>мандрівний(-а) майстер(-иня) на всі руки</CosmeticReject64.title>
+  <CosmeticReject64.titleShort>майстер(-иня) на всі руки</CosmeticReject64.titleShort>
+  <CosmeticSurgeon36.description>[PAWN_nameDef] мав(-ла) жахливі манери біля ліжка через [PAWN_possessive] різкість. [PAWN_pronoun] часто залякував(-ла) [PAWN_possessive] пацієнтів, щоб ті погоджувалися на пластичні операції. [PAWN_pronoun] заробив(-ла) на цьому чимало грошей.\n\nХоч дуже старанний(-а) й обережний(-а) у [PAWN_possessive] роботі, [PAWN_pronoun] ніколи не мусив(-ла) ворушити пальцем, виконуючи хатні справи.</CosmeticSurgeon36.description>
+  <CosmeticSurgeon36.title>пластичний хірург</CosmeticSurgeon36.title>
+  <CosmeticSurgeon36.titleFemale>пластична хірургиня</CosmeticSurgeon36.titleFemale>
+  <CosmeticSurgeon36.titleShort>хірург</CosmeticSurgeon36.titleShort>
+  <CosmeticSurgeon36.titleShortFemale>хірургиня</CosmeticSurgeon36.titleShortFemale>
+  <CostumeCrafter41.description>Удень [PAWN_nameDef] був(-ла) офісним(-ою) працівником(-цею) на середньосвіті. Уночі [PAWN_pronoun] проєктував(-ла) й шив(-ла) викрутні костюми монстрів для конвентів наукової фантастики.\n\n[PAWN_pronoun] чимало дізнався(-лася) про шиття. На жаль, це сталося ціною здатності готувати щось складніше за готову їжу.</CostumeCrafter41.description>
+  <CostumeCrafter41.title>майстер костюмів</CostumeCrafter41.title>
+  <CostumeCrafter41.titleFemale>майстриня костюмів</CostumeCrafter41.titleFemale>
+  <CostumeCrafter41.titleShort>костюмер</CostumeCrafter41.titleShort>
+  <CostumeCrafter41.titleShortFemale>костюмерка</CostumeCrafter41.titleShortFemale>
+  <CraftShaper37.description>[PAWN_nameDef] роками замикав(-ла) [PAWN_objective] у [PAWN_possessive] студії, замовляючи доставку їжі, щоб економити час на готуванні.\n\nЗрештою [PAWN_possessive] творіння принесли [PAWN_objective] найвищу пошану світу Семантика: дозвіл матеріалізувати будь-який задум за лічені хвилини найпередовішими технологіями.</CraftShaper37.description>
+  <CraftShaper37.title>творець форм</CraftShaper37.title>
+  <CraftShaper37.titleShort>формувальник</CraftShaper37.titleShort>
+  <CrimeLord10.description>Через жорстокість і брутальність [PAWN_nameDef] піднявся(-лася) до статусу кримінального авторитета.\n\n[PAWN_pronoun] покладався(-лася) вже не так на [PAWN_possessive] кулаки, як на [PAWN_possessive] зброю. [PAWN_possessive] репутація швидко поширилася завдяки [PAWN_possessive] холоднокровності й безжальним методам.</CrimeLord10.description>
+  <CrimeLord10.title>кримінальний авторитет</CrimeLord10.title>
+  <CrimeLord10.titleShort>авторитет</CrimeLord10.titleShort>
+  <CriminalKingpin36.description>[PAWN_nameDef] відкрив(-ла) у собі [PAWN_possessive] дар: люди робили те, що [PAWN_pronoun] казав(-ла), тоді коли [PAWN_pronoun] казав(-ла). Скориставшись цим, [PAWN_pronoun] вирушив(-ла) до крайсвітів, щоб прославити [PAWN_objective] у кримінальному підпіллі.\n\nТе, що люди все робили для [PAWN_objective], навчило [PAWN_objective] уникати ручної праці будь-якою ціною.</CriminalKingpin36.description>
+  <CriminalKingpin36.title>кримінальний ватажок</CriminalKingpin36.title>
+  <CriminalKingpin36.titleShort>ватажок</CriminalKingpin36.titleShort>
+  <CriminalSurgeon99.description>Будучи поруч із багатьма пораненими колегами-злочинцями, [PAWN_nameDef] узяв(-ла) на [PAWN_objective] обов'язок лікувати їх. Хоч багато людей померло, [PAWN_pronoun] все ж набив(-ла) руку на роботі з ножами.</CriminalSurgeon99.description>
+  <CriminalSurgeon99.title>кримінальний хірург</CriminalSurgeon99.title>
+  <CriminalSurgeon99.titleFemale>кримінальна хірургиня</CriminalSurgeon99.titleFemale>
+  <CriminalSurgeon99.titleShort>хірург</CriminalSurgeon99.titleShort>
+  <CriminalSurgeon99.titleShortFemale>хірургиня</CriminalSurgeon99.titleShortFemale>
+  <DeepSpaceSurveyor1.description>[PAWN_nameDef] був(-ла) дослідником(-цею) глибокого космосу. [PAWN_pronoun] вивчав(-ла), які світи найбільше підходять для колонізації.\n\n[PAWN_possessive] експедиції зустрічали ворожі тубільці, зеленошкірі космічні жінки й самозвані грецькі боги. Переживши чимало перестрілок, [PAWN_pronoun] навчився(-лася) будувати примітивні токарні верстати й кам'яні гармати, щоб відбивати ворогів.</DeepSpaceSurveyor1.description>
+  <DeepSpaceSurveyor1.title>дослідник глибокого космосу</DeepSpaceSurveyor1.title>
+  <DeepSpaceSurveyor1.titleFemale>дослідниця глибокого космосу</DeepSpaceSurveyor1.titleFemale>
+  <DeepSpaceSurveyor1.titleShort>дослідник</DeepSpaceSurveyor1.titleShort>
+  <DeepSpaceSurveyor1.titleShortFemale>дослідниця</DeepSpaceSurveyor1.titleShortFemale>
+  <Defector95.description>[PAWN_nameDef] вирішив(-ла) полишити деспотичну диктатуру, де [PAWN_pronoun] жив(-ла). [PAWN_possessive] утечу сприйняли погано, і за [PAWN_objective] вислали агентів.\n\n[PAWN_pronoun] роками переховувався(-лася). Оскільки [PAWN_pronoun] не міг(-ла) довіряти жодному лікарю, [PAWN_pronoun] лікував(-ла) [PAWN_possessive] власні рани. Випробування зробило [PAWN_objective] озлобленим(-ою) й недовірливим(-ою).</Defector95.description>
+  <Defector95.title>перебіжчик</Defector95.title>
+  <Defector95.titleFemale>перебіжчиця</Defector95.titleFemale>
+  <Defector95.titleShort>перебіжчик</Defector95.titleShort>
+  <Defector95.titleShortFemale>перебіжчиця</Defector95.titleShortFemale>
+  <DefenseLawyer71.description>[PAWN_nameDef] виявив(-ла), що [PAWN_pronoun] може заробити більше швидким словом, ніж бластером. Шукаючи роботу, де [PAWN_possessive] золотий язик став би в пригоді, [PAWN_pronoun] звернувся(-лася) до права.\n\n[PAWN_pronoun] часто захищав(-ла) нелегальних гонщиків на швидкісних апаратах, з якими [PAWN_pronoun] виріс(-ла).</DefenseLawyer71.description>
+  <DefenseLawyer71.title>адвокат</DefenseLawyer71.title>
+  <DefenseLawyer71.titleFemale>адвокатка</DefenseLawyer71.titleFemale>
+  <DefenseLawyer71.titleShort>юрист</DefenseLawyer71.titleShort>
+  <DefenseLawyer71.titleShortFemale>юристка</DefenseLawyer71.titleShortFemale>
+  <DestroyerGeneral26.description>[PAWN_nameDef] мав(-ла) звання генерала-винищувача в потужній середньосвітській армії.\n\n[PAWN_pronoun] славився(-лася) [PAWN_possessive] майстерністю володіння зброєю, а також був(-ла) добрим(-ою) пілотом(-кою) корабля.</DestroyerGeneral26.description>
+  <DestroyerGeneral26.title>генерал-винищувач</DestroyerGeneral26.title>
+  <DestroyerGeneral26.titleShort>генерал</DestroyerGeneral26.titleShort>
+  <DischargedSoldier53.description>[PAWN_nameDef] продавав(-ла) [PAWN_objective] заради [PAWN_possessive] звички до наркотиків. Рятуючись, [PAWN_pronoun] пішов(-шла) до війська й навчився(-лася) битися.\n\nЗанадто розумний(-а) для армії, [PAWN_pronoun] ставив(-ла) під сумнів і часто не погоджувався(-лася) з рішеннями [PAWN_possessive] командирів. Це зрештою призвело до [PAWN_possessive] ганебного звільнення й залишило [PAWN_objective] з образою на [PAWN_possessive] плечі.</DischargedSoldier53.description>
+  <DischargedSoldier53.title>звільнений солдат</DischargedSoldier53.title>
+  <DischargedSoldier53.titleFemale>звільнена солдатка</DischargedSoldier53.titleFemale>
+  <DischargedSoldier53.titleShort>солдат</DischargedSoldier53.titleShort>
+  <DischargedSoldier53.titleShortFemale>солдатка</DischargedSoldier53.titleShortFemale>
+  <DoomsdayPariah18.description>[PAWN_nameDef] зумів(-ла) відкрити сховище потойбічних технологій, обшукуючи розкопки. [PAWN_pronoun] мимоволі активував(-ла) пристрій судного дня, який знищив усе живе на планеті. Цікавлячись технологіями більше за людське життя, [PAWN_pronoun] піднявся(-лася) на борт корабля зі сховища й вирушив(-ла) шукати нові реліквії, щоб зловживати ними.</DoomsdayPariah18.description>
+  <DoomsdayPariah18.title>ізгой судного дня</DoomsdayPariah18.title>
+  <DoomsdayPariah18.titleShort>ізгой</DoomsdayPariah18.titleShort>
+  <DreadedDude58.description>Деякі послідовники кажуть, що [PAWN_nameDef] і [PAWN_possessive] команда диваків знайшли джерело вічної молодості багато століть тому й спричинили вимирання динозаврів на багатьох планетах.\n\nДесь навіть існує релігія про них, із локшиною та фрикадельками.</DreadedDude58.description>
+  <DreadedDude58.title>грізний чувак</DreadedDude58.title>
+  <DreadedDude58.titleFemale>грізна чувачка</DreadedDude58.titleFemale>
+  <DreadedDude58.titleShort>чувак</DreadedDude58.titleShort>
+  <DreadedDude58.titleShortFemale>чувачка</DreadedDude58.titleShortFemale>
+  <DromedaryKnight37.description>Привернувши увагу Піщаного Короля [PAWN_possessive] народу, [PAWN_nameDef] навчався(-лася) бойовій техніці Піщаного Бумщура.\n\nЗавжди з верблюдом, що ніс [PAWN_possessive] речі, [PAWN_pronoun] вірно служив(-ла) [PAWN_possessive] піщаному народові.</DromedaryKnight37.description>
+  <DromedaryKnight37.title>лицар дромадерів</DromedaryKnight37.title>
+  <DromedaryKnight37.titleShort>лицар</DromedaryKnight37.titleShort>
+  <DrugLieutenant98.description>[PAWN_nameDef] працював(-ла) на наркоторгівлю під керівництвом ватажка Грейді Лафмана. [PAWN_pronoun] змушував(-ла) [PAWN_possessive] людей продавати наркотики, коли це було вигідно, й битися з іншими картелями, коли навідувалася влада.\n\n[PAWN_possessive] соціальні навички тримали [PAWN_objective] на вершині політичної гри, і [PAWN_pronoun] завжди мав(-ла) слуг для готування й прибирання.</DrugLieutenant98.description>
+  <DrugLieutenant98.title>лейтенант наркомафії</DrugLieutenant98.title>
+  <DrugLieutenant98.titleFemale>лейтенантка наркомафії</DrugLieutenant98.titleFemale>
+  <DrugLieutenant98.titleShort>наркодилер</DrugLieutenant98.titleShort>
+  <DrugLieutenant98.titleShortFemale>наркодилерка</DrugLieutenant98.titleShortFemale>
+  <EnergyResearcher89.description>[PAWN_nameDef] працював(-ла) над ідеєю швидкого зв'язку на великі відстані. [PAWN_pronoun] припустився(-лася) помилки, яка знищила [PAWN_possessive] лабораторію й кілька сусідніх будівель. [PAWN_pronoun] утік(-ла) з планети, щоб уникнути влади.</EnergyResearcher89.description>
+  <EnergyResearcher89.title>дослідник енергії</EnergyResearcher89.title>
+  <EnergyResearcher89.titleFemale>дослідниця енергії</EnergyResearcher89.titleFemale>
+  <EnergyResearcher89.titleShort>дослідник</EnergyResearcher89.titleShort>
+  <EnergyResearcher89.titleShortFemale>дослідниця</EnergyResearcher89.titleShortFemale>
+  <Engineer40.description>[PAWN_nameDef] знайшов(-шла) роботу інженером-майстром(-инею) на планеті-торговому вузлі Ірітір. Жорсткі місцеві торговці змусили [PAWN_objective] опанувати навички переговорів, і [PAWN_pronoun] добре заробив(-ла) на продажі відремонтованої зброї та інструментів.</Engineer40.description>
+  <Engineer40.title>інженер</Engineer40.title>
+  <Engineer40.titleFemale>інженерка</Engineer40.titleFemale>
+  <Engineer40.titleShort>інженер</Engineer40.titleShort>
+  <Engineer40.titleShortFemale>інженерка</Engineer40.titleShortFemale>
+  <EngineeredPilot75.description>Після того як [PAWN_possessive] провінцію взяли в облогу сусіди, [PAWN_nameDef] зголосився(-лася) на програму загальної модифікації, що створювала пілотів саме для тих винищувачів, які [PAWN_pronoun] допомагав(-ла) розробляти. Модифікації дозволили [PAWN_objective] керувати кораблем, але й зробили [PAWN_objective] менш здатним(-ою) зосереджуватися на людях поруч.\n\nНа той час люди вже називали [PAWN_objective] «Білченям».</EngineeredPilot75.description>
+  <EngineeredPilot75.title>модифікований пілот</EngineeredPilot75.title>
+  <EngineeredPilot75.titleShort>пілот</EngineeredPilot75.titleShort>
+  <EnvoyOfTheStars19.description>[PAWN_nameDef] вступив(-ла) до дипломатичного корпусу. Честь і традиції були цінностями, які [PAWN_pronoun] брав(-ла) із [PAWN_objective] у кожну місію.\n\n[PAWN_possessive] престижна посада віддалила [PAWN_objective] від виснажливої ручної праці, дозволивши [PAWN_objective] зосередитися на [PAWN_possessive] майстерності слова. [PAWN_pronoun] залишив(-ла) ковальство іншим.</EnvoyOfTheStars19.description>
+  <EnvoyOfTheStars19.title>посланець зірок</EnvoyOfTheStars19.title>
+  <EnvoyOfTheStars19.titleFemale>посланниця зірок</EnvoyOfTheStars19.titleFemale>
+  <EnvoyOfTheStars19.titleShort>посланець</EnvoyOfTheStars19.titleShort>
+  <ExecutiveOfficer5.description>[PAWN_nameDef] був(-ла) виконавчим(-ою) директором(-кою) великої космічної торгової корпорації. Після невдалої спроби прокласти [PAWN_possessive] шлях корпоративними сходами [PAWN_pronoun] став(-ла) фігурантом звинувачення у зґвалтуванні й убивстві іншого керівника та [PAWN_possessive] родини.\n\n[PAWN_pronoun] був(-ла) визнаний(-а) винним(-ою). Однак завдяки впливу [PAWN_possessive] родини [PAWN_pronoun] був(-ла) висланий(-а) замість страти.</ExecutiveOfficer5.description>
+  <ExecutiveOfficer5.title>виконавчий директор</ExecutiveOfficer5.title>
+  <ExecutiveOfficer5.titleFemale>виконавча директорка</ExecutiveOfficer5.titleFemale>
+  <ExecutiveOfficer5.titleShort>керівник</ExecutiveOfficer5.titleShort>
+  <ExecutiveOfficer5.titleShortFemale>керівниця</ExecutiveOfficer5.titleShortFemale>
+  <ExiledResearcher44.description>Любов [PAWN_nameDef] до робототехніки не цінували в [PAWN_possessive] технофобній імперії. Верховний кардинал системи відлучив її від церкви, і [PAWN_pronoun] більше ніколи не могла(-в) повернутися.</ExiledResearcher44.description>
+  <ExiledResearcher44.title>вигнаний дослідник</ExiledResearcher44.title>
+  <ExiledResearcher44.titleFemale>вигнана дослідниця</ExiledResearcher44.titleFemale>
+  <ExiledResearcher44.titleShort>вигнанець</ExiledResearcher44.titleShort>
+  <ExiledResearcher44.titleShortFemale>вигнанка</ExiledResearcher44.titleShortFemale>
+  <ExoticChef96.description>[PAWN_nameDef] завжди перегинає(-ла) палицю, коли йдеться про їжу. [PAWN_pronoun] постійно шукає нові екзотичні інгредієнти.\n\n[PAWN_possessive] пошук інгредієнтів не раз приводив(-ла) [PAWN_objective] до небезпечних зустрічей із місцевою флорою та фауною.</ExoticChef96.description>
+  <ExoticChef96.title>екзотичний шеф-кухар</ExoticChef96.title>
+  <ExoticChef96.titleFemale>екзотична шеф-кухарка</ExoticChef96.titleFemale>
+  <ExoticChef96.titleShort>шеф</ExoticChef96.titleShort>
+  <ExoticChef96.titleShortFemale>шефиня</ExoticChef96.titleShortFemale>
+  <ExpertHandyman8.description>[PAWN_nameDef] працював(-ла) мандрівним(-ою) інженером(-кою). [PAWN_pronoun] лагодив(-ла) все — від простої комунікаційної антени до складного програмного каркаса, що огортав штучний інтелект [PAWN_possessive] корабля. Для [PAWN_objective] немає нічого неремонтного.</ExpertHandyman8.description>
+  <ExpertHandyman8.title>майстер на всі руки</ExpertHandyman8.title>
+  <ExpertHandyman8.titleFemale>майстриня на всі руки</ExpertHandyman8.titleFemale>
+  <ExpertHandyman8.titleShort>майстер</ExpertHandyman8.titleShort>
+  <ExpertHandyman8.titleShortFemale>майстриня</ExpertHandyman8.titleShortFemale>
+  <Explorer49.description>[PAWN_nameDef] подорожував(-ла) з планети на планету, збираючи зразки, історії й дослідження. [PAWN_pronoun] сподівався(-лася) одного дня укласти довідник усіх тварин, рослин, мінералів, машин і пристроїв відомого космосу: «Повний путівник мандрівника крайсвітами».</Explorer49.description>
+  <Explorer49.title>мандрівник</Explorer49.title>
+  <Explorer49.titleFemale>мандрівниця</Explorer49.titleFemale>
+  <Explorer49.titleShort>мандрівник</Explorer49.titleShort>
+  <Explorer49.titleShortFemale>мандрівниця</Explorer49.titleShortFemale>
+</LanguageData>
