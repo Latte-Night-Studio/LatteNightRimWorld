@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MarriageCeremony.label>весільна церемонія</MarriageCeremony.label>
+  <Party.label>вечірка</Party.label>
+  <Party.calledOffMessage>Вечірку скасовано.</Party.calledOffMessage>
+  <Party.finishedMessage>Вечірка закінчилася.</Party.finishedMessage>
+  <Party.letterText>{ORGANIZER_labelShort} влаштовує вечірку! Кожен, хто прийде, отримає відпочинок і соціальну енергію, а також тривалий позитивний приріст настрою.</Party.letterText>
+  <Party.letterTitle>Вечірка</Party.letterTitle>
+</LanguageData>

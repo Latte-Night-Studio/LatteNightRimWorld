@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GaveGift.label>дарування подарунка</GaveGift.label>
+  <PeaceTalksBackfire.label>мирні переговори провалилися</PeaceTalksBackfire.label>
+  <PeaceTalksDisaster.label>катастрофа на мирних переговорах</PeaceTalksDisaster.label>
+  <PeaceTalksSuccess.label>успішні мирні переговори</PeaceTalksSuccess.label>
+  <PeaceTalksTriumph.label>тріумф на мирних переговорах</PeaceTalksTriumph.label>
+  <RequestedMilitaryAid.label>запрошена військова допомога</RequestedMilitaryAid.label>
+  <RequestedOrbitalTrader.label>запрошений орбітальний торговець</RequestedOrbitalTrader.label>
+  <RequestedTrader.label>запрошений торговець</RequestedTrader.label>
+  <Traded.label>торгівля</Traded.label>
+  <AttackedBuilding.label>атака будівлі</AttackedBuilding.label>
+  <DebugGoodwill.label>налагоджувальна подія</DebugGoodwill.label>
+  <LaborersMissedShuttle.label>робітники пропустили шатл</LaborersMissedShuttle.label>
+  <ReachNaturalGoodwill.label>тенденція до природної доброї волі</ReachNaturalGoodwill.label>
+  <RitualDone.label>ритуал виконано</RitualDone.label>
+  <ShuttleDestroyed.label>шатл знищено</ShuttleDestroyed.label>
+  <UsedForbiddenThing.label>використано заборонену річ</UsedForbiddenThing.label>
+  <UsedHarmfulAbility.label>використано шкідливу здатність</UsedHarmfulAbility.label>
+  <AttackedMember.label>атака члена</AttackedMember.label>
+  <FriendlyExitedMapTended.label>догляд за членом</FriendlyExitedMapTended.label>
+  <GuiltyPrisonerDied.label>винний полонений загинув</GuiltyPrisonerDied.label>
+  <InnocentPrisonerDied.label>невинний полонений загинув</InnocentPrisonerDied.label>
+  <MemberCaptured.label>члена захоплено</MemberCaptured.label>
+  <MemberCrushed.label>члена розчавлено</MemberCrushed.label>
+  <MemberExitedMapHealthy.label>член залишив мапу здоровим</MemberExitedMapHealthy.label>
+  <MemberKilled.label>члена вбито</MemberKilled.label>
+  <MemberNeutrallyDied.label>член помер без чийогось впливу</MemberNeutrallyDied.label>
+  <MemberSold.label>члена продано</MemberSold.label>
+  <MemberStripped.label>члена обібрано</MemberStripped.label>
+  <PerformedHarmfulSurgery.label>шкідлива операція члену</PerformedHarmfulSurgery.label>
+  <PrisonerDied.label>полонений загинув</PrisonerDied.label>
+  <UsedHarmfulItem.label>завдано шкоди члену</UsedHarmfulItem.label>
+  <XenogermAbsorbed.label>ксеногерм члена поглинуто</XenogermAbsorbed.label>
+  <AcceptedDeserter.label>прийнято дезертира</AcceptedDeserter.label>
+  <FailedToKeepLodgersHappy.label>не вдалося підтримувати щастя гостей</FailedToKeepLodgersHappy.label>
+  <MemberMissedShuttle.label>член пропустив шатл</MemberMissedShuttle.label>
+  <MonumentConstructionExpired.label>будівництво монумента протерміновано</MonumentConstructionExpired.label>
+  <MonumentConstructionMapRemoved.label>будівництво монумента покинуто</MonumentConstructionMapRemoved.label>
+  <MonumentDestroyed.label>монумент зруйновано</MonumentDestroyed.label>
+  <QuestGoodwillReward.label>завдання виконано</QuestGoodwillReward.label>
+  <QuestPawnArrested.label>члена заарештовано</QuestPawnArrested.label>
+  <QuestPawnLost.label>члена втрачено в колонії</QuestPawnLost.label>
+  <QuestPrisonerEnslaved.label>позиченого полоненого поневолено</QuestPrisonerEnslaved.label>
+  <QuestPrisonerRecruited.label>позиченого полоненого завербовано</QuestPrisonerRecruited.label>
+  <ShuttleCommanderMissedShuttle.label>командир шатла пропустив шатл</ShuttleCommanderMissedShuttle.label>
+  <ShuttleGuardsMissedShuttle.label>охорона шатла пропустила шатл</ShuttleGuardsMissedShuttle.label>
+  <AttackedCaravan.label>атака каравану</AttackedCaravan.label>
+  <AttackedSettlement.label>атака поселення</AttackedSettlement.label>
+  <DestroyedEnemyBase.label>ворожу базу знищено</DestroyedEnemyBase.label>
+  <SettlementProximity.label>близькість до поселення</SettlementProximity.label>
+  <AdministeredDrug.label>введено наркотик</AdministeredDrug.label>
+  <AdministeredHardDrug.label>введено важкий наркотик</AdministeredHardDrug.label>
+  <AdministeredRecreationalDrug.label>введено рекреаційний наркотик</AdministeredRecreationalDrug.label>
+  <AteHumanMeat.label>з'їдено людське м'ясо</AteHumanMeat.label>
+  <BuildSpecificDef.label>збудовано будівлю</BuildSpecificDef.label>
+  <CharityRefused_ThreatReward_Joiner.label>приєднанець відмовився</CharityRefused_ThreatReward_Joiner.label>
+  <CutTree.label>дерево зрубано</CutTree.label>
+  <DestroyedMineable.label>природну стіну зруйновано</DestroyedMineable.label>
+  <IngestedDrug.label>вжито наркотик</IngestedDrug.label>
+  <IngestedHardDrug.label>вжито важкий наркотик</IngestedHardDrug.label>
+  <IngestedRecreationalDrug.label>вжито рекреаційний наркотик</IngestedRecreationalDrug.label>
+  <InstalledProsthetic.label>встановлено протез</InstalledProsthetic.label>
+  <Mined.label>видобуто</Mined.label>
+  <MinifiedTreeDied.label>дерево загинуло</MinifiedTreeDied.label>
+  <Researching.label>дослідження</Researching.label>
+  <SowedHumanFoodPlant.label>посіяно харчову рослину</SowedHumanFoodPlant.label>
+  <SowedPlant.label>посіяно рослину</SowedPlant.label>
+  <Bonded.label>зв'язок встановлено</Bonded.label>
+  <AteNutrientPaste.label>з'їдено поживну пасту</AteNutrientPaste.label>
+  <AteHumanMeatAsIngredient.label>з'їдено страву з людським м'ясом</AteHumanMeatAsIngredient.label>
+  <AteHumanMeatDirect.label>з'їдено людське м'ясо</AteHumanMeatDirect.label>
+  <ButcheredHuman.label>розібрано людину</ButcheredHuman.label>
+  <ObservedLayingCorpse.label>побачено труп</ObservedLayingCorpse.label>
+  <ObservedLayingRottingCorpse.label>побачено гнилий труп</ObservedLayingRottingCorpse.label>
+  <AteInsectMeatAsIngredient.label>з'їдено страву з м'ясом комах</AteInsectMeatAsIngredient.label>
+  <AteInsectMeatDirect.label>з'їдено м'ясо комах</AteInsectMeatDirect.label>
+  <GotLovin.label>отримано ласку</GotLovin.label>
+  <GotLovin_NonSpouse.label>ласка поза шлюбом</GotLovin_NonSpouse.label>
+  <GotLovin_Spouse.label>ласка з подружжям</GotLovin_Spouse.label>
+  <InitiatedLovin.label>ініційовано ласку</InitiatedLovin.label>
+  <SharedBed.label>спільне ліжко</SharedBed.label>
+  <SharedBed_NonSpouse.label>спільне ліжко поза шлюбом</SharedBed_NonSpouse.label>
+  <SharedBed_Spouse.label>спільне ліжко з подружжям</SharedBed_Spouse.label>
+  <GotMarried_KeptName.label>збережено ім'я</GotMarried_KeptName.label>
+  <GotMarried_TookMansName.label>взято ім'я чоловіка</GotMarried_TookMansName.label>
+  <GotMarried_TookWomansName.label>взято ім'я дружини</GotMarried_TookWomansName.label>
+  <HarvestedOrganFromColonist.label>вилучено орган колоніста</HarvestedOrganFromColonist.label>
+  <HarvestedOrganFromGuest.label>вилучено орган гостя</HarvestedOrganFromGuest.label>
+  <ExecutedColonist.label>страчено колоніста</ExecutedColonist.label>
+  <ExecutedGuest.label>страчено гостя</ExecutedGuest.label>
+  <ExecutedPrisoner.label>страчено полоненого</ExecutedPrisoner.label>
+  <ExecutedPrisonerGuilty.label>страчено винного полоненого</ExecutedPrisonerGuilty.label>
+  <ExecutedPrisonerInnocent.label>страчено невинного полоненого</ExecutedPrisonerInnocent.label>
+  <SoldSlave.label>продано раба</SoldSlave.label>
+  <GotMarried_SpouseCount_OneOrFewer.label>шлюб з одним або менше подружжям</GotMarried_SpouseCount_OneOrFewer.label>
+  <GotMarried_SpouseCount_Two.label>шлюб із двома або більше подружжями</GotMarried_SpouseCount_Two.label>
+</LanguageData>

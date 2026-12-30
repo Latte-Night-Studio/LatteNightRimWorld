@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ResurrectionPsychosis.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} страждає(-ла) на смертельну форму психозу воскресіння — стану, спричиненого розпадом механітів воскресіння. Стан повільно погіршуватиметься й зрештою призведе до смерті.</ResurrectionPsychosis.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <ResurrectionPsychosis.descriptionShort>Хаотичні патерни мислення, спричинені наслідками воскресіння. Психоз воскресіння прогресує й зрештою викликає психоз та смерть.</ResurrectionPsychosis.descriptionShort>
+  <ResurrectionPsychosis.stages.early-0.label>рання</ResurrectionPsychosis.stages.early-0.label>
+  <ResurrectionPsychosis.stages.early-1.label>рання</ResurrectionPsychosis.stages.early-1.label>
+  <ResurrectionPsychosis.stages.moderate.label>помірна</ResurrectionPsychosis.stages.moderate.label>
+  <ResurrectionPsychosis.stages.advanced.label>просунута</ResurrectionPsychosis.stages.advanced.label>
+  <ResurrectionPsychosis.stages.severe.label>тяжка</ResurrectionPsychosis.stages.severe.label>
+  <ResurrectionPsychosis.stages.total.label>тотальна</ResurrectionPsychosis.stages.total.label>
+  <ResurrectionPsychosis.stages.catatonic.label>кататонічна</ResurrectionPsychosis.stages.catatonic.label>
+  <Scaria.label>скарія</Scaria.label>
+  <Scaria.description>Інфекційна хвороба, яка може ввести людей і тварин у шалену лють. Скарію можна вилікувати спеціальною медичною операцією, але спершу істоту треба повалити, щоб операція стала можливою. Хвороба отруює плоть, тому заражені скарією істоти після смерті часто виглядають гнилими, і їх не можна розібрати на м'ясо чи шкіру. Щойно починається напад скарії, істота живе кілька днів, перш ніж померти від виснаження. Заражених скарією тварин не можна приручити.</Scaria.description>
+  <Scaria.descriptionShort>Інфекційна хвороба, яка може ввести людей і тварин у шалену лють. Заражених скарією тварин не можна приручити.</Scaria.descriptionShort>
+  <Scaria.inspectString>Зараження скарією.</Scaria.inspectString>
+  <Scaria.renderNodeProperties.0.debugLabel>Виразки скарії</Scaria.renderNodeProperties.0.debugLabel>
+  <Scaria.renderNodeProperties.1.debugLabel>Виразки скарії</Scaria.renderNodeProperties.1.debugLabel>
+  <Sterilized.label>стерилізований</Sterilized.label>
+  <Sterilized.description>Репродуктивна система цієї істоти назавжди вимкнена.</Sterilized.description>
+  <TraumaSavant.label>травматичний савант</TraumaSavant.label>
+  <TraumaSavant.description>Винятковий стан, спричинений травмою мозку. Перед лицем поранення мозок розвинув надзвичайні здібності в деяких ділянках, водночас втративши здатність говорити.</TraumaSavant.description>
+  <TraumaSavant.labelNoun>травма</TraumaSavant.labelNoun>
+  <DirtInEyes.label>бруд</DirtInEyes.label>
+  <DirtInEyes.description>Бруд в очах. Погіршує зір, але його можна прибрати за кілька митей.</DirtInEyes.description>
+  <DirtInEyes.battleStateLabel>сліпота</DirtInEyes.battleStateLabel>
+  <DirtInEyes.labelNoun>бруд</DirtInEyes.labelNoun>
+  <GravelInEyes.label>гравій</GravelInEyes.label>
+  <GravelInEyes.description>Гравій в очах. Погіршує зір, але його можна прибрати за кілька митей.</GravelInEyes.description>
+  <GravelInEyes.battleStateLabel>сліпота</GravelInEyes.battleStateLabel>
+  <GravelInEyes.labelNoun>гравій</GravelInEyes.labelNoun>
+  <MudInEyes.label>мул</MudInEyes.label>
+  <MudInEyes.description>Мул в очах. Погіршує зір, але його можна прибрати за кілька митей.</MudInEyes.description>
+  <MudInEyes.battleStateLabel>сліпота</MudInEyes.battleStateLabel>
+  <MudInEyes.labelNoun>мул</MudInEyes.labelNoun>
+  <SandInEyes.label>пісок</SandInEyes.label>
+  <SandInEyes.description>Пісок в очах. Погіршує зір, але його можна прибрати за кілька митей.</SandInEyes.description>
+  <SandInEyes.battleStateLabel>сліпота</SandInEyes.battleStateLabel>
+  <SandInEyes.labelNoun>пісок</SandInEyes.labelNoun>
+  <WaterInEyes.label>вода</WaterInEyes.label>
+  <WaterInEyes.description>Вода в очах. Погіршує зір, але її можна прибрати за кілька митей.</WaterInEyes.description>
+  <WaterInEyes.battleStateLabel>сліпота</WaterInEyes.battleStateLabel>
+  <WaterInEyes.labelNoun>вода</WaterInEyes.labelNoun>
+  <PsychicAmplifier.label>психозв'язок</PsychicAmplifier.label>
+  <PsychicAmplifier.description>Органічний зв'язок із більшим психічним полем. Він дозволяє людині психічно спонукати далекий надрозум архотеку впливати на реальність у спосіб, що здається неможливим.\n\nВищі рівні психозв'язку дозволяють використовувати більше сил. Незалежно від рівня психозв'язку людина може використовувати лише ті конкретні сили, яких навчилася.\n\nПсихозв'язок має різні джерела. Одноразові пристрої-нейроформери психозв'язку можуть створити психозв'язок. Племінні народи також уміють розвивати його через ритуальне з'єднання з легендарним древом аніми.\n\nЯк фізичне явище в мозку, психозв'язок погано зрозумілий науковцям, не в останню чергу тому, що він, здається, активно приховує себе, якщо його вивчати надто пильно. Більшість сходиться на тому, що він якимось чином з'єднує людей з архотеками й використовує їхню силу, можливо, через якийсь механізм переговорів чи співпереживання.</PsychicAmplifier.description>
+  <PsychicAmplifier.descriptionShort>Дозволяє людині психічно спонукати архотек впливати на реальність у спосіб, що здається неможливим. Вищі рівні психозв'язку дозволяють використовувати більше сил.</PsychicAmplifier.descriptionShort>
+  <LuciferiumAddiction.label>потреба в люциферії</LuciferiumAddiction.label>
+  <LuciferiumAddiction.description>Механіти люциферію в тілі. Механіти люциферію з часом розпадаються; лише регулярні дози свіжого люциферію можуть запобігти цьому процесу.\n\nБез люциферію розпад механітів досягне критичного стану, що зведе жертву з розуму й уб'є її.</LuciferiumAddiction.description>
+  <LuciferiumAddiction.stages.unmet.label>незадоволена</LuciferiumAddiction.stages.unmet.label>
+  <LuciferiumHigh.label>люциферій</LuciferiumHigh.label>
+  <LuciferiumHigh.description>Активні механіти люциферію в тілі. Вони покращують роботу тіла в усіх аспектах. Однак, якщо їх регулярно не поповнювати новими дозами люциферію, вони втрачають цілісність і зводять користувача з розуму.</LuciferiumHigh.description>
+  <PenoxycylineHigh.label>пеноксицилін</PenoxycylineHigh.label>
+  <PenoxycylineHigh.description>Імунітет до певних хвороб, викликаний пеноксициліном. Він блокує лише нові інфекції; він не діє на вже заражених, навіть якщо їхня інфекція перебуває в сплячому стані.</PenoxycylineHigh.description>
+  <FlakeHigh.label>під дією флейка</FlakeHigh.label>
+  <FlakeHigh.description>Активний флейк у крові. Викликає ейфорійний, виснажливий кайф.</FlakeHigh.description>
+  <FlakeHigh.labelNoun>кайф від флейка</FlakeHigh.labelNoun>
+  <PsychiteTeaHigh.label>під дією чаю з психіту</PsychiteTeaHigh.label>
+  <PsychiteTeaHigh.description>Активний чай з психіту в крові. Викликає легкий ейфорійний ефект.</PsychiteTeaHigh.description>
+  <PsychiteTeaHigh.labelNoun>кайф від чаю з психіту</PsychiteTeaHigh.labelNoun>
+  <PsychiteAddiction.label>залежність від психіту</PsychiteAddiction.label>
+  <PsychiteAddiction.description>Хімічна залежність від психіту. Тривала присутність психіту викликала неврологічні адаптації на клітинному рівні, тож мозок більше не може нормально функціонувати без наркотику.\n\nБез регулярних доз психіту з таких наркотиків, як флейк чи яйо, почнуться симптоми абстиненції. Однак тривала тверезість змусить мозок адаптуватися назад до нормального стану й подолає залежність.</PsychiteAddiction.description>
+  <PsychiteAddiction.stages.withdrawal.label>абстиненція</PsychiteAddiction.stages.withdrawal.label>
+  <PsychiteTolerance.label>толерантність до психіту</PsychiteTolerance.label>
+  <PsychiteTolerance.description>Накопичена толерантність до психіту. Чим сильніша ця толерантність, тим більше потрібно наркотиків на основі психіту, як-от яйо чи флейк, для того самого ефекту.</PsychiteTolerance.description>
+  <PsychiteTolerance.stages.small.label>мала</PsychiteTolerance.stages.small.label>
+  <PsychiteTolerance.stages.large.label>велика</PsychiteTolerance.stages.large.label>
+  <PsychiteTolerance.stages.massive.label>масивна</PsychiteTolerance.stages.massive.label>
+  <YayoHigh.label>під дією яйо</YayoHigh.label>
+  <YayoHigh.description>Активне яйо в крові. Викликає інтенсивний ейфорійний кайф.</YayoHigh.description>
+  <YayoHigh.labelNoun>кайф від яйо</YayoHigh.labelNoun>
+  <SmokeleafAddiction.label>залежність від димолисту</SmokeleafAddiction.label>
+  <SmokeleafAddiction.description>Хімічна залежність від димолисту. Тривале вживання димолисту викликало неврологічні адаптації на клітинному рівні, тож мозок більше не може нормально функціонувати без наркотику.\n\nБез регулярних доз димолисту почнуться симптоми абстиненції. Однак тривала тверезість змусить мозок адаптуватися назад до нормального стану й подолає залежність.</SmokeleafAddiction.description>
+  <SmokeleafAddiction.stages.withdrawal.label>абстиненція</SmokeleafAddiction.stages.withdrawal.label>
+  <SmokeleafHigh.label>обкурені димолистом</SmokeleafHigh.label>
+  <SmokeleafHigh.description>Активна хімічна речовина димолисту в крові. Викликає м'яке відчуття розсіяного благополуччя.</SmokeleafHigh.description>
+  <SmokeleafHigh.labelNoun>кайф від димолисту</SmokeleafHigh.labelNoun>
+  <SmokeleafTolerance.label>толерантність до димолисту</SmokeleafTolerance.label>
+  <SmokeleafTolerance.description>Накопичена толерантність до димолисту. Чим сильніша ця толерантність, тим більше потрібно димолисту для того самого ефекту.</SmokeleafTolerance.description>
+  <SmokeleafTolerance.stages.small.label>мала</SmokeleafTolerance.stages.small.label>
+  <SmokeleafTolerance.stages.large.label>велика</SmokeleafTolerance.stages.large.label>
+  <SmokeleafTolerance.stages.massive.label>масивна</SmokeleafTolerance.stages.massive.label>
+  <WakeUpAddiction.label>залежність від бадьорину</WakeUpAddiction.label>
+  <WakeUpAddiction.description>Хімічна залежність від бадьорину. Тривала присутність бадьорину викликала неврологічні адаптації на клітинному рівні, тож мозок більше не може нормально функціонувати без наркотику.\n\nБез регулярних доз бадьорину почнуться симптоми абстиненції. Однак тривала тверезість змусить мозок адаптуватися назад до нормального стану й подолає залежність.</WakeUpAddiction.description>
+  <WakeUpAddiction.stages.withdrawal.label>абстиненція</WakeUpAddiction.stages.withdrawal.label>
+  <WakeUpHigh.label>під дією бадьорину</WakeUpHigh.label>
+  <WakeUpHigh.description>Бадьорин у крові. Він задовольняє потребу у відпочинку, стимулюючи мозок, і підвищує зосередженість, дозволяючи працювати швидше. Також збільшує приріст психічної зосередженості від медитації.</WakeUpHigh.description>
+  <WakeUpHigh.labelNoun>кайф від бадьорину</WakeUpHigh.labelNoun>
+  <WakeUpTolerance.label>толерантність до бадьорину</WakeUpTolerance.label>
+  <WakeUpTolerance.description>Накопичена толерантність до бадьорину. Чим сильніша ця толерантність, тим більше потрібно бадьорину для того самого ефекту.</WakeUpTolerance.description>
+  <WakeUpTolerance.stages.small.label>мала</WakeUpTolerance.stages.small.label>
+  <WakeUpTolerance.stages.large.label>велика</WakeUpTolerance.stages.large.label>
+  <WakeUpTolerance.stages.massive.label>масивна</WakeUpTolerance.stages.massive.label>
+</LanguageData>

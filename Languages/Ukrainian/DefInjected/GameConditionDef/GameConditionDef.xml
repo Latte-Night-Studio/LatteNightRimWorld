@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PsychicDroner.label>психічний дронер</PsychicDroner.label>
+  <PsychicDroner.description>Психічний дронер, налаштований на {0} стать, зводить {0} з розуму.</PsychicDroner.description>
+  <PsychicDroner.letterText>Психічний дронер почав впливати на цей регіон.</PsychicDroner.letterText>
+  <Aurora.label>полярне сяйво</Aurora.label>
+  <Aurora.description>Полярне сяйво осяює небо. Це захопливе видовище підвищить настрій усім, хто перебуває надворі.</Aurora.description>
+  <Aurora.endMessage>Полярне сяйво згасає.</Aurora.endMessage>
+  <Aurora.letterText>Прекрасне полярне сяйво осяює небо.\n\nХвилясті барви підвищать настрій усім, хто перебуває надворі, й зроблять ніч світлішою.</Aurora.letterText>
+  <ClimateCycle.label>кліматичний цикл</ClimateCycle.label>
+  <ClimateCycle.description>Багаторічний кліматичний цикл, спричинений еліптичною орбітою.</ClimateCycle.description>
+  <ColdSnap.label>різке похолодання</ColdSnap.label>
+  <ColdSnap.description>Незвичайне різке похолодання сковує регіон.</ColdSnap.description>
+  <ColdSnap.descriptionFuture>Фронт холодного повітря охолоджуватиме околиці [map_definite] протягом [gameConditionDuration_duration], шкодячи врожаю та всім людям і тваринам без належного захисту</ColdSnap.descriptionFuture>
+  <ColdSnap.endMessage>Різке похолодання закінчилося.</ColdSnap.endMessage>
+  <ColdSnap.letterText>Почалося незвичайне різке похолодання.\n\nВоно може швидко вбити через переохолодження. Обов'язково збудуйте опалюване приміщення, щоб вижити, носіть відповідний одяг і намагайтеся зібрати врожай, перш ніж він замерзне й загине.</ColdSnap.letterText>
+  <Eclipse.label>затемнення</Eclipse.label>
+  <Eclipse.description>Затемнення накриває поверхню. Буде темно навіть удень.</Eclipse.description>
+  <Eclipse.endMessage>Затемнення закінчується.</Eclipse.endMessage>
+  <Eclipse.letterText>Один із місяців цієї планети вийшов на орбіту перед сонцем. Почалося затемнення.</Eclipse.letterText>
+  <Flashstorm.label>блискавична буря</Flashstorm.label>
+  <Flashstorm.description>Аномальна локальна буря невпинно б'є блискавками по невеликій ділянці.</Flashstorm.description>
+  <Flashstorm.endMessage>Блискавична буря закінчилася.</Flashstorm.endMessage>
+  <Flashstorm.letterText>Аномальна локальна блискавична буря б'є блискавками по невеликій ділянці. Це може спричинити масштабні пожежі.</Flashstorm.letterText>
+  <HeatWave.label>спека</HeatWave.label>
+  <HeatWave.description>Екстремальна хвиля спеки палить околицю.</HeatWave.description>
+  <HeatWave.descriptionFuture>Хвиля спеки палитиме околиці [map_definite] протягом [gameConditionDuration_duration], шкодячи врожаю й, можливо, вбиваючи людей чи тварин у приміщеннях без охолодження</HeatWave.descriptionFuture>
+  <HeatWave.endMessage>Спека закінчилася.</HeatWave.endMessage>
+  <HeatWave.letterText>Почалася незвичайна хвиля спеки.\n\nВона може спричинити смертельний тепловий удар. Тримайте прохолоду, побудувавши пасивний або електричний охолоджувач, або спустіться глибоко під землю, де скелі природно прохолодні.</HeatWave.letterText>
+  <Planetkiller.label>вбивця планет</Planetkiller.label>
+  <Planetkiller.description>До цієї планети наближається міжзоряна зброя, що вбиває планети. Вона рознесе планету на друзки, неначе куля, що влучила в яйце, знищивши все живе.</Planetkiller.description>
+  <PsychicDrone.label>психічний дрон</PsychicDrone.label>
+  <PsychicDrone.description>Далекий архотек випромінює психічні сигнали через орбітальний підсилювач, зводячи людей з розуму.</PsychicDrone.description>
+  <PsychicDrone.descriptionFuture>Психічний дрон рівня [psychicDroneLevel] дзижчатиме над околицями [map_definite] протягом [gameConditionDuration_duration], штовхаючи всіх людей статі [psychicDroneGender] до божевілля</PsychicDrone.descriptionFuture>
+  <PsychicDrone.endMessage>Психічний дрон закінчується.</PsychicDrone.endMessage>
+  <PsychicDrone.letterText>Кожен {0} колоніст відчуває хвилю тривоги й гніву!\n\nЯкийсь далекий двигун ненависті пробуджується. Він проєктує психічний дрон на це місце через орбітальний підсилювач, налаштований впливати лише на {0}. Кілька днів настрій деяких людей буде значно гіршим.\n\nРівень дрона: {1}.</PsychicDrone.letterText>
+  <PsychicSoothe.label>психічний спокій</PsychicSoothe.label>
+  <PsychicSoothe.description>Далекий архотек випромінює психічні сигнали через орбітальний підсилювач, заспокоюючи людей і стабілізуючи їхній розум.</PsychicSoothe.description>
+  <PsychicSoothe.endMessage>Психічний спокій закінчується.</PsychicSoothe.endMessage>
+  <PsychicSoothe.letterText>Кожен {0} колоніст усміхається із задоволенням!\n\nЯкийсь далекий двигун щастя пробуджується. Він проєктує психічний дрон на це місце через орбітальний підсилювач, налаштований впливати лише на {0}. Кілька днів настрій деяких людей буде значно кращим.</PsychicSoothe.letterText>
+  <SolarFlare.label>спалах на сонці</SolarFlare.label>
+  <SolarFlare.description>Сонячний спалах б'є по планеті. Електромагнітні перешкоди не дадуть працювати більшості електричних пристроїв.</SolarFlare.description>
+  <SolarFlare.endMessage>Сонячний спалах закінчується.</SolarFlare.endMessage>
+  <SolarFlare.letterText>Почався сонячний спалах.\n\nІнтенсивне випромінювання вимкне всі електричні пристрої.\n\nВін має минути приблизно за день.</SolarFlare.letterText>
+  <ToxicFallout.label>токсичні опади</ToxicFallout.label>
+  <ToxicFallout.description>Шлейф токсичного пилу повільно осідає на весь цей регіон. Усе живе не під дахом повільно отруюватиметься, а предмети надворі кородуватимуть.</ToxicFallout.description>
+  <ToxicFallout.descriptionFuture>Хмара токсичних опадів накриє околиці [map_definite] протягом [gameConditionDuration_duration], убиваючи рослинність і тварин просто неба</ToxicFallout.descriptionFuture>
+  <ToxicFallout.endMessage>Найгірше з токсичних опадів осіло.</ToxicFallout.endMessage>
+  <ToxicFallout.letterText>Далека хімічна пожежа випустила шлейф отрути над усім цим регіоном.\n\nБудь-хто, хто не перебуває під дахом, повільно захворіє через токсичний пил, що осідає з атмосфери.\n\nЦе триватиме від кількох днів до майже квандраму.</ToxicFallout.letterText>
+  <VolcanicWinter.label>вулканічна зима</VolcanicWinter.label>
+  <VolcanicWinter.description>Якийсь далекий вулкан або пожежа забиває атмосферу попелом, значно зменшуючи кількість світла, що досягає поверхні. Температура буде нижчою, а рослини ростимуть повільніше.</VolcanicWinter.description>
+  <VolcanicWinter.descriptionFuture>Шар попелу відкладеться у верхніх шарах атмосфери, зменшуючи сонячне світло над околицями [map_definite] протягом [gameConditionDuration_duration] і серйозно шкодячи місцевій екосистемі</VolcanicWinter.descriptionFuture>
+  <VolcanicWinter.endMessage>Більша частина попелу осіла.</VolcanicWinter.endMessage>
+  <VolcanicWinter.letterText>Якийсь далекий вулкан або пожежа почав вивергати величезну кількість попелу в атмосферу.\n\nПопіл в атмосфері затулить сонце. Температура впаде, а рослини страждатимуть від нестачі сонячного світла. Це може минути за кілька тижнів або тривати багато квандрамів.</VolcanicWinter.letterText>
+</LanguageData>
