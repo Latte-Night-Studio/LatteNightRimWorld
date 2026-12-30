@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SewerKid57.description>[PAWN_nameDef] виріс(-ла) у вкритих мулом каналізаціях забрудненого промислового світу.\n\n[PAWN_pronoun] подружився(-лася) з дивними комахами в темряві й навчився(-лася) їх любити.</SewerKid57.description>
+  <SewerKid57.title>дитя каналізації</SewerKid57.title>
+  <SewerKid57.titleFemale>дівчинка з каналізації</SewerKid57.titleFemale>
+  <SewerKid57.titleShort>хлопчик із каналізації</SewerKid57.titleShort>
+  <SewerKid57.titleShortFemale>дівчинка з каналізації</SewerKid57.titleShortFemale>
+  <Architect28.description>[PAWN_nameDef] проєктував(-ла) будівництво будівель. На [PAWN_possessive] сяйносвітній батьківщині технічну частину архітектури виконував ШІ, а фізичну працю — роботи. Це звільняло [PAWN_objective] для пошуку мистецьких меж ремесла, але й означало, що [PAWN_pronoun] ніколи не бруднив(-ла) [PAWN_possessive] рук.</Architect28.description>
+  <Architect28.title>архітектор</Architect28.title>
+  <Architect28.titleFemale>архітекторка</Architect28.titleFemale>
+  <Architect28.titleShort>архітектор</Architect28.titleShort>
+  <Architect28.titleShortFemale>архітекторка</Architect28.titleShortFemale>
+  <BiosphereManager95.description>[PAWN_nameDef] жив(-ла) на мирному сяйносвіті, де всю чорну роботу виконували роботи, а люди здебільшого віддавалися дозвіллю. [PAWN_pronoun] керував(-ла) рослинним і тваринним світом величезного парку, куди громадяни приходили милуватися красою природи.</BiosphereManager95.description>
+  <BiosphereManager95.title>менеджер біосфери</BiosphereManager95.title>
+  <BiosphereManager95.titleFemale>менеджерка біосфери</BiosphereManager95.titleFemale>
+  <BiosphereManager95.titleShort>ботанік</BiosphereManager95.titleShort>
+  <CharityWorker36.description>Сяйносвіти — райські куточки затишку для тих, кому пощастило там жити, але [PAWN_nameDef] не міг(-ла) ігнорувати сусідні сміттєсвіти, де люди страждали й голодували. [PAWN_pronoun] присвятив(-ла) [PAWN_possessive] життя збору пожертв і допомозі нужденним.</CharityWorker36.description>
+  <CharityWorker36.title>працівник благодійності</CharityWorker36.title>
+  <CharityWorker36.titleFemale>працівниця благодійності</CharityWorker36.titleFemale>
+  <CharityWorker36.titleShort>альтруїст</CharityWorker36.titleShort>
+  <CharityWorker36.titleShortFemale>альтруїстка</CharityWorker36.titleShortFemale>
+  <GlitterworldEmpath26.description>[PAWN_nameDef] легко знаходив(-ла) спільну мову з іншими й посередничав(-ла) у конфліктах. [PAWN_pronoun] був(-ла) обраний(-а) для навчання як емпат. Тренування загострило [PAWN_possessive] природні здібності, але [PAWN_pronoun] став(-ла) нездатним(-ою) завдавати іншим болю.</GlitterworldEmpath26.description>
+  <GlitterworldEmpath26.title>емпат зі сяйносвіту</GlitterworldEmpath26.title>
+  <GlitterworldEmpath26.titleFemale>емпатка зі сяйносвіту</GlitterworldEmpath26.titleFemale>
+  <GlitterworldEmpath26.titleShort>емпат</GlitterworldEmpath26.titleShort>
+  <GlitterworldEmpath26.titleShortFemale>емпатка</GlitterworldEmpath26.titleShortFemale>
+  <GlitterworldOfficer60.description>Хоч сяйносвіти й мирні місця, вони часто залишаються готовими до війни. Підрозділ [PAWN_nameDef] рідко бачив справжні бої.\n\nХоч [PAWN_pronoun] і плекав(-ла) [PAWN_possessive] мистецькі захоплення, [PAWN_possessive] підлеглі воліли розважатися бійками, тож [PAWN_nameDef] набив(-ла) руку на розборі сутичок.</GlitterworldOfficer60.description>
+  <GlitterworldOfficer60.title>офіцер зі сяйносвіту</GlitterworldOfficer60.title>
+  <GlitterworldOfficer60.titleFemale>офіцерка зі сяйносвіту</GlitterworldOfficer60.titleFemale>
+  <GlitterworldOfficer60.titleShort>офіцер</GlitterworldOfficer60.titleShort>
+  <GlitterworldOfficer60.titleShortFemale>офіцерка</GlitterworldOfficer60.titleShortFemale>
+  <GlitterworldSurgeon15.description>[PAWN_nameDef] працював(-ла) хірургом на світі, майже вільному від хвороб і людських страждань, тож [PAWN_possessive] робота зводилася до витончених і креативних пластичних операцій.\n\n[PAWN_pronoun] глибоко розуміється на біології людини, але ніколи не мусив(-ла) видаляти пухлину — чи кулю.</GlitterworldSurgeon15.description>
+  <GlitterworldSurgeon15.title>хірург зі сяйносвіту</GlitterworldSurgeon15.title>
+  <GlitterworldSurgeon15.titleFemale>хірургиня зі сяйносвіту</GlitterworldSurgeon15.titleFemale>
+  <GlitterworldSurgeon15.titleShort>хірург</GlitterworldSurgeon15.titleShort>
+  <GlitterworldSurgeon15.titleShortFemale>хірургиня</GlitterworldSurgeon15.titleShortFemale>
+  <NavyScientist52.description>Міжзоряну війну виграють технології, тож флоти сяйносвітів завжди на вершині сучасної науки. Ще краще те, що вони подеколи знаходять у космосі архотехнологічні артефакти.\n\n[PAWN_nameDef] працював(-ла) у флотській лабораторії.</NavyScientist52.description>
+  <NavyScientist52.title>флотський науковець</NavyScientist52.title>
+  <NavyScientist52.titleFemale>флотська науковиця</NavyScientist52.titleFemale>
+  <NavyScientist52.titleShort>науковець</NavyScientist52.titleShort>
+  <NavyScientist52.titleShortFemale>науковиця</NavyScientist52.titleShortFemale>
+  <Novelist7.description>[PAWN_nameDef] жив(-ла) на сяйносвіті, пишучи неймовірно успішні романи. [PAWN_pronoun] вів(-ла) безтурботне життя, проводячи [PAWN_possessive] дні за письмом, а [PAWN_possessive] ночі — на вечірках, і за все [PAWN_possessive] життя не виконав(-ла) жодного дня фізичної праці.</Novelist7.description>
+  <Novelist7.title>романист</Novelist7.title>
+  <Novelist7.titleFemale>романистка</Novelist7.titleFemale>
+  <Novelist7.titleShort>романист</Novelist7.titleShort>
+  <Novelist7.titleShortFemale>романистка</Novelist7.titleShortFemale>
+  <Sculptor63.description>[PAWN_nameDef] почав(-ла) зі скульптур розміром із людину, але [PAWN_pronoun] швидко замахнувся(-лася) на більше. За допомогою гірничих роботів [PAWN_pronoun] навчився(-лася) висікати величезні монументи зі скель. Невдовзі парки сяйносвіту, де [PAWN_pronoun] жив(-ла), сповнилися гігантськими кам'яними постатями.</Sculptor63.description>
+  <Sculptor63.title>скульптор</Sculptor63.title>
+  <Sculptor63.titleFemale>скульпторка</Sculptor63.titleFemale>
+  <Sculptor63.titleShort>скульптор</Sculptor63.titleShort>
+  <Sculptor63.titleShortFemale>скульпторка</Sculptor63.titleShortFemale>
+  <VRDesigner87.description>[PAWN_nameDef] проєктував(-ла) симуляції віртуальної реальності для громадян сяйносвіту. [PAWN_pronoun] доклав(-ла) чимало зусиль до деталей [PAWN_possessive] віртуальних світів, вивчаючи все, що [PAWN_pronoun] міг(-ла), про рослинний світ, щоб зробити [PAWN_possessive] пейзажі максимально реалістичними.</VRDesigner87.description>
+  <VRDesigner87.title>дизайнер VR</VRDesigner87.title>
+  <VRDesigner87.titleFemale>дизайнерка VR</VRDesigner87.titleFemale>
+  <VRDesigner87.titleShort>ігродизайнер</VRDesigner87.titleShort>
+  <VRDesigner87.titleShortFemale>ігродизайнерка</VRDesigner87.titleShortFemale>
+  <Blacksmith72.description>Як коваль на середньовічному світі, [PAWN_nameDef] здобув(-ла) славу за високу якість [PAWN_possessive] роботи. [PAWN_pronoun] також непогано володів(-ла) мечами, які [PAWN_pronoun] кував(-ла).</Blacksmith72.description>
+  <Blacksmith72.title>коваль</Blacksmith72.title>
+  <Blacksmith72.titleShort>коваль</Blacksmith72.titleShort>
+  <Herbalist54.description>[PAWN_nameDef] жив(-ла) в лісі поблизу села. Хоч багато селян боялися [PAWN_objective], хворі приходили до [PAWN_objective] купувати мазі й припарки з трав, які [PAWN_pronoun] вирощував(-ла) у [PAWN_possessive] саду. [PAWN_pronoun] радо допомагав(-ла) їм — за плату.</Herbalist54.description>
+  <Herbalist54.title>травник</Herbalist54.title>
+  <Herbalist54.titleFemale>травниця</Herbalist54.titleFemale>
+  <Herbalist54.titleShort>травник</Herbalist54.titleShort>
+  <Herbalist54.titleShortFemale>травниця</Herbalist54.titleShortFemale>
+  <MedievalDoctor40.description>[PAWN_nameDef] працював(-ла) лікарем на середньовічній планеті. [PAWN_pronoun] твердо вірить, що більшість недуг можна вилікувати невеличким кровопусканням.\n\n[PAWN_pronoun] також був(-ла) майстром анестезії, розробивши особливу методику, що полягала у важкому ударі по голові.</MedievalDoctor40.description>
+  <MedievalDoctor40.title>середньовічний лікар</MedievalDoctor40.title>
+  <MedievalDoctor40.titleFemale>середньовічна лікарка</MedievalDoctor40.titleFemale>
+  <MedievalDoctor40.titleShort>шарлатан</MedievalDoctor40.titleShort>
+  <MedievalDoctor40.titleShortFemale>шарлатанка</MedievalDoctor40.titleShortFemale>
+  <MedievalFarmOaf58.description>Оранка, сапання, керування воловою упряжжю, штовхання тачок. Копання ровів, садіння насіння, передбачення врожаю.\n\nСередньовічні фермери не мають звичної освіти, але вони чимало знають про вирощування рослин без технологій. Щоправда, таке життя може позбавити людину здатності брати участь у технологічній діяльності.</MedievalFarmOaf58.description>
+  <MedievalFarmOaf58.title>середньовічний фермер-простак</MedievalFarmOaf58.title>
+  <MedievalFarmOaf58.titleFemale>середньовічна фермерка-простачка</MedievalFarmOaf58.titleFemale>
+  <MedievalFarmOaf58.titleShort>простак</MedievalFarmOaf58.titleShort>
+  <MedievalFarmOaf58.titleShortFemale>простачка</MedievalFarmOaf58.titleShortFemale>
+  <MedievalLord57.description>[PAWN_nameDef] був(-ла) лордом на доіндустріальній планеті. [PAWN_pronoun] ходив(-ла) на вечірки, керував(-ла) підлеглими й навіть трохи навчився(-лася) фехтувати.\n\n[PAWN_possessive] пещені руки за весь той час жодного разу не тримали інструмента. Тепер [PAWN_pronoun] вважає фізичну працю нижчою за [PAWN_objective] гідність.</MedievalLord57.description>
+  <MedievalLord57.title>середньовічний лорд</MedievalLord57.title>
+  <MedievalLord57.titleFemale>середньовічна леді</MedievalLord57.titleFemale>
+  <MedievalLord57.titleShort>шляхтич</MedievalLord57.titleShort>
+  <MedievalMinstrel95.description>[PAWN_nameDef] був(-ла) мандрівним(-ою) артистом(-кою) на середньовічному світі, і [PAWN_pronoun] завжди опинявся(-лася) там, де розповідали історії чи співали пісень.\n\nШляхи були небезпечні, тож [PAWN_pronoun] здатен(-зна) захистити [PAWN_objective]. Однак [PAWN_pronoun] завжди йшов(-шла), коли треба було виконувати важку працю.</MedievalMinstrel95.description>
+  <MedievalMinstrel95.title>середньовічний менестрель</MedievalMinstrel95.title>
+  <MedievalMinstrel95.titleFemale>середньовічна менестрелька</MedievalMinstrel95.titleFemale>
+  <MedievalMinstrel95.titleShort>менестрель</MedievalMinstrel95.titleShort>
+  <MedievalSailor97.description>[PAWN_nameDef] досліджував(-ла) океани на дерев'яному кораблі, шукаючи рослинні й тваринні зразки в екзотичних місцях і час від часу відбиваючись від піратів. [PAWN_pronoun] так любив(-ла) море, що [PAWN_pronoun] відмовлявся(-лася) виконувати на суходолі будь-яку роботу, крім найнеобхіднішої, та й те лише щоб продати зібрані [PAWN_pronoun] скарби.</MedievalSailor97.description>
+  <MedievalSailor97.title>середньовічний моряк</MedievalSailor97.title>
+  <MedievalSailor97.titleFemale>середньовічна морячка</MedievalSailor97.titleFemale>
+  <MedievalSailor97.titleShort>моряк</MedievalSailor97.titleShort>
+  <MedievalSailor97.titleShortFemale>морячка</MedievalSailor97.titleShortFemale>
+  <MessageCarrier77.description>На середньовічному світі найшвидший спосіб передати звістку — віддати її комусь на коні й сподіватися, що той переживе дорогу. [PAWN_nameDef] був(-ла) саме тим(-ією) кимось.</MessageCarrier77.description>
+  <MessageCarrier77.title>гонець</MessageCarrier77.title>
+  <MessageCarrier77.titleFemale>гонщиця</MessageCarrier77.titleFemale>
+  <MessageCarrier77.titleShort>вісник</MessageCarrier77.titleShort>
+  <Taster16.description>Як дегустатор страв середньовічного короля, [PAWN_nameDef] куштував(-ла) будь-яку страву, подану до королівського столу. [PAWN_pronoun] вів(-ла) розпусне життя при дворі, гладшав(-ла) й майже не працював(-ла).</Taster16.description>
+  <Taster16.title>дегустатор</Taster16.title>
+  <Taster16.titleFemale>дегустаторка</Taster16.titleFemale>
+  <Taster16.titleShort>дегустатор</Taster16.titleShort>
+  <Taster16.titleShortFemale>дегустаторка</Taster16.titleShortFemale>
+  <ConventChild16.description>Дитя позашлюбного роману, [PAWN_nameDef] виріс(-ла) серед аскетів у середньовічному монастирі. [PAWN_pronoun] засвоїв(-ла) цінність важкої праці й покори, але його/її вчили, що технології — єресь, а насильство — аморальне.</ConventChild16.description>
+  <ConventChild16.title>монастирське дитя</ConventChild16.title>
+  <ConventChild16.titleShort>нешлюбне дитя</ConventChild16.titleShort>
+  <MedievalLordling19.description>[PAWN_nameDef] був(-ла) дрібним(-ою) дворянином(-кою) у старому королівстві на середньовічному світі. [PAWN_pronoun] ріс(-ла) в маєтку з тесаного каменю, прислуговуваний(-а) слугами з нижчих верств.\n\nТаке життя не вчить технічних навичок і прищеплює довічну відразу до фізичної праці, але [PAWN_nameDef] рано пізнав(-ла) прийоми соціальних маніпуляцій.</MedievalLordling19.description>
+  <MedievalLordling19.title>середньовічний дворянин</MedievalLordling19.title>
+  <MedievalLordling19.titleFemale>середньовічна дворянка</MedievalLordling19.titleFemale>
+  <MedievalLordling19.titleShort>дворянин</MedievalLordling19.titleShort>
+  <MedievalLordling19.titleShortFemale>дворянка</MedievalLordling19.titleShortFemale>
+  <MedievalSlave49.description>[PAWN_nameDef] виріс(-ла), тягаючи вози й копаючи ями на середньовічному світі. Проста фізична праця — [PAWN_possessive] найстаріший супутник, разом із батогом господаря.\n\n[PAWN_pronoun] не вмів(-ла) читати аж до дев'яти років.</MedievalSlave49.description>
+  <MedievalSlave49.title>середньовічний раб</MedievalSlave49.title>
+  <MedievalSlave49.titleFemale>середньовічна рабиня</MedievalSlave49.titleFemale>
+  <MedievalSlave49.titleShort>раб</MedievalSlave49.titleShort>
+  <MedievalSlave49.titleShortFemale>рабиня</MedievalSlave49.titleShortFemale>
+  <Actor72.description>[PAWN_nameDef] мандрував(-ла) з трупою акторів, граючи для переповнених театрів і захоплених глядачів усюди. [PAWN_pronoun] був(-ла) перфекціоністом(-кою) й виготовляв(-ла) [PAWN_possessive] власний реквізит і костюми, замість того щоб користуватися тим, що [PAWN_pronoun] отримував(-ла).</Actor72.description>
+  <Actor72.title>актор</Actor72.title>
+  <Actor72.titleFemale>акторка</Actor72.titleFemale>
+  <Actor72.titleShort>актор</Actor72.titleShort>
+  <Actor72.titleShortFemale>акторка</Actor72.titleShortFemale>
+  <AnimalFarmer21.description>[PAWN_nameDef] розводив(-ла) різних тварин для м'яса, молока, яєць і шкіри.</AnimalFarmer21.description>
+  <AnimalFarmer21.title>тваринник</AnimalFarmer21.title>
+  <AnimalFarmer21.titleFemale>тваринниця</AnimalFarmer21.titleFemale>
+  <AnimalFarmer21.titleShort>тваринник</AnimalFarmer21.titleShort>
+  <AnimalFarmer21.titleShortFemale>тваринниця</AnimalFarmer21.titleShortFemale>
+  <AsceticPriest84.description>Після обітниці мовчання [PAWN_nameDef] приєднався(-лася) до монастиря, щоб проводити [PAWN_possessive] дні в тихому спогляданні.\n\n[PAWN_pronoun] знайшов(-ла) щастя, вирощуючи овочі в саду й роблячи сир у монастирських погребах.</AsceticPriest84.description>
+  <AsceticPriest84.title>аскет-жрець</AsceticPriest84.title>
+  <AsceticPriest84.titleFemale>аскетка-жриця</AsceticPriest84.titleFemale>
+  <AsceticPriest84.titleShort>жрець</AsceticPriest84.titleShort>
+  <AsceticPriest84.titleShortFemale>жриця</AsceticPriest84.titleShortFemale>
+  <Bartender62.description>[PAWN_nameDef] працював(-ла) барменом(-кою) у сумнівному закладі. У роботі було трохи змішування напоїв, трохи дипломатії й трохи биття по головах.</Bartender62.description>
+  <Bartender62.title>бармен</Bartender62.title>
+  <Bartender62.titleFemale>барменка</Bartender62.titleFemale>
+  <Bartender62.titleShort>шинкар</Bartender62.titleShort>
+  <Bartender62.titleShortFemale>шинкарка</Bartender62.titleShortFemale>
+  <Bodyguard58.description>[PAWN_nameDef] захищав(-ла) кожного, хто платив [PAWN_objective]. [PAWN_pronoun] оволодів(-ла) різними бойовими стилями й славився(-лася) [PAWN_possessive] безжальністю до тих, хто переходив [PAWN_objective] дорогу.</Bodyguard58.description>
+  <Bodyguard58.title>охоронець</Bodyguard58.title>
+  <Bodyguard58.titleFemale>охоронниця</Bodyguard58.titleFemale>
+  <Bodyguard58.titleShort>охоронець</Bodyguard58.titleShort>
+  <Bodyguard58.titleShortFemale>охоронниця</Bodyguard58.titleShortFemale>
+  <CaveExplorer45.description>[PAWN_nameDef] заробляв(-ла) на життя, складаючи мапи темних тунелів і майже недоступних тріщин у пошуках цінних мінералів. [PAWN_possessive] робота була дуже небезпечною, але добре оплачуваною.</CaveExplorer45.description>
+  <CaveExplorer45.title>дослідник печер</CaveExplorer45.title>
+  <CaveExplorer45.titleFemale>дослідниця печер</CaveExplorer45.titleFemale>
+  <CaveExplorer45.titleShort>печерник</CaveExplorer45.titleShort>
+  <CaveExplorer45.titleShortFemale>печерниця</CaveExplorer45.titleShortFemale>
+  <Chef52.description>[PAWN_nameDef] був(-ла) зірковим(-ою) шеф-кухарем(-кою) в елітному ресторані ядросвіту. [PAWN_pronoun] славився(-лася) серед відвідувачів [PAWN_possessive] креативними кулінарними витворами й був(-ла) відомий(-а) серед кухонного персоналу [PAWN_possessive] зверхнім ставленням до чорної роботи.</Chef52.description>
+  <Chef52.title>шеф-кухар</Chef52.title>
+  <Chef52.titleFemale>шеф-кухарка</Chef52.titleFemale>
+  <Chef52.titleShort>шеф</Chef52.titleShort>
+  <Chef52.titleShortFemale>шефиня</Chef52.titleShortFemale>
+  <CivilServant2.description>[PAWN_nameDef] працював(-ла) низькопосадовим(-ою) управлінцем(-ицею) в застійній урядовій бюрократії. [PAWN_pronoun] почувається найкраще, заповнюючи складні папери й ведучи апаратні ігри.</CivilServant2.description>
+  <CivilServant2.title>держслужбовець</CivilServant2.title>
+  <CivilServant2.titleFemale>держслужбовиця</CivilServant2.titleFemale>
+  <CivilServant2.titleShort>бюрократ</CivilServant2.titleShort>
+  <CivilServant2.titleShortFemale>бюрократка</CivilServant2.titleShortFemale>
+  <ConArtist80.description>[PAWN_nameDef] ніколи нічого не створював(-ла) у [PAWN_possessive] житті. [PAWN_pronoun] натомість виявився(-лася) природженим(-ою) талантом змушувати інших віддавати [PAWN_objective] те, що вони створили.</ConArtist80.description>
+  <ConArtist80.title>аферист</ConArtist80.title>
+  <ConArtist80.titleFemale>аферистка</ConArtist80.titleFemale>
+  <ConArtist80.titleShort>шахрай</ConArtist80.titleShort>
+  <ConArtist80.titleShortFemale>шахрайка</ConArtist80.titleShortFemale>
+  <ConceptualArtist39.description>[PAWN_nameDef] був(-ла) добре відомий(-а) у мистецьких колах [PAWN_possessive] рідного світу завдяки [PAWN_possessive] унікальним і креативним концептуальним роботам.\n\nНіхто точно не знав, що [PAWN_pronoun] намагався(-лася) висловити, але [PAWN_possessive] твори високо цінували колекціонери.</ConceptualArtist39.description>
+  <ConceptualArtist39.title>концептуальний митець</ConceptualArtist39.title>
+  <ConceptualArtist39.titleFemale>концептуальна мисткиня</ConceptualArtist39.titleFemale>
+  <ConceptualArtist39.titleShort>митець</ConceptualArtist39.titleShort>
+  <ConceptualArtist39.titleShortFemale>мисткиня</ConceptualArtist39.titleShortFemale>
+  <ConstructionEngineer32.description>[PAWN_nameDef] був(-ла) будівельником(-цею). [PAWN_pronoun] очолював(-ла) бригаду, яка зводила все — від офісних будівель до соборів.\n\n[PAWN_possessive] насичена робота й численні заклади швидкого харчування поблизу означали, що [PAWN_pronoun] ніколи не готував(-ла) для [PAWN_objective] себе.</ConstructionEngineer32.description>
+  <ConstructionEngineer32.title>інженер-будівельник</ConstructionEngineer32.title>
+  <ConstructionEngineer32.titleFemale>інженер-будівельниця</ConstructionEngineer32.titleFemale>
+  <ConstructionEngineer32.titleShort>будівельник</ConstructionEngineer32.titleShort>
+  <ConstructionEngineer32.titleShortFemale>будівельниця</ConstructionEngineer32.titleShortFemale>
+  <ContractMiner86.description>[PAWN_nameDef] переходив(-ла) з роботи на роботу, видобуваючи мінерали й давні коштовності в тунелях і відкритих кар'єрах. Праця була важка й брудна, але [PAWN_pronoun] вважав(-ла) її вартою.</ContractMiner86.description>
+  <ContractMiner86.title>гірник за контрактом</ContractMiner86.title>
+  <ContractMiner86.titleShort>контрактний гірник</ContractMiner86.titleShort>
+  <CorporateManager76.description>[PAWN_nameDef] працював(-ла) у величезному офісі відкритого планування, дбаючи, щоб [PAWN_possessive] закріплена команда працівників здебільшого не відволікалася від завдань.\n\nРобота була вкрай політизованою. Щоб просуватися, [PAWN_nameDef] навчився(-лася) так усе влаштовувати, щоб [PAWN_pronoun] міг(-ла) приписувати собі заслуги за роботу майже будь-кого.</CorporateManager76.description>
+  <CorporateManager76.title>корпоративний менеджер</CorporateManager76.title>
+  <CorporateManager76.titleFemale>корпоративна менеджерка</CorporateManager76.titleFemale>
+  <CorporateManager76.titleShort>менеджер</CorporateManager76.titleShort>
+  <CorporateManager76.titleShortFemale>менеджерка</CorporateManager76.titleShortFemale>
+  <Counselor26.description>Жахлива травма в молодому віці [PAWN_nameDef] змусила [PAWN_objective] розвинути серйозний розлад харчової поведінки. За допомогою психотерапії [PAWN_pronoun] навчився(-лася) здоровіше ставитися до їжі й вирішив(-ла) застосувати [PAWN_possessive] нові навички, допомагаючи іншим долати їхні емоційні проблеми.</Counselor26.description>
+  <Counselor26.title>психотерапевт</Counselor26.title>
+  <Counselor26.titleFemale>психотерапевтка</Counselor26.titleFemale>
+  <Counselor26.titleShort>терапевт</Counselor26.titleShort>
+  <Counselor26.titleShortFemale>терапевтка</Counselor26.titleShortFemale>
+  <CropFarmer17.description>[PAWN_nameDef] керував(-ла) рослинницькою фермою. [PAWN_pronoun] аналізував(-ла) ґрунти, сільськогосподарську техніку, погодні патерни й цінові тенденції, щоб оптимізувати сівбу та збирання врожаю на величезних полях.</CropFarmer17.description>
+  <CropFarmer17.title>фермер-рослинник</CropFarmer17.title>
+  <CropFarmer17.titleFemale>фермерка-рослинниця</CropFarmer17.titleFemale>
+  <CropFarmer17.titleShort>фермер</CropFarmer17.titleShort>
+  <CropFarmer17.titleShortFemale>фермерка</CropFarmer17.titleShortFemale>
+  <Defector78.description>На початку [PAWN_possessive] дорослого життя [PAWN_nameDef] вирішив(-ла) покинути деспотичну диктатуру, де [PAWN_pronoun] жив(-ла). [PAWN_possessive] втечу сприйняли погано, і за [PAWN_objective] вислали агентів.\n\n[PAWN_pronoun] роками переховувався(-лася), самостійно лікуючи [PAWN_possessive] рани, щоб жоден лікар не зміг зрадити [PAWN_objective]. Випробування зробило [PAWN_objective] озлобленим(-ою) й недовірливим(-ою).</Defector78.description>
+  <Defector78.title>перебіжчик</Defector78.title>
+  <Defector78.titleFemale>перебіжчиця</Defector78.titleFemale>
+  <Defector78.titleShort>перебіжчик</Defector78.titleShort>
+  <Defector78.titleShortFemale>перебіжчиця</Defector78.titleShortFemale>
+  <Drifter67.description>[PAWN_nameDef] ніколи не з'ясував(-ла), що робити зі [PAWN_possessive] життям. [PAWN_pronoun] часто подорожував(-ла), беручись за випадкову роботу, де б [PAWN_pronoun] її не знаходив(-ла).\n\n[PAWN_pronoun] також подеколи працював(-ла) над романом, який, [PAWN_pronoun] знав(-ла), стане бестселером — щойно [PAWN_pronoun] знайде зацікавленого видавця.</Drifter67.description>
+  <Drifter67.title>волоцюга</Drifter67.title>
+  <Drifter67.titleShort>волоцюга</Drifter67.titleShort>
+  <EscapedConvict90.description>[PAWN_nameDef] заперечує свою причетність до злочинів, що призвели до [PAWN_possessive] ув'язнення в жорстокій виправній колонії. [PAWN_pronoun] утік(-ла), прокопавши тунель під периметром за допомогою видозмінених столових приборів.</EscapedConvict90.description>
+  <EscapedConvict90.title>утікач-зек</EscapedConvict90.title>
+  <EscapedConvict90.titleFemale>утікачка-зек</EscapedConvict90.titleFemale>
+  <EscapedConvict90.titleShort>утікач</EscapedConvict90.titleShort>
+  <EscapedConvict90.titleShortFemale>утікачка</EscapedConvict90.titleShortFemale>
+  <Evangelist39.description>У молодості [PAWN_nameDef] пережив(-ла) релігійне пробудження. [PAWN_pronoun] вирішив(-ла) присвятити решту [PAWN_possessive] життя поширенню слова [PAWN_possessive] божества, краси його культури та його незвичайної медичної традиції.</Evangelist39.description>
+  <Evangelist39.title>євангеліст</Evangelist39.title>
+  <Evangelist39.titleFemale>євангелістка</Evangelist39.titleFemale>
+  <Evangelist39.titleShort>євангеліст</Evangelist39.titleShort>
+  <Evangelist39.titleShortFemale>євангелістка</Evangelist39.titleShortFemale>
+  <ExplosivesExpert26.description>[PAWN_nameDef] був(-ла) інженером-підривником(-цею) на копальнях. [PAWN_pronoun] дуже серйозно ставився(-лася) до [PAWN_possessive] роботи й добре знався(-лася) на технічних тонкощах — аж настільки, що [PAWN_pronoun] відмовлявся(-лася) принижувати [PAWN_objective] до допомоги з прибиранням після завершення ретельно розрахованого [PAWN_possessive] вибуху.</ExplosivesExpert26.description>
+  <ExplosivesExpert26.title>фахівець із вибухівки</ExplosivesExpert26.title>
+  <ExplosivesExpert26.titleFemale>фахівчиня з вибухівки</ExplosivesExpert26.titleFemale>
+  <ExplosivesExpert26.titleShort>підривник</ExplosivesExpert26.titleShort>
+  <ExplosivesExpert26.titleShortFemale>підривниця</ExplosivesExpert26.titleShortFemale>
+  <Forester96.description>[PAWN_nameDef] вирощував(-ла) й вирубував(-ла) ліси. [PAWN_pronoun] розумівся(-лася) як на практичних викликах типів ґрунту, вітру й дощу, так і на довгостроковому плануванні росту лісу.</Forester96.description>
+  <Forester96.title>лісівник</Forester96.title>
+  <Forester96.titleShort>лісівник</Forester96.titleShort>
+  <FurnitureBuilder83.description>[PAWN_nameDef] виріс(-ла) поблизу лісів. [PAWN_pronoun] витрачав(-ла) [PAWN_possessive] час на виготовлення гарних меблів для заможних клієнтів сяйносвіту.</FurnitureBuilder83.description>
+  <FurnitureBuilder83.title>мебляр</FurnitureBuilder83.title>
+  <FurnitureBuilder83.titleShort>будівельник</FurnitureBuilder83.titleShort>
+  <Gardener99.description>[PAWN_nameDef] працював(-ла) в маєтку впливової родини, доглядаючи розкішні сади в складі команди слуг.</Gardener99.description>
+  <Gardener99.title>садівник</Gardener99.title>
+  <Gardener99.titleFemale>садівниця</Gardener99.titleFemale>
+  <Gardener99.titleShort>садівник</Gardener99.titleShort>
+  <Gardener99.titleShortFemale>садівниця</Gardener99.titleShortFemale>
+  <Geologist66.description>[PAWN_nameDef] працював(-ла) з гірниками й копальниками, визначаючи типи порід і природні утворення.\n\nЗа [PAWN_possessive] роки під землею [PAWN_pronoun] також набув(-ла) досвіду ремонту бурових машин та іншого технічного обладнання.</Geologist66.description>
+  <Geologist66.title>геолог</Geologist66.title>
+  <Geologist66.titleFemale>геологиня</Geologist66.titleFemale>
+  <Geologist66.titleShort>геолог</Geologist66.titleShort>
+  <Geologist66.titleShortFemale>геологиня</Geologist66.titleShortFemale>
+  <Housemate8.description>У дорослому віці [PAWN_nameDef] вів(-ла) господарство й доглядав(-ла) [PAWN_possessive] дітей, поки [PAWN_possessive] чоловік/дружина працював(-ла).</Housemate8.description>
+  <Housemate8.title>домогосподар</Housemate8.title>
+  <Housemate8.titleFemale>домогосподарка</Housemate8.titleFemale>
+  <Housemate8.titleShort>домогосподар</Housemate8.titleShort>
+  <Housemate8.titleShortFemale>домогосподарка</Housemate8.titleShortFemale>
+  <HouseServant63.description>[PAWN_nameDef] був(-ла) хатньою прислугою в заможних господарів.\n\n[PAWN_pronoun] добре знав(-ла) кухні й підвали [PAWN_possessive] панського маєтку, але ніколи не виконував(-ла) жодної роботи надворі.</HouseServant63.description>
+  <HouseServant63.title>хатня прислуга</HouseServant63.title>
+  <HouseServant63.titleShort>слуга</HouseServant63.titleShort>
+  <Hunter89.description>[PAWN_nameDef] полював(-ла) на диких тварин, щоб прогодувати [PAWN_possessive] громаду. Коли наставали важкі часи, інші дивилися на [PAWN_objective] як на того, хто допоможе пережити скрутний сезон.</Hunter89.description>
+  <Hunter89.title>мисливець</Hunter89.title>
+  <Hunter89.titleFemale>мисливиця</Hunter89.titleFemale>
+  <Hunter89.titleShort>мисливець</Hunter89.titleShort>
+  <Hunter89.titleShortFemale>мисливиця</Hunter89.titleShortFemale>
+  <Inventor6.description>На [PAWN_possessive] рідному світі [PAWN_nameDef] працював(-ла) помірно успішним(-ою) винахідником(-цею). [PAWN_pronoun] розробив(-ла) кілька незначних технологій.</Inventor6.description>
+  <Inventor6.title>винахідник</Inventor6.title>
+  <Inventor6.titleFemale>винахідниця</Inventor6.titleFemale>
+  <Inventor6.titleShort>винахідник</Inventor6.titleShort>
+  <Inventor6.titleShortFemale>винахідниця</Inventor6.titleShortFemale>
+  <Jailbird40.description>[PAWN_nameDef] провів(-ла) більшу частину [PAWN_possessive] життя у в'язницях, де [PAWN_pronoun] працював(-ла) на кухнях. [PAWN_pronoun] мав(-ла) звичку встрявати в бійки й виробив(-ла) агресивну манеру мовлення.</Jailbird40.description>
+  <Jailbird40.title>в'язень</Jailbird40.title>
+  <Jailbird40.titleFemale>ув'язнена</Jailbird40.titleFemale>
+  <Jailbird40.titleShort>в'язень</Jailbird40.titleShort>
+  <Jailbird40.titleShortFemale>ув'язнена</Jailbird40.titleShortFemale>
+  <LivestockFarmer8.description>[PAWN_nameDef] керував(-ла) тваринницькою фермою. [PAWN_pronoun] аналізував(-ла) генетику тварин, типи кормів, методи отелення й забою та цінові тенденції, щоб оптимізувати розведення величезних отар.</LivestockFarmer8.description>
+  <LivestockFarmer8.title>фермер-тваринник</LivestockFarmer8.title>
+  <LivestockFarmer8.titleFemale>фермерка-тваринниця</LivestockFarmer8.titleFemale>
+  <LivestockFarmer8.titleShort>фермер</LivestockFarmer8.titleShort>
+  <LivestockFarmer8.titleShortFemale>фермерка</LivestockFarmer8.titleShortFemale>
+  <Logger95.description>[PAWN_nameDef] валив(-ла) дерева й збирав(-ла) деревину в горбистих перевалах і ярах. [PAWN_pronoun] навчився(-лася) як безпечно валити дерева, так і доглядати ліс, щоб він лишався здоровим.</Logger95.description>
+  <Logger95.title>лісоруб</Logger95.title>
+  <Logger95.titleShort>лісоруб</Logger95.titleShort>
+  <LowWageWorker7.description>[PAWN_nameDef] перебивався(-лася) різними випадковими роботами, щоб утримувати [PAWN_possessive] родину, і набув(-ла) набір базових практичних навичок.</LowWageWorker7.description>
+  <LowWageWorker7.title>низькооплачуваний працівник</LowWageWorker7.title>
+  <LowWageWorker7.titleFemale>низькооплачувана працівниця</LowWageWorker7.titleFemale>
+  <LowWageWorker7.titleShort>чорнороб</LowWageWorker7.titleShort>
+  <LowWageWorker7.titleShortFemale>чорноробка</LowWageWorker7.titleShortFemale>
+  <MachineCollector55.description>[PAWN_nameDef] був(-ла) одержимий(-а) старими машинами й таємничими технологіями. [PAWN_pronoun] здобував(-ла) їх, де тільки [PAWN_pronoun] міг(-ла), і любив(-ла) розбирати їх, щоб побачити, як вони працюють.\n\n[PAWN_pronoun] мав(-ла) звичку говорити про [PAWN_possessive] колекцію ще довго після того, як ті, хто оточував [PAWN_objective], переставали слухати.</MachineCollector55.description>
+  <MachineCollector55.title>колекціонер машин</MachineCollector55.title>
+  <MachineCollector55.titleFemale>колекціонерка машин</MachineCollector55.titleFemale>
+  <MachineCollector55.titleShort>колекціонер</MachineCollector55.titleShort>
+  <MachineCollector55.titleShortFemale>колекціонерка</MachineCollector55.titleShortFemale>
+  <Mathematician6.description>[PAWN_nameDef] займався(-лася) математичними дослідженнями в університеті.\n\n[PAWN_pronoun] проводив(-ла) чимало [PAWN_possessive] вільного часу в симуляціях стрільби, хоч [PAWN_pronoun] часто зазнавав(-ла) глузувань інших гравців за [PAWN_possessive] жахливу влучність.</Mathematician6.description>
+  <Mathematician6.title>математик</Mathematician6.title>
+  <Mathematician6.titleShort>матим. професор</Mathematician6.titleShort>
+  <Model99.description>[PAWN_nameDef] демонстрував(-ла) одяг і ювелірні вироби для рекламодавців, а також слугував(-ла) фізичною моделлю для персонажів у симуляціях віртуальної реальності.</Model99.description>
+  <Model99.title>модель</Model99.title>
+  <Model99.titleShort>модель</Model99.titleShort>
+  <Nurse61.description>[PAWN_nameDef] працював(-ла) в лікарні, виконуючи рутинну роботу: міняв(-ла) бинти, міряв(-ла) температуру.\n\nРобота була насичена, але [PAWN_pronoun] завжди знаходив(-ла) час поспілкуватися з пацієнтом.</Nurse61.description>
+  <Nurse61.title>медсестра</Nurse61.title>
+  <Nurse61.titleFemale>медсестра</Nurse61.titleFemale>
+  <Nurse61.titleShort>медсестра</Nurse61.titleShort>
+  <Nurse61.titleShortFemale>медсестра</Nurse61.titleShortFemale>
+  <Paramedic45.description>Робота [PAWN_nameDef] полягала в швидкому реагуванні на медичні невідкладні випадки. [PAWN_pronoun] звик(-ла) мати справу з тяжкими пораненнями, маючи лише обмежений запас медикаментів.\n\n[PAWN_pronoun] вилікував(-ла) стільки вогнепальних поранень за роки, що навіть вигляд зброї робив [PAWN_objective] неспокійним(-ою).</Paramedic45.description>
+  <Paramedic45.title>фельдшер</Paramedic45.title>
+  <Paramedic45.titleShort>фельдшер</Paramedic45.titleShort>
+  <Policeman45.description>[PAWN_nameDef] стежив(-ла) за порядком як рядовий(-а) співробітник(-ця) муніципального підрозділу соціального контролю.\n\n[PAWN_pronoun] був(-ла) навчений(-а) деескалації, фізичному контролю, стрільбі та іншим поліційним навичкам.</Policeman45.description>
+  <Policeman45.title>поліціянт</Policeman45.title>
+  <Policeman45.titleFemale>поліціянтка</Policeman45.titleFemale>
+  <Policeman45.titleShort>полісмен</Policeman45.titleShort>
+  <Policeman45.titleShortFemale>полісменка</Policeman45.titleShortFemale>
+  <QuarryWorker29.description>[PAWN_nameDef] працював(-ла) в кар'єрі, допомагаючи видобувати цінний камінь зі схилу гори. [PAWN_pronoun] навчився(-лася) відчувати можливості й небезпеки в камені на око, на дотик та інтуїтивно.</QuarryWorker29.description>
+  <QuarryWorker29.title>кар'єрний робітник</QuarryWorker29.title>
+  <QuarryWorker29.titleFemale>кар'єрна робітниця</QuarryWorker29.titleFemale>
+  <QuarryWorker29.titleShort>кар'єрник</QuarryWorker29.titleShort>
+  <Rancher43.description>[PAWN_nameDef] володів(-ла) успішним ранчо й керував(-ла) ним, де [PAWN_pronoun] вирощував(-ла) тварин для м'яса й вовни.\n\n[PAWN_pronoun] відмовлявся(-лася) виконувати будь-яку некваліфіковану працю, яку [PAWN_pronoun] міг(-ла) заплатити комусь іншому, щоб зробили за [PAWN_objective].</Rancher43.description>
+  <Rancher43.title>власник ранчо</Rancher43.title>
+  <Rancher43.titleFemale>власниця ранчо</Rancher43.titleFemale>
+  <Rancher43.titleShort>ранчер</Rancher43.titleShort>
+  <Rancher43.titleShortFemale>ранчерка</Rancher43.titleShortFemale>
+  <Ranger96.description>[PAWN_nameDef] відстежував(-ла) тварин і людей для найрізноманітніших клієнтів. [PAWN_pronoun] став(-ла) вправним(-ою) у читанні слідів, пошуку їжі в дикій природі й скраданні до здобичі.</Ranger96.description>
+  <Ranger96.title>рейнджер</Ranger96.title>
+  <Ranger96.titleFemale>рейнджерка</Ranger96.titleFemale>
+  <Ranger96.titleShort>рейнджер</Ranger96.titleShort>
+  <Ranger96.titleShortFemale>рейнджерка</Ranger96.titleShortFemale>
+  <Recruiter14.description>[PAWN_nameDef] належав(-ла) до шановного ордену майстрів бойових мистецтв, відомих як майстерністю в бою, так і практикою відмови лікувати своїх поранених.\n\n[PAWN_pronoun] подорожував(-ла) [PAWN_possessive] рідним світом, оцінюючи молодих людей, яких [PAWN_pronoun] зустрічав(-ла), щоб визначити, чи придатні вони для навчання.</Recruiter14.description>
+  <Recruiter14.title>рекрутер</Recruiter14.title>
+  <Recruiter14.titleFemale>рекрутерка</Recruiter14.titleFemale>
+  <Recruiter14.titleShort>рекрутер</Recruiter14.titleShort>
+  <Recruiter14.titleShortFemale>рекрутерка</Recruiter14.titleShortFemale>
+  <Slaughterer58.description>[PAWN_nameDef] забивав(-ла) тварин на життя. Інші дивилися на цю роботу як на брудну, але навички, потрібні для керування й чистого забою великої кількості тварин, ніколи не були простими.</Slaughterer58.description>
+  <Slaughterer58.title>різник</Slaughterer58.title>
+  <Slaughterer58.titleShort>різник</Slaughterer58.titleShort>
+  <Teacher20.description>[PAWN_nameDef] здобув(-ла) освіту з вільних мистецтв і викладав(-ла) в державній школі. [PAWN_pronoun] був(-ла) широко обізнаним(-ою) й улюбленим(-ою) серед [PAWN_possessive] учнів.</Teacher20.description>
+  <Teacher20.title>учитель</Teacher20.title>
+  <Teacher20.titleFemale>учителька</Teacher20.titleFemale>
+  <Teacher20.titleShort>вчитель</Teacher20.titleShort>
+  <Teacher20.titleShortFemale>вчителька</Teacher20.titleShortFemale>
+  <Torturer37.description>Працюючи на тиранічного диктатора, [PAWN_nameDef] здобув(-ла) славу експерта(-ки) з «переконання». Кожен полонений, що спускався до підземель, виходив звідти без жодних таємниць — і з усмішкою [PAWN_nameDef], назавжди викарбуваною в їхніх кошмарах.</Torturer37.description>
+  <Torturer37.title>кат</Torturer37.title>
+  <Torturer37.titleShort>кат</Torturer37.titleShort>
+  <Veterinarian99.description>[PAWN_nameDef] лікував(-ла) хворих і поранених тварин на життя. Бачачи їхні страждання, це змінило [PAWN_possessive] ставлення до вживання м'яса, і багато років [PAWN_pronoun] жив(-ла) як вегетаріанець(-ка).</Veterinarian99.description>
+  <Veterinarian99.title>ветеринар</Veterinarian99.title>
+  <Veterinarian99.titleFemale>ветеринарка</Veterinarian99.titleFemale>
+  <Veterinarian99.titleShort>ветеринар</Veterinarian99.titleShort>
+  <Veterinarian99.titleShortFemale>ветеринарка</Veterinarian99.titleShortFemale>
+  <ChildSpy47.description>Дітей вважають невинними, що робить їх чудовими шпигунами. [PAWN_nameDef] навчався(-лася) мистецтву шпигунства, коли [PAWN_pronoun] був(-ла) ще зовсім малим(-ою) дитям.\n\n[PAWN_possessive] роки під прикриттям дали [PAWN_objective] досвід соціальних маніпуляцій і брехні, але [PAWN_pronoun] ніколи не отримував(-ла) звичайної освіти.</ChildSpy47.description>
+  <ChildSpy47.title>дитина-шпигун</ChildSpy47.title>
+  <ChildSpy47.titleFemale>дівчинка-шпигунка</ChildSpy47.titleFemale>
+  <ChildSpy47.titleShort>шпигун</ChildSpy47.titleShort>
+  <ChildSpy47.titleShortFemale>шпигунка</ChildSpy47.titleShortFemale>
+  <ChildStar74.description>[PAWN_nameDef] був(-ла) відомий(-а) на всьому [PAWN_possessive] рідному світі як дитина-актор у фільмах і телешоу. [PAWN_possessive] слава знайомила [PAWN_objective] з багатьма різними людьми, але й заважала [PAWN_possessive] освіті.</ChildStar74.description>
+  <ChildStar74.title>дитина-зірка</ChildStar74.title>
+  <ChildStar74.titleShort>зірка</ChildStar74.titleShort>
+  <ComaChild93.description>Нещасний випадок у дитинстві ввів [PAWN_nameDef] у кому. [PAWN_pronoun] прокинувся(-лася) аж тоді, коли [PAWN_pronoun] був(-ла) в [PAWN_possessive] пізніх підліткових роках. [PAWN_possessive] тіло так і не оговталося від років нерухомості, але люди схильні жаліти [PAWN_objective], коли чують [PAWN_possessive] історію.</ComaChild93.description>
+  <ComaChild93.title>дитя коми</ComaChild93.title>
+  <ComaChild93.titleShort>дитя коми</ComaChild93.titleShort>
+  <CultChild3.description>[PAWN_nameDef] народився(-лася) у впливовому культі, який цурався передових технологій і вірив, що всі хвороби можна вилікувати очищенням душі через священне мистецтво.\n\nПісля першого погляду [PAWN_possessive] на зовнішній світ [PAWN_pronoun] вирішив(-ла) втекти.</CultChild3.description>
+  <CultChild3.title>дитя культу</CultChild3.title>
+  <CultChild3.titleShort>культянське дитя</CultChild3.titleShort>
+  <FrightenedChild43.description>[PAWN_nameDef] виріс(-ла) з цілим переліком фобій і неврозів. [PAWN_pronoun] боявся(-лася), серед іншого, лікарів і харчових збудників.\n\nУнаслідок цього [PAWN_pronoun] навчився(-лася) готувати й доглядати [PAWN_objective] себе, але багато з [PAWN_possessive] страхів переслідують [PAWN_objective] й у дорослому житті.</FrightenedChild43.description>
+  <FrightenedChild43.title>перелякане дитя</FrightenedChild43.title>
+  <FrightenedChild43.titleShort>полохливе</FrightenedChild43.titleShort>
+</LanguageData>
