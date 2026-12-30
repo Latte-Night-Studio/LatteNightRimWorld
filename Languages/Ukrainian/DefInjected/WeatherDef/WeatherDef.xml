@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Clear.label>ясно</Clear.label>
+  <Clear.description>Ясний день. Без штрафів чи модифікаторів.</Clear.description>
+  <DryThunderstorm.label>суха гроза</DryThunderstorm.label>
+  <DryThunderstorm.description>Сухі грози небезпечні, бо блискавка може спричинити пожежі, а дощу, щоб їх загасити, немає.</DryThunderstorm.description>
+  <Fog.label>туман</Fog.label>
+  <Fog.description>Туман знижує точність зброї дальнього бою.</Fog.description>
+  <FoggyRain.label>туманний дощ</FoggyRain.label>
+  <FoggyRain.description>Знижує точність і швидкість пересування.</FoggyRain.description>
+  <Rain.label>дощ</Rain.label>
+  <Rain.description>Дощ знижує точність зброї дальнього бою, гасить вогонь і сповільнює людей.</Rain.description>
+  <RainyThunderstorm.label>гроза з дощем</RainyThunderstorm.label>
+  <RainyThunderstorm.description>Блискавки спричинятимуть пожежі, але дощ гаситиме їх. Дощ також знижує швидкість пересування й точність стрільби.</RainyThunderstorm.description>
+  <SnowGentle.label>легкий сніг</SnowGentle.label>
+  <SnowGentle.description>Сніг знижує точність зброї дальнього бою, гасить вогонь і сповільнює людей.</SnowGentle.description>
+  <SnowHard.label>сильний сніг</SnowHard.label>
+  <SnowHard.description>Сніг знижує точність зброї дальнього бою, гасить вогонь і сповільнює людей.</SnowHard.description>
+  <Underground.label>під землею</Underground.label>
+  <Underground.description>Під землею немає погоди.</Underground.description>
+</LanguageData>

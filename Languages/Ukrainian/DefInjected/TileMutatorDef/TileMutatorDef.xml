@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Caves.label>печери</Caves.label>
+  <Caves.description>У скелях можна знайти невеликі мережі печер.</Caves.description>
+  <Coast.label>узбережжя</Coast.label>
+  <Coast.description>Ця клітинка межує з узбережжям.</Coast.description>
+  <Mountain.label>гора</Mountain.label>
+  <Mountain.description>Гора займає один бік цієї клітинки.</Mountain.description>
+  <River.label>річка</River.label>
+  <River.description>Тут протікає струмок прісної води.</River.description>
+  <UndergroundCave.label>підземна печера</UndergroundCave.label>
+</LanguageData>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Gun_InfernoCannon.description>Запалювальний механізм малої артилерії. Стріляє великою запалювальною бойовою частиною.</Gun_InfernoCannon.description>
+  <Gun_InfernoCannon.tools.barrel.label>ствол</Gun_InfernoCannon.tools.barrel.label>
+  <Gun_InfernoCannon.verbs.Verb_Shoot.label>пекельна гармата</Gun_InfernoCannon.verbs.Verb_Shoot.label>
+  <Gun_Needle.label>голкова гармата</Gun_Needle.label>
+  <Gun_Needle.description>Далекобійна зброя, яку використовують механоїди. Названа за схожими на голки снарядами: стріляє поодинокими пострілами з великою влучністю. Хоч вона завдає менше шкоди, ніж зарядні гармати, її постріл сягає дуже далеко.</Gun_Needle.description>
+  <Gun_Needle.tools.barrel.label>ствол</Gun_Needle.tools.barrel.label>
+  <Gun_Needle.verbs.Verb_Shoot.label>голкова гармата</Gun_Needle.verbs.Verb_Shoot.label>
+  <Arrow_Great.label>стріла великого лука</Arrow_Great.label>
+  <Arrow_Recurve.label>стріла складеного лука</Arrow_Recurve.label>
+  <Arrow_Short.label>стріла короткого лука</Arrow_Short.label>
+  <Bow_Great.label>великий лук</Bow_Great.label>
+  <Bow_Great.description>Потужний великий лук. Стріляє важкими стрілами на великі відстані.</Bow_Great.description>
+  <Bow_Great.tools.limb.label>плече</Bow_Great.tools.limb.label>
+  <Bow_Great.verbs.Verb_Shoot.label>великий лук</Bow_Great.verbs.Verb_Shoot.label>
+  <Bow_Recurve.label>складений лук</Bow_Recurve.label>
+  <Bow_Recurve.description>Складений лук. Його конструкція працює як налаштована пружина, ефективніше зберігаючи енергію й забезпечуючи швидший постріл.</Bow_Recurve.description>
+  <Bow_Recurve.tools.limb.label>плече</Bow_Recurve.tools.limb.label>
+  <Bow_Recurve.verbs.Verb_Shoot.label>складений лук</Bow_Recurve.verbs.Verb_Shoot.label>
+  <Bow_Short.label>короткий лук</Bow_Short.label>
+  <Bow_Short.description>Простий короткий самолук, виготовлений з одного шматка дерева.</Bow_Short.description>
+  <Bow_Short.tools.limb.label>плече</Bow_Short.tools.limb.label>
+  <Bow_Short.verbs.Verb_Shoot.label>короткий лук</Bow_Short.verbs.Verb_Shoot.label>
+  <Pila.label>піла</Pila.label>
+  <Pila.description>Піла — це списи для метання. Їх довго готувати до кидка, але одне влучання може завдати великої шкоди. Ця зброя — зв'язка піл, які можна метати знову й знову. Однина від «піла» — «пілум».</Pila.description>
+  <Pila.tools.shaft.label>держак</Pila.tools.shaft.label>
+  <Pila.tools.point.label>вістря</Pila.tools.point.label>
+  <Pila.verbs.Verb_Shoot.label>піла</Pila.verbs.Verb_Shoot.label>
+  <Pilum_Thrown.label>пілум</Pilum_Thrown.label>
+  <Bullet_ChargeLance.label>постріл зарядної піки</Bullet_ChargeLance.label>
+  <Bullet_ChargeRifle.label>зарядний постріл</Bullet_ChargeRifle.label>
+  <Gun_ChargeLance.label>зарядна піка</Gun_ChargeLance.label>
+  <Gun_ChargeLance.description>Імпульсно-зарядна рейкова піка. Стріляє поодиноким пострілом із високою швидкістю, заряджаючи його нестабільною енергією, коли він злітає з розгінної рейки.</Gun_ChargeLance.description>
+  <Gun_ChargeLance.tools.barrel.label>ствол</Gun_ChargeLance.tools.barrel.label>
+  <Gun_ChargeLance.verbs.Verb_Shoot.label>зарядна піка</Gun_ChargeLance.verbs.Verb_Shoot.label>
+  <Gun_ChargeRifle.label>зарядна гвинтівка</Gun_ChargeRifle.label>
+  <Gun_ChargeRifle.description>Штурмова гвинтівка зарядних пострілів. Імпульсно-зарядна технологія насичує кожен постріл нестабільною енергією, коли той залишає ствол. Вивільняючись під час влучання, ця енергія значно збільшує завдану шкоду.</Gun_ChargeRifle.description>
+  <Gun_ChargeRifle.tools.stock.label>приклад</Gun_ChargeRifle.tools.stock.label>
+  <Gun_ChargeRifle.tools.barrel.label>ствол</Gun_ChargeRifle.tools.barrel.label>
+  <Gun_ChargeRifle.verbs.Verb_Shoot.label>зарядна гвинтівка</Gun_ChargeRifle.verbs.Verb_Shoot.label>
+  <OrbitalTargeterBombardment.label>навідник орбітального бомбардування</OrbitalTargeterBombardment.label>
+  <OrbitalTargeterBombardment.description>Давній пристрій наведення для системи орбітального бомбардування. Цей блок позначає ціль і передає координати мережі супутників, які бомбардують цільову область кінетичними снарядами. Блок перепрограмовано, щоб приймати несанкціонованих користувачів, але щойно його використають, мережа виявить вторгнення й назавжди розірве зв'язок.</OrbitalTargeterBombardment.description>
+  <OrbitalTargeterBombardment.comps.CompApparelReloadable.chargeNoun>заряд</OrbitalTargeterBombardment.comps.CompApparelReloadable.chargeNoun>
+  <OrbitalTargeterBombardment.comps.CompApparelReloadable.cooldownGerund>на перезарядженні</OrbitalTargeterBombardment.comps.CompApparelReloadable.cooldownGerund>
+  <OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>навідник орбітального бомбардування</OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>
+  <OrbitalTargeterPowerBeam.label>навідник орбітального енергопроменя</OrbitalTargeterPowerBeam.label>
+  <OrbitalTargeterPowerBeam.description>Давній пристрій наведення для мережі супутників збирання енергії. Після наведення на ціль він спрямовує давні супутники почати передавання енергії вниз потужною колоною електромагнітної енергії. Цю енергію можна безпечно збирати в гігантській поглинальній антені. Оскільки поглинальної антени у вас немає, ви наводитимете промінь на ворогів, і колона енергії перетворить цю область на пекло в тисячу градусів. Це триватиме, доки супутники не виявлять небезпечне наведення, не вимкнуться й назавжди не деактивують навідник.</OrbitalTargeterPowerBeam.description>
+  <OrbitalTargeterPowerBeam.comps.CompApparelReloadable.chargeNoun>заряд</OrbitalTargeterPowerBeam.comps.CompApparelReloadable.chargeNoun>
+  <OrbitalTargeterPowerBeam.comps.CompApparelReloadable.cooldownGerund>на перезарядженні</OrbitalTargeterPowerBeam.comps.CompApparelReloadable.cooldownGerund>
+  <OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>навідник орбітального енергопроменя</OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>
+  <TornadoGenerator.label>генератор торнадо</TornadoGenerator.label>
+  <TornadoGenerator.description>Давній блок керування для мережі супутників погоди. В обхід певних запобіжників цей пристрій здатен спричинити величезне збурення повітряних течій, яке створить торнадо в обраній місцевості. Погодна мережа виявить це несанкціоноване вторгнення й заблокує пристрій після використання, але торнадо ніхто не спинить — воно витратить свою енергію природно.</TornadoGenerator.description>
+  <TornadoGenerator.comps.CompApparelReloadable.chargeNoun>заряд</TornadoGenerator.comps.CompApparelReloadable.chargeNoun>
+  <TornadoGenerator.comps.CompApparelReloadable.cooldownGerund>на перезарядженні</TornadoGenerator.comps.CompApparelReloadable.cooldownGerund>
+  <TornadoGenerator.verbs.Verb_Spawn.label>генератор торнадо</TornadoGenerator.verbs.Verb_Spawn.label>
+  <SmokeleafJoint.label>косяк із димолисту</SmokeleafJoint.label>
+  <SmokeleafJoint.description>Листя димолисту, скручене в невеликі паперові цигарки для паління. Наркотик покращує настрій, але також підвищує апетит, знижує зосередженість і сповільнює рухи. Вживання димолисту може викликати залежність.\n\nКосяки можна виготовляти на ремісничому місці без обладнання, і вони є невід'ємною частиною багатьох традиційних маловідомчих культур.</SmokeleafJoint.description>
+  <SmokeleafJoint.ingestible.ingestCommandString>Викурити {0}</SmokeleafJoint.ingestible.ingestCommandString>
+  <SmokeleafJoint.ingestible.ingestReportString>Курить {0}.</SmokeleafJoint.ingestible.ingestReportString>
+  <SmokeleafJoint.ingestible.ingestReportStringEat>Вживає {0}.</SmokeleafJoint.ingestible.ingestReportStringEat>
+  <ActiveDropPod.label>скидальна капсула</ActiveDropPod.label>
+  <ActiveDropPodMechanoid.label>скидальна капсула</ActiveDropPodMechanoid.label>
+  <Fire.label>вогонь</Fire.label>
+  <Spark.label>іскра</Spark.label>
+  <BlocksGranite.label>гранітні блоки</BlocksGranite.label>
+  <BlocksGranite.description>Блоки з цільного граніту. Граніт — дуже твердий камінь.</BlocksGranite.description>
+  <BlocksGranite.stuffProps.stuffAdjective>гранітний</BlocksGranite.stuffProps.stuffAdjective>
+  <BlocksLimestone.label>вапнякові блоки</BlocksLimestone.label>
+  <BlocksLimestone.description>Блоки з цільного вапняку.</BlocksLimestone.description>
+  <BlocksLimestone.stuffProps.stuffAdjective>вапняковий</BlocksLimestone.stuffProps.stuffAdjective>
+  <BlocksMarble.label>мармурові блоки</BlocksMarble.label>
+  <BlocksMarble.description>Блоки з цільного мармуру. Мармур — м'який, гарний камінь, відомий тим, що легко піддається скульптурі.</BlocksMarble.description>
+  <BlocksMarble.stuffProps.stuffAdjective>мармуровий</BlocksMarble.stuffProps.stuffAdjective>
+  <BlocksSandstone.label>пісковикові блоки</BlocksSandstone.label>
+  <BlocksSandstone.description>Блоки з цільного пісковику. Пісковик — порівняно м'яка порода, яка легко кришиться.</BlocksSandstone.description>
+  <BlocksSandstone.stuffProps.stuffAdjective>пісковиковий</BlocksSandstone.stuffProps.stuffAdjective>
+  <BlocksSlate.label>сланцеві блоки</BlocksSlate.label>
+  <BlocksSlate.description>Блоки з цільного сланцю. Стьмяна на вигляд порода, яка легко кришиться.</BlocksSlate.description>
+  <BlocksSlate.stuffProps.stuffAdjective>сланцевий</BlocksSlate.stuffProps.stuffAdjective>
+  <ChunkGranite.label>гранітний уламок</ChunkGranite.label>
+  <ChunkGranite.description>Уламок каменю. Його можна розпиляти на придатні кам'яні блоки.</ChunkGranite.description>
+  <ChunkLimestone.label>вапняковий уламок</ChunkLimestone.label>
+  <ChunkLimestone.description>Уламок каменю. Його можна розпиляти на придатні кам'яні блоки.</ChunkLimestone.description>
+  <ChunkMarble.label>мармуровий уламок</ChunkMarble.label>
+  <ChunkMarble.description>Уламок каменю. Його можна розпиляти на придатні кам'яні блоки.</ChunkMarble.description>
+  <ChunkSandstone.label>пісковиковий уламок</ChunkSandstone.label>
+  <ChunkSandstone.description>Уламок каменю. Його можна розпиляти на придатні кам'яні блоки.</ChunkSandstone.description>
+  <ChunkSlagSteel.label>уламок сталевого шлаку</ChunkSlagSteel.label>
+  <ChunkSlagSteel.description>Шматок сталевого шлаку. Хоч у теперішньому вигляді він ні на що не придатний, його можна переплавити й отримати сталь.</ChunkSlagSteel.description>
+  <ChunkSlate.label>сланцевий уламок</ChunkSlate.label>
+  <ChunkSlate.description>Уламок каменю. Його можна розпиляти на придатні кам'яні блоки.</ChunkSlate.description>
+  <Granite.label>граніт</Granite.label>
+  <Granite.description>Дуже тверда магматична порода.</Granite.description>
+  <Limestone.label>вапняк</Limestone.label>
+  <Limestone.description>Осадова порода, утворена зі спресованих решток давніх морських мушель.</Limestone.description>
+  <Marble.label>мармур</Marble.label>
+  <Marble.description>М'яка метаморфічна порода.</Marble.description>
+  <Sandstone.label>пісковик</Sandstone.label>
+  <Sandstone.description>Осадова порода зі спресованих докупи піщинок.</Sandstone.description>
+  <Slate.label>сланець</Slate.label>
+  <Slate.description>Темна метаморфічна порода. Її дрібні шари — характерна ознака сланцевої окремості.</Slate.description>
+  <SmoothedGranite.label>відшліфований граніт</SmoothedGranite.label>
+  <SmoothedGranite.description>Дуже тверда магматична порода. Блискуча поверхня всіяна мозаїкою чорних, білих і рожевих цяток.</SmoothedGranite.description>
+  <SmoothedLimestone.label>відшліфований вапняк</SmoothedLimestone.label>
+  <SmoothedLimestone.description>Осадова порода, утворена зі спресованих решток давніх морських мушель. Вона відливає гладким білим кольором із легкими візерунками домішок усередині.</SmoothedLimestone.description>
+  <SmoothedMarble.label>відшліфований мармур</SmoothedMarble.label>
+  <SmoothedMarble.description>М'яка метаморфічна порода. Цей напівпрозорий камінь ніби світиться власним внутрішнім світлом.</SmoothedMarble.description>
+  <SmoothedSandstone.label>відшліфований пісковик</SmoothedSandstone.label>
+  <SmoothedSandstone.description>Осадова порода зі спресованих докупи піщинок. Піщані шари відполіровані до рівної гладкої поверхні.</SmoothedSandstone.description>
+  <SmoothedSlate.label>відшліфований сланець</SmoothedSlate.label>
+  <SmoothedSlate.description>Темна метаморфічна порода. Її дрібні шари — характерна ознака сланцевої окремості. Крізь поліровану поверхню чітко видно внутрішні пласти.</SmoothedSlate.description>
+  <WakeUp.label>бадьорин</WakeUp.label>
+  <WakeUp.description>Синтетичний стимулятор. Бадьорин задовольняє потребу людини у відпочинку, дозволяючи працювати тривалий час без утоми. Однак його вживання несе ризик розвитку залежності.\n\nУ найконкурентніших університетах і компаніях багатьох світів відмінників інколи називають «бадьоринами» через асоціацію з цим препаратом.</WakeUp.description>
+  <WakeUp.ingestible.ingestCommandString>Прийняти {0}</WakeUp.ingestible.ingestCommandString>
+  <WakeUp.ingestible.ingestReportString>Приймає {0}.</WakeUp.ingestible.ingestReportString>
+  <Bullet_ThumpCannon.label>ударна бомба</Bullet_ThumpCannon.label>
+  <Gun_ThumpCannon.label>ударна гармата</Gun_ThumpCannon.label>
+  <Gun_ThumpCannon.description>Вибухова пускова установка механоїдів для прориву. Стріляє контузійною бомбою, надзвичайно ефективною проти стін і споруд, але набагато менш шкідливою для малих цілей.</Gun_ThumpCannon.description>
+  <Gun_ThumpCannon.tools.barrel.label>ствол</Gun_ThumpCannon.tools.barrel.label>
+  <Gun_ThumpCannon.verbs.Verb_Shoot.label>ударна гармата</Gun_ThumpCannon.verbs.Verb_Shoot.label>
+</LanguageData>

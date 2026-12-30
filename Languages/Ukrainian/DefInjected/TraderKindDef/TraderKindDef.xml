@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Caravan_Neolithic_BulkGoods.label>торговець гуртовими товарами</Caravan_Neolithic_BulkGoods.label>
+  <Caravan_Neolithic_ShamanMerchant.label>шаман-торговець</Caravan_Neolithic_ShamanMerchant.label>
+  <Caravan_Neolithic_Slaver.label>работорговець</Caravan_Neolithic_Slaver.label>
+  <Caravan_Neolithic_WarMerchant.label>воєнний торговець</Caravan_Neolithic_WarMerchant.label>
+  <Caravan_Outlander_BulkGoods.label>торговець гуртовими товарами</Caravan_Outlander_BulkGoods.label>
+  <Caravan_Outlander_CombatSupplier.label>постачальник бойового спорядження</Caravan_Outlander_CombatSupplier.label>
+  <Caravan_Outlander_Exotic.label>торговець екзотичними товарами</Caravan_Outlander_Exotic.label>
+  <Caravan_Outlander_PirateMerchant.label>работорговець</Caravan_Outlander_PirateMerchant.label>
+  <Orbital_BulkGoods.label>торговець гуртовими товарами</Orbital_BulkGoods.label>
+  <Orbital_CombatSupplier.label>постачальник бойового спорядження</Orbital_CombatSupplier.label>
+  <Orbital_Exotic.label>торговець екзотичними товарами</Orbital_Exotic.label>
+  <Orbital_PirateMerchant.label>корабель рабів</Orbital_PirateMerchant.label>
+  <Visitor_Neolithic_Standard.label>торговець</Visitor_Neolithic_Standard.label>
+  <Visitor_Outlander_Standard.label>торговець</Visitor_Outlander_Standard.label>
+</LanguageData>

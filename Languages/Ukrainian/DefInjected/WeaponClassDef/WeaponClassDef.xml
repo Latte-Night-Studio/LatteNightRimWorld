@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LongShots.label>далекий постріл</LongShots.label>
+  <Melee.label>ближній бій</Melee.label>
+  <MeleeBlunt.label>ближній бій, ударна зброя</MeleeBlunt.label>
+  <MeleePiercer.label>ближній бій, колальна зброя</MeleePiercer.label>
+  <Neolithic.label>неоліт</Neolithic.label>
+  <Ranged.label>дальній бій</Ranged.label>
+  <RangedHeavy.label>дальній бій, важка</RangedHeavy.label>
+  <RangedLight.label>дальній бій, легка</RangedLight.label>
+  <ShortShots.label>близький постріл</ShortShots.label>
+  <Ultratech.label>ультратех</Ultratech.label>
+</LanguageData>
