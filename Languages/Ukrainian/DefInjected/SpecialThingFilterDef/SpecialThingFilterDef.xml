@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AllowAdultOnlyApparel.label>дозволити одяг лише для дорослих</AllowAdultOnlyApparel.label>
+  <AllowAdultOnlyApparel.description>Дозволити одяг, який можуть носити лише дорослі.</AllowAdultOnlyApparel.description>
+  <AllowBiocodedApparel.label>дозволити біокодований одяг</AllowBiocodedApparel.label>
+  <AllowBiocodedWeapons.label>дозволити біокодовану зброю</AllowBiocodedWeapons.label>
+  <AllowBookAnimals.label>тваринництво</AllowBookAnimals.label>
+  <AllowBookAnimals.description>Дозволити книжки, які навчають навичок поводження з тваринами.</AllowBookAnimals.description>
+  <AllowBookArtistic.label>мистецтво</AllowBookArtistic.label>
+  <AllowBookArtistic.description>Дозволити книжки, які навчають мистецьких навичок.</AllowBookArtistic.description>
+  <AllowBookConstruction.label>будівництво</AllowBookConstruction.label>
+  <AllowBookConstruction.description>Дозволити книжки, які навчають будівельних навичок.</AllowBookConstruction.description>
+  <AllowBookCooking.label>кулінарія</AllowBookCooking.label>
+  <AllowBookCooking.description>Дозволити книжки, які навчають кулінарних навичок.</AllowBookCooking.description>
+  <AllowBookCrafting.label>ремесло</AllowBookCrafting.label>
+  <AllowBookCrafting.description>Дозволити книжки, які навчають ремісничих навичок.</AllowBookCrafting.description>
+  <AllowBookIntellectual.label>інтелект</AllowBookIntellectual.label>
+  <AllowBookIntellectual.description>Дозволити книжки, які навчають інтелектуальних навичок.</AllowBookIntellectual.description>
+  <AllowBookMedicine.label>медицина</AllowBookMedicine.label>
+  <AllowBookMedicine.description>Дозволити книжки, які навчають медичних навичок.</AllowBookMedicine.description>
+  <AllowBookMelee.label>ближній бій</AllowBookMelee.label>
+  <AllowBookMelee.description>Дозволити книжки, які навчають навичок ближнього бою.</AllowBookMelee.description>
+  <AllowBookMining.label>гірництво</AllowBookMining.label>
+  <AllowBookMining.description>Дозволити книжки, які навчають гірничих навичок.</AllowBookMining.description>
+  <AllowBookPlants.label>рослинництво</AllowBookPlants.label>
+  <AllowBookPlants.description>Дозволити книжки, які навчають навичок поводження з рослинами.</AllowBookPlants.description>
+  <AllowBookShooting.label>стрільба</AllowBookShooting.label>
+  <AllowBookShooting.description>Дозволити книжки, які навчають стрілецьких навичок.</AllowBookShooting.description>
+  <AllowBookSocial.label>соціальні навички</AllowBookSocial.label>
+  <AllowBookSocial.description>Дозволити книжки, які навчають соціальних навичок.</AllowBookSocial.description>
+  <AllowBurnableApparel.label>дозволити горючий</AllowBurnableApparel.label>
+  <AllowBurnableWeapons.label>дозволити горючу</AllowBurnableWeapons.label>
+  <AllowChildOnlyApparel.label>дозволити одяг лише для дітей</AllowChildOnlyApparel.label>
+  <AllowChildOnlyApparel.description>Дозволити одяг, який можуть носити лише діти.</AllowChildOnlyApparel.description>
+  <AllowCorpsesColonist.label>дозволити тіла колоністів</AllowCorpsesColonist.label>
+  <AllowCorpsesColonist.description>Дозволити мертві тіла колоністів.</AllowCorpsesColonist.description>
+  <AllowCorpsesStranger.label>дозволити тіла чужинців</AllowCorpsesStranger.label>
+  <AllowCorpsesStranger.description>Дозволити мертві тіла чужинців і ворогів.</AllowCorpsesStranger.description>
+  <AllowDeadmansApparel.label>дозволити одяг із трупів</AllowDeadmansApparel.label>
+  <AllowDeadmansApparel.description>Дозволити одяг, який колись носив труп. Більшість людей вважають одяг із трупа моторошним, а торговці його не приймають.</AllowDeadmansApparel.description>
+  <AllowFemaleGender.label>дозволити жінок</AllowFemaleGender.label>
+  <AllowFemaleGender.description>Дозволити осіб жіночої статі.</AllowFemaleGender.description>
+  <AllowFresh.label>дозволити свіже</AllowFresh.label>
+  <AllowFresh.description>Дозволити органічні речі, які ще не почали гнити.</AllowFresh.description>
+  <AllowLargeCorpses.label>дозволити великі трупи</AllowLargeCorpses.label>
+  <AllowLargeCorpses.description>Дозволити великі мертві тіла.</AllowLargeCorpses.description>
+  <AllowMainResearch.label>звичайні дослідження</AllowMainResearch.label>
+  <AllowMainResearch.description>Дозволити книжки, які просувають дослідження звичайних проєктів.</AllowMainResearch.description>
+  <AllowMaleGender.label>дозволити чоловіків</AllowMaleGender.label>
+  <AllowMaleGender.description>Дозволити осіб чоловічої статі.</AllowMaleGender.description>
+  <AllowNonBiocodedApparel.label>дозволити небіокодований одяг</AllowNonBiocodedApparel.label>
+  <AllowNonBiocodedWeapons.label>дозволити небіокодовану зброю</AllowNonBiocodedWeapons.label>
+  <AllowNonBurnableApparel.label>дозволити негорючий</AllowNonBurnableApparel.label>
+  <AllowNonBurnableWeapons.label>дозволити негорючу</AllowNonBurnableWeapons.label>
+  <AllowNonDeadmansApparel.label>дозволити чистий одяг</AllowNonDeadmansApparel.label>
+  <AllowNonDeadmansApparel.description>Дозволити одяг, який ніколи не носив труп. Більшість людей вважають одяг із трупа моторошним, а торговці його не приймають.</AllowNonDeadmansApparel.description>
+  <AllowNonSmeltableApparel.label>дозволити непереплавний</AllowNonSmeltableApparel.label>
+  <AllowNonSmeltableWeapons.label>дозволити непереплавну</AllowNonSmeltableWeapons.label>
+  <AllowPlantFood.label>дозволити рослинну їжу</AllowPlantFood.label>
+  <AllowPlantFood.description>Дозволити їжу, якістю рівнозначну незібраним рослинам, як-от сіно.</AllowPlantFood.description>
+  <AllowRotten.label>дозволити гниле</AllowRotten.label>
+  <AllowRotten.description>Дозволити органічні речі, які вже почали гнити.</AllowRotten.description>
+  <AllowSmeltable.label>дозволити переплавне</AllowSmeltable.label>
+  <AllowSmeltableApparel.label>дозволити переплавний</AllowSmeltableApparel.label>
+  <AllowUnfinished.label>дозволити незавершене</AllowUnfinished.label>
+  <AllowUnfinished.description>Дозволити незавершені вироби.</AllowUnfinished.description>
+</LanguageData>

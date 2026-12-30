@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SurgeryOutcomeBase.outcomes.1.letterLabel>Операція не вдалася: {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.1.letterLabel>
+  <SurgeryOutcomeBase.outcomes.1.letterText>{SURGEON_labelShort} припустив(-лася) фатальної помилки, оперуючи {PATIENT_labelShort} через особливі труднощі: {RECIPE_label}.</SurgeryOutcomeBase.outcomes.1.letterText>
+  <SurgeryOutcomeBase.outcomes.2.letterLabel>Операція не вдалася: {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.2.letterLabel>
+  <SurgeryOutcomeBase.outcomes.2.letterText>{SURGEON_labelShort} зазнав(-ла) катастрофічної невдачі, оперуючи {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.2.letterText>
+  <SurgeryOutcomeBase.outcomes.3.letterLabel>Операція не вдалася: {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.3.letterLabel>
+  <SurgeryOutcomeBase.outcomes.3.letterText>{SURGEON_labelShort} зазнав(-ла) безглуздої невдачі, оперуючи {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.3.letterText>
+  <SurgeryOutcomeBase.outcomes.4.letterLabel>Операція не вдалася: {PATIENT_labelShort}: стерилізовано</SurgeryOutcomeBase.outcomes.4.letterLabel>
+  <SurgeryOutcomeBase.outcomes.4.letterText>{SURGEON_labelShort} зазнав(-ла) невдачі, оперуючи {PATIENT_labelShort} ({RECIPE_label}), і залишив(-ла) {PATIENT_objective} безплідним(-ою).</SurgeryOutcomeBase.outcomes.4.letterText>
+  <SurgeryOutcomeBase.outcomes.5.letterLabel>Операція не вдалася: {PATIENT_labelShort}: стерилізовано</SurgeryOutcomeBase.outcomes.5.letterLabel>
+  <SurgeryOutcomeBase.outcomes.5.letterText>{SURGEON_labelShort} зазнав(-ла) невдачі, оперуючи {PATIENT_labelShort} ({RECIPE_label}), і залишив(-ла) {PATIENT_objective} безплідним(-ою).</SurgeryOutcomeBase.outcomes.5.letterText>
+  <SurgeryOutcomeBase.outcomes.6.letterLabel>Операція не вдалася: {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.6.letterLabel>
+  <SurgeryOutcomeBase.outcomes.6.letterText>{SURGEON_labelShort} зазнав(-ла) незначної невдачі, оперуючи {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.6.letterText>
+  <SurgeryOutcomeMinorFailure.outcomes.1.letterLabel>Операція не вдалася: {PATIENT_labelShort}</SurgeryOutcomeMinorFailure.outcomes.1.letterLabel>
+  <SurgeryOutcomeMinorFailure.outcomes.1.letterText>{SURGEON_labelShort} зазнав(-ла) незначної невдачі, оперуючи {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeMinorFailure.outcomes.1.letterText>
+</LanguageData>

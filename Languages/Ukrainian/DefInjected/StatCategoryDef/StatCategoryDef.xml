@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Ability.label>Здібності</Ability.label>
+  <AnimalProductivity.label>продуктивність тварин</AnimalProductivity.label>
+  <Animals.label>тварини</Animals.label>
+  <Apparel.label>Одяг</Apparel.label>
+  <Basics.label>Основне</Basics.label>
+  <BasicsImportant.label>Основне</BasicsImportant.label>
+  <BasicsNonPawn.label>Основне</BasicsNonPawn.label>
+  <BasicsNonPawnImportant.label>Основне</BasicsNonPawnImportant.label>
+  <BasicsPawn.label>Основне</BasicsPawn.label>
+  <BasicsPawnImportant.label>Основне</BasicsPawnImportant.label>
+  <Building.label>Будівлі</Building.label>
+  <CapacityEffects.label>ефекти</CapacityEffects.label>
+  <Drug.label>Наркотики</Drug.label>
+  <DrugAddiction.label>наркозалежність</DrugAddiction.label>
+  <EquippedStatOffsets.label>Зміни в екіпіруванні</EquippedStatOffsets.label>
+  <Genetics.label>Генетика</Genetics.label>
+  <Implant.label>Імпланти</Implant.label>
+  <Mechanoid.label>Механоїди</Mechanoid.label>
+  <Meditation.label>Медитація</Meditation.label>
+  <PawnCombat.label>Бій</PawnCombat.label>
+  <PawnFood.label>Їжа</PawnFood.label>
+  <PawnHealth.label>Здоров'я</PawnHealth.label>
+  <PawnMisc.label>Різне</PawnMisc.label>
+  <PawnPsyfocus.label>Психофокус</PawnPsyfocus.label>
+  <PawnResistances.label>Опір і чутливість</PawnResistances.label>
+  <PawnSocial.label>Соціальне</PawnSocial.label>
+  <PawnWork.label>Робота</PawnWork.label>
+  <Source.label>джерело вмісту</Source.label>
+  <StuffOfEquipmentStatFactors.label>Множники для екіпірування з цього матеріалу</StuffOfEquipmentStatFactors.label>
+  <StuffStatFactors.label>Множники для виробів із цього матеріалу</StuffStatFactors.label>
+  <StuffStatOffsets.label>Зміни для виробів із цього матеріалу</StuffStatOffsets.label>
+  <Surgery.label>Хірургія</Surgery.label>
+  <Terrain.label>місцевість</Terrain.label>
+  <Weapon.label>Зброя</Weapon.label>
+  <Weapon_Melee.label>Зброя (ближній бій)</Weapon_Melee.label>
+  <Weapon_Ranged.label>Зброя (дальній бій)</Weapon_Ranged.label>
+</LanguageData>

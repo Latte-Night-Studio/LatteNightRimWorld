@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ButcheryFleshEfficiency.label>ефективність обробки туш</ButcheryFleshEfficiency.label>
+  <ButcheryFleshEfficiency.description>Кількість м'яса, яке виходить під час обробки туш м'ясних істот.\n\nФактична кількість також залежить від розміру істоти.</ButcheryFleshEfficiency.description>
+  <ButcheryFleshSpeed.label>швидкість обробки туш</ButcheryFleshSpeed.label>
+  <ButcheryFleshSpeed.description>Швидкість, з якою ця людина обробляє туші м'ясних істот.</ButcheryFleshSpeed.description>
+  <ButcheryMechanoidEfficiency.label>ефективність розбирання механоїдів</ButcheryMechanoidEfficiency.label>
+  <ButcheryMechanoidEfficiency.description>Кількість матеріалів, що лишається, коли ця людина розбирає мертвого механоїда на ресурси.\n\nФактична кількість також залежить від розміру механоїда.</ButcheryMechanoidEfficiency.description>
+  <ButcheryMechanoidSpeed.label>швидкість розбирання механоїдів</ButcheryMechanoidSpeed.label>
+  <ButcheryMechanoidSpeed.description>Швидкість, з якою ця людина може розібрати механоїда на ресурси.</ButcheryMechanoidSpeed.description>
+  <CookSpeed.label>швидкість приготування їжі</CookSpeed.label>
+  <CookSpeed.description>Швидкість, з якою ця людина готує страви.</CookSpeed.description>
+  <DrugCookingSpeed.label>швидкість приготування наркотиків</DrugCookingSpeed.label>
+  <DrugCookingSpeed.description>Швидкість, з якою ця людина варить пиво й чай або готує прості наркотики, як-от косяки з димолисту.</DrugCookingSpeed.description>
+  <DrugSynthesisSpeed.label>швидкість синтезу наркотиків</DrugSynthesisSpeed.label>
+  <DrugSynthesisSpeed.description>Як швидко цей персонаж синтезує складні хімічні наркотики.</DrugSynthesisSpeed.description>
+  <FoodPoisonChance.label>шанс харчового отруєння</FoodPoisonChance.label>
+  <FoodPoisonChance.description>Імовірність того, що цей персонаж випадково отруїть приготовлену ним страву.\n\nБудь-хто, хто з'їсть отруєну страву, тимчасово ослабне через біль, слабкість і блювання.</FoodPoisonChance.description>
+  <FoodPoisonChance.labelForFullStatList>шанс харчового отруєння (шанс отруїти страву)</FoodPoisonChance.labelForFullStatList>
+  <GeneralLaborSpeed.label>швидкість загальної праці</GeneralLaborSpeed.label>
+  <GeneralLaborSpeed.description>Швидкість, з якою ця людина виконує загальну працю, як-от виготовлення кам'яних блоків, виробництво хімпального на нафтопереробному заводі, спалювання предметів, пошиття одягу, творення мистецтва, кування обладунків і зброї чи переплавка металу. Ця характеристика застосовується як до занять без навичок, так і до тих, де навичка впливає на якість виробу, а не на швидкість виробництва.</GeneralLaborSpeed.description>
+  <SmeltingSpeed.label>швидкість переплавки</SmeltingSpeed.label>
+  <SmeltingSpeed.description>Швидкість, з якою ця людина переплавляє речі.\n\nОскільки переплавка — некваліфікована праця, її швидкість не залежить від жодної навички.</SmeltingSpeed.description>
+  <StuffPower_Armor_Blunt.label>Захист — ударний</StuffPower_Armor_Blunt.label>
+  <StuffPower_Armor_Blunt.description>Захист від ударної шкоди на кшталт ударів палицею, падіння каміння та вибухів.</StuffPower_Armor_Blunt.description>
+  <StuffPower_Armor_Blunt.labelForFullStatList>Захист — ударний (коефіцієнт матеріалу)</StuffPower_Armor_Blunt.labelForFullStatList>
+  <StuffPower_Armor_Heat.label>Захист — термічний</StuffPower_Armor_Heat.label>
+  <StuffPower_Armor_Heat.description>Захист від температурної шкоди, як-от опіків.</StuffPower_Armor_Heat.description>
+  <StuffPower_Armor_Heat.labelForFullStatList>Захист — термічний (коефіцієнт матеріалу)</StuffPower_Armor_Heat.labelForFullStatList>
+  <StuffPower_Armor_Sharp.label>Захист — ріжучий</StuffPower_Armor_Sharp.label>
+  <StuffPower_Armor_Sharp.description>Захист від ріжучої шкоди, як-от куль, ударів ножем і укусів тварин.</StuffPower_Armor_Sharp.description>
+  <StuffPower_Armor_Sharp.labelForFullStatList>Захист — ріжучий (коефіцієнт матеріалу)</StuffPower_Armor_Sharp.labelForFullStatList>
+  <StuffPower_Insulation_Cold.label>Теплоізоляція — холод</StuffPower_Insulation_Cold.label>
+  <StuffPower_Insulation_Cold.description>Наскільки одяг із цього матеріалу підвищує мінімальну комфортну температуру того, хто його носить.</StuffPower_Insulation_Cold.description>
+  <StuffPower_Insulation_Cold.labelForFullStatList>Теплоізоляція — холод (коефіцієнт матеріалу)</StuffPower_Insulation_Cold.labelForFullStatList>
+  <StuffPower_Insulation_Heat.label>Теплоізоляція — тепло</StuffPower_Insulation_Heat.label>
+  <StuffPower_Insulation_Heat.description>Наскільки одяг із цього матеріалу підвищує максимальну комфортну температуру того, хто його носить.</StuffPower_Insulation_Heat.description>
+  <StuffPower_Insulation_Heat.labelForFullStatList>Теплоізоляція — тепло (коефіцієнт матеріалу)</StuffPower_Insulation_Heat.labelForFullStatList>
+  <BluntDamageMultiplier.label>ударна шкода</BluntDamageMultiplier.label>
+  <BluntDamageMultiplier.description>Множник шкоди від ударних атак для зброї з цього матеріалу.</BluntDamageMultiplier.description>
+  <MeleeWeapon_AverageArmorPenetration.label>пробиття броні в ближньому бою</MeleeWeapon_AverageArmorPenetration.label>
+  <MeleeWeapon_AverageArmorPenetration.description>Середнє пробиття броні в ближньому бою.</MeleeWeapon_AverageArmorPenetration.description>
+  <MeleeWeapon_AverageDPS.label>урон за секунду в ближньому бою</MeleeWeapon_AverageDPS.label>
+  <MeleeWeapon_AverageDPS.description>Середня шкода за секунду в ближньому бою, якщо всі атаки влучають.</MeleeWeapon_AverageDPS.description>
+  <MeleeWeapon_CooldownMultiplier.label>перезаряджання ближнього бою</MeleeWeapon_CooldownMultiplier.label>
+  <MeleeWeapon_CooldownMultiplier.description>Множник затримки між атаками для зброї з цього матеріалу.</MeleeWeapon_CooldownMultiplier.description>
+  <MeleeWeapon_DamageMultiplier.label>множник шкоди в ближньому бою</MeleeWeapon_DamageMultiplier.label>
+  <MeleeWeapon_DamageMultiplier.description>Множник шкоди, що застосовується в ближньому бою.</MeleeWeapon_DamageMultiplier.description>
+  <SharpDamageMultiplier.label>ріжуча шкода</SharpDamageMultiplier.label>
+  <SharpDamageMultiplier.description>Множник шкоди від ріжучих атак для зброї з цього матеріалу.</SharpDamageMultiplier.description>
+  <AccuracyLong.label>Точність (далека)</AccuracyLong.label>
+  <AccuracyLong.description>Точність зброї на відстані 40 клітинок і більше.\n\nНа фактичний шанс влучити також впливають інші чинники.</AccuracyLong.description>
+  <AccuracyMedium.label>Точність (середня)</AccuracyMedium.label>
+  <AccuracyMedium.description>Точність зброї на відстані 25 клітинок.\n\nНа фактичний шанс влучити також впливають інші чинники.</AccuracyMedium.description>
+  <AccuracyShort.label>Точність (близька)</AccuracyShort.label>
+  <AccuracyShort.description>Точність зброї на відстані 12 клітинок.\n\nНа фактичний шанс влучити також впливають інші чинники.</AccuracyShort.description>
+  <AccuracyTouch.label>Точність (впритул)</AccuracyTouch.label>
+  <AccuracyTouch.description>Точність зброї на відстані 3 клітинок і менше.\n\nНа фактичний шанс влучити також впливають інші чинники.</AccuracyTouch.description>
+  <RangedWeapon_ArmorPenetrationMultiplier.label>множник пробиття броні</RangedWeapon_ArmorPenetrationMultiplier.label>
+  <RangedWeapon_ArmorPenetrationMultiplier.description>Множник, що застосовується до пробиття броні.</RangedWeapon_ArmorPenetrationMultiplier.description>
+  <RangedWeapon_Cooldown.label>перезаряджання дальнього бою</RangedWeapon_Cooldown.label>
+  <RangedWeapon_Cooldown.description>Скільки часу потрібно, щоб відновитися після пострілу із цієї зброї.</RangedWeapon_Cooldown.description>
+  <RangedWeapon_Cooldown.formatString>{0} с</RangedWeapon_Cooldown.formatString>
+  <RangedWeapon_DamageMultiplier.label>множник шкоди</RangedWeapon_DamageMultiplier.label>
+  <RangedWeapon_DamageMultiplier.description>Множник, що застосовується до шкоди цієї зброї.</RangedWeapon_DamageMultiplier.description>
+  <RangedWeapon_RangeMultiplier.label>множник дальності</RangedWeapon_RangeMultiplier.label>
+  <RangedWeapon_RangeMultiplier.description>Множник, що застосовується до дальності цієї зброї.</RangedWeapon_RangeMultiplier.description>
+  <RangedWeapon_WarmupMultiplier.label>множник часу прицілювання</RangedWeapon_WarmupMultiplier.label>
+  <RangedWeapon_WarmupMultiplier.description>Множник, що застосовується до часу прицілювання цієї зброї.</RangedWeapon_WarmupMultiplier.description>
+</LanguageData>

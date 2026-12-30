@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Concrete.label>бетон</Concrete.label>
+  <Concrete.description>Шорсткий бетон. Його дешево й швидко будувати, але він досить потворний.</Concrete.description>
+  <GoldTile.label>золота плитка</GoldTile.label>
+  <GoldTile.description>Для надмірної розкоші немає нічого кращого за золоті плитки. Вони винятково дорогі й винятково гарні, а люди вважатимуть вас винятково пихатим(-ою), якщо ви справді житимете на них.</GoldTile.description>
+  <MetalTile.label>сталева плитка</MetalTile.label>
+  <MetalTile.description>Сталеві плитки для того космічного вигляду. Їх швидко мити, і вони дають бонус до чистоти в медичних приміщеннях.</MetalTile.description>
+  <PavedTile.label>брукована плитка</PavedTile.label>
+  <PavedTile.description>Бетонні плитки. Дешеві, але за виглядом нейтральні й повільно кладуться.</PavedTile.description>
+  <SilverTile.label>срібна плитка</SilverTile.label>
+  <SilverTile.description>Для футуристичного, але королівського вигляду срібні плитки ідеально пасують до розкішних кімнат. Їх швидко мити, і вони дають бонус до чистоти.</SilverTile.description>
+  <SterileTile.label>стерильна плитка</SterileTile.label>
+  <SterileTile.description>Стерильні плитки з особливими властивостями, що підвищують чистоту. Надчисті кімнати покращують результати в лікарнях і дослідницьких лабораторіях. Цю плитку дуже повільно класти, але швидко мити.</SterileTile.description>
+  <StrawMatting.label>солом'яна підстилка</StrawMatting.label>
+  <StrawMatting.description>Шорстка солом'яна підстилка для тваринних хлівів. Дешева й приймає дуже мало бруду.</StrawMatting.description>
+  <WoodPlankFloor.label>дерев'яна підлога</WoodPlankFloor.label>
+  <WoodPlankFloor.description>Дощана підлога для теплого домашнього відчуття. Її швидко стелити, але вона дуже легко займається.</WoodPlankFloor.description>
+  <BurnedCarpet.label>згорілий килим</BurnedCarpet.label>
+  <BurnedCarpet.description>Згорілий килим.</BurnedCarpet.description>
+  <BurnedStrawMatting.label>згоріла солом'яна підстилка</BurnedStrawMatting.label>
+  <BurnedStrawMatting.description>Солом'яна підстилка, що згоріла у вогні.</BurnedStrawMatting.description>
+  <BurnedWoodPlankFloor.label>згоріла дерев'яна підлога</BurnedWoodPlankFloor.label>
+  <BurnedWoodPlankFloor.description>Згоріла дощана підлога.</BurnedWoodPlankFloor.description>
+  <FlagstoneGranite.label>гранітний плитняк</FlagstoneGranite.label>
+  <FlagstoneGranite.description>Грубо тесане каміння. Воно негарне, але добре підходить для доріг і зовнішніх доріжок. Розбирання плитняку не дає ресурсів.</FlagstoneGranite.description>
+  <FlagstoneLimestone.label>вапняковий плитняк</FlagstoneLimestone.label>
+  <FlagstoneLimestone.description>Грубо тесане каміння. Воно негарне, але добре підходить для доріг і зовнішніх доріжок. Розбирання плитняку не дає ресурсів.</FlagstoneLimestone.description>
+  <FlagstoneMarble.label>мармуровий плитняк</FlagstoneMarble.label>
+  <FlagstoneMarble.description>Грубо тесане каміння. Воно негарне, але добре підходить для доріг і зовнішніх доріжок. Розбирання плитняку не дає ресурсів.</FlagstoneMarble.description>
+  <FlagstoneSandstone.label>пісковиковий плитняк</FlagstoneSandstone.label>
+  <FlagstoneSandstone.description>Грубо тесане каміння. Воно негарне, але добре підходить для доріг і зовнішніх доріжок. Розбирання плитняку не дає ресурсів.</FlagstoneSandstone.description>
+  <FlagstoneSlate.label>сланцевий плитняк</FlagstoneSlate.label>
+  <FlagstoneSlate.description>Грубо тесане каміння. Воно негарне, але добре підходить для доріг і зовнішніх доріжок. Розбирання плитняку не дає ресурсів.</FlagstoneSlate.description>
+  <TileGranite.label>гранітна плитка</TileGranite.label>
+  <TileGranite.description>Ретельно витесана й підігнана кам'яна плитка для відчуття замку. Вона гарна на вигляд, але кладеться довго.</TileGranite.description>
+  <TileLimestone.label>вапнякова плитка</TileLimestone.label>
+  <TileLimestone.description>Ретельно витесана й підігнана кам'яна плитка для відчуття замку. Вона гарна на вигляд, але кладеться довго.</TileLimestone.description>
+  <TileMarble.label>мармурова плитка</TileMarble.label>
+  <TileMarble.description>Ретельно витесана й підігнана кам'яна плитка для відчуття замку. Вона гарна на вигляд, але кладеться довго.</TileMarble.description>
+  <TileSandstone.label>пісковикова плитка</TileSandstone.label>
+  <TileSandstone.description>Ретельно витесана й підігнана кам'яна плитка для відчуття замку. Вона гарна на вигляд, але кладеться довго.</TileSandstone.description>
+  <TileSlate.label>сланцева плитка</TileSlate.label>
+  <TileSlate.description>Ретельно витесана й підігнана кам'яна плитка для відчуття замку. Вона гарна на вигляд, але кладеться довго.</TileSlate.description>
+  <Bridge.label>міст</Bridge.label>
+  <Bridge.description>Плоска дерев'яна поверхня на опорних балках, яку можна зводити над водою. На мостах можна будувати легкі споруди, але будьте обережні — мости крихкі. Якщо міст завалюється, будівлі на ньому теж падають.</Bridge.description>
+  <Gravel.label>кам'янистий ґрунт</Gravel.label>
+  <Gravel.tools.gravel.label>гравій</Gravel.tools.gravel.label>
+  <Ice.label>лід</Ice.label>
+  <MarshyTerrain.label>болотистий ґрунт</MarshyTerrain.label>
+  <MarshyTerrain.tools.mud.label>мул</MarshyTerrain.tools.mud.label>
+  <MossyTerrain.label>ґрунт, вкритий лишайником</MossyTerrain.label>
+  <Mud.label>мул</Mud.label>
+  <Mud.tools.mud.label>мул</Mud.tools.mud.label>
+  <Riverbank.label>берег річки</Riverbank.label>
+  <Riverbank.tools.dirt.label>земля</Riverbank.tools.dirt.label>
+  <Sand.label>пісок</Sand.label>
+  <Sand.tools.sand.label>пісок</Sand.tools.sand.label>
+  <SoftSand.label>пухкий пісок</SoftSand.label>
+  <SoftSand.tools.sand.label>пісок</SoftSand.tools.sand.label>
+  <Soil.label>ґрунт</Soil.label>
+  <Soil.tools.dirt.label>земля</Soil.tools.dirt.label>
+  <SoilRich.label>родючий ґрунт</SoilRich.label>
+  <SoilRich.tools.dirt.label>земля</SoilRich.tools.dirt.label>
+  <BrokenAsphalt.label>розбитий асфальт</BrokenAsphalt.label>
+  <PackedDirt.label>утоптана земля</PackedDirt.label>
+  <AncientConcrete.label>давній бетон</AncientConcrete.label>
+  <AncientConcrete.description>Давня бетонна підлога.</AncientConcrete.description>
+  <AncientTile.label>давня плитка</AncientTile.label>
+  <AncientTile.description>Давня металева плитка.</AncientTile.description>
+  <AncientWoodPlankFloor.label>давня дерев'яна підлога</AncientWoodPlankFloor.label>
+  <Underwall.label>під стіною</Underwall.label>
+  <AncientBridge.label>давній міст</AncientBridge.label>
+  <AncientBridge.description>Давній дерев'яний міст. На мостах можна будувати легкі споруди, але будьте обережні — мости крихкі. Якщо міст завалюється, будівлі на ньому теж падають.</AncientBridge.description>
+  <Marsh.label>болото</Marsh.label>
+  <Marsh.tools.water.label>вода</Marsh.tools.water.label>
+  <Marsh.tools.mud.label>мул</Marsh.tools.mud.label>
+  <WaterDeep.label>глибока вода</WaterDeep.label>
+  <WaterDeep.tools.water.label>вода</WaterDeep.tools.water.label>
+  <WaterMovingChestDeep.label>рухома вода по груди</WaterMovingChestDeep.label>
+  <WaterMovingChestDeep.tools.water.label>вода</WaterMovingChestDeep.tools.water.label>
+  <WaterMovingShallow.label>мілка рухома вода</WaterMovingShallow.label>
+  <WaterMovingShallow.tools.water.label>вода</WaterMovingShallow.tools.water.label>
+  <WaterOceanDeep.label>глибока океанська вода</WaterOceanDeep.label>
+  <WaterOceanDeep.tools.water.label>вода</WaterOceanDeep.tools.water.label>
+  <WaterOceanShallow.label>мілка океанська вода</WaterOceanShallow.label>
+  <WaterOceanShallow.tools.water.label>вода</WaterOceanShallow.tools.water.label>
+  <WaterShallow.label>мілка вода</WaterShallow.label>
+  <WaterShallow.tools.water.label>вода</WaterShallow.tools.water.label>
+</LanguageData>

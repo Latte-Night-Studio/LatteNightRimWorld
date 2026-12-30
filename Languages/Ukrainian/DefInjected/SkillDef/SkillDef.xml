@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Animals.label>тваринництво</Animals.label>
+  <Animals.description>Приручення, дресирування й керування тваринами.</Animals.description>
+  <Animals.generalRules.rulesStrings>&lt;li&gt;subject-&gt;тварини&lt;/li&gt;
+    &lt;li&gt;subject-&gt;скотарство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;приручення&lt;/li&gt;
+    &lt;li&gt;subject-&gt;худоба&lt;/li&gt;
+    &lt;li&gt;subject-&gt;розведення&lt;/li&gt;
+    &lt;li&gt;subject-&gt;зоологія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;тваринництво&lt;/li&gt;
+    &lt;li&gt;subject-&gt;скотарство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;одомашнення&lt;/li&gt;
+    &lt;li&gt;subject-&gt;фауна&lt;/li&gt;
+    &lt;li&gt;subject-&gt;дикі тварини&lt;/li&gt;
+    &lt;li&gt;subject-&gt;птахівництво&lt;/li&gt;</Animals.generalRules.rulesStrings>
+  <Animals.skillLabel>тваринництво</Animals.skillLabel>
+  <Artistic.label>мистецтво</Artistic.label>
+  <Artistic.description>Створення мистецьких творів.</Artistic.description>
+  <Artistic.generalRules.rulesStrings>&lt;li&gt;subject-&gt;мистецтво&lt;/li&gt;
+    &lt;li&gt;subject-&gt;гончарство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;скульптура&lt;/li&gt;
+    &lt;li&gt;subject-&gt;живопис&lt;/li&gt;
+    &lt;li&gt;subject-&gt;творчість&lt;/li&gt;
+    &lt;li&gt;subject-&gt;самовираження&lt;/li&gt;
+    &lt;li&gt;subject-&gt;естетика&lt;/li&gt;
+    &lt;li&gt;subject-&gt;дизайн&lt;/li&gt;
+    &lt;li&gt;subject-&gt;ліплення&lt;/li&gt;
+    &lt;li&gt;subject-&gt;імпресіонізм&lt;/li&gt;
+    &lt;li&gt;subject-&gt;мистецтвознавство&lt;/li&gt;</Artistic.generalRules.rulesStrings>
+  <Artistic.skillLabel>мистецтво</Artistic.skillLabel>
+  <Construction.label>будівництво</Construction.label>
+  <Construction.description>Зведення й розбирання споруд та меблів.</Construction.description>
+  <Construction.generalRules.rulesStrings>&lt;li&gt;subject-&gt;будівництво&lt;/li&gt;
+    &lt;li&gt;subject-&gt;зведення&lt;/li&gt;
+    &lt;li&gt;subject-&gt;архітектура&lt;/li&gt;
+    &lt;li&gt;subject-&gt;інженерія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;проєктування&lt;/li&gt;
+    &lt;li&gt;subject-&gt;реконструкція&lt;/li&gt;
+    &lt;li&gt;subject-&gt;споруди&lt;/li&gt;
+    &lt;li&gt;subject-&gt;фундамент&lt;/li&gt;
+    &lt;li&gt;subject-&gt;теслярство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;інфраструктура&lt;/li&gt;</Construction.generalRules.rulesStrings>
+  <Construction.skillLabel>будівництво</Construction.skillLabel>
+  <Cooking.label>кулінарія</Cooking.label>
+  <Cooking.description>Приготування страв із сирих інгредієнтів швидко й без випадкового харчового отруєння.</Cooking.description>
+  <Cooking.generalRules.rulesStrings>&lt;li&gt;subject-&gt;кулінарія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;їжа&lt;/li&gt;
+    &lt;li&gt;subject-&gt;випічка&lt;/li&gt;
+    &lt;li&gt;subject-&gt;кухня&lt;/li&gt;
+    &lt;li&gt;subject-&gt;рецепти&lt;/li&gt;
+    &lt;li&gt;subject-&gt;гастрономія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;смаки&lt;/li&gt;
+    &lt;li&gt;subject-&gt;інгредієнти&lt;/li&gt;
+    &lt;li&gt;subject-&gt;спеції&lt;/li&gt;
+    &lt;li&gt;subject-&gt;харчування&lt;/li&gt;
+    &lt;li&gt;subject-&gt;смак&lt;/li&gt;
+    &lt;li&gt;subject-&gt;соуси&lt;/li&gt;
+    &lt;li&gt;subject-&gt;страви&lt;/li&gt;</Cooking.generalRules.rulesStrings>
+  <Cooking.skillLabel>кулінарія</Cooking.skillLabel>
+  <Crafting.label>ремесло</Crafting.label>
+  <Crafting.description>Виготовлення загальних предметів, зокрема зброї, компонентів і перероблених ресурсів.</Crafting.description>
+  <Crafting.generalRules.rulesStrings>&lt;li&gt;subject-&gt;ремесло&lt;/li&gt;
+    &lt;li&gt;subject-&gt;складання&lt;/li&gt;
+    &lt;li&gt;subject-&gt;виробництво&lt;/li&gt;
+    &lt;li&gt;subject-&gt;ручна праця&lt;/li&gt;
+    &lt;li&gt;subject-&gt;фабрикація&lt;/li&gt;
+    &lt;li&gt;subject-&gt;продукція&lt;/li&gt;
+    &lt;li&gt;subject-&gt;майстерність&lt;/li&gt;
+    &lt;li&gt;subject-&gt;обробка&lt;/li&gt;
+    &lt;li&gt;subject-&gt;кустарне ремесло&lt;/li&gt;</Crafting.generalRules.rulesStrings>
+  <Crafting.skillLabel>ремесло</Crafting.skillLabel>
+  <Intellectual.label>інтелект</Intellectual.label>
+  <Intellectual.description>Дослідження й синтез наркотиків.</Intellectual.description>
+  <Intellectual.generalRules.rulesStrings>&lt;li&gt;subject-&gt;фізика&lt;/li&gt;
+    &lt;li&gt;subject-&gt;хімія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;орбітальна динаміка&lt;/li&gt;
+    &lt;li&gt;subject-&gt;математика&lt;/li&gt;
+    &lt;li&gt;subject-&gt;біологія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;наука&lt;/li&gt;
+    &lt;li&gt;subject-&gt;дослідження&lt;/li&gt;
+    &lt;li&gt;subject-&gt;інновації&lt;/li&gt;
+    &lt;li&gt;subject-&gt;відкриття&lt;/li&gt;
+    &lt;li&gt;subject-&gt;аналіз&lt;/li&gt;
+    &lt;li&gt;subject-&gt;експериментування&lt;/li&gt;
+    &lt;li&gt;subject-&gt;знання&lt;/li&gt;
+    &lt;li&gt;subject-&gt;пізнання&lt;/li&gt;
+    &lt;li&gt;subject-&gt;фізика&lt;/li&gt;
+    &lt;li&gt;subject-&gt;хімія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;аналіз даних&lt;/li&gt;
+    &lt;li&gt;subject-&gt;науковий пошук&lt;/li&gt;
+    &lt;li&gt;subject-&gt;інтелектуальний розвиток&lt;/li&gt;
+    &lt;li&gt;subject-&gt;академічні студії&lt;/li&gt;
+    &lt;li&gt;subject-&gt;кількісний аналіз&lt;/li&gt;
+    &lt;li&gt;subject-&gt;планування експериментів&lt;/li&gt;
+    &lt;li&gt;subject-&gt;методи дослідження&lt;/li&gt;
+    &lt;li&gt;subject-&gt;інтелектуальні пошуки&lt;/li&gt;</Intellectual.generalRules.rulesStrings>
+  <Intellectual.skillLabel>інтелект</Intellectual.skillLabel>
+  <Medicine.label>медицина</Medicine.label>
+  <Medicine.description>Лікування ран і хвороб та проведення операцій.</Medicine.description>
+  <Medicine.generalRules.rulesStrings>&lt;li&gt;subject-&gt;медицина&lt;/li&gt;
+    &lt;li&gt;subject-&gt;хірургія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;бактерії&lt;/li&gt;
+    &lt;li&gt;subject-&gt;відновлення шкіри&lt;/li&gt;
+    &lt;li&gt;subject-&gt;охорона здоров'я&lt;/li&gt;
+    &lt;li&gt;subject-&gt;медична наука&lt;/li&gt;
+    &lt;li&gt;subject-&gt;фізіологія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;фармакологія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;лікування&lt;/li&gt;
+    &lt;li&gt;subject-&gt;діагностика&lt;/li&gt;
+    &lt;li&gt;subject-&gt;хірургія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;анатомія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;бактерії&lt;/li&gt;
+    &lt;li&gt;subject-&gt;патологія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;боротьба з хворобами&lt;/li&gt;
+    &lt;li&gt;subject-&gt;догляд за пацієнтами&lt;/li&gt;
+    &lt;li&gt;subject-&gt;невідкладна допомога&lt;/li&gt;
+    &lt;li&gt;subject-&gt;сестринська справа&lt;/li&gt;
+    &lt;li&gt;subject-&gt;медичні дослідження&lt;/li&gt;
+    &lt;li&gt;subject-&gt;громадське здоров'я&lt;/li&gt;
+    &lt;li&gt;subject-&gt;вірусологія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;науки про здоров'я&lt;/li&gt;</Medicine.generalRules.rulesStrings>
+  <Medicine.skillLabel>медицина</Medicine.skillLabel>
+  <Melee.label>ближній бій</Melee.label>
+  <Melee.description>Ближній бій — і зі зброєю, і без неї.</Melee.description>
+  <Melee.generalRules.rulesStrings>&lt;li&gt;subject-&gt;бійка&lt;/li&gt;
+    &lt;li&gt;subject-&gt;ближній бій&lt;/li&gt;
+    &lt;li&gt;subject-&gt;сутичка&lt;/li&gt;
+    &lt;li&gt;subject-&gt;бойові мистецтва&lt;/li&gt;
+    &lt;li&gt;subject-&gt;фехтування&lt;/li&gt;
+    &lt;li&gt;subject-&gt;володіння зброєю&lt;/li&gt;
+    &lt;li&gt;subject-&gt;рукопашна бійка&lt;/li&gt;
+    &lt;li&gt;subject-&gt;кулачний бій&lt;/li&gt;
+    &lt;li&gt;subject-&gt;клинок&lt;/li&gt;
+    &lt;li&gt;subject-&gt;лицарство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;двобій&lt;/li&gt;</Melee.generalRules.rulesStrings>
+  <Melee.skillLabel>ближній бій</Melee.skillLabel>
+  <Mining.label>гірництво</Mining.label>
+  <Mining.description>Копання тунелів і видобуток похованих ресурсів.</Mining.description>
+  <Mining.generalRules.rulesStrings>&lt;li&gt;subject-&gt;гірництво&lt;/li&gt;
+    &lt;li&gt;subject-&gt;копання&lt;/li&gt;
+    &lt;li&gt;subject-&gt;видобуток каменю&lt;/li&gt;
+    &lt;li&gt;subject-&gt;відкритий видобуток&lt;/li&gt;
+    &lt;li&gt;subject-&gt;розкопки&lt;/li&gt;
+    &lt;li&gt;subject-&gt;пошук руди&lt;/li&gt;
+    &lt;li&gt;subject-&gt;руда&lt;/li&gt;
+    &lt;li&gt;subject-&gt;прокладання тунелів&lt;/li&gt;
+    &lt;li&gt;subject-&gt;буріння&lt;/li&gt;
+    &lt;li&gt;subject-&gt;мінерали&lt;/li&gt;
+    &lt;li&gt;subject-&gt;гемологія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;геологія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;земляні роботи&lt;/li&gt;</Mining.generalRules.rulesStrings>
+  <Mining.skillLabel>гірництво</Mining.skillLabel>
+  <Plants.label>рослинництво</Plants.label>
+  <Plants.description>Сівба, догляд і збір урожаю, а також заготівля їжі в подорожах.</Plants.description>
+  <Plants.generalRules.rulesStrings>&lt;li&gt;subject-&gt;рослини&lt;/li&gt;
+    &lt;li&gt;subject-&gt;трави&lt;/li&gt;
+    &lt;li&gt;subject-&gt;овочі&lt;/li&gt;
+    &lt;li&gt;subject-&gt;флора&lt;/li&gt;
+    &lt;li&gt;subject-&gt;вирощування&lt;/li&gt;
+    &lt;li&gt;subject-&gt;садівництво&lt;/li&gt;
+    &lt;li&gt;subject-&gt;землеробство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;городництво&lt;/li&gt;
+    &lt;li&gt;subject-&gt;фермерство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;жнива&lt;/li&gt;
+    &lt;li&gt;subject-&gt;пермакультура&lt;/li&gt;
+    &lt;li&gt;subject-&gt;ботаніка&lt;/li&gt;
+    &lt;li&gt;subject-&gt;управління врожаєм&lt;/li&gt;
+    &lt;li&gt;subject-&gt;удобрення ґрунту&lt;/li&gt;
+    &lt;li&gt;subject-&gt;органічне землеробство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;виробництво їжі&lt;/li&gt;
+    &lt;li&gt;subject-&gt;агрономія&lt;/li&gt;</Plants.generalRules.rulesStrings>
+  <Plants.skillLabel>рослинництво</Plants.skillLabel>
+  <Shooting.label>стрільба</Shooting.label>
+  <Shooting.description>Дальній бій — і високотехнологічною, і примітивною зброєю.</Shooting.description>
+  <Shooting.generalRules.rulesStrings>&lt;li&gt;subject-&gt;гармати&lt;/li&gt;
+    &lt;li&gt;subject-&gt;зброя&lt;/li&gt;
+    &lt;li&gt;subject-&gt;прицілювання&lt;/li&gt;
+    &lt;li&gt;subject-&gt;стрільба&lt;/li&gt;
+    &lt;li&gt;subject-&gt;влучність&lt;/li&gt;
+    &lt;li&gt;subject-&gt;вогнева підготовка&lt;/li&gt;
+    &lt;li&gt;subject-&gt;стрілецька справа&lt;/li&gt;
+    &lt;li&gt;subject-&gt;снайперство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;балістика&lt;/li&gt;
+    &lt;li&gt;subject-&gt;дальній бій&lt;/li&gt;
+    &lt;li&gt;subject-&gt;точний постріл&lt;/li&gt;
+    &lt;li&gt;subject-&gt;володіння гвинтівкою&lt;/li&gt;
+    &lt;li&gt;subject-&gt;стрільбище&lt;/li&gt;
+    &lt;li&gt;subject-&gt;влучний постріл&lt;/li&gt;
+    &lt;li&gt;subject-&gt;тактика дальнього бою&lt;/li&gt;
+    &lt;li&gt;subject-&gt;вибір позиції&lt;/li&gt;
+    &lt;li&gt;subject-&gt;поводження зі зброєю&lt;/li&gt;
+    &lt;li&gt;subject-&gt;стрільба на дистанції&lt;/li&gt;</Shooting.generalRules.rulesStrings>
+  <Shooting.skillLabel>стрільба</Shooting.skillLabel>
+  <Social.label>соціальні навички</Social.label>
+  <Social.description>Переговори, переконання, маніпуляції, лідерство й підбадьорювання інших.</Social.description>
+  <Social.generalRules.rulesStrings>&lt;li&gt;subject-&gt;спілкування&lt;/li&gt;
+    &lt;li&gt;subject-&gt;налагодження зв'язків&lt;/li&gt;
+    &lt;li&gt;subject-&gt;вирішення конфліктів&lt;/li&gt;
+    &lt;li&gt;subject-&gt;співпраця&lt;/li&gt;
+    &lt;li&gt;subject-&gt;лідерство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;емпатія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;переговори&lt;/li&gt;
+    &lt;li&gt;subject-&gt;торгівля&lt;/li&gt;
+    &lt;li&gt;subject-&gt;вміння слухати&lt;/li&gt;
+    &lt;li&gt;subject-&gt;дипломатія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;командна робота&lt;/li&gt;
+    &lt;li&gt;subject-&gt;етикет&lt;/li&gt;
+    &lt;li&gt;subject-&gt;харизма&lt;/li&gt;
+    &lt;li&gt;subject-&gt;соціальний інтелект&lt;/li&gt;
+    &lt;li&gt;subject-&gt;впевненість у собі&lt;/li&gt;
+    &lt;li&gt;subject-&gt;емоційний інтелект&lt;/li&gt;
+    &lt;li&gt;subject-&gt;комунікативні навички&lt;/li&gt;</Social.generalRules.rulesStrings>
+  <Social.skillLabel>соціальні навички</Social.skillLabel>
+</LanguageData>

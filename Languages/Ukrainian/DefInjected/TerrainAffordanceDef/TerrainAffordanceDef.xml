@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Bridgeable.label>можна зводити міст</Bridgeable.label>
+  <Diggable.label>можна копати</Diggable.label>
+  <GrowSoil.label>родючий ґрунт</GrowSoil.label>
+  <Heavy.label>важке</Heavy.label>
+  <Light.label>легке</Light.label>
+  <Medium.label>середнє</Medium.label>
+  <MovingFluid.label>рухома вода</MovingFluid.label>
+  <ShallowWater.label>мілководдя</ShallowWater.label>
+  <SmoothableStone.label>можна шліфувати</SmoothableStone.label>
+  <Walkable.label>можна ходити</Walkable.label>
+  <WaterproofConduitable.label>водонепроникний кабель</WaterproofConduitable.label>
+</LanguageData>

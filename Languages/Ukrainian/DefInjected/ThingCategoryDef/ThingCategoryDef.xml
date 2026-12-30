@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AnimalProductRaw.label>тваринні продукти</AnimalProductRaw.label>
+  <Animals.label>тварини</Animals.label>
+  <Apparel.label>одяг</Apparel.label>
+  <ApparelArmor.label>броня</ApparelArmor.label>
+  <ApparelMisc.label>різне</ApparelMisc.label>
+  <ApparelNoble.label>шляхетний одяг</ApparelNoble.label>
+  <ApparelUtility.label>спорядження</ApparelUtility.label>
+  <ArmorHeadgear.label>головні убори</ArmorHeadgear.label>
+  <Artifacts.label>артефакти</Artifacts.label>
+  <BodyParts.label>частини тіла</BodyParts.label>
+  <BodyPartsArchotech.label>архотех</BodyPartsArchotech.label>
+  <BodyPartsBionic.label>біоніка</BodyPartsBionic.label>
+  <BodyPartsMechtech.label>мехтех</BodyPartsMechtech.label>
+  <BodyPartsNatural.label>природні</BodyPartsNatural.label>
+  <BodyPartsProsthetic.label>протези</BodyPartsProsthetic.label>
+  <BodyPartsSimple.label>прості частини</BodyPartsSimple.label>
+  <BodyPartsUltra.label>ультратех</BodyPartsUltra.label>
+  <BookEffects.label>Ефекти книжок</BookEffects.label>
+  <Books.label>книжки</Books.label>
+  <Buildings.label>будівлі</Buildings.label>
+  <BuildingsArt.label>мистецтво</BuildingsArt.label>
+  <BuildingsFurniture.label>меблі</BuildingsFurniture.label>
+  <BuildingsJoy.label>розваги</BuildingsJoy.label>
+  <BuildingsMisc.label>різне</BuildingsMisc.label>
+  <BuildingsPower.label>енергія</BuildingsPower.label>
+  <BuildingsProduction.label>виробництво</BuildingsProduction.label>
+  <BuildingsSecurity.label>безпека</BuildingsSecurity.label>
+  <BuildingsSpecial.label>особливі</BuildingsSpecial.label>
+  <BuildingsTemperature.label>температура</BuildingsTemperature.label>
+  <Chunks.label>уламки</Chunks.label>
+  <Corpses.label>трупи</Corpses.label>
+  <CorpsesAnimal.label>трупи тварин</CorpsesAnimal.label>
+  <CorpsesHumanlike.label>трупи людиноподібних</CorpsesHumanlike.label>
+  <CorpsesInsect.label>трупи комах</CorpsesInsect.label>
+  <CorpsesMechanoid.label>трупи механоїдів</CorpsesMechanoid.label>
+  <Drugs.label>наркотики</Drugs.label>
+  <EggsFertilized.label>яйця (запліднені)</EggsFertilized.label>
+  <EggsUnfertilized.label>яйця (незапліднені)</EggsUnfertilized.label>
+  <FoodMeals.label>страви</FoodMeals.label>
+  <FoodRaw.label>сира їжа</FoodRaw.label>
+  <Foods.label>їжа</Foods.label>
+  <Grenades.label>гранати</Grenades.label>
+  <Headgear.label>головні убори</Headgear.label>
+  <HeadgearNoble.label>головні убори</HeadgearNoble.label>
+  <InertRelics.label>інертні реліквії</InertRelics.label>
+  <Items.label>предмети</Items.label>
+  <ItemsMisc.label>різне</ItemsMisc.label>
+  <Leathers.label>шкіра</Leathers.label>
+  <Manufactured.label>виготовлене</Manufactured.label>
+  <MeatRaw.label>м'ясо</MeatRaw.label>
+  <Medicine.label>ліки</Medicine.label>
+  <MortarShells.label>мінометні снаряди</MortarShells.label>
+  <Neurotrainers.label>нейротренажери</Neurotrainers.label>
+  <NeurotrainersPsycast.label>пси-тренажери</NeurotrainersPsycast.label>
+  <NeurotrainersSkill.label>тренажери навичок</NeurotrainersSkill.label>
+  <PlantFoodRaw.label>рослинна їжа</PlantFoodRaw.label>
+  <PlantMatter.label>рослинна сировина</PlantMatter.label>
+  <Plants.label>рослини</Plants.label>
+  <ResearchGain.label>дослідження</ResearchGain.label>
+  <ResourcesRaw.label>сировина</ResourcesRaw.label>
+  <Root.label>корінь</Root.label>
+  <SkillGain.label>навички</SkillGain.label>
+  <StoneBlocks.label>кам'яні блоки</StoneBlocks.label>
+  <StoneChunks.label>кам'яні уламки</StoneChunks.label>
+  <Stumps.label>пеньки</Stumps.label>
+  <Techprints.label>техновідбитки</Techprints.label>
+  <Textiles.label>текстиль</Textiles.label>
+  <Unfinished.label>незавершене</Unfinished.label>
+  <Weapons.label>зброя</Weapons.label>
+  <WeaponsMelee.label>зброя ближнього бою</WeaponsMelee.label>
+  <WeaponsMeleeBladelink.label>зброя з особистістю</WeaponsMeleeBladelink.label>
+  <WeaponsRanged.label>зброя дальнього бою</WeaponsRanged.label>
+  <WeaponsUnique.label>унікальна зброя</WeaponsUnique.label>
+  <Wools.label>вовна</Wools.label>
+</LanguageData>
