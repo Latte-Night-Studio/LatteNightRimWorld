@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Ambush.label>засідка</Ambush.label>
+  <Ambush.description>Бій із засідки, що триває.</Ambush.description>
+  <AbandonedCamp.label>покинутий табір</AbandonedCamp.label>
+  <AbandonedCamp.description>Покинутий табір.</AbandonedCamp.description>
+  <AbandonedSettlement.label>покинуте поселення</AbandonedSettlement.label>
+  <AbandonedSettlement.description>Покинуте поселення.</AbandonedSettlement.description>
+  <AttackedNonPlayerCaravan.label>караван під атакою</AttackedNonPlayerCaravan.label>
+  <AttackedNonPlayerCaravan.description>Караван, на який напали.</AttackedNonPlayerCaravan.description>
+  <Camp.label>табір</Camp.label>
+  <Camp.description>Караван тимчасово розбив тут табір.</Camp.description>
+  <Caravan.label>караван</Caravan.label>
+  <Caravan.description>Група мандрівників.</Caravan.description>
+  <DestroyedSettlement.label>знищене поселення</DestroyedSettlement.label>
+  <DestroyedSettlement.description>Знищене поселення.</DestroyedSettlement.description>
+  <EscapeShip.label>приземлений корабель</EscapeShip.label>
+  <EscapeShip.description>Місце розташування прихованого корабля, який може допомогти вам покинути планету.</EscapeShip.description>
+  <PeaceTalks.label>мирні переговори</PeaceTalks.label>
+  <PeaceTalks.description>Місце, призначене для мирних переговорів.</PeaceTalks.description>
+  <PocketMap.label>кишенькова мапа</PocketMap.label>
+  <RoutePlannerWaypoint.label>проміжна точка</RoutePlannerWaypoint.label>
+  <RoutePlannerWaypoint.description>Тимчасова проміжна точка.</RoutePlannerWaypoint.description>
+  <Settlement.label>поселення</Settlement.label>
+  <Settlement.description>База однієї з фракцій.</Settlement.description>
+  <Site.label>об'єкт</Site.label>
+  <TravellingTransporters.label>транспортні капсули</TravellingTransporters.label>
+  <TravellingTransporters.description>Транспортні капсули в польоті.</TravellingTransporters.description>
+  <Debug_Arena.label>відладочна арена</Debug_Arena.label>
+</LanguageData>

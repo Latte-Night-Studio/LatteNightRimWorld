@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BasicReleasePrisoner.label>звільняти полонених</BasicReleasePrisoner.label>
+  <BasicReleasePrisoner.gerund>звільняє</BasicReleasePrisoner.gerund>
+  <BasicReleasePrisoner.verb>звільняти</BasicReleasePrisoner.verb>
+  <BuildRoofs.label>будувати дахи</BuildRoofs.label>
+  <BuildRoofs.gerund>будує дах</BuildRoofs.gerund>
+  <BuildRoofs.verb>будувати дах</BuildRoofs.verb>
+  <ChatWithPrisoner.label>розмовляти з полоненими</ChatWithPrisoner.label>
+  <ChatWithPrisoner.gerund>розмовляє з</ChatWithPrisoner.gerund>
+  <ChatWithPrisoner.verb>розмовляти з</ChatWithPrisoner.verb>
+  <CleanClearSnow.label>розчищати сніг</CleanClearSnow.label>
+  <CleanClearSnow.gerund>розчищає сніг</CleanClearSnow.gerund>
+  <CleanClearSnow.verb>розчищати сніг</CleanClearSnow.verb>
+  <CleanFilth.label>чистити бруд</CleanFilth.label>
+  <CleanFilth.gerund>прибирає</CleanFilth.gerund>
+  <CleanFilth.verb>прибирати</CleanFilth.verb>
+  <ConstructDeliverResourcesToBlueprints.label>доставляти ресурси до креслень</ConstructDeliverResourcesToBlueprints.label>
+  <ConstructDeliverResourcesToBlueprints.gerund>працює над</ConstructDeliverResourcesToBlueprints.gerund>
+  <ConstructDeliverResourcesToBlueprints.verb>працювати над</ConstructDeliverResourcesToBlueprints.verb>
+  <ConstructDeliverResourcesToFrames.label>доставляти ресурси до каркасів</ConstructDeliverResourcesToFrames.label>
+  <ConstructDeliverResourcesToFrames.gerund>працює над</ConstructDeliverResourcesToFrames.gerund>
+  <ConstructDeliverResourcesToFrames.verb>працювати над</ConstructDeliverResourcesToFrames.verb>
+  <ConstructFinishFrames.label>зводити встановлені каркаси</ConstructFinishFrames.label>
+  <ConstructFinishFrames.gerund>зводить</ConstructFinishFrames.gerund>
+  <ConstructFinishFrames.verb>зводити</ConstructFinishFrames.verb>
+  <ConstructRemoveFloors.label>знімати підлогу</ConstructRemoveFloors.label>
+  <ConstructRemoveFloors.gerund>знімає підлогу</ConstructRemoveFloors.gerund>
+  <ConstructRemoveFloors.verb>знімати підлогу</ConstructRemoveFloors.verb>
+  <ConstructRemoveFoundations.label>знімати мости</ConstructRemoveFoundations.label>
+  <ConstructRemoveFoundations.gerund>знімає міст</ConstructRemoveFoundations.gerund>
+  <ConstructRemoveFoundations.verb>знімати міст</ConstructRemoveFoundations.verb>
+  <ConstructSmoothFloors.label>шліфувати підлогу</ConstructSmoothFloors.label>
+  <ConstructSmoothFloors.gerund>шліфує</ConstructSmoothFloors.gerund>
+  <ConstructSmoothFloors.verb>шліфувати</ConstructSmoothFloors.verb>
+  <ConstructSmoothWalls.label>шліфувати стіни</ConstructSmoothWalls.label>
+  <ConstructSmoothWalls.gerund>шліфує</ConstructSmoothWalls.gerund>
+  <ConstructSmoothWalls.verb>шліфувати</ConstructSmoothWalls.verb>
+  <CookFillHopper.label>наповнювати кормові бункери</CookFillHopper.label>
+  <CookFillHopper.gerund>наповнює</CookFillHopper.gerund>
+  <CookFillHopper.verb>наповнювати</CookFillHopper.verb>
+  <Deconstruct.label>розбирати споруди</Deconstruct.label>
+  <Deconstruct.gerund>розбирає</Deconstruct.gerund>
+  <Deconstruct.verb>розбирати</Deconstruct.verb>
+  <DeconstructForBlueprint.label>розбирати споруди для креслень</DeconstructForBlueprint.label>
+  <DeconstructForBlueprint.gerund>розбирає</DeconstructForBlueprint.gerund>
+  <DeconstructForBlueprint.verb>розбирати</DeconstructForBlueprint.verb>
+  <DeliverFoodToPrisoner.label>доставляти їжу полоненим</DeliverFoodToPrisoner.label>
+  <DeliverFoodToPrisoner.gerund>доставляє їжу для</DeliverFoodToPrisoner.gerund>
+  <DeliverFoodToPrisoner.verb>доставляти їжу для</DeliverFoodToPrisoner.verb>
+  <DeliverResourcesToBlueprints.label>доставляти ресурси до креслень</DeliverResourcesToBlueprints.label>
+  <DeliverResourcesToBlueprints.gerund>доставляє до</DeliverResourcesToBlueprints.gerund>
+  <DeliverResourcesToBlueprints.verb>доставляти до</DeliverResourcesToBlueprints.verb>
+  <DeliverResourcesToFrames.label>доставляти ресурси до каркасів</DeliverResourcesToFrames.label>
+  <DeliverResourcesToFrames.gerund>доставляє до</DeliverResourcesToFrames.gerund>
+  <DeliverResourcesToFrames.verb>доставляти до</DeliverResourcesToFrames.verb>
+  <DoBillsBrew.label>варити алкоголь</DoBillsBrew.label>
+  <DoBillsBrew.gerund>варить на</DoBillsBrew.gerund>
+  <DoBillsBrew.verb>варити на</DoBillsBrew.verb>
+  <DoBillsButcherFlesh.label>обробляти туші</DoBillsButcherFlesh.label>
+  <DoBillsButcherFlesh.gerund>обробляє на</DoBillsButcherFlesh.gerund>
+  <DoBillsButcherFlesh.verb>обробляти на</DoBillsButcherFlesh.verb>
+  <DoBillsCook.label>готувати страви на плиті</DoBillsCook.label>
+  <DoBillsCook.gerund>готує на</DoBillsCook.gerund>
+  <DoBillsCook.verb>готувати на</DoBillsCook.verb>
+  <DoBillsCookCampfire.label>готувати страви на вогнищі</DoBillsCookCampfire.label>
+  <DoBillsCookCampfire.gerund>готує на</DoBillsCookCampfire.gerund>
+  <DoBillsCookCampfire.verb>готувати на</DoBillsCookCampfire.verb>
+  <DoBillsCremate.label>виконувати замовлення на кремацію</DoBillsCremate.label>
+  <DoBillsCremate.gerund>кремує в</DoBillsCremate.gerund>
+  <DoBillsCremate.verb>кремувати в</DoBillsCremate.verb>
+  <DoBillsFabricationBench.label>виготовляти речі</DoBillsFabricationBench.label>
+  <DoBillsFabricationBench.gerund>виготовляє речі на</DoBillsFabricationBench.gerund>
+  <DoBillsFabricationBench.verb>виготовляти речі на</DoBillsFabricationBench.verb>
+  <DoBillsHaulCampfire.label>виконувати замовлення на вогнищі</DoBillsHaulCampfire.label>
+  <DoBillsHaulCampfire.gerund>працює на</DoBillsHaulCampfire.gerund>
+  <DoBillsHaulCampfire.verb>працювати на</DoBillsHaulCampfire.verb>
+  <DoBillsMachiningTable.label>виготовляти речі на токарному верстаті</DoBillsMachiningTable.label>
+  <DoBillsMachiningTable.gerund>працює на</DoBillsMachiningTable.gerund>
+  <DoBillsMachiningTable.verb>працювати на</DoBillsMachiningTable.verb>
+  <DoBillsMakeApparel.label>шити одяг</DoBillsMakeApparel.label>
+  <DoBillsMakeApparel.gerund>шиє на</DoBillsMakeApparel.gerund>
+  <DoBillsMakeApparel.verb>шити на</DoBillsMakeApparel.verb>
+  <DoBillsMakeWeapons.label>виготовляти зброю</DoBillsMakeWeapons.label>
+  <DoBillsMakeWeapons.gerund>кує на</DoBillsMakeWeapons.gerund>
+  <DoBillsMakeWeapons.verb>кувати на</DoBillsMakeWeapons.verb>
+  <DoBillsMedicalAnimalOperation.label>оперувати тварин</DoBillsMedicalAnimalOperation.label>
+  <DoBillsMedicalAnimalOperation.gerund>оперує</DoBillsMedicalAnimalOperation.gerund>
+  <DoBillsMedicalAnimalOperation.verb>оперувати</DoBillsMedicalAnimalOperation.verb>
+  <DoBillsMedicalHumanOperation.label>оперувати людиноподібних</DoBillsMedicalHumanOperation.label>
+  <DoBillsMedicalHumanOperation.gerund>оперує</DoBillsMedicalHumanOperation.gerund>
+  <DoBillsMedicalHumanOperation.verb>оперувати</DoBillsMedicalHumanOperation.verb>
+  <DoBillsProduceDrugs.label>синтезувати наркотики</DoBillsProduceDrugs.label>
+  <DoBillsProduceDrugs.gerund>виробляє наркотики на</DoBillsProduceDrugs.gerund>
+  <DoBillsProduceDrugs.verb>виробляти наркотики на</DoBillsProduceDrugs.verb>
+  <DoBillsRefinery.label>працювати на нафтопереробному заводі</DoBillsRefinery.label>
+  <DoBillsRefinery.gerund>очищає хімікати на</DoBillsRefinery.gerund>
+  <DoBillsRefinery.verb>очищати хімікати на</DoBillsRefinery.verb>
+  <DoBillsSculpt.label>виготовляти речі на мистецькому верстаті</DoBillsSculpt.label>
+  <DoBillsSculpt.gerund>створює скульптури на</DoBillsSculpt.gerund>
+  <DoBillsSculpt.verb>створювати скульптури на</DoBillsSculpt.verb>
+  <DoBillsSmelter.label>переплавляти предмети</DoBillsSmelter.label>
+  <DoBillsSmelter.gerund>переплавляє на</DoBillsSmelter.gerund>
+  <DoBillsSmelter.verb>переплавляти на</DoBillsSmelter.verb>
+  <DoBillsStonecut.label>виготовляти кам'яні блоки</DoBillsStonecut.label>
+  <DoBillsStonecut.gerund>ріже кам'яні блоки на</DoBillsStonecut.gerund>
+  <DoBillsStonecut.verb>різати кам'яні блоки на</DoBillsStonecut.verb>
+  <DoBillsUseCraftingSpot.label>виготовляти речі на ремісничому місці</DoBillsUseCraftingSpot.label>
+  <DoBillsUseCraftingSpot.gerund>ремеслує на</DoBillsUseCraftingSpot.gerund>
+  <DoBillsUseCraftingSpot.verb>ремеслувати на</DoBillsUseCraftingSpot.verb>
+  <DoctorFeedAnimals.label>годувати тварин</DoctorFeedAnimals.label>
+  <DoctorFeedAnimals.gerund>годує</DoctorFeedAnimals.gerund>
+  <DoctorFeedAnimals.verb>годувати</DoctorFeedAnimals.verb>
+  <DoctorFeedHumanlikes.label>годувати пацієнтів</DoctorFeedHumanlikes.label>
+  <DoctorFeedHumanlikes.gerund>годує</DoctorFeedHumanlikes.gerund>
+  <DoctorFeedHumanlikes.verb>годувати</DoctorFeedHumanlikes.verb>
+  <DoctorRescue.label>рятувати повалених союзників до ліжка</DoctorRescue.label>
+  <DoctorRescue.gerund>рятує</DoctorRescue.gerund>
+  <DoctorRescue.verb>рятувати</DoctorRescue.verb>
+  <DoctorTendEmergency.label>доглядати пацієнтів із невідкладними потребами</DoctorTendEmergency.label>
+  <DoctorTendEmergency.gerund>доглядає</DoctorTendEmergency.gerund>
+  <DoctorTendEmergency.verb>доглядати</DoctorTendEmergency.verb>
+  <DoctorTendToAnimals.label>доглядати тварин</DoctorTendToAnimals.label>
+  <DoctorTendToAnimals.gerund>доглядає</DoctorTendToAnimals.gerund>
+  <DoctorTendToAnimals.verb>доглядати</DoctorTendToAnimals.verb>
+  <DoctorTendToHumanlikes.label>доглядати пацієнтів</DoctorTendToHumanlikes.label>
+  <DoctorTendToHumanlikes.gerund>доглядає</DoctorTendToHumanlikes.gerund>
+  <DoctorTendToHumanlikes.verb>доглядати</DoctorTendToHumanlikes.verb>
+  <DoctorTendToSelf.label>доглядати себе</DoctorTendToSelf.label>
+  <DoctorTendToSelf.gerund>доглядає</DoctorTendToSelf.gerund>
+  <DoctorTendToSelf.verb>доглядати</DoctorTendToSelf.verb>
+  <DoctorTendToSelfEmergency.label>доглядати себе</DoctorTendToSelfEmergency.label>
+  <DoctorTendToSelfEmergency.gerund>доглядає</DoctorTendToSelfEmergency.gerund>
+  <DoctorTendToSelfEmergency.verb>доглядати</DoctorTendToSelfEmergency.verb>
+  <DoExecution.label>страчувати полонених</DoExecution.label>
+  <DoExecution.gerund>страчує</DoExecution.gerund>
+  <DoExecution.verb>страчувати</DoExecution.verb>
+  <Drill.label>бурити глибоким буром</Drill.label>
+  <Drill.gerund>бурить</Drill.gerund>
+  <Drill.verb>бурити</Drill.verb>
+  <EjectFuel.label>вивантажувати пальне</EjectFuel.label>
+  <EjectFuel.gerund>вивантажує пальне з</EjectFuel.gerund>
+  <EjectFuel.verb>вивантажувати пальне</EjectFuel.verb>
+  <EmptyEggBox.label>спорожнювати ящик для яєць</EmptyEggBox.label>
+  <EmptyEggBox.gerund>спорожнює</EmptyEggBox.gerund>
+  <EmptyEggBox.verb>спорожнювати</EmptyEggBox.verb>
+  <ExecuteGuiltyColonist.label>страчувати винних колоністів</ExecuteGuiltyColonist.label>
+  <ExecuteGuiltyColonist.gerund>страчує</ExecuteGuiltyColonist.gerund>
+  <ExecuteGuiltyColonist.verb>страчувати</ExecuteGuiltyColonist.verb>
+  <ExtractSkull.label>вилучати череп</ExtractSkull.label>
+  <ExtractSkull.gerund>вилучає череп у</ExtractSkull.gerund>
+  <ExtractSkull.verb>вилучати</ExtractSkull.verb>
+  <ExtractTree.label>видобувати дерева</ExtractTree.label>
+  <ExtractTree.gerund>видобуває</ExtractTree.gerund>
+  <ExtractTree.verb>видобувати</ExtractTree.verb>
+  <FeedPrisoner.label>годувати полонених</FeedPrisoner.label>
+  <FeedPrisoner.gerund>годує</FeedPrisoner.gerund>
+  <FeedPrisoner.verb>годувати</FeedPrisoner.verb>
+  <FightFires.label>гасити пожежі</FightFires.label>
+  <FightFires.gerund>гасить</FightFires.gerund>
+  <FightFires.verb>гасити</FightFires.verb>
+  <FillFermentingBarrel.label>наповнювати бродильні бочки</FillFermentingBarrel.label>
+  <FillFermentingBarrel.gerund>наповнює</FillFermentingBarrel.gerund>
+  <FillFermentingBarrel.verb>наповнювати</FillFermentingBarrel.verb>
+  <FillIn.label>заповнювати</FillIn.label>
+  <FillIn.gerund>заповнює</FillIn.gerund>
+  <FillIn.verb>заповнювати</FillIn.verb>
+  <FixBrokenDownBuilding.label>ремонтувати зламані будівлі</FixBrokenDownBuilding.label>
+  <FixBrokenDownBuilding.gerund>замінює зламані компоненти в</FixBrokenDownBuilding.gerund>
+  <FixBrokenDownBuilding.verb>замінювати зламані компоненти в</FixBrokenDownBuilding.verb>
+  <Flick.label>перемикати вимикачі</Flick.label>
+  <Flick.gerund>вмикає вимикач</Flick.gerund>
+  <Flick.verb>вмикати вимикач</Flick.verb>
+  <GroundPenetratingScan.label>керувати сканером надр</GroundPenetratingScan.label>
+  <GroundPenetratingScan.gerund>сканує в</GroundPenetratingScan.gerund>
+  <GroundPenetratingScan.verb>сканувати в</GroundPenetratingScan.verb>
+  <GrowerHarvest.label>збирати врожай</GrowerHarvest.label>
+  <GrowerHarvest.gerund>збирає врожай</GrowerHarvest.gerund>
+  <GrowerHarvest.verb>збирати</GrowerHarvest.verb>
+  <GrowerSow.label>сіяти культури</GrowerSow.label>
+  <GrowerSow.gerund>сіє</GrowerSow.gerund>
+  <GrowerSow.verb>сіяти</GrowerSow.verb>
+  <Hack.label>зламувати будівлі</Hack.label>
+  <Hack.gerund>зламує</Hack.gerund>
+  <Hack.verb>зламувати</Hack.verb>
+  <HandlingFeedPatientAnimals.label>годувати тварин</HandlingFeedPatientAnimals.label>
+  <HandlingFeedPatientAnimals.gerund>годує</HandlingFeedPatientAnimals.gerund>
+  <HandlingFeedPatientAnimals.verb>годувати</HandlingFeedPatientAnimals.verb>
+  <HaulCorpses.label>переносити трупи</HaulCorpses.label>
+  <HaulCorpses.gerund>переносить</HaulCorpses.gerund>
+  <HaulCorpses.verb>переносити</HaulCorpses.verb>
+  <HaulGeneral.label>переносити загальні речі</HaulGeneral.label>
+  <HaulGeneral.gerund>переносить</HaulGeneral.gerund>
+  <HaulGeneral.verb>переносити</HaulGeneral.verb>
+  <HaulMerge.label>об'єднувати речі</HaulMerge.label>
+  <HaulMerge.gerund>об'єднує</HaulMerge.gerund>
+  <HaulMerge.verb>об'єднувати</HaulMerge.verb>
+  <HaulToPortal.label>переносити до порталу</HaulToPortal.label>
+  <HaulToPortal.gerund>завантажує</HaulToPortal.gerund>
+  <HaulToPortal.verb>завантажувати</HaulToPortal.verb>
+  <HelpGatheringItemsForCaravan.label>завантажувати караван</HelpGatheringItemsForCaravan.label>
+  <HelpGatheringItemsForCaravan.gerund>завантажує</HelpGatheringItemsForCaravan.gerund>
+  <HelpGatheringItemsForCaravan.verb>завантажувати</HelpGatheringItemsForCaravan.verb>
+  <HunterHunt.label>полювати</HunterHunt.label>
+  <HunterHunt.gerund>полює</HunterHunt.gerund>
+  <HunterHunt.verb>полювати</HunterHunt.verb>
+  <LoadTransporters.label>завантажувати транспорт</LoadTransporters.label>
+  <LoadTransporters.gerund>завантажує</LoadTransporters.gerund>
+  <LoadTransporters.verb>завантажувати</LoadTransporters.verb>
+  <LongRangeScan.label>керувати далекобійним сканером</LongRangeScan.label>
+  <LongRangeScan.gerund>сканує в</LongRangeScan.gerund>
+  <LongRangeScan.verb>сканувати в</LongRangeScan.verb>
+  <Milk.label>доїти тварин</Milk.label>
+  <Milk.gerund>доїть</Milk.gerund>
+  <Milk.verb>доїти</Milk.verb>
+  <Mine.label>добувати</Mine.label>
+  <Mine.gerund>добуває</Mine.gerund>
+  <Mine.verb>добувати</Mine.verb>
+  <Open.label>відкривати контейнери</Open.label>
+  <Open.gerund>відкриває</Open.gerund>
+  <Open.verb>відкривати</Open.verb>
+  <PaintBuilding.label>фарбувати будівлі</PaintBuilding.label>
+  <PaintBuilding.gerund>фарбує</PaintBuilding.gerund>
+  <PaintBuilding.verb>фарбувати</PaintBuilding.verb>
+  <PaintFloor.label>фарбувати підлогу</PaintFloor.label>
+  <PaintFloor.gerund>фарбує</PaintFloor.gerund>
+  <PaintFloor.verb>фарбувати</PaintFloor.verb>
+  <PatientGoToBedEmergencyTreatment.label>лягати в ліжко для невідкладної допомоги</PatientGoToBedEmergencyTreatment.label>
+  <PatientGoToBedEmergencyTreatment.gerund>отримує допомогу в</PatientGoToBedEmergencyTreatment.gerund>
+  <PatientGoToBedEmergencyTreatment.verb>отримувати допомогу в</PatientGoToBedEmergencyTreatment.verb>
+  <PatientGoToBedRecuperate.label>відновлюватися в ліжку</PatientGoToBedRecuperate.label>
+  <PatientGoToBedRecuperate.gerund>відпочиває в ліжку</PatientGoToBedRecuperate.gerund>
+  <PatientGoToBedRecuperate.verb>відпочивати в ліжку</PatientGoToBedRecuperate.verb>
+  <PatientGoToBedTreatment.label>лягати в ліжко для лікування</PatientGoToBedTreatment.label>
+  <PatientGoToBedTreatment.gerund>отримує лікування в</PatientGoToBedTreatment.gerund>
+  <PatientGoToBedTreatment.verb>отримувати лікування в</PatientGoToBedTreatment.verb>
+  <PlantsCut.label>зрізати рослини</PlantsCut.label>
+  <PlantsCut.gerund>зрізає</PlantsCut.gerund>
+  <PlantsCut.verb>зрізати</PlantsCut.verb>
+  <PlantSeed.label>садити насіння</PlantSeed.label>
+  <PlantSeed.gerund>садить</PlantSeed.gerund>
+  <PlantSeed.verb>садити</PlantSeed.verb>
+  <RearmTurrets.label>перезаряджати турелі</RearmTurrets.label>
+  <RearmTurrets.gerund>перезаряджає</RearmTurrets.gerund>
+  <RearmTurrets.verb>перезаряджати</RearmTurrets.verb>
+  <RebalanceAnimalsInPens.label>перерозподіляти тварин у загонах</RebalanceAnimalsInPens.label>
+  <RebalanceAnimalsInPens.gerund>прив'язує</RebalanceAnimalsInPens.gerund>
+  <RebalanceAnimalsInPens.verb>прив'язувати</RebalanceAnimalsInPens.verb>
+  <Refuel.label>заправляти будівлі</Refuel.label>
+  <Refuel.gerund>заправляє</Refuel.gerund>
+  <Refuel.verb>заправляти</Refuel.verb>
+  <ReleasePrisoner.label>звільняти полонених</ReleasePrisoner.label>
+  <ReleasePrisoner.gerund>звільняє</ReleasePrisoner.gerund>
+  <ReleasePrisoner.verb>звільняти</ReleasePrisoner.verb>
+  <ReleaseToWild.label>випускати в дику природу</ReleaseToWild.label>
+  <ReleaseToWild.gerund>випускає</ReleaseToWild.gerund>
+  <ReleaseToWild.verb>випускати</ReleaseToWild.verb>
+  <RemovePaintBuilding.label>знімати фарбу</RemovePaintBuilding.label>
+  <RemovePaintBuilding.gerund>знімає фарбу з</RemovePaintBuilding.gerund>
+  <RemovePaintBuilding.verb>знімати фарбу</RemovePaintBuilding.verb>
+  <RemovePaintFloor.label>знімати фарбу з підлоги</RemovePaintFloor.label>
+  <RemovePaintFloor.gerund>знімає фарбу з</RemovePaintFloor.gerund>
+  <RemovePaintFloor.verb>знімати фарбу</RemovePaintFloor.verb>
+  <RemoveRoofs.label>знімати дахи</RemoveRoofs.label>
+  <RemoveRoofs.gerund>знімає дах</RemoveRoofs.gerund>
+  <RemoveRoofs.verb>знімати дах</RemoveRoofs.verb>
+  <Repair.label>ремонтувати пошкоджені речі</Repair.label>
+  <Repair.gerund>ремонтує</Repair.gerund>
+  <Repair.verb>ремонтувати</Repair.verb>
+  <Replant.label>пересаджувати дерево</Replant.label>
+  <Replant.gerund>пересаджує</Replant.gerund>
+  <Replant.verb>пересаджувати</Replant.verb>
+  <Research.label>проводити дослідження</Research.label>
+  <Research.gerund>досліджує за</Research.gerund>
+  <Research.verb>досліджувати за</Research.verb>
+  <Shear.label>стригти тварин</Shear.label>
+  <Shear.gerund>стриже</Shear.gerund>
+  <Shear.verb>стригти</Shear.verb>
+  <Slaughter.label>забивати тварин</Slaughter.label>
+  <Slaughter.gerund>забиває</Slaughter.gerund>
+  <Slaughter.verb>забивати</Slaughter.verb>
+  <Strip.label>обдирати трупи</Strip.label>
+  <Strip.gerund>обдирає</Strip.gerund>
+  <Strip.verb>обдирати</Strip.verb>
+  <StudyArchotechStructures.label>вивчати архотехнічні структури</StudyArchotechStructures.label>
+  <StudyArchotechStructures.gerund>вивчає</StudyArchotechStructures.gerund>
+  <StudyArchotechStructures.verb>вивчати</StudyArchotechStructures.verb>
+  <TakeBeerOutOfFermentingBarrel.label>забирати пиво з бродильних бочок</TakeBeerOutOfFermentingBarrel.label>
+  <TakeBeerOutOfFermentingBarrel.gerund>забирає пиво з</TakeBeerOutOfFermentingBarrel.gerund>
+  <TakeBeerOutOfFermentingBarrel.verb>забирати пиво</TakeBeerOutOfFermentingBarrel.verb>
+  <TakePrisonerToBed.label>класти полонених у ліжко</TakePrisonerToBed.label>
+  <TakePrisonerToBed.gerund>кладе в ліжко</TakePrisonerToBed.gerund>
+  <TakePrisonerToBed.verb>класти в ліжко</TakePrisonerToBed.verb>
+  <TakeRoamingAnimalsToPen.label>заганяти бродячих тварин у загін</TakeRoamingAnimalsToPen.label>
+  <TakeRoamingAnimalsToPen.gerund>прив'язує</TakeRoamingAnimalsToPen.gerund>
+  <TakeRoamingAnimalsToPen.verb>прив'язувати</TakeRoamingAnimalsToPen.verb>
+  <TakeToBedToOperate.label>класти пацієнтів у ліжко для операцій</TakeToBedToOperate.label>
+  <TakeToBedToOperate.gerund>веде на операцію</TakeToBedToOperate.gerund>
+  <TakeToBedToOperate.verb>вести на операцію</TakeToBedToOperate.verb>
+  <TakeToPen.label>заганяти тварин у загін</TakeToPen.label>
+  <TakeToPen.gerund>прив'язує</TakeToPen.gerund>
+  <TakeToPen.verb>прив'язувати</TakeToPen.verb>
+  <Tame.label>приручати тварин</Tame.label>
+  <Tame.gerund>приручає</Tame.gerund>
+  <Tame.verb>приручати</Tame.verb>
+  <Train.label>дресирувати тварин</Train.label>
+  <Train.gerund>дресирує</Train.gerund>
+  <Train.verb>дресирувати</Train.verb>
+  <Uninstall.label>демонтувати споруди</Uninstall.label>
+  <Uninstall.gerund>демонтує</Uninstall.gerund>
+  <Uninstall.verb>демонтувати</Uninstall.verb>
+  <UnloadCarriers.label>розвантажувати транспорт</UnloadCarriers.label>
+  <UnloadCarriers.gerund>розвантажує</UnloadCarriers.gerund>
+  <UnloadCarriers.verb>розвантажувати</UnloadCarriers.verb>
+  <VisitSickPawn.label>відвідувати хворих</VisitSickPawn.label>
+  <VisitSickPawn.gerund>відвідує</VisitSickPawn.gerund>
+  <VisitSickPawn.verb>відвідувати</VisitSickPawn.verb>
+</LanguageData>
