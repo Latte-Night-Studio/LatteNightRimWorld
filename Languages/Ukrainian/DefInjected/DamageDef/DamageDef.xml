@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Burn.label>опік</Burn.label>
+  <Burn.deathMessage>{0} згорів(-ла) до смерті.</Burn.deathMessage>
+  <Flame.label>полум'я</Flame.label>
+  <Flame.deathMessage>{0} згорів(-ла) до смерті.</Flame.deathMessage>
+  <Frostbite.label>обмороження</Frostbite.label>
+  <Frostbite.deathMessage>{0} помер(-ла) від обмороження.</Frostbite.deathMessage>
+  <TornadoScratch.label>подряпина</TornadoScratch.label>
+  <TornadoScratch.deathMessage>{0} загинув(-ла) від смерчу.</TornadoScratch.deathMessage>
+  <ExecutionCut.label>страти</ExecutionCut.label>
+  <ExecutionCut.deathMessage>{0} страчено відрубуванням.</ExecutionCut.deathMessage>
+  <SurgicalCut.label>хірургічний розтин</SurgicalCut.label>
+  <SurgicalCut.deathMessage>{0} помер(-ла) під час операції.</SurgicalCut.deathMessage>
+  <Bite.label>укус</Bite.label>
+  <Bite.deathMessage>{0} загризено до смерті.</Bite.deathMessage>
+  <Blunt.label>тупий удар</Blunt.label>
+  <Blunt.deathMessage>{0} забито до смерті.</Blunt.deathMessage>
+  <Crush.label>розчавлення</Crush.label>
+  <Crush.deathMessage>{0} розчавлено до смерті.</Crush.deathMessage>
+  <Cut.label>поріз</Cut.label>
+  <Cut.deathMessage>{0} зарізано до смерті.</Cut.deathMessage>
+  <Demolish.label>тупий удар</Demolish.label>
+  <Demolish.deathMessage>{0} забито до смерті.</Demolish.deathMessage>
+  <Poke.label>тупий удар</Poke.label>
+  <Poke.deathMessage>{0} забито до смерті.</Poke.deathMessage>
+  <Scratch.label>подряпина</Scratch.label>
+  <Scratch.deathMessage>{0} роздерто до смерті.</Scratch.deathMessage>
+  <ScratchToxic.label>токсична подряпина</ScratchToxic.label>
+  <ScratchToxic.deathMessage>{0} роздерто до смерті.</ScratchToxic.deathMessage>
+  <Stab.label>удар ножем</Stab.label>
+  <Stab.deathMessage>{0} заколото до смерті.</Stab.deathMessage>
+  <ToxicBite.label>токсичний укус</ToxicBite.label>
+  <ToxicBite.deathMessage>{0} загризено до смерті.</ToxicBite.deathMessage>
+  <AcidBurn.label>кислотний опік</AcidBurn.label>
+  <AcidBurn.deathMessage>{0} згорів(-ла) до смерті.</AcidBurn.deathMessage>
+  <Beam.label>промінь</Beam.label>
+  <Beam.deathMessage>{0} загинув(-ла) від променя.</Beam.deathMessage>
+  <Bomb.label>бомба</Bomb.label>
+  <Bomb.deathMessage>{0} загинув(-ла) від вибуху.</Bomb.deathMessage>
+  <BombSuper.label>бомба</BombSuper.label>
+  <BombSuper.deathMessage>{0} загинув(-ла) від вибуху.</BombSuper.deathMessage>
+  <Decayed.label>зіпсований орган</Decayed.label>
+  <Decayed.deathMessage>{0} помер(-ла) через метаболічні порушення, спричинені розпадом органу.</Decayed.deathMessage>
+  <Deterioration.label>псування</Deterioration.label>
+  <Deterioration.deathMessage>{0} загинув(-ла).</Deterioration.deathMessage>
+  <Extinguish.label>гасіння</Extinguish.label>
+  <Extinguish.deathMessage>{0} загинув(-ла).</Extinguish.deathMessage>
+  <Mining.label>гірництво</Mining.label>
+  <Mining.deathMessage>{0} загинув(-ла).</Mining.deathMessage>
+  <Nerve.label>нервовий удар</Nerve.label>
+  <Nerve.deathMessage>{0} загинув(-ла) від нервового шоку.</Nerve.deathMessage>
+  <NerveStun.label>нервове приголомшення</NerveStun.label>
+  <NerveStun.deathMessage>{0} загинув(-ла).</NerveStun.deathMessage>
+  <Rotting.label>гниття</Rotting.label>
+  <Rotting.deathMessage>{0} загинув(-ла).</Rotting.deathMessage>
+  <Smoke.label>дим</Smoke.label>
+  <Smoke.deathMessage>{0} загинув(-ла).</Smoke.deathMessage>
+  <Thump.label>удар</Thump.label>
+  <Thump.deathMessage>{0} застрелено до смерті.</Thump.deathMessage>
+  <Vaporize.label>випаровування</Vaporize.label>
+  <Vaporize.deathMessage>{0} випарувався(-лася) від екстремальної спеки.</Vaporize.deathMessage>
+  <Arrow.label>стріла</Arrow.label>
+  <Arrow.deathMessage>{0} застрелено з лука до смерті.</Arrow.deathMessage>
+  <ArrowHighVelocity.label>стріла</ArrowHighVelocity.label>
+  <ArrowHighVelocity.deathMessage>{0} застрелено з лука до смерті.</ArrowHighVelocity.deathMessage>
+  <Bullet.label>куля</Bullet.label>
+  <Bullet.deathMessage>{0} застрелено до смерті.</Bullet.deathMessage>
+  <RangedStab.label>удар ножем</RangedStab.label>
+  <RangedStab.deathMessage>{0} заколото до смерті.</RangedStab.deathMessage>
+  <EMP.label>ЕМІ</EMP.label>
+  <EMP.deathMessage>{0} загинув(-ла) від ЕМІ.</EMP.deathMessage>
+  <Stun.label>приголомшення</Stun.label>
+  <Stun.deathMessage>{0} загинув(-ла) від приголомшення.</Stun.deathMessage>
+</LanguageData>

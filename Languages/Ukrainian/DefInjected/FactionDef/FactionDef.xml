@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Ancients.label>нейтральні давні</Ancients.label>
+  <Ancients.fixedName>Давні</Ancients.fixedName>
+  <Ancients.leaderTitle>лідер</Ancients.leaderTitle>
+  <Ancients.messageDefendersAttacking>Давні солдати атакують.</Ancients.messageDefendersAttacking>
+  <Ancients.pawnSingular>давній</Ancients.pawnSingular>
+  <Ancients.pawnsPlural>давні</Ancients.pawnsPlural>
+  <AncientsHostile.label>ворожі давні</AncientsHostile.label>
+  <AncientsHostile.fixedName>Давні</AncientsHostile.fixedName>
+  <AncientsHostile.leaderTitle>лідер</AncientsHostile.leaderTitle>
+  <AncientsHostile.messageDefendersAttacking>Давні солдати атакують.</AncientsHostile.messageDefendersAttacking>
+  <AncientsHostile.pawnSingular>давній</AncientsHostile.pawnSingular>
+  <AncientsHostile.pawnsPlural>давні</AncientsHostile.pawnsPlural>
+  <Insect.label>генофонд комах</Insect.label>
+  <Insect.description>Ці гігантські комахоподібні істоти живуть під землею й виринають, щоб атакувати, коли їх приваблює шум або сигнали феромонів. Походять із планети Сорн; міжзоряні підприємці зуміли зловити, генетично модифікувати й виростити в чанах колонії комах для використання як зброї. Незрозуміло, хто заніс комах Сорна на цю планету, але вони тут і все такі ж небезпечні.</Insect.description>
+  <Insect.fixedName>Генофонд Сорна</Insect.fixedName>
+  <Insect.leaderTitle>лідер</Insect.leaderTitle>
+  <Insect.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</Insect.messageDefendersAttacking>
+  <Insect.pawnSingular>комаха</Insect.pawnSingular>
+  <Insect.pawnsPlural>комахи</Insect.pawnsPlural>
+  <Mechanoid.label>вулик механоїдів</Mechanoid.label>
+  <Mechanoid.description>Машини-вбивці невідомого походження. Сховані в давніх структурах, під купами пилу або на дні океану, механоїди можуть самопідтримуватися тисячі років. Ця група мехів, здається, об'єднана спільною метою, але діє неузгоджено. Місцеві науковці вважають їх автономною зброєю, що лишилася з давньої війни, а племінні легенди описують їх як демонічних слуг сплячого бога.</Mechanoid.description>
+  <Mechanoid.leaderTitle>лідер</Mechanoid.leaderTitle>
+  <Mechanoid.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</Mechanoid.messageDefendersAttacking>
+  <Mechanoid.pawnSingular>механоїд</Mechanoid.pawnSingular>
+  <Mechanoid.pawnsPlural>механоїди</Mechanoid.pawnsPlural>
+  <OutlanderCivil.label>мирний союз жителів крайсвіту</OutlanderCivil.label>
+  <OutlanderCivil.description>Ці люди живуть тут десятиліттями або століттями й втратили більшість технологій, що привели їх на цей світ. Зазвичай вони працюють із простою технікою й захищаються передовою пороховою зброєю.\n\nЇх турбують практичні питання торгівлі, довіри й виживання.\n\nЦя конкретна група високо цінує цивілізовану поведінку.</OutlanderCivil.description>
+  <OutlanderCivil.leaderTitle>перший радник</OutlanderCivil.leaderTitle>
+  <OutlanderCivil.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</OutlanderCivil.messageDefendersAttacking>
+  <OutlanderCivil.pawnSingular>житель крайсвіту</OutlanderCivil.pawnSingular>
+  <OutlanderCivil.pawnsPlural>жителі крайсвіту</OutlanderCivil.pawnsPlural>
+  <OutlanderRough.label>суворий союз жителів крайсвіту</OutlanderRough.label>
+  <OutlanderRough.description>Ці люди живуть тут десятиліттями або століттями й втратили більшість технологій, що привели їх на цей світ. Зазвичай вони працюють із простою технікою й захищаються передовою пороховою зброєю.\n\nЇх турбують практичні питання торгівлі, довіри й виживання.\n\nУ цій конкретній групі є схильність до варварства.</OutlanderRough.description>
+  <OutlanderRough.leaderTitle>перший радник</OutlanderRough.leaderTitle>
+  <OutlanderRough.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</OutlanderRough.messageDefendersAttacking>
+  <OutlanderRough.pawnSingular>житель крайсвіту</OutlanderRough.pawnSingular>
+  <OutlanderRough.pawnsPlural>жителі крайсвіту</OutlanderRough.pawnsPlural>
+  <Pirate.label>піратська банда</Pirate.label>
+  <Pirate.description>Вільна конфедерація піратських банд, які домовилися переважно воювати з чужинцями, а не між собою.\n\nПірати не сіють, не будують і рідко торгують. Керовані культурою крові й честі, що цінує особисту силу й безжальність, вони збагачуються, грабуючи своїх продуктивніших сусідів.\n\nЇхній технологічний рівень залежить переважно від того, кого їм нещодавно вдалося пограбувати. Зазвичай вони носять порохову зброю, хоча деякі віддають перевагу тому, щоб колоти жертв упритул.</Pirate.description>
+  <Pirate.leaderTitle>ватажок</Pirate.leaderTitle>
+  <Pirate.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</Pirate.messageDefendersAttacking>
+  <Pirate.pawnSingular>пірат</Pirate.pawnSingular>
+  <Pirate.pawnsPlural>пірати</Pirate.pawnsPlural>
+  <TribeCivil.label>мирне плем'я</TribeCivil.label>
+  <TribeCivil.description>Ці люди тут дуже давно. Можливо, їхні предки розбилися тут тисячу років тому. Можливо, вони пережили катаклізм, що знищив тут технологічну цивілізацію. У будь-якому разі племена — переважно кочові народи, що живуть із землі за допомогою примітивних інструментів і зброї.\n\nПопри очевидну технологічну слабкість, племена можуть бути небезпечними ворогами й цінними друзями завдяки вмінню вести низькотехнологічну війну, чисельності й витривалості.\n\nЦе конкретне плем'я, де може, провадить мирний спосіб життя. Вони цілком відкриті до торгівлі й союзів навіть із дивними народами.</TribeCivil.description>
+  <TribeCivil.leaderTitle>вождь</TribeCivil.leaderTitle>
+  <TribeCivil.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</TribeCivil.messageDefendersAttacking>
+  <TribeCivil.pawnSingular>племінник</TribeCivil.pawnSingular>
+  <TribeCivil.pawnsPlural>племінники</TribeCivil.pawnsPlural>
+  <TribeRough.label>люте плем'я</TribeRough.label>
+  <TribeRough.description>Ці люди тут дуже давно. Можливо, їхні предки розбилися тут тисячу років тому. Можливо, вони пережили катаклізм, що знищив тут технологічну цивілізацію. У будь-якому разі племена — переважно кочові народи, що живуть із землі за допомогою примітивних інструментів і зброї.\n\nПопри очевидну технологічну слабкість, племена можуть бути небезпечними ворогами й цінними друзями завдяки вмінню вести низькотехнологічну війну, чисельності й витривалості.\n\nЦе конкретне плем'я цінує войовничу зверхність; перетворити його на союзника може бути важко.</TribeRough.description>
+  <TribeRough.leaderTitle>вождь</TribeRough.leaderTitle>
+  <TribeRough.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</TribeRough.messageDefendersAttacking>
+  <TribeRough.pawnSingular>племінник</TribeRough.pawnSingular>
+  <TribeRough.pawnsPlural>племінники</TribeRough.pawnsPlural>
+  <TribeSavage.label>дике плем'я</TribeSavage.label>
+  <TribeSavage.description>Ці люди тут дуже давно. Можливо, їхні предки розбилися тут тисячу років тому. Можливо, вони пережили катаклізм, що знищив тут технологічну цивілізацію. У будь-якому разі племена — переважно кочові народи, що живуть із землі за допомогою примітивних інструментів і зброї.\n\nПопри очевидну технологічну слабкість, племена можуть бути небезпечними ворогами завдяки вмінню вести низькотехнологічну війну, чисельності й витривалості.\n\nЦе конкретне плем'я кероване культурою крові й честі; ви не зможете укласти з ним союз!</TribeSavage.description>
+  <TribeSavage.leaderTitle>вождь</TribeSavage.leaderTitle>
+  <TribeSavage.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</TribeSavage.messageDefendersAttacking>
+  <TribeSavage.pawnSingular>племінник</TribeSavage.pawnSingular>
+  <TribeSavage.pawnsPlural>племінники</TribeSavage.pawnsPlural>
+  <PlayerColony.label>Новоприбулі</PlayerColony.label>
+  <PlayerColony.description>Колонія нещодавно прибулих чужинців.</PlayerColony.description>
+  <PlayerColony.leaderTitle>лідер</PlayerColony.leaderTitle>
+  <PlayerColony.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</PlayerColony.messageDefendersAttacking>
+  <PlayerColony.pawnSingular>колоніст</PlayerColony.pawnSingular>
+  <PlayerColony.pawnsPlural>колоністи</PlayerColony.pawnsPlural>
+  <PlayerTribe.label>Нове плем'я</PlayerTribe.label>
+  <PlayerTribe.description>Невелике плем'я.</PlayerTribe.description>
+  <PlayerTribe.leaderTitle>вождь</PlayerTribe.leaderTitle>
+  <PlayerTribe.messageDefendersAttacking>{0} із {1} атакують ваших {2}.</PlayerTribe.messageDefendersAttacking>
+  <PlayerTribe.pawnSingular>племінник</PlayerTribe.pawnSingular>
+  <PlayerTribe.pawnsPlural>племінники</PlayerTribe.pawnsPlural>
+</LanguageData>
