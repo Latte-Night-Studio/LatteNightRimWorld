@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MedicalAssistant12.description>[PAWN_nameDef] народився(-лася) під час катастрофічної війни, у якій обидві сторони застосовували запалювальну зброю. [PAWN_pronoun] ріс(-ла), допомагаючи [PAWN_possessive] батькам в лазареті й лікуючи нескінченний потік жахливих опіків із полів бою. [PAWN_pronoun] на все життя зберіг(-ла) страх перед вогнем.</MedicalAssistant12.description>
+  <MedicalAssistant12.title>медичний помічник</MedicalAssistant12.title>
+  <MedicalAssistant12.titleFemale>медична помічниця</MedicalAssistant12.titleFemale>
+  <MedicalAssistant12.titleShort>медик</MedicalAssistant12.titleShort>
+  <MedicalAssistant12.titleShortFemale>медикиня</MedicalAssistant12.titleShortFemale>
+  <MusicalKid86.description>У дитинстві [PAWN_nameDef] мав(-ла) талант до гри на музичних інструментах і співу. [PAWN_pronoun] отримував(-ла) фахове навчання й любив(-ла) виступати на сольних концертах і в концертних залах, хоч щедрі похвали, які [PAWN_pronoun] отримував(-ла), зробили [PAWN_objective] трохи самозакоханим(-ою).</MusicalKid86.description>
+  <MusicalKid86.title>музичне дитя</MusicalKid86.title>
+  <MusicalKid86.titleFemale>музична дитина</MusicalKid86.titleFemale>
+  <MusicalKid86.titleShort>музикант</MusicalKid86.titleShort>
+  <MusicalKid86.titleShortFemale>музикантка</MusicalKid86.titleShortFemale>
+  <Mute34.description>На [PAWN_nameDef] сильно вплинула травматична подія в ранньому [PAWN_possessive] житті. Багато років [PAWN_pronoun] відмовлявся(-лася) говорити з людьми, натомість воліючи гратися з численними домашніми улюбленцями [PAWN_possessive] родини.</Mute34.description>
+  <Mute34.title>німий</Mute34.title>
+  <Mute34.titleShort>німий</Mute34.titleShort>
+  <OrganFarm67.description>[PAWN_nameDef] виріс(-ла) на нелегальній підпільній фермі органів. [PAWN_possessive] тіло використовували для вирощування органічних імплантів для поранених найманців. Хоч [PAWN_possessive] виховання залишило [PAWN_objective] зламаним(-ою), воно також дало [PAWN_objective] унікальне розуміння біології людини.</OrganFarm67.description>
+  <OrganFarm67.title>ферма органів</OrganFarm67.title>
+  <OrganFarm67.titleShort>ферма органів</OrganFarm67.titleShort>
+  <OrganFarm67.titleShortFemale>ферма органів</OrganFarm67.titleShortFemale>
+  <Pyromaniac18.description>З раннього віку [PAWN_nameDef] мав(-ла) нездорову схильність до вогню. [PAWN_pronoun] підпалював(-ла) сміттєві купи й [PAWN_pronoun] ставав(-ла) таким(-ою) зачарованим(-ою) полум'ям, що неуважно обпікав(-ла) [PAWN_objective].\n\nОдного дня, граючись із сірниками, [PAWN_pronoun] необережно спалив(-ла) [PAWN_possessive] дім.</Pyromaniac18.description>
+  <Pyromaniac18.title>піроман</Pyromaniac18.title>
+  <Pyromaniac18.titleFemale>піроманка</Pyromaniac18.titleFemale>
+  <Pyromaniac18.titleShort>піро</Pyromaniac18.titleShort>
+  <Pyromaniac18.titleShortFemale>піро</Pyromaniac18.titleShortFemale>
+  <ShopKid36.description>Мати [PAWN_nameDef] часто хворіла, і [PAWN_objective] доводилося керувати крамницею, яка була їхнім єдиним джерелом доходу. [PAWN_pronoun] трохи дізнався(-лася) про екзотичні артефакти, які [PAWN_pronoun] продавав(-ла), і багато — про мистецтво укладання угод.</ShopKid36.description>
+  <ShopKid36.title>дитя крамниці</ShopKid36.title>
+  <ShopKid36.titleFemale>дитина крамниці</ShopKid36.titleFemale>
+  <ShopKid36.titleShort>крамарчук</ShopKid36.titleShort>
+  <ShopKid36.titleShortFemale>крамарка</ShopKid36.titleShortFemale>
+  <SicklyChild55.description>У дитинстві [PAWN_nameDef] хворів(-ла) на рідкісну хворобу. На карантині в лікарні [PAWN_pronoun] мав(-ла) мінімум спілкування й мало фізичних навантажень. Однак у стерильному лікарняному середовищі [PAWN_pronoun] дуже добре ознайомився(-лася) з наукою й медициною.</SicklyChild55.description>
+  <SicklyChild55.title>хворобливе дитя</SicklyChild55.title>
+  <SicklyChild55.titleShort>пацієнт</SicklyChild55.titleShort>
+  <SicklyChild55.titleShortFemale>пацієнтка</SicklyChild55.titleShortFemale>
+  <StoryWriter67.description>У дитинстві [PAWN_nameDef] був(-ла) затятим(-ою) книголюбом(-кою). [PAWN_pronoun] проводив(-ла) цілі дні в [PAWN_possessive] місцевій бібліотеці, уткнувшись [PAWN_possessive] носом у книжку. Коли скорочення бюджету змусило бібліотеку закритися, [PAWN_nameDef] був(-ла) убитий(-а) горем. [PAWN_pronoun] вирішив(-ла) заповнити прогалину, писавши [PAWN_possessive] власні історії.</StoryWriter67.description>
+  <StoryWriter67.title>письменник історій</StoryWriter67.title>
+  <StoryWriter67.titleFemale>письменниця історій</StoryWriter67.titleFemale>
+  <StoryWriter67.titleShort>письменник</StoryWriter67.titleShort>
+  <StoryWriter67.titleShortFemale>письменниця</StoryWriter67.titleShortFemale>
+  <VatgrownSoldier8.description>[PAWN_nameDef] був(-ла) створений(-а) не як людина, а як знаряддя знищення. Вирощений(-а) в установі з виробництва біологічної зброї й навчений(-а) бою під час [PAWN_possessive] прискореного росту, [PAWN_nameDef] досі має схильність до всіх видів бою й відразу до людського контакту.</VatgrownSoldier8.description>
+  <VatgrownSoldier8.title>вирощений у чаші солдат</VatgrownSoldier8.title>
+  <VatgrownSoldier8.titleFemale>вирощена в чаші солдатка</VatgrownSoldier8.titleFemale>
+  <VatgrownSoldier8.titleShort>чашник</VatgrownSoldier8.titleShort>
+  <VatgrownSoldier8.titleShortFemale>чашниця</VatgrownSoldier8.titleShortFemale>
+  <WarRefugee51.description>Коли [PAWN_pronoun] був(-ла) немовлям, у [PAWN_nameDef] на батьківщині спалахнула війна. [PAWN_possessive] батьки втекли разом із [PAWN_objective], шукаючи безпеки, де могли знайти. Найраніші спогади [PAWN_nameDef] — про те, як його/її вчили захищати [PAWN_objective].\n\nНасильство й руйнування, які [PAWN_pronoun] бачив(-ла), залишили [PAWN_objective] скаліченим(-ою) на все життя.</WarRefugee51.description>
+  <WarRefugee51.title>біженець війни</WarRefugee51.title>
+  <WarRefugee51.titleFemale>біженка війни</WarRefugee51.titleFemale>
+  <WarRefugee51.titleShort>біженець</WarRefugee51.titleShort>
+  <WarRefugee51.titleShortFemale>біженка</WarRefugee51.titleShortFemale>
+  <Castaway57.description>[PAWN_nameDef] був(-ла) єдиним(-ою) вцілілим(-ою) після катастрофи корабля на безлюдному світі тварин. Багато років до [PAWN_possessive] порятунку [PAWN_pronoun] перебивався(-лася) тим, що [PAWN_pronoun] міг(-ла) знайти.\n\n[PAWN_possessive] навички виживання стали загостреними, але тривалий час наодинці сильно притупив [PAWN_possessive] уміння спілкуватися.</Castaway57.description>
+  <Castaway57.title>потопаючий</Castaway57.title>
+  <Castaway57.titleShort>потопаючий</Castaway57.titleShort>
+  <CaveworldIlluminator95.description>Серед жителів тунелів тих, чий зір такий самий гострий, як у [PAWN_nameDef], шанують як мудреців. [PAWN_pronoun] зазвичай ішов(-шла) попереду, позначаючи місця для копання біолюмінесцентним грибом і попереджаючи інших про наближення небезпеки.</CaveworldIlluminator95.description>
+  <CaveworldIlluminator95.title>освітлювач печерного світу</CaveworldIlluminator95.title>
+  <CaveworldIlluminator95.titleFemale>освітлювачка печерного світу</CaveworldIlluminator95.titleFemale>
+  <CaveworldIlluminator95.titleShort>освітлювач</CaveworldIlluminator95.titleShort>
+  <CaveworldIlluminator95.titleShortFemale>освітлювачка</CaveworldIlluminator95.titleShortFemale>
+  <ColonySettler53.description>[PAWN_nameDef] був(-ла) поселенцем(-кою) на новому світі-колонії.\n\nТаке життя вимагає бути майстром на всі руки в базових практичних справах.</ColonySettler53.description>
+  <ColonySettler53.title>поселенець колонії</ColonySettler53.title>
+  <ColonySettler53.titleFemale>поселенка колонії</ColonySettler53.titleFemale>
+  <ColonySettler53.titleShort>поселенець</ColonySettler53.titleShort>
+  <ColonySettler53.titleShortFemale>поселенка</ColonySettler53.titleShortFemale>
+  <DeepSpaceMiner3.description>[PAWN_nameDef] виконував(-ла) брудну й пітну роботу, витягаючи метал з астероїдів на глибококосмічній видобувній установці. [PAWN_pronoun] щодня застосовував(-ла) [PAWN_possessive] практичні промислові навички — і мав(-ла) непоганий удар у бійці в барі.</DeepSpaceMiner3.description>
+  <DeepSpaceMiner3.title>глибококосмічний гірник</DeepSpaceMiner3.title>
+  <DeepSpaceMiner3.titleShort>гірник</DeepSpaceMiner3.titleShort>
+  <FactoryWorker58.description>[PAWN_nameDef] виконував(-ла) чорну, некваліфіковану роботу на промисловій фабриці. [PAWN_possessive] робота також включала догляд за мулами й кіньми, які перевозили товари.</FactoryWorker58.description>
+  <FactoryWorker58.title>фабричний робітник</FactoryWorker58.title>
+  <FactoryWorker58.titleFemale>фабрична робітниця</FactoryWorker58.titleFemale>
+  <FactoryWorker58.titleShort>робітник</FactoryWorker58.titleShort>
+  <FactoryWorker58.titleShortFemale>робітниця</FactoryWorker58.titleShortFemale>
+  <HumanComputer83.description>[PAWN_nameDef] виявився(-лася) наділеним(-ою) чудовою пам'яттю й даром виконувати складні обчислення в [PAWN_possessive] голові. Диктатор промислового світу вирішив найняти [PAWN_nameDef], щоб слідкувати за фінансами й витратами [PAWN_possessive] держави.</HumanComputer83.description>
+  <HumanComputer83.title>людина-комп'ютер</HumanComputer83.title>
+  <HumanComputer83.titleShort>комп'ютер</HumanComputer83.titleShort>
+  <JoywireArtist8.description>[PAWN_nameDef] працював(-ла) в міській лабораторії, розробляючи передове програмне забезпечення джой-дротів для максимізації задоволення користувачів.\n\nКоли місцева влада ввела жорсткі обмеження на виробництво джой-дротів, [PAWN_pronoun] почав(-ла) продавати [PAWN_possessive] продукцію на чорному ринку.</JoywireArtist8.description>
+  <JoywireArtist8.title>творець джой-дротів</JoywireArtist8.title>
+  <JoywireArtist8.titleFemale>твориця джой-дротів</JoywireArtist8.titleFemale>
+  <JoywireArtist8.titleShort>дротяр</JoywireArtist8.titleShort>
+  <MafiaBoss17.description>[PAWN_nameDef] був(-ла) високопосадовим(-ою) членом(-кинею) мафіозного синдикату міського світу.\n\n[PAWN_pronoun] давав(-ла) хабарі чиновникам, підтримував(-ла) відданість [PAWN_possessive] підлеглих і вибивав(-ла) прострочені платежі — будь-якими засобами.</MafiaBoss17.description>
+  <MafiaBoss17.title>мафіозний бос</MafiaBoss17.title>
+  <MafiaBoss17.titleShort>бос</MafiaBoss17.titleShort>
+  <PsychiatricPatient94.description>[PAWN_nameDef] провів(-ла) більшу частину [PAWN_possessive] дорослого життя в психіатричній лікарні. [PAWN_possessive] промисловий рідний світ погано розумів психічні хвороби, і [PAWN_pronoun] мав(-ла) ставлення радше як до тварини, ніж до людини.\n\nХоч [PAWN_pronoun] зрештою одужав(-ла) й був(-ла) випущений(-а), [PAWN_possessive] досвід притупив багато [PAWN_possessive] базових життєвих навичок.</PsychiatricPatient94.description>
+  <PsychiatricPatient94.title>психіатричний пацієнт</PsychiatricPatient94.title>
+  <PsychiatricPatient94.titleFemale>психіатрична пацієнтка</PsychiatricPatient94.titleFemale>
+  <PsychiatricPatient94.titleShort>пацієнт</PsychiatricPatient94.titleShort>
+  <PsychiatricPatient94.titleShortFemale>пацієнтка</PsychiatricPatient94.titleShortFemale>
+  <Sheriff52.description>[PAWN_nameDef] був(-ла) правоохоронцем(-ицею) в ізольованому промисловому містечку. [PAWN_pronoun] займався(-лася) дрібними злочинами, вирішенням суперечок і подеколи п'яними перестрілками в салуні.</Sheriff52.description>
+  <Sheriff52.title>шериф</Sheriff52.title>
+  <Sheriff52.titleShort>шериф</Sheriff52.titleShort>
+  <SpaceTactician28.description>[PAWN_nameDef] вступив(-ла) до космічного флоту в нестабільній системі, охопленій масштабними міжпланетними війнами. [PAWN_pronoun] виявився(-лася) гострим(-ою) розумом у бою й став(-ла) вправним(-ою) у керуванні бойовими підрозділами з великим успіхом.</SpaceTactician28.description>
+  <SpaceTactician28.title>космічний тактик</SpaceTactician28.title>
+  <SpaceTactician28.titleShort>тактик</SpaceTactician28.titleShort>
+  <StarshipJanitor33.description>Поки інші пасажири проводять роки між зоряними системами в саркофагах кріосну, [PAWN_nameDef] мусив(-ла) періодично прокидатися, щоб проводити огляди, перевіряти навігаційні системи й мастити механоїдів.</StarshipJanitor33.description>
+  <StarshipJanitor33.title>прибиральник зорельота</StarshipJanitor33.title>
+  <StarshipJanitor33.titleFemale>прибиральниця зорельота</StarshipJanitor33.titleFemale>
+  <StarshipJanitor33.titleShort>прибиральник</StarshipJanitor33.titleShort>
+  <StarshipJanitor33.titleShortFemale>прибиральниця</StarshipJanitor33.titleShortFemale>
+  <Taxonomist0.description>[PAWN_nameDef] подорожував(-ла) між зоряними системами, вивчаючи й класифікуючи рослинний і тваринний світ, який [PAWN_pronoun] знаходив(-ла), сподіваючись створити повний каталог.</Taxonomist0.description>
+  <Taxonomist0.title>таксономіст</Taxonomist0.title>
+  <Taxonomist0.titleFemale>таксономістка</Taxonomist0.titleFemale>
+  <Taxonomist0.titleShort>таксономіст</Taxonomist0.titleShort>
+  <Taxonomist0.titleShortFemale>таксономістка</Taxonomist0.titleShortFemale>
+  <UrbworldDrone32.description>[PAWN_nameDef] працював(-ла) бездумним(-ою) будівельним дроном у величезному міському світі. Хоч нині [PAWN_pronoun] вільний(-а) від жорстоких соціальних експериментів, яких [PAWN_pronoun] зазнавав(-ла), [PAWN_pronoun] і досі не здатний(-а) до творчого мислення й лідерства.</UrbworldDrone32.description>
+  <UrbworldDrone32.title>дрон міського світу</UrbworldDrone32.title>
+  <UrbworldDrone32.titleShort>дрон</UrbworldDrone32.titleShort>
+  <UrbworldEntrepreneur14.description>У міських світах більшість потерпає. Але хтось мусить керувати корпораціями.\n\n[PAWN_nameDef] опанував(-ла) навички торгівлі — підмазування рук і технічний аналіз. [PAWN_pronoun] — соціоінтелектуальна машина.</UrbworldEntrepreneur14.description>
+  <UrbworldEntrepreneur14.title>підприємець міського світу</UrbworldEntrepreneur14.title>
+  <UrbworldEntrepreneur14.titleFemale>підприємиця міського світу</UrbworldEntrepreneur14.titleFemale>
+  <UrbworldEntrepreneur14.titleShort>підприємець</UrbworldEntrepreneur14.titleShort>
+  <UrbworldRebel56.description>Більшість людей на світі [PAWN_nameDef] відмовилися від індивідуальності й об'єдналися в онлайн-колективний розум. [PAWN_nameDef] приєднався(-лася) до повстанської фракції, яка цілковито відкидала технології.</UrbworldRebel56.description>
+  <UrbworldRebel56.title>повстанець міського світу</UrbworldRebel56.title>
+  <UrbworldRebel56.titleFemale>повстанка міського світу</UrbworldRebel56.titleFemale>
+  <UrbworldRebel56.titleShort>повстанець</UrbworldRebel56.titleShort>
+  <UrbworldRebel56.titleShortFemale>повстанка</UrbworldRebel56.titleShortFemale>
+  <ApocalypseSurvivor23.description>[PAWN_nameDef] народився(-лася) в час смути на [PAWN_possessive] рідному світі, коли зміна клімату загрожувала масовим голодом і повенями. Коли [PAWN_pronoun] ріс(-ла), становище погіршувалося — мільярди гинули, а мирні держави поринали в анархію. [PAWN_nameDef] і [PAWN_possessive] батьки робили все, що мусили, аби вижити.</ApocalypseSurvivor23.description>
+  <ApocalypseSurvivor23.title>вцілілий в апокаліпсисі</ApocalypseSurvivor23.title>
+  <ApocalypseSurvivor23.titleShort>вцілілий</ApocalypseSurvivor23.titleShort>
+  <ApocalypseSurvivor23.titleShortFemale>вціліла</ApocalypseSurvivor23.titleShortFemale>
+  <CaveworldTender26.description>[PAWN_nameDef] виріс(-ла) в печерному комплексі глибоко під поверхнею негостинного світу. [PAWN_pronoun] разом з іншими дітьми працював(-ла), доглядаючи грибні посіви племені.</CaveworldTender26.description>
+  <CaveworldTender26.title>доглядач печерного світу</CaveworldTender26.title>
+  <CaveworldTender26.titleFemale>доглядачка печерного світу</CaveworldTender26.titleFemale>
+  <CaveworldTender26.titleShort>печерне дитя</CaveworldTender26.titleShort>
+  <CaveworldTunneler48.description>[PAWN_nameDef] працював(-ла) копачем у величезному підземному печерному комплексі.\n\n[PAWN_pronoun] знає камінь так добре, що [PAWN_pronoun] майже може орієнтуватися в печерах за запахом.</CaveworldTunneler48.description>
+  <CaveworldTunneler48.title>прохідник печерного світу</CaveworldTunneler48.title>
+  <CaveworldTunneler48.titleFemale>прохідниця печерного світу</CaveworldTunneler48.titleFemale>
+  <CaveworldTunneler48.titleShort>прохідник</CaveworldTunneler48.titleShort>
+  <CaveworldTunneler48.titleShortFemale>прохідниця</CaveworldTunneler48.titleShortFemale>
+  <IndustrialOrphan13.description>[PAWN_nameDef] ніколи не знав(-ла) [PAWN_possessive] батьків. [PAWN_possessive] найраніші спогади — про виснажливу працю в копальнях і робітних будинках [PAWN_possessive] промислового світу.\n\nЧерез це [PAWN_pronoun] ніколи не отримував(-ла) належної освіти.</IndustrialOrphan13.description>
+  <IndustrialOrphan13.title>промислове сирота</IndustrialOrphan13.title>
+  <IndustrialOrphan13.titleShort>сирота</IndustrialOrphan13.titleShort>
+  <Scout44.description>Народжений(-а) від адміністраторів колонії на крайсвіті, [PAWN_nameDef] був(-ла) зачислений(-а) в молодіжну програму, що навчала військової розвідки.\n\n[PAWN_pronoun] навчився(-лася) виживати в дикій природі, коритися й не ставити запитань.</Scout44.description>
+  <Scout44.title>розвідник</Scout44.title>
+  <Scout44.titleFemale>розвідниця</Scout44.titleFemale>
+  <Scout44.titleShort>розвідник</Scout44.titleShort>
+  <Scout44.titleShortFemale>розвідниця</Scout44.titleShortFemale>
+  <ShelterChild50.description>[PAWN_nameDef] виріс(-ла) в укритті глибоко під токсичним світом. [PAWN_pronoun] отримав(-ла) всебічну освіту, але не мав(-ла) можливості займатися фізичною працею.</ShelterChild50.description>
+  <ShelterChild50.title>дитя укриття</ShelterChild50.title>
+  <ShelterChild50.titleShort>укриттянець</ShelterChild50.titleShort>
+  <TestSubject15.description>У найкорумпованіших міських світах науковці без моральних орієнтирів чинять невимовні звірства в ім'я досліджень. [PAWN_nameDef] з народження тримали наодинці в закритій установі й піддавали різноманітним поведінковим експериментам, щоб перетворити [PAWN_objective] на досконалого суперсолдата.</TestSubject15.description>
+  <TestSubject15.title>досліджуваний</TestSubject15.title>
+  <TestSubject15.titleFemale>досліджувана</TestSubject15.titleFemale>
+  <TestSubject15.titleShort>піддослідний</TestSubject15.titleShort>
+  <TestSubject15.titleShortFemale>піддослідна</TestSubject15.titleShortFemale>
+  <UrbworldUrchin61.description>Міські світи — давні й глибокі індустріальні ландшафти, сповнені людства й отрути. [PAWN_nameDef] виріс(-ла) в темних, нікому не потрібних закутках такого місця. [PAWN_pronoun] мусив(-ла) битися за кожну крихту їжі.</UrbworldUrchin61.description>
+  <UrbworldUrchin61.title>вуличне дитя міського світу</UrbworldUrchin61.title>
+  <UrbworldUrchin61.titleShort>вуличник</UrbworldUrchin61.titleShort>
+  <WreckageExplorer93.description>[PAWN_nameDef] мусив(-ла) доглядати [PAWN_possessive] родинні стада, але часто ухилявся(-лася) від [PAWN_possessive] обов'язків, щоб досліджувати розкидані по планеті уламки бойових кораблів.</WreckageExplorer93.description>
+  <WreckageExplorer93.title>дослідник уламків</WreckageExplorer93.title>
+  <WreckageExplorer93.titleFemale>дослідниця уламків</WreckageExplorer93.titleFemale>
+  <WreckageExplorer93.titleShort>дослідник</WreckageExplorer93.titleShort>
+  <WreckageExplorer93.titleShortFemale>дослідниця</WreckageExplorer93.titleShortFemale>
+  <Hermit82.description>Виснажений(-а) тиском соціальної взаємодії, [PAWN_nameDef] залишив(-ла) [PAWN_possessive] переповнене місто, щоб жити простим життям у дикій природі. Там [PAWN_pronoun] проводив(-ла) [PAWN_possessive] дні наодинці, доглядаючи [PAWN_possessive] сад і виготовляючи прості інструменти, які [PAWN_pronoun] потребував(-ла) для виживання.</Hermit82.description>
+  <Hermit82.title>відлюдник</Hermit82.title>
+  <Hermit82.titleFemale>відлюдниця</Hermit82.titleFemale>
+  <Hermit82.titleShort>відлюдник</Hermit82.titleShort>
+  <Hermit82.titleShortFemale>відлюдниця</Hermit82.titleShortFemale>
+  <Assassin20.description>[PAWN_nameDef] був(-ла) професійним(-ою) убивцею. [PAWN_pronoun] був(-ла) холодним(-ою) й розважливим(-ою) та добре заробляв(-ла). У цьому бізнесі цілковита відсутність емпатії була перевагою.</Assassin20.description>
+  <Assassin20.title>убивця</Assassin20.title>
+  <Assassin20.titleFemale>убивця</Assassin20.titleFemale>
+  <Assassin20.titleShort>убивця</Assassin20.titleShort>
+  <Gigolo30.description>[PAWN_nameDef] використовували для [PAWN_possessive] тіла сотні клієнтів у борделях на кількох планетах. [PAWN_pronoun] набув(-ла) деяких душевних шрамів і особливого роду вуличної кмітливості.</Gigolo30.description>
+  <Gigolo30.title>жіголо</Gigolo30.title>
+  <Gigolo30.titleFemale>жіголо</Gigolo30.titleFemale>
+  <Gigolo30.titleShort>куртизан</Gigolo30.titleShort>
+  <Gigolo30.titleShortFemale>куртизанка</Gigolo30.titleShortFemale>
+  <IllegalShipwright76.description>Є закон, який забороняє ставити ґра́зери теравотного діапазону на вантажну баржу. Особливо якщо ховати їх під чимось, що скидається на супутникову антену, для кращого потенціалу засідки. Однак [PAWN_nameDef] виявив(-ла), що на цьому можна добре заробити серед тих, кому байдуже до цих законів.</IllegalShipwright76.description>
+  <IllegalShipwright76.title>нелегальний корабел</IllegalShipwright76.title>
+  <IllegalShipwright76.titleShort>корабел</IllegalShipwright76.titleShort>
+  <PitBrawler76.description>[PAWN_nameDef] був(-ла) дев'ятирічним(-ою), коли [PAWN_pronoun] вступив(-ла) у [PAWN_possessive] першу бійку. [PAWN_pronoun] переміг(-ла), але важливішою була насолода [PAWN_possessive] публіки. Бої в ямах виявилися прибутковою кар'єрою для тих, хто міг їх пережити. І навіть здебільшого легальною.</PitBrawler76.description>
+  <PitBrawler76.title>ямний боєць</PitBrawler76.title>
+  <PitBrawler76.titleFemale>ямна бійчиня</PitBrawler76.titleFemale>
+  <PitBrawler76.titleShort>бійчиня</PitBrawler76.titleShort>
+  <SpaceMarine16.description>[PAWN_nameDef] був(-ла) воїном(-кою) в імперському флоті. [PAWN_possessive] завданням було пробиватися на ворожі зорельоти, перестріляти екіпаж і захоплювати корабель цілим. І [PAWN_pronoun] добре з цим справлявся(-лася).</SpaceMarine16.description>
+  <SpaceMarine16.title>космодесантник</SpaceMarine16.title>
+  <SpaceMarine16.titleFemale>космодесантниця</SpaceMarine16.titleFemale>
+  <SpaceMarine16.titleShort>десантник</SpaceMarine16.titleShort>
+  <SpaceMarine16.titleShortFemale>десантниця</SpaceMarine16.titleShortFemale>
+  <SpacePirate55.description>Піратство з'являється всюди, де уряди слабкі, а суспільство розпорошене. [PAWN_nameDef] був(-ла) частиною цієї давньої складової людського буття, вимагаючи данину й розбиваючи мирні торгові кораблі заради наживи.</SpacePirate55.description>
+  <SpacePirate55.title>космічний пірат</SpacePirate55.title>
+  <SpacePirate55.titleFemale>космічна піратка</SpacePirate55.titleFemale>
+  <SpacePirate55.titleShort>пірат</SpacePirate55.titleShort>
+  <SpacePirate55.titleShortFemale>піратка</SpacePirate55.titleShortFemale>
+  <AceFighterPilot54.description>[PAWN_nameDef] закінчив(-ла) Зоряну академію з відзнакою й уславив(-ла) [PAWN_objective] як ас-винищувач у трьох кампаніях проти технологічно вищих агресивних культур.\n\nОднак після одного запеклого бою [PAWN_pronoun] опинив(-ла) [PAWN_objective] в безвиході, а [PAWN_possessive] корабель-носій було знищено. Не маючи куди йти, [PAWN_pronoun] сів(-ла) у [PAWN_possessive] рятувальну капсулу й почав(-ла) молитися.</AceFighterPilot54.description>
+  <AceFighterPilot54.title>ас-винищувач</AceFighterPilot54.title>
+  <AceFighterPilot54.titleShort>ас</AceFighterPilot54.titleShort>
+  <AcolyteOfStars6.description>Вічний(-а) мрійник(-ця), [PAWN_nameDef] мандрував(-ла) всесвітом, шукаючи те, що, як [PAWN_pronoun] відчував(-ла), кликало до нього/неї.\n\n[PAWN_pronoun] ставав(-ла) дедалі біднішим(-ою), але використовував(-ла) всі можливі засоби, щоб іти далі.</AcolyteOfStars6.description>
+  <AcolyteOfStars6.title>послушник зірок</AcolyteOfStars6.title>
+  <AcolyteOfStars6.titleFemale>послушниця зірок</AcolyteOfStars6.titleFemale>
+  <AcolyteOfStars6.titleShort>жрець</AcolyteOfStars6.titleShort>
+  <AcolyteOfStars6.titleShortFemale>жриця</AcolyteOfStars6.titleShortFemale>
+  <AddictionCounsel60.description>Одужавши від залежності від джой-дротів, [PAWN_nameDef] обрав(-ла) ненасильницький спосіб життя й поклявся(-лася) допомагати іншим.\n\nПодорожуючи між громадами, [PAWN_pronoun] використовував(-ла) медицину, мистецтво й ремесла, щоб допомагати тим, хто боровся з власними залежностями.</AddictionCounsel60.description>
+  <AddictionCounsel60.title>консультант</AddictionCounsel60.title>
+  <AddictionCounsel60.titleFemale>консультантка</AddictionCounsel60.titleFemale>
+  <AddictionCounsel60.titleShort>консультант</AddictionCounsel60.titleShort>
+  <AddictionCounsel60.titleShortFemale>консультантка</AddictionCounsel60.titleShortFemale>
+  <Adventurer19.description>Спрага пригод [PAWN_nameDef] повела [PAWN_objective] на багато планет. [PAWN_pronoun] відвідував(-ла) найяскравіші сяйносвіти й найтемніші спустошені війною токсичні планети у [PAWN_possessive] пошуках новизни й азарту.\n\n[PAWN_pronoun] працював(-ла) якомога менше, часто переступаючи межі етики, щоб швидко заробити. З усіх робіт [PAWN_pronoun] найбільше ненавидів(-ла) готування.</Adventurer19.description>
+  <Adventurer19.title>шукач пригод</Adventurer19.title>
+  <Adventurer19.titleFemale>шукачка пригод</Adventurer19.titleFemale>
+  <Adventurer19.titleShort>шукач пригод</Adventurer19.titleShort>
+  <Adventurer19.titleShortFemale>шукачка пригод</Adventurer19.titleShortFemale>
+  <AdventurousWeirdo55.description>Творча, але дивна людина, [PAWN_nameDef] присвятив(-ла) [PAWN_possessive] життя двом [PAWN_possessive] пристрастям — середньовічній історії світу й високим технологіям.\n\n[PAWN_pronoun] був(-ла) зачарований(-а) ідеєю стати «небесним лицарем» з блискучими обладунками й гігантським мечем.</AdventurousWeirdo55.description>
+  <AdventurousWeirdo55.title>пригодницький дивак</AdventurousWeirdo55.title>
+  <AdventurousWeirdo55.titleFemale>пригодницька дивачка</AdventurousWeirdo55.titleFemale>
+  <AdventurousWeirdo55.titleShort>дивак</AdventurousWeirdo55.titleShort>
+  <AdventurousWeirdo55.titleShortFemale>дивачка</AdventurousWeirdo55.titleShortFemale>
+  <AerospaceEngineer44.description>[PAWN_nameDef] був(-ла) інженером(-кою), відповідальним(-ою) за виробництво літаків і космічних кораблів. [PAWN_pronoun] зосереджувався(-лася) на вдосконаленні виробничих ліній і був(-ла) відомий(-а) [PAWN_possessive] майстерністю в технічних і дослідницьких питаннях.</AerospaceEngineer44.description>
+  <AerospaceEngineer44.title>аерокосмічний інженер</AerospaceEngineer44.title>
+  <AerospaceEngineer44.titleFemale>аерокосмічна інженерка</AerospaceEngineer44.titleFemale>
+  <AerospaceEngineer44.titleShort>інженер</AerospaceEngineer44.titleShort>
+  <AerospaceEngineer44.titleShortFemale>інженерка</AerospaceEngineer44.titleShortFemale>
+  <AIProgrammer22.description>[PAWN_nameDef] записався(-лася) до робототехнічного підрозділу війська, розробляючи розумніший бойовий ШІ.\n\nВесь час, поки [PAWN_pronoun] був(-ла) там, [PAWN_pronoun] не говорив(-ла) з жодною іншою людиною. [PAWN_pronoun] проводив(-ла) весь [PAWN_possessive] час у бесідах із ШІ, який [PAWN_pronoun] розробляв(-ла).</AIProgrammer22.description>
+  <AIProgrammer22.title>програміст ШІ</AIProgrammer22.title>
+  <AIProgrammer22.titleFemale>програмістка ШІ</AIProgrammer22.titleFemale>
+  <AIProgrammer22.titleShort>програміст</AIProgrammer22.titleShort>
+  <AIProgrammer22.titleShortFemale>програмістка</AIProgrammer22.titleShortFemale>
+  <AIResearcher94.description>[PAWN_nameDef] був(-ла) відомим(-ою) дослідником(-цею) у галузі штучного інтелекту, робототехніки та інтерактивної голографії. [PAWN_possessive] дружба зі штучними розумами, яких [PAWN_pronoun] створював(-ла), дала [PAWN_objective] впевненість у спілкуванні з реальними людьми, і [PAWN_pronoun] невдовзі досяг(-ла) успіху в особистій комунікації.</AIResearcher94.description>
+  <AIResearcher94.title>дослідник ШІ</AIResearcher94.title>
+  <AIResearcher94.titleFemale>дослідниця ШІ</AIResearcher94.titleFemale>
+  <AIResearcher94.titleShort>дослідник</AIResearcher94.titleShort>
+  <AIResearcher94.titleShortFemale>дослідниця</AIResearcher94.titleShortFemale>
+  <AlcoholicTrucker93.description>[PAWN_nameDef] був(-ла) космічним далекобійником(-цею) на службі в Arcknight Industries, коли [PAWN_pronoun] убив(-ла) [PAWN_possessive] дружину й доньку в аварії.\n\n[PAWN_possessive] тіло відремонтували експериментальною наногенетичною терапією. Тепер [PAWN_possessive] м'язи безперервно регенерують і тверднуть, і кожен рух знову розриває тканину. [PAWN_pronoun] терпить біль мовчки.</AlcoholicTrucker93.description>
+  <AlcoholicTrucker93.title>далекобійник-алкоголік</AlcoholicTrucker93.title>
+  <AlcoholicTrucker93.titleFemale>далекобійниця-алкоголічка</AlcoholicTrucker93.titleFemale>
+  <AlcoholicTrucker93.titleShort>алкоголік</AlcoholicTrucker93.titleShort>
+  <AlcoholicTrucker93.titleShortFemale>алкоголічка</AlcoholicTrucker93.titleShortFemale>
+  <AnarchistRebel77.description>Покинутий(-а) під час спецоперації, [PAWN_nameDef] поклявся(-лася) помститися державі. [PAWN_pronoun] сформував(-ла) анархістську групу, віддану поваленню урядів ядросвітів.\n\nПісля надто багатьох близьких провалів і надто малої кількості успіхів [PAWN_nameDef] утік(-ла) на зовнішній край.</AnarchistRebel77.description>
+  <AnarchistRebel77.title>анархіст-повстанець</AnarchistRebel77.title>
+  <AnarchistRebel77.titleFemale>анархістка-повстанка</AnarchistRebel77.titleFemale>
+  <AnarchistRebel77.titleShort>анархіст</AnarchistRebel77.titleShort>
+  <AnarchistRebel77.titleShortFemale>анархістка</AnarchistRebel77.titleShortFemale>
+  <Archaeologist85.description>[PAWN_pronoun] був(-ла) замкнений(-а) в неяскравому житті. Одного дня [PAWN_pronoun] стрибнув(-ла) на корабель, щоб вивчати археологію й побачити всесвіт.\n\n[PAWN_pronoun] навчився(-лася) виживати. [PAWN_pronoun] також дізнався(-лася) про людей — хоч [PAWN_pronoun] краще розумів(-ла) мертвих, ніж живих.</Archaeologist85.description>
+  <Archaeologist85.title>археолог</Archaeologist85.title>
+  <Archaeologist85.titleFemale>археологиня</Archaeologist85.titleFemale>
+  <Archaeologist85.titleShort>дослідник</Archaeologist85.titleShort>
+  <Archaeologist85.titleShortFemale>дослідниця</Archaeologist85.titleShortFemale>
+  <ArchotechSpy75.description>[PAWN_nameDef] досліджував(-ла) архотехнічні інтелекти.\n\nВивчаючи з орбіти таємничий архотехнологічний об'єкт, [PAWN_pronoun] переконався(-лася), що той спілкується безпосередньо з [PAWN_objective]. Зрештою [PAWN_possessive] колеги застали [PAWN_objective] за передаванням таємної інформації, спрямованої до темної сфери, і його/її змусили тікати.</ArchotechSpy75.description>
+  <ArchotechSpy75.title>дослідник архотеху</ArchotechSpy75.title>
+  <ArchotechSpy75.titleFemale>дослідниця архотеху</ArchotechSpy75.titleFemale>
+  <ArchotechSpy75.titleShort>дослідник</ArchotechSpy75.titleShort>
+  <ArchotechSpy75.titleShortFemale>дослідниця</ArchotechSpy75.titleShortFemale>
+  <ArmyCook0.description>[PAWN_nameDef] вступив(-ла) до армії як робітник(-ця) і проводив(-ла) більшість [PAWN_possessive] часу за готуванням і ремонтом. Поки [PAWN_pronoun] служив(-ла) на небезпечній планеті, [PAWN_pronoun] пройшов(-ла) базову стрілецьку підготовку й курс виживання.</ArmyCook0.description>
+  <ArmyCook0.title>армійський кухар</ArmyCook0.title>
+  <ArmyCook0.titleFemale>армійська кухарка</ArmyCook0.titleFemale>
+  <ArmyCook0.titleShort>кухар</ArmyCook0.titleShort>
+  <ArmyCook0.titleShortFemale>кухарка</ArmyCook0.titleShortFemale>
+  <ArmyScientist35.description>[PAWN_nameDef] проводив(-ла) наукові дослідження для планетарної армії. [PAWN_pronoun] вивчав(-ла) бойові сценарії й проєктував(-ла) системи озброєнь, щоб допомогти вигравати бої з мінімумом метушні.</ArmyScientist35.description>
+  <ArmyScientist35.title>армійський науковець</ArmyScientist35.title>
+  <ArmyScientist35.titleFemale>армійська науковиця</ArmyScientist35.titleFemale>
+  <ArmyScientist35.titleShort>науковець</ArmyScientist35.titleShort>
+  <ArmyScientist35.titleShortFemale>науковиця</ArmyScientist35.titleShortFemale>
+  <ArmySergeant16.description>[PAWN_nameDef] служив(-ла) в армії [PAWN_possessive] країни, командуючи невеликими підрозділами як молодший офіцер.\n\n[PAWN_pronoun] чудово створював(-ла) тактично грамотні плани попри складні обставини.</ArmySergeant16.description>
+  <ArmySergeant16.title>армійський сержант</ArmySergeant16.title>
+  <ArmySergeant16.titleFemale>армійська сержантка</ArmySergeant16.titleFemale>
+  <ArmySergeant16.titleShort>сержант</ArmySergeant16.titleShort>
+  <ArmySergeant16.titleShortFemale>сержантка</ArmySergeant16.titleShortFemale>
+  <Aromatherapist80.description>[PAWN_nameDef] практикував(-ла) ароматерапію, використовуючи есенції, видобуті з вирощених удома рослин.</Aromatherapist80.description>
+  <Aromatherapist80.title>ароматерапевт</Aromatherapist80.title>
+  <Aromatherapist80.titleFemale>ароматерапевтка</Aromatherapist80.titleFemale>
+  <Aromatherapist80.titleShort>терапевт</Aromatherapist80.titleShort>
+  <Aromatherapist80.titleShortFemale>терапевтка</Aromatherapist80.titleShortFemale>
+  <ArtifactHunter48.description>[PAWN_nameDef] впав(-ла) в депресію й втратив(-ла) інтерес до життя. [PAWN_pronoun] подорожував(-ла) від планети до планети, шукаючи психічні артефакти серед руїн механоїдів у надії, що вони вилікують біль у [PAWN_possessive] душі.\n\nУпевнене натискання на спуск і ретельне планування тримали [PAWN_nameDef] живим(-ою).</ArtifactHunter48.description>
+  <ArtifactHunter48.title>мисливець за артефактами</ArtifactHunter48.title>
+  <ArtifactHunter48.titleFemale>мисливиця за артефактами</ArtifactHunter48.titleFemale>
+  <ArtifactHunter48.titleShort>артефактник</ArtifactHunter48.titleShort>
+  <ArtifactHunter48.titleShortFemale>артефактниця</ArtifactHunter48.titleShortFemale>
+  <ArtificerRampant95.description>Підживлюваний(-а) трепетом відкриттів і [PAWN_possessive] власною манією величі, [PAWN_nameDef] вирушив(-ла) винаходити нові пристрої й удосконалювати наявні, зламуючи закони та звичаї за потреби.\n\n[PAWN_pronoun] зібрав(-ла) команду, щоб збирати матеріали для [PAWN_possessive] роботи — і розбиратися зі сторонніми, які могли завадити.</ArtificerRampant95.description>
+  <ArtificerRampant95.title>буйний винахідник</ArtificerRampant95.title>
+  <ArtificerRampant95.titleFemale>буйна винахідниця</ArtificerRampant95.titleFemale>
+  <ArtificerRampant95.titleShort>винахідник</ArtificerRampant95.titleShort>
+  <ArtificerRampant95.titleShortFemale>винахідниця</ArtificerRampant95.titleShortFemale>
+  <ArtStudent79.description>Після років практики Фрея змогла вступити до мистецького університету й розвинути свої навички далі. Після випуску з гарними оцінками вона шукала роботу в мистецькій індустрії. Вона досягла певного поступу на приватних замовленнях і зуміла забезпечити собі гідне життя власним серцем.</ArtStudent79.description>
+  <ArtStudent79.title>студент-митець</ArtStudent79.title>
+  <ArtStudent79.titleShort>митець</ArtStudent79.titleShort>
+  <ArtStudent79.titleShortFemale>мисткиня</ArtStudent79.titleShortFemale>
+  <Assassin7.description>[PAWN_nameDef] спеціально готували як оперативника для високоризикових убивств. [PAWN_possessive] уміння поводитися з гвинтівкою було неперевершеним.\n\nЗрештою [PAWN_pronoun] був(-ла) зраджений(-а) [PAWN_possessive] керівництвом, коли ціль довідалася про замах і запропонувала фінансувати їхні майбутні проєкти. [PAWN_nameDef] поклявся(-лася) ніколи нікому не довіряти.</Assassin7.description>
+  <Assassin7.title>убивця</Assassin7.title>
+  <Assassin7.titleFemale>убивця</Assassin7.titleFemale>
+  <Assassin7.titleShort>убивця</Assassin7.titleShort>
+  <AWOLSoldier49.description>[PAWN_nameDef] був(-ла) піхотинцем(-кою). Коли [PAWN_pronoun] дізнався(-лася) про [PAWN_possessive] призначення на Ксенноа-Зартську війну, [PAWN_pronoun] вирішив(-ла), що [PAWN_pronoun] не хоче бути солдатом. [PAWN_pronoun] зумів(-ла) втекти на військовому космолітаку.</AWOLSoldier49.description>
+  <AWOLSoldier49.title>солдат-дезертир</AWOLSoldier49.title>
+  <AWOLSoldier49.titleShort>солдат</AWOLSoldier49.titleShort>
+  <AWOLSoldier49.titleShortFemale>солдатка</AWOLSoldier49.titleShortFemale>
+  <BanditLeader74.description>[PAWN_nameDef] піднявся(-лася) по щаблях кримінальної організації й зрештою став(-ла) ватажком однієї з найвіддаленіших банд. [PAWN_possessive] пес Рест ніколи не відходив від [PAWN_possessive] боку.</BanditLeader74.description>
+  <BanditLeader74.title>ватажок бандитів</BanditLeader74.title>
+  <BanditLeader74.titleFemale>ватажка бандитів</BanditLeader74.titleFemale>
+  <BanditLeader74.titleShort>бандит</BanditLeader74.titleShort>
+  <BanditLeader74.titleShortFemale>бандитка</BanditLeader74.titleShortFemale>
+  <BanishedSoldier85.description>[PAWN_nameDef] став(-ла) найгрізнішим(-ою) з-поміж рабів завдяки тілобудові, витрачаючи [PAWN_possessive] нечисленний вільний час на одержиме тренування [PAWN_possessive] тіла. [PAWN_possessive] зусилля зрештою принесли плоди, коли пан запропонував [PAWN_objective] роботу особистого охоронця.\n\nПізніше, коли [PAWN_pronoun] задумав(-ла) використати [PAWN_possessive] становище, щоб убити пана й звільнити рабів, [PAWN_pronoun] був(-ла) викритий(-а) й ледве врятувався(-лася) з [PAWN_possessive] життям.</BanishedSoldier85.description>
+  <BanishedSoldier85.title>вигнаний солдат</BanishedSoldier85.title>
+  <BanishedSoldier85.titleFemale>вигнана солдатка</BanishedSoldier85.titleFemale>
+  <BanishedSoldier85.titleShort>вигнанець</BanishedSoldier85.titleShort>
+  <BanishedSoldier85.titleShortFemale>вигнанка</BanishedSoldier85.titleShortFemale>
+  <BattlefieldTech52.description>[PAWN_nameDef] пройшов(-ла) вогневу підготовку, але [PAWN_possessive] робота зосереджувалася на технічній адаптації й керуванні бойовими механоїдами на полі бою.\n\n[PAWN_pronoun] розвинув(-ла) ПТСР після того, як ледве врятувався(-лася) від примітивної зажигальної бомби в пшеничному полі. Армія медично комісувала [PAWN_objective] зі служби.</BattlefieldTech52.description>
+  <BattlefieldTech52.title>бойовий технік</BattlefieldTech52.title>
+  <BattlefieldTech52.titleShort>технік</BattlefieldTech52.titleShort>
+  <BattleMechanic27.description>[PAWN_nameDef] був(-ла) одержимим(-ою) технікою найманцем(-кою) в системі ранньої ери термоядерного синтезу.\n\n[PAWN_pronoun] був(-ла) незвично одержимий(-а) збиранням потрібного спорядження й часто модифікував(-ла) [PAWN_possessive] власне обладнання оригінальними вдосконаленнями.</BattleMechanic27.description>
+  <BattleMechanic27.title>бойовий механік</BattleMechanic27.title>
+  <BattleMechanic27.titleShort>механік</BattleMechanic27.titleShort>
+  <BeastSlayer67.description>[PAWN_nameDef] подорожував(-ла) між планетами, слідуючи за новинами про напади тварин. [PAWN_pronoun] тижнями стояв(-ла) табором на планеті, вивчаючи [PAWN_possessive] здобич перед нападом. [PAWN_pronoun] найбільше любив(-ла) полювати на трумбо.\n\nВоліючи працювати наодинці, [PAWN_nameDef] насолоджувався(-лася) азартом полювання й м'ясом здобичі.</BeastSlayer67.description>
+  <BeastSlayer67.title>винищувач звірів</BeastSlayer67.title>
+  <BeastSlayer67.titleFemale>винищувачка звірів</BeastSlayer67.titleFemale>
+  <BeastSlayer67.titleShort>мисливець</BeastSlayer67.titleShort>
+  <BeastSlayer67.titleShortFemale>мисливиця</BeastSlayer67.titleShortFemale>
+</LanguageData>
