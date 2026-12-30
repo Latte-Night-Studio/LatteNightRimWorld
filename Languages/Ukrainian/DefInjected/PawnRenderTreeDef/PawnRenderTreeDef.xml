@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Animal.root.children.1.debugLabel>Переносимий предмет</Animal.root.children.1.debugLabel>
+  <Humanlike.root.children.0.children.0.debugLabel>Татуювання тіла</Humanlike.root.children.0.children.0.debugLabel>
+  <Humanlike.root.children.0.children.1.debugLabel>Рани — до одягу</Humanlike.root.children.0.children.1.debugLabel>
+  <Humanlike.root.children.0.children.2.debugLabel>Сповивач немовляти</Humanlike.root.children.0.children.2.debugLabel>
+  <Humanlike.root.children.0.children.3.debugLabel>Основа одягу</Humanlike.root.children.0.children.3.debugLabel>
+  <Humanlike.root.children.0.children.4.debugLabel>Рани — після одягу</Humanlike.root.children.0.children.4.debugLabel>
+  <Humanlike.root.children.1.debugLabel>Кукс голови</Humanlike.root.children.1.debugLabel>
+  <Humanlike.root.children.2.children.0.debugLabel>Татуювання голови</Humanlike.root.children.2.children.0.debugLabel>
+  <Humanlike.root.children.2.children.3.debugLabel>Рани голови</Humanlike.root.children.2.children.3.debugLabel>
+  <Humanlike.root.children.2.children.4.debugLabel>Основа одягу</Humanlike.root.children.2.children.4.debugLabel>
+  <Humanlike.root.children.2.children.6.debugLabel>Накладання статусу</Humanlike.root.children.2.children.6.debugLabel>
+  <Humanlike.root.children.3.debugLabel>Зброя/переносимий предмет</Humanlike.root.children.3.debugLabel>
+  <Misc.root.children.1.debugLabel>Зброя/переносимий предмет</Misc.root.children.1.debugLabel>
+</LanguageData>

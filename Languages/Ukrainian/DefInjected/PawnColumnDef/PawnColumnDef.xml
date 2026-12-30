@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FollowDrafted.headerTip>Слідувати за господарем, коли господаря мобілізовано.</FollowDrafted.headerTip>
+  <FollowFieldwork.headerTip>Слідувати за господарем, коли той виконує польову роботу (полювання або приручення тварин).</FollowFieldwork.headerTip>
+  <Hunt.headerTip>Позначте тварин, на яких мають полювати ваші мисливці.\n\nПолюватимуть лише мисливці з відповідною стрілецькою зброєю.</Hunt.headerTip>
+  <ReleaseAnimalToWild.headerTip>Випустити в дику природу</ReleaseAnimalToWild.headerTip>
+  <Slaughter.headerTip>Забити</Slaughter.headerTip>
+  <Sterile.headerTip>Стерилізувати</Sterile.headerTip>
+  <Tame.headerTip>Приручити дику тварину.</Tame.headerTip>
+  <Bond.headerTip>Зв'язок</Bond.headerTip>
+  <Info.headerTip>Інформація</Info.headerTip>
+  <LifeStage.label>Стадія розвитку</LifeStage.label>
+  <Age.label>вік</Age.label>
+  <AllowedArea.label>дозволена зона</AllowedArea.label>
+  <AllowedAreaWide.label>дозволена зона</AllowedAreaWide.label>
+  <Carry.label>нести</Carry.label>
+  <DrugPolicy.label>політика наркотиків</DrugPolicy.label>
+  <FoodRestriction.label>політика харчування</FoodRestriction.label>
+  <HostilityResponse.headerTip>Реакція на ворожість</HostilityResponse.headerTip>
+  <Label.label>ім'я</Label.label>
+  <Label.headerTip>Ім'я</Label.headerTip>
+  <LabelShortWithIcon.label>ім'я</LabelShortWithIcon.label>
+  <LabelShortWithIcon.headerTip>Ім'я</LabelShortWithIcon.headerTip>
+  <LabelWithIcon.label>ім'я</LabelWithIcon.label>
+  <LabelWithIcon.headerTip>Ім'я</LabelWithIcon.headerTip>
+  <Master.label>господар</Master.label>
+  <MedicalCare.headerTip>Медична допомога</MedicalCare.headerTip>
+  <Outfit.label>політика одягу</Outfit.label>
+  <Reading.label>політика читання</Reading.label>
+  <ManhunterOnDamageChance.headerTip>Шанс, що ця істота нападе, коли отримає шкоду.\n\nЦей шанс зростає до трьох разів, якщо нападник ближче.\n\nЦей шанс застосовується щоразу, коли завдано шкоди. Тому повільніша зброя з більшою шкодою має менше шансів спричинити це під час полювання.</ManhunterOnDamageChance.headerTip>
+  <ManhunterOnTameFailChance.headerTip>Шанс, що ця істота нападе, коли приборкувач спробує приручити її й зазнає невдачі.</ManhunterOnTameFailChance.headerTip>
+</LanguageData>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Chemical_Alcohol.label>алкоголь</Chemical_Alcohol.label>
+  <Chemical_Alcohol.description>Через залежність від алкоголю ця людина повинна регулярно вживати алкоголь, щоб уникнути симптомів абстиненції.</Chemical_Alcohol.description>
+  <Chemical_Ambrosia.label>амброзія</Chemical_Ambrosia.label>
+  <Chemical_Ambrosia.description>Через залежність від амброзії ця людина повинна регулярно вживати амброзію, щоб уникнути симптомів абстиненції.</Chemical_Ambrosia.description>
+  <Chemical_GoJuice.label>го-джус</Chemical_GoJuice.label>
+  <Chemical_GoJuice.description>Через залежність від го-джусу ця людина повинна регулярно вживати цей наркотик, щоб уникнути симптомів абстиненції.</Chemical_GoJuice.description>
+  <Chemical_Luciferium.label>люциферій</Chemical_Luciferium.label>
+  <Chemical_Luciferium.description>Тіло цієї людини посилене механітами люциферію.\n\nБез регулярних доз люциферію механіти втратять цілісність. Якщо це станеться, користувач стане безперервно й буйно божевільним і зрештою помре.\n\nЦя залежність ніколи не зникає.</Chemical_Luciferium.description>
+  <Beauty.label>краса</Beauty.label>
+  <Beauty.description>Краса відображає, наскільки приємним візуально людина вважала своє оточення останнім часом. Гарні речі, як-от мистецтво, підвищують красу під час огляду, а потворні, як-от бруд і шорсткі кам'яні поверхні, знижують її.</Beauty.description>
+  <Comfort.label>комфорт</Comfort.label>
+  <Comfort.description>Комфорт зростає, коли людина сидить або спить на зручних меблях. Він накопичується, коли людина лежить у ліжку, сидить на стільці за роботою або в інших випадках.</Comfort.description>
+  <DrugDesire.label>хімічні речовини</DrugDesire.label>
+  <DrugDesire.description>Хімічні речовини виражають бажання вживати наркотики. Коли цей показник вищий за певний рівень, він створює гарний настрій, а коли нижчий — дедалі гірший настрій.</DrugDesire.description>
+  <Food.label>їжа</Food.label>
+  <Food.description>Їжа — це кількість поживних речовин, які істота нещодавно спожила. Якщо показник дорівнює нулю, істота дедалі сильніше голодуватиме й зрештою помре.</Food.description>
+  <Indoors.label>у приміщенні</Indoors.label>
+  <Indoors.description>Потреба «у приміщенні» виражає бажання відчувати себе в безпеці під захистом стін і даху. Вона зростає, коли людина проводить час усередині.</Indoors.description>
+  <Joy.label>відпочинок</Joy.label>
+  <Joy.description>Відпочинок — це потреба розважатися. Повторення одного й того самого виду занять робить його менш цікавим, тому потрібна різноманітність.</Joy.description>
+  <Mood.label>настрій</Mood.label>
+  <Mood.description>Настрій відображає, наскільки людина щаслива або напружена. Якщо настрій стає надто низьким, людина може зазнати нервового зриву. Залежно від того, наскільки низьким є настрій, нервовий зрив може бути легким, як-от сховатися в кімнаті на день, або важким, як-от влаштувати серію вбивств.</Mood.description>
+  <Outdoors.label>просто неба</Outdoors.label>
+  <Outdoors.description>Потреба «просто неба» виражає бажання не сидіти весь час у приміщенні. Довгі періоди всередині, особливо під землею, шкодять їй. Вона зростає, коли людина проводить час під відкритим небом, особливо надворі. Ідеться не про розмір кімнат, а про потребу час від часу бувати зовні. Нестача часу просто неба — серйозний виклик для людей, які живуть у підземних базах.</Outdoors.description>
+  <Rest.label>сон</Rest.label>
+  <Rest.description>Сон показує, скільки часу істота нещодавно спала. Якщо показник дорівнює нулю, істота зрештою засне просто на місці.</Rest.description>
+  <RoomSize.label>розмір кімнати</RoomSize.label>
+  <Chemical_Psychite.label>психіт</Chemical_Psychite.label>
+  <Chemical_Psychite.description>Через залежність від психіту ця людина повинна регулярно вживати цей наркотик, щоб уникнути симптомів абстиненції.</Chemical_Psychite.description>
+  <Chemical_Smokeleaf.label>димолист</Chemical_Smokeleaf.label>
+  <Chemical_Smokeleaf.description>Через залежність від димолисту ця людина повинна регулярно вживати цей наркотик, щоб уникнути симптомів абстиненції.</Chemical_Smokeleaf.description>
+  <Chemical_WakeUp.label>бадьорин</Chemical_WakeUp.label>
+  <Chemical_WakeUp.description>Через залежність від бадьорину ця людина повинна регулярно вживати цей наркотик, щоб уникнути симптомів абстиненції.</Chemical_WakeUp.description>
+</LanguageData>

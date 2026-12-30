@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BloodFiltration.label>фільтрація крові</BloodFiltration.label>
+  <BloodFiltration.labelDrones>пневматика</BloodFiltration.labelDrones>
+  <BloodFiltration.labelMechanoids>переробка рідини</BloodFiltration.labelMechanoids>
+  <BloodPumping.label>перекачування крові</BloodPumping.label>
+  <BloodPumping.labelDrones>цілісність батареї</BloodPumping.labelDrones>
+  <BloodPumping.labelMechanoids>вироблення енергії</BloodPumping.labelMechanoids>
+  <Breathing.label>дихання</Breathing.label>
+  <Consciousness.label>свідомість</Consciousness.label>
+  <Consciousness.labelAnomalyEntity>розумність</Consciousness.labelAnomalyEntity>
+  <Consciousness.labelDrones>продуктивність</Consciousness.labelDrones>
+  <Consciousness.labelMechanoids>обробка даних</Consciousness.labelMechanoids>
+  <Eating.label>споживання</Eating.label>
+  <Hearing.label>слух</Hearing.label>
+  <Manipulation.label>маніпуляції</Manipulation.label>
+  <Metabolism.label>травлення</Metabolism.label>
+  <Moving.label>пересування</Moving.label>
+  <Sight.label>зір</Sight.label>
+  <Talking.label>мовлення</Talking.label>
+  <Talking.labelMechanoids>комунікація</Talking.labelMechanoids>
+</LanguageData>

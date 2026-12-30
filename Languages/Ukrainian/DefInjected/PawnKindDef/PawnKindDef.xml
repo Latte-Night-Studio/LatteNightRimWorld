@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Mech_Termite_Breach.label>терміт</Mech_Termite_Breach.label>
+  <Tribal_Breacher.label>проривник</Tribal_Breacher.label>
+  <Grenadier_Destructive.label>гренадер-руйнівник</Grenadier_Destructive.label>
+  <Grenadier_EMP.label>ЕМІ-гренадер</Grenadier_EMP.label>
+  <Grenadier_Smoke.label>димовий гренадер</Grenadier_Smoke.label>
+  <Mercenary_Elite.label>елітний найманець</Mercenary_Elite.label>
+  <Mercenary_Elite.labelPlural>елітні найманці</Mercenary_Elite.labelPlural>
+  <Mercenary_Elite_Acidifier.label>елітний найманець</Mercenary_Elite_Acidifier.label>
+  <Mercenary_Elite_Acidifier.labelPlural>елітні найманці</Mercenary_Elite_Acidifier.labelPlural>
+  <Mercenary_Gunner.label>найманець-стрілець</Mercenary_Gunner.label>
+  <Mercenary_Gunner_Acidifier.label>найманець-стрілець</Mercenary_Gunner_Acidifier.label>
+  <Mercenary_Heavy.label>важкий найманець</Mercenary_Heavy.label>
+  <Mercenary_Heavy.labelPlural>важкі найманці</Mercenary_Heavy.labelPlural>
+  <Mercenary_Slasher.label>найманець-рубака</Mercenary_Slasher.label>
+  <Mercenary_Slasher_Acidifier.label>найманець-рубака</Mercenary_Slasher_Acidifier.label>
+  <Mercenary_Sniper.label>найманець-снайпер</Mercenary_Sniper.label>
+  <Mercenary_Sniper_Acidifier.label>найманець-снайпер</Mercenary_Sniper_Acidifier.label>
+  <PirateBoss.label>ватажок</PirateBoss.label>
+  <PirateBoss.labelPlural>ватажки</PirateBoss.labelPlural>
+  <Town_Councilman.label>член ради міста</Town_Councilman.label>
+  <Town_Councilman.labelPlural>члени ради міста</Town_Councilman.labelPlural>
+  <Town_Guard.label>міська варта</Town_Guard.label>
+  <Town_Trader.label>міський торговець</Town_Trader.label>
+  <Villager.label>селянин</Villager.label>
+  <Drifter.label>волоцюга</Drifter.label>
+  <Pirate.label>пірат-стрілець</Pirate.label>
+  <Scavenger.label>сміттяр-стрілець</Scavenger.label>
+  <Thrasher.label>сміттяр-рубака</Thrasher.label>
+  <Colonist.label>колоніст</Colonist.label>
+  <Tribesperson.label>член племені</Tribesperson.label>
+  <AncientSoldier.label>давній солдат</AncientSoldier.label>
+  <SpaceRefugee.label>космічний біженець</SpaceRefugee.label>
+  <SpaceRefugee_Clothed.label>космічний біженець</SpaceRefugee_Clothed.label>
+  <Slave.label>раб</Slave.label>
+  <StrangerInBlack.label>незнайомець у чорному</StrangerInBlack.label>
+  <StrangerInBlack.labelFemale>жінка в чорному</StrangerInBlack.labelFemale>
+  <StrangerInBlack.labelMale>чоловік у чорному</StrangerInBlack.labelMale>
+  <StrangerInBlack.labelPlural>незнайомці в чорному</StrangerInBlack.labelPlural>
+  <WildMan.label>дикун</WildMan.label>
+  <WildMan.labelFemale>дикунка</WildMan.labelFemale>
+  <WildMan.labelFemalePlural>дикунки</WildMan.labelFemalePlural>
+  <WildMan.labelPlural>дикуни</WildMan.labelPlural>
+  <Tribal_Archer.label>лучник</Tribal_Archer.label>
+  <Tribal_Berserker.label>берсерк</Tribal_Berserker.label>
+  <Tribal_ChiefMelee.label>берсерк-ватажок</Tribal_ChiefMelee.label>
+  <Tribal_ChiefRanged.label>лучник-ватажок</Tribal_ChiefRanged.label>
+  <Tribal_HeavyArcher.label>важкий лучник</Tribal_HeavyArcher.label>
+  <Tribal_Hunter.label>мисливець</Tribal_Hunter.label>
+  <Tribal_Penitent.label>каянник</Tribal_Penitent.label>
+  <Tribal_Trader.label>торговець</Tribal_Trader.label>
+  <Tribal_Warrior.label>воїн</Tribal_Warrior.label>
+  <Bear_Grizzly.label>грізлі</Bear_Grizzly.label>
+  <Bear_Polar.label>білий ведмідь</Bear_Polar.label>
+  <Cassowary.label>казуар</Cassowary.label>
+  <Cassowary.labelPlural>казуари</Cassowary.labelPlural>
+  <Emu.label>ему</Emu.label>
+  <Ostrich.label>страус</Ostrich.label>
+  <Ostrich.labelPlural>страуси</Ostrich.labelPlural>
+  <Cougar.label>пума</Cougar.label>
+  <Lynx.label>рись</Lynx.label>
+  <Lynx.labelPlural>рисі</Lynx.labelPlural>
+  <Lynx.lifeStages.lynx_kitten.label>рисеня</Lynx.lifeStages.lynx_kitten.label>
+  <Panther.label>пантера</Panther.label>
+  <Cat.label>кіт</Cat.label>
+  <Cat.lifeStages.kitten.label>кошеня</Cat.lifeStages.kitten.label>
+  <GuineaPig.label>морська свинка</GuineaPig.label>
+  <Husky.label>хаскі</Husky.label>
+  <Husky.labelPlural>хаскі</Husky.labelPlural>
+  <Husky.lifeStages.husky_puppy.label>цуценя хаскі</Husky.lifeStages.husky_puppy.label>
+  <Husky.lifeStages.husky_puppy.labelPlural>цуценята хаскі</Husky.lifeStages.husky_puppy.labelPlural>
+  <LabradorRetriever.label>лабрадор-ретривер</LabradorRetriever.label>
+  <LabradorRetriever.lifeStages.labrador_puppy.label>цуценя лабрадора</LabradorRetriever.lifeStages.labrador_puppy.label>
+  <LabradorRetriever.lifeStages.labrador_puppy.labelPlural>цуценята лабрадора</LabradorRetriever.lifeStages.labrador_puppy.labelPlural>
+  <Monkey.label>мавпа</Monkey.label>
+  <YorkshireTerrier.label>йоркширський тер'єр</YorkshireTerrier.label>
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.label>цуценя йоркширського тер'єра</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.label>
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelPlural>цуценята йоркширського тер'єра</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelPlural>
+  <Chicken.label>курка</Chicken.label>
+  <Chicken.labelFemale>квочка</Chicken.labelFemale>
+  <Chicken.labelMale>півень</Chicken.labelMale>
+  <Chicken.lifeStages.chick.label>курча</Chicken.lifeStages.chick.label>
+  <Chicken.lifeStages.cockerel.labelMale>півник</Chicken.lifeStages.cockerel.labelMale>
+  <Duck.label>качка</Duck.label>
+  <Duck.lifeStages.duckling.label>каченя</Duck.lifeStages.duckling.label>
+  <Goose.label>гуска</Goose.label>
+  <Goose.labelPlural>гуси</Goose.labelPlural>
+  <Turkey.label>індик</Turkey.label>
+  <Bison.label>бізон</Bison.label>
+  <Bison.labelPlural>бізони</Bison.labelPlural>
+  <Bison.lifeStages.bison_calf.label>бізоненя</Bison.lifeStages.bison_calf.label>
+  <Bison.lifeStages.bison_calf.labelPlural>бізоненята</Bison.lifeStages.bison_calf.labelPlural>
+  <Boomalope.label>бомалоп</Boomalope.label>
+  <Boomalope.lifeStages.boomalope_calf.label>бомалопеня</Boomalope.lifeStages.boomalope_calf.label>
+  <Boomalope.lifeStages.boomalope_calf.labelPlural>бомалопенята</Boomalope.lifeStages.boomalope_calf.labelPlural>
+  <Caribou.label>карибу</Caribou.label>
+  <Caribou.labelPlural>карибу</Caribou.labelPlural>
+  <Caribou.lifeStages.caribou_calf.label>карибу-маля</Caribou.lifeStages.caribou_calf.label>
+  <Caribou.lifeStages.caribou_calf.labelPlural>карибу-малята</Caribou.lifeStages.caribou_calf.labelPlural>
+  <Cow.label>корова</Cow.label>
+  <Cow.labelMale>бугай</Cow.labelMale>
+  <Cow.lifeStages.calf.label>теля</Cow.lifeStages.calf.label>
+  <Cow.lifeStages.calf.labelPlural>телята</Cow.lifeStages.calf.labelPlural>
+  <Donkey.label>осел</Donkey.label>
+  <Donkey.lifeStages.donkey_foal.label>осля</Donkey.lifeStages.donkey_foal.label>
+  <Dromedary.label>одногорбий верблюд</Dromedary.label>
+  <Dromedary.labelPlural>одногорбі верблюди</Dromedary.labelPlural>
+  <Dromedary.lifeStages.dromedary_calf.label>верблюденя</Dromedary.lifeStages.dromedary_calf.label>
+  <Dromedary.lifeStages.dromedary_calf.labelPlural>верблюденята</Dromedary.lifeStages.dromedary_calf.labelPlural>
+  <Elephant.label>слон</Elephant.label>
+  <Elephant.lifeStages.elephant_calf.label>слоненя</Elephant.lifeStages.elephant_calf.label>
+  <Elk.label>лось</Elk.label>
+  <Elk.labelPlural>лосі</Elk.labelPlural>
+  <Elk.lifeStages.elk_calf.label>лосеня</Elk.lifeStages.elk_calf.label>
+  <Elk.lifeStages.elk_calf.labelPlural>лосенята</Elk.lifeStages.elk_calf.labelPlural>
+  <Goat.label>коза</Goat.label>
+  <Goat.labelFemale>коза</Goat.labelFemale>
+  <Goat.lifeStages.baby_goat.label>козеня</Goat.lifeStages.baby_goat.label>
+  <Horse.label>кінь</Horse.label>
+  <Horse.labelFemale>кобила</Horse.labelFemale>
+  <Horse.labelMale>жеребець</Horse.labelMale>
+  <Horse.lifeStages.foal.label>лоша</Horse.lifeStages.foal.label>
+  <Muffalo.label>муфало</Muffalo.label>
+  <Muffalo.labelPlural>муфало</Muffalo.labelPlural>
+  <Muffalo.lifeStages.muffalo_calf.label>муфало-маля</Muffalo.lifeStages.muffalo_calf.label>
+  <Muffalo.lifeStages.muffalo_calf.labelPlural>муфало-малята</Muffalo.lifeStages.muffalo_calf.labelPlural>
+  <Rhinoceros.label>носоріг</Rhinoceros.label>
+  <Rhinoceros.labelPlural>носороги</Rhinoceros.labelPlural>
+  <Yak.label>як</Yak.label>
+  <Yak.labelMale>як</Yak.labelMale>
+  <Yak.lifeStages.yak_calf.label>якеня</Yak.lifeStages.yak_calf.label>
+  <Yak.lifeStages.yak_calf.labelPlural>якенята</Yak.lifeStages.yak_calf.labelPlural>
+  <Hare.label>заєць</Hare.label>
+  <Snowhare.label>сніговий заєць</Snowhare.label>
+  <Megascarab.label>мегаскарабей</Megascarab.label>
+  <Megaspider.label>мегапавук</Megaspider.label>
+  <Spelopede.label>спелопед</Spelopede.label>
+  <Alphabeaver.label>альфабобер</Alphabeaver.label>
+  <Cobra.label>кобра</Cobra.label>
+  <Thrumbo.label>трумбо</Thrumbo.label>
+  <Thrumbo.lifeStages.thrumbo_calf.label>трумбо-маля</Thrumbo.lifeStages.thrumbo_calf.label>
+  <Thrumbo.lifeStages.thrumbo_calf.labelPlural>трумбо-малята</Thrumbo.lifeStages.thrumbo_calf.labelPlural>
+  <Tortoise.label>черепаха</Tortoise.label>
+  <Chinchilla.label>шиншила</Chinchilla.label>
+  <Deer.label>олень</Deer.label>
+  <Deer.labelFemale>олениха</Deer.labelFemale>
+  <Deer.labelMale>олень-самець</Deer.labelMale>
+  <Deer.labelPlural>олені</Deer.labelPlural>
+  <Gazelle.label>газель</Gazelle.label>
+  <Ibex.label>гірський козел</Ibex.label>
+  <Ibex.labelFemale>самиця гірського козла</Ibex.labelFemale>
+  <Ibex.labelMale>самець гірського козла</Ibex.labelMale>
+  <Ibex.labelPlural>гірські козли</Ibex.labelPlural>
+  <Pig.label>свиня</Pig.label>
+  <Pig.labelFemale>свиноматка</Pig.labelFemale>
+  <Pig.lifeStages.piglet.label>порося</Pig.lifeStages.piglet.label>
+  <WildBoar.label>дикий кабан</WildBoar.label>
+  <Alpaca.label>альпака</Alpaca.label>
+  <Capybara.label>капібара</Capybara.label>
+  <Megasloth.label>мегалінивець</Megasloth.label>
+  <Sheep.label>вівця</Sheep.label>
+  <Sheep.labelFemale>вівця</Sheep.labelFemale>
+  <Sheep.labelMale>баран</Sheep.labelMale>
+  <Sheep.labelPlural>вівці</Sheep.labelPlural>
+  <Sheep.lifeStages.lamb.label>ягня</Sheep.lifeStages.lamb.label>
+  <Sheep.lifeStages.lamb.labelPlural>ягнята</Sheep.lifeStages.lamb.labelPlural>
+  <Boomrat.label>бомпацюк</Boomrat.label>
+  <Iguana.label>ігуана</Iguana.label>
+  <Raccoon.label>єнот</Raccoon.label>
+  <Rat.label>пацюк</Rat.label>
+  <Squirrel.label>білка</Squirrel.label>
+  <Warg.label>варг</Warg.label>
+  <Warg.lifeStages.warg_puppy.label>цуценя варга</Warg.lifeStages.warg_puppy.label>
+  <Warg.lifeStages.warg_puppy.labelPlural>цуценята варга</Warg.lifeStages.warg_puppy.labelPlural>
+  <Fox_Arctic.label>арктична лисиця</Fox_Arctic.label>
+  <Fox_Arctic.labelPlural>арктичні лисиці</Fox_Arctic.labelPlural>
+  <Fox_Arctic.lifeStages.arctic_fox_puppy.label>цуценя арктичної лисиці</Fox_Arctic.lifeStages.arctic_fox_puppy.label>
+  <Fox_Arctic.lifeStages.arctic_fox_puppy.labelPlural>цуценята арктичної лисиці</Fox_Arctic.lifeStages.arctic_fox_puppy.labelPlural>
+  <Fox_Fennec.label>фенек</Fox_Fennec.label>
+  <Fox_Fennec.labelPlural>фенеки</Fox_Fennec.labelPlural>
+  <Fox_Fennec.lifeStages.fennec_fox_puppy.label>цуценя фенека</Fox_Fennec.lifeStages.fennec_fox_puppy.label>
+  <Fox_Fennec.lifeStages.fennec_fox_puppy.labelPlural>цуценята фенека</Fox_Fennec.lifeStages.fennec_fox_puppy.labelPlural>
+  <Fox_Red.label>руда лисиця</Fox_Red.label>
+  <Fox_Red.labelPlural>руді лисиці</Fox_Red.labelPlural>
+  <Fox_Red.lifeStages.red_fox_puppy.label>цуценя рудої лисиці</Fox_Red.lifeStages.red_fox_puppy.label>
+  <Fox_Red.lifeStages.red_fox_puppy.labelPlural>цуценята рудої лисиці</Fox_Red.lifeStages.red_fox_puppy.labelPlural>
+  <Wolf_Arctic.label>арктичний вовк</Wolf_Arctic.label>
+  <Wolf_Arctic.labelPlural>арктичні вовки</Wolf_Arctic.labelPlural>
+  <Wolf_Arctic.lifeStages.arctic_wolf_puppy.label>цуценя арктичного вовка</Wolf_Arctic.lifeStages.arctic_wolf_puppy.label>
+  <Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelPlural>цуценята арктичного вовка</Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelPlural>
+  <Wolf_Timber.label>лісовий вовк</Wolf_Timber.label>
+  <Wolf_Timber.labelPlural>лісові вовки</Wolf_Timber.labelPlural>
+  <Wolf_Timber.lifeStages.timber_wolf_puppy.label>цуценя лісового вовка</Wolf_Timber.lifeStages.timber_wolf_puppy.label>
+  <Wolf_Timber.lifeStages.timber_wolf_puppy.labelPlural>цуценята лісового вовка</Wolf_Timber.lifeStages.timber_wolf_puppy.labelPlural>
+  <Mech_CentipedeBlaster.label>багатоніжка-бластер</Mech_CentipedeBlaster.label>
+  <Mech_CentipedeBurner.label>багатоніжка-палій</Mech_CentipedeBurner.label>
+  <Mech_CentipedeGunner.label>багатоніжка-стрілець</Mech_CentipedeGunner.label>
+  <Mech_Lancer.label>ланцер</Mech_Lancer.label>
+  <Mech_Pikeman.label>пікінер</Mech_Pikeman.label>
+  <Mech_Pikeman.labelPlural>пікінери</Mech_Pikeman.labelPlural>
+  <Mech_Scyther.label>косар</Mech_Scyther.label>
+</LanguageData>

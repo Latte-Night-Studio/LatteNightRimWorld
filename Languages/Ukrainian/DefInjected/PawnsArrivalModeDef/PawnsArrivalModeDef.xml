@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CenterDrop.textEnemy>Група {0} з {1} висадилася просто вам на голову!</CenterDrop.textEnemy>
+  <CenterDrop.textFriendly>Група дружніх {0} з {1} висадилася просто вам на голову!</CenterDrop.textFriendly>
+  <CenterDrop.textWillArrive>{0_pawnsPluralDef} прибудуть у транспортних капсулах просто вам на голову.</CenterDrop.textWillArrive>
+  <EdgeDrop.textEnemy>Група {0} з {1} прибула в транспортних капсулах поблизу.</EdgeDrop.textEnemy>
+  <EdgeDrop.textFriendly>Група дружніх {0} з {1} прибула в транспортних капсулах поблизу.</EdgeDrop.textFriendly>
+  <EdgeDrop.textWillArrive>{0_pawnsPluralDef} прибудуть у транспортних капсулах.</EdgeDrop.textWillArrive>
+  <EdgeDropGroups.textEnemy>Кілька окремих груп {0} з {1} прибули в транспортних капсулах поблизу.</EdgeDropGroups.textEnemy>
+  <EdgeDropGroups.textFriendly>Кілька окремих груп дружніх {0} з {1} прибули в транспортних капсулах поблизу.</EdgeDropGroups.textFriendly>
+  <EdgeDropGroups.textWillArrive>Кілька окремих груп {0_pawnsPluralDef} прибудуть у транспортних капсулах.</EdgeDropGroups.textWillArrive>
+  <EdgeWalkIn.textEnemy>Група {0} з {1} прибула поблизу.</EdgeWalkIn.textEnemy>
+  <EdgeWalkIn.textFriendly>Група дружніх {0} з {1} прибула поблизу.</EdgeWalkIn.textFriendly>
+  <EdgeWalkIn.textWillArrive>{0_pawnsPluralDef} прибудуть пішки.</EdgeWalkIn.textWillArrive>
+  <EdgeWalkInDistributed.textEnemy>Група {0} з {1} прибула з усіх боків.</EdgeWalkInDistributed.textEnemy>
+  <EdgeWalkInDistributed.textFriendly>Група дружніх {0} з {1} прибула з усіх боків.</EdgeWalkInDistributed.textFriendly>
+  <EdgeWalkInDistributed.textWillArrive>{0_pawnsPluralDef} прибудуть пішки з усіх боків.</EdgeWalkInDistributed.textWillArrive>
+  <EdgeWalkInGroups.textEnemy>{0} з {1} прибули поблизу, наступаючи з кількох напрямків.</EdgeWalkInGroups.textEnemy>
+  <EdgeWalkInGroups.textFriendly>Дружні {0} з {1} прибули поблизу, наступаючи з кількох напрямків.</EdgeWalkInGroups.textFriendly>
+  <EdgeWalkInGroups.textWillArrive>{0_pawnsPluralDef} прибудуть пішки, наступаючи одночасно з кількох напрямків.</EdgeWalkInGroups.textWillArrive>
+  <EmergeFromWater.textEnemy>Кілька {0} виринають із води.</EmergeFromWater.textEnemy>
+  <EmergeFromWater.textWillArrive>{0_pawnsPluralDef} виринуть із води.</EmergeFromWater.textWillArrive>
+  <MechClusterDrop.textEnemy>Кластер {0} приземлився поблизу в скидальних капсулах.</MechClusterDrop.textEnemy>
+  <MechClusterDrop.textWillArrive>Кластер механоїдів прибуде в скидальних капсулах.</MechClusterDrop.textWillArrive>
+  <RandomDrop.textEnemy>Група {0} з {1} прибула в транспортних капсулах. Їхні капсули збилися з курсу й падають розкидано по всій місцевості!</RandomDrop.textEnemy>
+  <RandomDrop.textFriendly>Група дружніх {0} з {1} прибула в транспортних капсулах. Їхні капсули збилися з курсу й падають розкидано по всій місцевості!</RandomDrop.textFriendly>
+  <RandomDrop.textWillArrive>{0_pawnsPluralDef} прибудуть у транспортних капсулах.</RandomDrop.textWillArrive>
+  <SpecificDropDebug.textEnemy>Група {0} з {1} прибула в транспортних капсулах поблизу.</SpecificDropDebug.textEnemy>
+  <SpecificDropDebug.textFriendly>Група дружніх {0} з {1} прибула в транспортних капсулах поблизу.</SpecificDropDebug.textFriendly>
+  <SpecificDropDebug.textWillArrive>{0_pawnsPluralDef} прибудуть у транспортних капсулах.</SpecificDropDebug.textWillArrive>
+</LanguageData>
