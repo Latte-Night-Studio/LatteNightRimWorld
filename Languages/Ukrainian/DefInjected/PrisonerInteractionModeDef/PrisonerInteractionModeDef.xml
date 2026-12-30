@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AttemptRecruit.label>вербувати</AttemptRecruit.label>
+  <AttemptRecruit.description>Наглядачі намагатимуться завербувати полоненого. Якщо полонений ще має опір, наглядачі говоритимуть із ним, щоб зменшити його.</AttemptRecruit.description>
+  <Execution.label>стратити</Execution.label>
+  <Execution.description>Наглядач стратить полоненого на місці, відрубавши голову. Це може вплинути на настрій інших полонених і колоністів.</Execution.description>
+  <MaintainOnly.label>лише утримувати</MaintainOnly.label>
+  <MaintainOnly.description>Лише годуйте полоненого й забезпечуйте його базові потреби, не намагаючись взаємодіяти інакше.</MaintainOnly.description>
+  <ReduceResistance.label>лише зменшувати опір</ReduceResistance.label>
+  <ReduceResistance.description>Якщо полонений ще має опір, наглядачі говоритимуть із ним, щоб зменшити його. Спроби вербування не робитимуться.</ReduceResistance.description>
+  <Release.label>звільнити</Release.label>
+  <Release.description>Наглядач звільнить полоненого.</Release.description>
+</LanguageData>

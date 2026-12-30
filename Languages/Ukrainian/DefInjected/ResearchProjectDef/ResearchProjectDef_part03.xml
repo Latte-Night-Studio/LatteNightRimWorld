@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ShipComputerCore.generalRules.rulesStrings>&lt;li&gt;subject-&gt;стимулювання ядер особистості&lt;/li&gt;
+    &lt;li&gt;subject-&gt;підтримання психічного здоров'я ШІ зорельота&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відновив(-ла) контроль над ядром аномального корабля ретельним переналаштуванням&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;налаштував(-ла) симуляції управління колонією, щоб зайняти ядро корабля під час багатьох років міжзоряної подорожі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;складав(-ла) компанію ядру корабля під час «короткої» міжзоряної подорожі й багато дізнався(-лася) про ядра&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;стимулювання ядер особистості&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;підтримання психічного здоров'я ШІ зорельотів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення систем винагородних сигналів&lt;/li&gt;</ShipComputerCore.generalRules.rulesStrings>
+  <ShipCryptosleep.label>вакуумна капсула кріосну</ShipCryptosleep.label>
+  <ShipCryptosleep.description>Збудуйте міцні капсули кріосну, достатньо витривалі для відкритого космосу, щоб перевозити людей у багаторічній подорожі між зорями.</ShipCryptosleep.description>
+  <ShipCryptosleep.generalRules.rulesStrings>&lt;li&gt;subject-&gt;капсули кріосну зорелітного класу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;замінив(-ла) несправні капсули кріосну на CMC Celeste, тож старий корабель поколінь можна було використати знову&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;випадково вилетів(-ла) у відкритий космос і вижив(-ла) два місяці у власноруч спроєктованій капсулі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;прочитав(-ла) лекцію про відмінності між планетарним і зорелітним обладнанням&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво міцних капсул кріосну&lt;/li&gt;</ShipCryptosleep.generalRules.rulesStrings>
+  <ShipEngine.label>двигун Джонсона-Танаки</ShipEngine.label>
+  <ShipEngine.description>Збудуйте двигун Джонсона-Танаки для корабля. Двигун JT може штовхнути вас до інших зір, використовуючи квантовомасштабні ефекти, щоб передавати імпульс далеким зорям. Звісно, як і всім зорельотам, йому все одно знадобляться багато років, щоб кудись дістатися.</ShipEngine.description>
+  <ShipEngine.generalRules.rulesStrings>&lt;li&gt;subject-&gt;теорія Джонсона-Танаки&lt;/li&gt;
+    &lt;li&gt;subject-&gt;екзотична передача імпульсу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;прочитав(-ла) в університеті лекцію про Джонсона, Танаку й квантовомасштабні ефекти&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зібрав(-ла) двигун Джонсона-Танаки з першопринципів для дисертації&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;два десятиліття обслуговував(-ла) двигун Джонсона-Танаки, поки корабель мандрував між зорями&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво зорелітних двигунів&lt;/li&gt;</ShipEngine.generalRules.rulesStrings>
+  <ShipReactor.label>реактор зорельота</ShipReactor.label>
+  <ShipReactor.description>Збудуйте довготривалий ядерний реактор для живлення зорельота. Зважте, що реактори мають тривалий процес запуску, який приваблюватиме рейдерів.</ShipReactor.description>
+  <ShipReactor.generalRules.rulesStrings>&lt;li&gt;subject-&gt;ядерний реактор зорельота&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зібрав(-ла) новий реактор для корабля колоністів, але не дожив(-ла) до його зльоту&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;захищав(-ла) корабель, поки розкручувався реактор, від рейдерів, які відчайдушно прагнули вирватися за межі планети&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використав(-ла) зорелітний реактор як резервне живлення для генобанку, похованого під крижаним щитом планети&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво зорелітних реакторів&lt;/li&gt;</ShipReactor.generalRules.rulesStrings>
+  <ShipSensorCluster.label>зорелітні сенсори</ShipSensorCluster.label>
+  <ShipSensorCluster.description>Збудуйте далекобійні сенсори для зорельота. Ці сенсори незамінні для навігації, зв'язку й уникнення загроз.</ShipSensorCluster.description>
+  <ShipSensorCluster.generalRules.rulesStrings>&lt;li&gt;subject-&gt;міжзоряна навігація&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використав(-ла) прототипи зорелітних сенсорів, щоб виявити астероїд, який загрожував знищити все живе, і евакуювати планету&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) навігатором і кухарем на зоряній яхті Світу Блиску&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;удосконалив(-ла) конструкцію далекобійних сенсорів, підвищивши їхню корисність&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;навігація в міжзоряному просторі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво зорелітних сенсорів&lt;/li&gt;</ShipSensorCluster.generalRules.rulesStrings>
+</LanguageData>

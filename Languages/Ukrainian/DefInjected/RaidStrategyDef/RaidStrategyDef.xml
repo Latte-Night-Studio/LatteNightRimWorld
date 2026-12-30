@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EmergeFromWater.arrivalTextEnemy>Вони атакують негайно.</EmergeFromWater.arrivalTextEnemy>
+  <EmergeFromWater.arrivalTextFriendly>Вони вже йдуть, щоб одразу допомогти вам.</EmergeFromWater.arrivalTextFriendly>
+  <EmergeFromWater.letterLabelEnemy>Рейд</EmergeFromWater.letterLabelEnemy>
+  <EmergeFromWater.letterLabelFriendly>Союзники</EmergeFromWater.letterLabelFriendly>
+  <ImmediateAttack.arrivalTextEnemy>Вони атакують негайно.</ImmediateAttack.arrivalTextEnemy>
+  <ImmediateAttack.arrivalTextFriendly>Вони вже йдуть, щоб одразу допомогти вам.</ImmediateAttack.arrivalTextFriendly>
+  <ImmediateAttack.letterLabelEnemy>Рейд</ImmediateAttack.letterLabelEnemy>
+  <ImmediateAttack.letterLabelFriendly>Союзники</ImmediateAttack.letterLabelFriendly>
+  <ImmediateAttackFriendly.arrivalTextEnemy>Вони атакують негайно.</ImmediateAttackFriendly.arrivalTextEnemy>
+  <ImmediateAttackFriendly.arrivalTextFriendly>Вони вже йдуть, щоб одразу допомогти вам.</ImmediateAttackFriendly.arrivalTextFriendly>
+  <ImmediateAttackFriendly.letterLabelEnemy>Рейд</ImmediateAttackFriendly.letterLabelEnemy>
+  <ImmediateAttackFriendly.letterLabelFriendly>Союзники</ImmediateAttackFriendly.letterLabelFriendly>
+  <ImmediateAttackSmart.arrivalTextEnemy>Вони атакують негайно.\n\nОбережно: здається, вони незвично розумно поводяться в тактиці. Вони уникатимуть зон обстрілу ваших турелей і помічатимуть деякі ваші пастки.</ImmediateAttackSmart.arrivalTextEnemy>
+  <ImmediateAttackSmart.arrivalTextFriendly>Вони вже йдуть, щоб одразу допомогти вам.</ImmediateAttackSmart.arrivalTextFriendly>
+  <ImmediateAttackSmart.letterLabelEnemy>Рейд</ImmediateAttackSmart.letterLabelEnemy>
+  <ImmediateAttackSmart.letterLabelFriendly>Союзники</ImmediateAttackSmart.letterLabelFriendly>
+  <StageThenAttack.arrivalTextEnemy>Вони деякий час готуватимуться, а потім атакують.\n\nПідготуйте оборону або атакуйте їх першими.</StageThenAttack.arrivalTextEnemy>
+  <StageThenAttack.arrivalTextFriendly>Вони деякий час готуватимуться, перш ніж рушити вам на допомогу.</StageThenAttack.arrivalTextFriendly>
+  <StageThenAttack.letterLabelEnemy>Рейд</StageThenAttack.letterLabelEnemy>
+  <StageThenAttack.letterLabelFriendly>Союзники</StageThenAttack.letterLabelFriendly>
+  <ImmediateAttackBreaching.arrivalTextEnemy>Вони атакують негайно.\n\nЦі рейдери мають намір пробити ваші стіни. Вони самі прокладатимуть шлях до вашої колонії й знищуватимуть усе на своєму шляху.</ImmediateAttackBreaching.arrivalTextEnemy>
+  <ImmediateAttackBreaching.arrivalTextFriendly>Вони вже йдуть, щоб одразу допомогти вам.</ImmediateAttackBreaching.arrivalTextFriendly>
+  <ImmediateAttackBreaching.letterLabelEnemy>Рейд</ImmediateAttackBreaching.letterLabelEnemy>
+  <ImmediateAttackBreaching.letterLabelFriendly>Союзники</ImmediateAttackBreaching.letterLabelFriendly>
+  <ImmediateAttackBreachingSmart.arrivalTextEnemy>Вони атакують негайно.\n\nЦі рейдери мають намір пробити ваші стіни. Вони самі прокладатимуть шлях до вашої колонії й знищуватимуть усе на своєму шляху.\n\nОбережно: здається, вони незвично розумно поводяться в тактиці. Вони уникатимуть зон обстрілу ваших турелей і помічатимуть деякі ваші пастки.</ImmediateAttackBreachingSmart.arrivalTextEnemy>
+  <ImmediateAttackBreachingSmart.arrivalTextFriendly>Вони вже йдуть, щоб одразу допомогти вам.</ImmediateAttackBreachingSmart.arrivalTextFriendly>
+  <ImmediateAttackBreachingSmart.letterLabelEnemy>Рейд</ImmediateAttackBreachingSmart.letterLabelEnemy>
+  <ImmediateAttackBreachingSmart.letterLabelFriendly>Союзники</ImmediateAttackBreachingSmart.letterLabelFriendly>
+  <ImmediateAttackSappers.arrivalTextEnemy>Схоже, вони хочуть використати саперів, щоб прокопати тунелі в обхід вашої оборони.</ImmediateAttackSappers.arrivalTextEnemy>
+  <ImmediateAttackSappers.letterLabelEnemy>Рейд</ImmediateAttackSappers.letterLabelEnemy>
+  <Siege.arrivalTextEnemy>Схоже, вони хочуть узяги колонію в облогу й обстрілювати вас мінометами здалеку. Можете спробувати перечекати їх — або піти й знищити їх.</Siege.arrivalTextEnemy>
+  <Siege.arrivalTextFriendly>Схоже, вони хочуть використати тактику облоги, щоб допомогти вам.</Siege.arrivalTextFriendly>
+  <Siege.letterLabelEnemy>Облога</Siege.letterLabelEnemy>
+  <Siege.letterLabelFriendly>Союзники</Siege.letterLabelFriendly>
+</LanguageData>

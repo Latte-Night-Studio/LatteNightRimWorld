@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AmbushEdge.label>засідка</AmbushEdge.label>
+  <AmbushEdge.description>Засідка.</AmbushEdge.description>
+  <AmbushHidden.label>засідка</AmbushHidden.label>
+  <AmbushHidden.description>Засідка.</AmbushHidden.description>
+  <BanditCamp.label>табір бандитів</BanditCamp.label>
+  <BanditCamp.description>Табір бандитів.</BanditCamp.description>
+  <BanditCamp.approachingReportString>Атака: {0}.</BanditCamp.approachingReportString>
+  <BanditCamp.approachOrderString>Атакувати {0}</BanditCamp.approachOrderString>
+  <BanditCamp.arrivedLetter>У цій місцевості є ворожий форпост.</BanditCamp.arrivedLetter>
+  <DownedRefugee.label>непрацездатний біженець</DownedRefugee.label>
+  <DownedRefugee.description>Застряглий непрацездатний біженець, який благає про допомогу.</DownedRefugee.description>
+  <ItemStash.label>схованка предметів</ItemStash.label>
+  <ItemStash.description>Схованка цінних предметів.</ItemStash.description>
+  <Manhunters.label>зграя лютих тварин</Manhunters.label>
+  <Manhunters.description>Зграя тварин, які полюють на людей.</Manhunters.description>
+  <Manhunters.arrivedLetter>У цій місцевості є заражені скарією тварини, які полюють на людей.</Manhunters.arrivedLetter>
+  <Outpost.label>форпост</Outpost.label>
+  <Outpost.description>Невеликий форпост під охороною.</Outpost.description>
+  <Outpost.approachingReportString>Атака: {0}.</Outpost.approachingReportString>
+  <Outpost.approachOrderString>Атакувати {0}</Outpost.approachOrderString>
+  <Outpost.arrivedLetter>У цій місцевості є ворожий форпост.</Outpost.arrivedLetter>
+  <PossibleUnknownThreatMarker.label>можлива невідома загроза</PossibleUnknownThreatMarker.label>
+  <PossibleUnknownThreatMarker.description>Можлива невідома загроза.</PossibleUnknownThreatMarker.description>
+  <PreciousLump.label>брила цінних ресурсів</PreciousLump.label>
+  <PreciousLump.description>Брила цінних ресурсів, яку можна видобути.</PreciousLump.description>
+  <PreciousLump.mainPartAllThreatsLabel>Виявлено ворожу активність.</PreciousLump.mainPartAllThreatsLabel>
+  <PrisonerWillingToJoin.label>табір полонених</PrisonerWillingToJoin.label>
+  <PrisonerWillingToJoin.description>Полонений, якого утримують вороги. Врятуйте його, і він приєднається до вас.</PrisonerWillingToJoin.description>
+  <SleepingMechanoids.label>сплячі механоїди</SleepingMechanoids.label>
+  <SleepingMechanoids.description>Група сплячих механоїдів.</SleepingMechanoids.description>
+  <SleepingMechanoids.arrivedLetter>У цій місцевості є кілька сплячих ворожих механоїдів.\n\nМеханоїди можуть прокинутися, а можуть і не прокинутися, коли ви наблизитеся, тож будьте обережні.</SleepingMechanoids.arrivedLetter>
+  <Turrets.label>турелі</Turrets.label>
+  <Turrets.description>Група турелей.</Turrets.description>
+  <Turrets.arrivedLetter>У цій місцевості є ворожі турелі.</Turrets.arrivedLetter>
+</LanguageData>

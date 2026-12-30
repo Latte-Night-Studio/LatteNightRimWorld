@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NutrientPasteEating_Disgusting.label>огидна</NutrientPasteEating_Disgusting.label>
+  <NutrientPasteEating_Disgusting.description>Поживна паста огидна.</NutrientPasteEating_Disgusting.description>
+  <Cannibalism_Classic.comps.6.description>Одяг з людської шкіри</Cannibalism_Classic.comps.6.description>
+  <Corpses_Ugly.label>потворні</Corpses_Ugly.label>
+  <Corpses_Ugly.description>Вигляд мертвої людини жахливий.</Corpses_Ugly.description>
+  <InsectMeatEating_Despised_Classic.label>огидне</InsectMeatEating_Despised_Classic.label>
+  <InsectMeatEating_Despised_Classic.description>М'ясо комах огидно навіть дивитися, не те що їсти. Слизьке!</InsectMeatEating_Despised_Classic.description>
+  <Lovin_Free.label>вільна</Lovin_Free.label>
+  <Lovin_Free.description>Фізична близькість — природна частина життя, з будь-яким партнером, одруженим чи ні.</Lovin_Free.description>
+  <MarriageName_UsuallyMans.label>зазвичай чоловіка</MarriageName_UsuallyMans.label>
+  <MarriageName_UsuallyMans.description>Більшість пар беруть прізвище чоловіка.</MarriageName_UsuallyMans.description>
+  <SpouseCount_Female_MaxOne.label>лише один</SpouseCount_Female_MaxOne.label>
+  <SpouseCount_Female_MaxOne.description>Жінки можуть мати лише одного з подружжя.</SpouseCount_Female_MaxOne.description>
+  <SpouseCount_Male_MaxOne.label>лише один</SpouseCount_Male_MaxOne.label>
+  <SpouseCount_Male_MaxOne.description>Чоловіки можуть мати лише одного з подружжя.</SpouseCount_Male_MaxOne.description>
+</LanguageData>

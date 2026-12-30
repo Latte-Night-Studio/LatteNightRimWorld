@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Beauty.label>краса</Beauty.label>
+  <Beauty.scoreStages.very_beautiful.label>дуже красиво</Beauty.scoreStages.very_beautiful.label>
+  <Beauty.scoreStages.extremely_beautiful.label>надзвичайно красиво</Beauty.scoreStages.extremely_beautiful.label>
+  <Beauty.scoreStages.unbelievably_beautiful.label>неймовірно красиво</Beauty.scoreStages.unbelievably_beautiful.label>
+  <Beauty.scoreStages.hideous.label>потворно</Beauty.scoreStages.hideous.label>
+  <Beauty.scoreStages.ugly.label>некрасиво</Beauty.scoreStages.ugly.label>
+  <Beauty.scoreStages.neutral.label>нейтрально</Beauty.scoreStages.neutral.label>
+  <Beauty.scoreStages.pretty.label>гарно</Beauty.scoreStages.pretty.label>
+  <Beauty.scoreStages.beautiful.label>красиво</Beauty.scoreStages.beautiful.label>
+  <Cleanliness.label>чистота</Cleanliness.label>
+  <Cleanliness.scoreStages.very_dirty.label>дуже брудно</Cleanliness.scoreStages.very_dirty.label>
+  <Cleanliness.scoreStages.slightly_dirty.label>трохи брудно</Cleanliness.scoreStages.slightly_dirty.label>
+  <Cleanliness.scoreStages.dirty.label>брудно</Cleanliness.scoreStages.dirty.label>
+  <Cleanliness.scoreStages.clean.label>чисто</Cleanliness.scoreStages.clean.label>
+  <Cleanliness.scoreStages.sterile.label>стерильно</Cleanliness.scoreStages.sterile.label>
+  <FoodPoisonChance.label>шанс харчового отруєння</FoodPoisonChance.label>
+  <GraveVisitingJoyGainFactor.label>коефіцієнт відпочинку від відвідування могил</GraveVisitingJoyGainFactor.label>
+  <Impressiveness.label>вражаючість</Impressiveness.label>
+  <Impressiveness.scoreStages.slightly_impressive.label>трохи вражає</Impressiveness.scoreStages.slightly_impressive.label>
+  <Impressiveness.scoreStages.somewhat_impressive.label>дещо вражає</Impressiveness.scoreStages.somewhat_impressive.label>
+  <Impressiveness.scoreStages.very_impressive.label>дуже вражає</Impressiveness.scoreStages.very_impressive.label>
+  <Impressiveness.scoreStages.extremely_impressive.label>надзвичайно вражає</Impressiveness.scoreStages.extremely_impressive.label>
+  <Impressiveness.scoreStages.unbelievably_impressive.label>неймовірно вражає</Impressiveness.scoreStages.unbelievably_impressive.label>
+  <Impressiveness.scoreStages.wondrously_impressive.label>дивовижно вражає</Impressiveness.scoreStages.wondrously_impressive.label>
+  <Impressiveness.scoreStages.awful.label>жахливо</Impressiveness.scoreStages.awful.label>
+  <Impressiveness.scoreStages.dull.label>нудно</Impressiveness.scoreStages.dull.label>
+  <Impressiveness.scoreStages.mediocre.label>посередньо</Impressiveness.scoreStages.mediocre.label>
+  <Impressiveness.scoreStages.decent.label>пристойно</Impressiveness.scoreStages.decent.label>
+  <InfectionChanceFactor.label>коефіцієнт шансу інфекції</InfectionChanceFactor.label>
+  <ReadingBonus.label>бонус до читання</ReadingBonus.label>
+  <ResearchSpeedFactor.label>коефіцієнт швидкості досліджень</ResearchSpeedFactor.label>
+  <Space.label>простір</Space.label>
+  <Space.scoreStages.rather_tight.label>досить тісно</Space.scoreStages.rather_tight.label>
+  <Space.scoreStages.somewhat_spacious.label>дещо просторо</Space.scoreStages.somewhat_spacious.label>
+  <Space.scoreStages.quite_spacious.label>досить просторо</Space.scoreStages.quite_spacious.label>
+  <Space.scoreStages.very_spacious.label>дуже просторе</Space.scoreStages.very_spacious.label>
+  <Space.scoreStages.extremely_spacious.label>надзвичайно просторе</Space.scoreStages.extremely_spacious.label>
+  <Space.scoreStages.cramped.label>тісно</Space.scoreStages.cramped.label>
+  <Space.scoreStages.averagesized.label>середнього розміру</Space.scoreStages.averagesized.label>
+  <SurgerySuccessChanceCleanlinessFactor.label>коефіцієнт чистоти для шансу успіху операції</SurgerySuccessChanceCleanlinessFactor.label>
+  <Wealth.label>багатство</Wealth.label>
+  <Wealth.scoreStages.somewhat_poor.label>дещо бідно</Wealth.scoreStages.somewhat_poor.label>
+  <Wealth.scoreStages.somewhat_rich.label>дещо заможно</Wealth.scoreStages.somewhat_rich.label>
+  <Wealth.scoreStages.very_luxurious.label>дуже розкішно</Wealth.scoreStages.very_luxurious.label>
+  <Wealth.scoreStages.extremely_luxurious.label>надзвичайно розкішно</Wealth.scoreStages.extremely_luxurious.label>
+  <Wealth.scoreStages.unbelievably_luxurious.label>неймовірно розкішно</Wealth.scoreStages.unbelievably_luxurious.label>
+  <Wealth.scoreStages.impoverished.label>злиденно</Wealth.scoreStages.impoverished.label>
+  <Wealth.scoreStages.mediocre.label>посередньо</Wealth.scoreStages.mediocre.label>
+  <Wealth.scoreStages.rich.label>заможно</Wealth.scoreStages.rich.label>
+  <Wealth.scoreStages.luxurious.label>розкішно</Wealth.scoreStages.luxurious.label>
+</LanguageData>

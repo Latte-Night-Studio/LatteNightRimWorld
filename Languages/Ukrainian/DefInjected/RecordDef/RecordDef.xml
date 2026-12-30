@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AnimalsSlaughtered.label>забито тварин</AnimalsSlaughtered.label>
+  <AnimalsSlaughtered.description>Кількість забитих мною тварин.</AnimalsSlaughtered.description>
+  <AnimalsTamed.label>приручено тварин</AnimalsTamed.label>
+  <AnimalsTamed.description>Кількість приручених мною тварин.</AnimalsTamed.description>
+  <ArtifactsActivated.label>активовано артефактів</ArtifactsActivated.label>
+  <ArtifactsActivated.description>Кількість активованих мною артефактів.</ArtifactsActivated.description>
+  <BodiesStripped.label>обібрано тіл</BodiesStripped.label>
+  <BodiesStripped.description>Кількість обібраних мною тіл.</BodiesStripped.description>
+  <CellsMined.label>видобуто клітинок</CellsMined.label>
+  <CellsMined.description>Кількість викопаних мною клітинок.</CellsMined.description>
+  <ContainersOpened.label>відкрито контейнерів</ContainersOpened.label>
+  <ContainersOpened.description>Кількість відкритих мною контейнерів.</ContainersOpened.description>
+  <CorpsesBuried.label>поховано трупів</CorpsesBuried.label>
+  <CorpsesBuried.description>Кількість похованих мною трупів.</CorpsesBuried.description>
+  <DamageDealt.label>завдано шкоди</DamageDealt.label>
+  <DamageDealt.description>Обсяг завданої мною шкоди.</DamageDealt.description>
+  <DamageTaken.label>отримано шкоди</DamageTaken.label>
+  <DamageTaken.description>Обсяг отриманої мною шкоди.</DamageTaken.description>
+  <FiresExtinguished.label>погашено пожеж</FiresExtinguished.label>
+  <FiresExtinguished.description>Кількість погашених мною пожеж.</FiresExtinguished.description>
+  <Headshots.label>влучання в голову</Headshots.label>
+  <Headshots.description>Кількість моїх влучань у голову.</Headshots.description>
+  <Kills.label>вбито</Kills.label>
+  <Kills.description>Кількість убитих мною істот.</Kills.description>
+  <KillsAnimals.label>вбито (тварини)</KillsAnimals.label>
+  <KillsAnimals.description>Кількість убитих мною тварин.</KillsAnimals.description>
+  <KillsHumanlikes.label>вбито (людиноподібні)</KillsHumanlikes.label>
+  <KillsHumanlikes.description>Кількість убитих мною людиноподібних персонажів.</KillsHumanlikes.description>
+  <KillsMechanoids.label>вбито (механоїди)</KillsMechanoids.label>
+  <KillsMechanoids.description>Кількість убитих мною механоїдів.</KillsMechanoids.description>
+  <MealsCooked.label>приготовлено страв</MealsCooked.label>
+  <MealsCooked.description>Кількість приготовлених мною страв.</MealsCooked.description>
+  <MessesCleaned.label>прибрано безлад</MessesCleaned.label>
+  <MessesCleaned.description>Кількість прибраного мною безладу.</MessesCleaned.description>
+  <NutritionEaten.label>з'їдено поживних речовин</NutritionEaten.label>
+  <NutritionEaten.description>Кількість спожитих мною поживних речовин.</NutritionEaten.description>
+  <OperationsPerformed.label>проведено операцій</OperationsPerformed.label>
+  <OperationsPerformed.description>Кількість проведених мною медичних операцій.</OperationsPerformed.description>
+  <OperationsReceived.label>отримано операцій</OperationsReceived.label>
+  <OperationsReceived.description>Скільки разів мені проводили медичні операції.</OperationsReceived.description>
+  <PawnsDowned.label>повалено ворогів</PawnsDowned.label>
+  <PawnsDowned.description>Кількість повалених мною істот.</PawnsDowned.description>
+  <PawnsDownedAnimals.label>повалено ворогів (тварини)</PawnsDownedAnimals.label>
+  <PawnsDownedAnimals.description>Кількість повалених мною тварин, на полюванні чи в бою.</PawnsDownedAnimals.description>
+  <PawnsDownedHumanlikes.label>повалено ворогів (людиноподібні)</PawnsDownedHumanlikes.label>
+  <PawnsDownedHumanlikes.description>Кількість повалених мною людиноподібних істот.</PawnsDownedHumanlikes.description>
+  <PawnsDownedMechanoids.label>повалено ворогів (механоїди)</PawnsDownedMechanoids.label>
+  <PawnsDownedMechanoids.description>Кількість повалених мною механоїдів.</PawnsDownedMechanoids.description>
+  <PeopleCaptured.label>захоплено людей</PeopleCaptured.label>
+  <PeopleCaptured.description>Кількість захоплених мною людей.</PeopleCaptured.description>
+  <PlantsHarvested.label>зібрано рослин</PlantsHarvested.label>
+  <PlantsHarvested.description>Кількість зібраних мною рослин.</PlantsHarvested.description>
+  <PlantsSown.label>посіяно рослин</PlantsSown.label>
+  <PlantsSown.description>Кількість посіяних мною рослин.</PlantsSown.description>
+  <PrisonersChatted.label>розмов із полоненими</PrisonersChatted.label>
+  <PrisonersChatted.description>Скільки разів я розмовляв(-ла) з полоненими.</PrisonersChatted.description>
+  <PrisonersRecruited.label>завербовано полонених</PrisonersRecruited.label>
+  <PrisonersRecruited.description>Кількість завербованих мною полонених.</PrisonersRecruited.description>
+  <ResearchPointsResearched.label>досліджено пунктів дослідження</ResearchPointsResearched.label>
+  <ResearchPointsResearched.description>Кількість досліджених мною пунктів дослідження.</ResearchPointsResearched.description>
+  <ShotsFired.label>зроблено пострілів</ShotsFired.label>
+  <ShotsFired.description>Кількість зроблених мною пострілів.</ShotsFired.description>
+  <SwitchesFlicked.label>перемкнуто вимикачів</SwitchesFlicked.label>
+  <SwitchesFlicked.description>Кількість перемкнутих мною вимикачів.</SwitchesFlicked.description>
+  <ThingsConstructed.label>збудовано об'єктів</ThingsConstructed.label>
+  <ThingsConstructed.description>Кількість збудованих мною об'єктів.</ThingsConstructed.description>
+  <ThingsCrafted.label>виготовлено предметів</ThingsCrafted.label>
+  <ThingsCrafted.description>Кількість виготовлених мною предметів.</ThingsCrafted.description>
+  <ThingsDeconstructed.label>розібрано об'єктів</ThingsDeconstructed.label>
+  <ThingsDeconstructed.description>Кількість розібраних мною об'єктів.</ThingsDeconstructed.description>
+  <ThingsHauled.label>перенесено предметів</ThingsHauled.label>
+  <ThingsHauled.description>Кількість перенесених мною предметів.</ThingsHauled.description>
+  <ThingsInstalled.label>встановлено об'єктів</ThingsInstalled.label>
+  <ThingsInstalled.description>Кількість встановлених мною об'єктів.</ThingsInstalled.description>
+  <ThingsRepaired.label>відремонтовано об'єктів</ThingsRepaired.label>
+  <ThingsRepaired.description>Кількість відремонтованих мною об'єктів.</ThingsRepaired.description>
+  <ThingsUninstalled.label>демонтовано об'єктів</ThingsUninstalled.label>
+  <ThingsUninstalled.description>Кількість демонтованих мною об'єктів.</ThingsUninstalled.description>
+  <TimesInMentalState.label>разів у психічному стані</TimesInMentalState.label>
+  <TimesInMentalState.description>Скільки разів я зазнавав(-ла) нервового зриву.</TimesInMentalState.description>
+  <TimesOnFire.label>разів у вогні</TimesOnFire.label>
+  <TimesOnFire.description>Скільки разів я горів(-іла).</TimesOnFire.description>
+  <TimesTendedOther.label>надано догляду</TimesTendedOther.label>
+  <TimesTendedOther.description>Скільки разів я доглядав(-ла) медичні стани інших.</TimesTendedOther.description>
+  <TimesTendedTo.label>отримано догляду</TimesTendedTo.label>
+  <TimesTendedTo.description>Скільки разів мені доглядали медичні стани.</TimesTendedTo.description>
+  <TimeAsColonistOrColonyAnimal.label>час як колоніст</TimeAsColonistOrColonyAnimal.label>
+  <TimeAsColonistOrColonyAnimal.description>Загальний час, проведений у вірності спільноті.</TimeAsColonistOrColonyAnimal.description>
+  <TimeAsPrisoner.label>час як полонений</TimeAsPrisoner.label>
+  <TimeAsPrisoner.description>Загальний час, проведений у полоні.</TimeAsPrisoner.description>
+  <TimeAsQuestLodger.label>час як гість</TimeAsQuestLodger.label>
+  <TimeAsQuestLodger.description>Загальний час, проведений як гість вашої спільноти за завданням.</TimeAsQuestLodger.description>
+  <TimeCleaning.label>час прибирання</TimeCleaning.label>
+  <TimeCleaning.description>Загальний час, витрачений на прибирання.</TimeCleaning.description>
+  <TimeConstructing.label>час будівництва</TimeConstructing.label>
+  <TimeConstructing.description>Загальний час, витрачений на будівництво й розбирання будівель.</TimeConstructing.description>
+  <TimeDowned.label>час поваленим</TimeDowned.label>
+  <TimeDowned.description>Загальний час, проведений поваленим(-ою).</TimeDowned.description>
+  <TimeDrafted.label>час мобілізації</TimeDrafted.label>
+  <TimeDrafted.description>Загальний час, проведений мобілізованим(-ою).</TimeDrafted.description>
+  <TimeFirefighting.label>час гасіння пожеж</TimeFirefighting.label>
+  <TimeFirefighting.description>Загальний час, витрачений на гасіння пожеж.</TimeFirefighting.description>
+  <TimeGettingFood.label>час пошуку їжі та їжі</TimeGettingFood.label>
+  <TimeGettingFood.description>Загальний час, витрачений на пошук їжі та їжу.</TimeGettingFood.description>
+  <TimeGettingJoy.label>час розваг</TimeGettingJoy.label>
+  <TimeGettingJoy.description>Загальний час, витрачений на розваги.</TimeGettingJoy.description>
+  <TimeHandlingAnimals.label>час поводження з тваринами</TimeHandlingAnimals.label>
+  <TimeHandlingAnimals.description>Загальний час, витрачений на поводження з тваринами.</TimeHandlingAnimals.description>
+  <TimeHauling.label>час перенесення</TimeHauling.label>
+  <TimeHauling.description>Загальний час, витрачений на перенесення речей.</TimeHauling.description>
+  <TimeHunting.label>час полювання</TimeHunting.label>
+  <TimeHunting.description>Загальний час, витрачений на полювання.</TimeHunting.description>
+  <TimeInBed.label>час у ліжку</TimeInBed.label>
+  <TimeInBed.description>Загальний час, проведений у ліжку.</TimeInBed.description>
+  <TimeInBedForMedicalReasons.label>час у ліжку з медичних причин</TimeInBedForMedicalReasons.label>
+  <TimeInBedForMedicalReasons.description>Загальний час, проведений у ліжку з медичних причин: очікування лікування, відновлення після поранень або операцій.</TimeInBedForMedicalReasons.description>
+  <TimeInMentalState.label>час у психічному стані</TimeInMentalState.label>
+  <TimeInMentalState.description>Загальний час, проведений у ненормальному психічному стані.</TimeInMentalState.description>
+  <TimeMining.label>час гірництва</TimeMining.label>
+  <TimeMining.description>Загальний час, витрачений на гірництво.</TimeMining.description>
+  <TimeOnFire.label>час у вогні</TimeOnFire.label>
+  <TimeOnFire.description>Загальний час, проведений у вогні.</TimeOnFire.description>
+  <TimeRepairing.label>час ремонту</TimeRepairing.label>
+  <TimeRepairing.description>Загальний час, витрачений на ремонт.</TimeRepairing.description>
+  <TimeResearching.label>час досліджень</TimeResearching.label>
+  <TimeResearching.description>Загальний час, витрачений на дослідження.</TimeResearching.description>
+  <TimeSowingAndHarvesting.label>час сівби та збору врожаю</TimeSowingAndHarvesting.label>
+  <TimeSowingAndHarvesting.description>Загальний час, витрачений на сівбу, збір урожаю та зрізання рослин.</TimeSowingAndHarvesting.description>
+  <TimeTreatingAndFeeding.label>час лікування та годування</TimeTreatingAndFeeding.label>
+  <TimeTreatingAndFeeding.description>Загальний час, витрачений на лікування й годування пацієнтів.</TimeTreatingAndFeeding.description>
+  <TimeUnderRoof.label>час під дахом</TimeUnderRoof.label>
+  <TimeUnderRoof.description>Загальний час, проведений під дахом.</TimeUnderRoof.description>
+  <TimeWardening.label>час нагляду</TimeWardening.label>
+  <TimeWardening.description>Загальний час, витрачений на нагляд.</TimeWardening.description>
+</LanguageData>
