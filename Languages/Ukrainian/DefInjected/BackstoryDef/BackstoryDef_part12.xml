@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WealthyStudent59.description>[PAWN_nameDef] народився(-лася) на заможному сяйносвіті. [PAWN_pronoun] навчався(-лася) в Каспійській інженерній школі й досяг(-ла) успіхів у математиці та програмуванні.\n\n[PAWN_nameDef] виріс(-ла) в чистому, стерильному середовищі. [PAWN_pronoun] ніколи не бачив(-ла) ферми чи свійських тварин.</WealthyStudent59.description>
+  <WealthyStudent59.title>заможний студент</WealthyStudent59.title>
+  <WealthyStudent59.titleFemale>заможна студентка</WealthyStudent59.titleFemale>
+  <WealthyStudent59.titleShort>студент</WealthyStudent59.titleShort>
+  <WealthyStudent59.titleShortFemale>студентка</WealthyStudent59.titleShortFemale>
+  <WildChild5.description>[PAWN_nameDef] був(-ла) покинутий(-а) на токсичному світі, зарослому ворожим рослинним життям. [PAWN_pronoun] рано звик(-ла) до холодного пекучого болю самотності.\n\n[PAWN_pronoun] навчився(-лася) битися, але їв(-ла) [PAWN_possessive] їжу сирою й не приготовленою.</WildChild5.description>
+  <WildChild5.title>дика дитина</WildChild5.title>
+  <WildChild5.titleShort>дика дитина</WildChild5.titleShort>
+  <WildChild5.titleShortFemale>дика дитина</WildChild5.titleShortFemale>
+  <Winerunner8.description>Покинутий(-а) [PAWN_possessive] батьками, [PAWN_nameDef] виріс(-ла) під опікою ченців монастиря Нову Мостейру душ Жеронімуш на Арасені VI.\n\nЧенці навчили [PAWN_objective] дисципліни й важкої праці. Натомість [PAWN_pronoun] ходив(-ла) до міста й «здобував(-ла)» екзотичні вина для нічних дегустацій ченців.</Winerunner8.description>
+  <Winerunner8.title>винохід</Winerunner8.title>
+  <Winerunner8.titleFemale>винохідка</Winerunner8.titleFemale>
+  <Winerunner8.titleShort>винохід</Winerunner8.titleShort>
+  <Winerunner8.titleShortFemale>винохідка</Winerunner8.titleShortFemale>
+  <WolfPackMember26.description>[PAWN_nameDef] був(-ла) покинутий(-а) [PAWN_possessive] родиною. Вирощений(-а) вовками, [PAWN_pronoun] бігав(-ла), полював(-ла) й захищав(-ла) [PAWN_possessive] зграю.\n\n[PAWN_pronoun] навчився(-лася) ефективно битися зубами й кігтями. [PAWN_pronoun] також опанував(-ла) жорстоко ефективні первісні мисливські стратегії.</WolfPackMember26.description>
+  <WolfPackMember26.title>член вовчої зграї</WolfPackMember26.title>
+  <WolfPackMember26.titleShort>дикун</WolfPackMember26.titleShort>
+  <WolfPackMember26.titleShortFemale>дикунка</WolfPackMember26.titleShortFemale>
+  <WorkCampSlave37.description>[PAWN_nameDef] виріс(-ла) в рабстві в особливо мерзенної шляхетної родини на середньовічному світі.\n\nХоч [PAWN_pronoun] і не отримав(-ла) формальної освіти, жорсткий трудовий режим зробив [PAWN_possessive] тіло сильним.</WorkCampSlave37.description>
+  <WorkCampSlave37.title>раб робітничого табору</WorkCampSlave37.title>
+  <WorkCampSlave37.titleFemale>рабиня робітничого табору</WorkCampSlave37.titleFemale>
+  <WorkCampSlave37.titleShort>раб</WorkCampSlave37.titleShort>
+  <WorkCampSlave37.titleShortFemale>рабиня</WorkCampSlave37.titleShortFemale>
+  <WorldSlider42.description>[PAWN_nameDef] виріс(-ла) серед банди злочинців, що мандрувала світами. [PAWN_pronoun] навчився(-лася) не залишати слідів [PAWN_possessive] присутності на випадок, якщо групі доведеться тікати поспіхом. [PAWN_pronoun] також вивчив(-ла) медицину й рукопашний бій у [PAWN_possessive] товаришів-злочинців.</WorldSlider42.description>
+  <WorldSlider42.title>мандрівник між світами</WorldSlider42.title>
+  <WorldSlider42.titleFemale>мандрівниця між світами</WorldSlider42.titleFemale>
+  <WorldSlider42.titleShort>мандрівник</WorldSlider42.titleShort>
+  <WorldSlider42.titleShortFemale>мандрівниця</WorldSlider42.titleShortFemale>
+  <YoungMaster23.description>Народжений(-а) у родині двох медиків, [PAWN_nameDef] прагнув(-ла) влади. [PAWN_possessive] гострий розум і харизма допомогли [PAWN_objective] здобути повагу [PAWN_possessive] однолітків.\n\nВирішивши, що найкращий шлях до влади — піднятися в імперській армії, [PAWN_pronoun] вступив(-ла) до неї в якнаймолодшому віці.</YoungMaster23.description>
+  <YoungMaster23.title>молодий пан</YoungMaster23.title>
+  <YoungMaster23.titleFemale>молода пані</YoungMaster23.titleFemale>
+  <YoungMaster23.titleShort>пан</YoungMaster23.titleShort>
+  <YoungMaster23.titleShortFemale>пані</YoungMaster23.titleShortFemale>
+  <YoungPirate71.description>[PAWN_nameDef] народився(-лася) в піратів, у брудній металевій кімнаті, що пахла мастилом.\n\n[PAWN_pronoun] ніколи нічому особливо не вчився(-лася), але [PAWN_pronoun] все одно вивчив(-ла) способи виживання, обміну й бою.</YoungPirate71.description>
+  <YoungPirate71.title>юний пірат</YoungPirate71.title>
+  <YoungPirate71.titleFemale>юна піратка</YoungPirate71.titleFemale>
+  <YoungPirate71.titleShort>пірат</YoungPirate71.titleShort>
+  <YoungPirate71.titleShortFemale>піратка</YoungPirate71.titleShortFemale>
+  <YoungPsychologist58.description>[PAWN_nameDef] народився(-лася) й виріс(-ла) на бідному середньосвіті, на передньому сидінні [PAWN_possessive] маминого таксі.\n\nСпостерігаючи за перехожими й слухаючи пасажирів таксі цілими днями, [PAWN_pronoun] невдовзі навчився(-лася) добре розпізнавати справжню мету людини.</YoungPsychologist58.description>
+  <YoungPsychologist58.title>юний психолог</YoungPsychologist58.title>
+  <YoungPsychologist58.titleFemale>юна психологиня</YoungPsychologist58.titleFemale>
+  <YoungPsychologist58.titleShort>псих</YoungPsychologist58.titleShort>
+  <YoungPsychologist58.titleShortFemale>псих</YoungPsychologist58.titleShortFemale>
+  <YouthDelinquent30.description>[PAWN_nameDef] був(-ла) єдиною дитиною відомих сомельє. [PAWN_possessive] батьки сподівалися, що [PAWN_objective] піде родинним фахом, але після [PAWN_possessive] третього потрапляння до виправного центру для молоді цей кар'єрний шлях став малоймовірним.\n\nПеребуваючи там, [PAWN_nameDef] навчився(-лася) майструвати саморобні ножі й зацікавився(-лася) орнітологією.</YouthDelinquent30.description>
+  <YouthDelinquent30.title>юний делінквент</YouthDelinquent30.title>
+  <YouthDelinquent30.titleFemale>юна делінквентка</YouthDelinquent30.titleFemale>
+  <YouthDelinquent30.titleShort>делінквент</YouthDelinquent30.titleShort>
+  <YouthDelinquent30.titleShortFemale>делінквентка</YouthDelinquent30.titleShortFemale>
+  <YouthSoldier99.description>Народжений(-а) в довгій династії солдатів, [PAWN_nameDef] вступив(-ла) до військової навчальної програми.\n\n[PAWN_pronoun] досяг(-ла) успіхів у фізичній підготовці й навіть склав(-ла) більшість інтелектуальних іспитів. Хоч [PAWN_pronoun] ніколи не був(-ла) особливо кмітливим(-ою) чи спритним(-ою), [PAWN_nameDef] зрозумів(-ла) цінність важкої праці й страждань.</YouthSoldier99.description>
+  <YouthSoldier99.title>юний солдат</YouthSoldier99.title>
+  <YouthSoldier99.titleFemale>юна солдатка</YouthSoldier99.titleFemale>
+  <YouthSoldier99.titleShort>солдат</YouthSoldier99.titleShort>
+  <YouthSoldier99.titleShortFemale>солдатка</YouthSoldier99.titleShortFemale>
+  <CynapseCustomAdulthood.description>[PAWN_nameDef] проводив(-ла) майже весь [PAWN_possessive] час у приміщенні, подалі від інших людей. Щоб вижити, [PAWN_pronoun] тренував(-ла) й продавав(-ла) щурів-посланців.</CynapseCustomAdulthood.description>
+  <CynapseCustomAdulthood.title>самітник</CynapseCustomAdulthood.title>
+  <CynapseCustomAdulthood.titleFemale>самітниця</CynapseCustomAdulthood.titleFemale>
+  <CynapseCustomAdulthood.titleShort>самітник</CynapseCustomAdulthood.titleShort>
+  <CynapseCustomAdulthood.titleShortFemale>самітниця</CynapseCustomAdulthood.titleShortFemale>
+  <CynapseCustomChildhood.description>[PAWN_nameDef] проводив(-ла) більшість [PAWN_possessive] часу, розбираючи й збираючи електронні пристрої, щоб зрозуміти, як вони працюють. [PAWN_nameDef] так захопився(-лася) [PAWN_possessive] майструванням, що [PAWN_pronoun] забув(-ла) розвивати соціальні зв'язки з іншими людьми.</CynapseCustomChildhood.description>
+  <CynapseCustomChildhood.title>майструвальник</CynapseCustomChildhood.title>
+  <CynapseCustomChildhood.titleFemale>майструвальниця</CynapseCustomChildhood.titleFemale>
+  <CynapseCustomChildhood.titleShort>майструвальник</CynapseCustomChildhood.titleShort>
+  <CynapseCustomChildhood.titleShortFemale>майструвальниця</CynapseCustomChildhood.titleShortFemale>
+  <FeyCustomAdulthood.description>[PAWN_nameDef] проводив(-ла) весь [PAWN_possessive] час, ведучи настільні рольові ігри, щоб соціально зближуватися з іншими. Гра щороку змінювалася, а інші гравці завжди любили [PAWN_possessive] світотворення й історії.</FeyCustomAdulthood.description>
+  <FeyCustomAdulthood.title>майстер гри</FeyCustomAdulthood.title>
+  <FeyCustomAdulthood.titleFemale>майстриня гри</FeyCustomAdulthood.titleFemale>
+  <FeyCustomAdulthood.titleShort>майстер гри</FeyCustomAdulthood.titleShort>
+  <FeyCustomAdulthood.titleShortFemale>майстриня гри</FeyCustomAdulthood.titleShortFemale>
+  <FeyCustomChildhood.description>Виростаючи під захистом в аркології міського світу, [PAWN_nameDef] грав(-ла) у воєнні ігри та розфарбовував(-ла) мініатюри, щоб розважити [PAWN_objective]. Хоч [PAWN_pronoun] ніколи не був(-ла) особливо вправним(-ою) у самій грі, вона допомагала зближувати [PAWN_objective] з іншими.</FeyCustomChildhood.description>
+  <FeyCustomChildhood.title>фанатик воєнних ігор</FeyCustomChildhood.title>
+  <FeyCustomChildhood.titleFemale>фанатичка воєнних ігор</FeyCustomChildhood.titleFemale>
+  <FeyCustomChildhood.titleShort>фанатик воєнних ігор</FeyCustomChildhood.titleShort>
+  <FeyCustomChildhood.titleShortFemale>фанатичка воєнних ігор</FeyCustomChildhood.titleShortFemale>
+  <JoeCustomAdulthood.description>[PAWN_nameDef] був(-ла) аматором(-кою) у розробці ігор і жив(-ла) у нескінченному колі незавершених проєктів і гучних ідей.</JoeCustomAdulthood.description>
+  <JoeCustomAdulthood.title>розробник ігор</JoeCustomAdulthood.title>
+  <JoeCustomAdulthood.titleFemale>розробниця ігор</JoeCustomAdulthood.titleFemale>
+  <JoeCustomAdulthood.titleShort>ігророзробник</JoeCustomAdulthood.titleShort>
+  <JoeCustomAdulthood.titleShortFemale>ігророзробниця</JoeCustomAdulthood.titleShortFemale>
+  <JoeCustomChildhood.description>[PAWN_nameDef] народився(-лася) в родині музикантів. Коли настали важкі часи, [PAWN_pronoun] був(-ла) змушений(-а) грати на барабані в мандрівному гурті.</JoeCustomChildhood.description>
+  <JoeCustomChildhood.title>барабанщик</JoeCustomChildhood.title>
+  <JoeCustomChildhood.titleFemale>барабанщиця</JoeCustomChildhood.titleFemale>
+  <JoeCustomChildhood.titleShort>барабанщик</JoeCustomChildhood.titleShort>
+  <JoeCustomChildhood.titleShortFemale>барабанщиця</JoeCustomChildhood.titleShortFemale>
+  <LiamCustomAdulthood.description>[PAWN_nameDef] працював(-ла) на мирному сяйносвіті, розробляючи гіперреалістичне програмне забезпечення для симуляції воєнних злочинів.</LiamCustomAdulthood.description>
+  <LiamCustomAdulthood.title>розробник симуляцій</LiamCustomAdulthood.title>
+  <LiamCustomAdulthood.titleFemale>розробниця симуляцій</LiamCustomAdulthood.titleFemale>
+  <LiamCustomAdulthood.titleShort>сим-розробник</LiamCustomAdulthood.titleShort>
+  <LiamCustomAdulthood.titleShortFemale>сим-розробниця</LiamCustomAdulthood.titleShortFemale>
+  <LiamCustomChildhood.description>Народжений(-а) й вихований(-а) на сяйносвіті, [PAWN_nameDef] був(-ла) одержимий(-а) симуляційним програмним забезпеченням. [PAWN_pronoun] проводив(-ла) надто багато часу під'єднаним(-ою).</LiamCustomChildhood.description>
+  <LiamCustomChildhood.title>сим-залежний</LiamCustomChildhood.title>
+  <LiamCustomChildhood.titleFemale>сим-залежна</LiamCustomChildhood.titleFemale>
+  <LiamCustomChildhood.titleShort>сим-залежний</LiamCustomChildhood.titleShort>
+  <LiamCustomChildhood.titleShortFemale>сим-залежна</LiamCustomChildhood.titleShortFemale>
+  <MateCustomAdulthood.description>Після звільнення з міжпланетної мегакорпорації [PAWN_nameDef] кілька років жив(-ла) розчарованим(-ою) і боровся(-лася) з алкогольною залежністю.\n\n[PAWN_pronoun] зрештою став(-ла) вуличним(-ою) музикою на космічному вантажному кораблі, граючи на побитій гітарі й розважаючи екіпаж блюзом і народними піснями з далекого минулого.</MateCustomAdulthood.description>
+  <MateCustomAdulthood.title>вуличний музикант</MateCustomAdulthood.title>
+  <MateCustomAdulthood.titleFemale>вулична музикантка</MateCustomAdulthood.titleFemale>
+  <MateCustomAdulthood.titleShort>музикант</MateCustomAdulthood.titleShort>
+  <MateCustomAdulthood.titleShortFemale>музикантка</MateCustomAdulthood.titleShortFemale>
+  <MateCustomChildhood.description>[PAWN_nameDef] провів(-ла) більшу частину [PAWN_possessive] дитинства, мріючи стати відомим(-ою) митцем(-инею), який(-а) міг(-ла) вражати людей [PAWN_possessive] творіннями.</MateCustomChildhood.description>
+  <MateCustomChildhood.title>цікава дитина</MateCustomChildhood.title>
+  <MateCustomChildhood.titleShort>цікава дитина</MateCustomChildhood.titleShort>
+  <NathanCustomAdulthood.description>[PAWN_nameDef] вирубував(-ла) житлові приміщення й добував(-ла) мінерали зі схилів пагорбів і гір. [PAWN_pronoun] навчився(-лася) почуватися як удома, розбираючи каміння й зміцнюючи стіни печер.</NathanCustomAdulthood.description>
+  <NathanCustomAdulthood.title>землекоп</NathanCustomAdulthood.title>
+  <NathanCustomAdulthood.titleFemale>землекопка</NathanCustomAdulthood.titleFemale>
+  <NathanCustomAdulthood.titleShort>землекоп</NathanCustomAdulthood.titleShort>
+  <NathanCustomAdulthood.titleShortFemale>землекопка</NathanCustomAdulthood.titleShortFemale>
+  <NathanCustomChildhood.description>[PAWN_nameDef] виріс(-ла) у великому й заплутаному печерному комплексі, що тягнувся глибоко в схил гори. [PAWN_pronoun] допомагав(-ла) дорослим підтримувати й покращувати глибокі печери.</NathanCustomChildhood.description>
+  <NathanCustomChildhood.title>печерна дитина</NathanCustomChildhood.title>
+  <NathanCustomChildhood.titleShort>печерна дитина</NathanCustomChildhood.titleShort>
+  <OskarCustomAdulthood.description>[PAWN_nameDef] розробляв(-ла) бойові модифікації для солдатів передової.\n\nОднієї ночі у кошмарі [PAWN_nameDef] зустрів(-лася) віч-на-віч з усіма чоловіками й жінками, вбитими [PAWN_possessive] роботою. [PAWN_pronoun] вирішив(-ла) вирушити на крайсвіти й використати [PAWN_possessive] навички на добро.</OskarCustomAdulthood.description>
+  <OskarCustomAdulthood.title>дизайнер модифікацій</OskarCustomAdulthood.title>
+  <OskarCustomAdulthood.titleFemale>дизайнерка модифікацій</OskarCustomAdulthood.titleFemale>
+  <OskarCustomAdulthood.titleShort>моддер</OskarCustomAdulthood.titleShort>
+  <OskarCustomChildhood.description>[PAWN_nameDef] народився(-лася) на темному краю припливно замкненого міського світу. Після сварки [PAWN_possessive] батько продав [PAWN_objective] місцевому володарю округу як митця-раба.\n\nЗмушений(-а) творити мистецтво або бути покараним(-ою), [PAWN_pronoun] замкнувся(-лася) й став(-ла) нездатним(-ою) будувати стосунки з іншими.</OskarCustomChildhood.description>
+  <OskarCustomChildhood.title>митець-раб</OskarCustomChildhood.title>
+  <OskarCustomChildhood.titleFemale>мисткиня-рабиня</OskarCustomChildhood.titleFemale>
+  <OskarCustomChildhood.titleShort>митець</OskarCustomChildhood.titleShort>
+  <OskarCustomChildhood.titleShortFemale>мисткиня</OskarCustomChildhood.titleShortFemale>
+  <TynanCustomAdulthood.description>[PAWN_nameDef] був(-ла) незалежним(-ою) розробником(-цею) ігор.\n\nПісля раннього успіху [PAWN_possessive] кар'єра швидко перетворилася на цирк хибних ідей, невдалих угод і відчайдушних провальних піар-трюків.</TynanCustomAdulthood.description>
+  <TynanCustomAdulthood.title>розробник ігор</TynanCustomAdulthood.title>
+  <TynanCustomAdulthood.titleFemale>розробниця ігор</TynanCustomAdulthood.titleFemale>
+  <TynanCustomAdulthood.titleShort>ігророзробник</TynanCustomAdulthood.titleShort>
+  <TynanCustomAdulthood.titleShortFemale>ігророзробниця</TynanCustomAdulthood.titleShortFemale>
+  <TynanCustomChildhood.description>[PAWN_nameDef] провів(-ла) дитинство, продаючи підроблені сигарети п'ятнадцятирічним. Сигарети часто були повні скошеної трави.</TynanCustomChildhood.description>
+  <TynanCustomChildhood.title>панк</TynanCustomChildhood.title>
+  <TynanCustomChildhood.titleShort>панк</TynanCustomChildhood.titleShort>
+  <WillCustomAdulthood.description>[PAWN_nameDef] проєктував(-ла) вигадливі розважальні лабіринти для еліти сяйносвіту. Навіть тепер [PAWN_pronoun] майже ні про що інше не думає.</WillCustomAdulthood.description>
+  <WillCustomAdulthood.title>творець лабіринтів</WillCustomAdulthood.title>
+  <WillCustomAdulthood.titleFemale>твориця лабіринтів</WillCustomAdulthood.titleFemale>
+  <WillCustomAdulthood.titleShort>творець лабіринтів</WillCustomAdulthood.titleShort>
+  <WillCustomAdulthood.titleShortFemale>твориця лабіринтів</WillCustomAdulthood.titleShortFemale>
+  <WillCustomChildhood.description>[PAWN_nameDef] виріс(-ла) в дослідницькому таборі на мертвому світі. [PAWN_possessive] батьки були астробіологами, які вивчали таємничі лабіринтоподібні утворення під корою планети. [PAWN_pronoun] проводив(-ла) більшість часу, блукаючи цими тунелями й гадаючи, яка потойбічна сутність могла їх створити.</WillCustomChildhood.description>
+  <WillCustomChildhood.title>дитина лабіринту</WillCustomChildhood.title>
+  <WillCustomChildhood.titleShort>дитина лабіринту</WillCustomChildhood.titleShort>
+  <Child27.description>[PAWN_nameDef] — дитина. Історія [PAWN_possessive] дитинства ще пишеться.</Child27.description>
+  <Child27.title>дитина</Child27.title>
+  <Child27.titleShort>дитина</Child27.titleShort>
+  <ChildTribal.description>[PAWN_nameDef] — дитина. Історія [PAWN_possessive] дитинства ще пишеться.</ChildTribal.description>
+  <ChildTribal.title>дитина</ChildTribal.title>
+  <ChildTribal.titleShort>дитина</ChildTribal.titleShort>
+  <Colonist97.description>[PAWN_nameDef] став(-ла) дорослим(-ою) у нашій колонії. Історія [PAWN_possessive] ще пишеться.</Colonist97.description>
+  <Colonist97.title>колоніст</Colonist97.title>
+  <Colonist97.titleFemale>колоністка</Colonist97.titleFemale>
+  <Colonist97.titleShort>колоніст</Colonist97.titleShort>
+  <Colonist97.titleShortFemale>колоністка</Colonist97.titleShortFemale>
+  <ColonyChild59.description>[PAWN_nameDef] виріс(-ла) в нашій колонії.</ColonyChild59.description>
+  <ColonyChild59.title>дитина колонії</ColonyChild59.title>
+  <ColonyChild59.titleShort>колоніст</ColonyChild59.titleShort>
+  <ColonyChild59.titleShortFemale>колоністка</ColonyChild59.titleShortFemale>
+  <Newborn79.description>[PAWN_nameDef] — немовля. [PAWN_possessive] життя обертається навколо молока й денного сну.</Newborn79.description>
+  <Newborn79.title>немовля</Newborn79.title>
+  <Newborn79.titleShort>немовля</Newborn79.titleShort>
+  <TribeChild19.description>[PAWN_nameDef] виріс(-ла) в нашому племені.</TribeChild19.description>
+  <TribeChild19.title>дитина племені</TribeChild19.title>
+  <TribeChild19.titleShort>племінний</TribeChild19.titleShort>
+  <TribeChild19.titleShortFemale>племінна</TribeChild19.titleShortFemale>
+  <TribeMember57.description>[PAWN_nameDef] став(-ла) дорослим(-ою) у нашому племені. Історія [PAWN_possessive] ще пишеться.</TribeMember57.description>
+  <TribeMember57.title>член племені</TribeMember57.title>
+  <TribeMember57.titleShort>племінний</TribeMember57.titleShort>
+  <TribeMember57.titleShortFemale>племінна</TribeMember57.titleShortFemale>
+  <VatgrownChild11.description>[PAWN_nameDef] провів(-ла) більшу частину [PAWN_possessive] дитинства в чані росту.</VatgrownChild11.description>
+  <VatgrownChild11.title>дитина з чана</VatgrownChild11.title>
+  <VatgrownChild11.titleShort>дитина</VatgrownChild11.titleShort>
+  <Archer25.description>[PAWN_nameDef] боровся(-лася) за [PAWN_possessive] плем'я. [PAWN_pronoun] спеціалізувався(-лася) на використанні луків, пілумів та іншої дистанційної зброї.</Archer25.description>
+  <Archer25.title>лучник</Archer25.title>
+  <Archer25.titleFemale>лучниця</Archer25.titleFemale>
+  <Archer25.titleShort>лучник</Archer25.titleShort>
+  <Archer25.titleShortFemale>лучниця</Archer25.titleShortFemale>
+  <Banished68.description>Плем'я [PAWN_nameDef] вигнало [PAWN_objective] після кривавої сутички. [PAWN_pronoun] довгий час виживав(-ла) на самоті в дикій природі.</Banished68.description>
+  <Banished68.title>вигнанець</Banished68.title>
+  <Banished68.titleFemale>вигнанка</Banished68.titleFemale>
+  <Banished68.titleShort>вигнанець</Banished68.titleShort>
+  <Banished68.titleShortFemale>вигнанка</Banished68.titleShortFemale>
+  <Brave88.description>[PAWN_nameDef] орудував(-ла) іквою, сокирами, киями та іншою зброєю ближнього бою в битвах за [PAWN_possessive] плем'я.</Brave88.description>
+  <Brave88.title>хоробрий</Brave88.title>
+  <Brave88.titleFemale>хоробра</Brave88.titleFemale>
+  <Brave88.titleShort>хоробрий</Brave88.titleShort>
+  <Brave88.titleShortFemale>хоробра</Brave88.titleShortFemale>
+  <Butcher40.description>Головним обов'язком [PAWN_nameDef] у мисливському загоні було буткування тварин. [PAWN_pronoun] став(-ла) майстром(-инею) ножа, здатним(-ою) швидко витягти з туші все цінне.</Butcher40.description>
+  <Butcher40.title>м'ясник</Butcher40.title>
+  <Butcher40.titleShort>м'ясник</Butcher40.titleShort>
+  <Carver1.description>[PAWN_nameDef] вирізав(-ла) мистецькі твори для [PAWN_possessive] племені з дерева, каменю й іноді екзотичніших матеріалів. Роботи іноді продавали, а іноді залишали, щоб прикрашати поселення й слугувати осередком ритуалів.</Carver1.description>
+  <Carver1.title>різьбяр</Carver1.title>
+  <Carver1.titleFemale>різьбярка</Carver1.titleFemale>
+  <Carver1.titleShort>різьбяр</Carver1.titleShort>
+  <Carver1.titleShortFemale>різьбярка</Carver1.titleShortFemale>
+  <CaveBuilder81.description>[PAWN_nameDef] спеціалізувався(-лася) на розкопуванні й будівництві печерних комплексів.</CaveBuilder81.description>
+  <CaveBuilder81.title>будівельник печер</CaveBuilder81.title>
+  <CaveBuilder81.titleFemale>будівельниця печер</CaveBuilder81.titleFemale>
+  <CaveBuilder81.titleShort>будівельник печер</CaveBuilder81.titleShort>
+  <CaveBuilder81.titleShortFemale>будівельниця печер</CaveBuilder81.titleShortFemale>
+  <Digger31.description>[PAWN_nameDef] працював(-ла) в шахтах і печерах, викопуючи приміщення для зберігання речей і переховування від загроз. [PAWN_possessive] робота не раз забезпечувала сховки для [PAWN_possessive] друзів.</Digger31.description>
+  <Digger31.title>землекоп</Digger31.title>
+  <Digger31.titleFemale>землекопка</Digger31.titleFemale>
+  <Digger31.titleShort>землекоп</Digger31.titleShort>
+  <Digger31.titleShortFemale>землекопка</Digger31.titleShortFemale>
+  <Digger66.description>[PAWN_nameDef] вирубував(-ла) житлові приміщення й добував(-ла) мінерали зі схилів пагорбів і гір. [PAWN_pronoun] навчився(-лася) почуватися як удома, розбираючи каміння й зміцнюючи стіни печер.</Digger66.description>
+  <Digger66.title>землекоп</Digger66.title>
+  <Digger66.titleFemale>землекопка</Digger66.titleFemale>
+  <Digger66.titleShort>землекоп</Digger66.titleShort>
+  <Digger66.titleShortFemale>землекопка</Digger66.titleShortFemale>
+  <Excavator55.description>[PAWN_nameDef] працював(-ла) на розкопках, витягуючи цінні предмети й матеріали з давніх ущільнених руїн. [PAWN_pronoun] навчився(-лася) помічати цінності в землі й користуватися різноманітними розкопувальними інструментами.</Excavator55.description>
+  <Excavator55.title>розкопувач</Excavator55.title>
+  <Excavator55.titleFemale>розкопувачка</Excavator55.titleFemale>
+  <Excavator55.titleShort>розкопувач</Excavator55.titleShort>
+  <Excavator55.titleShortFemale>розкопувачка</Excavator55.titleShortFemale>
+  <Framer37.description>[PAWN_nameDef] відповідав(-ла) за зведення споруд, у яких жили [PAWN_possessive] одноплемінники. Це включало як тимчасові споруди для кочових мандрівок, так і постійні поселення. Частиною роботи був збір будівельних матеріалів із місцевих рослин.</Framer37.description>
+  <Framer37.title>каркасний будівельник</Framer37.title>
+  <Framer37.titleFemale>каркасна будівельниця</Framer37.titleFemale>
+  <Framer37.titleShort>будівельник</Framer37.titleShort>
+  <Framer37.titleShortFemale>будівельниця</Framer37.titleShortFemale>
+  <Gatherer70.description>Використовуючи [PAWN_possessive] знання рослин, коренів і ягід, [PAWN_nameDef] міг(-ла) знайти їжу навіть у найбільш безплідних краєвидах. [PAWN_pronoun] тримався(-лася) подалі від тварин.</Gatherer70.description>
+  <Gatherer70.title>збирач</Gatherer70.title>
+  <Gatherer70.titleFemale>збирачка</Gatherer70.titleFemale>
+  <Gatherer70.titleShort>збирач</Gatherer70.titleShort>
+  <Gatherer70.titleShortFemale>збирачка</Gatherer70.titleShortFemale>
+  <Healer46.description>Після того як старшого цілителя [PAWN_possessive] племені вбили під час рейду, [PAWN_nameDef] узяв(-ла) на себе цю роль. [PAWN_pronoun] проводив(-ла) [PAWN_possessive] дні, збираючи поблизу трави й мінеральні сполуки для напрочуд дієвих ліків.</Healer46.description>
+  <Healer46.title>цілитель</Healer46.title>
+  <Healer46.titleFemale>цілителька</Healer46.titleFemale>
+  <Healer46.titleShort>цілитель</Healer46.titleShort>
+  <Healer46.titleShortFemale>цілителька</Healer46.titleShortFemale>
+  <HearthTender66.description>Поки інші полювали й збирали їжу, [PAWN_nameDef] залишався(-лася) вдома, щоб готувати й доглядати за молодими та хворими.</HearthTender66.description>
+  <HearthTender66.title>доглядач домашнього вогнища</HearthTender66.title>
+  <HearthTender66.titleFemale>доглядачка домашнього вогнища</HearthTender66.titleFemale>
+  <HearthTender66.titleShort>доглядач</HearthTender66.titleShort>
+  <HearthTender66.titleShortFemale>доглядачка</HearthTender66.titleShortFemale>
+  <Herder33.description>[PAWN_nameDef] пас(-ла) різних тварин, щоб допомагати годувати й одягати [PAWN_possessive] плем'я в дорозі. [PAWN_nameDef] навчився(-лася) заспокоювати й скеровувати звірів, а також добувати [PAWN_possessive] власну їжу в мандрівці.</Herder33.description>
+  <Herder33.title>пастух</Herder33.title>
+  <Herder33.titleFemale>пастушка</Herder33.titleFemale>
+  <Herder33.titleShort>пастух</Herder33.titleShort>
+  <Herder33.titleShortFemale>пастушка</Herder33.titleShortFemale>
+  <Hunter74.description>[PAWN_nameDef] вистежував(-ла), ловив(-ла) й убивав(-ла) тварин заради м'яса й шкіри.\n\n[PAWN_nameDef] користувався(-лася) як дистанційною, так і ближньою зброєю. Іноді [PAWN_pronoun] полював(-ла) разом із тваринами.</Hunter74.description>
+  <Hunter74.title>мисливець</Hunter74.title>
+  <Hunter74.titleFemale>мисливиця</Hunter74.titleFemale>
+  <Hunter74.titleShort>мисливець</Hunter74.titleShort>
+  <Hunter74.titleShortFemale>мисливиця</Hunter74.titleShortFemale>
+  <Logger16.description>[PAWN_nameDef] рубав(-ла) дерева й віз(-ла) їхню деревину назад у плем'я. [PAWN_pronoun] орудував(-ла) [PAWN_possessive] сокирою з майстерністю митця й силою муффало, що мчить на таран.</Logger16.description>
+  <Logger16.title>лісоруб</Logger16.title>
+  <Logger16.titleShort>лісоруб</Logger16.titleShort>
+  <Loner61.description>[PAWN_nameDef] ніколи особливо не любив(-ла) племінну раду чи щорічні свята. [PAWN_pronoun] віддавав(-ла) перевагу відкритій рівнині й свисту вітру крізь скелі.\n\n[PAWN_pronoun] час від часу відвідував(-ла) [PAWN_possessive] плем'я, але здебільшого дбав(-ла) про [PAWN_objective], покладаючись на [PAWN_possessive] власні навички виживання.</Loner61.description>
+  <Loner61.title>самітник</Loner61.title>
+  <Loner61.titleFemale>самітниця</Loner61.titleFemale>
+  <Loner61.titleShort>самітник</Loner61.titleShort>
+  <Loner61.titleShortFemale>самітниця</Loner61.titleShortFemale>
+  <LoreKeeper51.description>[PAWN_nameDef] був(-ла) представником(-цею) довгої династії зберігачів знань у [PAWN_possessive] племені. Щоночі біля вогнища [PAWN_pronoun] передавав(-ла) давні знання й корисну мудрість через історії.</LoreKeeper51.description>
+  <LoreKeeper51.title>зберігач знань</LoreKeeper51.title>
+  <LoreKeeper51.titleFemale>зберігачка знань</LoreKeeper51.titleFemale>
+  <LoreKeeper51.titleShort>зберігач</LoreKeeper51.titleShort>
+  <LoreKeeper51.titleShortFemale>зберігачка</LoreKeeper51.titleShortFemale>
+  <Malingerer28.description>[PAWN_nameDef] часто вдавав(-ла) хворобу, щоб уникнути [PAWN_possessive] обов'язків. Відпочиваючи в хатині для хворих, [PAWN_pronoun] розповідав(-ла) дітям історії.</Malingerer28.description>
+  <Malingerer28.title>симулянт</Malingerer28.title>
+  <Malingerer28.titleFemale>симулянтка</Malingerer28.titleFemale>
+  <Malingerer28.titleShort>симулянт</Malingerer28.titleShort>
+  <Malingerer28.titleShortFemale>симулянтка</Malingerer28.titleShortFemale>
+  <MuffaloShaman95.description>Завдяки [PAWN_possessive] тихій мудрості й великій силі [PAWN_nameDef] став(-ла) духовним провідником(-цею) для [PAWN_possessive] племені. [PAWN_pronoun] мав(-ла) особливий зв'язок із великим духом муффало.</MuffaloShaman95.description>
+  <MuffaloShaman95.title>шаман муффало</MuffaloShaman95.title>
+  <MuffaloShaman95.titleFemale>шаманка муффало</MuffaloShaman95.titleFemale>
+  <MuffaloShaman95.titleShort>шаман</MuffaloShaman95.titleShort>
+  <MuffaloShaman95.titleShortFemale>шаманка</MuffaloShaman95.titleShortFemale>
+  <PlankCutter72.description>[PAWN_nameDef] допомагав(-ла) [PAWN_possessive] племені зводити величезні дерев'яні споруди, розпилюючи дерева на міцні дошки. [PAWN_nameDef] добре зрозумів(-ла), як дерево росте й розколюється.</PlankCutter72.description>
+  <PlankCutter72.title>розпилювач дощок</PlankCutter72.title>
+  <PlankCutter72.titleShort>розпилювач дощок</PlankCutter72.titleShort>
+  <Scout59.description>Відколи [PAWN_possessive] плем'я вступило в контакт із місцевими чужинцями, [PAWN_nameDef] почав(-ла) здавати [PAWN_possessive] послуги як провідник(-ця). Частий контакт із давніми технологіями зробив [PAWN_objective] звичним(-ою) до втрачених машин.</Scout59.description>
+  <Scout59.title>розвідник</Scout59.title>
+  <Scout59.titleFemale>розвідниця</Scout59.titleFemale>
+  <Scout59.titleShort>розвідник</Scout59.titleShort>
+  <Scout59.titleShortFemale>розвідниця</Scout59.titleShortFemale>
+  <StewKeeper95.description>[PAWN_nameDef] готував(-ла) страви з рослин і тварин, яких приносили збирачі, фермери й мисливці [PAWN_possessive] племені. [PAWN_pronoun] мусив(-ла) дбати, щоб їжа була калорійною, довго зберігалася й була корисною. [PAWN_pronoun] часто обробляв(-ла) рослини, а іноді [PAWN_objective] доводилося збирати їх самотужки.</StewKeeper95.description>
+  <StewKeeper95.title>зберігач страви</StewKeeper95.title>
+  <StewKeeper95.titleFemale>зберігачка страви</StewKeeper95.titleFemale>
+  <StewKeeper95.titleShort>кухар</StewKeeper95.titleShort>
+  <StewKeeper95.titleShortFemale>кухарка</StewKeeper95.titleShortFemale>
+  <Tamer79.description>Роллю [PAWN_nameDef] у [PAWN_possessive] племені було єднання з навколишнім природним світом — особливо зі світом тварин. Крім духовної ролі, [PAWN_pronoun] також приручав(-ла) диких звірів і доглядав(-ла) за ними, поки вони служили племені.</Tamer79.description>
+  <Tamer79.title>приборкувач</Tamer79.title>
+  <Tamer79.titleFemale>приборкувачка</Tamer79.titleFemale>
+  <Tamer79.titleShort>приборкувач</Tamer79.titleShort>
+  <Tamer79.titleShortFemale>приборкувачка</Tamer79.titleShortFemale>
+  <TreehouseBuilder86.description>[PAWN_nameDef] будував(-ла) будинки серед дерев, а іноді й підвішеними на них, для [PAWN_possessive] людей, які подорожували чи збирали їжу. [PAWN_nameDef] навчився(-лася) якнайкраще знаходити й використовувати дикі рослини та відганяти диких тварин.</TreehouseBuilder86.description>
+  <TreehouseBuilder86.title>будівельник будинків на деревах</TreehouseBuilder86.title>
+  <TreehouseBuilder86.titleFemale>будівельниця будинків на деревах</TreehouseBuilder86.titleFemale>
+  <TreehouseBuilder86.titleShort>будівельник будинків на деревах</TreehouseBuilder86.titleShort>
+  <TreehouseBuilder86.titleShortFemale>будівельниця будинків на деревах</TreehouseBuilder86.titleShortFemale>
+  <VengefulHunter32.description>Після смерті близького друга від нападу звіра [PAWN_nameDef] почав(-ла) полювання на відповідальну тварину. [PAWN_pronoun] вистежив(-ла) її до сусіднього села й знайшов(-шла) там одного з селян у її шкурі.</VengefulHunter32.description>
+  <VengefulHunter32.title>мстивий мисливець</VengefulHunter32.title>
+  <VengefulHunter32.titleFemale>мстива мисливиця</VengefulHunter32.titleFemale>
+  <VengefulHunter32.titleShort>мстивий</VengefulHunter32.titleShort>
+  <VengefulHunter32.titleShortFemale>мстива</VengefulHunter32.titleShortFemale>
+  <Warrior94.description>[PAWN_nameDef] був(-ла) грізним(-ою) воїном(-ю), вправним(-ою) з багатьма видами зброї. [PAWN_pronoun] брав(-ла) участь у багатьох битвах.</Warrior94.description>
+  <Warrior94.title>воїн</Warrior94.title>
+  <Warrior94.titleFemale>воїтелька</Warrior94.titleFemale>
+  <Warrior94.titleShort>воїн</Warrior94.titleShort>
+  <Warrior94.titleShortFemale>воїтелька</Warrior94.titleShortFemale>
+  <Weaver63.description>[PAWN_nameDef] був(-ла) майстром(-инею) у роботі з вовною, рослинними волокнами й натуральними барвниками, створюючи гарний одяг для [PAWN_possessive] родичів. [PAWN_possessive] ремісничі вироби часто продавали іншим поселенням.</Weaver63.description>
+  <Weaver63.title>ткач</Weaver63.title>
+  <Weaver63.titleFemale>ткаля</Weaver63.titleFemale>
+  <Weaver63.titleShort>ткач</Weaver63.titleShort>
+  <Weaver63.titleShortFemale>ткаля</Weaver63.titleShortFemale>
+  <AbandonedChild23.description>[PAWN_nameDef] народився(-лася) хворобливим(-ою). Вважаючи, що [PAWN_pronoun] буде лише тягарем для племені, [PAWN_possessive] батьки залишили [PAWN_objective] під відкритим небом. Якось [PAWN_pronoun] вижив(-ла).</AbandonedChild23.description>
+  <AbandonedChild23.title>покинута дитина</AbandonedChild23.title>
+  <AbandonedChild23.titleShort>покинутий</AbandonedChild23.titleShort>
+  <AbandonedChild23.titleShortFemale>покинута</AbandonedChild23.titleShortFemale>
+  <Bookworm19.description>Замість того щоб спілкуватися з іншими дітьми, [PAWN_nameDef] віддавав(-ла) перевагу зануренню в літературу. [PAWN_pronoun] навчив [PAWN_objective] читати в ранньому віці за книжками, купленими в мандрівних торговців.</Bookworm19.description>
+  <Bookworm19.title>книголюб</Bookworm19.title>
+  <Bookworm19.titleFemale>книголюбка</Bookworm19.titleFemale>
+  <Bookworm19.titleShort>книголюб</Bookworm19.titleShort>
+  <Bookworm19.titleShortFemale>книголюбка</Bookworm19.titleShortFemale>
+  <BuddingArtist44.description>[PAWN_nameDef] мав(-ла) хист до мистецтва. Торговці й колекціонери з багатьох різних суспільств прагнули купити [PAWN_possessive] творіння.</BuddingArtist44.description>
+  <BuddingArtist44.title>митець-початківець</BuddingArtist44.title>
+  <BuddingArtist44.titleFemale>мисткиня-початківиця</BuddingArtist44.titleFemale>
+  <BuddingArtist44.titleShort>митець</BuddingArtist44.titleShort>
+  <BuddingArtist44.titleShortFemale>мисткиня</BuddingArtist44.titleShortFemale>
+  <Bully70.description>[PAWN_nameDef] знущався(-лася) з інших дітей заради розваги. Щоб зайняти [PAWN_objective], старійшина в ранньому віці призначив [PAWN_objective] до мисливського загону.</Bully70.description>
+  <Bully70.title>задирака</Bully70.title>
+  <Bully70.titleFemale>задирака</Bully70.titleFemale>
+  <Bully70.titleShort>задирака</Bully70.titleShort>
+  <Bully70.titleShortFemale>задирака</Bully70.titleShortFemale>
+  <CaveChild30.description>[PAWN_nameDef] виріс(-ла) у великому й заплутаному печерному комплексі, що тягнувся глибоко в схил гори. [PAWN_pronoun] допомагав(-ла) дорослим підтримувати й покращувати глибокі печери.</CaveChild30.description>
+  <CaveChild30.title>печерна дитина</CaveChild30.title>
+  <CaveChild30.titleShort>печерна дитина</CaveChild30.titleShort>
+  <CrashBaby32.description>Ще немовлям [PAWN_nameDef] став(-ла) єдиним(-ою) вцілілим(-ою) у смертельній катастрофі космічного корабля. Плем'я, що проходило повз, знайшло [PAWN_objective] в уламках і всиновило [PAWN_objective].</CrashBaby32.description>
+  <CrashBaby32.title>дитина катастрофи</CrashBaby32.title>
+  <CrashBaby32.titleShort>дитина катастрофи</CrashBaby32.titleShort>
+  <FireKeeper44.description>[PAWN_nameDef] відповідав(-ла) за підтримання вогню в племені. [PAWN_pronoun] ставився(-лася) до цього обов'язку дуже серйозно.</FireKeeper44.description>
+  <FireKeeper44.title>охоронець вогню</FireKeeper44.title>
+  <FireKeeper44.titleFemale>охоронниця вогню</FireKeeper44.titleFemale>
+  <FireKeeper44.titleShort>охоронець</FireKeeper44.titleShort>
+  <FireKeeper44.titleShortFemale>охоронниця</FireKeeper44.titleShortFemale>
+  <Herder19.description>[PAWN_nameDef] доглядав(-ла) стада муффало, оберігаючи їх від хижаків і лікуючи хворих тварин. Це була тиха робота, але [PAWN_pronoun] любив(-ла) бути подалі від людей.</Herder19.description>
+  <Herder19.title>пастух</Herder19.title>
+  <Herder19.titleFemale>пастушка</Herder19.titleFemale>
+  <Herder19.titleShort>пастух</Herder19.titleShort>
+  <Herder19.titleShortFemale>пастушка</Herder19.titleShortFemale>
+  <Hideaway7.description>Надмірно захисливі батьки [PAWN_nameDef] заохочували [PAWN_objective] щодня залишатися вдома. Хоч [PAWN_pronoun] і мав(-ла) багато часу для читання й ремесел, [PAWN_pronoun] так і не розвинув(-ла) звичайних соціальних навичок.</Hideaway7.description>
+  <Hideaway7.title>відлюдник</Hideaway7.title>
+  <Hideaway7.titleFemale>відлюдниця</Hideaway7.titleFemale>
+  <Hideaway7.titleShort>відлюдник</Hideaway7.titleShort>
+  <Hideaway7.titleShortFemale>відлюдниця</Hideaway7.titleShortFemale>
+  <ReclusiveChild81.description>[PAWN_nameDef] не навчився(-лася) говорити, доки [PAWN_pronoun] не досяг(-ла) майже п'яти років. Навіть тоді [PAWN_pronoun] вважав(-ла) за краще, щоб [PAWN_objective] триматися осторонь.\n\nНа жаль для [PAWN_possessive] опікунів, [PAWN_pronoun] звик(-ла) тікати й тижнями жити в дикій природі.</ReclusiveChild81.description>
+  <ReclusiveChild81.title>відлюдна дитина</ReclusiveChild81.title>
+  <ReclusiveChild81.titleShort>відлюдний</ReclusiveChild81.titleShort>
+  <ReclusiveChild81.titleShortFemale>відлюдна</ReclusiveChild81.titleShortFemale>
+  <Scavenger22.description>[PAWN_nameDef] провів(-ла) [PAWN_possessive] дитинство, тікаючи від чорної роботи, щоб копирсатися в уламках і руїнах у пошуках скарбів. [PAWN_possessive] природна цікавість втягнула [PAWN_objective] у безліч неприємностей, але також принесла багато цікавих знахідок.</Scavenger22.description>
+  <Scavenger22.title>збирач</Scavenger22.title>
+  <Scavenger22.titleFemale>збирачка</Scavenger22.titleFemale>
+  <Scavenger22.titleShort>збирач</Scavenger22.titleShort>
+  <Scavenger22.titleShortFemale>збирачка</Scavenger22.titleShortFemale>
+  <SoleSurvivor21.description>Усе плем'я [PAWN_nameDef] було знищено під час рейду. Хоч [PAWN_pronoun] і був(-ла) всиновлений(-а) іншою групою, [PAWN_pronoun] отримав(-ла) емоційну травму й вважав(-ла) за краще залишатися поблизу дому, готуючи й доглядаючи врожай.</SoleSurvivor21.description>
+  <SoleSurvivor21.title>єдиний вцілілий</SoleSurvivor21.title>
+  <SoleSurvivor21.titleFemale>єдина вціліла</SoleSurvivor21.titleFemale>
+  <SoleSurvivor21.titleShort>вцілілий</SoleSurvivor21.titleShort>
+  <SoleSurvivor21.titleShortFemale>вціліла</SoleSurvivor21.titleShortFemale>
+  <TribeChild40.description>[PAWN_nameDef] виріс(-ла) в племені, бігаючи селом, пересуваючись зі стадами муффало й опановуючи життєво важливі навички від [PAWN_possessive] батьків.\n\n[PAWN_pronoun] так і не навчився(-лася) читати й ніколи не бачив(-ла) машини, яка не була б давньою руїною.</TribeChild40.description>
+  <TribeChild40.title>дитина племені</TribeChild40.title>
+  <TribeChild40.titleShort>племінний</TribeChild40.titleShort>
+  <TribeChild40.titleShortFemale>племінна</TribeChild40.titleShortFemale>
+  <VengefulChild43.description>Дитиною [PAWN_nameDef] повернувся(-лася) до [PAWN_possessive] села й побачив(-ла), що його знищили бандити. [PAWN_pronoun] поклявся(-лася) помститися нападникам і почав(-ла) кривавий розбій у дикій природі.</VengefulChild43.description>
+  <VengefulChild43.title>мстива дитина</VengefulChild43.title>
+  <VengefulChild43.titleShort>мстивий</VengefulChild43.titleShort>
+  <VengefulChild43.titleShortFemale>мстива</VengefulChild43.titleShortFemale>
+</LanguageData>
