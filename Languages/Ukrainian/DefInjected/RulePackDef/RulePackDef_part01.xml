@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Sentence_RecruitAttemptAccepted.rulePack.rulesStrings>&lt;li&gt;sent-&gt;[RECIPIENT_nameDef] прийняв(-ла) пропозицію й приєднався(-лася) до громади [INITIATOR_nameDef].&lt;/li&gt;</Sentence_RecruitAttemptAccepted.rulePack.rulesStrings>
+  <Sentence_RecruitAttemptRejected.rulePack.rulesStrings>&lt;li&gt;sent-&gt;[RECIPIENT_nameDef] відмовив(-ла).&lt;/li&gt;</Sentence_RecruitAttemptRejected.rulePack.rulesStrings>
+  <Sentence_MarriageProposalAccepted.rulePack.rulesStrings>&lt;li&gt;sent-&gt;[RECIPIENT_nameDef] погодився(-лася), і тепер вони заручені.&lt;/li&gt;</Sentence_MarriageProposalAccepted.rulePack.rulesStrings>
+  <Sentence_MarriageProposalRejected.rulePack.rulesStrings>&lt;li&gt;sent-&gt;[RECIPIENT_nameDef] відхилив(-ла) пропозицію.&lt;/li&gt;</Sentence_MarriageProposalRejected.rulePack.rulesStrings>
+  <Sentence_MarriageProposalRejectedBrokeUp.rulePack.rulesStrings>&lt;li&gt;sent-&gt;Це було надто важко для подальших стосунків, і тепер вони розлучилися.&lt;/li&gt;</Sentence_MarriageProposalRejectedBrokeUp.rulePack.rulesStrings>
+  <Sentence_RomanceAttemptAccepted.rulePack.rulesStrings>&lt;li&gt;sent-&gt;[RECIPIENT_nameDef] відчув(-ла) потяг і тепер кохана(-ий) [INITIATOR_nameDef].&lt;/li&gt;
+    &lt;li&gt;sent-&gt;[RECIPIENT_nameDef] добре відповів(-ла) і тепер кохана(-ий) [INITIATOR_nameDef].&lt;/li&gt;
+    &lt;li&gt;sent-&gt;[RECIPIENT_nameDef] розпалився(-лася) й погодився(-лася) стати коханою(-им) [INITIATOR_nameDef].&lt;/li&gt;</Sentence_RomanceAttemptAccepted.rulePack.rulesStrings>
+  <Sentence_RomanceAttemptRejected.rulePack.rulesStrings>&lt;li&gt;sent-&gt;[RECIPIENT_nameDef] відхилив(-ла) залицяння.&lt;/li&gt;
+    &lt;li&gt;sent-&gt;[RECIPIENT_nameDef] проігнорував(-ла) залицяння.&lt;/li&gt;
+    &lt;li&gt;sent-&gt;[RECIPIENT_nameDef] відвернувся(-лася) спиною, [RECIPIENT_possessive].&lt;/li&gt;
+    &lt;li&gt;sent-&gt;[RECIPIENT_nameDef] відвернувся(-лася).&lt;/li&gt;
+    &lt;li&gt;sent-&gt;[RECIPIENT_nameDef] відповів(-ла) щонайменше.&lt;/li&gt;
+    &lt;li&gt;sent-&gt;[RECIPIENT_nameDef] не відповів(-ла).&lt;/li&gt;
+    &lt;li&gt;sent-&gt;[RECIPIENT_nameDef] дав(-ла) відкоша [INITIATOR_objective].&lt;/li&gt;</Sentence_RomanceAttemptRejected.rulePack.rulesStrings>
+  <Sentence_SocialFightStarted.rulePack.rulesStrings>&lt;li&gt;sent-&gt;Це розлютило [RECIPIENT_nameDef], і [RECIPIENT_pronoun] почав(-ла) бійку!&lt;/li&gt;</Sentence_SocialFightStarted.rulePack.rulesStrings>
+  <ArtDescriptionRoot_HasTale.rulePack.rulesStrings>&lt;li&gt;r_art_description-&gt;[physical_description_root] [context_sentence]&lt;/li&gt;
+    &lt;li&gt;circumstance_group-&gt;[circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;desc_sentence_group-&gt;[desc_sentence] [style_group]&lt;/li&gt;
+    &lt;li&gt;context_sentence-&gt;Ця [depiction] стосується [tale_noun] від [DATE].&lt;/li&gt;
+    &lt;li&gt;context_sentence-&gt;Ця [depiction] пов'язаний із [tale_noun] від [DATE].&lt;/li&gt;
+    &lt;li&gt;context_sentence-&gt;Ця [depiction] розповідає історію [tale_noun] від [DATE].&lt;/li&gt;</ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+  <ArtDescriptionRoot_Taleless.rulePack.rulesStrings>&lt;li&gt;r_art_description-&gt;[physical_description_root]&lt;/li&gt;
+    &lt;li&gt;desc_sentence_group-&gt;[style_group]&lt;/li&gt;</ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+  <ArtDescriptionUtility_Global.rulePack.rulesStrings>&lt;li&gt;style_group-&gt;[artextra_clause]. [style_clause].&lt;/li&gt;
+    &lt;li&gt;style_group-&gt;[style_clause]. [artconjunction] [artextra_clause].&lt;/li&gt;
+    &lt;li&gt;style_group-&gt;[style_clause].&lt;/li&gt;
+    &lt;li&gt;style_group-&gt;[artextra_clause].&lt;/li&gt;
+    &lt;li&gt;style_group-&gt;&lt;/li&gt;
+    &lt;li&gt;artconjunction(p=6)-&gt;&lt;/li&gt;
+    &lt;li&gt;artconjunction-&gt;як цікавий контраст,&lt;/li&gt;
+    &lt;li&gt;artconjunction-&gt;доповнюючи роботу,&lt;/li&gt;
+    &lt;li&gt;artconjunction-&gt;на додачу до цього,&lt;/li&gt;
+    &lt;li&gt;artconjunction-&gt;разюче,&lt;/li&gt;
+    &lt;li&gt;artconjunction-&gt;провокативно,&lt;/li&gt;
+    &lt;li&gt;artconjunction-&gt;незвично для такого роду робіт,&lt;/li&gt;
+    &lt;li&gt;artconjunction-&gt;хоч мало хто цього очікував,&lt;/li&gt;
+    &lt;li&gt;artconjunction-&gt;крім того,&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;зображення обрамлене [subimageplural]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;на краю зображення — [subimageplural]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;там є [subimagesingle] [side_position]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;суб'єкти перед [subimageany]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;нижню частину зображення займає [subimageany]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;сцена відбувається посеред [Community]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;сцена відбувається на околиці [Community]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;сцена відбувається всередині [Community], збудованої біля [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;якийсь [Character] [idles] [side_position]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;якийсь [pawn_adj] [Character] [idles] [side_position]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;[Quantity_adjphrase] [Character] з'являються [side_position]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;[Quantity_adjphrase] [pawn_adj] [Character] з'являються [side_position]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;якась [Animal] [idles] [side_position]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;якщо примружити очі, [composition] композиція зображення виявляє обриси [subimageany]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;голова [pawn_adj] [PersonJob] з [emotional_expression] виразом наглядає за всім&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;[pawn_adj] [PersonJob] наглядає за всім, [emotional_expression]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;голова [pawn_adj] [PersonJob] наглядає за всім&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;усе зображення виконане ретельним розташуванням [subimageplural]&lt;/li&gt;
+    &lt;li&gt;subimageany-&gt;[subimagesingle]&lt;/li&gt;
+    &lt;li&gt;subimageany-&gt;[subimageplural]&lt;/li&gt;
+    &lt;li&gt;subimagesingle(p=4)-&gt;якийсь [Character]&lt;/li&gt;
+    &lt;li&gt;subimagesingle-&gt;якийсь [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;subimagesingle-&gt;якась [Community]&lt;/li&gt;
+    &lt;li&gt;subimagesingle-&gt;дерево [TreeType]&lt;/li&gt;
+    &lt;li&gt;subimagesingle-&gt;якийсь [Vegetable]&lt;/li&gt;
+    &lt;li&gt;subimagesingle-&gt;якась [AnimalGroup] з [Animal]&lt;/li&gt;
+    &lt;li&gt;subimageplural(p=3)-&gt;[Quantity_adjphrase] [Character]&lt;/li&gt;
+    &lt;li&gt;subimageplural-&gt;[Quantity_adjphrase] [Vegetable]&lt;/li&gt;
+    &lt;li&gt;subimageplural-&gt;[Quantity_adjphrase] [Shape]&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;мертвий&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;вмираючий&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;поранений&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;сплячий&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;стоячий&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;сидячий&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;божевільний&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;молодий&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;старий&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;вкритий [Gore]&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;брудний&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;вдягнений у [Apparel]&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;озброєний [Weapon]&lt;/li&gt;
+    &lt;li&gt;pawn_adj-&gt;який їсть [Vegetable]&lt;/li&gt;
+    &lt;li&gt;emotional_expression-&gt;усміхаючись&lt;/li&gt;
+    &lt;li&gt;emotional_expression-&gt;хмурячись&lt;/li&gt;
+    &lt;li&gt;emotional_expression-&gt;насупившись&lt;/li&gt;
+    &lt;li&gt;emotional_expression-&gt;сміючись&lt;/li&gt;
+    &lt;li&gt;emotional_expression-&gt;витріщившись&lt;/li&gt;
+    &lt;li&gt;emotional_expression-&gt;плачучи&lt;/li&gt;
+    &lt;li&gt;emotional_expression-&gt;кричучи&lt;/li&gt;
+    &lt;li&gt;emotional_expression-&gt;переповнена радістю&lt;/li&gt;
+    &lt;li&gt;idles-&gt;сидить&lt;/li&gt;
+    &lt;li&gt;idles-&gt;стоїть&lt;/li&gt;
+    &lt;li&gt;idles-&gt;чекає&lt;/li&gt;
+    &lt;li&gt;idles-&gt;усміхається&lt;/li&gt;
+    &lt;li&gt;idles-&gt;лежить&lt;/li&gt;
+    &lt;li&gt;idles-&gt;позує&lt;/li&gt;
+    &lt;li&gt;idles-&gt;з'являється&lt;/li&gt;
+    &lt;li&gt;idles-&gt;показаний&lt;/li&gt;
+    &lt;li&gt;idles-&gt;проявляється&lt;/li&gt;
+    &lt;li&gt;idles-&gt;ширяє&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;осторонь&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;на задньому плані&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;вдалині&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;у нижній частині зображення&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;у верхній частині зображення&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;ліворуч від головної сцени&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;праворуч від головної сцени&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;біля краю зображення&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;біля головного об'єкта&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;далеко від головного об'єкта&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;під головним об'єктом&lt;/li&gt;
+    &lt;li&gt;side_position-&gt;за фокусною точкою&lt;/li&gt;
+    &lt;li&gt;style_clause(p=4)-&gt;твір [symbolizes] [ConceptAny]&lt;/li&gt;
+    &lt;li&gt;artextra_clause-&gt;[subimagesingle] [side_position] [symbolizes] [ConceptAny]&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;твір пройнятий ідеєю [ConceptAny] і виконаний у [artstyle_adj] стилі&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;твір виконаний у [artstyle_adj] стилі&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;[artstyle_adj] стиль центральної сцени суперечить [artstyle_adj] зображенню тла&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;твір має [artstyle_adj] відчуття та [composition] структуру&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;загальна композиція [composition]&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;стиль [artstyle_adj] з [artstyle_adj] елементами&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;зображення якимось чином виражає і [ConceptAny], і [ConceptAny]&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;зображення протиставляє [ConceptAny] [ConceptAny]&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;[composition] структура зображення майже суперечить його [artstyle_adj] стилю&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;твір відтінено барвами [Color] і [Color]&lt;/li&gt;
+    &lt;li&gt;style_clause-&gt;майже кожна форма на зображенні, здається, [composition]&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;символізує&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;ніби символізує&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;уособлює&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;ніби уособлює&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;ніби виражає&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;нагадує глядачеві про&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;передає емоції&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;змушує глядача думати про&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;уособлює задум митця&lt;/li&gt;
+    &lt;li&gt;symbolizes-&gt;навіює ідею&lt;/li&gt;
+    &lt;li&gt;depicts-&gt;зображує&lt;/li&gt;
+    &lt;li&gt;depicts-&gt;показує&lt;/li&gt;
+    &lt;li&gt;depicts-&gt;змальовує&lt;/li&gt;
+    &lt;li&gt;depicts-&gt;нагадує&lt;/li&gt;
+    &lt;li&gt;depicts-&gt;ілюструє&lt;/li&gt;
+    &lt;li&gt;depicts-&gt;уособлює&lt;/li&gt;
+    &lt;li&gt;depicts-&gt;має форму&lt;/li&gt;
+    &lt;li&gt;depiction-&gt;ілюстрація&lt;/li&gt;
+    &lt;li&gt;depiction-&gt;картина&lt;/li&gt;
+    &lt;li&gt;depiction-&gt;репрезентація&lt;/li&gt;
+    &lt;li&gt;depiction-&gt;візуалізація&lt;/li&gt;
+    &lt;li&gt;depiction-&gt;композиція&lt;/li&gt;
+    &lt;li&gt;depiction-&gt;мистецька робота&lt;/li&gt;
+    &lt;li&gt;composition-&gt;трикутна&lt;/li&gt;
+    &lt;li&gt;composition-&gt;прямокутна&lt;/li&gt;
+    &lt;li&gt;composition-&gt;квадратна&lt;/li&gt;
+    &lt;li&gt;composition-&gt;незбалансована&lt;/li&gt;
+    &lt;li&gt;composition-&gt;добре збалансована&lt;/li&gt;
+    &lt;li&gt;composition-&gt;динамічна&lt;/li&gt;
+    &lt;li&gt;composition-&gt;статична&lt;/li&gt;
+    &lt;li&gt;composition-&gt;вертикальна&lt;/li&gt;
+    &lt;li&gt;composition-&gt;горизонтальна&lt;/li&gt;
+    &lt;li&gt;composition-&gt;зосереджена&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;неоригінальний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;простий&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;складний і реалістичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;сюрреалістичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;класичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;сучасний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;символічний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;аматорський, але привабливий&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;уважний до деталей&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;блочний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;кубістичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;імпресіоністичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;експресіоністичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;фотографічний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;бароковий&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;дадаїстський&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;глітч-арт&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;піксельний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;фовістський&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;народний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;фігуративний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;хвилястий&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;геометричний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;абстрактний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;гіперреалістичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;поп-артівський&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;мінімалістичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;неокласичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;цел-шейдинговий&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;постімпресіоністичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;пуристський&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;рококовий&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;романський&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;романтичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;графіті-подібний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;еротичний&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;чуттєвий&lt;/li&gt;
+    &lt;li&gt;artstyle_adj-&gt;щирий&lt;/li&gt;</ArtDescriptionUtility_Global.rulePack.rulesStrings>
+  <ArtDescription_Furniture.rulePack.rulesStrings>&lt;li&gt;physical_description_root-&gt;Ці меблі гравійовані [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Ці меблі прикрашає [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Гравіювання на цих меблях [depicts] [image]. [desc_sentence_group]&lt;/li&gt;</ArtDescription_Furniture.rulePack.rulesStrings>
+  <ArtDescription_SarcophagusPlate.rulePack.rulesStrings>&lt;li&gt;physical_description_root-&gt;Саркофаг гравійований [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Саркофаг прикрашає [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Саркофаг гравійований [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Гравіювання на цьому саркофазі [depicts] [image]. [desc_sentence_group]&lt;/li&gt;</ArtDescription_SarcophagusPlate.rulePack.rulesStrings>
+  <ArtDescription_Sculpture.rulePack.rulesStrings>&lt;li&gt;physical_description_root-&gt;Ця [sculpture] [depicts] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Ця [sculpture] прикрашена [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;На цій [sculpture] зображена [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;sculpture-&gt;скульптура&lt;/li&gt;
+    &lt;li&gt;sculpture-&gt;робота&lt;/li&gt;
+    &lt;li&gt;sculpture-&gt;річ&lt;/li&gt;
+    &lt;li&gt;sculpture-&gt;різьба&lt;/li&gt;</ArtDescription_Sculpture.rulePack.rulesStrings>
+  <ArtDescription_WeaponGun.rulePack.rulesStrings>&lt;li&gt;physical_description_root-&gt;Ця зброя гравійована [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Цю зброю прикрашає [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Гравіювання на цій зброї [depicts] [image]. [desc_sentence_group]&lt;/li&gt;</ArtDescription_WeaponGun.rulePack.rulesStrings>
+  <ArtDescription_WeaponMelee.rulePack.rulesStrings>&lt;li&gt;physical_description_root-&gt;Ця зброя гравійована [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Цю зброю прикрашає [depiction] [image]. [desc_sentence_group]&lt;/li&gt;
+    &lt;li&gt;physical_description_root-&gt;Гравіювання на цій зброї [depicts] [image]. [desc_sentence_group]&lt;/li&gt;</ArtDescription_WeaponMelee.rulePack.rulesStrings>
+  <TalelessImages.rulePack.rulesStrings>&lt;li&gt;image-&gt;самотній [Character] [desc_pawn]&lt;/li&gt;
+    &lt;li&gt;image-&gt;самотній [Character] [desc_pawn] біля [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;image-&gt;самотній [Character] [desc_pawn] біля [Community]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Character] [desc_pawn] в оточенні інших [Character]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Character] граються в [Game]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Character] [desc_pawn] грається в [Game] із [Quantity_adjphrase] [Character]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Character] [desc_pawn] тримає [Weapon]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Character] [desc_pawn] їсть [Vegetable]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] [PersonJob] і [PersonJob] разом їдять [Vegetable]&lt;/li&gt;
+    &lt;li&gt;image-&gt;другорядна знаменитість [NamePerson] [desc_pawn]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Character] в одязі [Apparel] [desc_pawn]&lt;/li&gt;
+    &lt;li&gt;image-&gt;якась [Community]&lt;/li&gt;
+    &lt;li&gt;image-&gt;якийсь [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;image-&gt;якась [Weapon]&lt;/li&gt;
+    &lt;li&gt;image-&gt;дерево [TreeType]&lt;/li&gt;
+    &lt;li&gt;image-&gt;якийсь [NaturalObject]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] [Weapon]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] [Vegetable]&lt;/li&gt;
+    &lt;li&gt;image-&gt;порожній [Apparel]&lt;/li&gt;
+    &lt;li&gt;image-&gt;якась [Shape]&lt;/li&gt;
+    &lt;li&gt;image-&gt;якась [Shape] в оточенні інших [Shape]&lt;/li&gt;
+    &lt;li&gt;image-&gt;абстрактне зображення [ConceptAny]&lt;/li&gt;
+    &lt;li&gt;image-&gt;якась [AdjectiveAny] абстрактна форма&lt;/li&gt;
+    &lt;li&gt;desc_pawn(p=12)-&gt;&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;летить у повітрі&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;зависає в повітрі&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;рухається ліворуч&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;рухається праворуч&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;сидить на столі&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;видно крізь дзеркало&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;показаний силуетом&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;їде на [Animal] в одязі [Apparel]&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;виглядає [AdjectiveAny]&lt;/li&gt;
+    &lt;li&gt;desc_pawn-&gt;вкритий [Gore]&lt;/li&gt;</TalelessImages.rulePack.rulesStrings>
+  <Battle_Brawl.rulePack.rulesStrings>&lt;li&gt;r_battlename-&gt;Бій без правил&lt;/li&gt;</Battle_Brawl.rulePack.rulesStrings>
+  <Battle_Duel.rulePack.rulesStrings>&lt;li&gt;r_battlename-&gt;[PARTICIPANT1_nameDef] проти [PARTICIPANT2_nameDef]&lt;/li&gt;</Battle_Duel.rulePack.rulesStrings>
+  <Battle_Internal.rulePack.rulesStrings>&lt;li&gt;r_battlename-&gt;внутрішній конфлікт [FACTION1_name]&lt;/li&gt;</Battle_Internal.rulePack.rulesStrings>
+  <Battle_Solo.rulePack.rulesStrings>&lt;li&gt;r_battlename-&gt;рапорт [PARTICIPANT1_nameDef]&lt;/li&gt;</Battle_Solo.rulePack.rulesStrings>
+  <Battle_War.rulePack.rulesStrings>&lt;li&gt;r_battlename-&gt;[FACTION1_name] проти [FACTION2_name]&lt;/li&gt;</Battle_War.rulePack.rulesStrings>
+</LanguageData>
