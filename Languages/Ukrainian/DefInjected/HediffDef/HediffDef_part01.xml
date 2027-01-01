@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AlcoholAddiction.label>алкогольна залежність</AlcoholAddiction.label>
+  <AlcoholAddiction.description>Хімічна залежність від алкоголю. Тривала присутність алкоголю в організмі спричинила неврологічні адаптації на клітинному рівні, тож мозок більше не може нормально функціонувати без наркотику.\n\nБез регулярних доз алкоголю почнуться симптоми абстиненції. Однак тривала тверезість змусить мозок адаптуватися назад до нормального стану й подолає залежність.</AlcoholAddiction.description>
+  <AlcoholAddiction.stages.withdrawal.label>абстиненція</AlcoholAddiction.stages.withdrawal.label>
+  <AlcoholHigh.label>алкоголь</AlcoholHigh.label>
+  <AlcoholHigh.description>Алкоголь у крові. Він робить людей щасливішими, але знижує їхні здібності.</AlcoholHigh.description>
+  <AlcoholHigh.labelNoun>сп'яніння</AlcoholHigh.labelNoun>
+  <AlcoholHigh.stages.warm.label>теплінь</AlcoholHigh.stages.warm.label>
+  <AlcoholHigh.stages.tipsy.label>напідпитку</AlcoholHigh.stages.tipsy.label>
+  <AlcoholHigh.stages.drunk.label>п'яний</AlcoholHigh.stages.drunk.label>
+  <AlcoholHigh.stages.hammered.label>вщент п'яний</AlcoholHigh.stages.hammered.label>
+  <AlcoholHigh.stages.blackout.label>відключка</AlcoholHigh.stages.blackout.label>
+  <AlcoholTolerance.label>толерантність до алкоголю</AlcoholTolerance.label>
+  <AlcoholTolerance.description>Накопичена толерантність до алкоголю. Чим сильніша ця толерантність, тим більше алкоголю потрібно для того самого ефекту.</AlcoholTolerance.description>
+  <AlcoholTolerance.stages.small.label>мала</AlcoholTolerance.stages.small.label>
+  <AlcoholTolerance.stages.large.label>велика</AlcoholTolerance.stages.large.label>
+  <AlcoholTolerance.stages.massive.label>масивна</AlcoholTolerance.stages.massive.label>
+  <Hangover.label>похмілля</Hangover.label>
+  <Hangover.description>Неприємний відкладений наслідок алкогольного сп'яніння.</Hangover.description>
+  <Hangover.labelNoun>похмілля</Hangover.labelNoun>
+  <Hangover.stages.slight.label>легке</Hangover.stages.slight.label>
+  <Hangover.stages.strong.label>сильне</Hangover.stages.strong.label>
+  <Hangover.stages.pounding.label>нестерпне</Hangover.stages.pounding.label>
+  <AmbrosiaAddiction.label>залежність від амброзії</AmbrosiaAddiction.label>
+  <AmbrosiaAddiction.description>Хімічна залежність від амброзії. Тривала присутність амброзії в організмі спричинила неврологічні адаптації на клітинному рівні, тож мозок більше не може нормально функціонувати без наркотику.\n\nБез регулярних доз амброзії почнуться симптоми абстиненції. Однак тривала тверезість змусить мозок адаптуватися назад до нормального стану й подолає залежність.</AmbrosiaAddiction.description>
+  <AmbrosiaAddiction.stages.withdrawal.label>абстиненція</AmbrosiaAddiction.stages.withdrawal.label>
+  <AmbrosiaHigh.label>тепло амброзії</AmbrosiaHigh.label>
+  <AmbrosiaHigh.description>Хімічні речовини амброзії в крові. Вони піднімають настрій.</AmbrosiaHigh.description>
+  <AmbrosiaTolerance.label>толерантність до амброзії</AmbrosiaTolerance.label>
+  <AmbrosiaTolerance.description>Накопичена толерантність до амброзії. Чим сильніша ця толерантність, тим більше амброзії потрібно для того самого ефекту.</AmbrosiaTolerance.description>
+  <AmbrosiaTolerance.stages.small.label>мала</AmbrosiaTolerance.stages.small.label>
+  <AmbrosiaTolerance.stages.large.label>велика</AmbrosiaTolerance.stages.large.label>
+  <AmbrosiaTolerance.stages.massive.label>масивна</AmbrosiaTolerance.stages.massive.label>
+  <GoJuiceAddiction.label>залежність від го-джусу</GoJuiceAddiction.label>
+  <GoJuiceAddiction.description>Хімічна залежність від го-джусу. Тривала присутність го-джусу в організмі спричинила неврологічні адаптації на клітинному рівні, тож мозок більше не може нормально функціонувати без наркотику.\n\nБез регулярних доз го-джусу почнуться симптоми абстиненції. Однак тривала тверезість змусить мозок адаптуватися назад до нормального стану й подолає залежність.</GoJuiceAddiction.description>
+  <GoJuiceAddiction.stages.withdrawal.label>абстиненція</GoJuiceAddiction.stages.withdrawal.label>
+  <GoJuiceHigh.label>під дією го-джусу</GoJuiceHigh.label>
+  <GoJuiceHigh.description>Го-джус у крові. Він надзвичайно посилює бойові здібності й миттєво збільшує пси-фокус під час першого введення.</GoJuiceHigh.description>
+  <GoJuiceHigh.labelNoun>ефект го-джусу</GoJuiceHigh.labelNoun>
+  <GoJuiceTolerance.label>толерантність до го-джусу</GoJuiceTolerance.label>
+  <GoJuiceTolerance.description>Накопичена толерантність до го-джусу. Чим сильніша ця толерантність, тим більше го-джусу потрібно для того самого ефекту.</GoJuiceTolerance.description>
+  <GoJuiceTolerance.stages.small.label>мала</GoJuiceTolerance.stages.small.label>
+  <GoJuiceTolerance.stages.large.label>велика</GoJuiceTolerance.stages.large.label>
+  <GoJuiceTolerance.stages.massive.label>масивна</GoJuiceTolerance.stages.massive.label>
+  <ArchotechArm.label>архотехнічна рука</ArchotechArm.label>
+  <ArchotechArm.description>Встановлена архотехнічна рука. Вона досить сильна, щоб розчавити товсту гілку твердої деревини, і досить точна, щоб написати сонет на зернині рису. Вона виглядає й відчувається як природна плоть, але пошкодити її важче, ніж пластисталь. Навіть якщо її пошкодити, вона згодом відновлюється сама. Її внутрішня будова — загадка для всіх людських умів.</ArchotechArm.description>
+  <ArchotechArm.comps.HediffComp_VerbGiver.tools.fist.label>кулак</ArchotechArm.comps.HediffComp_VerbGiver.tools.fist.label>
+  <ArchotechArm.labelNoun>архотехнічна рука</ArchotechArm.labelNoun>
+  <ArchotechEye.label>архотехнічне око</ArchotechEye.label>
+  <ArchotechEye.description>Встановлене архотехнічне око. Воно сприймає всі види електромагнітного випромінювання, зокрема радіохвилі, інфрачервоне світло, видиме світло, рентгенівські й гамма-промені. Його гострота зору достатня, щоб читати рукописний текст із двадцяти метрів. Воно може випромінювати різні довжини хвиль, як ліхтарик, і має вбудований субагентний штучний інтелект, який допомагає виділяти корисну візуальну інформацію. Його внутрішня будова — загадка для людських умів.</ArchotechEye.description>
+  <ArchotechEye.labelNoun>архотехнічне око</ArchotechEye.labelNoun>
+  <ArchotechLeg.label>архотехнічна нога</ArchotechLeg.label>
+  <ArchotechLeg.description>Встановлена архотехнічна нога. Вона виглядає й відчувається як природна плоть, але пара таких ніг може рухати користувача так само швидко, як пристойний автомобіль, і пошкодити їх важче, ніж пластисталь. Навіть якщо їх пошкодити, вони згодом відновлюються самі. Їхня внутрішня будова — загадка для всіх людських умів.</ArchotechLeg.description>
+  <ArchotechLeg.labelNoun>архотехнічна нога</ArchotechLeg.labelNoun>
+  <BionicArm.label>біонічна рука</BionicArm.label>
+  <BionicArm.description>Встановлена біонічна рука. Безшумні мінісервоприводи дають велику силу, а біогелеве нервове з'єднання — винятковий контроль. Система регенерації з ґратчастим пилом дозволяє їй відновлюватися після пошкоджень. Вона краща за біологічну руку майже в усьому.</BionicArm.description>
+  <BionicArm.comps.HediffComp_VerbGiver.tools.fist.label>кулак</BionicArm.comps.HediffComp_VerbGiver.tools.fist.label>
+  <BionicArm.labelNoun>біонічна рука</BionicArm.labelNoun>
+  <BionicEar.label>біонічне вухо</BionicEar.label>
+  <BionicEar.description>Встановлене біонічне вухо. Набір невидимих підшкірних мікрофонів уловлює звук і передає його на біогелевий нервовий інтерфейс, з'єднаний безпосередньо зі слуховим нервом. Воно достатньо чутливе, щоб почути кота до того, як його побачиш, не пошкоджується гучним шумом і автоматично налаштовується, щоб виділяти значущі звуки в галасливому середовищі.</BionicEar.description>
+  <BionicEar.labelNoun>біонічне вухо</BionicEar.labelNoun>
+  <BionicEye.label>біонічне око</BionicEye.label>
+  <BionicEye.description>Встановлене біонічне око. Завдяки біогелевому нервовому з'єднанню, вбудованому препроцесору сигналу й широкоспектральним сенсорам воно краще за біологічне око майже в усьому. Система регенерації з ґратчастим пилом дозволяє йому відновлюватися після пошкоджень.</BionicEye.description>
+  <BionicEye.labelNoun>біонічне око</BionicEye.labelNoun>
+  <BionicHeart.label>біонічне серце</BionicHeart.label>
+  <BionicHeart.description>Встановлене біонічне серце. Воно має синтетичні м'язові волокна для реалістичного серцебиття й високопродуктивний насос для швидкого кровообігу під час сильного стресу. Воно краще за біологічне серце майже в усьому.</BionicHeart.description>
+  <BionicHeart.labelNoun>біонічне серце</BionicHeart.labelNoun>
+  <BionicJaw.label>біонічна щелепа</BionicJaw.label>
+  <BionicJaw.description>Встановлена біонічна щелепа. Виготовлена з біосинтетичної кістки, із пластисталевими зубними протезами та набором мікросервоприводів для повного діапазону рухів.</BionicJaw.description>
+  <BionicJaw.labelNoun>біонічна щелепа</BionicJaw.labelNoun>
+  <BionicLeg.label>біонічна нога</BionicLeg.label>
+  <BionicLeg.description>Встановлена біонічна нога. Завдяки біогелевому нервовому з'єднанню, потужним мінісервоприводам і системі регенерації з ґратчастим пилом вона краща за біологічну ногу майже в усьому.</BionicLeg.description>
+  <BionicLeg.labelNoun>біонічна нога</BionicLeg.labelNoun>
+  <BionicSpine.label>біонічний хребет</BionicSpine.label>
+  <BionicSpine.description>Встановлений біонічний хребет. Біогелевий нервовий пучок проходить уздовж шарнірного пластисталевого осердя, оточеного системою регенерації з ґратчастим пилом. Він не поступається біологічному хребту.</BionicSpine.description>
+  <BionicSpine.labelNoun>біонічний хребет</BionicSpine.labelNoun>
+  <BionicStomach.label>біонічний шлунок</BionicStomach.label>
+  <BionicStomach.description>Встановлений біонічний шлунок. Людина з ним має набагато менший шанс харчового отруєння й несприйнятлива до деяких хвороб шлунка. Вбудована система регенерації з ґратчастим пилом автоматично відновлює будь-які пошкодження штучного органа. Він кращий за біологічний шлунок майже в усьому.</BionicStomach.description>
+  <BionicStomach.labelNoun>біонічний шлунок</BionicStomach.labelNoun>
+  <BionicTongue.label>біонічний язик</BionicTongue.label>
+  <BionicTongue.description>Встановлений біонічний язик. Виготовлений із синтетичних гладких волокон і з'єднаний через нейрогелевий інтерфейс, він не поступається природному язику в мовленні, їжі та смакуванні.</BionicTongue.description>
+  <BionicTongue.labelNoun>біонічний язик</BionicTongue.labelNoun>
+  <DeathAcidifier.label>посмертний кислотник</DeathAcidifier.label>
+  <DeathAcidifier.description>Встановлений посмертний кислотник. Після смерті користувача він вивільняє потужні хімічні речовини, які розчиняють спорядження, що торкається його тіла. Він не шкодить іншим.</DeathAcidifier.description>
+  <DeathAcidifier.labelNoun>посмертний кислотник</DeathAcidifier.labelNoun>
+  <Denture.label>зубний протез</Denture.label>
+  <Denture.description>Встановлений зубний протез. Дозволяє виконувати деякі базові функції, як-от їсти й говорити.</Denture.description>
+  <Denture.labelNoun>зубний протез</Denture.labelNoun>
+  <PegLeg.label>нога-кілок</PegLeg.label>
+  <PegLeg.description>Встановлена нога-кілок. Дозволяє користувачу знову ходити, хоч і не дуже добре.</PegLeg.description>
+  <PegLeg.labelNoun>нога-кілок</PegLeg.labelNoun>
+  <WoodenFoot.label>дерев'яна стопа</WoodenFoot.label>
+  <WoodenFoot.description>Встановлена дерев'яна стопа. Повертає користувачу трохи стійкості, але без тонких моторних навичок.</WoodenFoot.description>
+  <WoodenFoot.labelNoun>дерев'яна стопа</WoodenFoot.labelNoun>
+  <WoodenHand.label>дерев'яна кисть</WoodenHand.label>
+  <WoodenHand.description>Встановлена дерев'яна кисть. Краща за куксу, але не набагато.</WoodenHand.description>
+  <WoodenHand.labelNoun>дерев'яна кисть</WoodenHand.labelNoun>
+  <CochlearImplant.label>кохлеарний імплант</CochlearImplant.label>
+  <CochlearImplant.description>Встановлений кохлеарний імплант. Зовнішній мікрофон передає звуковий сигнал на електроди, обгорнуті навколо слухових нервів внутрішнього вуха. Електроди стимулюють нерви відповідно до звуку, створюючи відчуття слуху. Він не такий добрий, як природне вухо, але набагато кращий за глухоту.</CochlearImplant.description>
+  <CochlearImplant.labelNoun>кохлеарний імплант</CochlearImplant.labelNoun>
+  <Joywire.label>джой-дріт</Joywire.label>
+  <Joywire.description>Встановлений імплант джой-дроту. Він різко покращує настрій користувача, але ковдра щастя заважає зосередитися на чомусь реальному. Джой-дроти незаконні на багатьох світах і відомі тим, що знищують цілі культури.</Joywire.description>
+  <Joywire.labelNoun>джой-дріт</Joywire.labelNoun>
+  <Painstopper.label>блокатор болю</Painstopper.label>
+  <Painstopper.description>Встановлений імплант-блокатор болю. Він справді дозволяє користувачу робити більше, але виявляється, що біль має сенс. Коли ви його не відчуваєте, то можете дуже легко отримати жахливу травму.</Painstopper.description>
+  <Painstopper.labelNoun>блокатор болю</Painstopper.labelNoun>
+  <PowerClaw.label>силовий кіготь</PowerClaw.label>
+  <PowerClaw.description>Встановлений силовий кіготь — механічна кисть із загнутим кігтем на кожному пальці. Він глибоко ріже й досить сильний, щоб розчавити череп, як рука розчавлює яйце. Кігті можна втягувати, тож для небойових завдань він такий самий корисний, як природна кисть, але загальна незграбність трохи сповільнює рух.</PowerClaw.description>
+  <PowerClaw.comps.HediffComp_VerbGiver.tools.claw.label>кіготь</PowerClaw.comps.HediffComp_VerbGiver.tools.claw.label>
+  <PowerClaw.labelNoun>силовий кіготь</PowerClaw.labelNoun>
+  <SimpleProstheticArm.label>простий протез руки</SimpleProstheticArm.label>
+  <SimpleProstheticArm.description>Встановлений простий протез руки. Хоч він і не має нервового інтерфейсу, складна система внутрішніх шарнірів дозволяє досить переконливо імітувати природні рухи. Утім, він поступається справжній руці.</SimpleProstheticArm.description>
+  <SimpleProstheticArm.comps.HediffComp_VerbGiver.tools.fist.label>кулак</SimpleProstheticArm.comps.HediffComp_VerbGiver.tools.fist.label>
+  <SimpleProstheticArm.labelNoun>простий протез руки</SimpleProstheticArm.labelNoun>
+  <SimpleProstheticHeart.label>простий протез серця</SimpleProstheticHeart.label>
+  <SimpleProstheticHeart.description>Встановлений простий протез серця. У ньому є електродвигун, який рівномірно перекачує кров тілом. Користувачі часто скаржаться на втому, але це краще за альтернативу.</SimpleProstheticHeart.description>
+  <SimpleProstheticHeart.labelNoun>простий протез серця</SimpleProstheticHeart.labelNoun>
+  <SimpleProstheticLeg.label>простий протез ноги</SimpleProstheticLeg.label>
+  <SimpleProstheticLeg.description>Встановлений простий протез ноги. Хоч він і не має нервового інтерфейсу, складна система внутрішніх шарнірів дозволяє досить переконливо імітувати природні рухи. Утім, він поступається справжній нозі.</SimpleProstheticLeg.description>
+  <SimpleProstheticLeg.labelNoun>простий протез ноги</SimpleProstheticLeg.labelNoun>
+  <DEV_Unburnable.label>негорючий</DEV_Unburnable.label>
+  <DEV_Unburnable.description>Не може загорітися.</DEV_Unburnable.description>
+  <Anesthetic.label>анестезія</Anesthetic.label>
+  <Anesthetic.description>Снодійні препарати в крові. Анестезія робить істот непритомними.</Anesthetic.description>
+  <Anesthetic.stages.wearing_off.label>минає</Anesthetic.stages.wearing_off.label>
+  <Anesthetic.stages.woozy.label>млосно</Anesthetic.stages.woozy.label>
+  <Anesthetic.stages.sedated.label>під наркозом</Anesthetic.stages.sedated.label>
+  <BloodLoss.label>крововтрата</BloodLoss.label>
+  <BloodLoss.description>Зменшення нормального об'єму крові. Легка крововтрата має порівняно слабкий вплив, але коли вона стає тяжкою, транспорт кисню сильно порушується й жертва втрачає здатність рухатися. Екстремальна крововтрата призводить до смерті.\n\nКрововтрата природно минає з часом, поки тіло повільно відновлює запас крові.</BloodLoss.description>
+  <BloodLoss.stages.minor-0.label>легка</BloodLoss.stages.minor-0.label>
+  <BloodLoss.stages.minor-1.label>легка</BloodLoss.stages.minor-1.label>
+  <BloodLoss.stages.moderate.label>помірна</BloodLoss.stages.moderate.label>
+  <BloodLoss.stages.severe.label>тяжка</BloodLoss.stages.severe.label>
+  <BloodLoss.stages.extreme.label>екстремальна</BloodLoss.stages.extreme.label>
+  <BrainShock.label>шок мозку</BrainShock.label>
+  <BrainShock.description>Наслідки ураження мозку електричним струмом. Зазвичай спричиняється зворотним впливом на мозкові імпланти від ЕМІ-імпульсів.</BrainShock.description>
+  <BrainShock.labelNoun>шок мозку</BrainShock.labelNoun>
+  <CatatonicBreakdown.label>кататонічний розлад</CatatonicBreakdown.label>
+  <CatatonicBreakdown.description>Стан психічного шоку, що призводить до повної нездатності функціонувати. Жертва падає й фактично непритомніє.</CatatonicBreakdown.description>
+  <CatatonicBreakdown.labelNoun>кататонічний розлад</CatatonicBreakdown.labelNoun>
+  <CoveredInFirefoam.label>вкритий вогнегасною піною</CoveredInFirefoam.label>
+  <CoveredInFirefoam.description>Вкритий вогнестійкою піною.</CoveredInFirefoam.description>
+  <CryptosleepSickness.label>кріосонна хвороба</CryptosleepSickness.label>
+  <CryptosleepSickness.description>Наслідки використання капсули кріосну. Кріосон призупиняє й замінює багато функцій організму, щоб запобігти старінню та смерті. Після виходу з кріосну тілу потрібен час, щоб перезапустити й відновити природні метаболічні процеси. Поки це триває, пацієнт страждає від нудоти, запаморочення й відчуття туману в голові.</CryptosleepSickness.description>
+  <CryptosleepSickness.descriptionShort>Наслідки використання капсули кріосну, зокрема запаморочення, нудота й блювання.</CryptosleepSickness.descriptionShort>
+  <DrugOverdose.label>передозування наркотиками</DrugOverdose.label>
+  <DrugOverdose.description>Загальна токсична дія через надмірну концентрацію наркотиків у крові.</DrugOverdose.description>
+  <DrugOverdose.comps.HediffComp_Discoverable.discoverLetterLabel>Передозування: {0}</DrugOverdose.comps.HediffComp_Discoverable.discoverLetterLabel>
+  <DrugOverdose.comps.HediffComp_Discoverable.discoverLetterText>{0} отримує передозування!</DrugOverdose.comps.HediffComp_Discoverable.discoverLetterText>
+  <DrugOverdose.labelNoun>передозування</DrugOverdose.labelNoun>
+  <DrugOverdose.stages.minor-0.label>легке</DrugOverdose.stages.minor-0.label>
+  <DrugOverdose.stages.minor-1.label>легке</DrugOverdose.stages.minor-1.label>
+  <DrugOverdose.stages.major.label>тяжке</DrugOverdose.stages.major.label>
+  <FoodPoisoning.label>харчове отруєння</FoodPoisoning.label>
+  <FoodPoisoning.description>Шлунково-кишкове захворювання, спричинене вживанням зіпсованої чи брудної їжі. Його можуть викликати харчування гнилою їжею, неумисне отруєння страв невмілими кухарями або вживання небезпечних диких продуктів. Пацієнт блюватиме й відчуватиме себе погано протягом деякого часу.</FoodPoisoning.description>
+  <FoodPoisoning.stages.recovering.label>одужання</FoodPoisoning.stages.recovering.label>
+  <FoodPoisoning.stages.major.label>тяжке</FoodPoisoning.stages.major.label>
+  <FoodPoisoning.stages.initial.label>початкове</FoodPoisoning.stages.initial.label>
+  <HeartAttack.label>серцевий напад</HeartAttack.label>
+  <HeartAttack.description>Порушення нормального ритму серцебиття. Серцеві напади можуть бути виснажливо болісними. Вони можуть погіршуватися й призводити до смерті або минути.</HeartAttack.description>
+  <HeartAttack.labelNoun>серцевий напад</HeartAttack.labelNoun>
+  <HeartAttack.stages.painful.label>болісний</HeartAttack.stages.painful.label>
+  <HeartAttack.stages.debilitating.label>виснажливий</HeartAttack.stages.debilitating.label>
+  <HeartAttack.stages.fatal.label>смертельний</HeartAttack.stages.fatal.label>
+  <Pregnant.label>вагітна</Pregnant.label>
+  <Pregnant.description>Ця істота виношує потомство. Вона народить, якщо вагітність доношена. Якщо голодуватиме або отримає травму, може статися викидень.</Pregnant.description>
+  <Pregnant.comps.HediffComp_MessageAfterTicks.message>{0} вагітна!</Pregnant.comps.HediffComp_MessageAfterTicks.message>
+  <Pregnant.labelNoun>вагітність</Pregnant.labelNoun>
+  <Pregnant.stages.earlystage.label>ранній термін</Pregnant.stages.earlystage.label>
+  <Pregnant.stages.middlestage.label>середній термін</Pregnant.stages.middlestage.label>
+  <Pregnant.stages.latestage.label>пізній термін</Pregnant.stages.latestage.label>
+  <PsychicComa.label>психічна кома</PsychicComa.label>
+  <PsychicComa.description>Різновид доброякісної коми, під час якої мозок відновлюється після психічного перевантаження.</PsychicComa.description>
+  <PsychicComa.labelNoun>психічна кома</PsychicComa.labelNoun>
+  <PsychicHangover.label>психічне похмілля</PsychicHangover.label>
+  <PsychicHangover.description>Наслідок нервового тепла. Психічне похмілля неприємне, але не небезпечне.</PsychicHangover.description>
+  <PsychicHangover.labelNoun>психічне похмілля</PsychicHangover.labelNoun>
+  <PsychicHangover.stages.forming.label>формується</PsychicHangover.stages.forming.label>
+  <PsychicHangover.stages.buzzing.label>дзвеніння</PsychicHangover.stages.buzzing.label>
+  <PsychicInvisibility.label>психічна невидимість</PsychicInvisibility.label>
+  <PsychicInvisibility.description>Психічно індукована невидимість. Насправді вона впливає на інших поблизу, роблячи їхній мозок нездатним сприймати вигляд цієї особи, навіть якщо очі не уражені.</PsychicInvisibility.description>
+  <PsychicShock.label>психічний шок</PsychicShock.label>
+  <PsychicShock.description>Стан психічного хаосу в мозку й розумі. Спричинений психічними атаками або критичним рівнем нервового тепла, цей ефект виснажує, доки не мине.</PsychicShock.description>
+  <PsychicShock.labelNoun>психічний шок</PsychicShock.labelNoun>
+  <ResurrectionSickness.label>хвороба воскресіння</ResurrectionSickness.label>
+  <ResurrectionSickness.description>Наслідки воскресіння. Штучно перезапущені процеси організму потребують часу, щоб знову збалансуватися.</ResurrectionSickness.description>
+  <ToxicBuildup.label>токсичне накопичення</ToxicBuildup.label>
+  <ToxicBuildup.description>Отрута в крові. Вона може надходити з різних джерел, зокрема екологічних токсинів, отруйних укусів або отруєної зброї.\n\nУ великих дозах токсичне накопичення смертельне. Навіть у малих дозах воно може спричиняти рак.\n\nЯкщо істота гине з токсичним накопиченням, є шанс, що її не можна буде з'їсти. Чим вище токсичне накопичення, тим вищий шанс.</ToxicBuildup.description>
+  <ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>У {PAWN_nameDef} з'являються ранні ознаки токсичного накопичення. Тримайте {PAWN_objective} подалі від джерел токсинів.</ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <ToxicBuildup.stages.initial-0.label>початкове</ToxicBuildup.stages.initial-0.label>
+  <ToxicBuildup.stages.initial-1.label>початкове</ToxicBuildup.stages.initial-1.label>
+  <ToxicBuildup.stages.minor.label>легке</ToxicBuildup.stages.minor.label>
+  <ToxicBuildup.stages.moderate.label>помірне</ToxicBuildup.stages.moderate.label>
+  <ToxicBuildup.stages.serious.label>серйозне</ToxicBuildup.stages.serious.label>
+  <ToxicBuildup.stages.extreme.label>екстремальне</ToxicBuildup.stages.extreme.label>
+  <Malnutrition.label>недоїдання</Malnutrition.label>
+  <Malnutrition.description>Аномально низький вміст жиру й маси тіла, зазвичай спричинений нестачею їжі. Недоїдання завжди дуже неприємне, але його початкові ефекти слабкі. Однак без їжі виснажена істота марнітиме, втрачаючи м'язову масу й здібності. Недоїдання закінчується смертю. Після відновлення харчування недоїдання природно минає з часом. Виснажені істоти мають більший апетит, ніж зазвичай.</Malnutrition.description>
+  <Malnutrition.stages.trivial.label>незначне</Malnutrition.stages.trivial.label>
+  <Malnutrition.stages.minor.label>легке</Malnutrition.stages.minor.label>
+  <Malnutrition.stages.moderate.label>помірне</Malnutrition.stages.moderate.label>
+  <Malnutrition.stages.severe.label>тяжке</Malnutrition.stages.severe.label>
+  <Malnutrition.stages.extreme.label>екстремальне</Malnutrition.stages.extreme.label>
+  <Heatstroke.label>тепловий удар</Heatstroke.label>
+  <Heatstroke.description>Загальне порушення функціонування організму через надмірну дію спеки та сонця. Жертва відчуває запаморочення, слабкість і сплутаність свідомості. Одужання швидке, щойно вона опиниться в прохолодному місці, але якщо перегрів триває, тепловий удар погіршується аж до смерті.</Heatstroke.description>
+  <Heatstroke.stages.initial-0.label>початковий</Heatstroke.stages.initial-0.label>
+  <Heatstroke.stages.initial-1.label>початковий</Heatstroke.stages.initial-1.label>
+  <Heatstroke.stages.minor.label>легкий</Heatstroke.stages.minor.label>
+  <Heatstroke.stages.serious.label>серйозний</Heatstroke.stages.serious.label>
+  <Heatstroke.stages.extreme.label>екстремальний</Heatstroke.stages.extreme.label>
+  <Hypothermia.label>гіпотермія</Hypothermia.label>
+  <Hypothermia.description>Небезпечно низька внутрішня температура тіла. Якщо не зігріти людину, гіпотермія погіршується й закінчується смертю. Одужання швидке, щойно жертву зігріють. Уникайте гіпотермії, носячи теплий одяг у холодному середовищі.</Hypothermia.description>
+  <Hypothermia.stages.shivering-0.label>тремтіння</Hypothermia.stages.shivering-0.label>
+  <Hypothermia.stages.shivering-1.label>тремтіння</Hypothermia.stages.shivering-1.label>
+  <Hypothermia.stages.minor.label>легка</Hypothermia.stages.minor.label>
+  <Hypothermia.stages.serious.label>серйозна</Hypothermia.stages.serious.label>
+  <Hypothermia.stages.extreme.label>екстремальна</Hypothermia.stages.extreme.label>
+  <HypothermicSlowdown.label>гіпотермічне уповільнення</HypothermicSlowdown.label>
+  <HypothermicSlowdown.description>Особливий біологічний стан, який використовують деякі істоти, щоб пережити екстремальний холод. Замість того щоб намагатися зігрітися, хімія тіла істоти адаптується, щоб запобігти внутрішньому замерзанню попри дуже низьку температуру. Функції організму сповільнюються, а здібності знижуються, але холод не завдає незворотної шкоди. Деякі біологи називають це неспанням у формі сплячки.</HypothermicSlowdown.description>
+  <HypothermicSlowdown.stages.minor-0.label>легке</HypothermicSlowdown.stages.minor-0.label>
+  <HypothermicSlowdown.stages.minor-1.label>легке</HypothermicSlowdown.stages.minor-1.label>
+  <HypothermicSlowdown.stages.moderate.label>помірне</HypothermicSlowdown.stages.moderate.label>
+  <HypothermicSlowdown.stages.serious.label>серйозне</HypothermicSlowdown.stages.serious.label>
+  <HypothermicSlowdown.stages.extreme.label>екстремальне</HypothermicSlowdown.stages.extreme.label>
+  <Alzheimers.label>хвороба Альцгеймера</Alzheimers.label>
+  <Alzheimers.description>Хвороба мозку, зазвичай пов'язана зі старінням. Хвороба Альцгеймера спричиняє прогресивну деградацію здатності думати й пам'ятати. Відомо, що пацієнти забувають близьких родичів і часом блукають у сплутаності.</Alzheimers.description>
+  <Alzheimers.stages.minor-0.label>легка</Alzheimers.stages.minor-0.label>
+  <Alzheimers.stages.minor-1.label>легка</Alzheimers.stages.minor-1.label>
+  <Alzheimers.stages.major-0.label>тяжка</Alzheimers.stages.major-0.label>
+  <Alzheimers.stages.major-1.label>тяжка</Alzheimers.stages.major-1.label>
+  <Asthma.label>астма</Asthma.label>
+  <Asthma.description>Хронічне запальне захворювання дихальних шляхів у легенях. Воно потребує регулярного догляду для запобігання симптомам.</Asthma.description>
+  <Asthma.stages.minor.label>легка</Asthma.stages.minor.label>
+  <Asthma.stages.major-0.label>тяжка</Asthma.stages.major-0.label>
+  <Asthma.stages.major-1.label>тяжка</Asthma.stages.major-1.label>
+  <BadBack.label>хвора спина</BadBack.label>
+  <BadBack.description>Деградація хребта й навколишніх м'язів. Це заважає плавно рухатися й згинатися.</BadBack.description>
+  <BadBack.labelNoun>хвора спина</BadBack.labelNoun>
+  <Blindness.label>сліпота</Blindness.label>
+  <Blindness.description>Повна нездатність бачити.</Blindness.description>
+  <Carcinoma.label>карцинома</Carcinoma.label>
+  <Carcinoma.description>Утворення з ракової тканини. Без лікування карцинома з часом росте, спричиняючи погіршення симптомів і зрештою смерть пацієнта.\n\nДосвідчений лікар може висікти карциному. Невмілий лікар, можливо, зможе просто ампутувати частину тіла, в якій вона є.</Carcinoma.description>
+  <Carcinoma.labelNoun>карцинома</Carcinoma.labelNoun>
+  <Carcinoma.stages.minor-0.label>легка</Carcinoma.stages.minor-0.label>
+  <Carcinoma.stages.minor-1.label>легка</Carcinoma.stages.minor-1.label>
+  <Carcinoma.stages.major-0.label>тяжка</Carcinoma.stages.major-0.label>
+  <Carcinoma.stages.major-1.label>тяжка</Carcinoma.stages.major-1.label>
+  <Carcinoma.stages.extreme-0.label>екстремальна</Carcinoma.stages.extreme-0.label>
+  <Carcinoma.stages.extreme-1.label>екстремальна</Carcinoma.stages.extreme-1.label>
+  <Cataract.label>катаракта</Cataract.label>
+  <Cataract.description>Молочнобіле помутніння в оці. Катаракта погіршує зір.</Cataract.description>
+  <Cataract.labelNoun>катаракта</Cataract.labelNoun>
+  <Dementia.label>деменція</Dementia.label>
+  <Dementia.description>Нейронна деградація, яка спричиняє розлади здатності думати й пам'ятати. Деменція має різні причини, зокрема старіння, окремі хвороби й токсини.</Dementia.description>
+  <Frail.label>немічність</Frail.label>
+  <Frail.description>Загальна втрата м'язової та кісткової щільності.</Frail.description>
+  <Frail.labelNoun>немічність</Frail.labelNoun>
+  <HearingLoss.label>втрата слуху</HearingLoss.label>
+  <HearingLoss.description>Нездатність чути тихі звуки через деградацію волоскових клітин у завитці.</HearingLoss.description>
+  <HeartArteryBlockage.label>закупорка артерій</HeartArteryBlockage.label>
+  <HeartArteryBlockage.description>Закупорка однієї з критичних артерій серця. Закупорки серцевих артерій випадково спричиняють серцеві напади.</HeartArteryBlockage.description>
+  <HeartArteryBlockage.labelNoun>закупорка артерій</HeartArteryBlockage.labelNoun>
+  <HeartArteryBlockage.stages.minor-0.label>легка</HeartArteryBlockage.stages.minor-0.label>
+  <HeartArteryBlockage.stages.minor-1.label>легка</HeartArteryBlockage.stages.minor-1.label>
+  <HeartArteryBlockage.stages.major-0.label>тяжка</HeartArteryBlockage.stages.major-0.label>
+  <HeartArteryBlockage.stages.major-1.label>тяжка</HeartArteryBlockage.stages.major-1.label>
+  <HeartArteryBlockage.stages.extreme.label>екстремальна</HeartArteryBlockage.stages.extreme.label>
+  <OrganDecay.label>розпад органу</OrganDecay.label>
+  <OrganDecay.description>Невиліковна дегенеративна хвороба, що уражає один орган. Причиною можуть бути бактерії або віруси. Хвороба, схоже, виникає випадково з невідомого природного резервуара; вона не передається напряму між людьми.\n\nЦей орган повільно втрачатиме функції, перш ніж повністю загине. Замініть його біонічним або природним органом.</OrganDecay.description>
+  <OrganDecay.comps.HediffComp_DestroyOrgan.messageText>{1} у {PAWN_labelShort} було зруйновано через розпад органу.</OrganDecay.comps.HediffComp_DestroyOrgan.messageText>
+  <OrganDecay.stages.minor.label>легкий</OrganDecay.stages.minor.label>
+  <OrganDecay.stages.moderate.label>помірний</OrganDecay.stages.moderate.label>
+  <OrganDecay.stages.severe.label>тяжкий</OrganDecay.stages.severe.label>
+  <OrganDecay.stages.extreme.label>екстремальний</OrganDecay.stages.extreme.label>
+  <Animal_Flu.label>грип</Animal_Flu.label>
+  <Animal_Flu.description>Інфекційне захворювання, спричинене вірусом грипу. Цей штам адаптований до інфікування нелюдських видів.</Animal_Flu.description>
+  <Animal_Flu.stages.minor.label>легкий</Animal_Flu.stages.minor.label>
+  <Animal_Flu.stages.major.label>тяжкий</Animal_Flu.stages.major.label>
+  <Animal_Flu.stages.extreme.label>екстремальний</Animal_Flu.stages.extreme.label>
+  <Animal_Plague.label>чума</Animal_Plague.label>
+  <Animal_Plague.description>Інфекційне захворювання, спричинене бактеріями. Цей штам адаптований до інфікування нелюдських видів.</Animal_Plague.description>
+  <Animal_Plague.stages.minor.label>легка</Animal_Plague.stages.minor.label>
+  <Animal_Plague.stages.major.label>тяжка</Animal_Plague.stages.major.label>
+  <Animal_Plague.stages.extreme-0.label>екстремальна</Animal_Plague.stages.extreme-0.label>
+  <Animal_Plague.stages.extreme-1.label>екстремальна</Animal_Plague.stages.extreme-1.label>
+  <FibrousMechanites.label>фіброзні механіти</FibrousMechanites.label>
+  <FibrousMechanites.description>Напівсвідомі механіти, які утворюють волокнисті зв'язки в м'язовій тканині. Вони посилюють силу жертви, але також спричиняють сильний біль. Імовірно, це мутований штам механітів, що підсилюють силу.</FibrousMechanites.description>
+  <FibrousMechanites.stages.mild_pain.label>легкий біль</FibrousMechanites.stages.mild_pain.label>
+  <FibrousMechanites.stages.intense_pain.label>сильний біль</FibrousMechanites.stages.intense_pain.label>
+  <Flu.label>грип</Flu.label>
+  <Flu.description>Інфекційне захворювання, спричинене вірусом грипу.</Flu.description>
+  <Flu.stages.minor.label>легкий</Flu.stages.minor.label>
+  <Flu.stages.major.label>тяжкий</Flu.stages.major.label>
+  <Flu.stages.extreme.label>екстремальний</Flu.stages.extreme.label>
+  <GutWorms.label>кишкові глисти</GutWorms.label>
+  <GutWorms.description>Паразитичні черв'яки в кишечнику. Вони спричиняють блювання. Вони також споживають їжу жертви, що посилює голод.</GutWorms.description>
+  <LungRot.label>гниль легень</LungRot.label>
+  <LungRot.description>Бактеріальне захворювання, що уражає легені людини. Легкі випадки — це лише подразнення, але якщо не вжити заходів, бактеріальний ріст призводить до дедалі більшого накопичення рідини в легенях жертви й зрештою до смерті.\n\nЗа належного лікування імунна система організму зрештою очистить гниль легень.</LungRot.description>
+  <LungRot.descriptionShort>Болісне бактеріальне захворювання, спричинене впливом газу гнильного смороду. Після повного насичення воно вбиває уражену людину.</LungRot.descriptionShort>
+  <LungRot.stages.minor.label>легка</LungRot.stages.minor.label>
+  <LungRot.stages.major.label>тяжка</LungRot.stages.major.label>
+  <LungRot.stages.extreme.label>екстремальна</LungRot.stages.extreme.label>
+  <LungRotExposure.label>вплив гнильного смороду</LungRotExposure.label>
+  <LungRotExposure.description>Тривалий вплив газу гнильного смороду. Вплив гнильного смороду не має прямого впливу на здоров'я. Однак серйозний вплив гнильного смороду може призвести до болісної бактеріальної інфекції під назвою гниль легень. Коли вплив газу гнильного смороду припиняється, він повільно зменшується.</LungRotExposure.description>
+  <LungRotExposure.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} починає страждати від впливу газу гнильного смороду. Тримайте {PAWN_objective} подалі від гниючих трупів та інших джерел гнильного смороду.</LungRotExposure.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <LungRotExposure.stages.minor.label>легкий</LungRotExposure.stages.minor.label>
+  <LungRotExposure.stages.major.label>тяжкий</LungRotExposure.stages.major.label>
+  <LungRotExposure.stages.serious.label>серйозний</LungRotExposure.stages.serious.label>
+  <Malaria.label>малярія</Malaria.label>
+  <Malaria.description>Інфекційне захворювання, спричинене паразитом, що переноситься комарами.</Malaria.description>
+  <Malaria.stages.minor.label>легка</Malaria.stages.minor.label>
+  <Malaria.stages.major.label>тяжка</Malaria.stages.major.label>
+  <Malaria.stages.extreme.label>екстремальна</Malaria.stages.extreme.label>
+  <MuscleParasites.label>м'язові паразити</MuscleParasites.label>
+  <MuscleParasites.description>Паразитичні істоти в м'язах. Вони спричиняють слабкість і втрату координації.</MuscleParasites.description>
+  <Plague.label>чума</Plague.label>
+  <Plague.description>Інфекційне захворювання, спричинене бактеріями.</Plague.description>
+  <Plague.stages.minor.label>легка</Plague.stages.minor.label>
+  <Plague.stages.major.label>тяжка</Plague.stages.major.label>
+  <Plague.stages.extreme-0.label>екстремальна</Plague.stages.extreme-0.label>
+  <Plague.stages.extreme-1.label>екстремальна</Plague.stages.extreme-1.label>
+  <ScariaInfection.label>інфекція скарії</ScariaInfection.label>
+  <ScariaInfection.description>Інфекція, спричинена бактерією скарії. Без лікування інфекція зрештою ввергне носія в шалену лють.</ScariaInfection.description>
+  <ScariaInfection.comps.HediffComp_GiveHediff.letterLabel>Скарія: {PAWN_nameDef}</ScariaInfection.comps.HediffComp_GiveHediff.letterLabel>
+  <ScariaInfection.comps.HediffComp_GiveHediff.letterText>У {PAWN_nameDef} розвинулася скарія через {PAWN_possessive} інфекцію, що ввергло {PAWN_objective} у шалену лють. Скарію можна вилікувати спеціальною медичною операцією, але спершу {PAWN_nameDef} треба повалити.</ScariaInfection.comps.HediffComp_GiveHediff.letterText>
+  <ScariaInfection.labelNoun>інфекція скарії</ScariaInfection.labelNoun>
+  <ScariaInfection.stages.minor.label>легка</ScariaInfection.stages.minor.label>
+  <ScariaInfection.stages.major.label>тяжка</ScariaInfection.stages.major.label>
+  <ScariaInfection.stages.extreme.label>екстремальна</ScariaInfection.stages.extreme.label>
+  <SensoryMechanites.label>сенсорні механіти</SensoryMechanites.label>
+  <SensoryMechanites.description>Напівсвідомі механіти, що мешкають у нервовій системі. Вони загострюють чуття жертви, але також спричиняють сильний біль. Імовірно, це мутований штам механітів, що підсилюють чуття.</SensoryMechanites.description>
+  <SensoryMechanites.stages.mild_pain.label>легкий біль</SensoryMechanites.stages.mild_pain.label>
+  <SensoryMechanites.stages.intense_pain.label>сильний біль</SensoryMechanites.stages.intense_pain.label>
+  <SleepingSickness.label>сонна хвороба</SleepingSickness.label>
+  <SleepingSickness.description>Інфекційне захворювання, спричинене паразитом, що переноситься комахами. Сонна хвороба не така смертельна, як деякі інші хвороби, але прогресує повільно. Організму потрібно багато часу, щоб позбутися інфекції.</SleepingSickness.description>
+  <SleepingSickness.stages.minor-0.label>легка</SleepingSickness.stages.minor-0.label>
+  <SleepingSickness.stages.minor-1.label>легка</SleepingSickness.stages.minor-1.label>
+  <SleepingSickness.stages.major.label>тяжка</SleepingSickness.stages.major.label>
+  <SleepingSickness.stages.extreme-0.label>екстремальна</SleepingSickness.stages.extreme-0.label>
+  <SleepingSickness.stages.extreme-1.label>екстремальна</SleepingSickness.stages.extreme-1.label>
+  <WoundInfection.label>інфекція</WoundInfection.label>
+  <WoundInfection.description>Бактеріальна інфекція в рані. Без лікування бактерії розмножуватимуться, вбиваючи місцеві тканини, і зрештою спричинять зараження крові та смерть.\n\nЗа тисячоліття людських воєн інфекції часто забирали більше життів, ніж самі рани.</WoundInfection.description>
+  <WoundInfection.labelNoun>інфекція</WoundInfection.labelNoun>
+  <WoundInfection.stages.minor.label>легка</WoundInfection.stages.minor.label>
+  <WoundInfection.stages.major.label>тяжка</WoundInfection.stages.major.label>
+  <WoundInfection.stages.extreme-0.label>екстремальна</WoundInfection.stages.extreme-0.label>
+  <WoundInfection.stages.extreme-1.label>екстремальна</WoundInfection.stages.extreme-1.label>
+  <AcidBurn.label>кислотний опік</AcidBurn.label>
+  <AcidBurn.description>Кислотний опік.</AcidBurn.description>
+  <AcidBurn.comps.HediffComp_GetsPermanent.permanentLabel>шрам від кислотного опіку</AcidBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+  <AcidBurn.injuryProps.destroyedLabel>розчинено</AcidBurn.injuryProps.destroyedLabel>
+  <AcidBurn.labelNoun>кислотний опік</AcidBurn.labelNoun>
+  <AcidBurn.labelNounPretty>{0} у {1}</AcidBurn.labelNounPretty>
+  <AcidBurn.injuryProps.destroyedOutLabel>розчинено</AcidBurn.injuryProps.destroyedOutLabel>
+  <BeamWound.label>опік від променя</BeamWound.label>
+  <BeamWound.description>Опік від променя.</BeamWound.description>
+  <BeamWound.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>постійна травма від променя</BeamWound.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>
+  <BeamWound.comps.HediffComp_GetsPermanent.permanentLabel>старий опік від променя</BeamWound.comps.HediffComp_GetsPermanent.permanentLabel>
+  <BeamWound.injuryProps.destroyedLabel>випалено</BeamWound.injuryProps.destroyedLabel>
+  <BeamWound.injuryProps.destroyedOutLabel>випалено</BeamWound.injuryProps.destroyedOutLabel>
+  <BeamWound.labelNoun>опік від променя</BeamWound.labelNoun>
+  <BeamWound.labelNounPretty>{0} у {1}</BeamWound.labelNounPretty>
+  <Bite.label>укус</Bite.label>
+  <Bite.description>Рана від укусу.</Bite.description>
+  <Bite.comps.HediffComp_GetsPermanent.permanentLabel>шрам від укусу</Bite.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Bite.injuryProps.destroyedLabel>відкушено</Bite.injuryProps.destroyedLabel>
+  <Bite.injuryProps.destroyedOutLabel>відкушено</Bite.injuryProps.destroyedOutLabel>
+  <Bite.labelNoun>укус</Bite.labelNoun>
+  <Bite.labelNounPretty>{0} у {1}</Bite.labelNounPretty>
+  <Bruise.label>синець</Bruise.label>
+  <Bruise.description>Синець.</Bruise.description>
+  <Bruise.labelNoun>синець</Bruise.labelNoun>
+  <Bruise.labelNounPretty>{0} у {1}</Bruise.labelNounPretty>
+  <Bruise.injuryProps.destroyedLabel>зруйновано</Bruise.injuryProps.destroyedLabel>
+  <Burn.label>опік</Burn.label>
+  <Burn.description>Опік.</Burn.description>
+  <Burn.comps.HediffComp_GetsPermanent.permanentLabel>шрам від опіку</Burn.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Burn.injuryProps.destroyedLabel>обпечено</Burn.injuryProps.destroyedLabel>
+  <Burn.injuryProps.destroyedOutLabel>випечено</Burn.injuryProps.destroyedOutLabel>
+  <Burn.labelNoun>опік</Burn.labelNoun>
+  <Burn.labelNounPretty>{0} у {1}</Burn.labelNounPretty>
+  <ChemicalBurn.label>хімічний опік</ChemicalBurn.label>
+  <ChemicalBurn.description>Хімічний опік.</ChemicalBurn.description>
+  <ChemicalBurn.comps.HediffComp_GetsPermanent.permanentLabel>шрам від хімічного опіку</ChemicalBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+  <ChemicalBurn.injuryProps.destroyedLabel>обпечено (хімічно)</ChemicalBurn.injuryProps.destroyedLabel>
+  <ChemicalBurn.injuryProps.destroyedOutLabel>випечено (хімічно)</ChemicalBurn.injuryProps.destroyedOutLabel>
+  <ChemicalBurn.labelNoun>хімічний опік</ChemicalBurn.labelNoun>
+  <ChemicalBurn.labelNounPretty>{0} у {1}</ChemicalBurn.labelNounPretty>
+  <Crack.label>тріщина</Crack.label>
+  <Crack.description>Тріщина.</Crack.description>
+  <Crack.comps.HediffComp_GetsPermanent.permanentLabel>постійна тріщина</Crack.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Crack.labelNoun>тріщина</Crack.labelNoun>
+  <Crack.labelNounPretty>{0} у {1}</Crack.labelNounPretty>
+  <Crack.injuryProps.destroyedLabel>розтрощено</Crack.injuryProps.destroyedLabel>
+  <Crush.label>розчавлення</Crush.label>
+  <Crush.description>Розчавлена рана.</Crush.description>
+  <Crush.comps.HediffComp_GetsPermanent.permanentLabel>спотворений шрам</Crush.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Crush.labelNoun>розчавлена рана</Crush.labelNoun>
+  <Crush.labelNounPretty>{0} у {1}</Crush.labelNounPretty>
+  <Crush.injuryProps.destroyedLabel>розчавлено</Crush.injuryProps.destroyedLabel>
+  <Cut.label>поріз</Cut.label>
+  <Cut.description>Поріз.</Cut.description>
+  <Cut.comps.HediffComp_GetsPermanent.permanentLabel>шрам від порізу</Cut.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Cut.injuryProps.destroyedLabel>відрізано</Cut.injuryProps.destroyedLabel>
+  <Cut.injuryProps.destroyedOutLabel>вирізано</Cut.injuryProps.destroyedOutLabel>
+  <Cut.labelNoun>поріз</Cut.labelNoun>
+  <Cut.labelNounPretty>{0} у {1}</Cut.labelNounPretty>
+  <Decayed.label>згнилий орган</Decayed.label>
+  <Decayed.description>Цей орган повністю згнив.</Decayed.description>
+  <Decayed.labelNoun>згнилий орган</Decayed.labelNoun>
+  <Decayed.labelNounPretty>згнилий {1}</Decayed.labelNounPretty>
+  <Decayed.injuryProps.destroyedLabel>згнило</Decayed.injuryProps.destroyedLabel>
+  <ElectricalBurn.label>електричний опік</ElectricalBurn.label>
+  <ElectricalBurn.description>Електричний опік.</ElectricalBurn.description>
+  <ElectricalBurn.comps.HediffComp_GetsPermanent.permanentLabel>шрам від електричного опіку</ElectricalBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+  <ElectricalBurn.injuryProps.destroyedLabel>обпечено</ElectricalBurn.injuryProps.destroyedLabel>
+  <ElectricalBurn.injuryProps.destroyedOutLabel>випечено</ElectricalBurn.injuryProps.destroyedOutLabel>
+  <ElectricalBurn.labelNoun>електричний опік</ElectricalBurn.labelNoun>
+  <ElectricalBurn.labelNounPretty>{0} у {1}</ElectricalBurn.labelNounPretty>
+  <ExecutionCut.label>поріз</ExecutionCut.label>
+  <ExecutionCut.description>Поріз, завданий під час страти.</ExecutionCut.description>
+  <ExecutionCut.injuryProps.destroyedLabel>відрізано</ExecutionCut.injuryProps.destroyedLabel>
+  <ExecutionCut.injuryProps.destroyedOutLabel>вирізано</ExecutionCut.injuryProps.destroyedOutLabel>
+  <ExecutionCut.labelNoun>поріз</ExecutionCut.labelNoun>
+  <ExecutionCut.labelNounPretty>{0} у {1}</ExecutionCut.labelNounPretty>
+  <Frostbite.label>обмороження</Frostbite.label>
+  <Frostbite.description>Заморожена тканина через вплив холоду без належного захисту. Обмороження дуже болісне, і обморожені частини тіла часто втрачають.</Frostbite.description>
+  <Frostbite.comps.HediffComp_GetsPermanent.permanentLabel>шрам від обмороження</Frostbite.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Frostbite.injuryProps.destroyedLabel>втрачено через обмороження</Frostbite.injuryProps.destroyedLabel>
+  <Frostbite.labelNounPretty>{0} у {1}</Frostbite.labelNounPretty>
+  <Gunshot.label>вогнепальне поранення</Gunshot.label>
+  <Gunshot.description>Вогнепальна рана.</Gunshot.description>
+  <Gunshot.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>постійне вогнепальне поранення</Gunshot.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>
+  <Gunshot.comps.HediffComp_GetsPermanent.permanentLabel>старе вогнепальне поранення</Gunshot.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Gunshot.injuryProps.destroyedLabel>відстрелено</Gunshot.injuryProps.destroyedLabel>
+  <Gunshot.injuryProps.destroyedOutLabel>вистрелено</Gunshot.injuryProps.destroyedOutLabel>
+  <Gunshot.labelNoun>вогнепальне поранення</Gunshot.labelNoun>
+  <Gunshot.labelNounPretty>{0} у {1}</Gunshot.labelNounPretty>
+  <Misc.label>рана</Misc.label>
+  <Misc.description>Різні поранення.</Misc.description>
+  <Misc.comps.HediffComp_GetsPermanent.permanentLabel>шрам</Misc.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Misc.labelNoun>поранення</Misc.labelNoun>
+  <Misc.labelNounPretty>{0} у {1}</Misc.labelNounPretty>
+  <Misc.injuryProps.destroyedLabel>зруйновано</Misc.injuryProps.destroyedLabel>
+  <MissingBodyPart.label>відсутня частина тіла</MissingBodyPart.label>
+  <MissingBodyPart.description>Частина тіла повністю відсутня.</MissingBodyPart.description>
+  <MissingBodyPart.labelNoun>відсутня частина тіла</MissingBodyPart.labelNoun>
+  <MissingBodyPart.labelNounPretty>бракує {1}</MissingBodyPart.labelNounPretty>
+  <Scratch.label>подряпина</Scratch.label>
+  <Scratch.description>Подряпина або розрив.</Scratch.description>
+  <Scratch.comps.HediffComp_GetsPermanent.permanentLabel>шрам від подряпини</Scratch.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Scratch.injuryProps.destroyedLabel>відірвано</Scratch.injuryProps.destroyedLabel>
+  <Scratch.injuryProps.destroyedOutLabel>вирвано</Scratch.injuryProps.destroyedOutLabel>
+  <Scratch.labelNoun>подряпина</Scratch.labelNoun>
+  <Scratch.labelNounPretty>{0} у {1}</Scratch.labelNounPretty>
+  <Shredded.label>розшматований</Shredded.label>
+  <Shredded.description>Частину тіла розшматовано й розірвано.</Shredded.description>
+  <Shredded.comps.HediffComp_GetsPermanent.permanentLabel>рваний шрам</Shredded.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Shredded.injuryProps.destroyedLabel>відірвано</Shredded.injuryProps.destroyedLabel>
+  <Shredded.injuryProps.destroyedOutLabel>вирвано</Shredded.injuryProps.destroyedOutLabel>
+  <Shredded.labelNoun>рвана рана</Shredded.labelNoun>
+  <Shredded.labelNounPretty>{0} у {1}</Shredded.labelNounPretty>
+  <Stab.label>колота рана</Stab.label>
+  <Stab.description>Колота рана.</Stab.description>
+  <Stab.comps.HediffComp_GetsPermanent.permanentLabel>шрам від колотої рани</Stab.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Stab.injuryProps.destroyedLabel>відрізано</Stab.injuryProps.destroyedLabel>
+  <Stab.injuryProps.destroyedOutLabel>вирізано</Stab.injuryProps.destroyedOutLabel>
+  <Stab.labelNoun>колота рана</Stab.labelNoun>
+  <Stab.labelNounPretty>{0} у {1}</Stab.labelNounPretty>
+  <SurgicalCut.label>хірургічний розтин</SurgicalCut.label>
+  <SurgicalCut.description>Розтин, зроблений під час операції.</SurgicalCut.description>
+  <SurgicalCut.comps.HediffComp_GetsPermanent.permanentLabel>хірургічний шрам</SurgicalCut.comps.HediffComp_GetsPermanent.permanentLabel>
+  <SurgicalCut.labelNoun>хірургічний розтин</SurgicalCut.labelNoun>
+  <SurgicalCut.labelNounPretty>{0} у {1}</SurgicalCut.labelNounPretty>
+  <ChemicalDamageModerate.label>хімічне ушкодження</ChemicalDamageModerate.label>
+  <ChemicalDamageModerate.description>Хімічне ушкодження на клітинному рівні.</ChemicalDamageModerate.description>
+  <ChemicalDamageSevere.label>хімічне ушкодження</ChemicalDamageSevere.label>
+  <ChemicalDamageSevere.description>Хімічне ушкодження на клітинному рівні.</ChemicalDamageSevere.description>
+  <Cirrhosis.label>цироз</Cirrhosis.label>
+  <Cirrhosis.description>Дегенеративне захворювання печінки, спричинене надмірним вживанням алкоголю.</Cirrhosis.description>
+  <ResurrectionPsychosis.label>психоз воскресіння</ResurrectionPsychosis.label>
+  <ResurrectionPsychosis.description>Хаотичні структури мислення, спричинені розпадом механітів воскресіння. Психоз воскресіння прогресує й зрештою спричиняє повний психоз і смерть.\n\nВоскреслим людям потрібні механіти, щоб відновити функції організму на клітинному рівні. Механіти завжди можуть втратити цілісність, і якщо це станеться, вони спричиняють хаос у центральній нервовій системі. Чим старіший труп, тим більше дії механітів потрібно для воскресіння й тим вищий шанс зрештою втратити цілісність.</ResurrectionPsychosis.description>
+</LanguageData>
