@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NutrientPaste.label>поживна паста</NutrientPaste.label>
+  <NutrientPaste.description>Будуйте дозатори поживної пасти, які ефективно виробляють їстівні страви із сировини, зовсім не потребуючи праці.</NutrientPaste.description>
+  <NutrientPaste.generalRules.rulesStrings>&lt;li&gt;subject-&gt;поживна паста&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) в заводській їдальні й вигадав(-ла) поживну пасту як спосіб уникнути будь-якої праці&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;втратив(-ла) нюх через хворобу [ANYPAWN_possessive], тож вигадав(-ла) дешеву пасту без смаку&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виступав(-ла) за переробку всієї органіки на поживну пасту, навіть трупів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво дозаторів поживної пасти&lt;/li&gt;</NutrientPaste.generalRules.rulesStrings>
+  <PackagedSurvivalMeal.label>упакований сухпай</PackagedSurvivalMeal.label>
+  <PackagedSurvivalMeal.description>Виробляйте упаковані сухпаї, які ніколи не псуються. Ідеально для подорожей.</PackagedSurvivalMeal.description>
+  <PackagedSurvivalMeal.generalRules.rulesStrings>&lt;li&gt;subject-&gt;упаковані сухпаї&lt;/li&gt;
+    &lt;li&gt;subject-&gt;харчі тривалого зберігання&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;знав(-ла), що коли станеться лихо, упакованих пайків вистачить, щоб дожити до прибуття рятувальників&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;заснував(-ла) соціальну кухню, яка передавала сухпаї на всі кораблі, що вирушали в путь&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;знайшов(-ла) в горах сухпаї віком у сотні років&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;приготування сухпаїв&lt;/li&gt;</PackagedSurvivalMeal.generalRules.rulesStrings>
+  <Prosthetics.label>протезування</Prosthetics.label>
+  <Prosthetics.description>Виготовляйте недорогі протези кінцівок, щоб заміняти втрачені кінцівки. Для встановлення потрібен досвідчений лікар.</Prosthetics.description>
+  <Prosthetics.generalRules.rulesStrings>&lt;li&gt;subject-&gt;протез&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;замінив(-ла) кінцівку протезом, щоб показати, як це просто&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відкрив(-ла) клініку протезування&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;почав(-ла) виготовляти штучні кінцівки на замовлення для численних ветеранів війни в окрузі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення протезів&lt;/li&gt;</Prosthetics.generalRules.rulesStrings>
+  <SmokepopBelt.label>димопояс</SmokepopBelt.label>
+  <SmokepopBelt.description>Виготовляйте димопояс — спорядження, що дозволяє власнику розгорнути захисну димову завісу.</SmokepopBelt.description>
+  <SmokepopBelt.generalRules.rulesStrings>&lt;li&gt;subject-&gt;димова завіса&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) перевізником(-цею) на гастролях гуртів, використовуючи димові завіси для спецефектів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створив(-ла) захисний димовий периметр навколо місцевих міст, щоб стримувати дику природу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використовував(-ла) димопояси для навчання нових пожежників без небезпеки справжньої пожежі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення димопоясів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;розгортання димових завіс&lt;/li&gt;</SmokepopBelt.generalRules.rulesStrings>
+  <SolarPanels.label>сонячна панель</SolarPanels.label>
+  <SolarPanels.description>Будуйте сонячні панелі для виробництва електроенергії.</SolarPanels.description>
+  <SolarPanels.generalRules.rulesStrings>&lt;li&gt;subject-&gt;сонячні панелі&lt;/li&gt;
+    &lt;li&gt;subject-&gt;сонячна енергія&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;заснував(-ла) багатоспектральну сонячну електростанцію&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;досліджував(-ла) способи максимізувати частку вловленої сонячної енергії&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вирушив(-ла) на сонцерині, щоб побачити проліт повз фотосферу зірки&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво сонячних панелей&lt;/li&gt;</SolarPanels.generalRules.rulesStrings>
+  <SterileMaterials.label>стерильні матеріали</SterileMaterials.label>
+  <SterileMaterials.description>Створюйте стерильну плитку, щоб облаштовувати чисті приміщення для безпечнішого й ефективнішого лікування, досліджень і готування їжі.</SterileMaterials.description>
+  <SterileMaterials.generalRules.rulesStrings>&lt;li&gt;subject-&gt;стерильні поверхні&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;запобіг(-ла) багатьом смертям, наполягаючи на ефективній і послідовній стерилізації всього обладнання&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відкрив(-ла) кухню з кормом-гранулами, яка, що унікально для системи, славилася відсутністю харчових отруєнь&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;заснував(-ла) фабрику декоративної плитки з побічним виробництвом медичного обладнання та стерильної плитки&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;стерилізація поверхонь&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;влаштування стерилізованих поверхонь&lt;/li&gt;</SterileMaterials.generalRules.rulesStrings>
+  <TubeTelevision.label>ламповий телевізор</TubeTelevision.label>
+  <TubeTelevision.description>Виробляйте лампові телевізори для перегляду розважальних програм.</TubeTelevision.description>
+  <TubeTelevision.generalRules.rulesStrings>&lt;li&gt;subject-&gt;лампові телевізори&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розробив(-ла) псевдоретро телевізор, здатний приймати міжзоряні сигнали&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;перейшов(-ла) до телевізійного мовлення, створюючи передачі саме для архаїчних лампових телевізорів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;подбав(-ла), щоб усі знали про небезпеку електронно-променевих трубок&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виробництво лампових телевізорів&lt;/li&gt;</TubeTelevision.generalRules.rulesStrings>
+  <WatermillGenerator.label>водяний млин-генератор</WatermillGenerator.label>
+  <WatermillGenerator.description>Будуйте водяні млини-генератори на річках, щоб отримувати стабільне постачання енергії.</WatermillGenerator.description>
+  <WatermillGenerator.generalRules.rulesStrings>&lt;li&gt;subject-&gt;водяні млини-генератори&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;спостерігав(-ла), як гілля й листя несе течією, і побачив(-ла) в цьому силу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;під'єднав(-ла) кабелі до старого борошняного млина на феодальному світі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;витягнув(-ла) колісний пароплав на берег світу руїн і переобладнав(-ла) його на водяний млин&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;водяні млини-генератори&lt;/li&gt;</WatermillGenerator.generalRules.rulesStrings>
+  <DeepDrilling.label>глибоке буріння</DeepDrilling.label>
+  <DeepDrilling.description>Будуйте глибокі бури для видобутку ресурсів з-під землі. Щоб знайти ресурси, знадобиться георадар.</DeepDrilling.description>
+  <DeepDrilling.generalRules.rulesStrings>&lt;li&gt;subject-&gt;глибокий видобуток&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;перейшов(-ла) до корпорації, керованої землекопами, вивчаючи її найглибші розкопки&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;пробурив(-ла) до осереддя льодовикової шапки й відкрив(-ла) вимерлий до-людський біом світу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розбагатів(-ла) на ресурсах, видобутих із ядра світу&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;глибокий видобуток&lt;/li&gt;</DeepDrilling.generalRules.rulesStrings>
+  <FlatscreenTelevision.label>плоский телевізор</FlatscreenTelevision.label>
+  <FlatscreenTelevision.description>Виробляйте плоскі телевізори високої роздільної здатності для більшої насолоди.</FlatscreenTelevision.description>
+  <FlatscreenTelevision.generalRules.rulesStrings>&lt;li&gt;subject-&gt;плоскі телевізори&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;експериментував(-ла), прибираючи електронно-променеві трубки з телевізорів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;агітував(-ла) за галактичне мовлення високої роздільної здатності з [tv_content]&lt;/li&gt;
+    &lt;li&gt;tv_content-&gt;мильними операми&lt;/li&gt;
+    &lt;li&gt;tv_content-&gt;новинними програмами&lt;/li&gt;
+    &lt;li&gt;tv_content-&gt;революційною пропагандою&lt;/li&gt;
+    &lt;li&gt;tv_content-&gt;модою Гліттерсвіту&lt;/li&gt;
+    &lt;li&gt;tv_content-&gt;докмультфільмами&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;став(-ла) телевізійним керівником(-цею), відповідальним(-ою) за [tv_content]&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виробництво плоских телевізорів&lt;/li&gt;</FlatscreenTelevision.generalRules.rulesStrings>
+  <GroundPenetratingScanner.label>георадар</GroundPenetratingScanner.label>
+  <GroundPenetratingScanner.description>Будуйте георадари, що виявляють придатні для буріння ресурси під поверхнею. Для будівництва потрібен вдосконалений компонент.</GroundPenetratingScanner.description>
+  <GroundPenetratingScanner.generalRules.rulesStrings>&lt;li&gt;subject-&gt;геофізика&lt;/li&gt;
+    &lt;li&gt;subject-&gt;георадари&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виявив(-ла) кістки стародавніх гігантів глибоко під поверхнею планети&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;випадково натрапив(-ла) на багату золоту жилу під час сканування олова й став(-ла) казково багатим(-ою)&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;сканував(-ла) землю на наявність стародавніх мінних полів, щоб захистити людей&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво геофізичних сканерів&lt;/li&gt;</GroundPenetratingScanner.generalRules.rulesStrings>
+  <HeavyTurrets.label>зенітна турель</HeavyTurrets.label>
+  <HeavyTurrets.description>Створіть важку автоматичну турель.</HeavyTurrets.description>
+  <HeavyTurrets.generalRules.rulesStrings>&lt;li&gt;subject-&gt;автоматичні турелі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;самотужки стримав(-ла) напад культистів, сховавшись за стіною з турелей&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) найнятий(-а), щоб звести для місцевих захисний периметр із мішків із піском і турелей&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;будував(-ла) турель за туреллю, ніколи не питаючи, хто їх купує&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення важких автоматичних турелей&lt;/li&gt;</HeavyTurrets.generalRules.rulesStrings>
+  <HospitalBed.label>лікарняне ліжко</HospitalBed.label>
+  <HospitalBed.description>Створюйте лікарняні ліжка, що покращують результати лікування.</HospitalBed.description>
+  <HospitalBed.generalRules.rulesStrings>&lt;li&gt;subject-&gt;госпіталізація&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;очолив(-ла) революцію стандартів медичної допомоги&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;збудував(-ла) першу з громадських лікарень системи&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зосередився(-лася) на прибутку, продаючи [ANYPAWN_pronoun] найкращі медичні палати багатіям&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво лікарняних ліжок&lt;/li&gt;</HospitalBed.generalRules.rulesStrings>
+  <LongRangeMineralScanner.label>далекобійний сканер мінералів</LongRangeMineralScanner.label>
+  <LongRangeMineralScanner.description>Створюйте далекобійні сканери мінералів, які дослідники можуть використовувати для виявлення цінних корисних копалин по всій планеті. Сканер можна налаштувати на пошук конкретного мінералу. Для будівництва потрібні вдосконалені компоненти.</LongRangeMineralScanner.description>
+  <LongRangeMineralScanner.generalRules.rulesStrings>&lt;li&gt;subject-&gt;далекобійне виявлення мінералів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;побудував(-ла) стільки сканерів, що вся геологія планети стала відомою&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виявив(-ла) за допомогою сканера, що видобувають інші поселення, і отримав(-ла) величезні прибутки від торгівлі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вичерпав(-ла) весь нефрит планети для релігійних ідолів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво далекобійних сканерів мінералів&lt;/li&gt;</LongRangeMineralScanner.generalRules.rulesStrings>
+  <MedicineProduction.label>виробництво ліків</MedicineProduction.label>
+  <MedicineProduction.description>Виробляйте стандартні ліки індустріального рівня, поєднуючи трав'яні ліки, нейтроамін і тканину.</MedicineProduction.description>
+  <MedicineProduction.generalRules.rulesStrings>&lt;li&gt;subject-&gt;медичний синтез&lt;/li&gt;
+    &lt;li&gt;subject-&gt;виробництво ліків&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;досліджував(-ла) медицину урбанізованих світів, прагнучи поширити ці знання ширше&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зацікавився(-лася) походженням нейтроаміну й вирішив(-ла) дізнатися більше&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;конфіскував(-ла) ресурси наркоторговця й виготовив(-ла) з них корисні ліки&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виробництво ліків індустріального рівня&lt;/li&gt;</MedicineProduction.generalRules.rulesStrings>
+  <MicroelectronicsBasics.label>мікроелектроніка</MicroelectronicsBasics.label>
+  <MicroelectronicsBasics.description>Працюйте зі складною мікроелектронікою. Це відкриває високотехнологічний дослідницький стіл і консоль зв'язку.</MicroelectronicsBasics.description>
+  <MicroelectronicsBasics.generalRules.rulesStrings>&lt;li&gt;subject-&gt;мікроелектроніка&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;перейшов(-ла) до розробки мікроелектроніки&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створив(-ла) перший із багатьох варіантів дослідницьких столів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;переїжджав(-ла) з міста в місто, вихваляючи чесноти чистої науки&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення мікроелектроніки&lt;/li&gt;</MicroelectronicsBasics.generalRules.rulesStrings>
+  <MoisturePump.label>вологовідкачувач</MoisturePump.label>
+  <MoisturePump.description>Створюйте вологовідкачувачі, які дуже повільно вирівнюють вологість ґрунту навколо себе. Вони перетворюють мокрий ґрунт на сухий, а м'який пісок — на звичайний.</MoisturePump.description>
+  <MoisturePump.generalRules.rulesStrings>&lt;li&gt;subject-&gt;вологовідкачувачі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вивчав(-ла) стародавні вітряні вологовідкачувачі Землі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;осушив(-ла) великі болота, що ширили хвороби&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;безрозсудно спробував(-ла) осушити моря&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво вологовідкачувачів&lt;/li&gt;</MoisturePump.generalRules.rulesStrings>
+  <MultibarrelWeapons.label>багатоствольна зброя</MultibarrelWeapons.label>
+  <MultibarrelWeapons.description>Складайте мінігармати.</MultibarrelWeapons.description>
+  <MultibarrelWeapons.generalRules.rulesStrings>&lt;li&gt;subject-&gt;мінігармати&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створив(-ла) унікальну портативну мінігармату — єдине, що знайшли після зникнення загону&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розробив(-ла) величезні бункери для набоїв, щоб мінігармата ніколи не замовкала&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виготовляв(-ла) зброю саме для того, щоб перебити всіх до останнього в приміщенні&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення багатоствольної зброї&lt;/li&gt;</MultibarrelWeapons.generalRules.rulesStrings>
+  <PrecisionRifling.label>точне нарізування</PrecisionRifling.label>
+  <PrecisionRifling.description>Виготовляйте точно оброблену зброю: штурмові гвинтівки й снайперські гвинтівки.</PrecisionRifling.description>
+  <PrecisionRifling.generalRules.rulesStrings>&lt;li&gt;subject-&gt;гвинтівки&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;покращив(-ла) допуски технологічних процесів ливарні, що дозволило виробляти якісне нарізування стволів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) об'єктом полювання неандертальців, але створив(-ла) снайперську гвинтівку, щоб безпечно вбити їхнього ватажка&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;недовго прославився(-лася), збивши плід амброзії з руки володаря&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення гвинтівок&lt;/li&gt;</PrecisionRifling.generalRules.rulesStrings>
+  <ShieldBelt.label>щити</ShieldBelt.label>
+  <ShieldBelt.description>Виготовляйте наручні щитові системи. Щити використовують технологію відштовхування імпульсу, щоб не давати снарядам перетинати межу поля.</ShieldBelt.description>
+  <ShieldBelt.generalRules.rulesStrings>&lt;li&gt;subject-&gt;персональний захист&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;пережив(-ла) замах на вбивство завдяки прототипу щита&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;мухлював(-ла) у більярд, використовуючи прихований відштовхувач імпульсу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;убив(-ла) ворога, повільно просуваючи клинок, достатньо повільно, щоб обійти його щит&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення персональних щитів&lt;/li&gt;</ShieldBelt.generalRules.rulesStrings>
+  <TransportPod.label>транспортна капсула</TransportPod.label>
+  <TransportPod.description>Створюйте запускні транспортні капсули, якими можна відправляти людей і припаси на великі відстані поверхнею планети. Їх можна використовувати для рейдів, подорожей, надсилання подарунків тощо.</TransportPod.description>
+  <TransportPod.generalRules.rulesStrings>&lt;li&gt;subject-&gt;транспортні капсули&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;приземлився(-лася) капсулою посеред дикого племені й ледве врятувався(-лася) живим(-ою)&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;витратив(-ла) цілий статок, відправивши транспортну капсулу об'єкту [ANYPAWN_possessive] симпатії з єдиною обручкою&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відвернув(-ла) голод розважливим скиданням капсул&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення транспортних капсул&lt;/li&gt;</TransportPod.generalRules.rulesStrings>
+  <AdvancedFabrication.label>вдосконалене виробництво</AdvancedFabrication.label>
+  <AdvancedFabrication.description>Виготовляйте вдосконалені компоненти зі стандартних компонентів та інших матеріалів.</AdvancedFabrication.description>
+  <AdvancedFabrication.generalRules.rulesStrings>&lt;li&gt;subject-&gt;виробництво вдосконалених компонентів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;продавав(-ла) вдосконалені компоненти відчайдушним мешканцям окраїнних світів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;довідався(-лася) таємниці виробництва вдосконалених компонентів і помер(-ла), не відкривши їх нікому&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;здригнувся(-лася) від величезної ціни виготовлення вдосконалених компонентів і обрав(-ла) простіше життя&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення вдосконалених компонентів&lt;/li&gt;</AdvancedFabrication.generalRules.rulesStrings>
+  <Bionics.label>біонічні заміни</Bionics.label>
+  <Bionics.description>Виготовляйте високотехнологічні біонічні частини тіла для заміни втрачених кінцівок і очей. Для встановлення потрібен досвідчений лікар.</Bionics.description>
+  <Bionics.generalRules.rulesStrings>&lt;li&gt;subject-&gt;біонічний протез&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) переважно з пораненими солдатами, створюючи біонічні елементи обличчя на замовлення, щоб вони могли повернутися до рідних&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вивчав(-ла) уповільнені відео рухів людини, щоб краще виготовляти біонічні протези&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зголосився(-лася) на імплантацію різних прототипів біоніки й у підсумку став(-ла) більше машиною, ніж людиною&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення біонічних протезів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;використання біонічних частин тіла&lt;/li&gt;</Bionics.generalRules.rulesStrings>
+  <ChargedShot.label>імпульсні боєприпаси</ChargedShot.label>
+  <ChargedShot.description>Виготовляйте зброю, що стріляє імпульсними боєприпасами з підвищеною шкодою. Зверніть увагу, що для цього також потрібні вдосконалені компоненти.</ChargedShot.description>
+  <ChargedShot.generalRules.rulesStrings>&lt;li&gt;subject-&gt;імпульсні боєприпаси&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вивчав(-ла) монорейки Гліттерсвіту й адаптував(-ла) технологію для зброї&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;убив(-ла) механічного повзуна, виснажуючи його маневрами із зарядною пікою&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;навчився(-лася) надавати гвинтівковим набоям збережений заряд, сильно підвищуючи їхню смертоносність&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення імпульсних боєприпасів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;використання імпульсних боєприпасів&lt;/li&gt;</ChargedShot.generalRules.rulesStrings>
+  <Cryptosleep.label>капсула кріосну</Cryptosleep.label>
+  <Cryptosleep.description>Створюйте капсули кріосну, які занурюють живих істот у стан нескінченного анабіозу.</Cryptosleep.description>
+  <Cryptosleep.generalRules.rulesStrings>&lt;li&gt;subject-&gt;кріосон&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;мав(-ла) випробувати прототип капсули кріосну й прокинувся(-лася) на покоління пізніше, самотній(-я)&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;засудив(-ла) найгіршого злочинця системи до нескінченного кріосну замість смерті&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використовував(-ла) капсулу кріосну, щоб приспати невиліковно хворих, аби ті побачили своїх дітей, коли ті виростуть&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво капсул кріосну&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;викликання кріосну&lt;/li&gt;</Cryptosleep.generalRules.rulesStrings>
+  <Fabrication.label>фабрикація</Fabrication.label>
+  <Fabrication.description>Будуйте фабрикаційні верстати, здатні виконувати високотехнологічні проєкти: від складання компонентів до створення силової броні.</Fabrication.description>
+  <Fabrication.discoveredLetterText>Тепер у вас є технологія для будівництва фабрикаційного верстата, але для початку також потрібні вдосконалені компоненти. Вдосконалені компоненти можна зібрати кількома способами:\n\n  - Усі поселення чужинців продають вдосконалені компоненти. Надішліть караван, щоб купити їх.\n  - Деякі торговці, що приїжджають, продають вдосконалені компоненти. Запросіть їх або зачекайте.\n  - Деякі завдання винагороджують вдосконаленими компонентами.</Fabrication.discoveredLetterText>
+  <Fabrication.discoveredLetterTitle>Про: отримання вдосконалених компонентів</Fabrication.discoveredLetterTitle>
+  <Fabrication.generalRules.rulesStrings>&lt;li&gt;subject-&gt;високотехнологічні фабрикаційні верстати&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;багато років виготовляв(-ла) вдосконалені компоненти, щоб робити фабрикаційні верстати для виготовлення ще більше вдосконалених компонентів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;продав(-ла) все, щоб побудувати один фабрикаційний верстат&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створював(-ла) технологічні чудеса, яким дикі селяни поклонялися як магії&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;реалізація високотехнологічних проєктів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво високотехнологічних фабрикаційних станцій&lt;/li&gt;</Fabrication.generalRules.rulesStrings>
+  <MultiAnalyzer.label>мультианалізатор</MultiAnalyzer.label>
+  <MultiAnalyzer.description>Будуйте мультианалізатори, які прискорюють дослідження й відкривають доступ до вищих рівнів дослідницьких проєктів.</MultiAnalyzer.description>
+  <MultiAnalyzer.generalRules.rulesStrings>&lt;li&gt;subject-&gt;мультианаліз&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;автоматизував(-ла) дослідницьку лабораторію&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відкрив(-ла) транспектральні таємниці всесвіту&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;допоміг(-ла) виявити нові стабільні ізотопи&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво мультианалізаторів&lt;/li&gt;</MultiAnalyzer.generalRules.rulesStrings>
+  <PoweredArmor.label>морпіхівська броня</PoweredArmor.label>
+  <PoweredArmor.description>Виготовляйте морпіхівську броню — універсальний силовий бронекостюм, який використовують високотехнологічні штурмові війська. Зверніть увагу, що для цього також потрібні вдосконалені компоненти.</PoweredArmor.description>
+  <PoweredArmor.generalRules.rulesStrings>&lt;li&gt;subject-&gt;морпіхівська броня&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) найнятий(-а) штурмовими військами для обслуговування їхньої броні&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;випробував(-ла) броню, беззбройно пройшовши ворожим диким селищем без жодної подряпини&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створював(-ла) броню як захист від суворої погоди планети, але вона добре працювала й проти піратів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення броні для штурмових військ&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення морпіхівської броні&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення універсальної вдосконаленої броні&lt;/li&gt;</PoweredArmor.generalRules.rulesStrings>
+  <ReconArmor.label>розвідувальна броня</ReconArmor.label>
+  <ReconArmor.description>Виготовляйте розвідувальну броню — легкий силовий бронекостюм для розвідників, яким потрібен захист у русі. Зверніть увагу, що для цього також потрібні вдосконалені компоненти.</ReconArmor.description>
+  <ReconArmor.generalRules.rulesStrings>&lt;li&gt;subject-&gt;розвідувальна броня&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;очолював(-ла) загони повстанців-розвідників проти імперських сил, доки його (її) не схопили&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створив(-ла) силову броню, достатньо легку й міцну, щоб бійці з молотами могли зблизитися з ворогом&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;призначав(-ла) розвідувальну броню радше мисливцям, ніж солдатам. Попри це, вона добре продавалася&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення розвідувальної броні&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;зменшення ваги броні&lt;/li&gt;</ReconArmor.generalRules.rulesStrings>
+  <RocketswarmLauncher.label>пускова установка «роєвий залп»</RocketswarmLauncher.label>
+  <RocketswarmLauncher.description>Створюйте пускові установки «роєвий залп» — турелі з одним залпом, здатні спустошити широку ділянку в ключовий момент бою.</RocketswarmLauncher.description>
+  <RocketswarmLauncher.generalRules.rulesStrings>&lt;li&gt;subject-&gt;ракетні турелі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;свідчив(-ла) про застосування установок «роєвий залп» проти цивільних цілей&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;збудував(-ла) останній рубіж оборони, зокрема пастки й пускові установки, на випадок загрози поселенню&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;починав(-ла) зі створення примітивних ракет для виходу в космос, але через високу аварійність їх перепрофілювали на зброю&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення ракетних турелей&lt;/li&gt;</RocketswarmLauncher.generalRules.rulesStrings>
+  <SniperTurret.label>уранова турель</SniperTurret.label>
+  <SniperTurret.description>Створіть бронебійну уранову турель. Вона стріляє урановими сердечниками, що рвуть пласталь, мов папір, але менш ефективна на близькій відстані.</SniperTurret.description>
+  <SniperTurret.generalRules.rulesStrings>&lt;li&gt;subject-&gt;снайперські турелі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;керував(-ла) зачисткою після війни, збираючи відпрацьовані радіоактивні уранові снаряди з передової&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;побачив(-ла), як турель прострелила штурмового механоїда наскрізь, і захотів(-ла) зрозуміти, як це працює&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;досліджував(-ла) вплив щільності боєприпасів на броню&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення снайперських турелей&lt;/li&gt;</SniperTurret.generalRules.rulesStrings>
+  <VitalsMonitor.label>монітор життєвих показників</VitalsMonitor.label>
+  <VitalsMonitor.description>Будуйте монітори життєвих показників, які покращують результати лікування, коли їх розміщено поруч із лікарняними ліжками.</VitalsMonitor.description>
+  <VitalsMonitor.generalRules.rulesStrings>&lt;li&gt;subject-&gt;моніторинг життєвих показників&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;бідував(-ла) в переповненій лікарні й заприсягнувся(-лася) працювати задля змін&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виходжував(-ла) врятованого(-у) зі скляного світу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;дистанційно стежив(-ла) за ізоляційною палатою, відправляючи механоїдів для лікування&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;моніторинг життєвих показників&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво моніторів життєвих показників&lt;/li&gt;</VitalsMonitor.generalRules.rulesStrings>
+  <ShipBasics.label>основи зорельотобудування</ShipBasics.label>
+  <ShipBasics.description>Створюйте конструктивні та допоміжні елементи зорельота. Це перший крок до побудови корабля, щоб залишити цю зоряну систему.</ShipBasics.description>
+  <ShipBasics.discoveredLetterText>Втекти з цієї планети — це була б нарешті свобода, а можливо, й повернення додому.\n\nАле й неймовірно небезпечно.\n\nУ меню «Архітектура» з'явилася нова категорія «Корабель», де після дослідження відповідних технологій ви зможете будувати частини корабля. Щоб зореліт злетів, потрібно кілька різних частин, зокрема корабельний реактор.\n\nКорабельному реактору потрібно 15 днів, щоб зарядитися, а багато відчайдушних душ хоче покинути цю планету. Щойно ви почнете цей процес, корабельний реактор випромінюватиме енергетичний підпис, який можна виявити за тисячі кілометрів. Рейдери хлинуть атакувати вас хвилями з інтенсивністю, якої ви ще ніколи не бачили. Механоїди також, як відомо, притягуються до таких енергетичних підписів.\n\nУсе почнеться лише тоді, коли ви активуєте реактор свого корабля, але коли це станеться, буде люто. Вам доведеться нагромадити ресурси, зброю та укріплення для цього штурму, якщо ви сподіваєтеся врятуватися живими.</ShipBasics.discoveredLetterText>
+  <ShipBasics.discoveredLetterTitle>Про: запуск корабля</ShipBasics.discoveredLetterTitle>
+  <ShipBasics.generalRules.rulesStrings>&lt;li&gt;subject-&gt;конструктивна інженерія зорельотів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;набирав(-ла) інженерів зорельотів для флоту Гліттерсвіту&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) інженером(-кою)-конструктором у районі небочерепів урбанізованого світу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;збирав(-ла) уламки кораблів у поясі сміття мертвого світу&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво конструкцій зорельотів&lt;/li&gt;</ShipBasics.generalRules.rulesStrings>
+  <ShipComputerCore.label>переконання машин</ShipComputerCore.label>
+  <ShipComputerCore.description>Створіть систему сигналу винагороди, щоб переконати наявне ядро особистості служити машинним капітаном корабля. Оскільки під час міжзоряних перельотів люди сплять, ядро особистості необхідне для ухвалення складних рішень протягом багаторічного зорельоту.</ShipComputerCore.description>
+</LanguageData>
