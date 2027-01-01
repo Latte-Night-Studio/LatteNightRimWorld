@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;[introduction] на ім'я [joiner_nameDef] кличе звідусіль. [joiner_pronoun] тікає від [enemyFaction_pawnsPlural] із [enemyFaction_name]!\n\n[joiner_pronoun] благає про безпеку й пропонує приєднатися до вас у [map_definite].[joiner_relationInfo]\n\nЯкщо ви погодитеся, вам доведеться відбити [enemyFaction_pawnsPluralDef], що женуться за [joiner_possessive] слідом. Група [enemyFaction_pawnsPlural] складається з: \n\n[raid/raidPawnKinds]\n\n[joiner_nameDef] надто в розпачі, щоб надати більше інформації.&lt;/li&gt;
+    &lt;li&gt;introduction(childCount==1,priority=1)-&gt;Дитина віком [joiner_age] років&lt;/li&gt;
+    &lt;li&gt;introduction-&gt;[joiner_title] віком [joiner_age] років&lt;/li&gt;</ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>
+  <ThreatReward_Raid_Joiner.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;Порятунок [runnerIndef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Спасіння [runnerIndef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Допомога: [runnerIndef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Прихисток для [runnerIndef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[enemyFaction_pawnsPlural] полюють на [runnerIndef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[runnerIndef] у бігах&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[runnerIndef] шукає дім&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[runnerIndef] тікає від [enemyFaction_pawnsPlural]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[runnerIndef] і [enemyFaction_pawnsPlural]&lt;/li&gt;
+    &lt;li&gt;runnerIndef-&gt;[joiner_titleIndef]&lt;/li&gt;
+    &lt;li&gt;runnerIndef-&gt;[joiner_nameIndef]&lt;/li&gt;
+    &lt;li&gt;runnerIndef-&gt;біженець&lt;/li&gt;
+    &lt;li&gt;runnerIndef(childCount==1,priority=1)-&gt;дитина&lt;/li&gt;</ThreatReward_Raid_Joiner.questNameRules.rulesStrings>
+  <ThreatReward_Raid_Joiner.root.nodes.Delay-0.node.parms.customLetterLabel.value.slateRef>{BASELABEL} переслідує [../joiner_nameDef]</ThreatReward_Raid_Joiner.root.nodes.Delay-0.node.parms.customLetterLabel.value.slateRef>
+  <ThreatReward_Raid_Joiner.root.nodes.Delay-0.node.parms.customLetterText.value.slateRef>{BASETEXT}\n              \n[enemyFaction_pawnsPlural] прийшли забрати [../joiner_nameDef].</ThreatReward_Raid_Joiner.root.nodes.Delay-0.node.parms.customLetterText.value.slateRef>
+  <Util_JoinerDropIn.questDescriptionRules.rulesStrings>&lt;li&gt;rewardDescription-&gt;[joiner_title] віком [joiner_age] років на ім'я [joiner_nameDef] прибуде в транспортній капсулі.[joinerFactionInfo][joiner_relationInfo]&lt;/li&gt;
+    &lt;li&gt;joinerFactionInfo(priority=1)-&gt; [joiner_pronoun] є членом фракції [joiner_factionName].&lt;/li&gt;
+    &lt;li&gt;joinerFactionInfo-&gt;&lt;/li&gt;</Util_JoinerDropIn.questDescriptionRules.rulesStrings>
+  <Util_JoinerWalkIn.questDescriptionRules.rulesStrings>&lt;li&gt;rewardDescription-&gt;[joiner_title] віком [joiner_age] років на ім'я [joiner_nameDef] прибуде й приєднається до вас. [joiner_relationInfo]&lt;/li&gt;</Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
+  <Util_SendItemPods.questDescriptionRules.rulesStrings>&lt;li&gt;rewardDescription-&gt;транспортні капсули з такими ресурсами прибудуть (загальна вартість [itemPodsTotalMarketValue_money]):\n\n[itemPodsContents]&lt;/li&gt;</Util_SendItemPods.questDescriptionRules.rulesStrings>
+  <Util_GenerateSite.root.singleSitePartRules.slateRef>&lt;rulesStrings&gt;&lt;li&gt;root(priority=1,sitePart==ClimateAdjuster)-&gt;там є (*Threat)машина кліматичного регулятора(/Threat), яка змінює регіональну температуру на [temperatureOffset]&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==PsychicDroner)-&gt;там є (*Threat)машина психічного дрона(/Threat), налаштована на [affectedGender] стать&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==PsychicSuppressor)-&gt;там є (*Threat)машина психічного глушника(/Threat), налаштована на [affectedGender] стать&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==WeatherController)-&gt;там є (*Threat)машина погодного контролера(/Threat), яка змушує погоду в усьому регіоні бути [weather_label]&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==SmokeSpewer)-&gt;там є (*Threat)машина димового розпилювача(/Threat), яка випускає дим над усім регіоном&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==SunBlocker)-&gt;там є (*Threat)машина сонячного блокатора(/Threat), яка затінює весь регіон&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==EMIDynamo)-&gt;там є (*Threat)машина ЕМІ-динамо(/Threat), яка може вимикати електричні пристрої по всьому регіону&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==ToxicSpewer)-&gt;там є (*Threat)машина токсичного розпилювача(/Threat), яка вкриває весь регіон отрутою&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==RaidSource)-&gt;там є військова база, яку охороняють (*Threat)[enemiesCount] [enemiesLabel](/Threat), і яка запускатиме рейди на вас кожні [mtbDays]&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==Outpost)-&gt;там є ворожий форпост, який охороняють (*Threat)[enemiesCount] [enemiesLabel](/Threat)&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==BanditCamp)-&gt;там є табір бандитів, який охороняють (*Threat)[enemiesCount] [enemiesLabel](/Threat)&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==Manhunters,count==1)-&gt;(*Threat)тварина [kindLabel] у стані полювання(/Threat) блукає поблизу&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==Manhunters,count&gt;1)-&gt;(*Threat)[count] тварин [kindLabel] у стані полювання(/Threat) блукають поблизу&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==SleepingMechanoids,count==1)-&gt;(*Threat)механоїд(/Threat) спить поблизу&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==SleepingMechanoids,count&gt;1)-&gt;(*Threat)[count] механоїдів(/Threat) сплять поблизу&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==Turrets)-&gt;(*Threat)[threatsInfo](/Threat) охороняють ділянку&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==AmbushEdge)-&gt;(*Threat)ворожий загін(/Threat) чатує, щоб влаштувати засідку будь-кому, хто наблизиться&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==AmbushHidden)-&gt;(*Threat)ворожий загін(/Threat) чатує, щоб влаштувати засідку будь-кому, хто наблизиться&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==MechCluster)-&gt;там є (*Threat)скупчення ворожих механоїдних структур(/Threat)&lt;/li&gt;&lt;li&gt;root(priority=1,sitePart==PossibleUnknownThreatMarker)-&gt;там може бути (*Threat)невідома загроза(/Threat)&lt;/li&gt;&lt;li&gt;root-&gt;там є [label]&lt;/li&gt;&lt;/rulesStrings&gt;</Util_GenerateSite.root.singleSitePartRules.slateRef>
+  <Util_MechCluster.questDescriptionRules.rulesStrings>&lt;li&gt;threatDescription-&gt;скупчення механоїдів приземлиться в [map_definite] і міститиме:\n\n[allThreats]&lt;/li&gt;</Util_MechCluster.questDescriptionRules.rulesStrings>
+  <Util_Raid.questDescriptionRules.rulesStrings>&lt;li&gt;threatDescription-&gt;[enemyFaction_pawnsPlural] із [enemyFaction_name] атакуватимуть вас. Їхня група складається з:\n\n[raidPawnKinds]\n\n[raidArrivalModeInfo]&lt;/li&gt;</Util_Raid.questDescriptionRules.rulesStrings>
+  <Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>&lt;li&gt;pawnKindsParagraph(raidCount==1)-&gt;Група [enemyFaction_pawnsPlural] складається з: \n\n[raid0/raidPawnKinds]\n\n[raid0/raidArrivalModeInfo]&lt;/li&gt;
+    &lt;li&gt;pawnKindsParagraph(raidCount==2)-&gt;Перша група [enemyFaction_pawnsPlural] складається з: \n\n[raid0/raidPawnKinds]\n\nДруга подібна за розміром група прибуде незабаром.&lt;/li&gt;
+    &lt;li&gt;pawnKindsParagraph(raidCount==3)-&gt;Перша група [enemyFaction_pawnsPlural] складається з: \n\n[raid0/raidPawnKinds]\n\nДві подібні за розміром групи прибудуть незабаром.&lt;/li&gt;
+    &lt;li&gt;pawnKindsParagraph(raidCount&gt;=4)-&gt;Перша група [enemyFaction_pawnsPlural] складається з: \n\n[raid0/raidPawnKinds]\n\n[raidCountMinusOne] подібних за розміром груп прибудуть незабаром.&lt;/li&gt;
+    &lt;li&gt;numGroupsOf(raidCount==1)-&gt;&lt;/li&gt;
+    &lt;li&gt;numGroupsOf(raidCount==2)-&gt;дві групи з&lt;/li&gt;
+    &lt;li&gt;numGroupsOf(raidCount==3)-&gt;три групи з&lt;/li&gt;
+    &lt;li&gt;numGroupsOf(raidCount&gt;=4)-&gt;[raidCount] груп з&lt;/li&gt;</Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>
+  <OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] фракції [asker_faction_name], надіслав(-ла) нам повідомлення. Схоже, [siteFaction_pawnsPlural], що базуються в сусідньому таборі, грабували їхні каравани. Табір контролює [siteFaction_name].\n\n[asker_nameDef] просить нас знищити табір, тобто ліквідувати всіх ворогів і турелі. [asker_label] каже, що [sitePart0_description].&lt;/li&gt;</OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
+  <OpportunitySite_BanditCamp.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;[bandit] [camp]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[bandit] [camp]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[asker_nameDef] і [camp]&lt;/li&gt;
+    &lt;li&gt;camp-&gt;Табір&lt;/li&gt;
+    &lt;li&gt;camp-&gt;Форпост&lt;/li&gt;
+    &lt;li&gt;camp-&gt;Лігво&lt;/li&gt;
+    &lt;li&gt;camp-&gt;Стоянка&lt;/li&gt;
+    &lt;li&gt;bandit-&gt;Бандит&lt;/li&gt;
+    &lt;li&gt;bandit-&gt;Рейдер&lt;/li&gt;
+    &lt;li&gt;bandit-&gt;Ізгой&lt;/li&gt;
+    &lt;li&gt;bandit-&gt;Головоріз&lt;/li&gt;
+    &lt;li&gt;bandit-&gt;Утікач&lt;/li&gt;
+    &lt;li&gt;bandit-&gt;Мародер&lt;/li&gt;
+    &lt;li&gt;bandit-&gt;Грабіжник&lt;/li&gt;
+    &lt;li&gt;bandit-&gt;Розбійник&lt;/li&gt;</OpportunitySite_BanditCamp.questNameRules.rulesStrings>
+  <OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>Завдання прострочено: [resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>Табір бандитів зібрався й пішов геть. Завдання [resolvedQuestName] прострочено.</OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_BanditCamp.LetterLabelQuestFailed.slateRef>Завдання провалено: [resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestFailed.slateRef>
+  <OpportunitySite_BanditCamp.LetterTextQuestFailed.slateRef>Після викриття табір бандитів розсіявся. Завдання [resolvedQuestName] завершено.</OpportunitySite_BanditCamp.LetterTextQuestFailed.slateRef>
+  <OpportunitySite_BanditCamp.LetterLabelPaymentArrived.slateRef>Оплату отримано</OpportunitySite_BanditCamp.LetterLabelPaymentArrived.slateRef>
+  <OpportunitySite_BanditCamp.LetterTextPaymentArrived.slateRef>Ви розгромили табір бандитів!\n\nОплату від [asker_faction_name] отримано.</OpportunitySite_BanditCamp.LetterTextPaymentArrived.slateRef>
+  <OpportunitySite_BanditCamp.LetterLabelFavorReceiver.slateRef>[asker_faction_royalFavorLabel]</OpportunitySite_BanditCamp.LetterLabelFavorReceiver.slateRef>
+  <OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>Ці колоністи брали участь у перемозі в завданні [resolvedQuestName]. [asker_definite] хоче знати, хто має отримати [royalFavorReward_amount] [asker_faction_royalFavorLabel] за цю послугу.</OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>
+  <DelayedRewardDropPods.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;відкладена винагорода&lt;/li&gt;</DelayedRewardDropPods.questDescriptionRules.rulesStrings>
+  <DelayedRewardDropPods.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;відкладена винагорода&lt;/li&gt;</DelayedRewardDropPods.questNameRules.rulesStrings>
+  <OpportunitySite_DownedRefugee.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription(askerIsNull==true)-&gt;[refugee_nameDef] виходить на зв'язок і просить допомоги. [refugee_pronoun] поранений(-а) й не може рухатися.\n\n[refugee_nameDef] — [refugee_title] віком [refugee_age] років. [refugee_pronoun] обіцяє приєднатися до вас, якщо ви врятуєте [refugee_objective].\n\n[refugee_nameDef] каже, що [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]&lt;/li&gt;
+    &lt;li&gt;questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] фракції [asker_faction_name], каже, що [asker_possessive] друг(-иня) отримав(-ла) поранення в подорожі. Потерпілий(-ла) — [refugee_nameIndef], [refugee_title] віком [refugee_age] років.\n\n[asker_nameDef] не має кого відправити на порятунок [refugee_nameDef], але каже, що якщо ви зможете дістатися до позиції [refugee_nameDef] і врятуєте [refugee_objective], [refugee_pronoun] приєднається до вас.\n\n[asker_nameDef] каже, що [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]&lt;/li&gt;
+    &lt;li&gt;pawnInvolvedInQuestInfo(priority=1)-&gt;[refugee_pawnInvolvedInQuestInfo]&lt;/li&gt;
+    &lt;li&gt;pawnInvolvedInQuestInfo-&gt;&lt;/li&gt;</OpportunitySite_DownedRefugee.questDescriptionRules.rulesStrings>
+  <OpportunitySite_DownedRefugee.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;Порятунок [refugee_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Визволення [refugee_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Порятунок [refugee_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Спасіння [refugee_nameDef]&lt;/li&gt;</OpportunitySite_DownedRefugee.questNameRules.rulesStrings>
+  <OpportunitySite_DownedRefugee.LetterLabelQuestExpired.slateRef>Завдання прострочено: [resolvedQuestName]</OpportunitySite_DownedRefugee.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_DownedRefugee.LetterTextQuestExpired.slateRef>Сигнал [refugee_nameDef] втрачено, і [refugee_pronoun] більше не можна врятувати. Завдання [resolvedQuestName] прострочено.</OpportunitySite_DownedRefugee.LetterTextQuestExpired.slateRef>
+  <EndGame_ShipEscape.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;Дружній ШІ з вашого минулого на ім'я (*Name)Чарлон Вітстоун(/Name) надіслав вам повідомлення!\n\nВін розкриває, що має зореліт, схований на цій планеті, і надсилає вам його світові координати.\n\nЗореліт перебуває в режимі глибокої сплячки. Вам доведеться запустити його, коли прибудете, а потім захищати від рейдерів, які намагатимуться його викрасти, доки не завершиться послідовність запуску. Це буде довга й важка серія боїв.\n\nЯкщо ви зможете підняти корабель із землі, (*Name)Чарлон Вітстоун(/Name) забере вас із цього крайсвіту до зірок.&lt;/li&gt;</EndGame_ShipEscape.questDescriptionRules.rulesStrings>
+  <EndGame_ShipEscape.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;Корабель до зірок&lt;/li&gt;</EndGame_ShipEscape.questNameRules.rulesStrings>
+  <OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription(askerIsNull==true)-&gt;Ми перехопили повідомлення про колекцію цінних предметів вартістю [itemStashContentsValue] неподалік від [map_definite]. Колекція складається з:\n\n[itemStashContents]\n\nСхоже, що [allSitePartsDescriptionsExceptFirst]&lt;/li&gt;
+    &lt;li&gt;questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] фракції [asker_faction_name], повідомив(-ла) нам про колекцію цінних предметів вартістю [itemStashContentsValue] неподалік від нас. Колекція складається з:\n\n[itemStashContents]\n\n[asker_label] каже, що [allSitePartsDescriptionsExceptFirst]&lt;/li&gt;</OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
+  <OpportunitySite_ItemStash.questNameRules.rulesStrings>&lt;li&gt;questName(priority=1)-&gt;[asker_nameDef]: [stash] із [treasure]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[stash] із [treasure]&lt;/li&gt;
+    &lt;li&gt;stash-&gt;Схованка&lt;/li&gt;
+    &lt;li&gt;stash-&gt;Тайник&lt;/li&gt;
+    &lt;li&gt;stash-&gt;Колекція&lt;/li&gt;
+    &lt;li&gt;stash-&gt;Халупа&lt;/li&gt;
+    &lt;li&gt;treasure-&gt;Скарб&lt;/li&gt;
+    &lt;li&gt;treasure-&gt;Цінності&lt;/li&gt;
+    &lt;li&gt;treasure-&gt;Багатство&lt;/li&gt;
+    &lt;li&gt;treasure-&gt;Добро&lt;/li&gt;
+    &lt;li&gt;treasure-&gt;Припаси&lt;/li&gt;</OpportunitySite_ItemStash.questNameRules.rulesStrings>
+  <OpportunitySite_ItemStash.LetterLabelQuestExpired.slateRef>Завдання прострочено: [resolvedQuestName]</OpportunitySite_ItemStash.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_ItemStash.LetterTextQuestExpired.slateRef>Перехоплені повідомлення вказують, що схованку вже забрали інші. Завдання [resolvedQuestName] прострочено.</OpportunitySite_ItemStash.LetterTextQuestExpired.slateRef>
+  <LongRangeMineralScannerLump.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;Скориставшись вашим далекобійним сканером мінералів, [worker_definite] виявив(-ла) поклад [targetMineable_label] неподалік.\n\nНа жаль, він недовговічний — інші видобудуть його першими за [timeoutTicks_duration], якщо не встигнемо ми.[lumpThreatDescription]&lt;/li&gt;</LongRangeMineralScannerLump.questDescriptionRules.rulesStrings>
+  <LongRangeMineralScannerLump.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;[lump] [targetMineableThing_label]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[targetMineableThing_label] [lump]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[targetMineableThing_label] [lump]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[adj] [targetMineableThing_label]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[targetMineableThing_label] [discovered]&lt;/li&gt;
+    &lt;li&gt;lump-&gt;поклад&lt;/li&gt;
+    &lt;li&gt;lump-&gt;купа&lt;/li&gt;
+    &lt;li&gt;lump-&gt;родовище&lt;/li&gt;
+    &lt;li&gt;lump-&gt;пласт&lt;/li&gt;
+    &lt;li&gt;lump-&gt;брила&lt;/li&gt;
+    &lt;li&gt;lump-&gt;купа&lt;/li&gt;
+    &lt;li&gt;adj-&gt;далекий&lt;/li&gt;
+    &lt;li&gt;adj-&gt;далекий&lt;/li&gt;
+    &lt;li&gt;adj-&gt;невідомий&lt;/li&gt;
+    &lt;li&gt;adj-&gt;просканований&lt;/li&gt;
+    &lt;li&gt;discovered-&gt;виявлений&lt;/li&gt;
+    &lt;li&gt;discovered-&gt;виявлений&lt;/li&gt;
+    &lt;li&gt;discovered-&gt;знайдений&lt;/li&gt;
+    &lt;li&gt;discovered-&gt;просканований&lt;/li&gt;</LongRangeMineralScannerLump.questNameRules.rulesStrings>
+  <LongRangeMineralScannerLump.LetterLabelQuestExpired.slateRef>Завдання прострочено: [resolvedQuestName]</LongRangeMineralScannerLump.LetterLabelQuestExpired.slateRef>
+  <LongRangeMineralScannerLump.LetterTextQuestExpired.slateRef>Інші вже видобули поклад [targetMineable_label]. Завдання [resolvedQuestName] прострочено.</LongRangeMineralScannerLump.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_PeaceTalks.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;[faction_leader_nameFull], [faction_leaderTitle] фракції [faction_name], надіслав(-ла) нам повідомлення. [faction_leader_pronoun] хоче поговорити з нами в сусідньому місці.\n\nЦе може бути чудова нагода покращити стосунки з їхньою фракцією й отримати подарунки, але обережно — поганий перемовник може завдати більше шкоди, ніж користі, і навіть розлютити їх.[extraLeaderPart][favorRewardDetails]&lt;/li&gt;
+    &lt;li&gt;favorRewardDetails(faction_leader_royalInCurrentFaction==True,priority=1)-&gt;\n\nУспішні мирні переговори можуть принести вашому перемовнику трохи особистої [faction_royalFavorLabel] у [faction_name].&lt;/li&gt;
+    &lt;li&gt;favorRewardDetails-&gt;&lt;/li&gt;
+    &lt;li&gt;extraLeaderPart(priority=1)-&gt;\n\n[leaderRoleEffect].[leaderPawnInfo]&lt;/li&gt;
+    &lt;li&gt;extraLeaderPart-&gt;&lt;/li&gt;
+    &lt;li&gt;leaderRoleEffect-&gt;Інші фракції поважатимуть вас більше, якщо ви відправите свого лідера вести переговори&lt;/li&gt;
+    &lt;li&gt;leaderPawnInfo(playerFaction_hasLeader==True,priority=1)-&gt; [playerFaction_leaderTitle] [playerFaction_leader_nameFull] отримає бонус до шансу успішного результату.&lt;/li&gt;
+    &lt;li&gt;leaderPawnInfo-&gt;&lt;/li&gt;</OpportunitySite_PeaceTalks.questDescriptionRules.rulesStrings>
+  <OpportunitySite_PeaceTalks.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;[peaceTalks] [faction_leader_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[peaceTalks] із [faction_leader_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[peaceTalks]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[peaceTalks]&lt;/li&gt;
+    &lt;li&gt;peaceTalks-&gt;Мирні переговори&lt;/li&gt;
+    &lt;li&gt;peaceTalks-&gt;Дипломатія&lt;/li&gt;
+    &lt;li&gt;peaceTalks-&gt;Зустріч&lt;/li&gt;</OpportunitySite_PeaceTalks.questNameRules.rulesStrings>
+  <OpportunitySite_PeaceTalks.LetterLabelQuestExpired.slateRef>Завдання прострочено: [resolvedQuestName]</OpportunitySite_PeaceTalks.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_PeaceTalks.LetterTextQuestExpired.slateRef>Пропозиція мирних переговорів із [faction_name] втратила чинність. Ви провалили завдання [resolvedQuestName].</OpportunitySite_PeaceTalks.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_PrisonerWillingToJoin.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;Полонений, якого утримує [siteFaction_name], зумів(-ла) вкрасти рацію й викликати вас!\n\n[prisoner_nameDef] утримується в таборі поблизу [map_definite][underArmedGuard]. Врятуйте [prisoner_objective], і [prisoner_pronoun] приєднається до вашої колонії. [prisoner_pronoun] — [prisoner_title] віком [prisoner_age] років. [prisoner_pronoun] каже, що [allSitePartsDescriptionsExceptFirst][formerColonistInfo][prisonerFullRelationInfo]\n\nЯкщо ви пропустите цю нагоду, то можете більше ніколи не почути про [prisoner_nameDef].&lt;/li&gt;
+    &lt;li&gt;formerColonistInfo(priority=1)-&gt;\n\n[prisoner_formerlyColonistInfo]&lt;/li&gt;
+    &lt;li&gt;formerColonistInfo-&gt;&lt;/li&gt;
+    &lt;li&gt;underArmedGuard(allowViolentQuests==true,priority=1)-&gt; під озброєною охороною&lt;/li&gt;
+    &lt;li&gt;underArmedGuard-&gt;&lt;/li&gt;</OpportunitySite_PrisonerWillingToJoin.questDescriptionRules.rulesStrings>
+  <OpportunitySite_PrisonerWillingToJoin.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;Спасіння [prisoner_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Порятунок [prisoner_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Втеча [prisoner_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Порятунок [prisoner_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Спасіння [prisoner_nameDef]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Визволення [prisoner_nameDef]&lt;/li&gt;</OpportunitySite_PrisonerWillingToJoin.questNameRules.rulesStrings>
+  <TradeRequest.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;Сусіднє поселення [settlement_label] має особливий торговельний запит. Вони хочуть придбати:\n\n  [requestedThingCount]x [requestedThing_label] [qualityInfo](вартістю [requestedThingMarketValue_money])\n\nЯкщо ви хочете здійснити обмін, надішліть караван із запитаними предметами.[travelTime]&lt;/li&gt;
+    &lt;li&gt;qualityInfo(requestedThingHasQuality==True,priority=1)-&gt;якість звичайна або вища &lt;/li&gt;
+    &lt;li&gt;qualityInfo-&gt;&lt;/li&gt;
+    &lt;li&gt;travelTime(canCaravan==True,priority=1)-&gt; Орієнтовний час у дорозі — [estimatedTravelTime_duration].&lt;/li&gt;
+    &lt;li&gt;travelTime-&gt;&lt;/li&gt;</TradeRequest.questDescriptionRules.rulesStrings>
+  <TradeRequest.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;Караван до [settlement_label]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Торгівля з [settlement_label]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Продаж у [settlement_label]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;Припаси для [settlement_label]&lt;/li&gt;
+    &lt;li&gt;questName-&gt;[special] [trade]&lt;/li&gt;
+    &lt;li&gt;special-&gt;Особлива&lt;/li&gt;
+    &lt;li&gt;special-&gt;Унікальна&lt;/li&gt;
+    &lt;li&gt;special-&gt;Нетрадиційна&lt;/li&gt;
+    &lt;li&gt;trade-&gt;Угода&lt;/li&gt;
+    &lt;li&gt;trade-&gt;Обмін&lt;/li&gt;
+    &lt;li&gt;trade-&gt;Домовленість&lt;/li&gt;
+    &lt;li&gt;trade-&gt;Пропозиція&lt;/li&gt;</TradeRequest.questNameRules.rulesStrings>
+  <TradeRequest.LetterLabelQuestFailed.slateRef>Завдання провалено: [resolvedQuestName]</TradeRequest.LetterLabelQuestFailed.slateRef>
+  <TradeRequest.LetterTextQuestFailed.slateRef>[faction_name] стала ворожою до вас.</TradeRequest.LetterTextQuestFailed.slateRef>
+  <TradeRequest.LetterLabelFavorReceiver.slateRef>[asker_faction_royalFavorLabel]</TradeRequest.LetterLabelFavorReceiver.slateRef>
+  <TradeRequest.LetterTextFavorReceiver.slateRef>Кого слід відзначити [asker_faction_royalFavorLabel] за виконання торговельного запиту?</TradeRequest.LetterTextFavorReceiver.slateRef>
+  <RefugeePodCrash.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;Транспортна капсула зазнає аварії з біженцем&lt;/li&gt;</RefugeePodCrash.questDescriptionRules.rulesStrings>
+  <RefugeePodCrash.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;Аварія транспортної капсули&lt;/li&gt;</RefugeePodCrash.questNameRules.rulesStrings>
+  <WandererJoins.questDescriptionRules.rulesStrings>&lt;li&gt;questDescription-&gt;&lt;/li&gt;</WandererJoins.questDescriptionRules.rulesStrings>
+  <WandererJoins.questNameRules.rulesStrings>&lt;li&gt;questName-&gt;Мандрівник приєднується&lt;/li&gt;</WandererJoins.questNameRules.rulesStrings>
+</LanguageData>
