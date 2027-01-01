@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AnimalChat.label>спілкування з твариною</AnimalChat.label>
+  <AnimalChat.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry(p=5)-&gt;[INITIATOR_nameDef] [tamed] [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] сидів(-ла) поруч із [RECIPIENT_nameDef] і, згадуючи [INITIATOR_objective], говорив(-ла) сам(-а) із собою про [TalkTopicAny].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] наближався(-лася) до [RECIPIENT_nameDef], пошепки згадував(-ла) [INITIATOR_objective] і говорив(-ла) про [TalkTopicAny].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] підходив(-ла) до [RECIPIENT_nameDef], пошепки згадував(-ла) [INITIATOR_objective] і говорив(-ла) про [TalkTopicAny].&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;видавав(-ала) заспокійливі звуки в бік&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;повільно й дружелюбно жестикулював(-ла) у бік&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;шикав(-ла) на&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;радісно клацав(-ла) у бік&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;лагідно жестикулював(-ла) й наближався(-лася) до&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;повільно наближався(-лася) до&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;лагідно торкався(-лася) до&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;заспокоював(-ла) й підбадьорював(-ла)&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;дихав(-ла) в унісон із&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;приймав(-ла) низьку позу, наближаючись до&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;не виявляв(-ла) страху чи гніву перед&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;вдавав(-ла) неувагу до&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;лагідно муркотів(-ла) пісню для&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;співав(-ла) стару колискову для&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;впевнено, але лагідно торкався(-лася) до&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;виявляв(-ла) розслаблене ставлення до&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;терпляче сидів(-ла) поруч із&lt;/li&gt;
+    &lt;li&gt;tamed-&gt;пошепки розповідав(-ла) історію про [TalkTopicAny] для&lt;/li&gt;</AnimalChat.logRulesInitiator.rulesStrings>
+  <Nuzzle.label>тикання носом</Nuzzle.label>
+  <Nuzzle.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry(p=2)-&gt;[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] [nuzzleadverb] терся(-лася) [INITIATOR_possessive] носом об [rubbedpart] [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;nuzzled(p=2)-&gt;тицявся(-лася) носом до&lt;/li&gt;
+    &lt;li&gt;nuzzled-&gt;пригортався(-лася) до&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb(p=4)-&gt;&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;ніжно&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;підбадьорливо&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;щасливо&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;м'яко&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;підтримливо&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;легко&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;тепло&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;жалібно&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;з любов'ю&lt;/li&gt;
+    &lt;li&gt;nuzzleadverb-&gt;лагідно&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;нога&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;коліно&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;стопа&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;лікоть&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;стегно&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;плече&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;рука&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;бік&lt;/li&gt;
+    &lt;li&gt;rubbedpart-&gt;рука&lt;/li&gt;</Nuzzle.logRulesInitiator.rulesStrings>
+  <ReleaseToWild.label>випуск у дику природу</ReleaseToWild.label>
+  <ReleaseToWild.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[farewell] [released]&lt;/li&gt;
+    &lt;li&gt;farewell-&gt;[INITIATOR_nameDef] востаннє лагідно погладив(-ла) [RECIPIENT_nameDef]&lt;/li&gt;
+    &lt;li&gt;farewell-&gt;[INITIATOR_nameDef] сказав(-ла) кілька теплих слів [RECIPIENT_nameDef]&lt;/li&gt;
+    &lt;li&gt;farewell-&gt;[INITIATOR_nameDef] зняв(-ла) нашийник із [RECIPIENT_nameDef]&lt;/li&gt;
+    &lt;li&gt;farewell-&gt;[INITIATOR_nameDef] згадував(-ла) добрі часи, які [INITIATOR_pronoun] провів(-ла) з [RECIPIENT_nameDef]&lt;/li&gt;
+    &lt;li&gt;released-&gt;і випустив(-ла) [RECIPIENT_objective] у дику природу.&lt;/li&gt;
+    &lt;li&gt;released-&gt;і звільнив(-ла) [RECIPIENT_objective].&lt;/li&gt;
+    &lt;li&gt;released-&gt;і відіслав(-ла) [RECIPIENT_objective].&lt;/li&gt;
+    &lt;li&gt;released-&gt;і відпустив(-ла) [RECIPIENT_objective].&lt;/li&gt;
+    &lt;li&gt;released-&gt;потім відвернувся(-лася) й дозволив(-ла) [RECIPIENT_objective] залишити колонію.&lt;/li&gt;
+    &lt;li&gt;released-&gt;перш ніж відпустити [RECIPIENT_objective] жити на свободі.&lt;/li&gt;</ReleaseToWild.logRulesInitiator.rulesStrings>
+  <TameAttempt.label>спроба приборкання</TameAttempt.label>
+  <TameAttempt.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] намагався(-лася) приборкати [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] намагався(-лася) взяти [RECIPIENT_nameDef] під контроль.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] намагався(-лася) надіти нашийник на [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] вимагав(-ла) покори від [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] кликав(-ла) [RECIPIENT_nameDef] підійти до [INITIATOR_objective].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] намагався(-лася) змусити [RECIPIENT_nameDef] сидіти нерухомо.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] різко схопив(-ла) [RECIPIENT_nameDef] і гаркнув(-ла) наказ.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] намагався(-лася) втримати [RECIPIENT_nameDef] нерухомо.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] крикнув(-ла) наказ [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] ляснув(-ла) [RECIPIENT_nameDef] на знак домінування.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] спрямував(-ла) [RECIPIENT_nameDef] назад до громади.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] кликав(-ла) [RECIPIENT_nameDef] повернутися до громади.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] торкнувся(-лася) уразливого місця [RECIPIENT_nameDef], вимагаючи покори.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] вказав(-ла) на землю, вимагаючи, щоб [RECIPIENT_nameDef] підійшов(-шла).&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] дав(-ла) [RECIPIENT_nameDef] першу команду.&lt;/li&gt;</TameAttempt.logRulesInitiator.rulesStrings>
+  <TrainAttempt.label>спроба тренування</TrainAttempt.label>
+  <TrainAttempt.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] [trained] [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;trained(p=2)-&gt;[tried] тренувати&lt;/li&gt;
+    &lt;li&gt;trained-&gt;[tried] показати новий трюк для&lt;/li&gt;
+    &lt;li&gt;trained-&gt;[tried] дисциплінувати&lt;/li&gt;
+    &lt;li&gt;trained-&gt;[tried] навчати&lt;/li&gt;
+    &lt;li&gt;trained-&gt;[tried] заохотити нову навичку в&lt;/li&gt;
+    &lt;li&gt;trained-&gt;демонстрував(-ла) навичку для&lt;/li&gt;
+    &lt;li&gt;trained-&gt;заохочував(-ла) нову реакцію від&lt;/li&gt;
+    &lt;li&gt;tried-&gt;намагався(-лася)&lt;/li&gt;
+    &lt;li&gt;tried-&gt;пробував(-ла)&lt;/li&gt;</TrainAttempt.logRulesInitiator.rulesStrings>
+  <BuildRapport.label>спроба познайомитися</BuildRapport.label>
+  <BuildRapport.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] [toldastoryabout] [subject] для [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] розповів(-ла) [RECIPIENT_nameDef] про [subject].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] описав(-ла) [subject] для [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] заохотив(-ла) [RECIPIENT_nameDef] [talkabout] [subject].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] запропонував(-ла) [RECIPIENT_nameDef] нагоду [talkabout] [subject].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] виявив(-ла) інтерес до [PersonalCharacteristic] [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] запитав(-ла) [RECIPIENT_nameDef] про [RECIPIENT_possessive] [PersonalCharacteristic].&lt;/li&gt;
+    &lt;li&gt;toldastoryabout(p=2)-&gt;розповів(-ла) історію про&lt;/li&gt;
+    &lt;li&gt;toldastoryabout-&gt;розповів(-ла) кумедну історію про&lt;/li&gt;
+    &lt;li&gt;toldastoryabout-&gt;розповів(-ла) зворушливу історію про&lt;/li&gt;
+    &lt;li&gt;toldastoryabout-&gt;розповів(-ла) стару історію про&lt;/li&gt;
+    &lt;li&gt;toldastoryabout-&gt;розповів(-ла) сімейну історію про&lt;/li&gt;
+    &lt;li&gt;toldastoryabout-&gt;розповів(-ла) історію з дитинства про&lt;/li&gt;
+    &lt;li&gt;toldastoryabout-&gt;згадав(-ла) анекдот про&lt;/li&gt;
+    &lt;li&gt;talkabout-&gt;говорити про&lt;/li&gt;
+    &lt;li&gt;talkabout-&gt;обговорювати&lt;/li&gt;
+    &lt;li&gt;talkabout-&gt;обговорити&lt;/li&gt;
+    &lt;li&gt;talkabout-&gt;запитати про&lt;/li&gt;
+    &lt;li&gt;talkabout-&gt;подумати про&lt;/li&gt;
+    &lt;li&gt;talkabout-&gt;знайти спільну мову щодо&lt;/li&gt;
+    &lt;li&gt;subject-&gt;колонію&lt;/li&gt;
+    &lt;li&gt;subject-&gt;спільноту&lt;/li&gt;
+    &lt;li&gt;subject-&gt;приєднання до колонії&lt;/li&gt;
+    &lt;li&gt;subject-&gt;зміну команди&lt;/li&gt;
+    &lt;li&gt;subject-&gt;пошук друзів&lt;/li&gt;
+    &lt;li&gt;subject-&gt;знайомство з новими людьми&lt;/li&gt;
+    &lt;li&gt;subject-&gt;переосмислення [RECIPIENT_possessive] ідей&lt;/li&gt;
+    &lt;li&gt;subject-&gt;переосмислення [RECIPIENT_possessive] відданості&lt;/li&gt;
+    &lt;li&gt;subject-&gt;здоров'я&lt;/li&gt;
+    &lt;li&gt;subject-&gt;майбутнє&lt;/li&gt;
+    &lt;li&gt;subject-&gt;відпускання&lt;/li&gt;
+    &lt;li&gt;subject(p=4)-&gt;[ConceptPositive]&lt;/li&gt;
+    &lt;li&gt;subject(p=2)-&gt;[INITIATOR_possessive] [PersonalCharacteristic]&lt;/li&gt;
+    &lt;li&gt;subject(p=8)-&gt;[TalkTopicLight]&lt;/li&gt;</BuildRapport.logRulesInitiator.rulesStrings>
+  <RecruitAttempt.label>спроба вербування</RecruitAttempt.label>
+  <RecruitAttempt.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] запропонував(-ла) [RECIPIENT_nameDef] приєднатися.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] пообіцяв(-ла) [goodthing] [RECIPIENT_nameDef] і запропонував(-ла) [RECIPIENT_objective] приєднатися.&lt;/li&gt;
+    &lt;li&gt;goodthing(p=15)-&gt;[ConceptPositive]&lt;/li&gt;
+    &lt;li&gt;goodthing-&gt;безкоштовні свіжі овочі, зокрема [Vegetable]&lt;/li&gt;</RecruitAttempt.logRulesInitiator.rulesStrings>
+  <SparkJailbreak.label>підбурювання до втечі</SparkJailbreak.label>
+  <SparkJailbreak.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] говорив(-ла), що [freedom] приносить радість, і запропонував(-ла) спосіб утечі.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] розповідав(-ла), який гарний [TerrainFeature], і запропонував(-ла) свободу.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] продемонстрував(-ла) [RECIPIENT_nameDef] спосіб утечі й пообіцяв(-ла), що буде [freedom].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] сказав(-ла) [RECIPIENT_nameDef], що охорона слабка, і заохотив(-ла) до втечі.&lt;/li&gt;
+    &lt;li&gt;freedom-&gt;свобода&lt;/li&gt;
+    &lt;li&gt;freedom-&gt;можливість&lt;/li&gt;
+    &lt;li&gt;freedom-&gt;дім&lt;/li&gt;
+    &lt;li&gt;freedom-&gt;самовизначення&lt;/li&gt;</SparkJailbreak.logRulesInitiator.rulesStrings>
+  <Breakup.label>розрив стосунків</Breakup.label>
+  <Breakup.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] попросив(-ла) [RECIPIENT_nameDef] про перерву.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] попросив(-ла) [RECIPIENT_nameDef] дати трохи простору.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] сказав(-ла) [RECIPIENT_nameDef], що у них не виходить.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] сказав(-ла) [RECIPIENT_nameDef], що краще зустрічатися з іншими людьми.&lt;/li&gt;</Breakup.logRulesInitiator.rulesStrings>
+  <MarriageProposal.label>пропозиція шлюбу</MarriageProposal.label>
+  <MarriageProposal.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] зробив(-ла) пропозицію шлюбу [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] запропонував(-ла) [RECIPIENT_nameDef] довічні зобов'язання.&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] сказав(-ла) [RECIPIENT_nameDef], що [INITIATOR_pronoun] хоче провести [INITIATOR_possessive] життя з [RECIPIENT_objective].&lt;/li&gt;</MarriageProposal.logRulesInitiator.rulesStrings>
+  <RomanceAttempt.label>спроба залицяння</RomanceAttempt.label>
+  <RomanceAttempt.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] [wooed] [RECIPIENT_nameDef], [wootactic].&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;намагався(-лася) залицятися до&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;залицявся(-лася) до&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;намагався(-лася) привабити&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;намагався(-лася) спокусити романтикою&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;намагався(-лася) завоювати&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;залицявся(-лася) до&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;домагався(-лася)&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;чарував(-ла)&lt;/li&gt;
+    &lt;li&gt;wooed-&gt;залицявся(-лася) до&lt;/li&gt;
+    &lt;li&gt;wootactic(p=4)-&gt;[complimenting] [RECIPIENT_possessive] [PersonalCharacteristic]&lt;/li&gt;
+    &lt;li&gt;wootactic-&gt;розповідав(-ла) історію про [TalkTopicAny]&lt;/li&gt;
+    &lt;li&gt;wootactic-&gt;розповідав(-ла) казку про [TalkTopicAny]&lt;/li&gt;
+    &lt;li&gt;wootactic-&gt;жартував(-ла) про [TalkTopicAny]&lt;/li&gt;
+    &lt;li&gt;wootactic-&gt;робив(-ла) спостереження про [TalkTopicAny]&lt;/li&gt;
+    &lt;li&gt;wootactic(p=2)-&gt;[boasting] [INITIATOR_possessive] власний [PersonalCharacteristic]&lt;/li&gt;
+    &lt;li&gt;wootactic-&gt;порівнював(-ла) [RECIPIENT_objective] з [romantic_adj] [romantic_noun]&lt;/li&gt;
+    &lt;li&gt;wootactic-&gt;описував(-ла) [RECIPIENT_objective] як [romantic_adj] [romantic_noun]&lt;/li&gt;
+    &lt;li&gt;boasting-&gt;хвалив(-ла)&lt;/li&gt;
+    &lt;li&gt;boasting-&gt;згадував(-ла)&lt;/li&gt;
+    &lt;li&gt;boasting-&gt;натякав(-ла) на добрі риси&lt;/li&gt;
+    &lt;li&gt;boasting-&gt;перебільшував(-ла) щодо&lt;/li&gt;
+    &lt;li&gt;boasting-&gt;говорив(-ла) про&lt;/li&gt;
+    &lt;li&gt;boasting-&gt;привертав(-ла) увагу до&lt;/li&gt;
+    &lt;li&gt;complimenting(p=3)-&gt;хвалив(-ла)&lt;/li&gt;
+    &lt;li&gt;complimenting-&gt;тонко хвалив(-ла)&lt;/li&gt;
+    &lt;li&gt;complimenting-&gt;вихваляв(-ла)&lt;/li&gt;
+    &lt;li&gt;complimenting-&gt;схвалював(-ла)&lt;/li&gt;
+    &lt;li&gt;complimenting-&gt;добре відгукувався(-лася) про&lt;/li&gt;
+    &lt;li&gt;complimenting(p=2)-&gt;жартома підколював(-ла)&lt;/li&gt;
+    &lt;li&gt;complimenting-&gt;жартома кепкував(-ла) з&lt;/li&gt;
+    &lt;li&gt;complimenting-&gt;жартома напівхвалив(-ла)&lt;/li&gt;
+    &lt;li&gt;complimenting-&gt;пустотливо піддавав(-ла) сумніву&lt;/li&gt;
+    &lt;li&gt;complimenting-&gt;весело підколював(-ла)&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;вродливий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;сяйливий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;мерехтливий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;небесний&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;золотий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;яскравий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;захопливий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;чарівний&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;сліпучий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;ніжний&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;тонкий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;величний&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;милий&lt;/li&gt;
+    &lt;li&gt;romantic_adj-&gt;чудовий&lt;/li&gt;
+    &lt;li&gt;romantic_adj(p=3)-&gt;[AdjectiveBadass]&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;цвіт&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;весна&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;потік&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;зоря&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;місяць&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;сонце&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;дім&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;сяйво&lt;/li&gt;
+    &lt;li&gt;romantic_noun-&gt;дерево [TreeType]&lt;/li&gt;
+    &lt;li&gt;romantic_noun(p=2)-&gt;[TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;romantic_noun(p=2)-&gt;[NaturalObject]&lt;/li&gt;</RomanceAttempt.logRulesInitiator.rulesStrings>
+  <Chitchat.label>балачка</Chitchat.label>
+  <Chitchat.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] і [RECIPIENT_nameDef] [talkedabout] [subject].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [subject] з [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [subject] для [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;subject(INITIATOR_cubeInterest==false)-&gt;[TalkTopicLight]&lt;/li&gt;
+    &lt;li&gt;subject(INITIATOR_cubeInterest==true)-&gt;[TalkTopicCube]&lt;/li&gt;
+    &lt;li&gt;talkedabout(p=4)-&gt;балакав(-ла) про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;перекинувся(-лася) словом про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;говорив(-ла) про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;теревенив(-ла) про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;розмовляв(-ла) про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;жартував(-ла) про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;влучно жартував(-ла) про&lt;/li&gt;
+    &lt;li&gt;commentedabout-&gt;сказав(-ла) дещо про&lt;/li&gt;
+    &lt;li&gt;commentedabout-&gt;сказав(-ла) слово про&lt;/li&gt;
+    &lt;li&gt;commentedabout-&gt;зробив(-ла) зауваження про&lt;/li&gt;
+    &lt;li&gt;commentedabout-&gt;висловився(-лася) про&lt;/li&gt;
+    &lt;li&gt;commentedabout-&gt;розповів(-ла) жарт про&lt;/li&gt;</Chitchat.logRulesInitiator.rulesStrings>
+  <DeepTalk.label>глибока розмова</DeepTalk.label>
+  <DeepTalk.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] і [RECIPIENT_nameDef] [talkedabout] [subject].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [subject] з [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;ділився(-лася) думками про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;обмінювався(-лася) думками про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;обмінювався(-лася) ідеями про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;ділився(-лася) поглядами на&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;ділився(-лася) переконаннями щодо&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;обговорював(-ла) тему&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;щиро розмовляв(-ла) про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;тихо говорив(-ла) про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;глибоко розмірковував(-ла) про&lt;/li&gt;
+    &lt;li&gt;talkedabout-&gt;знайшов(-ла) спільну мову щодо теми&lt;/li&gt;
+    &lt;li&gt;subject(INITIATOR_cubeInterest==false)-&gt;[TalkTopicHeavy]&lt;/li&gt;
+    &lt;li&gt;subject(INITIATOR_cubeInterest==true)-&gt;[TalkTopicCube]&lt;/li&gt;</DeepTalk.logRulesInitiator.rulesStrings>
+  <Insult.label>образа</Insult.label>
+  <Insult.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry(p=3)-&gt;[INITIATOR_nameDef] [insulted] [characteristic] [target].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] порівняв(-ла) [target] із [insultcomparison].&lt;/li&gt;
+    &lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] назвав(-ла) [target] [insultcomparison].&lt;/li&gt;
+    &lt;li&gt;r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] назвав(-ла) [target] прихильником(-цею) фальшивих ідолів.&lt;/li&gt;
+    &lt;li&gt;r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] натякнув(-ла), що [target] збожеволів(-ла) через золотий куб.&lt;/li&gt;
+    &lt;li&gt;r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] [insulted] золотий куб.&lt;/li&gt;
+    &lt;li&gt;characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]&lt;/li&gt;
+    &lt;li&gt;characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]&lt;/li&gt;
+    &lt;li&gt;target(p=4)-&gt;[RECIPIENT_nameDef]&lt;/li&gt;
+    &lt;li&gt;target-&gt;родину [PersonFamily] [RECIPIENT_nameDef]&lt;/li&gt;
+    &lt;li&gt;insulted(p=3)-&gt;образив(-ла)&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;відкрито образив(-ла)&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;гучно образив(-ла)&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;зухвало образив(-ла)&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;прямо образив(-ла)&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;жорстоко образив(-ла)&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;зухвало виявив(-ла) неповагу до&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;обмовив(-ла)&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;обрушив(-ла) лайку на&lt;/li&gt;
+    &lt;li&gt;insulted-&gt;висміяв(-ла)&lt;/li&gt;
+    &lt;li&gt;insultcomparison(INITIATOR_cubeInterest==false,p=2)-&gt;якусь [Animal]&lt;/li&gt;
+    &lt;li&gt;insultcomparison(INITIATOR_cubeInterest==false)-&gt;якогось [Enemy]&lt;/li&gt;
+    &lt;li&gt;insultcomparison(INITIATOR_cubeInterest==true)-&gt;якусь сферу&lt;/li&gt;
+    &lt;li&gt;insultcomparison(INITIATOR_cubeInterest==true)-&gt;щось цілком безглузде&lt;/li&gt;
+    &lt;li&gt;insultcomparison(INITIATOR_cubeInterest==true)-&gt;якийсь несферичний платонічний об'єкт&lt;/li&gt;</Insult.logRulesInitiator.rulesStrings>
+  <KindWords.label>добрі слова</KindWords.label>
+  <KindWords.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] [complimented] [characteristic] [RECIPIENT_nameDef].&lt;/li&gt;
+    &lt;li&gt;characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]&lt;/li&gt;
+    &lt;li&gt;characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]&lt;/li&gt;
+    &lt;li&gt;complimented(p=3)-&gt;похвалив(-ла)&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;висхвалив(-ла)&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;схвалив(-ла)&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;вихваляв(-ла)&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;аплодував(-ла)&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;прославляв(-ла)&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;віддав(-ла) шану&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;тепло відгукувався(-лася) про&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;висловився(-лася) добре про&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;сказав(-ла) добрі слова про&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;словесно оцінив(-ла)&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;висловив(-ла) вдячність за&lt;/li&gt;
+    &lt;li&gt;complimented-&gt;сказав(-ла) добре про&lt;/li&gt;</KindWords.logRulesInitiator.rulesStrings>
+  <Slight.label>дрібна образа</Slight.label>
+  <Slight.logRulesInitiator.rulesStrings>&lt;li&gt;r_logentry-&gt;[INITIATOR_nameDef] [madefunof] [characteristic] [target].&lt;/li&gt;
+    &lt;li&gt;characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]&lt;/li&gt;
+    &lt;li&gt;characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]&lt;/li&gt;
+    &lt;li&gt;target(p=4)-&gt;[RECIPIENT_nameDef]&lt;/li&gt;
+    &lt;li&gt;target-&gt;родину [PersonFamily] [RECIPIENT_nameDef]&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;покепкував(-ла) з&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;виявив(-ла) неповагу до&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;тонко зневажив(-ла)&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;тонко присоромив(-ла)&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;погано відгукувався(-лася) про&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;негативно відгукувався(-лася) про&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;сміявся(-лася) з&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;хихикав(-ла) з&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;натякав(-ла) на негативні риси&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;применшив(-ла)&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;зневажливо висловився(-лася) про&lt;/li&gt;
+    &lt;li&gt;madefunof-&gt;зробив(-ла) комплімент із підтекстом про&lt;/li&gt;</Slight.logRulesInitiator.rulesStrings>
+</LanguageData>
