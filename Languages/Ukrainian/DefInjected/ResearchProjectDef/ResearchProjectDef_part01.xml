@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brewing.label>пивоваріння</Brewing.label>
+  <Brewing.description>Збудуйте броварню та бродильні чани, щоб перетворювати хміль на смачнюще, смачнюще пиво.</Brewing.description>
+  <Brewing.generalRules.rulesStrings>&lt;li&gt;subject-&gt;пивоваріння&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зварив(-ла) унікальний стаут, який прославився на всю систему&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;пішов(-ла) на спочинок, щоб тримати пивний заклад у світі тварин&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;спеціалізувався(-лася) на технологіях ферментації з клімат-контролем&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;зведення броварень&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;варіння пива&lt;/li&gt;</Brewing.generalRules.rulesStrings>
+  <CarpetMaking.label>килимарство</CarpetMaking.label>
+  <CarpetMaking.description>Тчіть гарні килими з тканини.</CarpetMaking.description>
+  <CarpetMaking.generalRules.rulesStrings>&lt;li&gt;subject-&gt;килимарство&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;навчився(-лася) ткати килими з волосся для далекого Імператора&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;залишив(-ла) по собі неперевершену колекцію килимів і гобеленів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;оселився(-лася) на середньовічному місяці, де ремесло килимоткання справді цінували&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;ткання килимів&lt;/li&gt;</CarpetMaking.generalRules.rulesStrings>
+  <Cocoa.label>какао</Cocoa.label>
+  <Cocoa.description>Висівайте дерева какао, щоб виростити власний смачний шоколад. Шоколад задовольняє потребу в розвагах і до того ж є цінним товаром.</Cocoa.description>
+  <Cocoa.generalRules.rulesStrings>&lt;li&gt;subject-&gt;какао&lt;/li&gt;
+    &lt;li&gt;subject-&gt;шоколад&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зациклився(-лася) на шоколаді, і його (її) довелося стримувати&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;досліджував(-ла) процес ферментації какао для дисертації&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відкрив(-ла) найкращу шоколадну крамницю в секторі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виробництво шоколаду&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;вирощування какао&lt;/li&gt;</Cocoa.generalRules.rulesStrings>
+  <ComplexClothing.label>складний одяг</ComplexClothing.label>
+  <ComplexClothing.description>Шийте складний одяг: штани, пильовики й ковбойські капелюхи.</ComplexClothing.description>
+  <ComplexClothing.generalRules.rulesStrings>&lt;li&gt;subject-&gt;складне кравецтво&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;шив(-ла) міцний одяг для мешканців урбанізованих світів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розслаблявся(-лася), шиючи й розповідаючи історії дітям села&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;навчився(-лася) шити одяг для гучних виступів трупи [ANYPAWN_possessive]&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;пошиття складного одягу&lt;/li&gt;</ComplexClothing.generalRules.rulesStrings>
+  <ComplexFurniture.label>складні меблі</ComplexFurniture.label>
+  <ComplexFurniture.description>Будуйте складні меблі: ліжка, приліжкові столики, обідні стільці, крісла, комоди, шафи для інструментів, більярдні та покерні столи, вентиляційні отвори, саркофаги тощо.</ComplexFurniture.description>
+  <ComplexFurniture.generalRules.rulesStrings>&lt;li&gt;subject-&gt;столярство&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;навчався(-лася) різьбленню по дереву в майстра-теслі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;самотужки збудував(-ла) містечко з дерев'яних хатин&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;заснував(-ла) фабрику й продавав(-ла) високоякісні меблі перехожим торговцям&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення складних меблів&lt;/li&gt;</ComplexFurniture.generalRules.rulesStrings>
+  <Devilstrand.label>диявольська нить</Devilstrand.label>
+  <Devilstrand.description>Вирощуйте диявольську нить — повільнорослий гриб, що дає надзвичайно міцне й жаростійке рослинне волокно.</Devilstrand.description>
+  <Devilstrand.generalRules.rulesStrings>&lt;li&gt;subject-&gt;вирощування диявольської ниті&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використовував(-ла) диявольську нить як природну протипожежну смугу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розробив(-ла) прості технології вирощування диявольської ниті&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зациклився(-лася) на грибах і проголосив(-ла) себе Принцесою свого королівства [ANYPAWN_possessive]&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;вирощування диявольської ниті&lt;/li&gt;</Devilstrand.generalRules.rulesStrings>
+  <DrugProduction.label>виробництво наркотиків</DrugProduction.label>
+  <DrugProduction.description>Побудуйте нарколабораторію для базового синтезу наркотиків. Щоб виготовляти конкретні наркотики, знадобляться подальші дослідження.</DrugProduction.description>
+  <DrugProduction.generalRules.rulesStrings>&lt;li&gt;subject-&gt;виробництво наркотиків&lt;/li&gt;
+    &lt;li&gt;subject-&gt;синтез наркотиків&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) в лабораторії на астероїді на краю заселеного космосу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;навчився(-лася) виготовляти наркотики з перероблених хімікатів, через що провів(-ла) багато років у в'язниці&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) хіміком, але потайки зайнявся(-лася) торгівлею забороненими наркотиками&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;зведення нарколабораторій&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виробництво наркотиків&lt;/li&gt;</DrugProduction.generalRules.rulesStrings>
+  <GoJuiceProduction.label>виробництво го-джусу</GoJuiceProduction.label>
+  <GoJuiceProduction.description>Виробляйте го-джус — синтетичний бойовий стимулятор, який покращує стрільбу, ближній бій і швидкість руху та притуплює біль.</GoJuiceProduction.description>
+  <GoJuiceProduction.generalRules.rulesStrings>&lt;li&gt;subject-&gt;виробництво го-джусу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) виключений(-а) за вживання го-джусу під час командних спортивних матчів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виявив(-ла), що го-джус значно підвищує продуктивність у шахтах і на лісопильнях&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;ніколи не виходив(-ла) на завдання без го-джусу чи джаггернаута в кишені&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;синтез го-джусу&lt;/li&gt;</GoJuiceProduction.generalRules.rulesStrings>
+  <Greatbow.label>великий лук</Greatbow.label>
+  <Greatbow.description>Виготовляйте великі луки, щоб убивати ворогів на великій відстані.</Greatbow.description>
+  <Greatbow.generalRules.rulesStrings>&lt;li&gt;subject-&gt;великі луки&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;пустив(-ла) стрілу крізь залізний шолом феодального короля&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;полював(-ла) на муффало заради хутра в дикому світі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;жив(-ла) самотньо в зеленому лісі, де град стріл зустрічав кожного, хто наближався на милю до його узлісся&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення великих луків&lt;/li&gt;</Greatbow.generalRules.rulesStrings>
+  <LongBlades.label>довга зброя</LongBlades.label>
+  <LongBlades.description>Виготовляйте довгі мечі та списи.</LongBlades.description>
+  <LongBlades.generalRules.rulesStrings>&lt;li&gt;subject-&gt;середньовічна зброя&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;їздив(-ла) з п'ятою легкою кавалерією Бетагерцога, коли та завойовувала сектор&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) поневолений(-а) як зброяр під ареною на планеті залізної доби&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;навчав(-ла) гоплітів на бойовому світі використовувати перевагу довжини їхньої зброї&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;кування середньовічної зброї&lt;/li&gt;</LongBlades.generalRules.rulesStrings>
+  <PassiveCooler.label>пасивний охолоджувач</PassiveCooler.label>
+  <PassiveCooler.description>Виготовляйте пасивні охолоджувачі, щоб охолоджувати приміщення без використання електроенергії.</PassiveCooler.description>
+  <PassiveCooler.generalRules.rulesStrings>&lt;li&gt;subject-&gt;випаровування&lt;/li&gt;
+    &lt;li&gt;subject-&gt;пасивні охолоджувачі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;переїхав(-ла) в задушливий тропічний світ і розробив(-ла) унікальні способи рятуватися від спеки&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;дослідив(-ла) примітивні способи охолодження приміщень у затишку бібліотек ядросвіту&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;помітив(-ла) на берегах океанічної планети, що там прохолодніше, де осідають морські бризки&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво пасивних охолоджувачів&lt;/li&gt;</PassiveCooler.generalRules.rulesStrings>
+  <Pemmican.label>пемікан</Pemmican.label>
+  <Pemmican.description>Готуйте пемікан — консервовану суміш м'яса та рослинної їжі, яка довго не псується. Ідеально для подорожей.</Pemmican.description>
+  <Pemmican.generalRules.rulesStrings>&lt;li&gt;subject-&gt;виробництво пемікану&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;опанував(-ла) виробництво пемікану під час довгого паломництва до Шпиля планети&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вижив(-ла) лише на пемікані, коли пасажирський лайнер розбився на скляному світі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;навчав(-ла) виробництва пемікану дикі племена&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;приготування пемікану&lt;/li&gt;</Pemmican.generalRules.rulesStrings>
+  <PenoxycylineProduction.label>виробництво пеноксициліну</PenoxycylineProduction.label>
+  <PenoxycylineProduction.description>Виробляйте пеноксицилін — профілактичні ліки, які запобігають чумі, малярії та іншим хворобам ще до їхнього початку.</PenoxycylineProduction.description>
+  <PenoxycylineProduction.generalRules.rulesStrings>&lt;li&gt;subject-&gt;виробництво пеноксициліну&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;читав(-ла) лекції Об'єднаним Планетам про профілактичну медицину&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) вигнаний(-а) із Світанкових Водопадів як шарлатан(-ка) за продаж ліків, що «нічого не роблять»&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;запобіг(-ла) поширенню спалаху малярії завдяки ретельному дозуванню пеноксициліну&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;синтез пеноксициліну&lt;/li&gt;</PenoxycylineProduction.generalRules.rulesStrings>
+  <PlateArmor.label>пластинчаста броня</PlateArmor.label>
+  <PlateArmor.description>Куйте пластинчасті обладунки з металу або дерева. Ця важка броня помітно сповільнює рух, але дуже добре захищає.</PlateArmor.description>
+  <PlateArmor.generalRules.rulesStrings>&lt;li&gt;subject-&gt;пластинчаста броня&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;викував(-ла) обладунки з брухту, коли влада оточила халупу [ANYPAWN_possessive] родини&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;прославився(-лася) як Зелений Коваль, коли на дерев'яній броні виріс мох&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;заснував(-ла) перший колектив броньовиків на урбанізованому світі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;кування пластинчастої броні&lt;/li&gt;</PlateArmor.generalRules.rulesStrings>
+  <PsychiteRefining.label>очищення психіту</PsychiteRefining.label>
+  <PsychiteRefining.description>Переробляйте листя психоїду на флейк і яйо — різні форми ейфорійного наркотику психіту.</PsychiteRefining.description>
+  <PsychiteRefining.generalRules.rulesStrings>&lt;li&gt;subject-&gt;виробництво психіту&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використовував(-ла) [ANYPAWN_possessive] роботу в університеті як прикриття для [ANYPAWN_possessive] торгівлі наркотиками&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;заснував(-ла) комуну, де малі дози флейку підмішували в їжу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;агітував(-ла) за легалізацію яйо на сусідньому урбанізованому світі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;очищення психіту&lt;/li&gt;</PsychiteRefining.generalRules.rulesStrings>
+  <PsychoidBrewing.label>варіння психоїду</PsychoidBrewing.label>
+  <PsychoidBrewing.description>Готуйте з листя психоїду злегка ейфорійний і звичний чай на багатті або кухонній плиті.</PsychoidBrewing.description>
+  <PsychoidBrewing.generalRules.rulesStrings>&lt;li&gt;subject-&gt;психоїд&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;приєднався(-лася) до недовговічної комуни психоїду на світі культів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;експериментував(-ла) з психоїдом, щоб допомагати травмованим солдатам&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;легалізував(-ла) психоїд для масового виробництва в кількох ядросвітах, коли [ANYPAWN_pronoun] мав(-ла) таку владу&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;варіння психоїду&lt;/li&gt;</PsychoidBrewing.generalRules.rulesStrings>
+  <RecurveBow.label>складений лук</RecurveBow.label>
+  <RecurveBow.description>Виготовляйте складений лук — ефективну й недорогу дальнобійну зброю.</RecurveBow.description>
+  <RecurveBow.generalRules.rulesStrings>&lt;li&gt;subject-&gt;лукарство&lt;/li&gt;
+    &lt;li&gt;subject-&gt;виготовлення луків&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вистежував(-ла) скаженого бумалопа чотири дні, перш ніж убити його однією стрілою&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;оселився(-лася) біля тисового лісу, щоб мати ідеальні матеріали для луків&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виховував(-ла) дітей колонії як мисливців-збирачів, і кожен із них став майстром-лучником&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення луків&lt;/li&gt;</RecurveBow.generalRules.rulesStrings>
+  <Smithing.label>ковальство</Smithing.label>
+  <Smithing.description>Будуйте кузні для виготовлення металевої зброї: ножів, гладіусів і булав. Обробляйте метал на чисту гарну підлогову плитку.</Smithing.description>
+  <Smithing.generalRules.rulesStrings>&lt;li&gt;subject-&gt;ковальство&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;оселився(-лася) в середньовічному селищі й опанував(-ла) просте металообробництво&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;будував(-ла) кузні Гліттерсвіту для гільдій реконструкції Ренесансу&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;ковалювання&lt;/li&gt;</Smithing.generalRules.rulesStrings>
+  <Stonecutting.label>різання каменю</Stonecutting.label>
+  <Stonecutting.description>Ріжте кам'яні брили на кам'яні блоки для будівництва. Робіть гарну кам'яну плитку для підлоги або гидкі бетонні доріжки.</Stonecutting.description>
+  <Stonecutting.generalRules.rulesStrings>&lt;li&gt;subject-&gt;мулярство&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) першим(-ою) в роду проектувальників храмів, які всі мали однакове ім'я&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розробив(-ла) унікальні способи різати найтвердіший камінь простими інструментами&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виклав плиткою весь палац віцекороля на середньовічному світі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;різання каменю&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;обтісування каменів&lt;/li&gt;</Stonecutting.generalRules.rulesStrings>
+  <TreeSowing.label>посів дерев</TreeSowing.label>
+  <TreeSowing.description>Висівайте природні дерева локального біому на своїх полях.</TreeSowing.description>
+  <TreeSowing.generalRules.rulesStrings>&lt;li&gt;subject-&gt;посів дерев&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;поширював(-ла) дерева по давно загиблому планетоїді, намагаючись повернути життя&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;опублікував(-ла) статтю про збереження природних екосистем&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) в розсаднику дерев у світі тварин&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;сівба дерев&lt;/li&gt;</TreeSowing.generalRules.rulesStrings>
+  <WakeUpProduction.label>виробництво бадьорину</WakeUpProduction.label>
+  <WakeUpProduction.description>Синтезуйте бадьорин — стимулятор працездатності, який замінює потребу в сні.</WakeUpProduction.description>
+  <WakeUpProduction.generalRules.rulesStrings>&lt;li&gt;subject-&gt;виробництво бадьорину&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;намагався(-лася) подолати залежність від кофеїну за допомогою бадьорину&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;лікував(-ла) нарколептиків і сновид із ретельно вивереними дозами бадьорину&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;переселив(-ла) всіх на темний бік астероїда й використовував(-ла) бадьорин для підтримки їхніх біоритмів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;синтез бадьорину&lt;/li&gt;</WakeUpProduction.generalRules.rulesStrings>
+  <AirConditioning.label>кондиціювання повітря</AirConditioning.label>
+  <AirConditioning.description>Будуйте охолоджувачі, щоб людям було комфортно в спеку, або морозильні камери для зберігання товарів, що швидко псуються.</AirConditioning.description>
+  <AirConditioning.generalRules.rulesStrings>&lt;li&gt;subject-&gt;кондиціювання повітря&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відвідав(-ла) найспекотніше місто планети&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) на льодовикових шапках, у міжзоряному складі, охолодженому майже до абсолютного нуля&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;дізнався(-лася) все про кондиціонери й морозильні камери, а потім повернувся(-лася) додому&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво кондиціонерів&lt;/li&gt;</AirConditioning.generalRules.rulesStrings>
+  <Autodoors.label>автодвері</Autodoors.label>
+  <Autodoors.description>Будуйте автодвері, що автоматично відчиняються, коли хтось наближається, і нікого не сповільнюють.</Autodoors.description>
+  <Autodoors.generalRules.rulesStrings>&lt;li&gt;subject-&gt;автодвері&lt;/li&gt;
+    &lt;li&gt;subject-&gt;автоматичні двері&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) найнятий(-а) робототехнічною охоронною фірмою, що відкрило шлях до кар'єри тестувальника автоматики&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створив(-ла) прототипи унікальних моделей автодверей&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;наполегливо працював(-ла), щоб двері видавали приємне «пшш» під час відчинення чи зачинення&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво автодверей&lt;/li&gt;</Autodoors.generalRules.rulesStrings>
+  <Batteries.label>акумулятор</Batteries.label>
+  <Batteries.description>Будуйте акумулятори для зберігання електроенергії.</Batteries.description>
+  <Batteries.generalRules.rulesStrings>&lt;li&gt;subject-&gt;акумулятори&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виявив(-ла), що кислотне озеро на свинцевих берегах світу смерті працює як природний акумулятор&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відповідав(-ла) за підтримку систем життєзабезпечення на випадок зникнення енергії в колонії&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) у світах брухту, ремонтуючи машини та акумулятори&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво акумуляторів&lt;/li&gt;</Batteries.generalRules.rulesStrings>
+  <BiofuelRefining.label>очищення біопалива</BiofuelRefining.label>
+  <BiofuelRefining.description>Будуйте біопаливні нафтопереробні заводи, щоб виробляти хімпаливо з біоматеріалів: деревини чи харчових продуктів.</BiofuelRefining.description>
+  <BiofuelRefining.generalRules.rulesStrings>&lt;li&gt;subject-&gt;біопаливо&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;опинився(-лася) в пастці, коли в корабля поколінь зникла енергія. [ANYPAWN_pronoun] використав(-ла) знання [ANYPAWN_possessive] з очищення, щоб перетворити людські останки на біопаливо й перезапустити двигуни&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використовував(-ла) автоматизовані біорафінарії, щоб розпочати довгий процес тераформування крижаного світу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відкрив(-ла) самогонний апарат, щоб робити місячний самогон, але, зрозумівши, що його не можна пити, продавав(-ла) його як хімпаливо&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;очищення біопалива&lt;/li&gt;</BiofuelRefining.generalRules.rulesStrings>
+  <BlowbackOperation.label>віддача</BlowbackOperation.label>
+  <BlowbackOperation.description>Виготовляйте малопотужну зброю з відкатом: автоматичні пістолети й пістолети-кулемети.</BlowbackOperation.description>
+  <BlowbackOperation.generalRules.rulesStrings>&lt;li&gt;subject-&gt;пістолети&lt;/li&gt;
+    &lt;li&gt;subject-&gt;зброя з відкатом&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використовував(-ла) пістолети-кулемети в окопних боях, що охопили планету&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;продавав(-ла) малопотужні автоматичні пістолети правоохоронцям на орбітах&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виготовляв(-ла) зброю з відкатом для короткозорих призовників&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення зброї з відкатом&lt;/li&gt;</BlowbackOperation.generalRules.rulesStrings>
+  <ColoredLights.label>вдосконалене освітлення</ColoredLights.label>
+  <ColoredLights.description>Будуйте потужні вуличні ліхтарі. Крім того, налаштовуйте колір електричних ламп і вдвічі зменшуйте їхнє енергоспоживання. Це не стосується сонячних ламп.</ColoredLights.description>
+  <ColoredLights.generalRules.rulesStrings>&lt;li&gt;subject-&gt;вдосконалене освітлення&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;встановив(-ла) прожектори вздовж численних охоронних периметрів тюремного світу&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;подбав(-ла), щоб темний бік планети був добре освітлений&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зайнявся(-лася) організацією концертів міжзоряних трубадурів, спеціалізуючись на керуванні величезними світловими установками корабля&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво вдосконалених ліхтарів&lt;/li&gt;</ColoredLights.generalRules.rulesStrings>
+  <Electricity.label>електроенергія</Electricity.label>
+  <Electricity.description>Опануйте силу електроенергії для сотень різних справ.</Electricity.description>
+  <Electricity.discoveredLetterText>Ваша колонія опанувала силу, яку чужинці називають «електроенергією». Вона може докорінно змінити всі сторони життя вашого народу.\n\nТепер у меню «Архітектура» відкрилася вкладка «Енергія», де ви можете будувати електрогенератори, енергопроводи та інші механізми для керування цією новою силою. Вкладка «Енергія» також показує електромережу, що з'єднує електрогенератори й прилади.</Electricity.discoveredLetterText>
+  <Electricity.discoveredLetterTitle>Про: електроенергія</Electricity.discoveredLetterTitle>
+  <Electricity.generalRules.rulesStrings>&lt;li&gt;subject-&gt;електроенергія&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;отримав(-ла) удар блискавки й твердо вирішив(-ла) приборкати її&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створив(-ла) перший генератор і лампу розжарювання на середньовічному світі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) страчений(-а) на феодальному світі за блюзнірство створення світла&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;приборкання електроенергії&lt;/li&gt;</Electricity.generalRules.rulesStrings>
+  <Firefoam.label>піногасник</Firefoam.label>
+  <Firefoam.description>Створюйте піногасники — автоматичні пристрої пожежної безпеки, що розпилюють вогнестійку піну назустріч полум'ю.</Firefoam.description>
+  <Firefoam.generalRules.rulesStrings>&lt;li&gt;subject-&gt;піногасники&lt;/li&gt;
+    &lt;li&gt;subject-&gt;пристрої пожежної безпеки&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;очолив(-ла) службу, що поширювала пожежну безпеку серед усього населення&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;став(-ла) пожежником(-цею)&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;був(-ла) врятований(-а) піногасниками, коли нафтова пожежа вийшла з-під контролю&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво піногасників&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;гасіння пожеж піногасниками&lt;/li&gt;</Firefoam.generalRules.rulesStrings>
+  <FlakArmor.label>броня з флака</FlakArmor.label>
+  <FlakArmor.description>Шийте одяг із вшитими металевими пластинами для захисту від куль і вибухів. Ця важка броня трохи сповільнює рух.</FlakArmor.description>
+  <FlakArmor.generalRules.rulesStrings>&lt;li&gt;subject-&gt;броня з флака&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;постачав(-ла) броню з флака загонам міліції, що керували містами&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;навчився(-лася) вшивати металеві пластини в одяг, щоб захищати рідних від банд&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вижив(-ла) після гвинтівкової кулі завдяки металевій пластині, вшитій у нагрудну кишеню&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення броні з флака&lt;/li&gt;</FlakArmor.generalRules.rulesStrings>
+  <FoamTurret.label>пінна турель</FoamTurret.label>
+  <FoamTurret.description>Створіть турель, яку можна активувати, щоб розпилювати вогнегасну піну.</FoamTurret.description>
+  <FoamTurret.generalRules.rulesStrings>&lt;li&gt;subject-&gt;пінні турелі&lt;/li&gt;
+    &lt;li&gt;subject-&gt;пожежогасні турелі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;перепроектував(-ла) гарматні турелі, щоб ті гасили пожежі, а не створювали їх&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вбудував(-ла) теплові датчики й пінні ежектори в стандартний корпус турелі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;отримав(-ла) похвалу за встановлення дешевих пінних турелей у громадських місцях, що врятувало багато життів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво пожежогасних турелей&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;гасіння пожеж турелями&lt;/li&gt;</FoamTurret.generalRules.rulesStrings>
+  <GasOperation.label>газова автоматика</GasOperation.label>
+  <GasOperation.description>Виготовляйте потужну зброю: дробовики «ланцюг», ручні кулемети й важкі пістолети-кулемети.</GasOperation.description>
+  <GasOperation.generalRules.rulesStrings>&lt;li&gt;subject-&gt;важка зброя&lt;/li&gt;
+    &lt;li&gt;subject-&gt;потужна вогнепальна зброя&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;озброїв(-ла) підрозділи спеціальної зброї тиранової варти ручними кулеметами&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;постачав(-ла) кільком планетарним арміям важку вогнепальну зброю&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розробив(-ла) нові типи потужної зброї, відомі й досі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення важкої вогнепальної зброї&lt;/li&gt;</GasOperation.generalRules.rulesStrings>
+  <GeothermalPower.label>геотермальна енергія</GeothermalPower.label>
+  <GeothermalPower.description>Будуйте геотермальні електростанції над паровими гейзерами для безперебійної енергії.</GeothermalPower.description>
+  <GeothermalPower.generalRules.rulesStrings>&lt;li&gt;subject-&gt;геотермальна енергія&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;вивчав(-ла) парову енергетику й збудував(-ла) геотермальні установки по всьому регіону&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;використав(-ла) енергію сплячого вулкана для живлення місцевої мережі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;сперечався(-лася) з місцевими мешканцями, які хотіли зберегти мальовничі гейзери, а не використовувати їх для енергії&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;видобуток геотермальної енергії&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво геотермальних електростанцій&lt;/li&gt;</GeothermalPower.generalRules.rulesStrings>
+  <Gunsmithing.label>зброярство</Gunsmithing.label>
+  <Gunsmithing.description>Виготовляйте просту ручну зброю: револьвери, помпові дробовики, гвинтівки з поздовжнім ковзним затвором і запалювальні гранатомети.</Gunsmithing.description>
+  <Gunsmithing.generalRules.rulesStrings>&lt;li&gt;subject-&gt;проста вогнепальна зброя&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;створив(-ла) унікальний револьвер на 12 пострілів і перемагав(-ла) в перестрілці за перестрілкою&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;спеціалізувався(-лася) на простому зброярстві, постачаючи мисливцям дробовики й гвинтівки&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відкрив(-ла) зброярську справу й здобув(-ла) славу в усьому секторі&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;зброярство&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення вогнепальної зброї&lt;/li&gt;</Gunsmithing.generalRules.rulesStrings>
+  <GunTurrets.label>гарматні турелі</GunTurrets.label>
+  <GunTurrets.description>Створюйте прості автоматизовані гарматні турелі.</GunTurrets.description>
+  <GunTurrets.generalRules.rulesStrings>&lt;li&gt;subject-&gt;гарматні турелі&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;працював(-ла) над алгоритмами штучного інтелекту, щоб гарматні турелі розрізняли своїх і чужих&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розробив(-ла) модульне кріплення для гарматної турелі, здатне прийняти будь-який тип зброї&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;дистанційно вимкнув(-ла) ворожі турелі, перш ніж повести загін у бій&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво автоматизованих гарматних турелей&lt;/li&gt;</GunTurrets.generalRules.rulesStrings>
+  <Hydroponics.label>гідропоніка</Hydroponics.label>
+  <Hydroponics.description>Будуйте гідропонні грядки, щоб швидко вирощувати врожай у приміщенні незалежно від рельєфу та погоди надворі.</Hydroponics.description>
+  <Hydroponics.generalRules.rulesStrings>&lt;li&gt;subject-&gt;гідропоніка&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;приєднався(-лася) до екіпажу корабля поколінь як фахівець(-иня) з рослинництва&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;заснував(-ла) гідропонну установку, щоб годувати голодних&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;подорожував(-ла) світом, навчаючи нових колоністів штучного вирощування рослин&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво гідропоніки&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;вирощування рослин у приміщенні&lt;/li&gt;</Hydroponics.generalRules.rulesStrings>
+  <IEDs.label>саморобні вибухові пристрої</IEDs.label>
+  <IEDs.description>Створюйте саморобні пастки з будь-якого виду мінометних снарядів.</IEDs.description>
+  <IEDs.generalRules.rulesStrings>&lt;li&gt;subject-&gt;саморобні вибухові пастки&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;знешкодив(-ла) залишені після війни снаряди й відправив(-ла) їх на новий фронт як міни&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;потрапив(-ла) під мінометний обстріл і вижив(-ла) лише завдяки виготовленню пасток із численних нерозірваних ворожих снарядів&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відстоював(-ла) права малих поселень, де боєприпаси, що не вибухнули, були постійною загрозою&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення саморобних вибухових пасток&lt;/li&gt;</IEDs.generalRules.rulesStrings>
+  <Machining.label>механообробка</Machining.label>
+  <Machining.description>Будуйте токарні верстати, щоб виготовляти зброю, гранати, броню з флака й розбирати мертвих механоїдів на ресурси.</Machining.description>
+  <Machining.generalRules.rulesStrings>&lt;li&gt;subject-&gt;механообробка&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зібрав(-ла) останки мертвих механоїдів і порубав(-ла) їх на ресурси&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;нишком створив(-ла) арсенал саморобної зброї в підвалі заміського будинку&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;виготовляв(-ла) токарні верстати для багатьох зброярів, попри те, що сам(-а) був(-ла) пацифістом(-кою)&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;будівництво механообробного обладнання&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;механообробка&lt;/li&gt;</Machining.generalRules.rulesStrings>
+  <Mortars.label>міномети</Mortars.label>
+  <Mortars.description>Будуйте міномети, здатні закидати снаряди на великі відстані — навіть через стіни.</Mortars.description>
+  <Mortars.generalRules.rulesStrings>&lt;li&gt;subject-&gt;артилерія&lt;/li&gt;
+    &lt;li&gt;subject-&gt;міномети&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;відіграв(-ла) вирішальну роль в облозі оранжереї, що скинула міську раду&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;розробив(-ла) складаний полегшений мінометний ствол для місцевої поліції&lt;/li&gt;
+    &lt;li&gt;subject_story-&gt;зруйнував(-ла) багато занедбаних будівель здалеку за допомогою вибухових снарядів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;виготовлення мінометів&lt;/li&gt;
+    &lt;li&gt;subject_gerund-&gt;створення простої артилерії&lt;/li&gt;</Mortars.generalRules.rulesStrings>
+</LanguageData>
