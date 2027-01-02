@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aurora.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;час, коли над [Community] [PAWN_nameDef] з'явилося полярне сяйво&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;час, коли над [Community] [PAWN_nameDef] засяяли полярні вогні&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;[Community] [PAWN_nameDef], осяяне світлом полярного сяйва&lt;/li&gt;
+    &lt;li&gt;image-&gt;небо, осяяне [Color] та [Color] барвами [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;казковий візерунок із [Color] променів [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;мереживо з [Color] вогнів [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;вигнуті дуги [Color] із [Color] відблисками [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;танцюючі [Color] вогні [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;над [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;осяюючи [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;ширяючи над [Community]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;затиснені між [TerrainFeature] і [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Унизу [PAWN_nameDef] грає в [Game] із [AdjectiveFriendly] виразом обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дивиться з благоговінням на [PAWN_possessive] обличчі.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивляться знизу.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] сидить біля [TerrainFeature], дивлячись у небо.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] мирно блукають.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Жодного [Enemy] не видно.&lt;/li&gt;</Aurora.rulePack.rulesStrings>
+  <CaravanAmbushedByHumanlike.label>караван потрапив у засідку</CaravanAmbushedByHumanlike.label>
+  <CaravanAmbushedByHumanlike.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;караван [PAWN_nameDef] потрапив у засідку&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] тремтить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] кидається захищати союзника [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] кидається в атаку [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] атакує [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] гучно кричить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] біжить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] бореться з супротивником [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] захищає [PAWN_objective]себе [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із [AdjectiveBadass] виразом обличчя&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із [AdjectiveBadass] виразом обличчя&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;стискаючи [PAWN_possessive] зброю&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;спітнівши від напруги&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] далекі постаті наближаються з-за [TerrainFeature].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Удалині видно [Quantity_adjphrase] [Enemy].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] практично оточений [Enemy].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] протистоїть [Enemy].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] у страху тікають із місця сутички.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Удалині спостерігає [PersonJob].&lt;/li&gt;</CaravanAmbushedByHumanlike.rulePack.rulesStrings>
+  <CaravanAmbushedByManhunter.label>караван атакували скажені тварини</CaravanAmbushedByManhunter.label>
+  <CaravanAmbushedByManhunter.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;караван [PAWN_nameDef] потрапив у засідку&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] тремтить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] кидається захищати союзника [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] кидається в атаку [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] атакує [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] гучно кричить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] біжить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із [AdjectiveBadass] виразом обличчя&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із [AdjectiveBadass] виразом обличчя&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;стискаючи [PAWN_possessive] зброю&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;спітнівши від напруги&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;укритий [Gore]&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] далекі тварини наближаються з-за [TerrainFeature].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Gore] вкриває землю.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Землю витоптано в місиво з [Gore].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] у страху тікають із місця сутички.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Удалині спостерігає [PersonJob].&lt;/li&gt;</CaravanAmbushedByManhunter.rulePack.rulesStrings>
+  <CaravanDemand.label>вимога каравану</CaravanDemand.label>
+  <CaravanDemand.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;караван [PAWN_nameDef] отримує вимогу&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;каравану [PAWN_nameDef] загрожують&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] тремтить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] гучно кричить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] думає [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] гнівно дивиться [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull], якому погрожує [PersonJob], [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] розмахує [Weapon] [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із [AdjectiveBadass] виразом обличчя&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із [AdjectiveAngsty] виразом обличчя&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки інші дивляться&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки йому погрожують [Enemy]&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] практично оточений [Enemy].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Enemy] поруч, [action].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Сонце сідає над [TerrainFeature].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Сонце сходить над [TerrainFeature].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Удалині спостерігає [PersonJob].&lt;/li&gt;
+    &lt;li&gt;action-&gt;гострячи свою зброю&lt;/li&gt;
+    &lt;li&gt;action-&gt;стежачи за небезпекою&lt;/li&gt;
+    &lt;li&gt;action-&gt;охороняючи заручників&lt;/li&gt;
+    &lt;li&gt;action-&gt;чекаючи рішення&lt;/li&gt;
+    &lt;li&gt;action-&gt;глузуючи з [PAWN_nameDef]&lt;/li&gt;</CaravanDemand.rulePack.rulesStrings>
+  <CaravanMeeting.label>зустріч караванів</CaravanMeeting.label>
+  <CaravanMeeting.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;караван [PAWN_nameDef] зустрічають інші&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] вітає [PersonJob] [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] оглядає [PersonJob] [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] гукає до [PersonJob] [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] іде до [PersonJob] [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] тихо розмовляє [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] гучно кричить [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] грає в [Game] із [PersonJob] [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із [AdjectiveFriendly] виразом обличчя&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із [AdjectiveFriendly] виразом обличчя&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;будучи [VerbFriendly]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки інші дивляться&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] [event].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] [event].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] оточують гурт.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Сонце сідає над [TerrainFeature].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Сонце сходить над [TerrainFeature].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Удалині спостерігає [PersonJob].&lt;/li&gt;
+    &lt;li&gt;event-&gt;влаштовують свято&lt;/li&gt;
+    &lt;li&gt;event-&gt;їдять спільну трапезу&lt;/li&gt;
+    &lt;li&gt;event-&gt;обговорюють нещодавні події&lt;/li&gt;
+    &lt;li&gt;event-&gt;відновлюють старі дружні зв'язки&lt;/li&gt;
+    &lt;li&gt;event-&gt;говорять нерішуче&lt;/li&gt;</CaravanMeeting.rulePack.rulesStrings>
+  <Eclipse.label>затемнення</Eclipse.label>
+  <Eclipse.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;затемнення над [Community] [PAWN_nameDef]&lt;/li&gt;
+    &lt;li&gt;image-&gt;неприродно темне небо, [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;сутінкове небо, [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;місяць, оточений тьмяним колом сонячного світла, [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] [Animal] невпевнено никають у темряві, [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;повітря нерухоме й тихе&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;сутінки накривають сусідній [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;сутінки накривають [Quantity_adjphrase] сусідні [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із видними зорями&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Унизу [PAWN_nameDef] грає в [Game] із [AdjectiveFriendly] виразом обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дивиться з благоговінням на [PAWN_possessive] обличчі.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] дивляться знизу.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] сидить біля [TerrainFeature], дивлячись у небо.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Community] глядачів мирно дивиться в небо.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Жодного [Enemy] не видно.&lt;/li&gt;</Eclipse.rulePack.rulesStrings>
+  <EndGame_ShipEscape.label>пропозиція подорожі</EndGame_ShipEscape.label>
+  <EndGame_ShipEscape.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;[PAWN_nameDef] отримує повідомлення від старого друга&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;для [Community] [PAWN_nameDef] з'являється можливість&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameDef] відкриває листа, доставленого [delivery_method], [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameDef] використовує кристал даних, доставлений [delivery_method], [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameDef] розгортає сувій, доставлений [delivery_method], [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameDef] приймає передачу від [transmission_source], [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameDef] приймає повідомлення від [transmission_source], [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameDef] налаштовується на повідомлення від [transmission_source], [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;delivery_method-&gt;[Animal]&lt;/li&gt;
+    &lt;li&gt;delivery_method-&gt;[PersonJob]&lt;/li&gt;
+    &lt;li&gt;delivery_method-&gt;[Quantity_adjphrase] [Animal]&lt;/li&gt;
+    &lt;li&gt;transmission_source-&gt;рідко використовувана частота&lt;/li&gt;
+    &lt;li&gt;transmission_source-&gt;давній передавач&lt;/li&gt;
+    &lt;li&gt;transmission_source-&gt;слабкий сигнал&lt;/li&gt;
+    &lt;li&gt;transmission_source-&gt;далекобійний сигнал&lt;/li&gt;
+    &lt;li&gt;transmission_source-&gt;таємничий сигнал&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;стоячи на самоті біля [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;досліджуючи [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;доглядаючи врожай&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;повз проходить [Animal]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;граючи в [Game]&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] блукають поруч, нічого не підозрюючи.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Поки [PAWN_pronoun] читає, [PAWN_pronoun] починає [VerbFriendly].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Примарний [PersonJob] спостерігає з-за хмар.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] сидить біля [TerrainFeature].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Удалині видно [Community].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Удалині видно космічний корабель.&lt;/li&gt;</EndGame_ShipEscape.rulePack.rulesStrings>
+  <Flashstorm.label>блискавична буря</Flashstorm.label>
+  <Flashstorm.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;блискавична буря, що загрожувала [Community] [PAWN_nameDef]&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;[Community] [PAWN_nameDef] під загрозою смертоносної блискавичної бурі&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] ударів блискавки [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[behavior] стіна полум'я [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[behavior] стіна [Color] полум'я [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[behavior] хмара попелу та диму [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[behavior] хвиля полум'я [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;behavior-&gt;стіна&lt;/li&gt;
+    &lt;li&gt;behavior-&gt;насувна&lt;/li&gt;
+    &lt;li&gt;behavior-&gt;наближна&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;насуваючись на [Community]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;під загрозливою хмарою&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;майже накриваючи [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;майже накриваючи [Quantity_adjphrase] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дивиться з помітним переляком.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дивиться з благоговінням на [PAWN_possessive] обличчі.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] координує захисні заходи.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] кидаються готуватися.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] тікають геть.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Усе тваринне життя залишило цю місцевість.&lt;/li&gt;</Flashstorm.rulePack.rulesStrings>
+  <Infestation.label>зараження</Infestation.label>
+  <Infestation.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;[Community] [PAWN_nameDef] заполонили гігантські комахи&lt;/li&gt;
+    &lt;li&gt;image-&gt;рій жуків [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] мегапавуків [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;незліченна хвиля [Color] комах [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;густий туман чорних цяток [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;насуваючись на [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;цілковито оточуючи [Community]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;атакуючи [Quantity_adjphrase] [PersonJob]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;вириваючись із-під землі&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;вирізаючи [Quantity_adjphrase] [Animal]&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] організовує опір.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] обороняється з [Weapon].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] лежить на землі, поранений.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] завдає у відповідь удару [PAWN_possessive] [Weapon].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] має [AdjectiveBadass] вираз обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] має [AdjectiveAngsty] вираз обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Земля вкрита [Gore].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] тікають геть.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] тікають геть.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Усе тваринне життя залишило цю місцевість.&lt;/li&gt;</Infestation.rulePack.rulesStrings>
+  <ManhunterPack.label>зграя скажених тварин</ManhunterPack.label>
+  <ManhunterPack.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;скажені звірі загрожують [Community] [PAWN_nameDef]&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;на [Community] [PAWN_nameDef] нападають скажені тварини&lt;/li&gt;
+    &lt;li&gt;image-&gt;стадо [Animal] [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] [Animal] [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[AdjectiveLarge] [Animal] [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] тінистих постатей [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] тінистих чотириногих [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;насуваючись на [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;цілковито оточуючи [Community]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;атакуючи [Quantity_adjphrase] [PersonJob]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;вирізаючи [Quantity_adjphrase] [Animal]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;охоплені [hate_emotion]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;вкриті [Gore]&lt;/li&gt;
+    &lt;li&gt;hate_emotion-&gt;ненавистю&lt;/li&gt;
+    &lt;li&gt;hate_emotion-&gt;злістю&lt;/li&gt;
+    &lt;li&gt;hate_emotion-&gt;люттю&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] організовує опір.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] обороняється з [Weapon].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] лежить на землі, поранений.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] завдає у відповідь удару [PAWN_possessive] [Weapon].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] має [AdjectiveBadass] вираз обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] має [AdjectiveAngsty] вираз обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Земля вкрита [Gore].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] тікають геть.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] тікають геть.&lt;/li&gt;</ManhunterPack.rulePack.rulesStrings>
+  <MeteoriteImpact.label>падіння метеорита</MeteoriteImpact.label>
+  <MeteoriteImpact.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;метеорит падає біля [Community] [PAWN_nameDef]&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;метеорит влучає біля [Community] [PAWN_nameDef]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[AdjectiveLarge] скеля, що тягне [Color] полум'я [airborne_circumstance]&lt;/li&gt;
+    &lt;li&gt;image-&gt;яскраво сяюча пляма [airborne_circumstance]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[AdjectiveLarge] [Color] вогняна куля [airborne_circumstance]&lt;/li&gt;
+    &lt;li&gt;airborne_circumstance-&gt;палаючи небом&lt;/li&gt;
+    &lt;li&gt;airborne_circumstance-&gt;падаючи на землю в хмарі попелу&lt;/li&gt;
+    &lt;li&gt;airborne_circumstance-&gt;обсипаючись камінням та уламками в польоті&lt;/li&gt;
+    &lt;li&gt;image-&gt;[AdjectiveLarge] моноліт, [ground_circumstance]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[AdjectiveLarge] [Color] випалений камінь, [ground_circumstance]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Color] стовп породи, [ground_circumstance]&lt;/li&gt;
+    &lt;li&gt;ground_circumstance-&gt;оточений димом і попелом&lt;/li&gt;
+    &lt;li&gt;ground_circumstance-&gt;димиться від спеки&lt;/li&gt;
+    &lt;li&gt;ground_circumstance-&gt;оточений розплавленими уламками&lt;/li&gt;
+    &lt;li&gt;ground_circumstance-&gt;частково занурений у землю&lt;/li&gt;
+    &lt;li&gt;ground_circumstance-&gt;лежить у тріснутій вирві&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дивиться з подивом.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дивиться із захопленням.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дивиться в шоці.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] постатей наближаються від сусіднього [TerrainFeature].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] постатей готують інструменти й спорядження.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] невпевнено никають.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Довкілля приглушене й тьмяне.&lt;/li&gt;</MeteoriteImpact.rulePack.rulesStrings>
+  <Raid.label>рейд</Raid.label>
+  <Raid.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;рейд на [Community] [PAWN_nameDef]&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;напад на [Community] [PAWN_nameDef]&lt;/li&gt;
+    &lt;li&gt;tale_noun-&gt;на [Community] [PAWN_nameDef] нападають [Enemy]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[Quantity_adjphrase] [Enemy] [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;військо [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;незліченна сила [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;ворожа сила [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;стилізовані [Color] прапори [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;image-&gt;велетенський [Enemy] [circumstance_phrase]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;насуваючись на [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;цілковито оточуючи [Community]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;атакуючи [Quantity_adjphrase] [PersonJob]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;ревучи від перемоги&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;розмахуючи [Weapon]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;вкриті [Gore]&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] організовує опір, [defender_circumstance].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] обороняється з [Weapon], [defender_circumstance].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] лежить на землі, поранений.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] завдає у відповідь удару [PAWN_possessive] [Weapon], [defender_circumstance].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] стоїть високо, мов будівля, [defender_circumstance].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] має [AdjectiveBadass] вираз обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] має [AdjectiveAngsty] вираз обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Земля вкрита [Gore].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] тікають геть.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Quantity_adjphrase] [Animal] тікають геть.&lt;/li&gt;
+    &lt;li&gt;defender_circumstance-&gt;переможно вигукуючи&lt;/li&gt;
+    &lt;li&gt;defender_circumstance-&gt;сяючи [Color]&lt;/li&gt;
+    &lt;li&gt;defender_circumstance-&gt;піднімаючи кулак у знак виклику&lt;/li&gt;
+    &lt;li&gt;defender_circumstance-&gt;напружуючи [PAWN_possessive] м'язи&lt;/li&gt;</Raid.rulePack.rulesStrings>
+  <ShipPartCrash.label>падіння частини корабля</ShipPartCrash.label>
+</LanguageData>
