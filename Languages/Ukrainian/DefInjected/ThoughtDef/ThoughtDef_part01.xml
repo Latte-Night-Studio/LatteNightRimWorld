@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AlcoholWithdrawal.stages.alcohol_withdrawal.label>алкогольна абстиненція</AlcoholWithdrawal.stages.alcohol_withdrawal.label>
+  <AlcoholWithdrawal.stages.alcohol_withdrawal.description>Мене трусить. Усе дратує. Я постійно думаю про випивку.</AlcoholWithdrawal.stages.alcohol_withdrawal.description>
+  <Hungover.stages.mild_hangover.label>легке похмілля</Hungover.stages.mild_hangover.label>
+  <Hungover.stages.mild_hangover.description>Головний біль майже минув.</Hungover.stages.mild_hangover.description>
+  <Hungover.stages.serious_hangover.label>серйозне похмілля</Hungover.stages.serious_hangover.label>
+  <Hungover.stages.serious_hangover.description>Голова болить від усієї тієї випивки.</Hungover.stages.serious_hangover.description>
+  <Hungover.stages.pounding_hangover.label>пекельне похмілля</Hungover.stages.pounding_hangover.label>
+  <Hungover.stages.pounding_hangover.description>Таке враження, ніби зграя гусей дзьобає мій череп.</Hungover.stages.pounding_hangover.description>
+  <Inebriated.stages.alcohol_warmth.label>алкогольне тепло</Inebriated.stages.alcohol_warmth.label>
+  <Inebriated.stages.alcohol_warmth.description>Після тієї чарки я відчуваю себе трохи розслабленіше. Це добре.</Inebriated.stages.alcohol_warmth.description>
+  <Inebriated.stages.quite_inebriated.label>добряче напідпитку</Inebriated.stages.quite_inebriated.label>
+  <Inebriated.stages.quite_inebriated.description>Я трохи хитаюся! І це доволі приємно.</Inebriated.stages.quite_inebriated.description>
+  <Inebriated.stages.drunk.label>п'яний</Inebriated.stages.drunk.label>
+  <Inebriated.stages.drunk.description>Я відчуваю себе таким розкутим і безстрашним! Це чудовий час!</Inebriated.stages.drunk.description>
+  <Inebriated.stages.hammered.label>у дим п'яний</Inebriated.stages.hammered.label>
+  <Inebriated.stages.hammered.description>Ух! Що взагалі відбувається?</Inebriated.stages.hammered.description>
+  <AmbrosiaHigh.stages.ambrosia_warmth.label>тепло амброзії</AmbrosiaHigh.stages.ambrosia_warmth.label>
+  <AmbrosiaHigh.stages.ambrosia_warmth.description>Ця амброзія розслаблює мене й водночас дає енергію.</AmbrosiaHigh.stages.ambrosia_warmth.description>
+  <AmbrosiaWithdrawal.stages.ambrosia_withdrawal.label>абстиненція від амброзії</AmbrosiaWithdrawal.stages.ambrosia_withdrawal.label>
+  <AmbrosiaWithdrawal.stages.ambrosia_withdrawal.description>Я постійно відчуваю важкість і холод. Ніколи не думав, що так захочу шматочок фрукта.</AmbrosiaWithdrawal.stages.ambrosia_withdrawal.description>
+  <Expectations.stages.skyhigh_expectations.label>небесні очікування</Expectations.stages.skyhigh_expectations.label>
+  <Expectations.stages.skyhigh_expectations.description>Мені мають забезпечити вельми комфортні умови.</Expectations.stages.skyhigh_expectations.description>
+  <Expectations.stages.high_expectations.label>високі очікування</Expectations.stages.high_expectations.label>
+  <Expectations.stages.high_expectations.description>Немає причин, чому я не мав би отримувати те, чого хочу.</Expectations.stages.high_expectations.description>
+  <Expectations.stages.moderate_expectations.label>помірні очікування</Expectations.stages.moderate_expectations.label>
+  <Expectations.stages.moderate_expectations.description>Я не можу очікувати, що мене геть розпещуватимуть.</Expectations.stages.moderate_expectations.description>
+  <Expectations.stages.low_expectations.label>низькі очікування</Expectations.stages.low_expectations.label>
+  <Expectations.stages.low_expectations.description>Я не можу розраховувати на великі зручності.</Expectations.stages.low_expectations.description>
+  <Expectations.stages.very_low_expectations.label>дуже низькі очікування</Expectations.stages.very_low_expectations.label>
+  <Expectations.stages.very_low_expectations.description>Мені треба триматися сильним, щоб вижити.</Expectations.stages.very_low_expectations.description>
+  <Expectations.stages.extremely_low_expectations.label>надзвичайно низькі очікування</Expectations.stages.extremely_low_expectations.label>
+  <Expectations.stages.extremely_low_expectations.description>Краще загартувати себе, щоб вижити.</Expectations.stages.extremely_low_expectations.description>
+  <Expectations.stages.noble_expectations.label>шляхетні очікування</Expectations.stages.noble_expectations.label>
+  <Expectations.stages.noble_expectations.description>Я вищий за простолюдинів, і мене мають робити щасливим щохвилини.</Expectations.stages.noble_expectations.description>
+  <Expectations.stages.royal_expectations.label>королівські очікування</Expectations.stages.royal_expectations.label>
+  <Expectations.stages.royal_expectations.description>Моя величність... Я сам ледве в це вірю. Найменший дискомфорт нижчий за мене.</Expectations.stages.royal_expectations.description>
+  <Expectations.stages.elite_expectations.label>елітні очікування</Expectations.stages.elite_expectations.label>
+  <Expectations.stages.elite_expectations.description>Я не повинен терпіти жодних незручностей, що відволікають мене від моєї важливої ролі.</Expectations.stages.elite_expectations.description>
+  <Expectations.stages.supreme_expectations.label>найвищі очікування</Expectations.stages.supreme_expectations.label>
+  <Expectations.stages.supreme_expectations.description>Моя значущість тут незаперечна, тож мій комфорт має бути критичним пріоритетом для моїх людей.</Expectations.stages.supreme_expectations.description>
+  <GoJuiceHigh.stages.high_on_gojuice.label>під дією го-джусу</GoJuiceHigh.stages.high_on_gojuice.label>
+  <GoJuiceHigh.stages.high_on_gojuice.description>Я відчуваю приплив сил, але тримаюся рівно. Я — куля в польоті, готова прошити тебе наскрізь.</GoJuiceHigh.stages.high_on_gojuice.description>
+  <GoJuiceWithdrawal.stages.gojuice_withdrawal.label>абстиненція від го-джусу</GoJuiceWithdrawal.stages.gojuice_withdrawal.label>
+  <GoJuiceWithdrawal.stages.gojuice_withdrawal.description>У мене все мутне в голові, і я не можу зосередитися. Кінцівки важкі, я втомлений і голодний, усе болить. І чому очі ніяк не можуть сфокусуватися?</GoJuiceWithdrawal.stages.gojuice_withdrawal.description>
+  <AteNutrientPasteMeal.stages.ate_nutrient_paste_meal.label>з'їв пасту з поживних речовин</AteNutrientPasteMeal.stages.ate_nutrient_paste_meal.label>
+  <AteNutrientPasteMeal.stages.ate_nutrient_paste_meal.description>Мені довелося з'їсти огидну, несмачну страву. Я знаю, що вона підтримує життя, але ніхто не хоче ковтати цю багнюку.</AteNutrientPasteMeal.stages.ate_nutrient_paste_meal.description>
+  <FlakeHigh.stages.high_on_flake.label>під дією флейку</FlakeHigh.stages.high_on_flake.label>
+  <FlakeHigh.stages.high_on_flake.description>Так добре, так добре.</FlakeHigh.stages.high_on_flake.description>
+  <PsychiteTeaHigh.stages.psychite_tea.label>чай з психіту</PsychiteTeaHigh.stages.psychite_tea.label>
+  <PsychiteTeaHigh.stages.psychite_tea.description>Від того чаю я відчув себе чудово. Обожнюю цю енергію!</PsychiteTeaHigh.stages.psychite_tea.description>
+  <PsychiteWithdrawal.stages.psychite_withdrawal.label>абстиненція від психіту</PsychiteWithdrawal.stages.psychite_withdrawal.label>
+  <PsychiteWithdrawal.stages.psychite_withdrawal.description>Боже, я втомився. Усе таке повільне й нудне. Особливо я.</PsychiteWithdrawal.stages.psychite_withdrawal.description>
+  <YayoHigh.stages.high_on_yayo.label>під дією яйо</YayoHigh.stages.high_on_yayo.label>
+  <YayoHigh.stages.high_on_yayo.description>Відчуваю приплив сил! Нумо!</YayoHigh.stages.high_on_yayo.description>
+  <SmokeleafHigh.stages.high_on_smokeleaf.label>під дією димолисту</SmokeleafHigh.stages.high_on_smokeleaf.label>
+  <SmokeleafHigh.stages.high_on_smokeleaf.description>Я, типу, обкурився, чувак.</SmokeleafHigh.stages.high_on_smokeleaf.description>
+  <SmokeleafWithdrawal.stages.smokeleaf_withdrawal.label>абстиненція від димолисту</SmokeleafWithdrawal.stages.smokeleaf_withdrawal.label>
+  <SmokeleafWithdrawal.stages.smokeleaf_withdrawal.description>Мені дуже хочеться покурити. Я весь на нервах, і в животі постійно оце тривожне відчуття.</SmokeleafWithdrawal.stages.smokeleaf_withdrawal.description>
+  <AnestheticHigh.stages.anesthetic_wooziness.label>анестезійне запаморочення</AnestheticHigh.stages.anesthetic_wooziness.label>
+  <AnestheticHigh.stages.anesthetic_wooziness.description>Мені так важко... і так спокійно...</AnestheticHigh.stages.anesthetic_wooziness.description>
+  <BondedAnimalDied.stages.bonded_animal_died.label>улюблена тварина {0} загинула</BondedAnimalDied.stages.bonded_animal_died.label>
+  <BondedAnimalDied.stages.bonded_animal_died.description>Така ніжна, неповторна тварина. Цей всесвіт злий!</BondedAnimalDied.stages.bonded_animal_died.description>
+  <KnowColonistDied.stages.colonist_died.label>колоніст загинув</KnowColonistDied.stages.colonist_died.label>
+  <KnowColonistDied.stages.colonist_died.description>Одна з наших людей загинула. Ми мали б уміти піклуватися про своїх.</KnowColonistDied.stages.colonist_died.description>
+  <KnowColonistExecuted.stages.justified_execution_of_colonist.label>виправдана страта колоніста</KnowColonistExecuted.stages.justified_execution_of_colonist.label>
+  <KnowColonistExecuted.stages.justified_execution_of_colonist.description>Винного колоніста стратили. Це було виправдано, але все одно сумно.</KnowColonistExecuted.stages.justified_execution_of_colonist.description>
+  <KnowColonistExecuted.stages.colonist_euthanized.label>колоніста евтаназували</KnowColonistExecuted.stages.colonist_euthanized.label>
+  <KnowColonistExecuted.stages.colonist_euthanized.description>Колоніста піддали евтаназії. Це було гуманно, але все одно сумно.</KnowColonistExecuted.stages.colonist_euthanized.description>
+  <KnowColonistExecuted.stages.colonist_executed.label>колоніста стратили</KnowColonistExecuted.stages.colonist_executed.label>
+  <KnowColonistExecuted.stages.colonist_executed.description>Колоніста вбили холоднокровно. Це здавалося трохи злим.</KnowColonistExecuted.stages.colonist_executed.description>
+  <KnowColonistExecuted.stages.colonist_organharvested.label>у колоніста вилучили органи</KnowColonistExecuted.stages.colonist_organharvested.label>
+  <KnowColonistExecuted.stages.colonist_organharvested.description>Колоніст помер, бо хтось вилучив у нього частини тіла. Це жахливо.</KnowColonistExecuted.stages.colonist_organharvested.description>
+  <KnowColonistExecuted.stages.colonist_ripscanned.label>колоніста оброблено ріпсканером</KnowColonistExecuted.stages.colonist_ripscanned.label>
+  <KnowColonistExecuted.stages.colonist_ripscanned.description>Колоніст помер у нашому ріпсканері. Його мозок спалили, щоб живити машину. Це жахливо.</KnowColonistExecuted.stages.colonist_ripscanned.description>
+  <KnowGuestExecuted.stages.justified_execution.label>виправдана страта</KnowGuestExecuted.stages.justified_execution.label>
+  <KnowGuestExecuted.stages.justified_execution.description>Винного полоненого або гостя стратили. Це було виправдано, але все одно сумно.</KnowGuestExecuted.stages.justified_execution.description>
+  <KnowGuestExecuted.stages.someone_was_euthanized.label>когось піддали евтаназії</KnowGuestExecuted.stages.someone_was_euthanized.label>
+  <KnowGuestExecuted.stages.someone_was_euthanized.description>Полоненого або гостя піддали евтаназії. Це було гуманно, але все одно сумно.</KnowGuestExecuted.stages.someone_was_euthanized.description>
+  <KnowGuestExecuted.stages.someone_was_executed.label>когось стратили</KnowGuestExecuted.stages.someone_was_executed.label>
+  <KnowGuestExecuted.stages.someone_was_executed.description>Полоненого або гостя вбили холоднокровно. Це здавалося трохи злим.</KnowGuestExecuted.stages.someone_was_executed.description>
+  <KnowGuestExecuted.stages.someone_was_organmurdered.label>когось убили заради органів</KnowGuestExecuted.stages.someone_was_organmurdered.label>
+  <KnowGuestExecuted.stages.someone_was_organmurdered.description>Полонений або гість помер, бо колонія вилучила в нього частини тіла. Це жахливо.</KnowGuestExecuted.stages.someone_was_organmurdered.description>
+  <KnowGuestExecuted.stages.someone_was_ripscanned.label>когось оброблено ріпсканером</KnowGuestExecuted.stages.someone_was_ripscanned.label>
+  <KnowGuestExecuted.stages.someone_was_ripscanned.description>Полонений помер у нашому ріпсканері. Його мозок спалили, щоб живити машину. Це жахливо.</KnowGuestExecuted.stages.someone_was_ripscanned.description>
+  <KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.label>загинув невинний полонений</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.label>
+  <KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>Один із наших полонених помер, хоча був нешкідливий. Ми мали б уміти піклуватися про своїх полонених. Якщо ми хотіли його смерті, то могли б принаймні провести впорядковану страту, а не допускати цього варварства.</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>
+  <MyAuntDied.stages.my_aunt_died.label>моя тітка {0} померла</MyAuntDied.stages.my_aunt_died.label>
+  <MyAuntDied.stages.my_aunt_died.description>Моя тітка померла.</MyAuntDied.stages.my_aunt_died.description>
+  <MyBrotherDied.stages.my_brother_died.label>мій брат {0} помер</MyBrotherDied.stages.my_brother_died.label>
+  <MyBrotherDied.stages.my_brother_died.description>Мій брат помер. Моя власна плоть і кров...</MyBrotherDied.stages.my_brother_died.description>
+  <MyCousinDied.stages.my_cousin_died.label>двоюрідний(-а) брат(-сестра) {0} помер(-ла)</MyCousinDied.stages.my_cousin_died.label>
+  <MyCousinDied.stages.my_cousin_died.description>Мій(-я) двоюрідний(-я) брат(-сестра) помер(-ла). Моя власна плоть і кров...</MyCousinDied.stages.my_cousin_died.description>
+  <MyDaughterDied.stages.my_daughter_died.label>моя дочка {0} померла</MyDaughterDied.stages.my_daughter_died.label>
+  <MyDaughterDied.stages.my_daughter_died.description>Моя дочка померла. Моя власна плоть і кров...</MyDaughterDied.stages.my_daughter_died.description>
+  <MyFatherDied.stages.my_father_died.label>мій батько {0} помер</MyFatherDied.stages.my_father_died.label>
+  <MyFatherDied.stages.my_father_died.description>Мій батько помер. Він пішов назавжди.</MyFatherDied.stages.my_father_died.description>
+  <MyFianceDied.stages.my_fiance_died.label>мій наречений {0} помер</MyFianceDied.stages.my_fiance_died.label>
+  <MyFianceDied.stages.my_fiance_died.description>Мій наречений помер. Такий чоловік... моє майбутнє зникло.</MyFianceDied.stages.my_fiance_died.description>
+  <MyFianceeDied.stages.my_fiance_died.label>моя наречена {0} померла</MyFianceeDied.stages.my_fiance_died.label>
+  <MyFianceeDied.stages.my_fiance_died.description>Моя наречена померла. Така жінка... моє майбутнє зникло.</MyFianceeDied.stages.my_fiance_died.description>
+  <MyGrandchildDied.stages.my_grandchild_died.label>мій(-я) онук(-а) {0} помер(-ла)</MyGrandchildDied.stages.my_grandchild_died.label>
+  <MyGrandchildDied.stages.my_grandchild_died.description>Мій(-я) онук(-а) помер(-ла). Моя власна плоть і кров...</MyGrandchildDied.stages.my_grandchild_died.description>
+  <MyGrandparentDied.stages.my_grandparent_died.label>мій дідусь або бабуся {0} помер(-ла)</MyGrandparentDied.stages.my_grandparent_died.label>
+  <MyGrandparentDied.stages.my_grandparent_died.description>Мій дідусь або бабуся помер(-ла).</MyGrandparentDied.stages.my_grandparent_died.description>
+  <MyHalfSiblingDied.stages.my_halfsibling_died.label>зведений(-а) брат(-сестра) {0} помер(-ла)</MyHalfSiblingDied.stages.my_halfsibling_died.label>
+  <MyHalfSiblingDied.stages.my_halfsibling_died.description>Мій(-я) зведений(-а) брат(-сестра) помер(-ла). Моя власна плоть і кров...</MyHalfSiblingDied.stages.my_halfsibling_died.description>
+  <MyHusbandDied.stages.my_husband_died.label>мій чоловік {0} помер</MyHusbandDied.stages.my_husband_died.label>
+  <MyHusbandDied.stages.my_husband_died.description>Мій чоловік помер. Я самотня.</MyHusbandDied.stages.my_husband_died.description>
+  <MyKinDied.stages.my_kin_died.label>мій родич(-ка) {0} помер(-ла)</MyKinDied.stages.my_kin_died.label>
+  <MyKinDied.stages.my_kin_died.description>Мій(-я) родич(-ка) помер(-ла).</MyKinDied.stages.my_kin_died.description>
+  <MyLoverDied.stages.my_lover_died.label>мій(-я) коханий(-а) {0} помер(-ла)</MyLoverDied.stages.my_lover_died.label>
+  <MyLoverDied.stages.my_lover_died.description>Мій(-я) коханий(-а) помер(-ла). Я такий(-а) самотній(-я).</MyLoverDied.stages.my_lover_died.description>
+  <MyMotherDied.stages.my_mother_died.label>моя мати {0} померла</MyMotherDied.stages.my_mother_died.label>
+  <MyMotherDied.stages.my_mother_died.description>Моя мати померла. Вона пішла назавжди.</MyMotherDied.stages.my_mother_died.description>
+  <MyNephewDied.stages.my_nephew_died.label>мій племінник {0} помер</MyNephewDied.stages.my_nephew_died.label>
+  <MyNephewDied.stages.my_nephew_died.description>Мій племінник помер. Така чудова дитина.</MyNephewDied.stages.my_nephew_died.description>
+  <MyNieceDied.stages.my_niece_died.label>моя племінниця {0} померла</MyNieceDied.stages.my_niece_died.label>
+  <MyNieceDied.stages.my_niece_died.description>Моя племінниця померла. Така чудова дитина.</MyNieceDied.stages.my_niece_died.description>
+  <MySisterDied.stages.my_sister_died.label>моя сестра {0} померла</MySisterDied.stages.my_sister_died.label>
+  <MySisterDied.stages.my_sister_died.description>Моя сестра померла. Моя власна плоть і кров...</MySisterDied.stages.my_sister_died.description>
+  <MySonDied.stages.my_son_died.label>мій син {0} помер</MySonDied.stages.my_son_died.label>
+  <MySonDied.stages.my_son_died.description>Мій син помер. Моя власна плоть і кров...</MySonDied.stages.my_son_died.description>
+  <MyUncleDied.stages.my_uncle_died.label>мій дядько {0} помер</MyUncleDied.stages.my_uncle_died.label>
+  <MyUncleDied.stages.my_uncle_died.description>Мій дядько помер.</MyUncleDied.stages.my_uncle_died.description>
+  <MyWifeDied.stages.my_wife_died.label>моя дружина {0} померла</MyWifeDied.stages.my_wife_died.label>
+  <MyWifeDied.stages.my_wife_died.description>Моя дружина померла. Я самотній.</MyWifeDied.stages.my_wife_died.description>
+  <PawnWithBadOpinionDied.stages.my_rival_died.label>мій суперник {0} помер</PawnWithBadOpinionDied.stages.my_rival_died.label>
+  <PawnWithBadOpinionDied.stages.my_rival_died.description>Так йому й треба. Принаймні в цьому світі є трохи справедливості.</PawnWithBadOpinionDied.stages.my_rival_died.description>
+  <PawnWithGoodOpinionDied.stages.my_friend_died.label>мій друг {0} помер</PawnWithGoodOpinionDied.stages.my_friend_died.label>
+  <PawnWithGoodOpinionDied.stages.my_friend_died.description>Така чудова людина, пішла назавжди. Всесвіт стає темнішим щодня.</PawnWithGoodOpinionDied.stages.my_friend_died.description>
+  <DebugBad.stages.debug_bad_thought.label>тестова погана думка</DebugBad.stages.debug_bad_thought.label>
+  <DebugBad.stages.debug_bad_thought.description>Тестова думка для налагодження.</DebugBad.stages.debug_bad_thought.description>
+  <DebugGood.stages.debug_good_thought.label>тестова добра думка</DebugGood.stages.debug_good_thought.label>
+  <DebugGood.stages.debug_good_thought.description>Тестова думка для налагодження.</DebugGood.stages.debug_good_thought.description>
+  <AteCorpse.stages.ate_corpse.label>з'їв труп</AteCorpse.stages.ate_corpse.label>
+  <AteCorpse.stages.ate_corpse.description>Мені довелося з'їсти плоть мертвої істоти навіть без обробки чи приготування.</AteCorpse.stages.ate_corpse.description>
+  <AteFineMeal.stages.ate_fine_meal.label>з'їв добру страву</AteFineMeal.stages.ate_fine_meal.label>
+  <AteFineMeal.stages.ate_fine_meal.description>Я з'їв справді смачну добру страву. Смакота!</AteFineMeal.stages.ate_fine_meal.description>
+  <AteHumanlikeMeatAsIngredient.stages.cooked_cannibalism.label>приготований канібалізм</AteHumanlikeMeatAsIngredient.stages.cooked_cannibalism.label>
+  <AteHumanlikeMeatAsIngredient.stages.cooked_cannibalism.description>Я з'їв страву з м'яса іншої людини. Це жахливо.</AteHumanlikeMeatAsIngredient.stages.cooked_cannibalism.description>
+  <AteHumanlikeMeatAsIngredientCannibal.stages.cooked_cannibalism.label>приготований канібалізм</AteHumanlikeMeatAsIngredientCannibal.stages.cooked_cannibalism.label>
+  <AteHumanlikeMeatAsIngredientCannibal.stages.cooked_cannibalism.description>Я з'їв страву з м'яса іншої людини. Яке задоволення. Якби ж у мене були боби й гарне к'янті.</AteHumanlikeMeatAsIngredientCannibal.stages.cooked_cannibalism.description>
+  <AteHumanlikeMeatDirect.stages.raw_cannibalism.label>сирий канібалізм</AteHumanlikeMeatDirect.stages.raw_cannibalism.label>
+  <AteHumanlikeMeatDirect.stages.raw_cannibalism.description>Я з'їв м'ясо іншої людини сирим, як тварина. Це кошмар.</AteHumanlikeMeatDirect.stages.raw_cannibalism.description>
+  <AteHumanlikeMeatDirectCannibal.stages.raw_cannibalism.label>сирий канібалізм</AteHumanlikeMeatDirectCannibal.stages.raw_cannibalism.label>
+  <AteHumanlikeMeatDirectCannibal.stages.raw_cannibalism.description>Я з'їв м'ясо іншої людини сирим, як тварина. Воно було таке... соковите.</AteHumanlikeMeatDirectCannibal.stages.raw_cannibalism.description>
+  <AteInsectMeatAsIngredient.stages.ate_cooked_insect_meat.label>з'їв приготоване м'ясо комах</AteInsectMeatAsIngredient.stages.ate_cooked_insect_meat.label>
+  <AteInsectMeatAsIngredient.stages.ate_cooked_insect_meat.description>Я з'їв страву, приготовану з сірого слизького м'яса комах. Приправи частково перекрили смак, але там були залози й порожнини з рідиною, яких я не можу розпізнати.</AteInsectMeatAsIngredient.stages.ate_cooked_insect_meat.description>
+  <AteInsectMeatDirect.stages.ate_insect_meat.label>з'їв м'ясо комах</AteInsectMeatDirect.stages.ate_insect_meat.label>
+  <AteInsectMeatDirect.stages.ate_insect_meat.description>Я з'їв трохи сірого слизького м'яса комах. Це, можливо, була найогидніша річ, яку я коли-небудь куштував.</AteInsectMeatDirect.stages.ate_insect_meat.description>
+  <AteKibble.stages.ate_kibble.label>з'їв корм для тварин</AteKibble.stages.ate_kibble.label>
+  <AteKibble.stages.ate_kibble.description>Мені довелося з'їсти корм для тварин. Ніби я більше не можу бути людиною.</AteKibble.stages.ate_kibble.description>
+  <AteLavishMeal.stages.ate_lavish_meal.label>з'їв розкішну страву</AteLavishMeal.stages.ate_lavish_meal.label>
+  <AteLavishMeal.stages.ate_lavish_meal.description>Ця розкішна страва була дивовижна. Вона живила моє тіло й душу.</AteLavishMeal.stages.ate_lavish_meal.description>
+  <AteRawFood.stages.ate_raw_food.label>з'їв сиру їжу</AteRawFood.stages.ate_raw_food.label>
+  <AteRawFood.stages.ate_raw_food.description>Мені довелося їсти сиру їжу. Таку їжу варто готувати перед тим, як їсти. Ми не тварини.</AteRawFood.stages.ate_raw_food.description>
+  <AteRottenFood.stages.ate_rotten_food.label>з'їв гнилу їжу</AteRottenFood.stages.ate_rotten_food.label>
+  <AteRottenFood.stages.ate_rotten_food.description>Я з'їв огидну, гнилу їжу. Вона танула в роті — але не в доброму сенсі.</AteRottenFood.stages.ate_rotten_food.description>
+  <AttendedConcert.stages.attended_concert.label>відвідав концерт</AttendedConcert.stages.attended_concert.label>
+  <AttendedConcert.stages.attended_concert.description>Мені сподобалося слухати той виступ.</AttendedConcert.stages.attended_concert.description>
+  <AttendedParty.stages.attended_party.label>відвідав вечірку</AttendedParty.stages.attended_party.label>
+  <AttendedParty.stages.attended_party.description>Я добре провів час на тій вечірці.</AttendedParty.stages.attended_party.description>
+  <AttendedWedding.stages.attended_wedding.label>відвідав весілля</AttendedWedding.stages.attended_wedding.label>
+  <AttendedWedding.stages.attended_wedding.description>Було чудово бачити, як двоє людей об'єднуються, щоб так будувати майбутнє.</AttendedWedding.stages.attended_wedding.description>
+  <EncouragingSpeech.stages.encouraging_speech.label>підбадьорлива промова</EncouragingSpeech.stages.encouraging_speech.label>
+  <EncouragingSpeech.stages.encouraging_speech.description>Ця промова дала мені відчуття, що в нас є надійний шлях уперед.</EncouragingSpeech.stages.encouraging_speech.description>
+  <GotMarried.stages.got_married_to.label>одружився(-лася) з {0}</GotMarried.stages.got_married_to.label>
+  <GotMarried.stages.got_married_to.description>Я одружився(-лася)! Як же чудово починати нове життя разом!</GotMarried.stages.got_married_to.description>
+  <HeldConcert.stages.held_concert.label>провів концерт</HeldConcert.stages.held_concert.label>
+  <HeldConcert.stages.held_concert.description>Вони любили мене. Вони справді любили мене.</HeldConcert.stages.held_concert.description>
+  <InspirationalSpeech.stages.inspirational_speech.label>надихаюча промова</InspirationalSpeech.stages.inspirational_speech.label>
+  <InspirationalSpeech.stages.inspirational_speech.description>Ця промова зворушила емоційно й інтелектуально. Я сповнений(-а) рішучості.</InspirationalSpeech.stages.inspirational_speech.description>
+  <TerribleSpeech.stages.terrible_speech.label>жахлива промова</TerribleSpeech.stages.terrible_speech.label>
+  <TerribleSpeech.stages.terrible_speech.description>Ця промова була огидною. Вона змусила мене зрозуміти, як мало надії в нас насправді.</TerribleSpeech.stages.terrible_speech.description>
+  <UninspiringSpeech.stages.uninspiring_speech.label>непереконлива промова</UninspiringSpeech.stages.uninspiring_speech.label>
+  <UninspiringSpeech.stages.uninspiring_speech.description>Ця промова була радше ніяковою, ніж надихаючою. Якщо це те, кого ми слухаємо, я хвилююся.</UninspiringSpeech.stages.uninspiring_speech.description>
+  <BondedAnimalLost.stages.bonded_animal_lost.label>улюблена тварина {0} загубилася</BondedAnimalLost.stages.bonded_animal_lost.label>
+  <BondedAnimalLost.stages.bonded_animal_lost.description>Така ніжна, неповторна тварина. Цей всесвіт злий!</BondedAnimalLost.stages.bonded_animal_lost.description>
+  <BondedAnimalReleased.stages.bonded_animal_released.label>улюблена тварина {0} випущена</BondedAnimalReleased.stages.bonded_animal_released.label>
+  <BondedAnimalReleased.stages.bonded_animal_released.description>Така ніжна, неповторна тварина. Чому їй довелося піти?</BondedAnimalReleased.stages.bonded_animal_released.description>
+  <ColonistLost.stages.colonist_lost.label>колоніст зник</ColonistLost.stages.colonist_lost.label>
+  <ColonistLost.stages.colonist_lost.description>Ми щойно втратили когось із колонії трагічним чином.</ColonistLost.stages.colonist_lost.description>
+  <MyAuntLost.stages.my_aunt_lost.label>моя тітка {0} зникла</MyAuntLost.stages.my_aunt_lost.label>
+  <MyAuntLost.stages.my_aunt_lost.description>Моя тітка зникла. Сподіваюся, вона колись до нас повернеться.</MyAuntLost.stages.my_aunt_lost.description>
+  <MyBrotherLost.stages.my_brother_lost.label>мій брат {0} зник</MyBrotherLost.stages.my_brother_lost.label>
+  <MyBrotherLost.stages.my_brother_lost.description>Мій брат зник. Сподіваюся, він колись до нас повернеться.</MyBrotherLost.stages.my_brother_lost.description>
+  <MyCousinLost.stages.my_cousin_lost.label>двоюрідний(-а) брат(-сестра) {0} зник(-ла)</MyCousinLost.stages.my_cousin_lost.label>
+  <MyCousinLost.stages.my_cousin_lost.description>Мій(-я) двоюрідний(-я) брат(-сестра) зник(-ла).</MyCousinLost.stages.my_cousin_lost.description>
+  <MyDaughterLost.stages.my_daughter_lost.label>моя дочка {0} зникла</MyDaughterLost.stages.my_daughter_lost.label>
+  <MyDaughterLost.stages.my_daughter_lost.description>Моя дочка зникла. Сподіваюся, вона колись до нас повернеться.</MyDaughterLost.stages.my_daughter_lost.description>
+  <MyFatherLost.stages.my_father_lost.label>мій батько {0} зник</MyFatherLost.stages.my_father_lost.label>
+  <MyFatherLost.stages.my_father_lost.description>Мій батько зник. Сподіваюся, він колись до нас повернеться.</MyFatherLost.stages.my_father_lost.description>
+  <MyFianceeLost.stages.my_fiance_lost.label>моя наречена {0} зникла</MyFianceeLost.stages.my_fiance_lost.label>
+  <MyFianceeLost.stages.my_fiance_lost.description>Моя наречена зникла. Сподіваюся, вона колись до нас повернеться.</MyFianceeLost.stages.my_fiance_lost.description>
+  <MyFianceLost.stages.my_fiance_lost.label>мій наречений {0} зник</MyFianceLost.stages.my_fiance_lost.label>
+  <MyFianceLost.stages.my_fiance_lost.description>Мій наречений зник. Сподіваюся, він колись до нас повернеться.</MyFianceLost.stages.my_fiance_lost.description>
+  <MyGrandchildLost.stages.my_grandchild_lost.label>мій(-я) онук(-а) {0} зник(-ла)</MyGrandchildLost.stages.my_grandchild_lost.label>
+  <MyGrandchildLost.stages.my_grandchild_lost.description>Мій(-я) онук(-а) зник(-ла). Сподіваюся, вони колись до нас повернуться.</MyGrandchildLost.stages.my_grandchild_lost.description>
+  <MyGrandparentLost.stages.my_grandparent_lost.label>мій дідусь або бабуся {0} зник(-ла)</MyGrandparentLost.stages.my_grandparent_lost.label>
+  <MyGrandparentLost.stages.my_grandparent_lost.description>Мій дідусь або бабуся зник(-ла).</MyGrandparentLost.stages.my_grandparent_lost.description>
+  <MyHalfSiblingLost.stages.my_halfsibling_lost.label>зведений(-а) брат(-сестра) {0} зник(-ла)</MyHalfSiblingLost.stages.my_halfsibling_lost.label>
+  <MyHalfSiblingLost.stages.my_halfsibling_lost.description>Мій(-я) зведений(-а) брат(-сестра) зник(-ла).</MyHalfSiblingLost.stages.my_halfsibling_lost.description>
+  <MyHusbandLost.stages.my_husband_lost.label>мій чоловік {0} зник</MyHusbandLost.stages.my_husband_lost.label>
+  <MyHusbandLost.stages.my_husband_lost.description>Мій чоловік зник. Сподіваюся, він колись до нас повернеться.</MyHusbandLost.stages.my_husband_lost.description>
+  <MyKinLost.stages.my_kin_lost.label>мій родич(-ка) {0} зник(-ла)</MyKinLost.stages.my_kin_lost.label>
+  <MyKinLost.stages.my_kin_lost.description>Мій(-я) родич(-ка) зник(-ла).</MyKinLost.stages.my_kin_lost.description>
+  <MyLoverLost.stages.my_lover_lost.label>мій(-я) коханий(-а) {0} зник(-ла)</MyLoverLost.stages.my_lover_lost.label>
+  <MyLoverLost.stages.my_lover_lost.description>Мій(-я) коханий(-а) зник(-ла). Сподіваюся, вони колись до нас повернуться.</MyLoverLost.stages.my_lover_lost.description>
+  <MyMotherLost.stages.my_mother_lost.label>моя мати {0} зникла</MyMotherLost.stages.my_mother_lost.label>
+  <MyMotherLost.stages.my_mother_lost.description>Моя мати зникла. Сподіваюся, вона колись до нас повернеться.</MyMotherLost.stages.my_mother_lost.description>
+  <MyNephewLost.stages.my_nephew_lost.label>мій племінник {0} зник</MyNephewLost.stages.my_nephew_lost.label>
+  <MyNephewLost.stages.my_nephew_lost.description>Мій племінник зник. Сподіваюся, він колись до нас повернеться.</MyNephewLost.stages.my_nephew_lost.description>
+  <MyNieceLost.stages.my_niece_lost.label>моя племінниця {0} зникла</MyNieceLost.stages.my_niece_lost.label>
+  <MyNieceLost.stages.my_niece_lost.description>Моя племінниця зникла. Сподіваюся, вона колись до нас повернеться.</MyNieceLost.stages.my_niece_lost.description>
+  <MySisterLost.stages.my_sister_lost.label>моя сестра {0} зникла</MySisterLost.stages.my_sister_lost.label>
+  <MySisterLost.stages.my_sister_lost.description>Моя сестра зникла. Сподіваюся, вона колись до нас повернеться.</MySisterLost.stages.my_sister_lost.description>
+  <MySonLost.stages.my_son_lost.label>мій син {0} зник</MySonLost.stages.my_son_lost.label>
+  <MySonLost.stages.my_son_lost.description>Мій син зник. Сподіваюся, він колись до нас повернеться.</MySonLost.stages.my_son_lost.description>
+  <MyUncleLost.stages.my_uncle_lost.label>мій дядько {0} зник</MyUncleLost.stages.my_uncle_lost.label>
+  <MyUncleLost.stages.my_uncle_lost.description>Мій дядько зник. Сподіваюся, він колись до нас повернеться.</MyUncleLost.stages.my_uncle_lost.description>
+  <MyWifeLost.stages.my_wife_lost.label>моя дружина {0} зникла</MyWifeLost.stages.my_wife_lost.label>
+  <MyWifeLost.stages.my_wife_lost.description>Моя дружина зникла. Сподіваюся, вона колись до нас повернеться.</MyWifeLost.stages.my_wife_lost.description>
+  <PawnWithBadOpinionLost.stages.my_rival_lost.label>мій суперник {0} зник</PawnWithBadOpinionLost.stages.my_rival_lost.label>
+  <PawnWithBadOpinionLost.stages.my_rival_lost.description>Так йому й треба. Принаймні в цьому світі є трохи справедливості.</PawnWithBadOpinionLost.stages.my_rival_lost.description>
+  <PawnWithGoodOpinionLost.stages.my_friend_lost.label>мій друг {0} зник</PawnWithGoodOpinionLost.stages.my_friend_lost.label>
+  <PawnWithGoodOpinionLost.stages.my_friend_lost.description>Така чудова людина, зникла. Всесвіт стає темнішим щодня.</PawnWithGoodOpinionLost.stages.my_friend_lost.description>
+  <AteWithoutTable.stages.ate_without_table.label>з'їв без столу</AteWithoutTable.stages.ate_without_table.label>
+  <AteWithoutTable.stages.ate_without_table.description>Мені довелося їсти без столу. Невже тут не можна роздобути стіл?</AteWithoutTable.stages.ate_without_table.description>
+  <BondedAnimalBanished.stages.bonded_animal_banished.label>улюблена тварина {0} вигнана</BondedAnimalBanished.stages.bonded_animal_banished.label>
+  <BondedAnimalBanished.stages.bonded_animal_banished.description>Мою улюблену тварину вигнали!</BondedAnimalBanished.stages.bonded_animal_banished.description>
+  <ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.label>я розділав людину</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.label>
+  <ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>Я розділав когось, як тварину.</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>
+  <ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>розділав труп людини</ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>
+  <Catharsis.stages.catharsis.label>катарсис</Catharsis.stages.catharsis.label>
+  <Catharsis.stages.catharsis.description>Було приємно нарешті випустити емоції назовні.</Catharsis.stages.catharsis.description>
+  <ColonistBanished.stages.colonist_banished.label>колоніста вигнано</ColonistBanished.stages.colonist_banished.label>
+  <ColonistBanished.stages.colonist_banished.description>Ми щойно когось вигнали. Сподіваюся, вони виживуть, але я хвилююся.</ColonistBanished.stages.colonist_banished.description>
+  <ColonistBanishedToDie.stages.colonist_banished_to_death.label>колоніста вигнано на смерть</ColonistBanishedToDie.stages.colonist_banished_to_death.label>
+  <ColonistBanishedToDie.stages.colonist_banished_to_death.description>Ми вигнали когось так, що в них майже немає шансів вижити.</ColonistBanishedToDie.stages.colonist_banished_to_death.description>
+  <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>втеча полоненого колоніста</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>
+  <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>Невже ми не можемо тримати під контролем власних людей? Мені здається, тут зі мною може статися що завгодно.</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>
+  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>переміг ворожого лідера {0}</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>
+  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>Вони керували спробами знищити нас, а я поклав цьому край!</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>
+  <DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>переміг ворожого лідера</DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>
+  <DefeatedInsectHive.stages.defeated_insect_hive.label>знищив вулик комах</DefeatedInsectHive.stages.defeated_insect_hive.label>
+  <DefeatedInsectHive.stages.defeated_insect_hive.description>Єдина добра комаха — мертва комаха!</DefeatedInsectHive.stages.defeated_insect_hive.description>
+  <DefeatedMechCluster.stages.defeated_mech_cluster.label>знищив кластер механоїдів</DefeatedMechCluster.stages.defeated_mech_cluster.label>
+  <DefeatedMechCluster.stages.defeated_mech_cluster.description>Кров перемагає метал, кляті машини!</DefeatedMechCluster.stages.defeated_mech_cluster.description>
+  <DeniedJoining.stages.denied_joining.label>відмова у приєднанні</DeniedJoining.stages.denied_joining.label>
+  <DeniedJoining.stages.denied_joining.description>Ми щойно відхилили чиєсь прохання приєднатися. Сподіваюся, вони виживуть.</DeniedJoining.stages.denied_joining.description>
+  <FailedToRescueRelative.stages.failed_to_rescue.label>не вдалося врятувати {0}</FailedToRescueRelative.stages.failed_to_rescue.label>
+  <FailedToRescueRelative.stages.failed_to_rescue.description>У нас був шанс урятувати мого родича, і ми не змогли. Я міг(-ла) допомогти!</FailedToRescueRelative.stages.failed_to_rescue.description>
+  <FreedFromSlavery.stages.freed_from_slavery.label>звільнений(-а) з рабства</FreedFromSlavery.stages.freed_from_slavery.label>
+  <FreedFromSlavery.stages.freed_from_slavery.description>Мене звільнили з рабства. Я такий(-а) вдячний(-а)!</FreedFromSlavery.stages.freed_from_slavery.description>
+  <HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.label>вилучено органи (кровожерність)</HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.label>
+  <HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.description>Витягати плоть з їхніх тіл так криваво й приємно.</HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.description>
+  <KilledHumanlikeBloodlust.stages.killed_someone.label>когось убив</KilledHumanlikeBloodlust.stages.killed_someone.label>
+  <KilledHumanlikeBloodlust.stages.killed_someone.description>Я когось убив! Який адреналін!</KilledHumanlikeBloodlust.stages.killed_someone.description>
+  <KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.label>поховано в саркофазі</KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.label>
+  <KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.description>Ця колонія поховала когось в оздобленому саркофазі. Нехай їхня душа спочиває з миром.</KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.description>
+  <KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.label>ми розділали людину</KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.label>
+  <KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.description>Ми розділали когось, як тварину.</KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.description>
+  <KnowColonistOrganHarvested.stages.colonists_organ_harvested.label>вилучено органи колоніста</KnowColonistOrganHarvested.stages.colonists_organ_harvested.label>
+  <KnowColonistOrganHarvested.stages.colonists_organ_harvested.description>Хтось вилучив частини тіла в колоніста. Це жахливо — розбирати когось на частини, коли в них немає вибору.</KnowColonistOrganHarvested.stages.colonists_organ_harvested.description>
+  <KnowGuestOrganHarvested.stages.someones_organ_harvested.label>комусь вилучено органи</KnowGuestOrganHarvested.stages.someones_organ_harvested.label>
+  <KnowGuestOrganHarvested.stages.someones_organ_harvested.description>Колонія вилучила частини тіла в гостя або полоненого. Це жахливо — розбирати когось на частини, коли в них немає вибору.</KnowGuestOrganHarvested.stages.someones_organ_harvested.description>
+  <KnowPrisonerSold.stages.prisoner_sold.label>полоненого продано</KnowPrisonerSold.stages.prisoner_sold.label>
+  <KnowPrisonerSold.stages.prisoner_sold.description>Ця колонія продала полоненого в рабство. Це тривожна думка.</KnowPrisonerSold.stages.prisoner_sold.description>
+  <MyOrganHarvested.stages.my_organ_harvested.label>у мене вилучено органи</MyOrganHarvested.stages.my_organ_harvested.label>
+  <MyOrganHarvested.stages.my_organ_harvested.description>Колонія вилучила в мене частини тіла! Вони розбирають мене, як старий двигун!</MyOrganHarvested.stages.my_organ_harvested.description>
+  <NewColonyHope.stages.initial_hope.label>початкова надія</NewColonyHope.stages.initial_hope.label>
+  <NewColonyHope.stages.initial_hope.description>Я звикаю до цього, але це все ще хвилююча нова ситуація. Сподіваюся, усе вийде...</NewColonyHope.stages.initial_hope.description>
+  <NewColonyOptimism.stages.initial_optimism.label>початковий оптимізм</NewColonyOptimism.stages.initial_optimism.label>
+  <NewColonyOptimism.stages.initial_optimism.description>Ситуація непроста, але я з нетерпінням чекаю заснування нового поселення.</NewColonyOptimism.stages.initial_optimism.description>
+  <Nuzzled.stages.nuzzled-0.label>притулився</Nuzzled.stages.nuzzled-0.label>
+  <Nuzzled.stages.nuzzled-0.description>Мила тварина потерлася об мене.</Nuzzled.stages.nuzzled-0.description>
+  <Nuzzled.stages.nuzzled-1.label>притулився</Nuzzled.stages.nuzzled-1.label>
+  <Nuzzled.stages.nuzzled-1.description>Це так мило, підбадьорливо й лагідно... Я відчуваю себе сповненим(-ою) і свіжим(-ою).</Nuzzled.stages.nuzzled-1.description>
+  <ObservedLayingCorpse.stages.observed_corpse.label>побачив труп</ObservedLayingCorpse.stages.observed_corpse.label>
+  <ObservedLayingCorpse.stages.observed_corpse.description>Я побачив(-ла) мертве тіло, що лежало на землі. Це було моторошно.</ObservedLayingCorpse.stages.observed_corpse.description>
+  <ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>побачив гнилий труп</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>
+  <ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>Я побачив(-ла) гнилий труп, що лежав на землі. Це було огидно.</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>
+  <OnDuty.stages.on_duty.label>на чергуванні</OnDuty.stages.on_duty.label>
+  <OnDuty.stages.on_duty.description>У мене є робота, яку треба зробити.</OnDuty.stages.on_duty.description>
+  <PrisonerBanishedToDie.stages.prisoner_banished_to_death.label>полоненого вигнано на смерть</PrisonerBanishedToDie.stages.prisoner_banished_to_death.label>
+  <PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>Ми вигнали полоненого так, що в них майже немає шансів вижити.</PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>
+  <PyroUsed.stages.used_flame_weapon.label>використав вогнеметну зброю</PyroUsed.stages.used_flame_weapon.label>
+  <PyroUsed.stages.used_flame_weapon.description>Пекучий жар зробить моїх ворогів прекрасними!</PyroUsed.stages.used_flame_weapon.description>
+  <ReleasedHealthyPrisoner.stages.prisoner_released.label>полоненого звільнено</ReleasedHealthyPrisoner.stages.prisoner_released.label>
+  <ReleasedHealthyPrisoner.stages.prisoner_released.description>Ми звільнили здорового полоненого. Приємно усвідомлювати, що ми добре ставимося навіть до полонених.</ReleasedHealthyPrisoner.stages.prisoner_released.description>
+  <Rescued.stages.rescued.label>врятовано</Rescued.stages.rescued.label>
+  <Rescued.stages.rescued.description>Мене врятували! Я вже майже думав(-ла), що мені кінець. Я такий(-а) вдячний(-а).</Rescued.stages.rescued.description>
+  <RescuedRelative.stages.rescued.label>врятовано {0}</RescuedRelative.stages.rescued.label>
+  <RescuedRelative.stages.rescued.description>Ми врятували одного з моїх родичів. Нарешті я можу зітхнути з полегшенням.</RescuedRelative.stages.rescued.description>
+  <SleepDisturbed.stages.disturbed_sleep.label>неспокійний сон</SleepDisturbed.stages.disturbed_sleep.label>
+  <SleepDisturbed.stages.disturbed_sleep.description>Мені завадили спати люди, що ходили поруч. Окрема кімната вирішила б це.</SleepDisturbed.stages.disturbed_sleep.description>
+  <SleptInCold.stages.slept_in_the_cold.label>спав у холоді</SleptInCold.stages.slept_in_the_cold.label>
+  <SleptInCold.stages.slept_in_the_cold.description>Мені довелося спати в холоді. Нам справді потрібні обігрівачі.</SleptInCold.stages.slept_in_the_cold.description>
+  <SleptInHeat.stages.slept_in_the_heat.label>спав у спеці</SleptInHeat.stages.slept_in_the_heat.label>
+  <SleptInHeat.stages.slept_in_the_heat.description>Мені довелося спати в нестерпній спеці. Невже не можна поставити кондиціонер?</SleptInHeat.stages.slept_in_the_heat.description>
+  <SleptOnGround.stages.slept_on_ground.label>спав на землі</SleptOnGround.stages.slept_on_ground.label>
+  <SleptOnGround.stages.slept_on_ground.description>Мені довелося спати на землі, як тварині.</SleptOnGround.stages.slept_on_ground.description>
+  <SleptOutside.stages.slept_outside.label>спав надворі</SleptOutside.stages.slept_outside.label>
+  <SleptOutside.stages.slept_outside.description>Мені довелося спати просто неба без жодного захисту від негоди.</SleptOutside.stages.slept_outside.description>
+  <SoakingWet.stages.soaking_wet.label>промоклий</SoakingWet.stages.soaking_wet.label>
+  <SoakingWet.stages.soaking_wet.description>Я промок(-ла) до нитки.</SoakingWet.stages.soaking_wet.description>
+  <TravelAnticipation.stages.eager_to_travel.label>прагне подорожувати</TravelAnticipation.stages.eager_to_travel.label>
+  <TravelAnticipation.stages.eager_to_travel.description>Я вже деякий час готую цей караван. З нетерпінням чекаю на майбутню подорож.</TravelAnticipation.stages.eager_to_travel.description>
+  <TravelAnticipation.stages.excited_to_travel.label>схвильований подорожжю</TravelAnticipation.stages.excited_to_travel.label>
+  <TravelAnticipation.stages.excited_to_travel.description>Стільки думок і приготувань вкладено в цю пригоду. Не можу дочекатися вирушати!</TravelAnticipation.stages.excited_to_travel.description>
+  <WasImprisoned.stages.was_imprisoned.label>був ув'язнений</WasImprisoned.stages.was_imprisoned.label>
+  <WasImprisoned.stages.was_imprisoned.description>Колонія тримала мене в тюрмі якийсь час, як тварину в клітці.</WasImprisoned.stages.was_imprisoned.description>
+  <WitnessedDeathAlly.stages.witnessed_allys_death.label>став свідком смерті союзника</WitnessedDeathAlly.stages.witnessed_allys_death.label>
+  <WitnessedDeathAlly.stages.witnessed_allys_death.description>Я бачив(-ла), як загинула одна з наших. Мить тому вони були живі, а наступної — мертві.</WitnessedDeathAlly.stages.witnessed_allys_death.description>
+  <WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>став свідком смерті з кровожерністю</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>
+  <WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.description>Я бачив(-ла), як хтось помер! Це було напружено!</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.description>
+  <WitnessedDeathFamily.stages.witnessed_family_members_death.label>став свідком смерті родича</WitnessedDeathFamily.stages.witnessed_family_members_death.label>
+  <WitnessedDeathFamily.stages.witnessed_family_members_death.description>Я бачив(-ла), як помер член моєї родини. Моя власна плоть і кров...</WitnessedDeathFamily.stages.witnessed_family_members_death.description>
+  <WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>став свідком смерті стороннього</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>
+  <WitnessedDeathNonAlly.stages.witnessed_outsiders_death.description>Я бачив(-ла), як хтось помер. Мить тому вони були живі, а наступної — мертві.</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.description>
+  <AteInImpressiveDiningRoom.stages.decent_dining_room.label>пристойна їдальня</AteInImpressiveDiningRoom.stages.decent_dining_room.label>
+  <AteInImpressiveDiningRoom.stages.decent_dining_room.description>Я їв(-ла) в пристойній їдальні.</AteInImpressiveDiningRoom.stages.decent_dining_room.description>
+  <AteInImpressiveDiningRoom.stages.slightly_impressive_dining_room.label>досить гарна їдальня</AteInImpressiveDiningRoom.stages.slightly_impressive_dining_room.label>
+  <AteInImpressiveDiningRoom.stages.slightly_impressive_dining_room.description>Я їв(-ла) в досить гарній їдальні.</AteInImpressiveDiningRoom.stages.slightly_impressive_dining_room.description>
+  <AteInImpressiveDiningRoom.stages.somewhat_impressive_dining_room.label>вражаюча їдальня</AteInImpressiveDiningRoom.stages.somewhat_impressive_dining_room.label>
+  <AteInImpressiveDiningRoom.stages.somewhat_impressive_dining_room.description>Я їв(-ла) у вражаючій їдальні.</AteInImpressiveDiningRoom.stages.somewhat_impressive_dining_room.description>
+  <AteInImpressiveDiningRoom.stages.very_impressive_dining_room.label>дуже вражаюча їдальня</AteInImpressiveDiningRoom.stages.very_impressive_dining_room.label>
+  <AteInImpressiveDiningRoom.stages.very_impressive_dining_room.description>Я їв(-ла) в дуже вражаючій їдальні.</AteInImpressiveDiningRoom.stages.very_impressive_dining_room.description>
+  <AteInImpressiveDiningRoom.stages.extremely_impressive_dining_room.label>надзвичайно вражаюча їдальня</AteInImpressiveDiningRoom.stages.extremely_impressive_dining_room.label>
+  <AteInImpressiveDiningRoom.stages.extremely_impressive_dining_room.description>Я їв(-ла) в надзвичайно вражаючій їдальні. Міг(-ла) б залишитися там назавжди.</AteInImpressiveDiningRoom.stages.extremely_impressive_dining_room.description>
+  <AteInImpressiveDiningRoom.stages.unbelievably_impressive_dining_room.label>неймовірно вражаюча їдальня</AteInImpressiveDiningRoom.stages.unbelievably_impressive_dining_room.label>
+  <AteInImpressiveDiningRoom.stages.unbelievably_impressive_dining_room.description>Я їв(-ла) в неймовірно вражаючій їдальні. Міг(-ла) б залишитися там назавжди.</AteInImpressiveDiningRoom.stages.unbelievably_impressive_dining_room.description>
+  <AteInImpressiveDiningRoom.stages.wondrously_impressive_dining_room.label>дивовижно вражаюча їдальня</AteInImpressiveDiningRoom.stages.wondrously_impressive_dining_room.label>
+  <AteInImpressiveDiningRoom.stages.wondrously_impressive_dining_room.description>Я їв(-ла) в чудовій їдальні. Міг(-ла) б залишитися там назавжди.</AteInImpressiveDiningRoom.stages.wondrously_impressive_dining_room.description>
+  <JoyActivityInImpressiveRecRoom.stages.decent_rec_room.label>пристойна кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.decent_rec_room.label>
+  <JoyActivityInImpressiveRecRoom.stages.decent_rec_room.description>Мені було весело в пристойній кімнаті відпочинку.</JoyActivityInImpressiveRecRoom.stages.decent_rec_room.description>
+  <JoyActivityInImpressiveRecRoom.stages.slightly_impressive_rec_room.label>досить гарна кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.slightly_impressive_rec_room.label>
+  <JoyActivityInImpressiveRecRoom.stages.slightly_impressive_rec_room.description>Мені було весело в гарній кімнаті відпочинку.</JoyActivityInImpressiveRecRoom.stages.slightly_impressive_rec_room.description>
+  <JoyActivityInImpressiveRecRoom.stages.somewhat_impressive_rec_room.label>вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.somewhat_impressive_rec_room.label>
+  <JoyActivityInImpressiveRecRoom.stages.somewhat_impressive_rec_room.description>Я чудово провів(-ла) час у вражаючій кімнаті відпочинку.</JoyActivityInImpressiveRecRoom.stages.somewhat_impressive_rec_room.description>
+  <JoyActivityInImpressiveRecRoom.stages.very_impressive_rec_room.label>дуже вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.very_impressive_rec_room.label>
+  <JoyActivityInImpressiveRecRoom.stages.very_impressive_rec_room.description>Я чудово провів(-ла) час у дуже вражаючій кімнаті відпочинку.</JoyActivityInImpressiveRecRoom.stages.very_impressive_rec_room.description>
+  <JoyActivityInImpressiveRecRoom.stages.extremely_impressive_rec_room.label>надзвичайно вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.extremely_impressive_rec_room.label>
+  <JoyActivityInImpressiveRecRoom.stages.extremely_impressive_rec_room.description>Я чудово провів(-ла) час у надзвичайно вражаючій кімнаті відпочинку. Міг(-ла) б залишитися там назавжди.</JoyActivityInImpressiveRecRoom.stages.extremely_impressive_rec_room.description>
+  <JoyActivityInImpressiveRecRoom.stages.unbelievably_impressive_rec_room.label>неймовірно вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.unbelievably_impressive_rec_room.label>
+  <JoyActivityInImpressiveRecRoom.stages.unbelievably_impressive_rec_room.description>Я чудово провів(-ла) час у неймовірно вражаючій кімнаті відпочинку. Міг(-ла) б залишитися там назавжди.</JoyActivityInImpressiveRecRoom.stages.unbelievably_impressive_rec_room.description>
+  <JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.label>дивовижно вражаюча кімната відпочинку</JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.label>
+  <JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.description>Я чудово провів(-ла) час у чудовій кімнаті відпочинку. Міг(-ла) б залишитися там назавжди.</JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.description>
+  <SleptInBarracks.stages.awful_barracks.label>жахлива казарма</SleptInBarracks.stages.awful_barracks.label>
+  <SleptInBarracks.stages.awful_barracks.description>Мені довелося спати в жахливій казармі. Це була не лише жахлива кімната, а ще й доводилося її з кимось ділити!</SleptInBarracks.stages.awful_barracks.description>
+  <SleptInBarracks.stages.dull_barracks.label>нудна казарма</SleptInBarracks.stages.dull_barracks.label>
+  <SleptInBarracks.stages.dull_barracks.description>Мені довелося спати в нудній казармі. І не лише це — ще й доводилося ділити її з іншими людьми.</SleptInBarracks.stages.dull_barracks.description>
+  <SleptInBarracks.stages.mediocre_barracks.label>посередня казарма</SleptInBarracks.stages.mediocre_barracks.label>
+  <SleptInBarracks.stages.mediocre_barracks.description>Мені довелося спати в посередній казармі з іншими людьми поруч. Мені це зовсім не подобається.</SleptInBarracks.stages.mediocre_barracks.description>
+  <SleptInBarracks.stages.decent_barracks.label>пристойна казарма</SleptInBarracks.stages.decent_barracks.label>
+  <SleptInBarracks.stages.decent_barracks.description>Я спав(-ла) в пристойній казармі, але мені зовсім не подобається ділити спальне місце.</SleptInBarracks.stages.decent_barracks.description>
+  <SleptInBarracks.stages.slightly_impressive_barracks.label>досить гарна казарма</SleptInBarracks.stages.slightly_impressive_barracks.label>
+  <SleptInBarracks.stages.slightly_impressive_barracks.description>Мені довелося спати в доволі гарній казармі. Але я зовсім не люблю ділити кімнату з іншими.</SleptInBarracks.stages.slightly_impressive_barracks.description>
+  <SleptInBarracks.stages.impressive_barracks.label>вражаюча казарма</SleptInBarracks.stages.impressive_barracks.label>
+  <SleptInBarracks.stages.impressive_barracks.description>Мені довелося спати у вражаючій казармі. Однак прикро, що довелося її ділити.</SleptInBarracks.stages.impressive_barracks.description>
+  <SleptInBarracks.stages.very_impressive_barracks.label>дуже вражаюча казарма</SleptInBarracks.stages.very_impressive_barracks.label>
+  <SleptInBarracks.stages.very_impressive_barracks.description>Я спав(-ла) в дуже вражаючій казармі. Мені навіть не шкода її ділити.</SleptInBarracks.stages.very_impressive_barracks.description>
+  <SleptInBarracks.stages.extremely_impressive_barracks.label>надзвичайно вражаюча казарма</SleptInBarracks.stages.extremely_impressive_barracks.label>
+  <SleptInBarracks.stages.extremely_impressive_barracks.description>Я спав(-ла) в надзвичайно вражаючій казармі. Мені навіть не шкода її ділити.</SleptInBarracks.stages.extremely_impressive_barracks.description>
+  <SleptInBarracks.stages.unbelievably_impressive_barracks.label>неймовірно вражаюча казарма</SleptInBarracks.stages.unbelievably_impressive_barracks.label>
+  <SleptInBarracks.stages.unbelievably_impressive_barracks.description>Казарма, у якій я спав(-ла), була настільки вражаючою, що мені навіть не шкода її ділити.</SleptInBarracks.stages.unbelievably_impressive_barracks.description>
+  <SleptInBarracks.stages.wondrously_impressive_barracks.label>дивовижно вражаюча казарма</SleptInBarracks.stages.wondrously_impressive_barracks.label>
+  <SleptInBarracks.stages.wondrously_impressive_barracks.description>Я спав(-ла) в казармі, яка була просто дивовижною. Навіть ділити такий простір мені приємно.</SleptInBarracks.stages.wondrously_impressive_barracks.description>
+  <SleptInBedroom.stages.awful_bedroom.label>жахлива спальня</SleptInBedroom.stages.awful_bedroom.label>
+  <SleptInBedroom.stages.awful_bedroom.description>Мені довелося спати в жахливій кімнаті.</SleptInBedroom.stages.awful_bedroom.description>
+  <SleptInBedroom.stages.mediocre_bedroom.label>посередня спальня</SleptInBedroom.stages.mediocre_bedroom.label>
+  <SleptInBedroom.stages.mediocre_bedroom.description>Я спав(-ла) в посередній спальні. Краще, ніж альтернатива.</SleptInBedroom.stages.mediocre_bedroom.description>
+  <SleptInBedroom.stages.decent_bedroom.label>пристойна спальня</SleptInBedroom.stages.decent_bedroom.label>
+  <SleptInBedroom.stages.decent_bedroom.description>Мені довелося спати в доволі пристойній спальні.</SleptInBedroom.stages.decent_bedroom.description>
+  <SleptInBedroom.stages.slightly_impressive_bedroom.label>досить гарна спальня</SleptInBedroom.stages.slightly_impressive_bedroom.label>
+  <SleptInBedroom.stages.slightly_impressive_bedroom.description>Мені довелося спати в досить гарній спальні. Мені подобається.</SleptInBedroom.stages.slightly_impressive_bedroom.description>
+  <SleptInBedroom.stages.impressive_bedroom.label>вражаюча спальня</SleptInBedroom.stages.impressive_bedroom.label>
+  <SleptInBedroom.stages.impressive_bedroom.description>Я спав(-ла) у вражаючій спальні. Це було чудово.</SleptInBedroom.stages.impressive_bedroom.description>
+  <SleptInBedroom.stages.very_impressive_bedroom.label>дуже вражаюча спальня</SleptInBedroom.stages.very_impressive_bedroom.label>
+  <SleptInBedroom.stages.very_impressive_bedroom.description>Я спав(-ла) в дуже вражаючій спальні. Я в захваті.</SleptInBedroom.stages.very_impressive_bedroom.description>
+  <SleptInBedroom.stages.extremely_impressive_bedroom.label>надзвичайно вражаюча спальня</SleptInBedroom.stages.extremely_impressive_bedroom.label>
+  <SleptInBedroom.stages.extremely_impressive_bedroom.description>Я спав(-ла) в надзвичайно вражаючій спальні. Це було чудово.</SleptInBedroom.stages.extremely_impressive_bedroom.description>
+  <SleptInBedroom.stages.unbelievably_impressive_bedroom.label>неймовірно вражаюча спальня</SleptInBedroom.stages.unbelievably_impressive_bedroom.label>
+  <SleptInBedroom.stages.unbelievably_impressive_bedroom.description>Я спав(-ла) в неймовірно вражаючій спальні. Це було справді приголомшливо.</SleptInBedroom.stages.unbelievably_impressive_bedroom.description>
+  <SleptInBedroom.stages.wondrously_impressive_bedroom.label>дивовижно вражаюча спальня</SleptInBedroom.stages.wondrously_impressive_bedroom.label>
+  <SleptInBedroom.stages.wondrously_impressive_bedroom.description>Я спав(-ла) в райській спальні. Це було дивовижно.</SleptInBedroom.stages.wondrously_impressive_bedroom.description>
+  <BotchedMySurgery.stages.botched_my_surgery.label>мені зіпсували операцію</BotchedMySurgery.stages.botched_my_surgery.label>
+  <BrokeUpWithMe.stages.broke_up_with_me.label>розірвали зі мною стосунки</BrokeUpWithMe.stages.broke_up_with_me.label>
+  <BrokeUpWithMeMood.stages.broken_up_with_by.label>{0} розірвав(-ла) зі мною стосунки</BrokeUpWithMeMood.stages.broken_up_with_by.label>
+  <BrokeUpWithMeMood.stages.broken_up_with_by.description>Мене щойно викинули, як мішок сміття.</BrokeUpWithMeMood.stages.broken_up_with_by.description>
+  <CheatedOnMe.stages.cheated_on_me.label>мені зрадили</CheatedOnMe.stages.cheated_on_me.label>
+  <CheatedOnMeMood.stages.cheated_on_by.label>мені зрадив(-ла) {0}</CheatedOnMeMood.stages.cheated_on_by.label>
+  <CheatedOnMeMood.stages.cheated_on_by.description>Як можна було мені зрадити!</CheatedOnMeMood.stages.cheated_on_by.description>
+  <Chitchat.stages.chitchat.label>балачки</Chitchat.stages.chitchat.label>
+  <CrashedTogether.stages.crashed_together.label>розбилися разом</CrashedTogether.stages.crashed_together.label>
+  <DeepTalk.stages.deep_talk.label>задушевна розмова</DeepTalk.stages.deep_talk.label>
+  <DivorcedMe.stages.divorced_me.label>розлучилися зі мною</DivorcedMe.stages.divorced_me.label>
+  <DivorcedMeMood.stages.divorced_by.label>{0} розлучився(-лася) зі мною</DivorcedMeMood.stages.divorced_by.label>
+  <DivorcedMeMood.stages.divorced_by.description>Ми взяли на себе зобов'язання, а вони просто розірвали їх.</DivorcedMeMood.stages.divorced_by.description>
+  <FailedRomanceAttemptOnMe.stages.failed_to_romance_me.label>невдала спроба залицяння до мене</FailedRomanceAttemptOnMe.stages.failed_to_romance_me.label>
+  <FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.label>довелося відшити {0}</FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.label>
+  <FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.description>Хтось, хто мені не подобається, намагався залицятися до мене.</FailedRomanceAttemptOnMeLowOpinionMood.stages.had_to_rebuff.description>
+  <ForcedMeToTakeDrugs.stages.forced_me_to_take_drugs.label>змусив(-ли) мене прийняти наркотики</ForcedMeToTakeDrugs.stages.forced_me_to_take_drugs.label>
+  <ForcedMeToTakeDrugsMood.stages.forced_to_take_drugs.label>змушений(-а) прийняти наркотики</ForcedMeToTakeDrugsMood.stages.forced_to_take_drugs.label>
+  <ForcedMeToTakeDrugsMood.stages.forced_to_take_drugs.description>Я непитущий(-а); я ніколи за власним вибором не приймав(-ла) б наркотиків. Але мене змусили! Я відчуваю себе брудним(-ою).</ForcedMeToTakeDrugsMood.stages.forced_to_take_drugs.description>
+  <ForcedMeToTakeLuciferium.stages.forced_me_to_take_luciferium.label>змусив(-ли) мене прийняти люциферій</ForcedMeToTakeLuciferium.stages.forced_me_to_take_luciferium.label>
+  <ForcedMeToTakeLuciferiumMood.stages.forced_to_take_luciferium.label>змушений(-а) прийняти люциферій</ForcedMeToTakeLuciferiumMood.stages.forced_to_take_luciferium.label>
+  <ForcedMeToTakeLuciferiumMood.stages.forced_to_take_luciferium.description>Я пурист тіла; я ніколи за власним вибором не приймав(-ла) б люциферію. Але мене змусили! Я відчуваю себе брудним(-ою).</ForcedMeToTakeLuciferiumMood.stages.forced_to_take_luciferium.description>
+  <GotSomeLovin.stages.got_some_lovin.label>отримав(-ла) порцію ласки</GotSomeLovin.stages.got_some_lovin.label>
+  <GotSomeLovin.stages.got_some_lovin.description>Немає нічого кращого за качання в ліжку, щоб підняти настрій.</GotSomeLovin.stages.got_some_lovin.description>
+  <HadAngeringFight.stages.angering_fight.label>сварка, що злить</HadAngeringFight.stages.angering_fight.label>
+  <HadCatharticFight.stages.cathartic_fight.label>катарсична сварка</HadCatharticFight.stages.cathartic_fight.label>
+  <HarmedMe.stages.harmed_me.label>завдав(-ла) мені шкоди</HarmedMe.stages.harmed_me.label>
+  <HoneymoonPhase.stages.honeymoon_phase.label>фаза медового місяця</HoneymoonPhase.stages.honeymoon_phase.label>
+  <Insulted.stages.insulted.label>образливо</Insulted.stages.insulted.label>
+  <InsultedMood.stages.insulted.label>образливо</InsultedMood.stages.insulted.label>
+  <InsultedMood.stages.insulted.description>Мене прямо образили! Яка огидна людина!</InsultedMood.stages.insulted.description>
+  <IRejectedTheirProposal.stages.I_rejected_their_proposal.label>я відхилив(-ла) їхню пропозицію</IRejectedTheirProposal.stages.I_rejected_their_proposal.label>
+  <KilledMyBondedAnimal.stages.killed_my_bonded_animal.label>убив(-ла) мою улюблену тварину</KilledMyBondedAnimal.stages.killed_my_bonded_animal.label>
+  <KilledMyBrother.stages.killed_my_brother.label>убив(-ла) мого брата</KilledMyBrother.stages.killed_my_brother.label>
+  <KilledMyDaughter.stages.killed_my_daughter.label>убив(-ла) мою дочку</KilledMyDaughter.stages.killed_my_daughter.label>
+  <KilledMyFather.stages.killed_my_father.label>убив(-ла) мого батька</KilledMyFather.stages.killed_my_father.label>
+  <KilledMyFiance.stages.killed_my_fiance.label>убив(-ла) мого нареченого</KilledMyFiance.stages.killed_my_fiance.label>
+  <KilledMyFriend.stages.killed_my_friend.label>убив(-ла) мого друга</KilledMyFriend.stages.killed_my_friend.label>
+  <KilledMyKin.stages.killed_my_kin.label>убив(-ла) мого родича</KilledMyKin.stages.killed_my_kin.label>
+  <KilledMyLover.stages.killed_my_lover.label>убив(-ла) мого(-у) коханого(-у)</KilledMyLover.stages.killed_my_lover.label>
+  <KilledMyMother.stages.killed_my_mother.label>убив(-ла) мою матір</KilledMyMother.stages.killed_my_mother.label>
+  <KilledMyRival.stages.killed_my_rival.label>убив(-ла) мого суперника</KilledMyRival.stages.killed_my_rival.label>
+  <KilledMySister.stages.killed_my_sister.label>убив(-ла) мою сестру</KilledMySister.stages.killed_my_sister.label>
+  <KilledMySon.stages.killed_my_son.label>убив(-ла) мого сина</KilledMySon.stages.killed_my_son.label>
+  <KilledMySpouse.stages.killed_my_spouse.label>убив(-ла) чоловіка або дружину</KilledMySpouse.stages.killed_my_spouse.label>
+  <KindWords.stages.kind_words.label>добрі слова</KindWords.stages.kind_words.label>
+  <KindWordsMood.stages.kind_words.label>добрі слова</KindWordsMood.stages.kind_words.label>
+  <KindWordsMood.stages.kind_words.description>Мені сказали добрі слова! Яка приємна людина!</KindWordsMood.stages.kind_words.description>
+  <RapportBuilt.stages.rapport_built.label>встановлено взаєморозуміння</RapportBuilt.stages.rapport_built.label>
+  <RebuffedMyRomanceAttempt.stages.rebuffed_me.label>відшив(-ла) мене</RebuffedMyRomanceAttempt.stages.rebuffed_me.label>
+  <RebuffedMyRomanceAttemptMood.stages.rebuffed_by.label>{0} відшив(-ла) мене</RebuffedMyRomanceAttemptMood.stages.rebuffed_by.label>
+  <RebuffedMyRomanceAttemptMood.stages.rebuffed_by.description>Я намагався(-лася) зав'язати роман, але отримав(-ла) холодну відмову. Прикро.</RebuffedMyRomanceAttemptMood.stages.rebuffed_by.description>
+  <RecruitedMe.stages.recruited_me.label>завербував(-ла) мене</RecruitedMe.stages.recruited_me.label>
+  <RejectedMyProposal.stages.rejected_my_proposal.label>відхилив(-ла) мою пропозицію</RejectedMyProposal.stages.rejected_my_proposal.label>
+  <RejectedMyProposalMood.stages.my_proposal_was_rejected_by.label>{0} відхилив(-ла) мою пропозицію</RejectedMyProposalMood.stages.my_proposal_was_rejected_by.label>
+  <RejectedMyProposalMood.stages.my_proposal_was_rejected_by.description>Я думав(-ла), що ми мали одружитися. Але мене просто відшили.</RejectedMyProposalMood.stages.my_proposal_was_rejected_by.description>
+  <RescuedMe.stages.rescued_me.label>врятував(-ла) мене</RescuedMe.stages.rescued_me.label>
+  <RescuedMeByOfferingHelp.stages.rescued_me.label>врятував(-ла) мене</RescuedMeByOfferingHelp.stages.rescued_me.label>
+  <RescuedMeByOfferingHelp.stages.rescued_me.description>Мене врятував(-ла) хтось! Я вже майже думав(-ла), що мені кінець. Я такий(-а) вдячний(-а).</RescuedMeByOfferingHelp.stages.rescued_me.description>
+  <Slighted.stages.slighted.label>зневажений(-а)</Slighted.stages.slighted.label>
+  <SoldMyBondedAnimal.stages.bonded_animal_given_away.label>улюблену тварину віддали</SoldMyBondedAnimal.stages.bonded_animal_given_away.label>
+  <SoldMyBondedAnimal.stages.bonded_animal_given_away.description>Мою особливу улюблену тварину віддали!</SoldMyBondedAnimal.stages.bonded_animal_given_away.description>
+  <SoldMyBondedAnimal.stages.bonded_animal_given_away.labelSocial>віддав(-ла) мою улюблену тварину</SoldMyBondedAnimal.stages.bonded_animal_given_away.labelSocial>
+  <SoldMyBondedAnimalMood.stages.bonded_animal_given_away.label>улюблену тварину віддали</SoldMyBondedAnimalMood.stages.bonded_animal_given_away.label>
+  <SoldMyBondedAnimalMood.stages.bonded_animal_given_away.description>Мою особливу улюблену тварину віддали!</SoldMyBondedAnimalMood.stages.bonded_animal_given_away.description>
+  <SoldMyBondedAnimalMood.stages.bonded_animal_given_away.labelSocial>віддав(-ла) мою улюблену тварину</SoldMyBondedAnimalMood.stages.bonded_animal_given_away.labelSocial>
+  <SoldMyLovedOne.stages.loved_one_sold.label>кохану людину продано</SoldMyLovedOne.stages.loved_one_sold.label>
+  <SoldMyLovedOne.stages.loved_one_sold.description>Когось, кого я люблю, продали торговцю, як шматок м'яса!</SoldMyLovedOne.stages.loved_one_sold.description>
+  <SoldMyLovedOne.stages.loved_one_sold.labelSocial>продав(-ла) мою кохану людину</SoldMyLovedOne.stages.loved_one_sold.labelSocial>
+  <ArtifactMoodBoost.stages.strange_feeling.label>дивне відчуття</ArtifactMoodBoost.stages.strange_feeling.label>
+  <ArtifactMoodBoost.stages.strange_feeling.description>Я почуваюся дивно, але водночас дуже розслаблено.</ArtifactMoodBoost.stages.strange_feeling.description>
+  <ApparelDamaged.stages.ratty_apparel.label>пошарпаний одяг</ApparelDamaged.stages.ratty_apparel.label>
+  <ApparelDamaged.stages.ratty_apparel.description>Дірки в моєму одязі дратівливо великі. Невже не можна отримати щось нове?</ApparelDamaged.stages.ratty_apparel.description>
+  <ApparelDamaged.stages.tattered_apparel.label>обірваний одяг</ApparelDamaged.stages.tattered_apparel.label>
+  <ApparelDamaged.stages.tattered_apparel.description>Ця річ, здається, ось-ось розвалиться. Невже не можна носити щось, що не належить смітнику?</ApparelDamaged.stages.tattered_apparel.description>
+  <DeadMansApparel.stages.tainted.label>заплямований {0}</DeadMansApparel.stages.tainted.label>
+  <DeadMansApparel.stages.tainted.description>Я ношу одяг, у якому хтось помер. Це мене моторошно й гидливо.</DeadMansApparel.stages.tainted.description>
+  <DeadMansApparel.stages.tainted_1.label>заплямований {0} (+1)</DeadMansApparel.stages.tainted_1.label>
+  <DeadMansApparel.stages.tainted_1.description>Я ношу два предмети одягу, у яких хтось помер. Це мене моторошно й гидливо.</DeadMansApparel.stages.tainted_1.description>
+  <DeadMansApparel.stages.tainted_2.label>заплямований {0} (+2)</DeadMansApparel.stages.tainted_2.label>
+  <DeadMansApparel.stages.tainted_2.description>Я ношу три предмети одягу, у яких хтось помер. Це мене моторошно й гидливо.</DeadMansApparel.stages.tainted_2.description>
+  <DeadMansApparel.stages.tainted_etc.label>заплямований {0} тощо</DeadMansApparel.stages.tainted_etc.label>
+  <DeadMansApparel.stages.tainted_etc.description>Я ношу чотири або більше предметів одягу, у яких хтось помер. Це мене моторошно й гидливо.</DeadMansApparel.stages.tainted_etc.description>
+  <EnvironmentCold.stages.chilly.label>прохолодно</EnvironmentCold.stages.chilly.label>
+  <EnvironmentCold.stages.chilly.description>Мені неприємно холодно.</EnvironmentCold.stages.chilly.description>
+  <EnvironmentCold.stages.cold.label>холодно</EnvironmentCold.stages.cold.label>
+  <EnvironmentCold.stages.cold.description>Мені так холодно, я тремчу.</EnvironmentCold.stages.cold.description>
+  <EnvironmentCold.stages.numbing_cold.label>пробирає холод</EnvironmentCold.stages.numbing_cold.label>
+  <EnvironmentCold.stages.numbing_cold.description>Я не можу перестати тремтіти. Зуби цокотять. Я думаю лише про те, як зігрітися.</EnvironmentCold.stages.numbing_cold.description>
+  <EnvironmentCold.stages.absolutely_freezing.label>лютий холод</EnvironmentCold.stages.absolutely_freezing.label>
+  <EnvironmentCold.stages.absolutely_freezing.description>Зуби цокотять так, що я ледве можу говорити. Пальці на ногах заніміли. Мені треба зігрітися.</EnvironmentCold.stages.absolutely_freezing.description>
+  <EnvironmentDark.stages.darkness.label>темрява</EnvironmentDark.stages.darkness.label>
+  <EnvironmentDark.stages.darkness.description>Я вже деякий час у темряві. Мені це не подобається.</EnvironmentDark.stages.darkness.description>
+  <EnvironmentHot.stages.sweaty.label>пітко</EnvironmentHot.stages.sweaty.label>
+  <EnvironmentHot.stages.sweaty.description>Тут надто спекотно. Я пітнію.</EnvironmentHot.stages.sweaty.description>
+  <EnvironmentHot.stages.hot.label>спекотно</EnvironmentHot.stages.hot.label>
+  <EnvironmentHot.stages.hot.description>Тут надто спекотно. Якби ж могти ковтнути прохолодного повітря...</EnvironmentHot.stages.hot.description>
+  <EnvironmentHot.stages.sweltering_hot.label>задушлива спека</EnvironmentHot.stages.sweltering_hot.label>
+  <EnvironmentHot.stages.sweltering_hot.description>Я відчуваю себе в печі! Не впевнений(-а), скільки ще витримаю.</EnvironmentHot.stages.sweltering_hot.description>
+  <EnvironmentHot.stages.blistering_hot.label>пекельна спека</EnvironmentHot.stages.blistering_hot.label>
+  <EnvironmentHot.stages.blistering_hot.description>Це місце палає жаром. Здається, я можу померти від цієї спеки!</EnvironmentHot.stages.blistering_hot.description>
+  <HumanLeatherApparelHappy.stages.human_leather.label>шкіра людини {0}</HumanLeatherApparelHappy.stages.human_leather.label>
+  <HumanLeatherApparelHappy.stages.human_leather.description>Мені приємно носити страждання інших.</HumanLeatherApparelHappy.stages.human_leather.description>
+  <HumanLeatherApparelHappy.stages.human_leather_1.label>шкіра людини {0} (+1)</HumanLeatherApparelHappy.stages.human_leather_1.label>
+  <HumanLeatherApparelHappy.stages.human_leather_1.description>Це їх налякає. Усі дізнаються про мою силу.</HumanLeatherApparelHappy.stages.human_leather_1.description>
+  <HumanLeatherApparelHappy.stages.human_leather_2.label>шкіра людини {0} (+2)</HumanLeatherApparelHappy.stages.human_leather_2.label>
+  <HumanLeatherApparelHappy.stages.human_leather_2.description>Обличчя на моєму одязі не всміхаються, але вони роблять щасливим *мене*.</HumanLeatherApparelHappy.stages.human_leather_2.description>
+  <HumanLeatherApparelHappy.stages.human_leather_etc.label>шкіра людини {0} тощо</HumanLeatherApparelHappy.stages.human_leather_etc.label>
+  <HumanLeatherApparelHappy.stages.human_leather_etc.description>Плоть! Ця плоть свідчить про мій тріумф!</HumanLeatherApparelHappy.stages.human_leather_etc.description>
+  <HumanLeatherApparelSad.stages.human_leather.label>шкіра людини {0}</HumanLeatherApparelSad.stages.human_leather.label>
+  <HumanLeatherApparelSad.stages.human_leather.description>Носити частини чийогось тіла... моторошно.</HumanLeatherApparelSad.stages.human_leather.description>
+  <HumanLeatherApparelSad.stages.human_leather_1.label>шкіра людини {0} (+1)</HumanLeatherApparelSad.stages.human_leather_1.label>
+  <HumanLeatherApparelSad.stages.human_leather_1.description>Я вдягнений(-а), як божевільний(-а).</HumanLeatherApparelSad.stages.human_leather_1.description>
+  <HumanLeatherApparelSad.stages.human_leather_2.label>шкіра людини {0} (+2)</HumanLeatherApparelSad.stages.human_leather_2.label>
+</LanguageData>
