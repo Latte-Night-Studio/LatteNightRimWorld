@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Beer.label>пиво</Beer.label>
+  <Beer.description>Перший напій, крім води, який коли-небудь вживало людство. Пиво може бути смачним, але його головний ефект — сп'яніння. Надмірне вживання може призвести до алкогольних провалів у пам'яті, а з часом — до залежності.</Beer.description>
+  <Beer.ingestible.ingestCommandString>Випити {0}</Beer.ingestible.ingestCommandString>
+  <Beer.ingestible.ingestReportString>П'є {0}.</Beer.ingestible.ingestReportString>
+  <Beer.tools.bottle.label>пляшка</Beer.tools.bottle.label>
+  <Beer.tools.neck.label>шийка</Beer.tools.neck.label>
+  <Wort.label>сусло</Wort.label>
+  <Wort.description>Незброджене пиво. Ця речовина має забродити в бродильній бочці, перш ніж стати питним пивом.</Wort.description>
+  <Ambrosia.label>амброзія</Ambrosia.label>
+  <Ambrosia.description>М'який, рідкісний плід. Амброзія смакує чудово й створює тонкий хімічний підйом настрою. Однак, якщо їсти її надто часто, може виникнути легка залежність.</Ambrosia.description>
+  <Apparel_ShieldBelt.label>пояс-щит</Apparel_ShieldBelt.label>
+  <Apparel_ShieldBelt.description>Пристрій відштовхування снарядів. Він намагатиметься зупинити снаряди чи осколки, що летять у вас, але нічого не робить проти ближніх атак чи жару. Він не дає власнику стріляти назовні й миттєво вимикається від ЕМІ.</Apparel_ShieldBelt.description>
+  <Apparel_AdvancedHelmet.label>флак-шолом</Apparel_AdvancedHelmet.label>
+  <Apparel_AdvancedHelmet.description>Легкий бойовий шолом зі складною конструкцією, посилений пласталлю. Не ефективний проти тупої зброї.</Apparel_AdvancedHelmet.description>
+  <Apparel_ArmorHelmetRecon.label>розвідувальний шолом</Apparel_ArmorHelmetRecon.label>
+  <Apparel_ArmorHelmetRecon.description>Високотехнологічний броньований шолом із вбудованим комп'ютером стану й захисною пластиною з плетеної пласталі.\n\nТаку броню часто використовують імперські розвідувальні війська або поліцейські сили сяйносвітів.</Apparel_ArmorHelmetRecon.description>
+  <Apparel_BowlerHat.label>котелок</Apparel_BowlerHat.label>
+  <Apparel_BowlerHat.description>Гарний капелюх, що натякає на дещо міський, грошолюбний стиль. Покращує соціальний вплив.</Apparel_BowlerHat.description>
+  <Apparel_ClothMask.label>маска для обличчя</Apparel_ClothMask.label>
+  <Apparel_ClothMask.description>Шматок тканини, що закриває рот і ніс власника кількома шарами текстилю. Вона напрочуд ефективно зменшує вплив навколишніх токсинів.</Apparel_ClothMask.description>
+  <Apparel_CowboyHat.label>ковбойський капелюх</Apparel_CowboyHat.label>
+  <Apparel_CowboyHat.description>Стильний і водночас міцний, цей капелюх захищає від сонця й дощу — і додає будь-кому, хто його носить, трохи шарму. Це найважливіша частина традиційного західного вбрання.</Apparel_CowboyHat.description>
+  <Apparel_HatHood.label>каптур</Apparel_HatHood.label>
+  <Apparel_HatHood.description>Звисаючий каптур, що закриває голову й вуха.</Apparel_HatHood.description>
+  <Apparel_PowerArmorHelmet.label>морпіхівський шолом</Apparel_PowerArmorHelmet.label>
+  <Apparel_PowerArmorHelmet.description>Шолом морпіхівської броні з вбудованим комп'ютером стану й шаруватими пластинами з плетеної пласталі.\n\nТаку броню часто використовують космічні піхотинці швидких рейдів.</Apparel_PowerArmorHelmet.description>
+  <Apparel_PsychicFoilHelmet.label>шолом із психічної фольги</Apparel_PsychicFoilHelmet.label>
+  <Apparel_PsychicFoilHelmet.description>Тонкий шолом із тонко налаштованими листами психічно поглинальної фольги. Зменшує вплив психічних хвиль.</Apparel_PsychicFoilHelmet.description>
+  <Apparel_SimpleHelmet.label>простий шолом</Apparel_SimpleHelmet.label>
+  <Apparel_SimpleHelmet.description>Простий шолом, що дає помірний захист від ріжучих атак. Не ефективний проти тупої зброї.</Apparel_SimpleHelmet.description>
+  <Apparel_TribalHeaddress.label>племінний головний убір</Apparel_TribalHeaddress.label>
+  <Apparel_TribalHeaddress.description>Елегантне традиційне вбрання, часто з релігійним значенням. Покращує соціальний вплив.</Apparel_TribalHeaddress.description>
+  <Apparel_Tuque.label>в'язана шапка</Apparel_Tuque.label>
+  <Apparel_Tuque.description>М'яка товста шапка. Чудово зберігає тепло взимку.</Apparel_Tuque.description>
+  <Apparel_WarMask.label>бойова маска</Apparel_WarMask.label>
+  <Apparel_WarMask.description>Мистецьки моторошна бойова маска. Вона приховує обличчя власника й додає йому впевненості.</Apparel_WarMask.description>
+  <Apparel_WarVeil.label>вуаль</Apparel_WarVeil.label>
+  <Apparel_WarVeil.description>Шматок тканини, що закриває обличчя власника.</Apparel_WarVeil.description>
+  <Apparel_FirefoampopPack.label>ранець із піногасником</Apparel_FirefoampopPack.label>
+  <Apparel_FirefoampopPack.description>Службовий ранець для пожежників. Коли його активувати, вивільняється хвиля вогнегасної піни, що вкриває широке коло довкола власника.</Apparel_FirefoampopPack.description>
+  <Apparel_FirefoampopPack.comps.CompApparelReloadable.chargeNoun>піна</Apparel_FirefoampopPack.comps.CompApparelReloadable.chargeNoun>
+  <Apparel_FirefoampopPack.comps.CompApparelReloadable.cooldownGerund>на перезарядці</Apparel_FirefoampopPack.comps.CompApparelReloadable.cooldownGerund>
+  <Apparel_FirefoampopPack.verbs.pop_firefoam.label>розпорошити піну</Apparel_FirefoampopPack.verbs.pop_firefoam.label>
+  <Apparel_SmokepopBelt.label>ранець із димовою завісою</Apparel_SmokepopBelt.label>
+  <Apparel_SmokepopBelt.description>Захисна димова завіса. Коли активовано, випускає хмару диму, що затуляє ворожі постріли й не дає турелям захопити ціль.</Apparel_SmokepopBelt.description>
+  <Apparel_SmokepopBelt.comps.CompApparelReloadable.chargeNoun>димова завіса</Apparel_SmokepopBelt.comps.CompApparelReloadable.chargeNoun>
+  <Apparel_SmokepopBelt.comps.CompApparelReloadable.cooldownGerund>на перезарядці</Apparel_SmokepopBelt.comps.CompApparelReloadable.cooldownGerund>
+  <Apparel_SmokepopBelt.verbs.pop_smoke.label>пустити дим</Apparel_SmokepopBelt.verbs.pop_smoke.label>
+  <Apparel_PsychicInsanityLance.label>спис психічного безуму</Apparel_PsychicInsanityLance.label>
+  <Apparel_PsychicInsanityLance.description>Психічний ефектор обмеженого використання. Він переповнює розум цілі моторошними спотвореннями сприйняття, доводячи її до божевільного стану. Є ризик ушкодження мозку. Він має велику дальність, але потребує прямої видимості.</Apparel_PsychicInsanityLance.description>
+  <Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>заряд</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>
+  <Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>на перезарядці</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>
+  <Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.label>спис психічного безуму</Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.label>
+  <Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.invalidTargetPawn>імунітет до психічного безуму</Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.invalidTargetPawn>
+  <Apparel_PsychicShockLance.label>спис психічного шоку</Apparel_PsychicShockLance.label>
+  <Apparel_PsychicShockLance.description>Психічний ефектор обмеженого використання. Він вражає розум цілі хаотичними образами, блокуючи зв'язне сприйняття й занурюючи її в стан психічного шоку. Є ризик ушкодження мозку. Він має велику дальність, але потребує прямої видимості.</Apparel_PsychicShockLance.description>
+  <Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>заряд</Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>
+  <Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>на перезарядці</Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>
+  <Apparel_PsychicShockLance.verbs.psychic_shock_lance.label>спис психічного шоку</Apparel_PsychicShockLance.verbs.psychic_shock_lance.label>
+  <Apparel_PsychicShockLance.verbs.psychic_shock_lance.invalidTargetPawn>імунітет до психічного шоку</Apparel_PsychicShockLance.verbs.psychic_shock_lance.invalidTargetPawn>
+  <Apparel_ArmorRecon.label>розвідувальна броня</Apparel_ArmorRecon.label>
+  <Apparel_ArmorRecon.description>Комплект легкої частково енергоживленої броні, призначений для швидкого руху. Легкі пластини з плетеної пласталі блокують атаки без шкоди для рухливості, а нейромеметичні асистори в нижній частині тіла дозволяють людині носити цю броню й легко рухатися.\n\nТаку броню часто використовують імперські розвідувальні війська та поліцейські сили сяйносвітів.</Apparel_ArmorRecon.description>
+  <Apparel_BasicShirt.label>футболка</Apparel_BasicShirt.label>
+  <Apparel_BasicShirt.description>Проста футболка.</Apparel_BasicShirt.description>
+  <Apparel_Cape.label>плащ</Apparel_Cape.label>
+  <Apparel_Cape.description>Довгий плащ елегантного крою. Він звисає з одного боку торса.</Apparel_Cape.description>
+  <Apparel_CollarShirt.label>сорочка на ґудзиках</Apparel_CollarShirt.label>
+  <Apparel_CollarShirt.description>Гарна сорочка з коміром і ґудзиками.</Apparel_CollarShirt.description>
+  <Apparel_Duster.label>пильовик</Apparel_Duster.label>
+  <Apparel_Duster.description>Довгий плащ-пильовик, що захищає від сонця й пилу на вулиці.</Apparel_Duster.description>
+  <Apparel_FlakJacket.label>флак-куртка</Apparel_FlakJacket.label>
+  <Apparel_FlakJacket.description>Міцна ткана куртка з вшитими бронепластинами. Хоча вона не така добра, як суцільна броня, вона дає ефективний захист від різних атак, залишаючись доволі зручною.</Apparel_FlakJacket.description>
+  <Apparel_FlakPants.label>флак-штани</Apparel_FlakPants.label>
+  <Apparel_FlakPants.description>Штани з вшитими бронепластинами. Хоча вони не такі добрі, як суцільна броня, вони дають ефективний захист від різних атак, залишаючись доволі зручними.</Apparel_FlakPants.description>
+  <Apparel_FlakVest.label>флак-жилет</Apparel_FlakVest.label>
+  <Apparel_FlakVest.description>Жилет із бронепластинами, вставленими спереду й ззаду. Він досить ефективно відбиває постріли й удари ножем у груди, але не захищає кінцівки.</Apparel_FlakVest.description>
+  <Apparel_Jacket.label>куртка</Apparel_Jacket.label>
+  <Apparel_Jacket.description>Міцна куртка, що захищає від подряпин і синців і зберігає тепло в прохолодну погоду.</Apparel_Jacket.description>
+  <Apparel_Pants.label>штани</Apparel_Pants.label>
+  <Apparel_Pants.description>Прості штани.</Apparel_Pants.description>
+  <Apparel_Parka.label>парка</Apparel_Parka.label>
+  <Apparel_Parka.description>Парка, щоб зігрітися навіть у найхолоднішу погоду.</Apparel_Parka.description>
+  <Apparel_PlateArmor.label>пластинчаста броня</Apparel_PlateArmor.label>
+  <Apparel_PlateArmor.description>Перекривні суцільні бронепластини, що вкривають усе тіло від шиї до ніг.</Apparel_PlateArmor.description>
+  <Apparel_PowerArmor.label>морпіхівська броня</Apparel_PowerArmor.label>
+  <Apparel_PowerArmor.description>Комплект енергоживленої броні. Шаруваті пластини з плетеної пласталі дуже ефективно зупиняють атаки, маючи мало вразливих суглобів. Нейромеметичні асистори дозволяють людині носити цю броню й легко рухатися.\n\nТаку броню часто використовують космічні піхотинці швидких рейдів.</Apparel_PowerArmor.description>
+  <Apparel_Robe.label>мантія</Apparel_Robe.label>
+  <Apparel_Robe.description>Довга вільна мантія без каптура.</Apparel_Robe.description>
+  <Apparel_TribalA.label>племінний одяг</Apparel_TribalA.label>
+  <Apparel_TribalA.description>Одяг на все тіло, виготовлений неолітичними знаряддями. Хоча він може виглядати примітивно, він ефективно зберігає тепло власника.</Apparel_TribalA.description>
+  <Novel.label>роман</Novel.label>
+  <Novel.description>Книжка, що містить вигадані або правдиві історії для задоволення й повчання читача.</Novel.description>
+  <Schematic.label>схема</Schematic.label>
+  <Schematic.description>Книжка, що описує технологію та методи її використання. Читання схем може допомогти відкрити нові технології.</Schematic.description>
+  <TextBook.label>підручник</TextBook.label>
+  <TextBook.description>Книжка, зосереджена на вивченні навичок.</TextBook.description>
+  <MeleeWeapon_BreachAxe.label>проломна сокира</MeleeWeapon_BreachAxe.label>
+  <MeleeWeapon_BreachAxe.description>Комбінований клинок і голова інструменту на міцному держаку. Хоча вона трохи менш ефективна за іншу зброю проти людей, вона чудово руйнує стіни, двері та інші споруди завдяки вбудованій голові інструменту.</MeleeWeapon_BreachAxe.description>
+  <MeleeWeapon_BreachAxe.tools.handle.label>держак</MeleeWeapon_BreachAxe.tools.handle.label>
+  <MeleeWeapon_BreachAxe.tools.head.label>голова</MeleeWeapon_BreachAxe.tools.head.label>
+  <AncientConcreteBarrier.label>стародавній бетонний бар'єр</AncientConcreteBarrier.label>
+  <AncientConcreteBarrier.description>Елемент організації дорожнього руху з давніх часів.</AncientConcreteBarrier.description>
+  <AncientLamppost.label>стародавній ліхтарний стовп</AncientLamppost.label>
+  <AncientLamppost.description>Вуличне освітлення з давніх часів. Більше не працює.</AncientLamppost.description>
+  <Urn.label>урна</Urn.label>
+  <Urn.description>Декоративна посудина в давньому стилі.</Urn.description>
+  <AncientCryptosleepPod.label>стародавня кріокапсула</AncientCryptosleepPod.label>
+  <AncientCryptosleepPod.description>Одноразова капсула для збереження однієї людини в стані призупиненої життєдіяльності. На відміну від капсул кріосну, кріокапсули можна використати лише один раз.</AncientCryptosleepPod.description>
+  <AncientFuelNode.label>стародавній нестабільний паливний вузол</AncientFuelNode.label>
+  <AncientFuelNode.description>Стародавній нестабільний паливний вузол, що колись використовувався для заряджання машин паливом. З роками він став нестабільним через відсутність обслуговування.</AncientFuelNode.description>
+  <AncientHermeticCrate.label>герметичний ящик</AncientHermeticCrate.label>
+  <AncientHermeticCrate.description>Автономний герметично закритий ящик для збереження цінних речей. Вони можуть довго зберігати свій вміст.</AncientHermeticCrate.description>
+  <AncientBarrel.label>стародавня бочка</AncientBarrel.label>
+  <AncientBarrel.description>Стародавня зламана бочка, що, схоже, колись містила якісь відходи. Тепер у ній лише розмазаний засохлий осад.</AncientBarrel.description>
+  <AncientBasicRecharger.label>стародавній базовий зарядний пристрій</AncientBasicRecharger.label>
+  <AncientBasicRecharger.description>Стародавній базовий зарядний пристрій. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientBasicRecharger.description>
+  <AncientBed.label>стародавнє ліжко</AncientBed.label>
+  <AncientBed.description>Старий згнилий матрац на іржавому каркасі. Хоча він незручний, ним ще можна користуватися, але він надто занедбаний, щоб його відремонтувати.</AncientBed.description>
+  <AncientCrate.label>стародавній ящик</AncientCrate.label>
+  <AncientCrate.description>Стародавній зламаний ящик. Усі цінності, що колись у ньому були, зіпсувалися до непотрібності.</AncientCrate.description>
+  <AncientDisplayBank.label>стародавній блок дисплеїв</AncientDisplayBank.label>
+  <AncientDisplayBank.description>Стародавній комп'ютерний інтерфейс. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientDisplayBank.description>
+  <AncientEquipmentBlocks.label>стародавні блоки обладнання</AncientEquipmentBlocks.label>
+  <AncientEquipmentBlocks.description>Колекція стародавніх блоків обладнання невідомої функції. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientEquipmentBlocks.description>
+  <AncientGenerator.label>стародавній генератор</AncientGenerator.label>
+  <AncientGenerator.description>Стародавній електричний генератор. Його придатні частини давно розбили чи розікрали, а решта заіржавіла до непотрібності.</AncientGenerator.description>
+  <AncientKitchenSink.label>стародавня кухонна мийка</AncientKitchenSink.label>
+  <AncientKitchenSink.description>Стародавня кухонна мийка з якогось неметалевого волокнистого листового матеріалу. Вона сильно зруйнована, і з неї нічого не врятувати.\n\nЯк вона тут опинилася — це, мабуть, довга історія.</AncientKitchenSink.description>
+  <AncientLamp.label>стародавня лампа</AncientLamp.label>
+  <AncientLamp.description>Стародавня автономна лампа. Її внутрішнє живлення сильно виснажене, але вона все ще дає слабке світло.</AncientLamp.description>
+  <AncientLargeMechGestator.label>стародавній великий гештатор механоїдів</AncientLargeMechGestator.label>
+  <AncientLargeMechGestator.description>Стародавній великий гештатор механоїдів. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientLargeMechGestator.description>
+  <AncientLockerBank.label>стародавній блок шафок</AncientLockerBank.label>
+  <AncientLockerBank.description>Стародавній іржавий блок шафок. Усі шафки були зламані, і нічого цінного в них не залишилося.</AncientLockerBank.description>
+  <AncientMachine.label>стародавня машина</AncientMachine.label>
+  <AncientMachine.description>Великий стародавній корпус машини, наповнений невідомим механізмом. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientMachine.description>
+  <AncientMechDropBeacon.label>стародавній маяк скидання механоїдів</AncientMechDropBeacon.label>
+  <AncientMechDropBeacon.description>Зламаний корпус маяка скидання механоїдів. Його корисні компоненти відсутні, а корпус зіпсувався за багато років.</AncientMechDropBeacon.description>
+  <AncientMechGestator.label>стародавній гештатор механоїдів</AncientMechGestator.label>
+  <AncientMechGestator.description>Стародавній гештатор механоїдів. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientMechGestator.description>
+  <AncientMechGestatorTank.label>стародавня ванна механоїдів</AncientMechGestatorTank.label>
+  <AncientMechGestatorTank.description>Стародавній пристрій, здатний формувати нових механоїдів і підтримувати поранених механоїдів, поки ті відновлюються.</AncientMechGestatorTank.description>
+  <AncientMechGestatorTank.comps.CompMechGestatorTank.triggeredMessage>{0_labelShort} вийшов(-ла) з ванни механоїдів.</AncientMechGestatorTank.comps.CompMechGestatorTank.triggeredMessage>
+  <AncientMicrowave.label>стародавня мікрохвильовка</AncientMicrowave.label>
+  <AncientMicrowave.description>Стародавній пристрій для розігрівання їжі. Розбитий і іржавий, тепер він цілком непотрібний.\n\nЯк він тут опинився — важко сказати.</AncientMicrowave.description>
+  <AncientMilitaryCrate.label>стародавній військовий ящик</AncientMilitaryCrate.label>
+  <AncientMilitaryCrate.description>Стародавній ящик військового вигляду. Його давно зламали, а всі цінності, що колись були всередині, розікрали.</AncientMilitaryCrate.description>
+  <AncientOperatingTable.label>стародавній операційний стіл</AncientOperatingTable.label>
+  <AncientOperatingTable.description>Стіл, що колись використовувався для хірургічних операцій. Він давно зіпсувався до непотрібності.</AncientOperatingTable.description>
+  <AncientOven.label>стародавня піч</AncientOven.label>
+  <AncientOven.description>Стародавня піч. Розбита й іржава, тепер вона цілком непотрібна.\n\nЯк вона тут опинилася — важко сказати.</AncientOven.description>
+  <AncientRefrigerator.label>стародавній холодильник</AncientRefrigerator.label>
+  <AncientRefrigerator.description>Стародавній холодильник. Його давно позбавили цікавих частин.</AncientRefrigerator.description>
+  <AncientSecurityTurret.label>стародавня охоронна турель</AncientSecurityTurret.label>
+  <AncientSecurityTurret.description>Стародавня зламана охоронна турель. Цінні частини всі розікрали або розбили.</AncientSecurityTurret.description>
+  <AncientSpacerCrate.label>стародавній космічний ящик</AncientSpacerCrate.label>
+  <AncientSpacerCrate.description>Стародавній зламаний ящик. Усі цінності, що колись у ньому були, давно забрали.</AncientSpacerCrate.description>
+  <AncientStandardRecharger.label>стародавній стандартний зарядний пристрій</AncientStandardRecharger.label>
+  <AncientStandardRecharger.description>Стародавній стандартний зарядний пристрій. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientStandardRecharger.description>
+  <AncientStorageCylinder.label>стародавній циліндр для зберігання</AncientStorageCylinder.label>
+  <AncientStorageCylinder.description>Стародавній пристрій, що, схоже, колись зберігав якусь рідину. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientStorageCylinder.description>
+  <AncientStove.label>стародавня плита</AncientStove.label>
+  <AncientStove.description>Стара плита. Розбита й іржава, тепер вона цілком непотрібна.</AncientStove.description>
+  <AncientSystemRack.label>стародавня серверна стійка</AncientSystemRack.label>
+  <AncientSystemRack.description>Стародавня стійкова одиниця, набита невідомими пристроями. Цінні частини відсутні, а все інше зіпсоване до непотрібності.</AncientSystemRack.description>
+  <AncientAirConditioner.label>стародавній кондиціонер</AncientAirConditioner.label>
+  <AncientAirConditioner.description>Стародавня машина для кондиціонування повітря. Її нутрощі давно розбили, а те, що не розікрали, заіржавіло за цей час.</AncientAirConditioner.description>
+  <AncientAPC.label>стародавній зруйнований бронетранспортер</AncientAPC.label>
+  <AncientAPC.description>Залишки стародавнього бронетранспортера, знищеного якоюсь важкою зброєю. Усі корисні компоненти давно розікрали чи зіпсували.</AncientAPC.description>
+  <AncientATM.label>стародавній банкомат</AncientATM.label>
+  <AncientATM.description>Стародавній банкомат. Розбитий і іржавий, тепер він цілком непотрібний.\n\nЯк він тут опинився — важко сказати.</AncientATM.description>
+  <AncientDropshipEngine.label>стародавній двигун десантного корабля</AncientDropshipEngine.label>
+  <AncientDropshipEngine.description>Стародавній двигун десантного корабля. Напевно, він знятий з військового транспортного судна. Його делікатні нутрощі заіржавіли до непотрібності, а цінні частини давно розікрали.</AncientDropshipEngine.description>
+  <AncientFence.label>стародавня огорожа</AncientFence.label>
+  <AncientFence.description>Стародавня огорожа із залізобетонних стовпів, з'єднаних бетонними панелями.</AncientFence.description>
+  <AncientGiantWheel.label>стародавнє гігантське колесо</AncientGiantWheel.label>
+  <AncientGiantWheel.description>Гігантське колесо, що колись відпало від якогось великого транспортного засобу багато епох тому. Гума розсипалася, а метал зігнутий і заіржавлений.</AncientGiantWheel.description>
+  <AncientHydrant.label>стародавній гідрант</AncientHydrant.label>
+  <AncientHydrant.description>Стародавній гідрант. Сильно заіржавлений, тепер він цілком непотрібний.\n\nЯк він тут опинився — важко сказати.</AncientHydrant.description>
+  <AncientJetEngine.label>стародавній реактивний двигун</AncientJetEngine.label>
+  <AncientJetEngine.description>Стародавній реактивний двигун, напевно, знятий з великого літака. Його делікатні нутрощі заіржавіли до непотрібності, а цінні частини давно розікрали.</AncientJetEngine.description>
+  <AncientLargeContainer.label>стародавній контейнер</AncientLargeContainer.label>
+  <AncientLargeContainer.description>Вантажний контейнер з якогось стародавнього вантажного транспортного засобу. Він давно зіпсувався до непотрібності.</AncientLargeContainer.description>
+  <AncientLargeCrate.label>стародавній великий ящик</AncientLargeCrate.label>
+  <AncientLargeCrate.description>Великий ящик, покинутий багато епох тому. Він надто заіржавлений, щоб щось зберігати.</AncientLargeCrate.description>
+  <AncientLargeRustedEngineBlock.label>стародавній блок макродвигуна</AncientLargeRustedEngineBlock.label>
+  <AncientLargeRustedEngineBlock.description>Великий стародавній блок двигуна з якогось гігантського транспортного засобу чи джерела енергії. Він проржавів наскрізь, а всі корисні компоненти зникли. Жодний ремонт не врятує його.</AncientLargeRustedEngineBlock.description>
+  <AncientLongCrate.label>стародавній довгий ящик</AncientLongCrate.label>
+  <AncientLongCrate.description>Довгий порожній ящик, покинутий багато епох тому. Він надто заіржавлений, щоб щось зберігати.</AncientLongCrate.description>
+  <AncientMegaCannonBarrel.label>стародавній ствол мегагармати</AncientMegaCannonBarrel.label>
+  <AncientMegaCannonBarrel.description>Ствол далекобійної гармати для артилерії або ураження кораблів. Коли він був новим, то, мабуть, був жахливо потужним. Тепер він далеко за межами ремонту, а кожен корисний компонент розікрадено.</AncientMegaCannonBarrel.description>
+  <AncientMegaCannonTripod.label>стародавня платформа мегагармати</AncientMegaCannonTripod.label>
+  <AncientMegaCannonTripod.description>Монтажна платформа, що колись тримала якусь гармату. Вона зламана вже багато років, а кожен корисний компонент давно розікрадено.</AncientMegaCannonTripod.description>
+  <AncientMiniWarwalkerRemains.label>останки стародавнього малого бойового ходуна</AncientMiniWarwalkerRemains.label>
+  <AncientMiniWarwalkerRemains.description>Розбиті останки стародавнього бойового ходуна малого масштабу. Усе, що не було зруйноване під час його знищення, давно розікрали.</AncientMiniWarwalkerRemains.description>
+  <AncientPipelineSection.label>стародавня секція трубопроводу</AncientPipelineSection.label>
+  <AncientPipelineSection.description>Секція стародавнього трубопроводу. Колись вона транспортувала якусь цінну рідину на великі відстані. Тепер її розікрали й зіпсували до непотрібності.</AncientPipelineSection.description>
+  <AncientPipes.label>стародавні труби</AncientPipes.label>
+  <AncientPipes.description>Купа старих іржавих труб. Важко сказати, як вони тут опинилися.</AncientPipes.description>
+  <AncientPodCar.label>стародавній капсульний автомобіль</AncientPodCar.label>
+  <AncientPodCar.description>Стародавній капсульний автомобіль, що колись міг літати автоматично. Його цінні частини давно розікрали, а решта сильно зіпсувалася.</AncientPodCar.description>
+  <AncientPostbox.label>стародавня поштова скринька</AncientPostbox.label>
+  <AncientPostbox.description>Стародавня поштова скринька, розбита й зіпсувалася до непотрібності. Схоже, її колись давно перенесли сюди з невідомої причини.</AncientPostbox.description>
+  <AncientRazorWire.label>стародавній колючий дріт</AncientRazorWire.label>
+  <AncientRazorWire.description>Шматок стародавнього колючого дроту. Він псувався багато років і більше не становить жодної небезпеки.</AncientRazorWire.description>
+  <AncientRustedCar.label>стародавній автомобіль</AncientRustedCar.label>
+  <AncientRustedCar.description>Стародавній зламаний автомобіль. Усе, що не заіржавіло, давно розікрали.</AncientRustedCar.description>
+  <AncientRustedCarFrame.label>стародавній кузов автомобіля</AncientRustedCarFrame.label>
+  <AncientRustedCarFrame.description>Стародавній іржавий кузов автомобіля. Обшивка кузова давно заіржавіла дощенту.</AncientRustedCarFrame.description>
+  <AncientRustedDropship.label>стародавній десантний корабель</AncientRustedDropship.label>
+  <AncientRustedDropship.description>Залишки стародавнього десантного корабля. Цінні частини давно розікрали, а решта зіпсувалася до непотрібності.</AncientRustedDropship.description>
+  <AncientRustedEngineBlock.label>стародавній блок двигуна</AncientRustedEngineBlock.label>
+  <AncientRustedEngineBlock.description>Стародавній блок двигуна, проржавілий наскрізь. Жодний ремонт не врятує його.</AncientRustedEngineBlock.description>
+  <AncientRustedJeep.label>стародавній військовий автомобіль</AncientRustedJeep.label>
+  <AncientRustedJeep.description>Стародавній зламаний військовий автомобіль. Усе, що не заіржавіло, давно розікрали.</AncientRustedJeep.description>
+  <AncientRustedTruck.label>стародавня вантажівка</AncientRustedTruck.label>
+  <AncientRustedTruck.description>Стародавня зламана вантажівка. Усе корисне або заіржавіло, або було давно розікрадене.</AncientRustedTruck.description>
+  <AncientShipBeacon.label>стародавній навігаційний маяк</AncientShipBeacon.label>
+  <AncientShipBeacon.description>Стародавній зламаний корабельний навігаційний маяк. Кожен корисний компонент давно розікрадено.</AncientShipBeacon.description>
+  <AncientShoppingCart.label>стародавній візок для покупок</AncientShoppingCart.label>
+  <AncientShoppingCart.description>Стародавній іржавий візок для покупок. Як саме він тут опинився — загадка, але історія довга й, напевно, доволі сумна.</AncientShoppingCart.description>
+  <AncientSmallCrate.label>стародавній малий ящик</AncientSmallCrate.label>
+  <AncientSmallCrate.description>Малий порожній ящик, покинутий багато епох тому. Він надто заіржавлений, щоб щось зберігати.</AncientSmallCrate.description>
+  <AncientTank.label>стародавній зруйнований танк</AncientTank.label>
+  <AncientTank.description>Залишки стародавнього танка, знищеного якоюсь важкою зброєю. Усі корисні компоненти давно розікрали чи зіпсували.</AncientTank.description>
+  <AncientTankTrap.label>стародавній протитанковий їжак</AncientTankTrap.label>
+  <AncientTankTrap.description>Оборонна споруда для зупинки транспортних засобів. Вона псується вже багато років.</AncientTankTrap.description>
+  <AncientToilet.label>стародавній унітаз</AncientToilet.label>
+  <AncientToilet.description>Стародавній унітаз. Розбитий давно, тепер він цілком непотрібний.</AncientToilet.description>
+  <AncientVendingMachine.label>стародавній торговельний автомат</AncientVendingMachine.label>
+  <AncientVendingMachine.description>Стародавній торговельний автомат. Його розбили багато епох тому, і покоління мародерів забрали кожну можливу корисну частину. Як він тут опинився — загадка.</AncientVendingMachine.description>
+  <AncientWarspiderRemains.label>останки стародавнього бойового павука</AncientWarspiderRemains.label>
+  <AncientWarspiderRemains.description>Зруйновані останки стародавнього бойового павука середнього масштабу. Його багато разів обшукували, і нічого цінного не залишилося.</AncientWarspiderRemains.description>
+  <AncientWarwalkerClaw.label>кіготь стародавнього бойового ходуна</AncientWarwalkerClaw.label>
+  <AncientWarwalkerClaw.description>Штурмовий кіготь стародавнього бойового ходуна середнього масштабу. Ця зброя спеціалізувалася на розриванні важкої пласталевої броні на близькій відстані. Її цінні компоненти давно розікрали.</AncientWarwalkerClaw.description>
+  <AncientWarwalkerFoot.label>стопа стародавнього бойового ходуна</AncientWarwalkerFoot.label>
+  <AncientWarwalkerFoot.description>Масивна стопа стародавнього бойового ходуна. Схоже, її вирвало з тіла господаря якоюсь важкою зброєю. Усі корисні компоненти давно розікрали чи зіпсували.</AncientWarwalkerFoot.description>
+  <AncientWarwalkerLeg.label>нога стародавнього бойового ходуна</AncientWarwalkerLeg.label>
+  <AncientWarwalkerLeg.description>Розбита нога бойового ходуна середнього масштабу, що впав тут давно. Її обчистили мародери, і цінних компонентів не залишилося.</AncientWarwalkerLeg.description>
+  <AncientWarwalkerShell.label>корпус стародавнього бойового ходуна</AncientWarwalkerShell.label>
+  <AncientWarwalkerShell.description>Більша частина броньованого корпусу бойового ходуна. Схоже, його відірвала якась колосальна збройна система. Усі цінні частини розікрали, а решта сильно зіпсувалася.</AncientWarwalkerShell.description>
+  <AncientWarwalkerTorso.label>торс стародавнього бойового ходуна</AncientWarwalkerTorso.label>
+  <AncientWarwalkerTorso.description>Торс бойового ходуна середнього масштабу, що впав тут у давні дні. Цінні частини давно розікрали.</AncientWarwalkerTorso.description>
+  <AncientWashingMachine.label>стародавня пральна машина</AncientWashingMachine.label>
+  <AncientWashingMachine.description>Стародавній пристрій для прання текстилю. Розбитий і іржавий, тепер він цілком непотрібний.\n\nЯк він тут опинився — важко сказати.</AncientWashingMachine.description>
+  <AncientWheel.label>стародавнє колесо</AncientWheel.label>
+  <AncientWheel.description>Стародавнє колесо якогось транспортного засобу. Гума зіпсувалася, а метал зігнутий і заіржавлений.</AncientWheel.description>
+  <ChunkMechanoidSlag.label>уламок механоїдного шлаку</ChunkMechanoidSlag.label>
+  <ChunkMechanoidSlag.description>Залишки розбитого механоїда. Хоча в такому вигляді він непотрібний, його можна переплавити, щоб отримати сталь.</ChunkMechanoidSlag.description>
+  <SculptureGrand.label>грандіозна скульптура</SculptureGrand.label>
+  <SculptureGrand.description>Величезна скульптура, розміром, щоб домінувати в кімнаті.</SculptureGrand.description>
+  <SculptureLarge.label>велика скульптура</SculptureLarge.label>
+  <SculptureLarge.description>Шматок матеріалу розміром з людину, витесаний у мистецьку форму.</SculptureLarge.description>
+  <SculptureSmall.label>мала скульптура</SculptureSmall.label>
+  <SculptureSmall.description>Шматок матеріалу розміром з торс, витесаний у мистецьку форму.</SculptureSmall.description>
+  <Snowman.label>сніговик</Snowman.label>
+  <Snowman.description>Набір великих сніжок, складених і сформованих, щоб скидатися на людину. Люди роблять їх для розваги.</Snowman.description>
+  <DefoliatorShipPart.label>частина корабля (дефоліатор)</DefoliatorShipPart.label>
+  <DefoliatorShipPart.description>Стародавня частина корабля, відірвана від судна невідомого походження. Їй може бути тисячі років.\n\nЦя містить пристрій, що знищує рослинне життя поблизу себе, не впливаючи безпосередньо на плотських істот. Такі види зброї іноді розкидають по фермерських угіддях чи лісах, щоб позбавити ворога харчових запасів і схованок, не спустошуючи територію назавжди. Їх зазвичай пов'язують з орбітально-десантними арміями механоїдів.</DefoliatorShipPart.description>
+  <PsychicDronerShipPart.label>частина корабля (психічний дрон)</PsychicDronerShipPart.label>
+  <PsychicDronerShipPart.description>Стародавня частина корабля, відірвана від судна невідомого походження. Їй може бути тисячі років.\n\nЦя містить пристрій психічного збурення. Використовуючи незбагненні архотехнології, він генерує психічний сигнал, що зводить з розуму людей і тварин у великому радіусі навколо себе.</PsychicDronerShipPart.description>
+  <ShipChunk.label>уламок корабля</ShipChunk.label>
+  <ShipChunk.description>Уламок космічного корабля. Схоже, його відірвало або силами некерованого входу в атмосферу, або якоюсь зброєю.\n\nВін приземлився нещодавно й досі містить корисні ресурси, які можна отримати, розібравши його.</ShipChunk.description>
+  <ShipChunk.comps.CompInspectString.inspectString>Розібрати на цінні ресурси.</ShipChunk.comps.CompInspectString.inspectString>
+  <Shuttle.label>імперський шатл</Shuttle.label>
+  <Shuttle.description>Шатл космічного рівня на урановому паливі, призначений для транспортування між поверхнею й орбітою або між місяцями планетарної системи. Щоб запобігти несанкціонованому використанню, шатл заблокований на біосигнатуру пілота.</Shuttle.description>
+  <ShuttleCrashed.label>розбитий шатл</ShuttleCrashed.label>
+  <ShuttleCrashed.description>Шатл космічного рівня на урановому паливі, призначений для транспортування між поверхнею й орбітою або між місяцями планетарної системи. Щоб запобігти несанкціонованому використанню, шатл заблокований на біосигнатуру пілота.</ShuttleCrashed.description>
+  <AnimalBed.label>тваринне ліжко</AnimalBed.label>
+  <AnimalBed.description>М'яке ліжко, на якому сплять тварини. Підходить для будь-якої тварини.</AnimalBed.description>
+  <AnimalSleepingBox.label>тваринна спальна коробка</AnimalSleepingBox.label>
+  <AnimalSleepingBox.description>Невелика коробка, в якій сплять тварини. Підходить для менших тварин, як-от курей, котів чи малих собак.</AnimalSleepingBox.description>
+  <AnimalSleepingSpot.label>тваринне спальне місце</AnimalSleepingSpot.label>
+  <AnimalSleepingSpot.description>Позначає місце на землі, де мають спати тварини.</AnimalSleepingSpot.description>
+  <Armchair.label>крісло</Armchair.label>
+  <Armchair.description>Велике, м'яке, зручне сидіння. Чудово підходить для відпочинку. Можна використовувати за столами, верстатами та в інших місцях.</Armchair.description>
+  <Bed.label>ліжко</Bed.label>
+  <Bed.description>Затишний матрац і простирадла на каркасі для відпочинку.</Bed.description>
+  <Bedroll.label>спальний мішок</Bedroll.label>
+  <Bedroll.description>Просте ліжко, що лежить на підлозі, зазвичай з тканини чи шкіри, часто з хутряною підкладкою. Воно легке й складається для зручного транспортування, але не таке зручне, як звичайне ліжко. Каравани можуть використовувати спальні мішки в дорозі для кращого сну.</Bedroll.description>
+  <BedrollDouble.label>подвійний спальний мішок</BedrollDouble.label>
+  <BedrollDouble.description>Просте ліжко, що лежить на підлозі, зазвичай з тканини чи шкіри, часто з хутряною підкладкою. Воно легке й складається для зручного транспортування, але не таке зручне, як звичайне ліжко. Каравани можуть використовувати спальні мішки в дорозі для кращого сну.</BedrollDouble.description>
+  <Bookcase.label>книжкова шафа</Bookcase.label>
+  <Bookcase.description>Широка книжкова шафа для зберігання й демонстрації до десяти книжок. Книжки, що тут зберігаються, пасивно покращують наукову роботу поблизу й підвищують красу шафи. Збережені книжки ніколи не псуються.</Bookcase.description>
+  <BookcaseSmall.label>мала книжкова шафа</BookcaseSmall.label>
+  <BookcaseSmall.description>Вузька книжкова шафа для зберігання й демонстрації до п'яти книжок. Книжки, що тут зберігаються, пасивно покращують наукову роботу поблизу й підвищують красу шафи. Збережені книжки ніколи не псуються.</BookcaseSmall.description>
+  <Couch.label>диван</Couch.label>
+  <Couch.description>Велике подвійне сидіння з м'якою оббивкою для максимального комфорту. Ідеально для розкішної кімнати відпочинку або затишної читацької ніші.</Couch.description>
+  <DiningChair.label>обідній стілець</DiningChair.label>
+  <DiningChair.description>Зручний і привабливий стілець. Можна використовувати за столами, верстатами та в інших місцях.</DiningChair.description>
+  <DoubleBed.label>подвійне ліжко</DoubleBed.label>
+  <DoubleBed.description>Просте подвійне ліжко, що вміщує двох людей.</DoubleBed.description>
+  <DoubleSleepingSpot.label>подвійне спальне місце</DoubleSleepingSpot.label>
+  <DoubleSleepingSpot.description>Позначає місце на землі, де двоє людей мають спати разом. Незручно.</DoubleSleepingSpot.description>
+  <Dresser.label>комод</Dresser.label>
+  <Dresser.description>Комод. Дає невеликий бонус комфорту всім ліжкам поблизу. Розміщення більше одного комода біля одного ліжка не має ефекту.</Dresser.description>
+  <EndTable.label>приліжковий столик</EndTable.label>
+  <EndTable.description>Невеликий приліжковий столик, що робить сусідні ліжка трохи зручнішими. Має стояти безпосередньо біля узголів'я ліжка. Розміщення більше одного приліжкового столика біля одного ліжка не має ефекту.</EndTable.description>
+  <FloodLight.label>прожектор</FloodLight.label>
+  <FloodLight.description>Світло високої інтенсивності, що добре підходить для великих відкритих просторів.</FloodLight.description>
+  <HospitalBed.label>лікарняне ліжко</HospitalBed.label>
+  <HospitalBed.description>Ліжко, спеціально призначене для використання в лікарнях. Регульоване для пацієнта й оснащене вбудованим обладнанням, воно покращує медичні результати порівняно зі звичайними ліжками.</HospitalBed.description>
+  <PlantPot.label>горщик для рослин</PlantPot.label>
+  <PlantPot.description>Висаджуйте тут декоративні квіти, щоб покращити настрій людей поблизу.</PlantPot.description>
+  <RoyalBed.label>королівське ліжко</RoyalBed.label>
+</LanguageData>
