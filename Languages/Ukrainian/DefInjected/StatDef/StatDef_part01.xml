@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Ability_CastingTime.label>час застосування</Ability_CastingTime.label>
+  <Ability_CastingTime.description>Скільки часу потрібно, щоб застосувати цю здатність.</Ability_CastingTime.description>
+  <Ability_CastingTime.formatString>{0} с</Ability_CastingTime.formatString>
+  <Ability_DetectChancePerEntropy.label>шанс виявлення</Ability_DetectChancePerEntropy.label>
+  <Ability_DetectChancePerEntropy.description>Ймовірність того, що цю психічну силу буде виявлено під час її використання.\n\nДеякі фракції намагаються забезпечувати дотримання законів, які обмежують певні сили тими, хто має особливі титули. Коли ви застосовуєте силу, є шанс, що психічний підпис буде виявлено на відстані, що може мати дипломатичні наслідки.</Ability_DetectChancePerEntropy.description>
+  <Ability_Duration.label>тривалість</Ability_Duration.label>
+  <Ability_Duration.description>Як довго триває ефект цієї здатності.</Ability_Duration.description>
+  <Ability_Duration.formatString>{0} с</Ability_Duration.formatString>
+  <Ability_EffectRadius.label>радіус дії</Ability_EffectRadius.label>
+  <Ability_EffectRadius.description>Радіус зони дії цієї здатності.</Ability_EffectRadius.description>
+  <Ability_EntropyGain.label>приріст нейронного жару</Ability_EntropyGain.label>
+  <Ability_EntropyGain.description>Скільки нейронного жару додасть застосування цієї здатності.</Ability_EntropyGain.description>
+  <Ability_GoodwillImpact.label>вплив на добру волю</Ability_GoodwillImpact.label>
+  <Ability_GoodwillImpact.description>Як застосування цієї здатності до когось вплине на стосунки з його фракцією.</Ability_GoodwillImpact.description>
+  <Ability_PsyfocusCost.label>витрата псифокусу</Ability_PsyfocusCost.label>
+  <Ability_PsyfocusCost.description>Скільки псифокусу потрібно витратити на застосування цієї здатності.</Ability_PsyfocusCost.description>
+  <Ability_Range.label>дальність</Ability_Range.label>
+  <Ability_Range.description>Максимальна відстань до цілі цієї здатності або до центру вибраної ділянки.</Ability_Range.description>
+  <Ability_RequiredPsylink.label>рівень психозв'язку</Ability_RequiredPsylink.label>
+  <Ability_RequiredPsylink.description>Мінімальний рівень психозв'язку, потрібний для застосування цієї здатності.</Ability_RequiredPsylink.description>
+  <ArmorRating_Blunt.label>Захист — тупий</ArmorRating_Blunt.label>
+  <ArmorRating_Blunt.description>Захист від тупої шкоди, як-от удари кулаками, дрючками та падіння каміння.\n\nПід час отримання шкоди цей показник захисту спершу зменшується на значення бронепробиття атаки.\n\nПотім залишковий показник захисту порівнюється з випадковим числом від 0 до 100.\n\n    - Якщо випадкове число менше за половину показника захисту, шкоду поцілено без наслідків.\n    - Якщо випадкове число більше за половину показника захисту, але не перевищує його, шкода зменшується наполовину й стає тупою.\n    - Якщо випадкове число більше за показник захисту, захист не діє.\n\nНаприклад, за 90% захисту проти атаки з 10% бронепробиття є 40% шансу без наслідків відбити атаку та 40% шансу пом'якшити шкоду.\n\nКожен шар броні застосовується окремо, ззовні всередину.</ArmorRating_Blunt.description>
+  <ArmorRating_Blunt.labelForFullStatList>Захист — тупий (показник броні)</ArmorRating_Blunt.labelForFullStatList>
+  <ArmorRating_Heat.label>Захист — високі температури</ArmorRating_Heat.label>
+  <ArmorRating_Heat.description>Захист від шкоди, пов'язаної з температурою, як-от опіки.\n\nПід час отримання шкоди цей показник захисту спершу зменшується на значення бронепробиття атаки.\n\nПотім залишковий показник захисту порівнюється з випадковим числом від 0 до 100.\n\n    - Якщо випадкове число менше за половину показника захисту, шкоду поцілено без наслідків.\n    - Якщо випадкове число більше за половину показника захисту, але не перевищує його, шкода зменшується наполовину й стає тупою.\n    - Якщо випадкове число більше за показник захисту, захист не діє.\n\nНаприклад, за 90% захисту проти атаки з 10% бронепробиття є 40% шансу без наслідків відбити атаку та 40% шансу пом'якшити шкоду.\n\nКожен шар броні застосовується окремо, ззовні всередину.</ArmorRating_Heat.description>
+  <ArmorRating_Heat.labelForFullStatList>Захист — високі температури (показник броні)</ArmorRating_Heat.labelForFullStatList>
+  <ArmorRating_Sharp.label>Захист — гострі</ArmorRating_Sharp.label>
+  <ArmorRating_Sharp.description>Захист від гострої шкоди, як-от кулі, ножові удари, вибухи та укуси тварин.\n\nПід час отримання шкоди цей показник захисту спершу зменшується на значення бронепробиття атаки.\n\nПотім залишковий показник захисту порівнюється з випадковим числом від 0 до 100.\n\n    - Якщо випадкове число менше за половину показника захисту, шкоду поцілено без наслідків.\n    - Якщо випадкове число більше за половину показника захисту, але не перевищує його, шкода зменшується наполовину й стає тупою.\n    - Якщо випадкове число більше за показник захисту, захист не діє.\n\nНаприклад, за 90% захисту проти атаки з 10% бронепробиття є 40% шансу без наслідків відбити атаку та 40% шансу пом'якшити шкоду.\n\nКожен шар броні застосовується окремо, ззовні всередину.</ArmorRating_Sharp.description>
+  <ArmorRating_Sharp.labelForFullStatList>Захист — гострі (показник броні)</ArmorRating_Sharp.labelForFullStatList>
+  <EnergyShieldEnergyMax.label>макс. енергія щита</EnergyShieldEnergyMax.label>
+  <EnergyShieldEnergyMax.description>Максимальна енергія, яку може мати щит одночасно.\n\nБільше енергії — більше поглинутої шкоди.</EnergyShieldEnergyMax.description>
+  <EnergyShieldRechargeRate.label>швидкість підзарядки щита</EnergyShieldRechargeRate.label>
+  <EnergyShieldRechargeRate.description>Швидкість, з якою щит набирає енергію, доки не зламаний.</EnergyShieldRechargeRate.description>
+  <EnergyShieldRechargeRate.formatString>{0}/с</EnergyShieldRechargeRate.formatString>
+  <EquipDelay.label>затримка екіпірування</EquipDelay.label>
+  <EquipDelay.description>Час, потрібний для вдягання та знімання цього предмета.</EquipDelay.description>
+  <EquipDelay.formatString>{0} с</EquipDelay.formatString>
+  <Insulation_Cold.label>Термоізоляція — холод</Insulation_Cold.label>
+  <Insulation_Cold.description>Наскільки цей одяг підвищує мінімальну комфортну температуру для носія.\n\nБільші значення дають змогу виживати за холоднішої температури.</Insulation_Cold.description>
+  <Insulation_Cold.labelForFullStatList>Термоізоляція — холод (показник броні)</Insulation_Cold.labelForFullStatList>
+  <Insulation_Heat.label>Термоізоляція — тепло</Insulation_Heat.label>
+  <Insulation_Heat.description>Наскільки цей одяг підвищує максимальну комфортну температуру для носія.\n\nБільші значення дають змогу виживати за спекотнішої температури.</Insulation_Heat.description>
+  <Insulation_Heat.labelForFullStatList>Термоізоляція — тепло (показник броні)</Insulation_Heat.labelForFullStatList>
+  <PackRadius.label>радіус дії</PackRadius.label>
+  <PackRadius.description>Ділянка, уражена під час детонації цього заряду.</PackRadius.description>
+  <PackRadius.formatString>{0} кл.</PackRadius.formatString>
+  <StuffEffectMultiplierArmor.label>Захист — множник матеріалу</StuffEffectMultiplierArmor.label>
+  <StuffEffectMultiplierInsulation_Cold.label>Термоізоляція — холод — множник матеріалу</StuffEffectMultiplierInsulation_Cold.label>
+  <StuffEffectMultiplierInsulation_Heat.label>Термоізоляція — тепло — множник матеріалу</StuffEffectMultiplierInsulation_Heat.label>
+  <Beauty.label>краса</Beauty.label>
+  <Beauty.description>Наскільки приємно дивитися на предмет.\n\nКрасиві предмети задовольняють потребу персонажів у красі.</Beauty.description>
+  <BeautyOutdoors.label>краса на вулиці</BeautyOutdoors.label>
+  <BeautyOutdoors.description>Наскільки приємно дивитися на щось, коли воно надворі.\n\nКрасиві предмети задовольняють потребу людей у красі.</BeautyOutdoors.description>
+  <CaravanBonusSpeedFactor.label>множник швидкості каравану</CaravanBonusSpeedFactor.label>
+  <CaravanBonusSpeedFactor.description>Множник, що застосовується до швидкості каравану, коли ця людина перебуває в ньому.</CaravanBonusSpeedFactor.description>
+  <Cleanliness.label>чистота</Cleanliness.label>
+  <Cleanliness.description>Наскільки предмет впливає на показник чистоти ділянки.</Cleanliness.description>
+  <Comfort.label>комфорт</Comfort.label>
+  <Comfort.description>Наскільки зручно сидіти чи лежати на предметі.\n\nЗручні предмети задовольняють потребу персонажа в комфорті.</Comfort.description>
+  <DeteriorationRate.label>швидкість псування</DeteriorationRate.label>
+  <DeteriorationRate.description>Швидкість, з якою цей предмет псується, якщо залишити його надворі, в одиницях міцності за день.\n\nНа швидкість псування також впливають погода, дахи, токсичні опади чи перебування в неглибокій воді.</DeteriorationRate.description>
+  <DeteriorationRate.formatString>{0} / день</DeteriorationRate.formatString>
+  <Flammability.label>займистість</Flammability.label>
+  <Flammability.description>Як легко предмет загоряється і як швидко полум'я наростає.</Flammability.description>
+  <FoodPoisonChanceFixedHuman.label>шанс харчового отруєння</FoodPoisonChanceFixedHuman.label>
+  <FoodPoisonChanceFixedHuman.description>Шанс того, що ця їжа спричинить харчове отруєння.</FoodPoisonChanceFixedHuman.description>
+  <FoodPoisonChanceFixedHuman.labelForFullStatList>шанс харчового отруєння (показник їжі)</FoodPoisonChanceFixedHuman.labelForFullStatList>
+  <MarketValue.label>ринкова вартість</MarketValue.label>
+  <MarketValue.description>Ринкова вартість предмета.\n\nФактична ціна торгівлі коригується навичкою перемовин, станом стосунків та іншими обставинами.</MarketValue.description>
+  <MarketValueIgnoreHp.label>ринкова вартість без урахування міцності</MarketValueIgnoreHp.label>
+  <Mass.label>маса</Mass.label>
+  <Mass.description>Фізична маса предмета чи істоти.</Mass.description>
+  <Mass.formatString>{0} кг</Mass.formatString>
+  <MaxHitPoints.label>макс. міцність</MaxHitPoints.label>
+  <MaxHitPoints.description>Максимальна міцність предмета.\n\nВона показує, скільки шкоди він витримає до руйнування.</MaxHitPoints.description>
+  <Nutrition.label>поживність</Nutrition.label>
+  <Nutrition.description>Наскільки поживна ця їжа.</Nutrition.description>
+  <RoyalFavorValue.label>цінність честі</RoyalFavorValue.label>
+  <RoyalFavorValue.description>Скільки честі ваш торговець отримає за передачу цього збирачеві данини.</RoyalFavorValue.description>
+  <SellPriceFactor.label>множник ціни продажу</SellPriceFactor.label>
+  <SellPriceFactor.description>Множник, що впливає на ціну, за якою ви продаєте предмети.</SellPriceFactor.description>
+  <ShootingAccuracyTurret.label>точність стрільби</ShootingAccuracyTurret.label>
+  <ShootingAccuracyTurret.description>Базова ймовірність не схибити на кожну клітинку дистанції пострілу.\n\nНа шанс влучити також впливає багато інших чинників. Пояснення шансу влучення для будь-якого пострілу можна побачити, вибравши стрільця й навівши курсор на ціль.</ShootingAccuracyTurret.description>
+  <ShootingAccuracyTurret.labelForFullStatList>точність стрільби (турелі)</ShootingAccuracyTurret.labelForFullStatList>
+  <WorkToMake.label>працемісткість виготовлення</WorkToMake.label>
+  <WorkToMake.description>Базова кількість роботи, потрібної для виготовлення предмета, коли всі матеріали зібрано.</WorkToMake.description>
+  <CleaningTimeFactor.label>множник часу прибирання</CleaningTimeFactor.label>
+  <CleaningTimeFactor.description>Множник, що впливає на час прибирання бруду з цієї поверхні.</CleaningTimeFactor.description>
+  <ConstructionSpeedFactor.label>швидкість будівництва</ConstructionSpeedFactor.label>
+  <ConstructionSpeedFactor.description>На цей множник множиться швидкість будівництва споруд із цього матеріалу.\n\nДеякі матеріали, як-от камінь, повільні у будівництві, а інші, як-от деревина, — швидкі.</ConstructionSpeedFactor.description>
+  <ConstructionSpeedFactor.labelForFullStatList>швидкість будівництва (множник матеріалу)</ConstructionSpeedFactor.labelForFullStatList>
+  <FilthMultiplier.label>множник бруду</FilthMultiplier.label>
+  <FilthMultiplier.description>Наскільки поверхня схильна до бруду. Якщо це менше 100%, частина бруду, що потрапляє сюди, зникає під час контакту. Це стосується лише органічного бруду.</FilthMultiplier.description>
+  <MedicalPotency.label>медична ефективність</MedicalPotency.label>
+  <MedicalPotency.description>Наскільки ефективний предмет для лікування ран і хвороб або для операцій.\n\nВища медична ефективність покращує якість лікування й множиться на шанс успіху під час операції.\nМедична ефективність — лише один із багатьох чинників медичного результату, поряд із майстерністю лікаря, обладнанням, чистотою та везінням.</MedicalPotency.description>
+  <MedicalQualityMax.label>максимальна якість лікування</MedicalQualityMax.label>
+  <MedicalQualityMax.description>Максимальна якість медичного лікування, яку можна досягти за його використання.\n\nКраща якість лікування дає змогу вправним лікарям краще й надійніше лікувати рани.</MedicalQualityMax.description>
+  <MeditationFocusStrength.label>бонус псифокусу від медитації</MeditationFocusStrength.label>
+  <MeditationFocusStrength.description>Скільки додаткового псифокусу людина отримує, зосереджуючись на цьому предметі під час медитації, понад власний базовий приріст псифокусу від медитації.\n\nДля деяких предметів це число може змінюватися залежно від оточення та людини, яка медитує.</MeditationFocusStrength.description>
+  <MeditationFocusStrength.formatString>{0} / день</MeditationFocusStrength.formatString>
+  <MeditationFocusStrength.formatStringUnfinalized>{0} / день</MeditationFocusStrength.formatStringUnfinalized>
+  <PsychicEntropyMaxOffset.label>зміщення межі нейронного жару</PsychicEntropyMaxOffset.label>
+  <PsychicEntropyMaxOffset.description>Зміщення, що застосовується до межі нейронного жару користувача.</PsychicEntropyMaxOffset.description>
+  <PsychicEntropyRecoveryRateOffset.label>зміщення швидкості відновлення нейронного жару</PsychicEntropyRecoveryRateOffset.label>
+  <PsychicEntropyRecoveryRateOffset.description>Зміщення, що застосовується до швидкості відновлення нейронного жару користувача.</PsychicEntropyRecoveryRateOffset.description>
+  <PsychicEntropyRecoveryRateOffset.formatString>{0}/с</PsychicEntropyRecoveryRateOffset.formatString>
+  <PsychicSensitivityFactor.label>множник психічної чутливості</PsychicSensitivityFactor.label>
+  <PsychicSensitivityFactor.description>Множник, що застосовується до психічної чутливості користувача.</PsychicSensitivityFactor.description>
+  <PsychicSensitivityOffset.label>зміщення психічної чутливості</PsychicSensitivityOffset.label>
+  <PsychicSensitivityOffset.description>Зміщення, що застосовується до психічної чутливості користувача.</PsychicSensitivityOffset.description>
+  <BedRestEffectiveness.label>ефективність відпочинку</BedRestEffectiveness.label>
+  <BedRestEffectiveness.description>Як швидко люди, які сплять на цьому, відновлюють сили.</BedRestEffectiveness.description>
+  <DoorOpenSpeed.label>швидкість відчинення дверей</DoorOpenSpeed.label>
+  <DoorOpenSpeed.description>Швидкість, з якою двері відчиняються без живлення.\n\nПовільні двері сповільнюють усіх, хто ними користується.</DoorOpenSpeed.description>
+  <ImmunityGainSpeedFactor.label>множник швидкості набуття імунітету</ImmunityGainSpeedFactor.label>
+  <ImmunityGainSpeedFactor.description>Швидкість набуття імунітету множиться на це значення.</ImmunityGainSpeedFactor.description>
+  <JoyGainFactor.label>сила розваги</JoyGainFactor.label>
+  <JoyGainFactor.description>Наскільки ефективно цей предмет розважає людей і задовольняє потребу в розвагах.</JoyGainFactor.description>
+  <MedicalTendQualityOffset.label>зміщення якості медичного лікування</MedicalTendQualityOffset.label>
+  <MedicalTendQualityOffset.description>Якість медичного лікування зміщується на це значення.</MedicalTendQualityOffset.description>
+  <PowerPlantMaxPowerOuput.label>макс. вихідна потужність</PowerPlantMaxPowerOuput.label>
+  <PowerPlantMaxPowerOuput.description>Максимальна потужність, яку цей генератор може видавати за ідеальних умов.</PowerPlantMaxPowerOuput.description>
+  <PowerPlantMaxPowerOuput.formatString>{0} Вт</PowerPlantMaxPowerOuput.formatString>
+  <ResearchSpeedFactor.label>множник швидкості досліджень</ResearchSpeedFactor.label>
+  <ResearchSpeedFactor.description>Швидкість досліджень людей множиться на це значення.</ResearchSpeedFactor.description>
+  <ResearchSpeedFactor.parts.Room_cleanliness.customLabel>Чистота приміщення</ResearchSpeedFactor.parts.Room_cleanliness.customLabel>
+  <ResearchSpeedFactor.parts.Reading_bonus.customLabel>Бонус читання</ResearchSpeedFactor.parts.Reading_bonus.customLabel>
+  <RoomReadingBonus.label>бонус читання</RoomReadingBonus.label>
+  <RoomReadingBonus.description>Дає бонус до швидкості досліджень, досвіду за читання та розваги від читання в тому самому приміщенні, де стоїть книжкова шафа. Зростає, якщо покласти в шафу більше книжок вищої якості.</RoomReadingBonus.description>
+  <RoomReadingBonus.parts.Reading_bonus.customLabel>Бонус читання</RoomReadingBonus.parts.Reading_bonus.customLabel>
+  <SurgerySuccessChanceFactor.label>множник шансу успіху операції</SurgerySuccessChanceFactor.label>
+  <SurgerySuccessChanceFactor.description>Множник на шанс успіху операції, виконаної тут.\n\nНа шанс успіху операції також впливає багато інших чинників, зокрема майстерність хірурга та використані ліки.</SurgerySuccessChanceFactor.description>
+  <SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>Чистота приміщення</SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>
+  <TrapMeleeDamage.label>урон пастки в ближньому бою</TrapMeleeDamage.label>
+  <TrapMeleeDamage.description>Середня шкода, яку завдає ця пастка за одне спрацювання. Кожна пастка спрацьовує кілька разів.\n\nФактична шкода щоразу варіюється випадково.</TrapMeleeDamage.description>
+  <TrapSpringChance.label>шанс спрацювання пастки</TrapSpringChance.label>
+  <TrapSpringChance.description>Ймовірність того, що пастка спрацює, коли повз неї пройде нічого не підозрююча істота.</TrapSpringChance.description>
+  <WorkTableEfficiencyFactor.label>множник ефективності роботи</WorkTableEfficiencyFactor.label>
+  <WorkTableEfficiencyFactor.description>Ефективність роботи множиться на це значення.</WorkTableEfficiencyFactor.description>
+  <WorkTableWorkSpeedFactor.label>множник швидкості роботи</WorkTableWorkSpeedFactor.label>
+  <WorkTableWorkSpeedFactor.description>Швидкість роботи множиться на це значення.</WorkTableWorkSpeedFactor.description>
+  <WorkToBuild.label>працемісткість будівництва</WorkToBuild.label>
+  <WorkToBuild.description>Базова кількість роботи, потрібної для зведення споруди, коли всі матеріали зібрано.\n\nНа цьому також базується обсяг роботи для розбирання споруди.</WorkToBuild.description>
+  <AimingDelayFactor.label>час прицілювання</AimingDelayFactor.label>
+  <AimingDelayFactor.description>Скільки часу потрібно, щоб вистрілити після вибору цілі.</AimingDelayFactor.description>
+  <IncomingDamageFactor.label>множник вхідної шкоди</IncomingDamageFactor.label>
+  <IncomingDamageFactor.description>Множник, що застосовується до всієї вхідної шкоди.</IncomingDamageFactor.description>
+  <MeleeArmorPenetration.label>ближнє бронепробиття</MeleeArmorPenetration.label>
+  <MeleeArmorPenetration.description>Середнє бронепробиття всіх атак у ближньому бою.\n\nЦей показник враховує поточну зброю.</MeleeArmorPenetration.description>
+  <MeleeCooldownFactor.label>ближня перезарядка</MeleeCooldownFactor.label>
+  <MeleeCooldownFactor.description>Множник на час, потрібний цій істоті для відновлення після ближньої атаки.</MeleeCooldownFactor.description>
+  <MeleeDamageFactor.label>множник ближньої шкоди</MeleeDamageFactor.label>
+  <MeleeDamageFactor.description>Множник на величину ближньої шкоди, яку завдає ця людина.</MeleeDamageFactor.description>
+  <MeleeDodgeChance.label>шанс ухилитися в ближньому бою</MeleeDodgeChance.label>
+  <MeleeDodgeChance.description>Шанс ухилитися від ближньої атаки, яка інакше влучила б.\n\nПерсонажі не ухиляються, коли ціляться чи стріляють із дальньої зброї.</MeleeDodgeChance.description>
+  <MeleeDPS.label>ближня ШЗС</MeleeDPS.label>
+  <MeleeDPS.description>Середня шкода за секунду в ближньому бою.\n\nЦей показник не враховує захист цілі, як-от ухилення та броню.</MeleeDPS.description>
+  <MeleeHitChance.label>шанс влучити в ближньому бою</MeleeHitChance.label>
+  <MeleeHitChance.description>Шанс влучити в ціль у ближньому бою.\n\nЦіль усе ще може ухилитися, навіть якщо атака мала б влучити.</MeleeHitChance.description>
+  <MortarMissRadiusFactor.label>множник радіуса промаху міномета</MortarMissRadiusFactor.label>
+  <MortarMissRadiusFactor.description>Множник на радіус промаху міномета, яким користується ця людина. Менші числа означають точніші мінометні снаряди.</MortarMissRadiusFactor.description>
+  <MortarMissRadiusFactor.labelForFullStatList>Множник радіуса промаху міномета</MortarMissRadiusFactor.labelForFullStatList>
+  <PawnTrapSpringChance.label>шанс спрацювання пастки</PawnTrapSpringChance.label>
+  <PawnTrapSpringChance.description>Шанс спрацювати пастку, про яку персонаж не знає.</PawnTrapSpringChance.description>
+  <RangedCooldownFactor.label>множник перезарядки дальньої зброї</RangedCooldownFactor.label>
+  <RangedCooldownFactor.description>Множник на перезарядку між чергами під час використання дальньої зброї.</RangedCooldownFactor.description>
+  <ShootingAccuracyFactor_Long.label>множник точності (далеко)</ShootingAccuracyFactor_Long.label>
+  <ShootingAccuracyFactor_Long.description>Множник точності на відстані 40 клітинок або більше.</ShootingAccuracyFactor_Long.description>
+  <ShootingAccuracyFactor_Medium.label>множник точності (середньо)</ShootingAccuracyFactor_Medium.label>
+  <ShootingAccuracyFactor_Medium.description>Множник точності на відстані 25 клітинок.</ShootingAccuracyFactor_Medium.description>
+  <ShootingAccuracyFactor_Short.label>множник точності (близько)</ShootingAccuracyFactor_Short.label>
+  <ShootingAccuracyFactor_Short.description>Множник точності на відстані 12 клітинок.</ShootingAccuracyFactor_Short.description>
+  <ShootingAccuracyFactor_Touch.label>множник точності (впритул)</ShootingAccuracyFactor_Touch.label>
+  <ShootingAccuracyFactor_Touch.description>Множник точності на відстані 3 клітинки або менше.</ShootingAccuracyFactor_Touch.description>
+  <ShootingAccuracyPawn.label>точність стрільби</ShootingAccuracyPawn.label>
+  <ShootingAccuracyPawn.description>Базова ймовірність не схибити на кожну клітинку дистанції пострілу.\n\nНа шанс влучити також впливає багато інших чинників.\n\nПояснення шансу влучення для будь-якого пострілу можна побачити, вибравши стрільця й навівши курсор на ціль.</ShootingAccuracyPawn.description>
+  <ShootingAccuracyPawn.labelForFullStatList>точність стрільби (люди)</ShootingAccuracyPawn.labelForFullStatList>
+  <StaggerDurationFactor.label>множник часу приголомшення</StaggerDurationFactor.label>
+  <StaggerDurationFactor.description>Множник на тривалість сповільнення від приголомшення, що виникає під час отримання шкоди.</StaggerDurationFactor.description>
+  <AnimalsLearningFactor.label>множник навчання тварин</AnimalsLearningFactor.label>
+  <AnimalsLearningFactor.description>Множник на швидкість навчання навичці тварин.</AnimalsLearningFactor.description>
+  <BedHungerRateFactor.label>множник голоду в ліжку</BedHungerRateFactor.label>
+  <CaravanRidingSpeedFactor.label>швидкість верхової їзди в каравані</CaravanRidingSpeedFactor.label>
+  <CaravanRidingSpeedFactor.description>Множник, що застосовується до швидкості пересування людини, коли вона їде верхи на цій тварині в складі каравану. На тваринах можна їздити лише в караванах.</CaravanRidingSpeedFactor.description>
+  <CarryingCapacity.label>вантажопідйомність</CarryingCapacity.label>
+  <CarryingCapacity.description>Кількість речей, яку ця істота може нести в руках, пащі чи інших маніпуляторах.\n\nЦе не стосується здатності перевозити вантаж у далеких мандрівках між світами.</CarryingCapacity.description>
+  <ComfyTemperatureMax.label>макс. комфортна температура</ComfyTemperatureMax.label>
+  <ComfyTemperatureMax.description>За вищої температури персонажам буде незатишно.\n\nЗа значно вищої температури в них розвинеться тепловий удар, і зрештою вони загинуть.</ComfyTemperatureMax.description>
+  <ComfyTemperatureMin.label>мін. комфортна температура</ComfyTemperatureMin.label>
+  <ComfyTemperatureMin.description>За нижчої температури персонажам буде незатишно.\n\nЗа значно нижчої температури в них розвинеться переохолодження та обмороження, і зрештою вони загинуть.</ComfyTemperatureMin.description>
+  <CrawlSpeed.label>швидкість повзання</CrawlSpeed.label>
+  <CrawlSpeed.description>Швидкість повзання в клітинках за секунду.</CrawlSpeed.description>
+  <CrawlSpeed.formatString>{0} кл./с</CrawlSpeed.formatString>
+  <EatingSpeed.label>швидкість їжі</EatingSpeed.label>
+  <EatingSpeed.description>Множник на швидкість їжі.</EatingSpeed.description>
+  <EMPResistance.label>опір ЕМІ</EMPResistance.label>
+  <EMPResistance.description>Цей механоїд має спеціальне екранування та нитки для розсіювання імпульсів, що зменшують ефект шкоди від ЕМІ на цей відсоток. Це скорочує тривалість приголомшення, спричиненого ЕМІ.</EMPResistance.description>
+  <FilthRate.label>швидкість забруднення</FilthRate.label>
+  <FilthRate.description>Скільки бруду виробляє ця істота.\n\nТварин, що забруднюють довкілля, краще тримати надворі або на солом'яних матах, де їхній бруд не завдаватиме клопоту.</FilthRate.description>
+  <FlightCooldown.label>перезарядка польоту</FlightCooldown.label>
+  <FlightCooldown.description>Час відпочинку, потрібний перед тим, як ця істота знову зможе летіти.</FlightCooldown.description>
+  <FlightCooldown.formatString>{0}с</FlightCooldown.formatString>
+  <ForagedNutritionPerDay.label>кількість зібраної їжі</ForagedNutritionPerDay.label>
+  <ForagedNutritionPerDay.description>Кількість поживності, яку ця людина автоматично збирає за день у подорожі з караваном.</ForagedNutritionPerDay.description>
+  <GlobalLearningFactor.label>загальний множник навчання</GlobalLearningFactor.label>
+  <GlobalLearningFactor.description>Множник на швидкість навчання всім навичкам.</GlobalLearningFactor.description>
+  <ImmunityGainSpeed.label>швидкість набуття імунітету</ImmunityGainSpeed.label>
+  <ImmunityGainSpeed.description>Швидкість, з якою цей персонаж набуває імунітет до хвороб.\n\nЯкщо вона надто низька, персонаж помре від хвороби ще до набуття імунітету.</ImmunityGainSpeed.description>
+  <InjuryHealingFactor.label>множник загоєння поранень</InjuryHealingFactor.label>
+  <InjuryHealingFactor.description>Множник, що застосовується до швидкості загоєння поранень людини.</InjuryHealingFactor.description>
+  <JoyFallRateFactor.label>швидкість спадання відпочинку</JoyFallRateFactor.label>
+  <JoyFallRateFactor.description>Множник на швидкість, з якою спадає потреба людини в розвагах.</JoyFallRateFactor.description>
+  <LeatherAmount.label>кількість шкіри</LeatherAmount.label>
+  <LeatherAmount.description>Кількість шкіри, яку дає свіжування цієї істоти. Це значення зменшується, якщо істоту забито не чисто або якщо її було поранено на момент смерті.</LeatherAmount.description>
+  <LifespanFactor.label>множник тривалості життя</LifespanFactor.label>
+  <LifespanFactor.description>Множник тривалості життя змінює ефективну тривалість життя істоти, скорочуючи або подовжуючи час до розвитку вікових хвороб. Множник понад 100% відкладає початок хвороб і збільшує загальну тривалість життя, а множник менше 100% прискорює початок хвороб і скорочує життя.</LifespanFactor.description>
+  <MaxFlightTime.label>макс. час польоту</MaxFlightTime.label>
+  <MaxFlightTime.description>Максимальний час, який ця істота може перебувати в польоті до приземлення.</MaxFlightTime.description>
+  <MaxFlightTime.formatString>{0}с</MaxFlightTime.formatString>
+  <MaxNutrition.label>макс. поживність</MaxNutrition.label>
+  <MaxNutrition.description>Кількість поживності, потрібна, щоб повністю наповнити шлунок цієї істоти.</MaxNutrition.description>
+  <MeatAmount.label>кількість м'яса</MeatAmount.label>
+  <MeatAmount.description>Кількість м'яса, яку дає свіжування цієї істоти. Це значення зменшується, якщо істоту забито не чисто або якщо її було поранено на момент смерті.</MeatAmount.description>
+  <MeditationFocusGain.label>приріст псифокусу від медитації</MeditationFocusGain.label>
+  <MeditationFocusGain.description>Кількість псифокусу, яку людина отримує за день медитації, без урахування бонусів від предметів зосередження.</MeditationFocusGain.description>
+  <MeditationFocusGain.formatString>{0} / день</MeditationFocusGain.formatString>
+  <MeditationFocusGain.formatStringUnfinalized>{0} / день</MeditationFocusGain.formatStringUnfinalized>
+  <MentalBreakThreshold.label>поріг нервового зриву</MentalBreakThreshold.label>
+  <MentalBreakThreshold.description>Доки чийсь настрій нижчий за цей рівень, людина перебуває під загрозою нервового зриву.\n\nСерйозність нервового зриву залежить від того, наскільки нижче порогу перебуває настрій.</MentalBreakThreshold.description>
+  <MinimumHandlingSkill.label>мінімальна навичка поводження з тваринами</MinimumHandlingSkill.label>
+  <MinimumHandlingSkill.description>Цю істоту не можна приручити, навчити чи наказати їй, якщо в людини навичка поводження з тваринами нижча за цю.</MinimumHandlingSkill.description>
+  <MoveSpeed.label>швидкість пересування</MoveSpeed.label>
+  <MoveSpeed.description>Швидкість пересування в клітинках за секунду.</MoveSpeed.description>
+  <MoveSpeed.formatString>{0} кл./с</MoveSpeed.formatString>
+  <PainShockThreshold.label>поріг больового шоку</PainShockThreshold.label>
+  <PainShockThreshold.description>Рівень болю, за якого ця істота падає від болю.</PainShockThreshold.description>
+  <PsychicEntropyMax.label>межа нейронного жару</PsychicEntropyMax.label>
+  <PsychicEntropyMax.description>Максимальна кількість нейронного жару, яку людина може безпечно витримувати.</PsychicEntropyMax.description>
+  <PsychicEntropyRecoveryRate.label>швидкість відновлення нейронного жару</PsychicEntropyRecoveryRate.label>
+  <PsychicEntropyRecoveryRate.description>Швидкість, з якою ця людина знижує нейронний жар.</PsychicEntropyRecoveryRate.description>
+  <PsychicEntropyRecoveryRate.formatString>{0}/с</PsychicEntropyRecoveryRate.formatString>
+  <PsychicSensitivity.label>психічна чутливість</PsychicSensitivity.label>
+  <PsychicSensitivity.description>Чутливіші люди сильніше страждають від негативних психічних ефектів і більше отримують від позитивних. Вища психічна чутливість також збільшує межу нейронного жару.</PsychicSensitivity.description>
+  <RestFallRateFactor.label>швидкість спадання сну</RestFallRateFactor.label>
+  <RestFallRateFactor.description>Множник на швидкість, з якою спадає потреба людини у сні.</RestFallRateFactor.description>
+  <RestRateMultiplier.label>множник швидкості відпочинку</RestRateMultiplier.label>
+  <RestRateMultiplier.description>Множник на те, як швидко істота відпочиває у сні.</RestRateMultiplier.description>
+  <ToxicEnvironmentResistance.label>опір токсичному середовищу</ToxicEnvironmentResistance.label>
+  <ToxicEnvironmentResistance.description>Наскільки ця істота стійка до впливу токсинів довкілля. Це захищає від токсичних опадів і гнильного смороду, але не від прямих атак отрутою чи впорскуваною отрутою.</ToxicEnvironmentResistance.description>
+  <ToxicResistance.label>опір токсинам</ToxicResistance.label>
+  <ToxicResistance.description>Наскільки добре ця істота опирається накопиченню токсинів.</ToxicResistance.description>
+  <Wildness.label>дикість</Wildness.label>
+  <Wildness.description>Дикіші істоти природно важче приручити, навчити й приборкати.</Wildness.description>
+  <ArrestSuccessChance.label>шанс успішного арешту</ArrestSuccessChance.label>
+  <ArrestSuccessChance.description>Наскільки ефективно ця людина заарештовує інших. Це впливає на шанс, що вона зможе заарештувати когось без опору.</ArrestSuccessChance.description>
+  <BondAnimalChanceFactor.label>множник шансу зв'язку</BondAnimalChanceFactor.label>
+  <BondAnimalChanceFactor.description>Множник на шанс встановити зв'язок із твариною під час взаємодії з нею.</BondAnimalChanceFactor.description>
+  <DrugSellPriceImprovement.label>покращення ціни продажу наркотиків</DrugSellPriceImprovement.label>
+  <DrugSellPriceImprovement.description>Коли ця людина продає ненаркотичні ліки, ціни покращуються на цей відсоток.</DrugSellPriceImprovement.description>
+  <NegotiationAbility.label>здатність до перемовин</NegotiationAbility.label>
+  <NegotiationAbility.description>Наскільки ефективно ця людина веде перемовини.\n\nЦе впливає на швидкість вербування полонених, на вплив на стосунки з фракцією під час дарування та на результат мирних переговорів.</NegotiationAbility.description>
+  <PawnBeauty.label>краса</PawnBeauty.label>
+  <PawnBeauty.description>Наскільки фізично приваблива ця людина. Це впливає на соціальні взаємодії.</PawnBeauty.description>
+  <SocialImpact.label>соціальний вплив</SocialImpact.label>
+  <SocialImpact.description>Множник на те, наскільки інші люди піддаються соціальним взаємодіям цієї людини.</SocialImpact.description>
+  <TameAnimalChance.label>шанс приручити тварину</TameAnimalChance.label>
+  <TameAnimalChance.description>Базовий шанс, що ця людина успішно приручить тварину за будь-яку спробу.\n\nНа фактичний шанс також впливає дикість тварини.\nНевдала спроба приручення може спровокувати напад тварини, особливо якщо вона злісливіша.</TameAnimalChance.description>
+  <TradePriceImprovement.label>покращення ціни торгівлі</TradePriceImprovement.label>
+  <TradePriceImprovement.description>Коли ця людина веде торговельні перемовини, ціни купівлі та продажу покращуються на цей відсоток.</TradePriceImprovement.description>
+  <TrainAnimalChance.label>шанс навчити тварину</TrainAnimalChance.label>
+  <TrainAnimalChance.description>Базовий шанс, що ця людина досягне прогресу в навчанні тварини за спробу.\n\nФактичний шанс для кожної спроби також залежить від дикості тварини, того, чи вона має зв'язок із дресирувальником, тощо.</TrainAnimalChance.description>
+  <AnimalGatherSpeed.label>швидкість збору ресурсів тварин</AnimalGatherSpeed.label>
+  <AnimalGatherSpeed.description>Швидкість, з якою ця людина доїть, стриже та іншим чином збирає ресурси з тварин.</AnimalGatherSpeed.description>
+  <AnimalGatherYield.label>вихід ресурсів тварин</AnimalGatherYield.label>
+  <AnimalGatherYield.description>Відсоток виходу, який людина отримує, коли стриже, доїть чи іншим чином збирає ресурси з живої тварини.\n\nВищі відсотки зменшують шанс змарнувати продукт.</AnimalGatherYield.description>
+  <CleaningSpeed.label>множник швидкості прибирання</CleaningSpeed.label>
+  <CleaningSpeed.description>Множник на те, як швидко ця людина прибирає бруд із землі.</CleaningSpeed.description>
+  <ConstructionSpeed.label>швидкість будівництва</ConstructionSpeed.label>
+  <ConstructionSpeed.description>Швидкість, з якою ця людина будує та ремонтує споруди.</ConstructionSpeed.description>
+  <ConstructSuccessChance.label>шанс успішного будівництва</ConstructSuccessChance.label>
+  <ConstructSuccessChance.description>Шанс, що ця людина успішно щось збудує.\nНевдача означає марну витрату часу й ресурсів.</ConstructSuccessChance.description>
+  <DeepDrillingSpeed.label>швидкість глибокого буріння</DeepDrillingSpeed.label>
+  <DeepDrillingSpeed.description>Швидкість, з якою ця людина використовує установку глибокого буріння для видобутку підземних ресурсів.</DeepDrillingSpeed.description>
+  <DrugHarvestYield.label>вихід урожаю наркотичних рослин</DrugHarvestYield.label>
+  <DrugHarvestYield.description>Вихід, який отримує ця людина під час збирання наркотичних культур.\n\nНизький вихід дає шанс, що людина випадково змарнує врожай. Високий вихід збільшує врожай із кожної рослини.</DrugHarvestYield.description>
+  <FixBrokenDownBuildingSuccessChance.label>шанс успішного ремонту</FixBrokenDownBuildingSuccessChance.label>
+  <FixBrokenDownBuildingSuccessChance.description>Шанс, що ця людина успішно відремонтує зламану споруду за допомогою компонента.\n\nНевдача означає марну витрату часу й ресурсів.\nЗауважте, що це стосується лише усунення поломок, а не ремонту пошкоджень.</FixBrokenDownBuildingSuccessChance.description>
+  <HackingSpeed.label>швидкість зламу</HackingSpeed.label>
+  <HackingSpeed.description>Як швидко ця людина зламує комп'ютерні термінали.</HackingSpeed.description>
+  <HackingStealth.label>скритність зламу</HackingStealth.label>
+  <HackingStealth.description>Скільки прогресу зламу в середньому можна зробити, перш ніж цю людину тимчасово заблокують у комп'ютерній системі. Лише деякі системи здатні виявляти злам.</HackingStealth.description>
+  <HuntingStealth.label>скритність полювання</HuntingStealth.label>
+  <HuntingStealth.description>Цей показник зменшує шанс того, що тварина, на яку полюють, нападе на мисливця.\n\nОцінка 0% означає відсутність зменшення.\nОцінка 100% означає, що тварини ніколи не нападають.</HuntingStealth.description>
+  <MiningSpeed.label>швидкість видобутку</MiningSpeed.label>
+  <MiningSpeed.description>Швидкість, з якою ця людина пробиває стіни.</MiningSpeed.description>
+  <MiningYield.label>вихід видобутку</MiningYield.label>
+  <MiningYield.description>Відсоток видобутих ресурсів, які дасть гірник.\n\nЦе стосується як видобутку зі стін, так і глибокого буріння.\nЦе не впливає на швидкість утворення кам'яних брил від глибокого буріння.</MiningYield.description>
+  <PlantHarvestYield.label>вихід урожаю рослин</PlantHarvestYield.label>
+  <PlantHarvestYield.description>Вихід, який отримує ця людина під час збирання рослин.\n\nНизький вихід дає шанс, що людина випадково змарнує врожай.</PlantHarvestYield.description>
+  <PlantWorkSpeed.label>швидкість роботи з рослинами</PlantWorkSpeed.label>
+  <PlantWorkSpeed.description>Швидкість, з якою ця людина сіє та збирає рослини.</PlantWorkSpeed.description>
+  <ReadingSpeed.label>швидкість читання</ReadingSpeed.label>
+  <ReadingSpeed.description>Множник на те, як швидко ця людина читає.</ReadingSpeed.description>
+  <ResearchSpeed.label>швидкість досліджень</ResearchSpeed.label>
+  <ResearchSpeed.description>Як швидко ця людина проводить дослідження і як швидко знаходить речі за допомогою сканувального обладнання.</ResearchSpeed.description>
+  <SmoothingSpeed.label>швидкість вирівнювання</SmoothingSpeed.label>
+  <SmoothingSpeed.description>Множник на швидкість, з якою ця людина вирівнює шорсткі кам'яні підлоги та стіни.</SmoothingSpeed.description>
+  <WorkSpeedGlobal.label>загальна швидкість роботи</WorkSpeedGlobal.label>
+  <WorkSpeedGlobal.description>Множник на швидкість персонажа під час виконання будь-якої роботи.</WorkSpeedGlobal.description>
+  <WorkSpeedGlobal.parts.2.label>Коригування від механітора</WorkSpeedGlobal.parts.2.label>
+  <MedicalOperationSpeed.label>швидкість медичних операцій</MedicalOperationSpeed.label>
+  <MedicalOperationSpeed.description>Швидкість, з якою персонаж виконує медичні операції.</MedicalOperationSpeed.description>
+  <MedicalSurgerySuccessChance.label>шанс успіху хірургічної операції</MedicalSurgerySuccessChance.label>
+  <MedicalSurgerySuccessChance.description>Базовий шанс, що персонаж успішно виконає медичну операцію.\n\nНа фактичний шанс успіху також впливають такі чинники, як обладнання, чистота приміщення, використані ліки, складність операції та натхнення.\n\nХоч би яким високим був цей показник, за будь-якої операції завжди є невеликий шанс невдачі.</MedicalSurgerySuccessChance.description>
+  <MedicalTendQuality.label>якість медичного лікування</MedicalTendQuality.label>
+  <MedicalTendQuality.description>Базова якість лікування ран і хвороб.\n\nНа фактичну якість лікування також впливають використані ліки, обладнання, везіння тощо.</MedicalTendQuality.description>
+  <MedicalTendSpeed.label>швидкість медичного лікування</MedicalTendSpeed.label>
+  <MedicalTendSpeed.description>Швидкість, з якою персонаж лікує рани та хвороби.</MedicalTendSpeed.description>
+</LanguageData>
