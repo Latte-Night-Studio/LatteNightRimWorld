@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NamerAnimalGenericFemale.rulePack.rulesStrings>&lt;li&gt;r_name(p=6)-&gt;[NameAnimalUnisex]&lt;/li&gt;
+    &lt;li&gt;r_name(p=6)-&gt;[NameAnimalFemale]&lt;/li&gt;
+    &lt;li&gt;r_name(p=6)-&gt;[NamePersonFemale]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[exoticname]&lt;/li&gt;
+    &lt;li&gt;exoticname(p=2)-&gt;[AdjectiveBadass]&lt;/li&gt;
+    &lt;li&gt;exoticname(p=2)-&gt;[PersonBadass]&lt;/li&gt;
+    &lt;li&gt;exoticname-&gt;[Enemy]&lt;/li&gt;
+    &lt;li&gt;exoticname-&gt;[ConceptAny]&lt;/li&gt;
+    &lt;li&gt;exoticname-&gt;[Color]&lt;/li&gt;</NamerAnimalGenericFemale.rulePack.rulesStrings>
+  <NamerAnimalGenericMale.rulePack.rulesStrings>&lt;li&gt;r_name(p=6)-&gt;[NameAnimalUnisex]&lt;/li&gt;
+    &lt;li&gt;r_name(p=6)-&gt;[NameAnimalMale]&lt;/li&gt;
+    &lt;li&gt;r_name(p=6)-&gt;[NamePersonMale]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[exoticname]&lt;/li&gt;
+    &lt;li&gt;exoticname(p=2)-&gt;[AdjectiveBadass]&lt;/li&gt;
+    &lt;li&gt;exoticname(p=2)-&gt;[PersonBadass]&lt;/li&gt;
+    &lt;li&gt;exoticname-&gt;[Enemy]&lt;/li&gt;
+    &lt;li&gt;exoticname-&gt;[ConceptAny]&lt;/li&gt;
+    &lt;li&gt;exoticname-&gt;[Color]&lt;/li&gt;</NamerAnimalGenericMale.rulePack.rulesStrings>
+  <NamerArtCommon.rulePack.rulesStrings>&lt;li&gt;r_art_name(p=4)-&gt;[Artwork] [Trans] [ConceptAny]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=4)-&gt;[maybe_a] [maybe_adjective] [Artwork]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [ConceptAny]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [Vegetable]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [Game]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [Animal]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [Gore]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [NaturalObject]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [PersonFamily]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[maybe_a] [maybe_adjective] [Enemy]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=2)-&gt;[Artwork] № [art_name_numeric]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;№ [art_name_numeric]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[art_name_numeric]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[Artwork] [art_name_numeric]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[ConceptAny] № [art_name_numeric]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[art_name_numeric] [Trans] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=6)-&gt;[Artwork] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[maybe_a] [ANYPAWN_nameIndef] [Trans] [Color]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[ANYPAWN_nameIndef]: [PersonalCharacteristic]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[PersonalCharacteristic] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[ConceptAny] [Trans] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[maybe_a] [Artwork] [Trans] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][Digit][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][Digit][Digit][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][Digit][Digit][Digit][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][RomanNumeral][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][RomanNumeral][Digit][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][Digit][RomanNumeral][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][Digit][RomanNumeral][Digit][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][RomanNumeral][Digit][RomanNumeral][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;art_name_numeric-&gt;[maybe_letter][RomanNumeral][Digit][Digit][RomanNumeral][maybe_letter]&lt;/li&gt;
+    &lt;li&gt;maybe_letter(p=8)-&gt;&lt;/li&gt;
+    &lt;li&gt;maybe_letter-&gt;[Letter]&lt;/li&gt;
+    &lt;li&gt;maybe_letter-&gt;[Letter][Letter]&lt;/li&gt;
+    &lt;li&gt;maybe_a(p=3)-&gt;&lt;/li&gt;
+    &lt;li&gt;maybe_a-&gt;&lt;/li&gt;
+    &lt;li&gt;maybe_adjective(p=5)-&gt;&lt;/li&gt;
+    &lt;li&gt;maybe_adjective(p=2)-&gt;[AdjectiveAngsty]&lt;/li&gt;
+    &lt;li&gt;maybe_adjective-&gt;[AdjectiveBadass]&lt;/li&gt;
+    &lt;li&gt;maybe_adjective-&gt;[Color]&lt;/li&gt;</NamerArtCommon.rulePack.rulesStrings>
+  <NamerArtWeapon.rulePack.rulesStrings>&lt;li&gt;r_art_name-&gt;[ConceptBadass]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[AnimalBadass]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[AdjectiveBadass] [AnimalBadass]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[ColorBadass] [AnimalBadass]&lt;/li&gt;
+    &lt;li&gt;r_art_name-&gt;[ConceptBadass] [ColorBadass]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[ConceptBadass] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[AnimalBadass] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[PersonBadass] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[PersonAlly] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[PersonFamily] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[ConceptBadass] [ANYPAWN_nameIndef]&lt;/li&gt;
+    &lt;li&gt;r_art_name(p=3)-&gt;[ColorBadass] [ANYPAWN_nameIndef]&lt;/li&gt;</NamerArtWeapon.rulePack.rulesStrings>
+  <ArtNameUtility.rulePack.rulesFiles>&lt;li&gt;Artwork-&gt;Words/Nouns/Artworks&lt;/li&gt;</ArtNameUtility.rulePack.rulesFiles>
+  <NamerFactionMechanoid.rulePack.rulesStrings>&lt;li&gt;r_name-&gt;[msyl][msyl] [mechhive]&lt;/li&gt;
+    &lt;li&gt;mechhive-&gt;вулик&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;nyar&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;alg&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;xan&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;zel&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;kil&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;len&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;lax&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;alph&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;ome&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;iri&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;slin&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;toth&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;arth&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;unth&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;ox&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;arm&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;murd&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;zen&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;yoth&lt;/li&gt;
+    &lt;li&gt;msyl-&gt;lite&lt;/li&gt;</NamerFactionMechanoid.rulePack.rulesStrings>
+  <NamerFactionOutlander.rulePack.rulesFiles>&lt;li&gt;political_union_outlander-&gt;Words/Nouns/PoliticalUnions_Outlander&lt;/li&gt;
+    &lt;li&gt;political_adjective-&gt;Words/Adjectives/PoliticalUnions&lt;/li&gt;</NamerFactionOutlander.rulePack.rulesFiles>
+  <NamerFactionOutlander.rulePack.rulesStrings>&lt;li&gt;r_name(p=3)-&gt;[nearnameinitial]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[nearnameinitial] [political_union_outlander]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[nearnameinitial] [political_adjective] [political_union_outlander]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[political_union_outlander] [nearnameinitial]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[political_adjective] [political_union_outlander] [nearnameinitial]&lt;/li&gt;
+    &lt;li&gt;nearnameinitial(p=3)-&gt;[PlaceOutlander]&lt;/li&gt;
+    &lt;li&gt;nearnameinitial-&gt;[Direction] [PlaceOutlander]&lt;/li&gt;</NamerFactionOutlander.rulePack.rulesStrings>
+  <NamerFactionPirate.rulePack.rulesFiles>&lt;li&gt;groupname-&gt;Words/Nouns/GroupNames&lt;/li&gt;</NamerFactionPirate.rulePack.rulesFiles>
+  <NamerFactionPirate.rulePack.rulesStrings>&lt;li&gt;r_name-&gt;The [AnimalBadass]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [AnimalBadass] Men&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [AnimalBadass]s of [ConceptBadass]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [PersonBadass]s of [ConceptBadass]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [PersonBadass]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [Enemy]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [Weapon] Men&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [Weapon]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [Weapon] [AnimalBadass]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [Weapon] [Enemy]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [ColorBadass] [Weapon]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [ColorBadass] [AnimalBadass]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [ColorBadass] [PersonBadass]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [ColorBadass] [Enemy]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [PersonBadass] [groupname]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [Enemy] [Enemy]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [AdjectiveBadass] [groupname]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [AdjectiveBadass] [AnimalBadass]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [AdjectiveBadass] [Enemy]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [AdjectiveBadass] [PersonBadass]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [PersonAlly]s of [ConceptBadass]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.4)-&gt;The Eaters of [Gore]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[NamePerson]'s [Enemy]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[NamePerson]'s [AnimalBadass]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[NamePerson]'s [Weapon]s&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[Weapon] [groupname]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[ConceptBadass] [groupname]&lt;/li&gt;</NamerFactionPirate.rulePack.rulesStrings>
+  <NamerFactionTribal.rulePack.rulesFiles>&lt;li&gt;political_union_tribal-&gt;Words/Nouns/PoliticalUnions_Tribal&lt;/li&gt;</NamerFactionTribal.rulePack.rulesFiles>
+  <NamerFactionTribal.rulePack.rulesStrings>&lt;li&gt;r_name-&gt;[WordTribal] [political_union_tribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [WordTribal] [political_union_tribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [Color] [TerrainFeature] [political_union_tribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[political_union_tribal] [WordTribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [Color] [Animal] [WordTribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;The [political_union_tribal] of the [TerrainFeature]&lt;/li&gt;</NamerFactionTribal.rulePack.rulesStrings>
+  <NamerInitialSettlementColony.rulePack.rulesStrings>&lt;li&gt;r_name-&gt;Колонія&lt;/li&gt;</NamerInitialSettlementColony.rulePack.rulesStrings>
+  <NamerInitialSettlementTribe.rulePack.rulesStrings>&lt;li&gt;r_name-&gt;Село&lt;/li&gt;</NamerInitialSettlementTribe.rulePack.rulesStrings>
+  <NamerSettlementOutlander.rulePack.rulesStrings>&lt;li&gt;r_name(p=12)-&gt;[townname_wordgen]&lt;/li&gt;
+    &lt;li&gt;r_name(p=6)-&gt;[townname_fixed]&lt;/li&gt;
+    &lt;li&gt;r_name(p=4)-&gt;[townname_combo]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[townname_near]&lt;/li&gt;
+    &lt;li&gt;topicalnoun-&gt;[Vegetable]&lt;/li&gt;
+    &lt;li&gt;topicalnoun-&gt;[Game]&lt;/li&gt;
+    &lt;li&gt;topicalnoun-&gt;[BodyPart]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[topicalnoun] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[topicalnoun] [Community]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[topicalnoun] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[topicalnoun] [Community]&lt;/li&gt;
+    &lt;li&gt;townname_combo(p=2)-&gt;[concept_positive] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;townname_combo(p=2)-&gt;[concept_positive] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;townname_combo(p=2)-&gt;[concept_positive] [Community]&lt;/li&gt;
+    &lt;li&gt;townname_combo(p=3)-&gt;[Character] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;townname_combo(p=3)-&gt;[Character] [Community]&lt;/li&gt;
+    &lt;li&gt;townname_near-&gt;[nearnameinitial]-при-[TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;townname_near-&gt;[nearnameinitial]-біля-[TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;townname_near-&gt;[nearnameinitial]-на-[TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;nearnameinitial-&gt;[townname_wordgen]&lt;/li&gt;
+    &lt;li&gt;nearnameinitial-&gt;[Community]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen(p=2)-&gt;[SylE][SylE]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen(p=2)-&gt;[SylE][SylE][SylE]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen(p=2)-&gt;[SylE][townend]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen(p=2)-&gt;[SylE][SylE][townend]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen-&gt;[TerrainFeature][townend]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen-&gt;[topicalnoun][townend]&lt;/li&gt;
+    &lt;li&gt;townend-&gt;ville&lt;/li&gt;
+    &lt;li&gt;townend-&gt;town&lt;/li&gt;
+    &lt;li&gt;townend-&gt;hurst&lt;/li&gt;
+    &lt;li&gt;townend-&gt;bourne&lt;/li&gt;
+    &lt;li&gt;townend-&gt;brad&lt;/li&gt;
+    &lt;li&gt;townend-&gt;dale&lt;/li&gt;
+    &lt;li&gt;townend-&gt;hope&lt;/li&gt;
+    &lt;li&gt;townend-&gt;ing&lt;/li&gt;
+    &lt;li&gt;townend-&gt;ness&lt;/li&gt;
+    &lt;li&gt;townend-&gt;mere&lt;/li&gt;
+    &lt;li&gt;townend-&gt;shaw&lt;/li&gt;
+    &lt;li&gt;townend-&gt;wick&lt;/li&gt;
+    &lt;li&gt;townend-&gt;ton&lt;/li&gt;
+    &lt;li&gt;townend-&gt;ston&lt;/li&gt;
+    &lt;li&gt;townend-&gt;os&lt;/li&gt;
+    &lt;li&gt;townend-&gt;den&lt;/li&gt;
+    &lt;li&gt;townend-&gt;tas&lt;/li&gt;
+    &lt;li&gt;townend-&gt;wood&lt;/li&gt;
+    &lt;li&gt;townend-&gt;land&lt;/li&gt;
+    &lt;li&gt;townend-&gt;worth&lt;/li&gt;
+    &lt;li&gt;townend-&gt;roon&lt;/li&gt;
+    &lt;li&gt;townend-&gt;ron&lt;/li&gt;
+    &lt;li&gt;townend-&gt;well&lt;/li&gt;</NamerSettlementOutlander.rulePack.rulesStrings>
+  <NamerSettlementPirate.rulePack.rulesStrings>&lt;li&gt;r_name(p=4)-&gt;[townname_combo]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[townname_wordgen]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[AnimalBadass] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[AnimalBadass] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[ConceptBadass] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[ConceptBadass] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[PersonBadass] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[PersonBadass] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[Enemy] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[Enemy] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[Weapon] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[Weapon] [geography]&lt;/li&gt;
+    &lt;li&gt;townname_combo-&gt;[ColorBadass] [geography]&lt;/li&gt;
+    &lt;li&gt;geography(p=2)-&gt;[TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;geography-&gt;[Community]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen(p=2)-&gt;[SylE][SylE]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen(p=2)-&gt;[SylE][SylE][SylE]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen(p=2)-&gt;[SylE][townendevil]&lt;/li&gt;
+    &lt;li&gt;townname_wordgen(p=2)-&gt;[SylE][SylE][townendevil]&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;vast&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;varg&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;vix&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;tor&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;tear&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;cut&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;lop&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;oze&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;ozzle&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;latch&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;lock&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;burn&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;sear&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;shank&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;hurt&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;vash&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;warg&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;wug&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;thot&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;thard&lt;/li&gt;
+    &lt;li&gt;townendevil-&gt;thad&lt;/li&gt;</NamerSettlementPirate.rulePack.rulesStrings>
+  <NamerSettlementTribal.rulePack.rulesStrings>&lt;li&gt;r_name(p=2)-&gt;[WordTribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[Color] [WordTribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[Color] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[WordTribal] [TerrainFeature]&lt;/li&gt;</NamerSettlementTribal.rulePack.rulesStrings>
+  <EmpireNameUtility.rulePack.rulesFiles>&lt;li&gt;ImperialNameFirstMale-&gt;Names/Imperial_First_Male&lt;/li&gt;
+    &lt;li&gt;ImperialNameFirstFemale-&gt;Names/Imperial_First_Female&lt;/li&gt;
+    &lt;li&gt;ImperialNameLast-&gt;Names/Imperial_Last&lt;/li&gt;</EmpireNameUtility.rulePack.rulesFiles>
+  <EmpireNameUtility.rulePack.rulesStrings>&lt;li&gt;WordImperial(p=4)-&gt;[SylB][SylB]&lt;/li&gt;
+    &lt;li&gt;WordImperial(p=2)-&gt;[SylB][SylB][SylB]&lt;/li&gt;
+    &lt;li&gt;WordImperial(p=0.2)-&gt;[SylB][SylB][SylB][SylB]&lt;/li&gt;</EmpireNameUtility.rulePack.rulesStrings>
+  <NamerPersonCorunan.rulePack.rulesStrings>&lt;li&gt;r_name(p=2)-&gt;[WordTribal] [WordTribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[WordTribal] '[AnimalBadass]' [WordTribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[Color] [WordTribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[WordTribal] [Animal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[Animal] [WordTribal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[Color] [Animal]&lt;/li&gt;</NamerPersonCorunan.rulePack.rulesStrings>
+  <NamerQuestDefault.rulePack.rulesFiles>&lt;li&gt;quest-&gt;Words/Nouns/Quests&lt;/li&gt;
+    &lt;li&gt;adjectiveCurious-&gt;Words/Adjectives/Curious&lt;/li&gt;</NamerQuestDefault.rulePack.rulesFiles>
+  <NamerQuestDefault.rulePack.rulesStrings>&lt;li&gt;defaultQuestName-&gt;[adjectiveCurious] [quest]&lt;/li&gt;</NamerQuestDefault.rulePack.rulesStrings>
+  <NamerScenario.rulePack.rulesFiles>&lt;li&gt;story-&gt;Words/Nouns/Stories&lt;/li&gt;</NamerScenario.rulePack.rulesFiles>
+  <NamerScenario.rulePack.rulesStrings>&lt;li&gt;r_name-&gt;[story] [Trans] [Weapon]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[story] [Trans] [Animal]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[story] [Trans] [TerrainFeature]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[story] [Trans] [PersonJob]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[story] [Trans] [ConceptAny]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[ConceptAny] [story]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[story] [Trans] [Community]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[AdjectiveAny] [story]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[story] [Trans] [Game]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[story] у [Color] і [Color]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[Color] [story]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[story] [RomanNumeral]&lt;/li&gt;</NamerScenario.rulePack.rulesStrings>
+  <NamerTraderGeneral.rulePack.rulesFiles>&lt;li&gt;businessname-&gt;Names/Business&lt;/li&gt;
+    &lt;li&gt;businesstype-&gt;Words/Nouns/BusinessTypes&lt;/li&gt;</NamerTraderGeneral.rulePack.rulesFiles>
+  <NamerTraderGeneral.rulePack.rulesStrings>&lt;li&gt;r_name(p=4)-&gt;[businessname] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[NamePerson] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[maybe_adjective] [Animal] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name-&gt;[Letter][Letter] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.5)-&gt;[PersonAlly] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.5)-&gt;[AdjectiveFriendly] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.5)-&gt;[AdjectiveBadass] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.3)-&gt;[PersonFamily] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.3)-&gt;[maybe_adjective] [NaturalObject] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.2)-&gt;[maybe_adjective] [TreeType] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.2)-&gt;[maybe_adjective] [Vegetable] [businesstype]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.2)-&gt;[Direction] [businesstype]&lt;/li&gt;
+    &lt;li&gt;maybe_adjective-&gt;&lt;/li&gt;
+    &lt;li&gt;maybe_adjective-&gt;[Color]&lt;/li&gt;
+    &lt;li&gt;maybe_adjective-&gt;[AdjectiveFriendly]&lt;/li&gt;
+    &lt;li&gt;maybe_adjective-&gt;[AdjectiveBadass]&lt;/li&gt;</NamerTraderGeneral.rulePack.rulesStrings>
+  <NamerArchipelago.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.2)-&gt;острів [narrative_name]&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=4)-&gt;острови&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=3)-&gt;острови&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=3)-&gt;архіпелаг&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;риф&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;атол&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;скелі&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;острівці&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;миси&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;ланцюг&lt;/li&gt;</NamerArchipelago.rulePack.rulesStrings>
+  <NamerAridShrubland.rulePack.rulesStrings>&lt;li&gt;terrain_word(p=4)-&gt;чагарники&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=4)-&gt;хащі&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=2)-&gt;плато&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=2)-&gt;порісль&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;пустеля&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;кущі&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;зарості&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;пустощі&lt;/li&gt;</NamerAridShrubland.rulePack.rulesStrings>
+  <NamerBay.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.2)-&gt;затока [narrative_name]&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=6)-&gt;затока&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;бухта&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;залива&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;якірниця&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;кове&lt;/li&gt;</NamerBay.rulePack.rulesStrings>
+  <NamerBorealForest.rulePack.rulesStrings>&lt;li&gt;terrain_word(p=6)-&gt;ліс&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=3)-&gt;тайга&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;гай&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;ліси&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;пуща&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;хаща&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;нетрі&lt;/li&gt;</NamerBorealForest.rulePack.rulesStrings>
+  <NamerDesert.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.4)-&gt;[desert_adjective] [narrative_name]&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;пласка&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;біла&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;безкрая&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;безсерда&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;виснажена&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;суха&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;довга&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;засмагла&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;сонячна&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;сліпуча&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;гаряча&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;спітніла&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;піщана&lt;/li&gt;
+    &lt;li&gt;desert_adjective-&gt;кам'яна&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=6)-&gt;пустеля&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;плато&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;рівнини&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;улоговина&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;пустощі&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;пустка&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;пустелище&lt;/li&gt;</NamerDesert.rulePack.rulesStrings>
+  <NamerForest.rulePack.rulesStrings>&lt;li&gt;terrain_word(p=6)-&gt;ліс&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;гай&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;ліси&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;хаща&lt;/li&gt;</NamerForest.rulePack.rulesStrings>
+  <NamerIceSheet.rulePack.rulesStrings>&lt;li&gt;terrain_word-&gt;щит&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;простір&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=0.5)-&gt;край&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=0.3)-&gt;поле&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=0.3)-&gt;обшир&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=0.3)-&gt;поле&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=0.3)-&gt;протяжність&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=0.3)-&gt;доля&lt;/li&gt;</NamerIceSheet.rulePack.rulesStrings>
+  <NamerIsland.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.2)-&gt;острів [narrative_name]&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=4)-&gt;острів&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=2)-&gt;острів&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;риф&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;атол&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;скеля&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;острівець&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;мис&lt;/li&gt;</NamerIsland.rulePack.rulesStrings>
+  <NamerLake.rulePack.rulesStrings>&lt;li&gt;r_name-&gt;озеро [narrative_name]&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=6)-&gt;озеро&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;ставок&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;улоговина&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;водосховище&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=0.3)-&gt;калюжа&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=0.3)-&gt;лох&lt;/li&gt;</NamerLake.rulePack.rulesStrings>
+  <NamerMountainRange.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.2)-&gt;гора [narrative_name]&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=5)-&gt;гори&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=2)-&gt;хребет&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;вершини&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;пагорби&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;скелі&lt;/li&gt;</NamerMountainRange.rulePack.rulesStrings>
+  <NamerOcean.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.4)-&gt;[ocean_adjective] [narrative_name]&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;синій&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;білий&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;сірий&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;ясний&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;вітряний&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;штормовий&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;спокійний&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;широкий&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;безкраїй&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;плаский&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;нерухомий&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;хвилястий&lt;/li&gt;
+    &lt;li&gt;ocean_adjective-&gt;лагідний&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=6)-&gt;океан&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=3)-&gt;море&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;простір&lt;/li&gt;</NamerOcean.rulePack.rulesStrings>
+  <NamerPeninsula.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.2)-&gt;мис [narrative_name]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.2)-&gt;край [narrative_name]&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=5)-&gt;півострів&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=2)-&gt;мис&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;край&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;наволок&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;ріг&lt;/li&gt;</NamerPeninsula.rulePack.rulesStrings>
+  <NamerSea.rulePack.rulesStrings>&lt;li&gt;terrain_word(p=6)-&gt;море&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;лагуна&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;океан&lt;/li&gt;</NamerSea.rulePack.rulesStrings>
+  <NamerSwamp.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.1)-&gt;болото [narrative_name]&lt;/li&gt;
+    &lt;li&gt;r_name(p=0.3)-&gt;[swamp_adjective] [narrative_name]&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;мокре&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;парке&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;душне&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;гниле&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;гниюче&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;заросле&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;заплутане&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;витке&lt;/li&gt;
+    &lt;li&gt;swamp_adjective-&gt;колюче&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=6)-&gt;болото&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;улоговина&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;заболочені землі&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;баю&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;багно&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;драговина&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;болото&lt;/li&gt;</NamerSwamp.rulePack.rulesStrings>
+  <NamerTropicalRainforest.rulePack.rulesStrings>&lt;li&gt;r_name(p=0.3)-&gt;[rainforest_adjective] [narrative_name]&lt;/li&gt;
+    &lt;li&gt;rainforest_adjective-&gt;мокрий&lt;/li&gt;
+    &lt;li&gt;rainforest_adjective-&gt;паркий&lt;/li&gt;
+    &lt;li&gt;rainforest_adjective-&gt;душний&lt;/li&gt;
+    &lt;li&gt;rainforest_adjective-&gt;зарослий&lt;/li&gt;
+    &lt;li&gt;rainforest_adjective-&gt;заплутаний&lt;/li&gt;
+    &lt;li&gt;rainforest_adjective-&gt;виткий&lt;/li&gt;
+    &lt;li&gt;rainforest_adjective-&gt;колючий&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=6)-&gt;тропічний ліс&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=3)-&gt;джунглі&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;ліс&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;гай&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;ліси&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;хаща&lt;/li&gt;</NamerTropicalRainforest.rulePack.rulesStrings>
+  <NamerTundra.rulePack.rulesStrings>&lt;li&gt;terrain_word(p=4)-&gt;плато&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=4)-&gt;пустощі&lt;/li&gt;
+    &lt;li&gt;terrain_word(p=2)-&gt;тайга&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;порісль&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;чагарники&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;хащі&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;кущі&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;зарості&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;пустощі&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;простір&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;прерія&lt;/li&gt;
+    &lt;li&gt;terrain_word-&gt;рівнини&lt;/li&gt;</NamerTundra.rulePack.rulesStrings>
+</LanguageData>
