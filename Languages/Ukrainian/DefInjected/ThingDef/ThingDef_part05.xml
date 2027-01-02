@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Panther.description>Спритна й потужна велика кішка, родом із джунглів давньої Землі. Як самотні хижаки із засідок, пантери — майстри полювання на велику й дрібну здобич. Глядачі зазвичай зосереджуються на їхніх граційних рухах, а ті, хто ближче, зазвичай помічають їхню силу, що трощить черепи.</Panther.description>
+  <Panther.tools.left_claw.label>лівий кіготь</Panther.tools.left_claw.label>
+  <Panther.tools.left_claw.labelNoLocation>кіготь</Panther.tools.left_claw.labelNoLocation>
+  <Panther.tools.right_claw.label>правий кіготь</Panther.tools.right_claw.label>
+  <Panther.tools.right_claw.labelNoLocation>кіготь</Panther.tools.right_claw.labelNoLocation>
+  <Panther.tools.head.label>голова</Panther.tools.head.label>
+  <Cat.label>кіт</Cat.label>
+  <Cat.description>Один із перших домашніх улюбленців людства, кіт — невеликий ссавець, що полює на шкідників. Відомі своєю відлюдькуватістю, кішки все ж популярні супутники завдяки незалежності, спокійній вдачі й гарному хутру, яке приємно гладити.</Cat.description>
+  <Cat.tools.left_claw.label>лівий кіготь</Cat.tools.left_claw.label>
+  <Cat.tools.left_claw.labelNoLocation>кіготь</Cat.tools.left_claw.labelNoLocation>
+  <Cat.tools.right_claw.label>правий кіготь</Cat.tools.right_claw.label>
+  <Cat.tools.right_claw.labelNoLocation>кіготь</Cat.tools.right_claw.labelNoLocation>
+  <Cat.tools.head.label>голова</Cat.tools.head.label>
+  <GuineaPig.label>морська свинка</GuineaPig.label>
+  <GuineaPig.description>Ні свиня, ні істота з Гвінеї — цих маленьких гризунів розводять як домашніх улюбленців і смачну вечерю.</GuineaPig.description>
+  <GuineaPig.tools.left_claw.label>лівий кіготь</GuineaPig.tools.left_claw.label>
+  <GuineaPig.tools.left_claw.labelNoLocation>кіготь</GuineaPig.tools.left_claw.labelNoLocation>
+  <GuineaPig.tools.right_claw.label>правий кіготь</GuineaPig.tools.right_claw.label>
+  <GuineaPig.tools.right_claw.labelNoLocation>кіготь</GuineaPig.tools.right_claw.labelNoLocation>
+  <GuineaPig.tools.head.label>голова</GuineaPig.tools.head.label>
+  <Husky.label>хаскі</Husky.label>
+  <Husky.description>Великий енергійний пес із густою шерстю, щоб залишатися комфортним в арктичних умовах.</Husky.description>
+  <Husky.tools.left_claw.label>лівий кіготь</Husky.tools.left_claw.label>
+  <Husky.tools.left_claw.labelNoLocation>кіготь</Husky.tools.left_claw.labelNoLocation>
+  <Husky.tools.right_claw.label>правий кіготь</Husky.tools.right_claw.label>
+  <Husky.tools.right_claw.labelNoLocation>кіготь</Husky.tools.right_claw.labelNoLocation>
+  <Husky.tools.head.label>голова</Husky.tools.head.label>
+  <LabradorRetriever.label>лабрадор-ретривер</LabradorRetriever.label>
+  <LabradorRetriever.description>Дуже універсальний пес середнього розміру. Спочатку виведений, щоб приносити підстрелених на полюванні птахів, лабрадор також чудовий сторожовий пес, товариш для ігор і друг сім'ї.</LabradorRetriever.description>
+  <LabradorRetriever.tools.left_claw.label>лівий кіготь</LabradorRetriever.tools.left_claw.label>
+  <LabradorRetriever.tools.left_claw.labelNoLocation>кіготь</LabradorRetriever.tools.left_claw.labelNoLocation>
+  <LabradorRetriever.tools.right_claw.label>правий кіготь</LabradorRetriever.tools.right_claw.label>
+  <LabradorRetriever.tools.right_claw.labelNoLocation>кіготь</LabradorRetriever.tools.right_claw.labelNoLocation>
+  <LabradorRetriever.tools.head.label>голова</LabradorRetriever.tools.head.label>
+  <Monkey.label>мавпа</Monkey.label>
+  <Monkey.description>Невеликий примат; мавпа може використовувати свій закручений хвіст, щоб хапатися за гілки, залишаючи руки вільними для інших справ. Мавпи егоїстичні, але розумні, і їх можна навчити виконувати досить складні завдання.</Monkey.description>
+  <Monkey.tools.left_fist.label>лівий кулак</Monkey.tools.left_fist.label>
+  <Monkey.tools.left_fist.labelNoLocation>кулак</Monkey.tools.left_fist.labelNoLocation>
+  <Monkey.tools.right_fist.label>правий кулак</Monkey.tools.right_fist.label>
+  <Monkey.tools.right_fist.labelNoLocation>кулак</Monkey.tools.right_fist.labelNoLocation>
+  <Monkey.tools.head.label>голова</Monkey.tools.head.label>
+  <YorkshireTerrier.label>йоркширський тер'єр</YorkshireTerrier.label>
+  <YorkshireTerrier.description>Маленький пес із врівноваженим характером. Спочатку виведений для полювання на щурів, згодом став виставковою й декоративною твариною. Дехто вважає його непотрібним, але підйом настрою, який він дає, тулячись, може переважити вартість його годування.</YorkshireTerrier.description>
+  <YorkshireTerrier.tools.left_claw.label>лівий кіготь</YorkshireTerrier.tools.left_claw.label>
+  <YorkshireTerrier.tools.left_claw.labelNoLocation>кіготь</YorkshireTerrier.tools.left_claw.labelNoLocation>
+  <YorkshireTerrier.tools.right_claw.label>правий кіготь</YorkshireTerrier.tools.right_claw.label>
+  <YorkshireTerrier.tools.right_claw.labelNoLocation>кіготь</YorkshireTerrier.tools.right_claw.labelNoLocation>
+  <YorkshireTerrier.tools.cute_little_teeth.label>милі дрібні зубки</YorkshireTerrier.tools.cute_little_teeth.label>
+  <YorkshireTerrier.tools.head.label>голова</YorkshireTerrier.tools.head.label>
+  <Chicken.label>курка</Chicken.label>
+  <Chicken.description>Найтрадиційніший фермерський птах; курку розводять заради яєць і м'яса. Вона дуже швидко росте й дуже часто несе яйця.</Chicken.description>
+  <Chicken.tools.claws.label>кігті</Chicken.tools.claws.label>
+  <Chicken.tools.beak.label>дзьоб</Chicken.tools.beak.label>
+  <Chicken.tools.head.label>голова</Chicken.tools.head.label>
+  <Duck.label>качка</Duck.label>
+  <Duck.description>Дуже поширений вид фермерського птаха, що також трапляється в дикій природі; качку розводять заради смачного м'яса. Вона росте швидко, але несе яйця досить рідко.</Duck.description>
+  <Duck.tools.claws.label>кігті</Duck.tools.claws.label>
+  <Duck.tools.beak.label>дзьоб</Duck.tools.beak.label>
+  <Duck.tools.head.label>голова</Duck.tools.head.label>
+  <Goose.label>гуска</Goose.label>
+  <Goose.description>Одомашнений птах, якого люди тримають для яєць і м'яса. Несе яйця дуже часто, однак вони довго вилуплюються.</Goose.description>
+  <Goose.tools.claws.label>кігті</Goose.tools.claws.label>
+  <Goose.tools.beak.label>дзьоб</Goose.tools.beak.label>
+  <Goose.tools.head.label>голова</Goose.tools.head.label>
+  <Turkey.label>індик</Turkey.label>
+  <Turkey.description>Короткий товстий нелітаючий птах, відомий своїм кумедним «булькотливим» криком. Його давно одомашнено, але він також живе в дикій природі.</Turkey.description>
+  <Turkey.tools.claws.label>кігті</Turkey.tools.claws.label>
+  <Turkey.tools.beak.label>дзьоб</Turkey.tools.beak.label>
+  <Turkey.tools.head.label>голова</Turkey.tools.head.label>
+  <Bison.label>бізон</Bison.label>
+  <Bison.description>Великий рослиноїдний ссавець, що трапляється в савані. Приручені досить лагідні, але розлючені — швидкі й небезпечні.</Bison.description>
+  <Bison.tools.head.label>голова</Bison.tools.head.label>
+  <Bison.tools.left_hoof.label>ліве копито</Bison.tools.left_hoof.label>
+  <Bison.tools.left_hoof.labelNoLocation>копито</Bison.tools.left_hoof.labelNoLocation>
+  <Bison.tools.right_hoof.label>праве копито</Bison.tools.right_hoof.label>
+  <Bison.tools.right_hoof.labelNoLocation>копито</Bison.tools.right_hoof.labelNoLocation>
+  <Boomalope.label>бумолоп</Boomalope.label>
+  <Boomalope.description>Виведений для виробництва хімікатів, бумолоп вирощує великий мішок летких хімікатів на спині. Хоча він слабкий і крихкий для свого розміру, інші тварини навчилися уникати його через величезний вибух, який він спричиняє, коли гине. Його можна доїти, щоб отримувати хімпаливо — дуже обережно.</Boomalope.description>
+  <Boomalope.tools.head.label>голова</Boomalope.tools.head.label>
+  <Boomalope.tools.left_hoof.label>ліве копито</Boomalope.tools.left_hoof.label>
+  <Boomalope.tools.left_hoof.labelNoLocation>копито</Boomalope.tools.left_hoof.labelNoLocation>
+  <Boomalope.tools.right_hoof.label>праве копито</Boomalope.tools.right_hoof.label>
+  <Boomalope.tools.right_hoof.labelNoLocation>копито</Boomalope.tools.right_hoof.labelNoLocation>
+  <Caribou.label>карибу</Caribou.label>
+  <Caribou.description>Великий представник родини оленів, добре пристосований до життя в холодному кліматі. Карибу можна доїти, але вони відмовляються носити в'юки.</Caribou.description>
+  <Caribou.tools.left_hoof.label>ліве копито</Caribou.tools.left_hoof.label>
+  <Caribou.tools.left_hoof.labelNoLocation>копито</Caribou.tools.left_hoof.labelNoLocation>
+  <Caribou.tools.right_hoof.label>праве копито</Caribou.tools.right_hoof.label>
+  <Caribou.tools.right_hoof.labelNoLocation>копито</Caribou.tools.right_hoof.labelNoLocation>
+  <Caribou.tools.head.label>голова</Caribou.tools.head.label>
+  <Cow.label>корова</Cow.label>
+  <Cow.description>Велика одомашнена парнокопитна тварина; корів розводять тисячоліттями заради великої кількості молока, м'яса й шкіри. Вони винятково лагідні створіння й ніколи не прагнуть помсти, скільком би раз їх не ранили. Більшість із них настільки пристосовані до фермерського життя, що не виживуть у дикій природі.</Cow.description>
+  <Cow.race.meatLabel>яловичина</Cow.race.meatLabel>
+  <Cow.tools.head.label>голова</Cow.tools.head.label>
+  <Cow.tools.left_hoof.label>ліве копито</Cow.tools.left_hoof.label>
+  <Cow.tools.left_hoof.labelNoLocation>копито</Cow.tools.left_hoof.labelNoLocation>
+  <Cow.tools.right_hoof.label>праве копито</Cow.tools.right_hoof.label>
+  <Cow.tools.right_hoof.labelNoLocation>копито</Cow.tools.right_hoof.labelNoLocation>
+  <Donkey.label>віслюк</Donkey.label>
+  <Donkey.description>Невеликий родич коня, одомашнений у давнину для фермерської роботи. Його дурнуватий крик водночас дратівливий і зворушливий.\n\nУ каравані люди можуть їхати на віслюках, щоб підвищити швидкість каравану.</Donkey.description>
+  <Donkey.tools.head.label>голова</Donkey.tools.head.label>
+  <Donkey.tools.left_hoof.label>ліве копито</Donkey.tools.left_hoof.label>
+  <Donkey.tools.left_hoof.labelNoLocation>копито</Donkey.tools.left_hoof.labelNoLocation>
+  <Donkey.tools.right_hoof.label>праве копито</Donkey.tools.right_hoof.label>
+  <Donkey.tools.right_hoof.labelNoLocation>копито</Donkey.tools.right_hoof.labelNoLocation>
+  <Dromedary.label>дромедар</Dromedary.label>
+  <Dromedary.description>Великий наземний ссавець, пристосований до посушливих середовищ. Одомашнений із давніх часів, його шкіра винятково добре ізолює від спеки пустелі, а молоко досить поживне. Його можна використовувати як в'ючну тварину й верхівця, але погойдлива хода робить їзду на ньому повільнішою, ніж на коні.\n\nЗберігаючи воду у великих горбах і повертаючи вологу з подиху під час видиху, він може тижнями обходитися без пиття.\n\nУ каравані люди можуть їхати на дромедарах, щоб підвищити швидкість каравану.</Dromedary.description>
+  <Dromedary.tools.left_hoof.label>ліве копито</Dromedary.tools.left_hoof.label>
+  <Dromedary.tools.left_hoof.labelNoLocation>копито</Dromedary.tools.left_hoof.labelNoLocation>
+  <Dromedary.tools.right_hoof.label>праве копито</Dromedary.tools.right_hoof.label>
+  <Dromedary.tools.right_hoof.labelNoLocation>копито</Dromedary.tools.right_hoof.labelNoLocation>
+  <Dromedary.tools.head.label>голова</Dromedary.tools.head.label>
+  <Elephant.label>слон</Elephant.label>
+  <Elephant.description>Найбільша незмінена наземна тварина. Слони мають довгий хобот, яким маніпулюють предметами, і гострі бивні, якими розпорюють нападників. Цінні бивні мертвого слона можна видобути, обробивши його тушу.\n\nРозумні створіння зі складними соціальними стосунками, слони можуть використовуватися як в'ючні тварини або бути навчені виконувати найскладніші завдання. Вони живуть довго й, як відомо, пам'ятають події та стосунки багатьох десятиліть тому.</Elephant.description>
+  <Elephant.tools.tusk.label>бивень</Elephant.tools.tusk.label>
+  <Elephant.tools.left_foot.label>ліва стопа</Elephant.tools.left_foot.label>
+  <Elephant.tools.left_foot.labelNoLocation>стопа</Elephant.tools.left_foot.labelNoLocation>
+  <Elephant.tools.right_foot.label>права стопа</Elephant.tools.right_foot.label>
+  <Elephant.tools.right_foot.labelNoLocation>стопа</Elephant.tools.right_foot.labelNoLocation>
+  <Elephant.tools.head.label>голова</Elephant.tools.head.label>
+  <Elk.label>лось</Elk.label>
+  <Elk.description>Великий представник родини оленів, добре пристосований до життя в холодному кліматі. Одомашнених лосів можна доїти, але вони відмовляються носити в'юки.</Elk.description>
+  <Elk.tools.left_hoof.label>ліве копито</Elk.tools.left_hoof.label>
+  <Elk.tools.left_hoof.labelNoLocation>копито</Elk.tools.left_hoof.labelNoLocation>
+  <Elk.tools.right_hoof.label>праве копито</Elk.tools.right_hoof.label>
+  <Elk.tools.right_hoof.labelNoLocation>копито</Elk.tools.right_hoof.labelNoLocation>
+  <Elk.tools.head.label>голова</Elk.tools.head.label>
+  <Goat.label>коза</Goat.label>
+  <Goat.description>Природно цікаві до світу, кози — одні з найпривітніших одомашнених створінь, виведених людством.</Goat.description>
+  <Goat.tools.head.label>голова</Goat.tools.head.label>
+  <Horse.label>кінь</Horse.label>
+  <Horse.description>Великий копитний ссавець із короткою шерстю, довгою гривою й довгим хвостом. Коней одомашнили ще з давніх часів.\n\nУ каравані люди можуть їхати на конях, щоб підвищити швидкість каравану.</Horse.description>
+  <Horse.race.meatLabel>конина</Horse.race.meatLabel>
+  <Horse.tools.head.label>голова</Horse.tools.head.label>
+  <Horse.tools.left_hoof.label>ліве копито</Horse.tools.left_hoof.label>
+  <Horse.tools.left_hoof.labelNoLocation>копито</Horse.tools.left_hoof.labelNoLocation>
+  <Horse.tools.right_hoof.label>праве копито</Horse.tools.right_hoof.label>
+  <Horse.tools.right_hoof.labelNoLocation>копито</Horse.tools.right_hoof.labelNoLocation>
+  <Muffalo.label>муфало</Muffalo.label>
+  <Muffalo.description>Великий стадний рослиноїдний ссавець, нащадок буйвола, пристосований як до холодного, так і до теплого середовища. Розлючені муфало смертоносні, але приручені досить лагідні й можуть використовуватися як в'ючні тварини.\n\nНіхто точно не знає, чому вони сині, — можливо, це якийсь ранній генетичний експеримент, який просто так і не змінили.</Muffalo.description>
+  <Muffalo.tools.head.label>голова</Muffalo.tools.head.label>
+  <Muffalo.tools.left_hoof.label>ліве копито</Muffalo.tools.left_hoof.label>
+  <Muffalo.tools.left_hoof.labelNoLocation>копито</Muffalo.tools.left_hoof.labelNoLocation>
+  <Muffalo.tools.right_hoof.label>праве копито</Muffalo.tools.right_hoof.label>
+  <Muffalo.tools.right_hoof.labelNoLocation>копито</Muffalo.tools.right_hoof.labelNoLocation>
+  <Rhinoceros.label>носоріг</Rhinoceros.label>
+  <Rhinoceros.description>Хоча він рослиноїдний, цей великий ссавець дуже легко виходить із себе. Розлючений, він своєю величезною силою й гострим рогом стає жорстоким супротивником. У одній його нозі більше м'язів, ніж у більшості людей у всьому тілі.</Rhinoceros.description>
+  <Rhinoceros.tools.horn-0.label>ріг</Rhinoceros.tools.horn-0.label>
+  <Rhinoceros.tools.horn-1.label>ріг</Rhinoceros.tools.horn-1.label>
+  <Rhinoceros.tools.head.label>голова</Rhinoceros.tools.head.label>
+  <Yak.label>як</Yak.label>
+  <Yak.description>Яки — міцна рогата худоба з масивним тілом, короткими, але товстими ногами й округлими роздвоєними копитами, розставленими, щоб допомагати їм ходити по снігу.</Yak.description>
+  <Yak.race.meatLabel>яловичина яка</Yak.race.meatLabel>
+  <Yak.tools.head.label>голова</Yak.tools.head.label>
+  <Yak.tools.left_hoof.label>ліве копито</Yak.tools.left_hoof.label>
+  <Yak.tools.left_hoof.labelNoLocation>копито</Yak.tools.left_hoof.labelNoLocation>
+  <Yak.tools.right_hoof.label>праве копито</Yak.tools.right_hoof.label>
+  <Yak.tools.right_hoof.labelNoLocation>копито</Yak.tools.right_hoof.labelNoLocation>
+  <Hare.label>заєць</Hare.label>
+  <Hare.description>Цей невеликий самотній рослиноїдний ссавець може швидко стрибнути подалі від небезпеки.</Hare.description>
+  <Hare.tools.head.label>голова</Hare.tools.head.label>
+  <Snowhare.label>сніговий заєць</Snowhare.label>
+  <Snowhare.description>Ця витривала тварина переживає суворі зими своєї батьківщини, прориваючи ходи в снігу, щоб знайти їстівні рослини.</Snowhare.description>
+  <Snowhare.tools.head.label>голова</Snowhare.tools.head.label>
+  <Megascarab.label>мегаскараб</Megascarab.label>
+  <Megascarab.description>Великий генетично модифікований жук. Колись робоча каста штучної екосистеми комахоїдів, створеної для боротьби з вторгненнями механоїдів, тепер він часто зустрічається без своїх смертоносніших родичів-комах. Усе ж його розмір і твердий панцир роблять його небезпечним під час нападу. Суспільна істота, він не може розмножуватися самостійно.</Megascarab.description>
+  <Megascarab.tools.mandibles.label>жувальця</Megascarab.tools.mandibles.label>
+  <Megascarab.tools.head.label>голова</Megascarab.tools.head.label>
+  <Megaspider.label>мегапавук</Megaspider.label>
+  <Megaspider.description>Насправді не павук: мегапавук — це генетично модифікована гігантська комаха розміром із невеликого ведмедя. Створений для важкої праці й бою, він має товстий хітиновий панцир, який робить його важко вбити, а довгі лезоподібні щелепи — смертельними в ближньому бою. Однак на відкритій місцевості він досить повільний.</Megaspider.description>
+  <Megaspider.race.meatLabel>м'ясо комах</Megaspider.race.meatLabel>
+  <Megaspider.tools.head_claw.label>головний кіготь</Megaspider.tools.head_claw.label>
+  <Megaspider.tools.head.label>голова</Megaspider.tools.head.label>
+  <Spelopede.label>спелопед</Spelopede.label>
+  <Spelopede.description>Біоінженерна комаха середнього розміру, завбільшки з вівцю. Спелопед — середня каста вулика: він виконує більшість робочих завдань, а також б'ється своїми копаючими кігтями. Він небезпечний у бою, але повільний на відкритій місцевості.</Spelopede.description>
+  <Spelopede.tools.head_claw.label>головний кіготь</Spelopede.tools.head_claw.label>
+  <Spelopede.tools.head.label>голова</Spelopede.tools.head.label>
+  <Alphabeaver.label>альфабобер</Alphabeaver.label>
+  <Alphabeaver.description>Велика істота, схожа на бобра, генетично модифікована, щоб заготовляти деревину з механічною ефективністю. Без спеціального корму ці тварини впадають у маниакальний стан, що змушує їх з'їдати дерева цілком, і, ймовірно, атакують, якщо їх потривожити.</Alphabeaver.description>
+  <Alphabeaver.tools.left_claw.label>лівий кіготь</Alphabeaver.tools.left_claw.label>
+  <Alphabeaver.tools.left_claw.labelNoLocation>кіготь</Alphabeaver.tools.left_claw.labelNoLocation>
+  <Alphabeaver.tools.right_claw.label>правий кіготь</Alphabeaver.tools.right_claw.label>
+  <Alphabeaver.tools.right_claw.labelNoLocation>кіготь</Alphabeaver.tools.right_claw.labelNoLocation>
+  <Alphabeaver.tools.head.label>голова</Alphabeaver.tools.head.label>
+  <Cobra.label>кобра</Cobra.label>
+  <Cobra.description>Велика хижа змія. Кобри можуть бути вельми агресивними, якщо їх спровокувати, а їхній укус вприскує жертві токсичну отруту.</Cobra.description>
+  <Cobra.race.meatLabel>м'ясо кобри</Cobra.race.meatLabel>
+  <Cobra.tools.venomfangs.label>отруйні ікла</Cobra.tools.venomfangs.label>
+  <Cobra.tools.head.label>голова</Cobra.tools.head.label>
+  <Thrumbo.label>трамбо</Thrumbo.label>
+  <Thrumbo.description>Гігантська граційна істота невідомого походження. Трамбо лагідний за вдачею, але надзвичайно небезпечний, коли розлючений. Хоча його довге хутро винятково красиве, його шкіра також неймовірно стійка до ушкоджень. Його бритвою гострий ріг коштує величезних грошей.\n\nЛегенди кажуть, що старий трамбо — наймудріша істота у Всесвіті; він просто вважає за краще не розмовляти.</Thrumbo.description>
+  <Thrumbo.tools.horn.label>ріг</Thrumbo.tools.horn.label>
+  <Thrumbo.tools.left_foot.label>ліва стопа</Thrumbo.tools.left_foot.label>
+  <Thrumbo.tools.left_foot.labelNoLocation>стопа</Thrumbo.tools.left_foot.labelNoLocation>
+  <Thrumbo.tools.right_foot.label>права стопа</Thrumbo.tools.right_foot.label>
+  <Thrumbo.tools.right_foot.labelNoLocation>стопа</Thrumbo.tools.right_foot.labelNoLocation>
+  <Thrumbo.tools.head.label>голова</Thrumbo.tools.head.label>
+  <Tortoise.label>черепаха</Tortoise.label>
+  <Tortoise.description>Ця важко броньована наземна рептилія відома своєю повільною швидкістю руху й напрочуд лютим укусом. Через природний панцир її важко вбити, і в затяжних боях вона може завдати серйозної шкоди.</Tortoise.description>
+  <Tortoise.tools.beak.label>дзьоб</Tortoise.tools.beak.label>
+  <Tortoise.tools.head.label>голова</Tortoise.tools.head.label>
+  <Chinchilla.label>шиншила</Chinchilla.label>
+  <Chinchilla.description>Невеликий спритний гризун. Її хутро м'якше за майже все у Всесвіті, що робить його дуже цінним товаром.</Chinchilla.description>
+  <Chinchilla.tools.left_claw.label>лівий кіготь</Chinchilla.tools.left_claw.label>
+  <Chinchilla.tools.left_claw.labelNoLocation>кіготь</Chinchilla.tools.left_claw.labelNoLocation>
+  <Chinchilla.tools.right_claw.label>правий кіготь</Chinchilla.tools.right_claw.label>
+  <Chinchilla.tools.right_claw.labelNoLocation>кіготь</Chinchilla.tools.right_claw.labelNoLocation>
+  <Chinchilla.tools.head.label>голова</Chinchilla.tools.head.label>
+  <Deer.label>олень</Deer.label>
+  <Deer.description>Стадний рослиноїдний ссавець середнього розміру, який вважає за краще жити в мішаних лісах і степах. Олені дуже швидкі.</Deer.description>
+  <Deer.race.meatLabel>оленина</Deer.race.meatLabel>
+  <Deer.tools.left_hoof.label>ліве копито</Deer.tools.left_hoof.label>
+  <Deer.tools.left_hoof.labelNoLocation>копито</Deer.tools.left_hoof.labelNoLocation>
+  <Deer.tools.right_hoof.label>праве копито</Deer.tools.right_hoof.label>
+  <Deer.tools.right_hoof.labelNoLocation>копито</Deer.tools.right_hoof.labelNoLocation>
+  <Deer.tools.teeth.label>зуби</Deer.tools.teeth.label>
+  <Deer.tools.head.label>голова</Deer.tools.head.label>
+  <Gazelle.label>газель</Gazelle.label>
+  <Gazelle.description>Невелика надзвичайно швидка антилопа, відома своїм напрочуд довгим стрибком.</Gazelle.description>
+  <Gazelle.tools.left_hoof.label>ліве копито</Gazelle.tools.left_hoof.label>
+  <Gazelle.tools.left_hoof.labelNoLocation>копито</Gazelle.tools.left_hoof.labelNoLocation>
+  <Gazelle.tools.right_hoof.label>праве копито</Gazelle.tools.right_hoof.label>
+  <Gazelle.tools.right_hoof.labelNoLocation>копито</Gazelle.tools.right_hoof.labelNoLocation>
+  <Gazelle.tools.head.label>голова</Gazelle.tools.head.label>
+  <Ibex.label>гірський козел</Ibex.label>
+  <Ibex.description>Дикий предок одомашненої кози. Гірські козли живуть на околичних територіях, де більшість антилоп не вижили б, харчуючись лишайниками й рідкісними гірськими рослинами. Вони відомі тим, що спритно стрибають по голих скелях, — а також своєю лютою таранною атакою.</Ibex.description>
+  <Ibex.tools.left_hoof.label>ліве копито</Ibex.tools.left_hoof.label>
+  <Ibex.tools.left_hoof.labelNoLocation>копито</Ibex.tools.left_hoof.labelNoLocation>
+  <Ibex.tools.right_hoof.label>праве копито</Ibex.tools.right_hoof.label>
+  <Ibex.tools.right_hoof.labelNoLocation>копито</Ibex.tools.right_hoof.labelNoLocation>
+  <Ibex.tools.head.label>голова</Ibex.tools.head.label>
+  <Pig.label>свиня</Pig.label>
+  <Pig.description>Свині — одна з перших тварин, одомашнених людьми. Вони ефективне джерело м'яса й легко годуються, бо їдять майже все.</Pig.description>
+  <Pig.race.meatLabel>свинина</Pig.race.meatLabel>
+  <Pig.tools.head.label>голова</Pig.tools.head.label>
+  <WildBoar.label>дикий кабан</WildBoar.label>
+  <WildBoar.description>Цей волохатий всеїдний ссавець походить від утеклих свиней і пристосувався до життя в дикій природі.\n\nЙого ікла роблять його кращим бійцем, ніж одомашнені свинячі родичі. На жаль, він надто невгамовний, щоб навчати його найскладнішим завданням.</WildBoar.description>
+  <WildBoar.tools.tusk.label>ікло</WildBoar.tools.tusk.label>
+  <WildBoar.tools.head.label>голова</WildBoar.tools.head.label>
+  <Alpaca.label>альпака</Alpaca.label>
+  <Alpaca.description>Парнокопитна тварина середнього розміру, близька родичка лами; альпаку зазвичай розводять заради надзвичайно м'якої й теплої вовни. Альпак також використовують як в'ючних тварин ще з часів, коли вони возили вантажі гірськими стежками давньої Південної Америки.</Alpaca.description>
+  <Alpaca.tools.left_hoof.label>ліве копито</Alpaca.tools.left_hoof.label>
+  <Alpaca.tools.left_hoof.labelNoLocation>копито</Alpaca.tools.left_hoof.labelNoLocation>
+  <Alpaca.tools.right_hoof.label>праве копито</Alpaca.tools.right_hoof.label>
+  <Alpaca.tools.right_hoof.labelNoLocation>копито</Alpaca.tools.right_hoof.labelNoLocation>
+  <Alpaca.tools.head.label>голова</Alpaca.tools.head.label>
+  <Capybara.label>капібара</Capybara.label>
+  <Capybara.description>Найбільший природний гризун, капібара добре пристосована до спекотного середовища джунглів.</Capybara.description>
+  <Capybara.tools.left_claw.label>лівий кіготь</Capybara.tools.left_claw.label>
+  <Capybara.tools.left_claw.labelNoLocation>кіготь</Capybara.tools.left_claw.labelNoLocation>
+  <Capybara.tools.right_claw.label>правий кіготь</Capybara.tools.right_claw.label>
+  <Capybara.tools.right_claw.labelNoLocation>кіготь</Capybara.tools.right_claw.labelNoLocation>
+  <Capybara.tools.head.label>голова</Capybara.tools.head.label>
+  <Megasloth.label>мегаледач</Megasloth.label>
+  <Megasloth.description>Гігантський самотній рослиноїдний ссавець із двома величезними кігтями для відлякування загроз. Мегаледач давно вимер, винищений мешканцями американського континенту Землі, але пізніше його відродили за допомогою передового клонування й штучних гестаторів. Його товста шкіра винятково міцна й добре ізолює, з неї виходить чудова шкіра для холодного одягу. Він мирний, якщо його не чіпати, але розшматує будь-кого, хто його потривожить, своїми велетенськими кігтями.</Megasloth.description>
+  <Megasloth.tools.left_claw.label>лівий кіготь</Megasloth.tools.left_claw.label>
+  <Megasloth.tools.left_claw.labelNoLocation>кіготь</Megasloth.tools.left_claw.labelNoLocation>
+  <Megasloth.tools.right_claw.label>правий кіготь</Megasloth.tools.right_claw.label>
+  <Megasloth.tools.right_claw.labelNoLocation>кіготь</Megasloth.tools.right_claw.labelNoLocation>
+  <Megasloth.tools.head.label>голова</Megasloth.tools.head.label>
+  <Sheep.label>вівця</Sheep.label>
+  <Sheep.description>Вівчарство поширене на більшості заселених світів, але лише нещодавно його завезли на крайсвіти. Свійські вівці — відносно невеликі рослиноїдні тварини, зазвичай із жовтуватою вовною й рогами середнього розміру.</Sheep.description>
+  <Sheep.tools.head.label>голова</Sheep.tools.head.label>
+  <Sheep.tools.left_hoof.label>ліве копито</Sheep.tools.left_hoof.label>
+  <Sheep.tools.left_hoof.labelNoLocation>копито</Sheep.tools.left_hoof.labelNoLocation>
+  <Sheep.tools.right_hoof.label>праве копито</Sheep.tools.right_hoof.label>
+  <Sheep.tools.right_hoof.labelNoLocation>копито</Sheep.tools.right_hoof.labelNoLocation>
+  <Boomrat.label>бумщур</Boomrat.label>
+  <Boomrat.description>Або через навмисне генетичне озброєння, або як незвичайний захисний механізм ці гризуноподібні створіння під час смерті спричиняють потужний вибух, що починає пожежу.</Boomrat.description>
+  <Boomrat.tools.left_claw.label>лівий кіготь</Boomrat.tools.left_claw.label>
+  <Boomrat.tools.left_claw.labelNoLocation>кіготь</Boomrat.tools.left_claw.labelNoLocation>
+  <Boomrat.tools.right_claw.label>правий кіготь</Boomrat.tools.right_claw.label>
+  <Boomrat.tools.right_claw.labelNoLocation>кіготь</Boomrat.tools.right_claw.labelNoLocation>
+  <Boomrat.tools.head.label>голова</Boomrat.tools.head.label>
+  <Iguana.label>ігуана</Iguana.label>
+  <Iguana.description>Ці великі ящірки зазвичай харчуються рослинною їжею. Однак, коли їх розлютити, їхня міцна шкіра й гострі кігті роблять їх досить небезпечними.\n\nВідпочиваючі ігуани тримають голову високо, що надає їм кумедного «гордовитого» вигляду. Але вони не горді; вони просто намагаються побачити хижаків, щоб їх не з'їли.</Iguana.description>
+  <Iguana.tools.left_claw.label>лівий кіготь</Iguana.tools.left_claw.label>
+  <Iguana.tools.left_claw.labelNoLocation>кіготь</Iguana.tools.left_claw.labelNoLocation>
+  <Iguana.tools.right_claw.label>правий кіготь</Iguana.tools.right_claw.label>
+  <Iguana.tools.right_claw.labelNoLocation>кіготь</Iguana.tools.right_claw.labelNoLocation>
+  <Iguana.tools.head.label>голова</Iguana.tools.head.label>
+  <Raccoon.label>єнот</Raccoon.label>
+  <Raccoon.description>Невелика витривала тварина, що широко зустрічається в лісах і чагарниках. Їй подобається залазити до вашого сміттєвого контейнера чи кухні, щоб з'їсти майже все.</Raccoon.description>
+  <Raccoon.tools.left_claw.label>лівий кіготь</Raccoon.tools.left_claw.label>
+  <Raccoon.tools.left_claw.labelNoLocation>кіготь</Raccoon.tools.left_claw.labelNoLocation>
+  <Raccoon.tools.right_claw.label>правий кіготь</Raccoon.tools.right_claw.label>
+  <Raccoon.tools.right_claw.labelNoLocation>кіготь</Raccoon.tools.right_claw.labelNoLocation>
+  <Raccoon.tools.head.label>голова</Raccoon.tools.head.label>
+  <Rat.label>щур</Rat.label>
+  <Rat.description>Широко зневажений гризун, відомий тим, що бруднить кухні й поширює хвороби; щури мають звичку йти за людьми всюди, куди б ті не пішли. Він їсть майже все й живе майже будь-де.</Rat.description>
+  <Rat.tools.left_claw.label>лівий кіготь</Rat.tools.left_claw.label>
+  <Rat.tools.left_claw.labelNoLocation>кіготь</Rat.tools.left_claw.labelNoLocation>
+  <Rat.tools.right_claw.label>правий кіготь</Rat.tools.right_claw.label>
+  <Rat.tools.right_claw.labelNoLocation>кіготь</Rat.tools.right_claw.labelNoLocation>
+  <Rat.tools.head.label>голова</Rat.tools.head.label>
+  <Squirrel.label>білка</Squirrel.label>
+  <Squirrel.description>Один із багатьох витривалих видів гризунів, що йде за людством всюди, куди воно поширюється. Білки вирізняються пухнастими хвостами, які вони використовують як парасольки в негоду.</Squirrel.description>
+  <Squirrel.tools.left_claw.label>лівий кіготь</Squirrel.tools.left_claw.label>
+  <Squirrel.tools.left_claw.labelNoLocation>кіготь</Squirrel.tools.left_claw.labelNoLocation>
+  <Squirrel.tools.right_claw.label>правий кіготь</Squirrel.tools.right_claw.label>
+  <Squirrel.tools.right_claw.labelNoLocation>кіготь</Squirrel.tools.right_claw.labelNoLocation>
+  <Squirrel.tools.head.label>голова</Squirrel.tools.head.label>
+  <Warg.label>варг</Warg.label>
+  <Warg.description>М'язисті вовкоподібні створіння з лютими неприродними кігтями й абсурдно потужним укусом. Вони їдять лише м'ясо або трупи. Якщо їх потривожити в дикій природі, вони дуже ймовірно атакують.\n\nНауковці кажуть, що варги — нащадки озброєних військових тварин, створених для стримування населення. Забобонні бачать у них знаряддя розгніваного бога.</Warg.description>
+  <Warg.tools.left_claw.label>лівий кіготь</Warg.tools.left_claw.label>
+  <Warg.tools.left_claw.labelNoLocation>кіготь</Warg.tools.left_claw.labelNoLocation>
+  <Warg.tools.right_claw.label>правий кіготь</Warg.tools.right_claw.label>
+  <Warg.tools.right_claw.labelNoLocation>кіготь</Warg.tools.right_claw.labelNoLocation>
+  <Warg.tools.razorfangs.label>бритвоікла</Warg.tools.razorfangs.label>
+  <Warg.tools.head.label>голова</Warg.tools.head.label>
+  <Fox_Arctic.label>полярна лисиця</Fox_Arctic.label>
+  <Fox_Arctic.description>Невеликий хижак, пристосований до холодного клімату. Зазвичай полює на дрібну здобич, як-от мишей і полівок, іноді прориваючи метр снігу, щоб дістати здобич.</Fox_Arctic.description>
+  <Fox_Arctic.tools.left_claw.label>лівий кіготь</Fox_Arctic.tools.left_claw.label>
+  <Fox_Arctic.tools.left_claw.labelNoLocation>кіготь</Fox_Arctic.tools.left_claw.labelNoLocation>
+  <Fox_Arctic.tools.right_claw.label>правий кіготь</Fox_Arctic.tools.right_claw.label>
+  <Fox_Arctic.tools.right_claw.labelNoLocation>кіготь</Fox_Arctic.tools.right_claw.labelNoLocation>
+  <Fox_Arctic.tools.head.label>голова</Fox_Arctic.tools.head.label>
+  <Fox_Fennec.label>фенек</Fox_Fennec.label>
+  <Fox_Fennec.description>Невелика лисиця родом із північної частини африканського континенту Землі. Полює на дрібних істот і має дуже великі вуха, щоб охолоджуватися в спеку.</Fox_Fennec.description>
+  <Fox_Fennec.race.meatLabel>м'ясо лисиці</Fox_Fennec.race.meatLabel>
+  <Fox_Fennec.tools.left_claw.label>лівий кіготь</Fox_Fennec.tools.left_claw.label>
+  <Fox_Fennec.tools.left_claw.labelNoLocation>кіготь</Fox_Fennec.tools.left_claw.labelNoLocation>
+  <Fox_Fennec.tools.right_claw.label>правий кіготь</Fox_Fennec.tools.right_claw.label>
+  <Fox_Fennec.tools.right_claw.labelNoLocation>кіготь</Fox_Fennec.tools.right_claw.labelNoLocation>
+  <Fox_Fennec.tools.head.label>голова</Fox_Fennec.tools.head.label>
+  <Fox_Red.label>руда лисиця</Fox_Red.label>
+  <Fox_Red.description>Невеликий самотній псовий, що еволюціонував для полювання на дрібну здобич у помірному кліматі. Птахівники ненавидять лисиць за їхню здатність знищити цілий курник за лічені хвилини.</Fox_Red.description>
+  <Fox_Red.tools.left_claw.label>лівий кіготь</Fox_Red.tools.left_claw.label>
+  <Fox_Red.tools.left_claw.labelNoLocation>кіготь</Fox_Red.tools.left_claw.labelNoLocation>
+  <Fox_Red.tools.right_claw.label>правий кіготь</Fox_Red.tools.right_claw.label>
+  <Fox_Red.tools.right_claw.labelNoLocation>кіготь</Fox_Red.tools.right_claw.labelNoLocation>
+  <Fox_Red.tools.head.label>голова</Fox_Red.tools.head.label>
+  <Wolf_Arctic.label>полярний вовк</Wolf_Arctic.label>
+  <Wolf_Arctic.description>Арктичний різновид вовка давньої Землі. Як зграйні мисливці, вовки мають складне соціальне життя й люто розумні.</Wolf_Arctic.description>
+  <Wolf_Arctic.tools.left_claw.label>лівий кіготь</Wolf_Arctic.tools.left_claw.label>
+  <Wolf_Arctic.tools.left_claw.labelNoLocation>кіготь</Wolf_Arctic.tools.left_claw.labelNoLocation>
+  <Wolf_Arctic.tools.right_claw.label>правий кіготь</Wolf_Arctic.tools.right_claw.label>
+  <Wolf_Arctic.tools.right_claw.labelNoLocation>кіготь</Wolf_Arctic.tools.right_claw.labelNoLocation>
+  <Wolf_Arctic.tools.head.label>голова</Wolf_Arctic.tools.head.label>
+  <Wolf_Timber.label>лісовий вовк</Wolf_Timber.label>
+  <Wolf_Timber.description>Суворий хижак, якого здавна боялися багато давніх культур Землі. Як зграйні мисливці, вовки мають складне соціальне життя й люто розумні.</Wolf_Timber.description>
+  <Wolf_Timber.race.meatLabel>вовче м'ясо</Wolf_Timber.race.meatLabel>
+  <Wolf_Timber.tools.left_claw.label>лівий кіготь</Wolf_Timber.tools.left_claw.label>
+  <Wolf_Timber.tools.left_claw.labelNoLocation>кіготь</Wolf_Timber.tools.left_claw.labelNoLocation>
+  <Wolf_Timber.tools.right_claw.label>правий кіготь</Wolf_Timber.tools.right_claw.label>
+  <Wolf_Timber.tools.right_claw.labelNoLocation>кіготь</Wolf_Timber.tools.right_claw.labelNoLocation>
+  <Wolf_Timber.tools.head.label>голова</Wolf_Timber.tools.head.label>
+  <Human.label>людина</Human.label>
+  <Human.description>Звичайна людина, здебільшого не модифікована генною інженерією й майже не змінена еволюційним тиском на позаземних планетах.</Human.description>
+  <Human.tools.left_fist.label>лівий кулак</Human.tools.left_fist.label>
+  <Human.tools.left_fist.labelNoLocation>кулак</Human.tools.left_fist.labelNoLocation>
+  <Human.tools.right_fist.label>правий кулак</Human.tools.right_fist.label>
+  <Human.tools.right_fist.labelNoLocation>кулак</Human.tools.right_fist.labelNoLocation>
+  <Human.tools.teeth.label>зуби</Human.tools.teeth.label>
+  <Human.tools.head.label>голова</Human.tools.head.label>
+  <Mech_CentipedeBlaster.label>сороконіжка-бластер</Mech_CentipedeBlaster.label>
+  <Mech_CentipedeBlaster.description>Важкі бойові механоїди, що ковзають на десятках крихітних ніг. Їхній товстий панцир і вогнева міць роблять їх дуже ефективними проти скупчених нерухомих захисників. Вони дещо вразливі до маневрених тактик «вдарив і втік».</Mech_CentipedeBlaster.description>
+  <Mech_CentipedeBlaster.tools.head.label>голова</Mech_CentipedeBlaster.tools.head.label>
+  <Mech_CentipedeBurner.label>сороконіжка-палій</Mech_CentipedeBurner.label>
+  <Mech_CentipedeBurner.description>Важкі бойові механоїди, що ковзають на десятках крихітних ніг. Їхній товстий панцир і вогнева міць роблять їх дуже ефективними проти скупчених нерухомих захисників. Вони дещо вразливі до маневрених тактик «вдарив і втік».</Mech_CentipedeBurner.description>
+  <Mech_CentipedeBurner.tools.head.label>голова</Mech_CentipedeBurner.tools.head.label>
+  <Mech_CentipedeGunner.label>сороконіжка-стрілець</Mech_CentipedeGunner.label>
+  <Mech_CentipedeGunner.description>Важкі бойові механоїди, що ковзають на десятках крихітних ніг. Їхній товстий панцир і вогнева міць роблять їх дуже ефективними проти скупчених нерухомих захисників. Вони дещо вразливі до маневрених тактик «вдарив і втік».</Mech_CentipedeGunner.description>
+  <Mech_CentipedeGunner.tools.head.label>голова</Mech_CentipedeGunner.tools.head.label>
+  <Mech_Lancer.label>списник</Mech_Lancer.label>
+  <Mech_Lancer.description>Швидкі бойові механоїди розміром із людину, створені для бою на середній і далекій дистанції. Їхні тіла легкі, що робить їх уразливими цілями на близькій відстані — особливо в ближньому бою.</Mech_Lancer.description>
+  <Mech_Lancer.tools.left_fist.label>лівий кулак</Mech_Lancer.tools.left_fist.label>
+  <Mech_Lancer.tools.left_fist.labelNoLocation>кулак</Mech_Lancer.tools.left_fist.labelNoLocation>
+  <Mech_Lancer.tools.right_fist.label>правий кулак</Mech_Lancer.tools.right_fist.label>
+  <Mech_Lancer.tools.right_fist.labelNoLocation>кулак</Mech_Lancer.tools.right_fist.labelNoLocation>
+  <Mech_Lancer.tools.head.label>голова</Mech_Lancer.tools.head.label>
+  <Mech_Pikeman.label>пікінер</Mech_Pikeman.label>
+  <Mech_Pikeman.description>Незграбний багатоногий бойовий механоїд, спеціалізований як далекобійна збройна платформа. Хоча він ефективний на відстані, він слабкий у ближньому бою.\n\nВетерани воєн із механоїдами знають, що часто найбезпечніше місце поряд із пікінером — це впритул до нього.</Mech_Pikeman.description>
+  <Mech_Pikeman.tools.front_left_leg.label>передня ліва нога</Mech_Pikeman.tools.front_left_leg.label>
+  <Mech_Pikeman.tools.front_left_leg.labelNoLocation>нога</Mech_Pikeman.tools.front_left_leg.labelNoLocation>
+  <Mech_Pikeman.tools.front_right_leg.label>передня права нога</Mech_Pikeman.tools.front_right_leg.label>
+  <Mech_Pikeman.tools.front_right_leg.labelNoLocation>нога</Mech_Pikeman.tools.front_right_leg.labelNoLocation>
+  <Mech_Pikeman.tools.head.label>голова</Mech_Pikeman.tools.head.label>
+  <Mech_Scyther.label>жнець</Mech_Scyther.label>
+  <Mech_Scyther.description>Швидкі худорляві бойові механоїди розміром із людину, що спеціалізуються на швидкому зближенні й ближньому бою. Їхні тіла вкриті шипами й лезами, але здебільшого вони використовують два леза на руках, щоб відтинати кінцівки або розпорювати жертв живими.</Mech_Scyther.description>
+  <Mech_Scyther.tools.left_blade.label>ліве лезо</Mech_Scyther.tools.left_blade.label>
+  <Mech_Scyther.tools.left_blade.labelNoLocation>лезо</Mech_Scyther.tools.left_blade.labelNoLocation>
+  <Mech_Scyther.tools.right_blade.label>праве лезо</Mech_Scyther.tools.right_blade.label>
+  <Mech_Scyther.tools.right_blade.labelNoLocation>лезо</Mech_Scyther.tools.right_blade.labelNoLocation>
+  <Mech_Scyther.tools.head.label>голова</Mech_Scyther.tools.head.label>
+  <Mech_Termite.label>терміт</Mech_Termite.label>
+  <Mech_Termite.description>Механоїд середнього розміру. Терміти спеціалізуються на прориванні ходів, копанні та пробиванні захисних споруд. Захисникам треба вирішити: спробувати знищити терміта, перш ніж він прокопає їхню оборону, чи зустріти його там, де він вилізе.</Mech_Termite.description>
+  <Mech_Termite.tools.head.label>голова</Mech_Termite.tools.head.label>
+  <Bullet_AssaultRifle.label>куля штурмової гвинтівки</Bullet_AssaultRifle.label>
+  <Bullet_Autopistol.label>куля автопістолета</Bullet_Autopistol.label>
+  <Bullet_BoltActionRifle.label>куля гвинтівки з поздовжнім затвором</Bullet_BoltActionRifle.label>
+  <Bullet_EMPLauncher.label>ЕМІ-снаряд гранатомета</Bullet_EMPLauncher.label>
+  <Bullet_HeavySMG.label>куля важкого пістолета-кулемета</Bullet_HeavySMG.label>
+  <Bullet_IncendiaryLauncher.label>запалювальна стріла</Bullet_IncendiaryLauncher.label>
+  <Bullet_LMG.label>куля ручного кулемета</Bullet_LMG.label>
+  <Bullet_MachinePistol.label>куля пістолета-кулемета</Bullet_MachinePistol.label>
+  <Bullet_Minigun.label>куля мінігана</Bullet_Minigun.label>
+  <Bullet_Revolver.label>куля револьвера</Bullet_Revolver.label>
+  <Bullet_Shotgun.label>дріб дробовика</Bullet_Shotgun.label>
+  <Bullet_SmokeLauncher.label>димовий снаряд гранатомета</Bullet_SmokeLauncher.label>
+  <Bullet_SniperRifle.label>куля снайперської гвинтівки</Bullet_SniperRifle.label>
+  <Gun_AssaultRifle.label>штурмова гвинтівка</Gun_AssaultRifle.label>
+  <Gun_AssaultRifle.description>Універсальна газовідвідна штурмова гвинтівка для польового чи міського бою. Має добру дальність, пристойну потужність і хорошу точність.</Gun_AssaultRifle.description>
+  <Gun_AssaultRifle.tools.stock.label>приклад</Gun_AssaultRifle.tools.stock.label>
+  <Gun_AssaultRifle.tools.barrel.label>ствол</Gun_AssaultRifle.tools.barrel.label>
+  <Gun_AssaultRifle.verbs.Verb_Shoot.label>штурмова гвинтівка</Gun_AssaultRifle.verbs.Verb_Shoot.label>
+  <Gun_Autopistol.label>автопістолет</Gun_Autopistol.label>
+  <Gun_Autopistol.description>Самозарядний пістолет давнього зразка з вільним затвором. Йому бракує зупиняльної сили й дальності, але він швидко стріляє.</Gun_Autopistol.description>
+  <Gun_Autopistol.tools.grip.label>руків'я</Gun_Autopistol.tools.grip.label>
+  <Gun_Autopistol.tools.barrel.label>ствол</Gun_Autopistol.tools.barrel.label>
+  <Gun_Autopistol.verbs.Verb_Shoot.label>автопістолет</Gun_Autopistol.verbs.Verb_Shoot.label>
+  <Gun_BoltActionRifle.label>гвинтівка з поздовжнім затвором</Gun_BoltActionRifle.label>
+  <Gun_BoltActionRifle.description>Гвинтівка давнього зразка з поздовжнім затвором. Завдяки великій дальності й низькій швидкострільності вона навряд чи змусить тварин до помсти, що робить її улюбленою мисливською зброєю.</Gun_BoltActionRifle.description>
+  <Gun_BoltActionRifle.tools.stock.label>приклад</Gun_BoltActionRifle.tools.stock.label>
+  <Gun_BoltActionRifle.tools.barrel.label>ствол</Gun_BoltActionRifle.tools.barrel.label>
+  <Gun_BoltActionRifle.verbs.Verb_Shoot.label>гвинтівка з поздовжнім затвором</Gun_BoltActionRifle.verbs.Verb_Shoot.label>
+  <Gun_ChainShotgun.label>ланцюговий дробовик</Gun_ChainShotgun.label>
+  <Gun_ChainShotgun.description>Повністю автоматичний дробовик із магазинним живленням. Він має ще меншу дальність, ніж звичайний дробовик, але надзвичайно небезпечний завдяки стрільбі чергами.</Gun_ChainShotgun.description>
+  <Gun_ChainShotgun.tools.stock.label>приклад</Gun_ChainShotgun.tools.stock.label>
+  <Gun_ChainShotgun.tools.barrel.label>ствол</Gun_ChainShotgun.tools.barrel.label>
+  <Gun_ChainShotgun.verbs.Verb_Shoot.label>ланцюговий дробовик</Gun_ChainShotgun.verbs.Verb_Shoot.label>
+  <Gun_EmpLauncher.label>ЕМІ-гранатомет</Gun_EmpLauncher.label>
+  <Gun_EmpLauncher.description>Широкоствольний гранатомет для ЕМІ-снарядів. Під час удару снаряд вивільняє сплеск електромагнітної енергії, приголомшуючи механічні цілі (механоїдів, турелі, міномети) і виснажуючи щити в зоні ураження.</Gun_EmpLauncher.description>
+  <Gun_EmpLauncher.tools.stock.label>приклад</Gun_EmpLauncher.tools.stock.label>
+  <Gun_EmpLauncher.tools.barrel.label>ствол</Gun_EmpLauncher.tools.barrel.label>
+  <Gun_EmpLauncher.verbs.Verb_Shoot.label>ЕМІ-гранатомет</Gun_EmpLauncher.verbs.Verb_Shoot.label>
+  <Gun_HeavySMG.label>важкий пістолет-кулемет</Gun_HeavySMG.label>
+  <Gun_HeavySMG.description>Компактний снарядомет великого калібру. У нього дуже мала дальність, але він добре б'є й непогано керується.</Gun_HeavySMG.description>
+  <Gun_HeavySMG.tools.grip.label>руків'я</Gun_HeavySMG.tools.grip.label>
+  <Gun_HeavySMG.tools.barrel.label>ствол</Gun_HeavySMG.tools.barrel.label>
+  <Gun_HeavySMG.verbs.Verb_Shoot.label>важкий пістолет-кулемет</Gun_HeavySMG.verbs.Verb_Shoot.label>
+  <Gun_IncendiaryLauncher.label>запалювальний гранатомет</Gun_IncendiaryLauncher.label>
+  <Gun_IncendiaryLauncher.description>Широкоствольний гранатомет для запалювальних стріл. Стріли під час удару створюють невеликі запалювальні вибухи й спричиняють пожежі.</Gun_IncendiaryLauncher.description>
+  <Gun_IncendiaryLauncher.tools.stock.label>приклад</Gun_IncendiaryLauncher.tools.stock.label>
+  <Gun_IncendiaryLauncher.tools.barrel.label>ствол</Gun_IncendiaryLauncher.tools.barrel.label>
+  <Gun_IncendiaryLauncher.verbs.Verb_Shoot.label>запалювальний гранатомет</Gun_IncendiaryLauncher.verbs.Verb_Shoot.label>
+  <Gun_LMG.label>ручний кулемет</Gun_LMG.label>
+  <Gun_LMG.description>Газовідвідний ручний кулемет. Хоча він дещо незграбний і неточний, його довгі черги ефективні проти груп ворогів.</Gun_LMG.description>
+  <Gun_LMG.tools.stock.label>приклад</Gun_LMG.tools.stock.label>
+  <Gun_LMG.tools.barrel.label>ствол</Gun_LMG.tools.barrel.label>
+  <Gun_LMG.verbs.Verb_Shoot.label>ручний кулемет</Gun_LMG.verbs.Verb_Shoot.label>
+  <Gun_MachinePistol.label>пістолет-кулемет</Gun_MachinePistol.label>
+  <Gun_MachinePistol.description>Мікроавтоматичний пістолет-кулемет. Має малу дальність, але дуже легкий у руці. Його швидкострільність зазвичай компенсує слабкість.</Gun_MachinePistol.description>
+  <Gun_MachinePistol.tools.grip.label>руків'я</Gun_MachinePistol.tools.grip.label>
+  <Gun_MachinePistol.tools.barrel.label>ствол</Gun_MachinePistol.tools.barrel.label>
+  <Gun_MachinePistol.verbs.Verb_Shoot.label>пістолет-кулемет</Gun_MachinePistol.verbs.Verb_Shoot.label>
+  <Gun_Minigun.label>мініган</Gun_Minigun.label>
+  <Gun_Minigun.description>Багатоствольний кулемет. Він незграбний, але щойно починає стріляти, то стріляє дуже швидко. Там, де більшість самозарядних гармат живляться енергією пороху, мініган використовує електромотор, щоб швидко прокручувати набої через зброю.</Gun_Minigun.description>
+  <Gun_Minigun.tools.barrels.label>стволи</Gun_Minigun.tools.barrels.label>
+  <Gun_Minigun.verbs.Verb_Shoot.label>мініган</Gun_Minigun.verbs.Verb_Shoot.label>
+  <Gun_PumpShotgun.label>помповий дробовик</Gun_PumpShotgun.label>
+  <Gun_PumpShotgun.description>Дробовик давнього зразка, що вистрілює щільно згруповану жменю дробу. Смертельний, але має малу дальність.</Gun_PumpShotgun.description>
+  <Gun_PumpShotgun.tools.stock.label>приклад</Gun_PumpShotgun.tools.stock.label>
+  <Gun_PumpShotgun.tools.barrel.label>ствол</Gun_PumpShotgun.tools.barrel.label>
+  <Gun_PumpShotgun.verbs.Verb_Shoot.label>помповий дробовик</Gun_PumpShotgun.verbs.Verb_Shoot.label>
+  <Gun_Revolver.label>револьвер</Gun_Revolver.label>
+  <Gun_Revolver.description>Револьвер подвійної дії давнього зразка. Він не дуже потужний, але має пристойну для пістолета дальність і швидко вихоплюється.</Gun_Revolver.description>
+  <Gun_Revolver.tools.grip.label>руків'я</Gun_Revolver.tools.grip.label>
+  <Gun_Revolver.tools.barrel.label>ствол</Gun_Revolver.tools.barrel.label>
+  <Gun_Revolver.verbs.Verb_Shoot.label>револьвер</Gun_Revolver.verbs.Verb_Shoot.label>
+  <Gun_SmokeLauncher.label>димовий гранатомет</Gun_SmokeLauncher.label>
+  <Gun_SmokeLauncher.description>Широкоствольний гранатомет для димових снарядів. Під час удару снаряд вивільняє хмару диму, що затуляє постріли по вас і не дає турелям захопити ціль.</Gun_SmokeLauncher.description>
+  <Gun_SmokeLauncher.tools.stock.label>приклад</Gun_SmokeLauncher.tools.stock.label>
+  <Gun_SmokeLauncher.tools.barrel.label>ствол</Gun_SmokeLauncher.tools.barrel.label>
+  <Gun_SmokeLauncher.verbs.Verb_Shoot.label>димовий гранатомет</Gun_SmokeLauncher.verbs.Verb_Shoot.label>
+  <Gun_SniperRifle.label>снайперська гвинтівка</Gun_SniperRifle.label>
+  <Gun_SniperRifle.description>Точна снайперська гвинтівка давнього зразка. Поздовжній затвор. Має винятково велику дальність, чудову точність і добру потужність. Через незграбність на близькій відстані її перевершують інші види зброї.</Gun_SniperRifle.description>
+  <Gun_SniperRifle.tools.stock.label>приклад</Gun_SniperRifle.tools.stock.label>
+  <Gun_SniperRifle.tools.barrel.label>ствол</Gun_SniperRifle.tools.barrel.label>
+  <Gun_SniperRifle.verbs.Verb_Shoot.label>снайперська гвинтівка</Gun_SniperRifle.verbs.Verb_Shoot.label>
+  <Bullet_DoomsdayRocket.label>ракета судного дня</Bullet_DoomsdayRocket.label>
+  <Bullet_Rocket.label>ракета</Bullet_Rocket.label>
+  <Gun_DoomsdayRocket.label>ракетна установка судного дня</Gun_DoomsdayRocket.label>
+  <Gun_DoomsdayRocket.description>Одноразова ракетна установка, що стріляє масивною вибуховою ракетою. Добре підходить проти великих груп незахищених цілей. Спричиняє пожежі.\n\nЧерез свою незграбність, одноразовість і масові руйнування кажуть, що людина має бути трохи божевільною, щоб використовувати цю зброю.</Gun_DoomsdayRocket.description>
+  <Gun_DoomsdayRocket.tools.barrel.label>ствол</Gun_DoomsdayRocket.tools.barrel.label>
+  <Gun_DoomsdayRocket.verbs.Verb_ShootOneUse.label>ракетна установка судного дня</Gun_DoomsdayRocket.verbs.Verb_ShootOneUse.label>
+  <Gun_TripleRocket.label>потрійна ракетна установка</Gun_TripleRocket.label>
+  <Gun_TripleRocket.description>Одноразова ракетна установка, що стріляє трьома великокаліберними вибуховими ракетами. Добре підходить проти невеликих груп міцних цілей.\n\nЧерез свою незграбність, одноразовість і масові руйнування кажуть, що людина має бути трохи божевільною, щоб використовувати цю зброю.</Gun_TripleRocket.description>
+  <Gun_TripleRocket.tools.barrel.label>ствол</Gun_TripleRocket.tools.barrel.label>
+  <Gun_TripleRocket.verbs.Verb_ShootOneUse.label>потрійна ракетна установка</Gun_TripleRocket.verbs.Verb_ShootOneUse.label>
+  <Proj_GrenadeEMP.label>ЕМІ-граната</Proj_GrenadeEMP.label>
+  <Proj_GrenadeFrag.label>осколкова граната</Proj_GrenadeFrag.label>
+  <Proj_GrenadeMolotov.label>коктейль Молотова</Proj_GrenadeMolotov.label>
+  <Weapon_GrenadeEMP.label>ЕМІ-гранати</Weapon_GrenadeEMP.label>
+  <Weapon_GrenadeEMP.description>Гранати з електромагнітним імпульсом, що ушкоджують електронне обладнання.</Weapon_GrenadeEMP.description>
+  <Weapon_GrenadeEMP.verbs.throw_EMP_grenade.label>кинути ЕМІ-гранату</Weapon_GrenadeEMP.verbs.throw_EMP_grenade.label>
+  <Weapon_GrenadeFrag.label>осколкові гранати</Weapon_GrenadeFrag.label>
+  <Weapon_GrenadeFrag.description>Старосвітські осколкові гранати. Їх можна кинути на невелику відстань, де вони вибухнуть, ушкоджуючи все й усіх поблизу.</Weapon_GrenadeFrag.description>
+  <Weapon_GrenadeFrag.verbs.throw_frag_grenade.label>кинути осколкову гранату</Weapon_GrenadeFrag.verbs.throw_frag_grenade.label>
+  <Weapon_GrenadeMolotov.label>коктейлі Молотова</Weapon_GrenadeMolotov.label>
+  <Weapon_GrenadeMolotov.description>Скляні пляшки з легкозаймистою рідиною й палаючою ганчіркою в шийці. Улюблена зброя хуліганів і відчайдушних воїнів від краю до краю.</Weapon_GrenadeMolotov.description>
+  <Weapon_GrenadeMolotov.verbs.throw_molotov.label>кинути коктейль Молотова</Weapon_GrenadeMolotov.verbs.throw_molotov.label>
+  <Bullet_ChargeBlasterHeavy.label>постріл важкого зарядного бластера</Bullet_ChargeBlasterHeavy.label>
+  <Bullet_InfernoCannon.label>снаряд пекельної гармати</Bullet_InfernoCannon.label>
+  <Bullet_NeedleGun.label>голковий постріл</Bullet_NeedleGun.label>
+  <Gun_ChargeBlasterHeavy.label>важкий зарядний бластер</Gun_ChargeBlasterHeavy.label>
+  <Gun_ChargeBlasterHeavy.description>Швидкострільний імпульсно-зарядний бластер для придушення площ. Потужне охолодження дозволяє довгі смертоносні черги.</Gun_ChargeBlasterHeavy.description>
+  <Gun_ChargeBlasterHeavy.tools.barrel.label>ствол</Gun_ChargeBlasterHeavy.tools.barrel.label>
+  <Gun_ChargeBlasterHeavy.verbs.Verb_Shoot.label>важкий зарядний бластер</Gun_ChargeBlasterHeavy.verbs.Verb_Shoot.label>
+  <Gun_InfernoCannon.label>пекельна гармата</Gun_InfernoCannon.label>
+</LanguageData>
