@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MentalStateBerserk.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;[PAWN_nameDef] впадає в лють&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] впадає в божевільну лють [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] стає шалено, буйно божевільним [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] спотикається вперед із психотичним виразом на [PAWN_possessive] обличчі [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;намагаючись роздягнутися&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;ніби без причини&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки інші тремтять від страху&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки друг тікає&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;через стрес&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;як останній крок&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] тремтить від нестримної люті.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_possessive] зуби оголені в смертельному гарчанні.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_possessive] очі — мертві вирви безуму.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;З [PAWN_possessive] рота летить слина, поки [PAWN_possessive] кричить у божевільній люті.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] втратив частину [PAWN_possessive] одягу.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] кривиться від страждання.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun], здається, маніакально всміхається.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] зображений із гарчащим обличчям [Animal].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[Animal] символічно оточують [PAWN_possessive] голову.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] має вбивчий блиск в [PAWN_possessive] оці.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_possessive] усе тіло, здається, тремтить від ненависті.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_possessive] обличчя застигло у викривленому спокої.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Одна сльоза котиться по [PAWN_possessive] обличчю.&lt;/li&gt;</MentalStateBerserk.rulePack.rulesStrings>
+  <MentalStateGaveUp.label>здався</MentalStateGaveUp.label>
+  <MentalStateGaveUp.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;[PAWN_nameDef] здається у відчаї&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] нарешті здається під тиском [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] нестримно ридає [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] блукає, спотикаючись, із цілковито зламаним виразом на [PAWN_possessive] обличчі [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;намагаючись роздягнутися&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;ніби без причини&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки інші пропонують співчуття&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки друг плаче&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;через стрес&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;як останній крок&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;У [PAWN_pronoun] сльози течуть по [PAWN_possessive] обличчю.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] сміється в глибині [PAWN_possessive] депресії.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дивиться вгору, ніби просить допомоги з небес.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] рве на собі [PAWN_possessive] одяг.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun], здається, геть не помічає, що довкола [PAWN_objective].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] виглядає щасливим і сумним водночас.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] має плями на [PAWN_possessive] передній частині.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun], здається, загубив черевик.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_possessive] волосся геть розпатлане.&lt;/li&gt;</MentalStateGaveUp.rulePack.rulesStrings>
+  <ReadBook.label>прочитав книгу</ReadBook.label>
+  <ReadBook.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;[PAWN_nameDef] дочитує [THING_title]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] закриває [THING_title] востаннє, а [PAWN_possessive] обличчя осяває задоволена усмішка [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] гортає сторінки [THING_title], вбираючи знання зсередини [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] ставить [THING_title] назад на полицю, а від [PAWN_objective] випромінюється відчуття досягнення [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] сидить у тихій задумі, розмірковуючи над глибокими істинами в [THING_title] [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;відпочиваючи в [PAWN_possessive] улюбленому куточку для читання&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із чашкою чаю біля [PAWN_possessive] боку&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;під м'яким світлом лампи для читання&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] оточений [PAWN_possessive] нотатками про [THING_title].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Очі [PAWN_nameDef] сяють новознайденою мудрістю.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] назавжди змінений ученням [THING_title].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Відчувається, що деякі таємниці ще належить розкрити.&lt;/li&gt;</ReadBook.rulePack.rulesStrings>
+  <StruckMineable.label>вдарив по породі</StruckMineable.label>
+  <StruckMineable.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;[PAWN_nameDef] вдаряє по [THING_label]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] вдаряє по [THING_label] [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;видобуваючи&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;копаючи&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;прокладаючи тунель&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із виразом подиву&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із задоволеним виразом&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] витирає [PAWN_possessive] чоло.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] стрибає від радості.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] дає п'ять другові.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] кричить від щастя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] нестримно сміється.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] спітнів і забруднився від роботи.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] спітнів і забруднився від роботи.&lt;/li&gt;</StruckMineable.rulePack.rulesStrings>
+  <Vomited.label>виблював</Vomited.label>
+  <Vomited.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;блювання [PAWN_nameDef]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] вивергає блювоту на землю [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] дивиться з огидою, вкритий засохлою блювотою [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] зігнувся навпіл і здушується над підлогою [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] на [PAWN_possessive] колінах, блює на підлогу [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із болісним виглядом&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із великим соромом&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки інші дивляться&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun], здається, геть не помічає, що довкола [PAWN_objective].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Саме [PAWN_possessive] обличчя, здається, набрякає.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] майже без тями, [PAWN_possessive] язик вивалюється, слина тече.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] жорстоко судомиться.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] виглядає засоромленим.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun], здається, намагається сміятися, попри обставини.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] виглядає майже здутим, ніби цілком спорожненим від сильного блювання.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] оточений мистецьки зображеним ореолом бруду.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;На задньому плані [Animal] їсть із доріжки блювоти.&lt;/li&gt;</Vomited.rulePack.rulesStrings>
+  <WalkedNaked.label>ходив голим</WalkedNaked.label>
+  <WalkedNaked.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;[PAWN_nameDef] ходить голим&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] [nude_action] у природному стані [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] [nude_action] голим [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] [nude_action], голий, [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] [nude_action] без жодного одягу [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;гарцює&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;пустує&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;гасає&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;ходить&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;вихиляє [PAWN_possessive] принадами&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;походжає&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;ходить навшпиньки&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;прогулюється&lt;/li&gt;
+    &lt;li&gt;nude_action-&gt;оглядає околиці&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із відчуттям мети&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;без жодного натяку на сором&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки інші дивляться&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;без видимої причини&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки збентежені тварини дивляться&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] явно збуджений.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] вкритий незрозумілою вологою.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] важко дихає без очевидної причини.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_nameDef] пестить кущ.&lt;/li&gt;</WalkedNaked.rulePack.rulesStrings>
+  <WasOnFire.label>горів</WasOnFire.label>
+  <WasOnFire.rulePack.rulesStrings>&lt;li&gt;tale_noun-&gt;[PAWN_nameDef] загоряється&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] панічно збиває полум'я на [PAWN_possessive] тілі [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] охоплений полум'ям [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] стоїть на колінах, схопившись руками за голову, намагаючись загасити полум'я на [PAWN_possessive] тілі [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;image-&gt;[PAWN_nameFull] качається по підлозі, палаючи [circumstance_group]&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;поки інші дивляться&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;майже голий&lt;/li&gt;
+    &lt;li&gt;circumstance_phrase-&gt;із рішучим наміром&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_possessive] плоть явно обвуглюється.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_possessive] очі широко розплющені від паніки.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun], здається, ледве притомний; [PAWN_possessive] очі безживні.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_possessive] рот відкритий, поки [PAWN_pronoun] кричить про допомогу.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Полум'я ось-ось охопить [PAWN_possessive] голову.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Символічний ореол вогню оточує [PAWN_possessive] обличчя.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] маніакально сміється.&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun], здається, втрачає владу над [PAWN_objective].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;Стовп диму здіймається від [PAWN_objective].&lt;/li&gt;
+    &lt;li&gt;desc_sentence-&gt;[PAWN_pronoun] мистецьки зображений як труп.&lt;/li&gt;</WasOnFire.rulePack.rulesStrings>
+</LanguageData>
