@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Shell_AntigrainWarhead.description>Надтехнологічна боєголовка, що живиться зерном антиматерії. Зазвичай використовується космічними кораблями або бойовими машинами сяйносвіту; вона створює величезний вибух і починає пожежі навколо цілі. Можна стріляти з мінометів або встановлювати як пастку. Вибухає ушкодженою.</Shell_AntigrainWarhead.description>
+  <Shell_EMP.label>ЕМІ-снаряд</Shell_EMP.label>
+  <Shell_EMP.description>Снаряд, наповнений батареями й антенами, для створення електромагнітного імпульсу під час детонації. Електромагнітні імпульси тимчасово вимикають електричні пристрої та механоїдів. Можна стріляти з мінометів або встановлювати як пастку. Вибухає ушкодженим.</Shell_EMP.description>
+  <Shell_Firefoam.label>снаряд із вогнегасною піною</Shell_Firefoam.label>
+  <Shell_Firefoam.description>Герметичний снаряд, наповнений вогнегасною піною. Можна стріляти з мінометів або встановлювати як пастку. Вибухає ушкодженим.</Shell_Firefoam.description>
+  <Shell_HighExplosive.label>фугасний снаряд</Shell_HighExplosive.label>
+  <Shell_HighExplosive.description>Снаряд, наповнений потужною вибухівкою. Можна стріляти з мінометів або встановлювати як пастку. Вибухає ушкодженим.</Shell_HighExplosive.description>
+  <Shell_Incendiary.label>запалювальний снаряд</Shell_Incendiary.label>
+  <Shell_Incendiary.description>Снаряд, наповнений легкозаймистим гелем і невеликим зарядом вибухівки. Спричиняє пожежі під час детонації. Можна стріляти з мінометів або встановлювати як пастку. Вибухає ушкодженим.</Shell_Incendiary.description>
+  <Shell_Smoke.label>димовий снаряд</Shell_Smoke.label>
+  <Shell_Smoke.description>Снаряд, що створює хмару диму під час детонації, затуляючи постріли по вас і не даючи турелям захопити ціль. Можна стріляти з мінометів або встановлювати як пастку. Вибухає ушкодженим.</Shell_Smoke.description>
+  <Cloth.label>тканина</Cloth.label>
+  <Cloth.description>Тканина, зіткана з органічних волокон.</Cloth.description>
+  <DevilstrandCloth.label>диявольська нить</DevilstrandCloth.label>
+  <DevilstrandCloth.description>Тканина, спрядена з мікроволокон, видобутих із грибів диявольської ниті. Вона дуже міцна, добре ізолює й винятково добре захищає від вогню.</DevilstrandCloth.description>
+  <Gold.label>золото</Gold.label>
+  <Gold.description>Найспокусливіший метал із усіх. Хоча він надто м'який для практичного використання, він разюче красивий і ніколи не тьмяніє. Мільйони загинули, намагаючись угамувати безмежну людську спрагу золота.</Gold.description>
+  <Gold.stuffProps.stuffAdjective>золотий</Gold.stuffProps.stuffAdjective>
+  <Hyperweave.label>гіпертканина</Hyperweave.label>
+  <Hyperweave.description>Нановолокна, зіткані в полотна молекула за молекулою за допомогою спеціалізованих виробничих механітів. Хоча зазвичай вона вільно гнеться, вона твердне, щоб поглинати удари, і її неймовірно важко розірвати. Секрети її виробництва відомі лише найрозвиненішим культурам сяйносвіту.</Hyperweave.description>
+  <Jade.label>нефрит</Jade.label>
+  <Jade.description>Твердий зелений камінь. Завдяки своїй красі та рідкості нефрит часто використовують для оздоб і прикрас. Його твердість і щільність також роблять його добрим матеріалом для тупої зброї.</Jade.description>
+  <Plasteel.label>пласталь</Plasteel.label>
+  <Plasteel.description>Високотехнологічний космічний конструкційний матеріал. Пласталь надзвичайно міцний завдяки своїй унікальній молекулярній структурі.</Plasteel.description>
+  <Silver.label>срібло</Silver.label>
+  <Silver.description>Цей метал переважно використовується як товарна валюта. Його також можна використовувати для виготовлення прикрас.</Silver.description>
+  <Steel.label>сталь</Steel.label>
+  <Steel.description>Залізовуглецевий металевий сплав, що використовується для будівництва найрізноманітніших споруд, зброї та машин.</Steel.description>
+  <Synthread.label>синтетична нить</Synthread.label>
+  <Synthread.description>Синтетична тканина космічного рівня, призначена для виготовлення звичайного одягу. Вона м'яка, легка, міцна й добре ізолює.</Synthread.description>
+  <Uranium.label>уран</Uranium.label>
+  <Uranium.description>Темний важкий метал. Хоча він найбільше відомий як паливо для ядерних пристроїв, його надзвичайна щільність і твердість також роблять його добрим для виготовлення певної зброї, броні та боєприпасів.</Uranium.description>
+  <WoodLog.label>деревина</WoodLog.label>
+  <WoodLog.description>Деревина з дерев або інших волокнистих рослин. Корисна для будівництва споруд і зброї. Це добре паливо для багать і генераторів, її можна переробити на хімпаливо. У скруті шматок деревини можна використати як зброю чи ногу.</WoodLog.description>
+  <WoodLog.stuffProps.stuffAdjective>дерев'яний</WoodLog.stuffProps.stuffAdjective>
+  <WoodLog.tools.log.label>колода</WoodLog.tools.log.label>
+  <WoolAlpaca.label>вовна альпаки</WoolAlpaca.label>
+  <WoolAlpaca.description>Надзвичайно м'яка вовна альпаки. Вона тепла, добре захищає від спеки й коштує дорого.</WoolAlpaca.description>
+  <WoolBison.label>вовна бізона</WoolBison.label>
+  <WoolBison.description>Товста й груба вовна бізона. Доволі тепла.</WoolBison.description>
+  <WoolMegasloth.label>вовна мегаледача</WoolMegasloth.label>
+  <WoolMegasloth.description>Хоча вона дещо груба, довгі волокна вовни мегаледача роблять її дуже міцною. Вона винятково тепла.</WoolMegasloth.description>
+  <WoolMuffalo.label>вовна муфало</WoolMuffalo.label>
+  <WoolMuffalo.description>М'яка, легка й забезпечує дуже хорошу теплоізоляцію. Одяг із вовни муфало зберігає тепло навіть у дуже холодних умовах.</WoolMuffalo.description>
+  <WoolSheep.label>овеча вовна</WoolSheep.label>
+  <WoolSheep.description>Вовна вівці. Добре зберігає тепло.</WoolSheep.description>
+  <Leather_Bear.label>ведмежа шкіра</Leather_Bear.label>
+  <Leather_Bear.description>Міцна хутряна шкіра ведмедя. Порівняно з більшістю шкір вона дещо міцніша й трохи краще регулює будь-яку температуру.</Leather_Bear.description>
+  <Leather_Bird.label>пташина шкіра</Leather_Bird.label>
+  <Leather_Bird.description>Вичинена, висушена й зіскріблена пташина шкіра. Вона досить ніжна. Без пір'я вона майже не захищає від спеки чи холоду.</Leather_Bird.description>
+  <Leather_Bluefur.label>синя шерсть</Leather_Bluefur.label>
+  <Leather_Bluefur.description>Хутряна шкура муфало. Впізнавана за характерним синім відтінком. Добре регулює температуру в холодному кліматі.</Leather_Bluefur.description>
+  <Leather_Camel.label>верблюжа шкіра</Leather_Camel.label>
+  <Leather_Camel.description>Вичинена, висушена й зіскріблена верблюжа шкіра. Добре регулює температуру в спекотному кліматі.</Leather_Camel.description>
+  <Leather_Chinchilla.label>шерсть шиншили</Leather_Chinchilla.label>
+  <Leather_Chinchilla.description>Вичинена, висушена й зіскріблена шкіра шиншили. Відома як надзвичайно розкішне й тепле хутро, вона винятково цінна.</Leather_Chinchilla.description>
+  <Leather_Dog.label>собача шкіра</Leather_Dog.label>
+  <Leather_Dog.description>Вичинена, висушена й зіскріблена шкіра. Добрий традиційний матеріал для пошиття одягу та сумок.</Leather_Dog.description>
+  <Leather_Elephant.label>слоняча шкіра</Leather_Elephant.label>
+  <Leather_Elephant.description>Вичинена, висушена й зіскріблена слоняча шкіра. Хоча вона досить міцна, погано зберігає тепло.</Leather_Elephant.description>
+  <Leather_Fox.label>лисяча шерсть</Leather_Fox.label>
+  <Leather_Fox.description>Шкура лисиці. Добре захищає від холоду й досить розкішна, тож коштує дорого.</Leather_Fox.description>
+  <Leather_GuineaPig.label>шерсть морської свинки</Leather_GuineaPig.label>
+  <Leather_GuineaPig.description>Шматки шерсті морської свинки. Вона ніжна, але розкішна.</Leather_GuineaPig.description>
+  <Leather_Heavy.label>груба шерсть</Leather_Heavy.label>
+  <Leather_Heavy.description>Товста шкіра, вкрита довгим суворим хутром. Знята з великої витривалої тварини. Ця товста шкіра добре зберігає тепло й захищає.</Leather_Heavy.description>
+  <Leather_Human.label>шкіра людини</Leather_Human.label>
+  <Leather_Human.description>Вичинена, висушена й зіскріблена людська шкіра. Більшість людей вважають цей матеріал жахливим. Дехто — захопливим. Хоча це пристойна шкіра, вона не надто добре ні захищає, ні зберігає тепло.</Leather_Human.description>
+  <Leather_Light.label>тонка шкіра</Leather_Light.label>
+  <Leather_Light.description>Легка тонка шкіра. Ймовірно, знята з невеликої тварини. Не така захисна, як товщі шкіри.</Leather_Light.description>
+  <Leather_Lizard.label>шкіра ящірки</Leather_Lizard.label>
+  <Leather_Lizard.description>Вичинена шкіра холоднокровної рептилії. Шкіра ящірки досить міцна, але зовсім погано зберігає тепло.</Leather_Lizard.description>
+  <Leather_Panthera.label>шерсть пантери</Leather_Panthera.label>
+  <Leather_Panthera.description>М'яка хутряна шкура, знята з великої кішки. Її важко пробити, і вона добре захищає від спеки.</Leather_Panthera.description>
+  <Leather_Patch.label>клаптева шкіра</Leather_Patch.label>
+  <Leather_Patch.description>Слабка тканина, створена з нарізаних і зшитих докупи різних видів шкіри. Незалежно від того, яку шкіру використано, нерівні шви клаптевої шкіри роблять її менш міцною й менш теплою, ніж будь-яка ціла шкіра.</Leather_Patch.description>
+  <Leather_Pig.label>свиняча шкіра</Leather_Pig.label>
+  <Leather_Pig.description>Вичинена, висушена й зіскріблена свиняча шкіра. Хоча це пристойна шкіра, вона не надто добре ні захищає, ні зберігає тепло.</Leather_Pig.description>
+  <Leather_Plain.label>проста шкіра</Leather_Plain.label>
+  <Leather_Plain.description>Вичинена, висушена й зіскріблена шкіра. Добрий традиційний матеріал для пошиття одягу та сумок.</Leather_Plain.description>
+  <Leather_Rhinoceros.label>шкіра носорога</Leather_Rhinoceros.label>
+  <Leather_Rhinoceros.description>Вичинена, висушена й зіскріблена шкіра носорога. Вона винятково довговічна в бою, але погано захищає від негоди.</Leather_Rhinoceros.description>
+  <Leather_Thrumbo.label>шерсть трамбо</Leather_Thrumbo.label>
+  <Leather_Thrumbo.description>Хутряна шкура трамбо. Розкішна й надзвичайно довговічна. Використовується для найякісніших виробів завдяки своїй теплоізоляції та міцності.</Leather_Thrumbo.description>
+  <Leather_Wolf.label>вовча шкіра</Leather_Wolf.label>
+  <Leather_Wolf.description>М'яка хутряна шкура, знята з вовкоподібної істоти. Її важко пробити, і вона добре захищає від холоду.</Leather_Wolf.description>
+  <MinifiedThing.label>зменшена річ</MinifiedThing.label>
+  <MinifiedThingRealtimeDraw.label>зменшена річ</MinifiedThingRealtimeDraw.label>
+  <MinifiedTree.label>зменшене дерево</MinifiedTree.label>
+  <UnfinishedApparel.label>незавершений одяг</UnfinishedApparel.label>
+  <UnfinishedApparel.description>Незавершений предмет одягу.</UnfinishedApparel.description>
+  <UnfinishedArmor.label>незавершена проста броня</UnfinishedArmor.label>
+  <UnfinishedArmor.description>Незавершений шматок простої броні.</UnfinishedArmor.description>
+  <UnfinishedBelt.label>незавершений пояс</UnfinishedBelt.label>
+  <UnfinishedBelt.description>Незавершений шматок пояса.</UnfinishedBelt.description>
+  <UnfinishedComponent.label>незавершений компонент</UnfinishedComponent.label>
+  <UnfinishedComponent.description>Незавершений компонент.</UnfinishedComponent.description>
+  <UnfinishedGun.label>незавершена зброя</UnfinishedGun.label>
+  <UnfinishedGun.description>Незавершена вогнепальна зброя якогось типу.</UnfinishedGun.description>
+  <UnfinishedHealthItemBionic.label>незавершений біонічний імплант</UnfinishedHealthItemBionic.label>
+  <UnfinishedHealthItemBionic.description>Незавершений біонічний імплант.</UnfinishedHealthItemBionic.description>
+  <UnfinishedHealthItemProsthetic.label>незавершений протез</UnfinishedHealthItemProsthetic.label>
+  <UnfinishedHealthItemProsthetic.description>Незавершений протез.</UnfinishedHealthItemProsthetic.description>
+  <UnfinishedMask.label>незавершена маска</UnfinishedMask.label>
+  <UnfinishedMask.description>Незавершена маска.</UnfinishedMask.description>
+  <UnfinishedMetallicTechArmor.label>незавершена металева броня</UnfinishedMetallicTechArmor.label>
+  <UnfinishedMetallicTechArmor.description>Незавершений шматок металевої броні.</UnfinishedMetallicTechArmor.description>
+  <UnfinishedPack.label>незавершений наплічник</UnfinishedPack.label>
+  <UnfinishedPack.description>Незавершений шматок наплічника.</UnfinishedPack.description>
+  <UnfinishedSculpture.label>незавершена скульптура</UnfinishedSculpture.label>
+  <UnfinishedSculpture.description>Незавершена скульптура.</UnfinishedSculpture.description>
+  <UnfinishedTechArmor.label>незавершена вдосконалена броня</UnfinishedTechArmor.label>
+  <UnfinishedTechArmor.description>Незавершений шматок високотехнологічної броні.</UnfinishedTechArmor.description>
+  <UnfinishedWeapon.label>незавершена зброя</UnfinishedWeapon.label>
+  <UnfinishedWeapon.description>Незавершена зброя.</UnfinishedWeapon.description>
+  <Luciferium.label>люциферій</Luciferium.label>
+  <Luciferium.description>Суміш механітів, що різко покращують функціонування тіла в усіх відношеннях. З часом він може навіть загоїти старі зарубцьовані рани або ушкодження мозку, хоча не може відростити втрачені кінцівки. На жаль, без пом'якшувальної дії регулярних доз кожні п'ять-шість днів механіти втрачають згуртованість, спричиняючи безперервні напади шаленства й зрештою смерть.\n\nПісля першої дози вивести механітів уже неможливо, ніколи.\n\nВ урбанізованих світах люциферій називають «угодою диявола». Багатьох змушували вбивати друзів, коли більше не могли знайти цих спокусливих червоних пігулок.</Luciferium.description>
+  <Luciferium.ingestible.ingestCommandString>Вжити {0}</Luciferium.ingestible.ingestCommandString>
+  <Luciferium.ingestible.ingestReportString>Вживає {0}.</Luciferium.ingestible.ingestReportString>
+  <MeleeWeapon_Gladius.label>гладіус</MeleeWeapon_Gladius.label>
+  <MeleeWeapon_Gladius.description>Короткий меч давнього зразка. Добре підходить для колотих чи рубаних ударів. Він легкий і верткий, що іноді дозволяє йому перемогти більшу й важчу зброю.</MeleeWeapon_Gladius.description>
+  <MeleeWeapon_Gladius.tools.handle.label>руків'я</MeleeWeapon_Gladius.tools.handle.label>
+  <MeleeWeapon_Gladius.tools.point.label>вістря</MeleeWeapon_Gladius.tools.point.label>
+  <MeleeWeapon_Gladius.tools.edge.label>лезо</MeleeWeapon_Gladius.tools.edge.label>
+  <MeleeWeapon_LongSword.label>довгий меч</MeleeWeapon_LongSword.label>
+  <MeleeWeapon_LongSword.description>Стародавня зброя королів, довгий меч можна використовувати для рубаних чи колотих ударів.</MeleeWeapon_LongSword.description>
+  <MeleeWeapon_LongSword.tools.handle.label>руків'я</MeleeWeapon_LongSword.tools.handle.label>
+  <MeleeWeapon_LongSword.tools.point.label>вістря</MeleeWeapon_LongSword.tools.point.label>
+  <MeleeWeapon_LongSword.tools.edge.label>лезо</MeleeWeapon_LongSword.tools.edge.label>
+  <MeleeWeapon_Mace.label>булава</MeleeWeapon_Mace.label>
+  <MeleeWeapon_Mace.description>Удосконалена палиця, сконструйована для ефективних замахів і смертельних ударів.</MeleeWeapon_Mace.description>
+  <MeleeWeapon_Mace.tools.handle.label>руків'я</MeleeWeapon_Mace.tools.handle.label>
+  <MeleeWeapon_Mace.tools.head.label>голова</MeleeWeapon_Mace.tools.head.label>
+  <MeleeWeapon_Club.label>палиця</MeleeWeapon_Club.label>
+  <MeleeWeapon_Club.description>Оброблена палка, важка з одного кінця, щоб забивати ворогів до смерті. Ця зброя настільки давня, що стала частиною людської біології. Еволюційні біологи кажуть, що головна причина, чому люди можуть повертати зап'ястя з боку в бік (а не лише вперед-назад, як інші примати), — це можливість краще замахуватися палицею.</MeleeWeapon_Club.description>
+  <MeleeWeapon_Club.tools.handle.label>руків'я</MeleeWeapon_Club.tools.handle.label>
+  <MeleeWeapon_Club.tools.head.label>голова</MeleeWeapon_Club.tools.head.label>
+  <MeleeWeapon_Ikwa.label>іква</MeleeWeapon_Ikwa.label>
+  <MeleeWeapon_Ikwa.description>Коротке списове держало з довгим клинковим вістрям, призначене для встромляння в життєво важливі органи швидким уколом.</MeleeWeapon_Ikwa.description>
+  <MeleeWeapon_Ikwa.tools.handle.label>руків'я</MeleeWeapon_Ikwa.tools.handle.label>
+  <MeleeWeapon_Ikwa.tools.head.label>голова</MeleeWeapon_Ikwa.tools.head.label>
+  <MeleeWeapon_Ikwa.tools.edge.label>лезо</MeleeWeapon_Ikwa.tools.edge.label>
+  <MeleeWeapon_Knife.label>ніж</MeleeWeapon_Knife.label>
+  <MeleeWeapon_Knife.description>Один із найдавніших виробів людства. Ніж мав багато форм, але задум завжди залишався тим самим: руків'я, щоб тримати, і гостре лезо, щоб різати.</MeleeWeapon_Knife.description>
+  <MeleeWeapon_Knife.tools.handle.label>руків'я</MeleeWeapon_Knife.tools.handle.label>
+  <MeleeWeapon_Knife.tools.blade.label>лезо</MeleeWeapon_Knife.tools.blade.label>
+  <MeleeWeapon_Knife.tools.point.label>вістря</MeleeWeapon_Knife.tools.point.label>
+  <MeleeWeapon_Spear.label>спис</MeleeWeapon_Spear.label>
+  <MeleeWeapon_Spear.description>Древкова зброя з гострим вістрям для уколів по супротивниках.</MeleeWeapon_Spear.description>
+  <MeleeWeapon_Spear.tools.shaft.label>держак</MeleeWeapon_Spear.tools.shaft.label>
+  <MeleeWeapon_Spear.tools.point.label>вістря</MeleeWeapon_Spear.tools.point.label>
+  <Mote_Cards.label>частка</Mote_Cards.label>
+  <Mote_Clean.label>частка</Mote_Clean.label>
+  <Mote_ClearSnow.label>частка</Mote_ClearSnow.label>
+  <Mote_Harvest.label>частка</Mote_Harvest.label>
+  <Mote_Paint.label>частка</Mote_Paint.label>
+  <Mote_Sow.label>частка</Mote_Sow.label>
+  <Mote_BerserkBit.label>частка</Mote_BerserkBit.label>
+  <Mote_ColonistAttacking.label>частка</Mote_ColonistAttacking.label>
+  <Mote_ColonistFleeing.label>частка</Mote_ColonistFleeing.label>
+  <Mote_DrunkBubble.label>частка</Mote_DrunkBubble.label>
+  <Mote_Stun.label>частка</Mote_Stun.label>
+  <Mote_Danger.label>частка</Mote_Danger.label>
+  <Mote_ProgressBar.label>частка</Mote_ProgressBar.label>
+  <Mote_ProgressBarAlwaysVisible.label>частка</Mote_ProgressBarAlwaysVisible.label>
+  <Mote_Speech.label>частка</Mote_Speech.label>
+  <Mote_TempRoof.label>частка</Mote_TempRoof.label>
+  <Mote_Text.label>частка</Mote_Text.label>
+  <Mote_Thought.label>частка</Mote_Thought.label>
+  <Mote_ThoughtBad.label>частка</Mote_ThoughtBad.label>
+  <Mote_ThoughtGood.label>частка</Mote_ThoughtGood.label>
+  <CracksShieldBreak.label>частка</CracksShieldBreak.label>
+  <FlashShieldBreak.label>частка</FlashShieldBreak.label>
+  <GroundCrackHuge.label>частка</GroundCrackHuge.label>
+  <Mote_ActivatorCountdownGlow.label>частка</Mote_ActivatorCountdownGlow.label>
+  <Mote_ActivatorProximityGlow.label>частка</Mote_ActivatorProximityGlow.label>
+  <Mote_AnimalWarcallDistortion.label>частка</Mote_AnimalWarcallDistortion.label>
+  <Mote_AnimalWarcallFlash.label>частка</Mote_AnimalWarcallFlash.label>
+  <Mote_Bombardment.label>частка</Mote_Bombardment.label>
+  <Mote_CocoonBreaking.label>частка</Mote_CocoonBreaking.label>
+  <Mote_CocoonDestroyedFlyingPiece.label>частка</Mote_CocoonDestroyedFlyingPiece.label>
+  <Mote_CocoonDestroyedFlyingSlime.label>частка</Mote_CocoonDestroyedFlyingSlime.label>
+  <Mote_CocoonDestroyedMist.label>частка</Mote_CocoonDestroyedMist.label>
+  <Mote_CookBit.label>частка</Mote_CookBit.label>
+  <Mote_FoodBitMeat.label>частка</Mote_FoodBitMeat.label>
+  <Mote_FoodBitVegetarian.label>частка</Mote_FoodBitVegetarian.label>
+  <Mote_ForcedVisible.label>частка</Mote_ForcedVisible.label>
+  <Mote_ForceJob.label>частка</Mote_ForceJob.label>
+  <Mote_ForceJobMaintained.label>частка</Mote_ForceJobMaintained.label>
+  <Mote_GiantExplosion.label>частка</Mote_GiantExplosion.label>
+  <Mote_GiantExplosionInner.label>частка</Mote_GiantExplosionInner.label>
+  <Mote_Hacking.label>частка</Mote_Hacking.label>
+  <Mote_Leaf.label>частка</Mote_Leaf.label>
+  <Mote_PowerBeam.label>частка</Mote_PowerBeam.label>
+  <Mote_PowerCellBurning.label>частка</Mote_PowerCellBurning.label>
+  <Mote_PsychicConditionCauserEffect.label>частка</Mote_PsychicConditionCauserEffect.label>
+  <Mote_PsychicEmanatorEffect.label>частка</Mote_PsychicEmanatorEffect.label>
+  <Mote_ResurrectAbility.label>частка</Mote_ResurrectAbility.label>
+  <Mote_ResurrectFlash.label>частка</Mote_ResurrectFlash.label>
+  <Mote_SparkThrownFastBright.label>іскра</Mote_SparkThrownFastBright.label>
+  <Mote_StoneBit.label>частка</Mote_StoneBit.label>
+  <Mote_TerrorHalo.label>частка</Mote_TerrorHalo.label>
+  <Mote_VomitBit.label>частка</Mote_VomitBit.label>
+  <Penoxycyline.label>пеноксицилін</Penoxycyline.label>
+  <Penoxycyline.description>Ліки для запобігання інфекціям, перш ніж вони закореняться. Блокують малярію, сонну хворобу, чуму. Потрібно приймати кожні п'ять днів, щоб залишалися ефективними.\n\nЦі ліки лише запобігають новим інфекціям. Вони не лікують наявні інфекції — навіть ті, що ще не виявлені.</Penoxycyline.description>
+  <Penoxycyline.ingestible.ingestCommandString>Вжити {0}</Penoxycyline.ingestible.ingestCommandString>
+  <Penoxycyline.ingestible.ingestReportString>Вживає {0}.</Penoxycyline.ingestible.ingestReportString>
+  <Agarilux.label>агарілюкс</Agarilux.label>
+  <Agarilux.description>Величезний фіолетовий гриб. Його розмір і світні вирости роблять цей гриб красивим. Гине під дією світла.</Agarilux.description>
+  <Bryolux.label>бріолюкс</Bryolux.label>
+  <Bryolux.description>Синій мох, що зазвичай росте в глибоких темних печерах. Він липкий, із заплутаними волокнами, що уповільнює всіх, хто по ньому йде. Гине під дією світла.</Bryolux.description>
+  <Glowstool.label>світлогриб</Glowstool.label>
+  <Glowstool.description>Невеликий коричневий гриб, що зазвичай росте в печерах. Пахне як стара брудна ганчірка, витягнута зі шлунка гнилого муфало, — але на смак він напрочуд добрий, коли приготований. Гине під дією світла.</Glowstool.description>
+  <Plant_Daylily.label>лілейник</Plant_Daylily.label>
+  <Plant_Daylily.description>Культивована квітка з широкими пелюстками й коротким життєвим циклом. Лілейники дуже красиві, але їх потрібно часто пересаджувати.</Plant_Daylily.description>
+  <Plant_Rose.label>троянда</Plant_Rose.label>
+  <Plant_Rose.description>Красива культивована квітка; троянда була символом кохання ще з давніх часів Землі.</Plant_Rose.description>
+  <Plant_Corn.label>кукурудза</Plant_Corn.label>
+  <Plant_Corn.description>Висока зернова рослина, що дає качани з м'яким їстівним насінням. Хоча кукурудза росте довго, вона дає багато їжі порівняно з іншими культурами. Зібрана кукурудза довго псується.</Plant_Corn.description>
+  <Plant_Cotton.label>бавовник</Plant_Cotton.label>
+  <Plant_Cotton.description>Культура середнього розміру, що дає тонкі білі бавовняні волокна. З них роблять тканину.</Plant_Cotton.description>
+  <Plant_Devilstrand.label>диявольська нить</Plant_Devilstrand.label>
+  <Plant_Devilstrand.description>Цей тендітний гриб було генетично модифіковано, щоб виробляти шовкову сітку, яку важко розірвати й приємно на дотик. Хоча гриб росте дуже довго, лише екзотичні надтехнологічні тканини перевершують його диявольські волокна.\n\nДехто каже, що його називають диявольською ниттю через червоний колір. Інші вважають, що назва походить від жадоби, яку він викликає в людях.</Plant_Devilstrand.description>
+  <Plant_Haygrass.label>сінна трава</Plant_Haygrass.label>
+  <Plant_Haygrass.description>Суміш багатих на поживні речовини трав, що дають велику кількість сіна. Сіно їстівне для тварин, але не для людей.</Plant_Haygrass.description>
+  <Plant_Healroot.label>корінь-лікар</Plant_Healroot.label>
+  <Plant_Healroot.description>Рослина, що повільно росте й дає трав'яні ліки після збору. Посів і збір кореня-лікаря — дуже трудомісткі завдання через його делікатні пагони.\n\nКорінь-лікар століттями селекціонували поселенці. Його іноді називають «рукою цілителя» — прізвисько, яке він завдячує п'ятьом головним лікувальним властивостям.</Plant_Healroot.description>
+  <Plant_Hops.label>хміль</Plant_Hops.label>
+  <Plant_Hops.description>Квітуча культура, що дає хміль — незамінний інгредієнт пива.</Plant_Hops.description>
+  <Plant_Potato.label>картопля</Plant_Potato.label>
+  <Plant_Potato.description>Високопоживна бульба. Картопля добре росте навіть у дещо бідному ґрунті, а обсмажена в олії, утворює смачну хрустку скоринку.</Plant_Potato.description>
+  <Plant_Psychoid.label>психоїд</Plant_Psychoid.label>
+  <Plant_Psychoid.description>Листяна рослина, що виробляє хімічну сполуку психіт. Спочатку розвинувся як захисний механізм проти травоїдних тварин, надмірно стимулюючи їх і викликаючи нудоту; наркотик психіт можна видобути й переробити на різні форми для рекреаційного використання. Він викликає залежність.</Plant_Psychoid.description>
+  <Plant_Rice.label>рис</Plant_Rice.label>
+  <Plant_Rice.description>Коротка швидкоростаюча культура, що дає дрібні їстівні зерна. Велика поживна віддача й легкість вирощування зробили її економічним ядром багатьох великих цивілізацій. Хоча рис росте швидко, він чутливий до родючості ґрунту й погано росте в бідному ґрунті.</Plant_Rice.description>
+  <Plant_Smokeleaf.label>димолист</Plant_Smokeleaf.label>
+  <Plant_Smokeleaf.description>Листяна культура, яку вирощують заради психологічних ефектів хімічних речовин у листі. Листя димолисту можна приготувати в косяки на місці для майстрування. Димолист розслаблює користувача, але знижує мотивацію й може викликати залежність.</Plant_Smokeleaf.description>
+  <Plant_Strawberry.label>полуниця</Plant_Strawberry.label>
+  <Plant_Strawberry.description>Низька кущиста рослина, що дає тендітну, але смачну полуницю. Хоча вона не така врожайна за калоріями, як інші культури, полуниця смачна навіть сирою.</Plant_Strawberry.description>
+  <Plant_TreeCocoa.label>шоколадне дерево</Plant_TreeCocoa.label>
+  <Plant_TreeCocoa.description>Тропічне дерево, що дає шоколад; генетично модифіковане, щоб підсолоджувати власний продукт і виживати в трохи прохолоднішому кліматі.</Plant_TreeCocoa.description>
+  <BurnedTree.label>згорілий пень</BurnedTree.label>
+  <BurnedTree.description>Згорілий пень дерева. Він потворний і дає дуже мало придатної деревини.</BurnedTree.description>
+  <ChoppedStump.label>зрубаний пень</ChoppedStump.label>
+  <ChoppedStump.description>Пень, що залишився після зрубаного дерева. Пень можна викорчувати, але він дає дуже мало придатної деревини. Залишений надворі, пень з часом зіпсується.</ChoppedStump.description>
+  <Dye.label>барвник</Dye.label>
+  <Dye.description>Барвник, видобутий із рослини-барвника. Його можна використовувати, щоб змінювати колір стін, будівель та іншого.</Dye.description>
+  <Plant_Ambrosia.label>кущ амброзії</Plant_Ambrosia.label>
+  <Plant_Ambrosia.description>Рідкісний дикий кущ, що дає плід амброзії. Плід амброзії смачний і дає наркотичний підйом настрою. Амброзію не можна вирощувати на фермі, тому дикі зарості амброзії дуже цінні.\n\nРідкість, краса й бажаність амброзії — причина, чому її назвали на честь їжі давньогрецьких богів.</Plant_Ambrosia.description>
+  <Plant_Timbershroom.label>деревинний гриб</Plant_Timbershroom.label>
+  <Plant_Timbershroom.description>Високий коричневий гриб з довгою ніжкою. Під час збору дає деревиноподібну речовину.</Plant_Timbershroom.description>
+  <Plant_Tinctoria.label>барвникова квітка</Plant_Tinctoria.label>
+  <Plant_Tinctoria.description>Генетично модифікована квіткоподібна культура, що виділяє самозмінюваний барвник. Барвник із тінкторії можна спрямувати до різних кольорів і використовувати, щоб змінювати колір стін, будівель та іншого.</Plant_Tinctoria.description>
+  <SmashedStump.label>розтрощений пень</SmashedStump.label>
+  <SmashedStump.description>Залишки дерева, знищеного ушкодженнями. Він потворний. Пень можна викорчувати, але він дає дуже мало придатної деревини. Залишений надворі, пень з часом зіпсується.</SmashedStump.description>
+  <Plant_Agave.label>агава</Plant_Agave.label>
+  <Plant_Agave.description>Великолиста пустельна рослина з їстівними квітами та стеблами.</Plant_Agave.description>
+  <Plant_PincushionCactus.label>кактус-подушечка</Plant_PincushionCactus.label>
+  <Plant_PincushionCactus.description>Низький кактус. Його так назвали, бо він нагадує подушечку для шпильок.</Plant_PincushionCactus.description>
+  <Plant_SaguaroCactus.label>кактус сагуаро</Plant_SaguaroCactus.label>
+  <Plant_SaguaroCactus.description>Великий кактус, що походить із посушливих середовищ Землі. Хоча він не дерево, він дає невелику кількість волокнистого матеріалу, який можна використовувати як деревину.</Plant_SaguaroCactus.description>
+  <Plant_TreeDrago.label>драконове дерево</Plant_TreeDrago.label>
+  <Plant_TreeDrago.description>Витривале пустельне дерево, увінчане товстим гострим листям.</Plant_TreeDrago.description>
+  <Plant_Brambles.label>ожина</Plant_Brambles.label>
+  <Plant_Brambles.description>Заплутані колючі дерев'янисті пагони, вкриті листям. Ожина росте купами й уповільнює всіх, хто по ній рухається.</Plant_Brambles.description>
+  <Plant_Bush.label>кущ</Plant_Bush.label>
+  <Plant_Bush.description>Низький чагарник. Зазвичай не розмовляє.</Plant_Bush.description>
+  <Plant_Grass.label>трава</Plant_Grass.label>
+  <Plant_Grass.description>Дика трава. Росте будь-де, де є трохи світла й мінімально родюча земля.</Plant_Grass.description>
+  <Plant_HealrootWild.label>дикий корінь-лікар</Plant_HealrootWild.label>
+  <Plant_HealrootWild.description>Рослина, що повільно росте й дає трав'яні ліки після збору.\n\nЦей дикий різновид кореня-лікаря витриваліший за окультурений, але занадто складний для вирощування. Його цінують племена в холоднішому кліматі.</Plant_HealrootWild.description>
+  <Plant_TallGrass.label>висока трава</Plant_TallGrass.label>
+  <Plant_TallGrass.description>Дика висока трава. Уповільнює всіх, хто по ній рухається.</Plant_TallGrass.description>
+  <Plant_Chokevine.label>удушлива лоза</Plant_Chokevine.label>
+  <Plant_Chokevine.description>Заплутані маси шнуроподібних колючих лоз, що згортаються великими клубками по землі. Удушлива лоза сильно уповільнює всіх, хто по ній рухається. Кілька племен незалежно одне від одного склали історії про те, як удушлива лоза задушила дітей уночі, щоб налякати малечу повертатися додому до темряви.</Plant_Chokevine.description>
+  <Plant_TreeCypress.label>кипарис</Plant_TreeCypress.label>
+  <Plant_TreeCypress.description>Високе хвойне дерево, що часто трапляється на болотах. Незважаючи на повільний ріст, садити ці дерева може бути вигідною довгостроковою інвестицією з малими зусиллями, бо вони дають багато придатної деревини.</Plant_TreeCypress.description>
+  <Plant_TreeMaple.label>клен</Plant_TreeMaple.label>
+  <Plant_TreeMaple.description>Поширене дерево середнього розміру, легко впізнаване за характерним трикутним листям.</Plant_TreeMaple.description>
+  <Plant_TreeWillow.label>верба</Plant_TreeWillow.label>
+  <Plant_TreeWillow.description>Одне з найшвидкоростаючих тіньових дерев; верби дають красивий листяний навіс. Вони дають небагато придатної деревини.</Plant_TreeWillow.description>
+  <Plant_Astragalus.label>астрагал</Plant_Astragalus.label>
+  <Plant_Astragalus.description>Невелика багаторічна дика квітка, що росте в альпійському кліматі.</Plant_Astragalus.description>
+  <Plant_Berry.label>ягідний кущ</Plant_Berry.label>
+  <Plant_Berry.description>Кущиста дика рослина, що дає смачні ягоди. Ягоди можна готувати, але вони смачні й сирими.</Plant_Berry.description>
+  <Plant_Dandelion.label>кульбаби</Plant_Dandelion.label>
+  <Plant_Dandelion.description>Крихітна жовта квітка, що росте великими купами. Хоча її часто вважають бур'яном, кульбаби в цвіту досить красиві.</Plant_Dandelion.description>
+  <Plant_Moss.label>мох</Plant_Moss.label>
+  <Plant_Moss.description>Дикий мох, що росте купами в місцях із малим освітленням і прохолодними температурами. Мох росте довго, але дуже морозостійкий.</Plant_Moss.description>
+  <Plant_TreeBirch.label>береза</Plant_TreeBirch.label>
+  <Plant_TreeBirch.description>Дерево помірного біому, відоме своєю тонкою білою папероподібною корою.</Plant_TreeBirch.description>
+  <Plant_TreeOak.label>дуб</Plant_TreeOak.label>
+  <Plant_TreeOak.description>Твердолистяне дерево. Дуби ростуть довго, але їхня деревина настільки міцна, що «дуб» використовують як метафору сили в багатьох культурах.</Plant_TreeOak.description>
+  <Plant_TreePine.label>сосна</Plant_TreePine.label>
+  <Plant_TreePine.description>Велика хвойна рослина, вкрита колючими сосновими шишками. Росте у виразній конічній формі.</Plant_TreePine.description>
+  <Plant_TreePoplar.label>тополя</Plant_TreePoplar.label>
+  <Plant_TreePoplar.description>М'яколистяне дерево, що росте дуже швидко. На жаль, його деревина слабка, тому дає менше придатного матеріалу, ніж твердолистяні дерева.</Plant_TreePoplar.description>
+  <Plant_Alocasia.label>алоказія</Plant_Alocasia.label>
+  <Plant_Alocasia.description>Тропічна рослина. Її надзвичайно широке листя — загальновідома ознака тропічних лісів.</Plant_Alocasia.description>
+  <Plant_Clivia.label>клівія</Plant_Clivia.label>
+  <Plant_Clivia.description>Незвичайна рослина з високими гарними квітами. Дехто називає її «кущовою лілією».</Plant_Clivia.description>
+  <Plant_Rafflesia.label>гігантська рафлезія</Plant_Rafflesia.label>
+  <Plant_Rafflesia.description>Рідкісна гігантська квітка, яку можна знайти в глибині задушливих джунглів. Можна подумати, що гігантська квітка буде красивою, але ця виглядає й пахне гнилим м'ясом.</Plant_Rafflesia.description>
+  <Plant_ShrubLow.label>низькі чагарники</Plant_ShrubLow.label>
+  <Plant_ShrubLow.description>Різноманітні низькі широколистяні чагарники. Вони ростуть купами й уповільнюють рух.</Plant_ShrubLow.description>
+  <Plant_TreeBamboo.label>бамбук</Plant_TreeBamboo.label>
+  <Plant_TreeBamboo.description>Швидкоростаюча деревоподібна рослина, що росте густими заростями. Бамбук можна збирати задля деревиноподібного матеріалу. Сама рослина не красива.</Plant_TreeBamboo.description>
+  <Plant_TreeCecropia.label>цекропія</Plant_TreeCecropia.label>
+  <Plant_TreeCecropia.description>Одне з найпоширеніших дерев дощового лісу. Цекропія росте дуже швидко, але дає мало придатної деревини.</Plant_TreeCecropia.description>
+  <Plant_TreePalm.label>пальма</Plant_TreePalm.label>
+  <Plant_TreePalm.description>Тропічне дерево з високим голим стовбуром, увінчаним купою дуже широкого листя. На жаль, цей різновид не дає їстівних кокосів.</Plant_TreePalm.description>
+  <Plant_TreeTeak.label>тик</Plant_TreeTeak.label>
+  <Plant_TreeTeak.description>Винятково міцне твердолистяне дерево, що росте в теплому кліматі. Оскільки деревина тика настільки довговічна й водостійка, у давнину з неї робили кілі дерев'яних вітрильних кораблів.</Plant_TreeTeak.description>
+  <Flake.label>флейк</Flake.label>
+  <Flake.description>Пластинчаста біла форма психіту, яку можна викурити, щоб викликати короткий, але потужний стан ейфорії. Хоча його дешево виробляти й надзвичайно приємно вживати, він винятково звиканний. Флейк відомий тим, що знищував життя, громади й цілі суспільства.</Flake.description>
+  <Flake.ingestible.ingestCommandString>Викурити {0}</Flake.ingestible.ingestCommandString>
+  <Flake.ingestible.ingestReportString>Курить {0}.</Flake.ingestible.ingestReportString>
+  <PsychiteTea.label>чай з психіту</PsychiteTea.label>
+  <PsychiteTea.description>Ароматний чай, заварений на листі рослини психоїд. Його вживання викликає легку ейфорію від психіту. Цей чай легко виготовити на кухонних пристроях, але він може спричинити залежність від психіту, якщо пити його надто часто.\n\nБагато племен використовують чай із психіту як щоденний енергетик і як частину соціальних і релігійних ритуалів.</PsychiteTea.description>
+  <PsychiteTea.ingestible.ingestCommandString>Випити {0}</PsychiteTea.ingestible.ingestCommandString>
+  <PsychiteTea.ingestible.ingestReportString>П'є {0}.</PsychiteTea.ingestible.ingestReportString>
+  <Yayo.label>яйо</Yayo.label>
+  <Yayo.description>Очищена порошкоподібна форма наркотику психіт. Якщо вдихнути його через ніс, він викликає швидку й потужну ейфорію, різко зменшує потребу користувача у відпочинку й пригнічує біль. Як і всі форми психіту, він викликає залежність, хоча й не таку, як грубіший флейк.\n\nЧерез високу ціну й очищений вигляд багато культур асоціюють яйо з деградованим багатством. Чи в тронному залі, чи в переговорній, багато безглуздих політичних схем було розроблено під час пиятик на яйо.</Yayo.description>
+  <Yayo.ingestible.ingestCommandString>Вдихнути {0}</Yayo.ingestible.ingestCommandString>
+  <Yayo.ingestible.ingestReportString>Вдихає {0}.</Yayo.ingestible.ingestReportString>
+  <Bear_Grizzly.label>ведмідь грізлі</Bear_Grizzly.label>
+  <Bear_Grizzly.description>Величезний всеїдний ссавець, пристосований до холодного клімату. Товстий жир і хутро ведмедів зігрівають їх узимку.\n\nХоча їхній звичайний раціон складається з риби, ягід, меду й падалі, грізлі здатний використати свою величезну силу й смертоносні кігті, щоб убивати живу здобич. Вони напрочуд швидкі для таких неповоротких створінь.</Bear_Grizzly.description>
+  <Bear_Grizzly.race.meatLabel>ведмеже м'ясо</Bear_Grizzly.race.meatLabel>
+  <Bear_Grizzly.tools.left_claw.label>лівий кіготь</Bear_Grizzly.tools.left_claw.label>
+  <Bear_Grizzly.tools.left_claw.labelNoLocation>кіготь</Bear_Grizzly.tools.left_claw.labelNoLocation>
+  <Bear_Grizzly.tools.right_claw.label>правий кіготь</Bear_Grizzly.tools.right_claw.label>
+  <Bear_Grizzly.tools.right_claw.labelNoLocation>кіготь</Bear_Grizzly.tools.right_claw.labelNoLocation>
+  <Bear_Grizzly.tools.head.label>голова</Bear_Grizzly.tools.head.label>
+  <Bear_Polar.label>білий ведмідь</Bear_Polar.label>
+  <Bear_Polar.description>Великий білий ведмідь, пристосований до мерзлого клімату. Товстий жир і хутро зігрівають їх узимку.\n\nХоча їхній звичайний раціон складається з риби й падалі, білий ведмідь також може використати свою величезну силу й смертоносні кігті, щоб убивати живу здобич. Вони напрочуд швидкі для таких неповоротких створінь.</Bear_Polar.description>
+  <Bear_Polar.tools.left_claw.label>лівий кіготь</Bear_Polar.tools.left_claw.label>
+  <Bear_Polar.tools.left_claw.labelNoLocation>кіготь</Bear_Polar.tools.left_claw.labelNoLocation>
+  <Bear_Polar.tools.right_claw.label>правий кіготь</Bear_Polar.tools.right_claw.label>
+  <Bear_Polar.tools.right_claw.labelNoLocation>кіготь</Bear_Polar.tools.right_claw.labelNoLocation>
+  <Bear_Polar.tools.head.label>голова</Bear_Polar.tools.head.label>
+  <Cassowary.label>казуар</Cassowary.label>
+  <Cassowary.description>Великий нелітаючий птах із яскравим пір'ям. Хоча він гарно виглядає, його удар смертоносний. Він відомий тим, що швидко стає агресивним, коли його поранили насильством або коли з ним зіткнувся некомпетентний приборкувач тварин.</Cassowary.description>
+  <Cassowary.race.meatLabel>м'ясо птаха</Cassowary.race.meatLabel>
+  <Cassowary.tools.claws.label>кігті</Cassowary.tools.claws.label>
+  <Cassowary.tools.beak.label>дзьоб</Cassowary.tools.beak.label>
+  <Cassowary.tools.head.label>голова</Cassowary.tools.head.label>
+  <Emu.label>ему</Emu.label>
+  <Emu.description>Великий нелітаючий птах із маленькими очима на потворному обличчі. Через свій кепський характер він — грубіян природного світу. Зачепіть його, і він гарантовано прагнутиме помсти.</Emu.description>
+  <Emu.tools.claws.label>кігті</Emu.tools.claws.label>
+  <Emu.tools.beak.label>дзьоб</Emu.tools.beak.label>
+  <Emu.tools.head.label>голова</Emu.tools.head.label>
+  <Ostrich.label>страус</Ostrich.label>
+  <Ostrich.description>Найбільший незмінений вид птахів; страуси відомі швидким бігом, величезними яйцями й потужним ударом. Його легко розлютити.</Ostrich.description>
+  <Ostrich.tools.claws.label>кігті</Ostrich.tools.claws.label>
+  <Ostrich.tools.beak.label>дзьоб</Ostrich.tools.beak.label>
+  <Ostrich.tools.head.label>голова</Ostrich.tools.head.label>
+  <Cougar.label>пума</Cougar.label>
+  <Cougar.description>Один із найнебезпечніших великих котів, пуми — самотні мисливці з довгими гострими зубами й кігтями. Вони вистежують здобич із засідок, перш ніж стрибнути.\n\nХоча люди не є їхнім звичайним раціоном, вони не відмовляться від страви з беззахисного людського м'яса.</Cougar.description>
+  <Cougar.tools.left_claw.label>лівий кіготь</Cougar.tools.left_claw.label>
+  <Cougar.tools.left_claw.labelNoLocation>кіготь</Cougar.tools.left_claw.labelNoLocation>
+  <Cougar.tools.right_claw.label>правий кіготь</Cougar.tools.right_claw.label>
+  <Cougar.tools.right_claw.labelNoLocation>кіготь</Cougar.tools.right_claw.labelNoLocation>
+  <Cougar.tools.head.label>голова</Cougar.tools.head.label>
+  <Lynx.label>рись</Lynx.label>
+  <Lynx.description>Дикий кіт більший за домашнього, але менший за пуму. Рисі живуть на раціоні з дрібних птахів і тварин. Їхнє дуже тепле хутро захищає їх від жорстоко холодних температур їхніх замерзлих територій.</Lynx.description>
+  <Lynx.tools.left_claw.label>лівий кіготь</Lynx.tools.left_claw.label>
+  <Lynx.tools.left_claw.labelNoLocation>кіготь</Lynx.tools.left_claw.labelNoLocation>
+  <Lynx.tools.right_claw.label>правий кіготь</Lynx.tools.right_claw.label>
+  <Lynx.tools.right_claw.labelNoLocation>кіготь</Lynx.tools.right_claw.labelNoLocation>
+  <Lynx.tools.head.label>голова</Lynx.tools.head.label>
+  <Panther.label>пантера</Panther.label>
+</LanguageData>
