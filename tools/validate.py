@@ -114,6 +114,53 @@ def main() -> int:
                     f"{rel}: token mismatch for {key}\n    EN: {token_signature(src)}\n    UK: {token_signature(text)}"
                 )
 
+    # ---- Strings/ plain-text localization ----
+    strings_src_dir = SRC / "strings"
+    strings_uk_dir = UK / "Strings"
+    strings_stats = {"files": 0, "entries": 0, "missing_files": [], "errors": [], "warnings": []}
+    if args.task is None and strings_src_dir.exists():
+        src_files = sorted(p.relative_to(strings_src_dir) for p in strings_src_dir.rglob("*.txt"))
+        uk_files = sorted(p.relative_to(strings_uk_dir) for p in strings_uk_dir.rglob("*.txt")) if strings_uk_dir.exists() else []
+        uk_set = set(uk_files)
+        src_set = set(src_files)
+        for rel in src_files:
+            sp = strings_src_dir / rel
+            dp = strings_uk_dir / rel
+            if rel not in uk_set:
+                strings_stats["missing_files"].append(rel.as_posix())
+                errors.append(f"Strings/{rel.as_posix()}: missing file")
+                continue
+            src_lines = sp.read_text(encoding="utf-8-sig").splitlines()
+            dst_lines = dp.read_text(encoding="utf-8").splitlines()
+            strings_stats["files"] += 1
+            if len(src_lines) != len(dst_lines):
+                errors.append(f"Strings/{rel.as_posix()}: line count {len(dst_lines)} != source {len(src_lines)}")
+                continue
+            for i, (s_line, d_line) in enumerate(zip(src_lines, dst_lines), 1):
+                s = s_line.strip()
+                d = d_line.strip()
+                if not s:
+                    if d:
+                        errors.append(f"Strings/{rel.as_posix()}:{i}: expected blank line")
+                    continue
+                if s.startswith("//"):
+                    if not d.startswith("//"):
+                        errors.append(f"Strings/{rel.as_posix()}:{i}: expected comment line")
+                    continue
+                if not d:
+                    errors.append(f"Strings/{rel.as_posix()}:{i}: empty translation for {s!r}")
+                    continue
+                if d.startswith("//"):
+                    errors.append(f"Strings/{rel.as_posix()}:{i}: unexpected comment instead of translation")
+                    continue
+                strings_stats["entries"] += 1
+                if d == s and not re.fullmatch(r"[IVXLCDM]+|\d+|[^\w]+", s):
+                    strings_stats["warnings"].append(f"Strings/{rel.as_posix()}:{i}: untranslated {s!r}")
+        for rel in uk_files:
+            if rel not in src_set:
+                errors.append(f"Strings/{rel.as_posix()}: extra file not in source")
+        warnings.extend(strings_stats["warnings"])
+
     if args.task:
         task = json.loads((ROOT / "translation-source" / "batches" / f"{args.task}.json").read_text(encoding="utf-8"))
         expected_keyed = {}
@@ -146,6 +193,9 @@ def main() -> int:
     if not args.quiet:
         print(f"Keyed:       {len(out_keyed)}/{total_keyed} ({100*len(out_keyed)/total_keyed:.1f}%)")
         print(f"DefInjected: {total_defs - len(missing_defs)}/{total_defs} ({100*(total_defs-len(missing_defs))/total_defs:.1f}%)")
+        if strings_src_dir.exists():
+            total_s = len(list(strings_src_dir.rglob("*.txt")))
+            print(f"Strings:     {strings_stats['files']}/{total_s} files, {strings_stats['entries']} entries")
         print(f"Errors: {len(errors)}  Duplicates: {len(dup_errors)}  Warnings: {len(warnings)}")
         for e in errors[:30]:
             print("  ERROR:", e)
