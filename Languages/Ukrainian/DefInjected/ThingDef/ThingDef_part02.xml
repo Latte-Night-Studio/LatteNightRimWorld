@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RoyalBed.description>Розкішне ліжко із золотою інкрустацією, гідне високородних. Дуже зручне й красиве, воно саме по собі є витвором мистецтва. Вміщує двох.</RoyalBed.description>
+  <Shelf.label>стелаж</Shelf.label>
+  <Shelf.description>Стелаж на три яруси, що вміщує втричі більше, ніж порожня земля. Речі, що зберігаються всередині, ніколи не псуються й не впливають на красу довкілля.\n\nОскільки місце на стелажі обмежене, на ньому не можна зберігати уламки, будівлі, рослини та великі трупи.</Shelf.description>
+  <ShelfSmall.label>малий стелаж</ShelfSmall.label>
+  <ShelfSmall.description>Малий стелаж на три яруси, що вміщує втричі більше, ніж порожня земля. Речі, що зберігаються всередині, ніколи не псуються й не впливають на красу довкілля.\n\nОскільки місце на стелажі обмежене, на ньому не можна зберігати уламки, будівлі, рослини та великі трупи.</ShelfSmall.description>
+  <SleepingSpot.label>спальне місце</SleepingSpot.label>
+  <SleepingSpot.description>Позначає місце на землі, де мають спати люди. Незручно.</SleepingSpot.description>
+  <StandingLamp.label>торшер</StandingLamp.label>
+  <StandingLamp.description>Електричний торшер, що освітлює ділянку. Людям потрібне світло, щоб рухатися й працювати на повній швидкості.</StandingLamp.description>
+  <Stool.label>табурет</Stool.label>
+  <Stool.description>Проста платформа для сидіння. Не дуже зручна, але набагато краща за нічого. Можна використовувати за столами, верстатами та в інших місцях.</Stool.description>
+  <SunLamp.label>сонячна лампа</SunLamp.label>
+  <SunLamp.description>Промислова лампа, що яскраво освітлює ділянку, достатньо для вирощування культур, але споживає величезну кількість енергії. Автоматично вимикається вночі.</SunLamp.description>
+  <SunLamp.comps.CompSchedule.offMessage>Вимкнено на період спокою рослин</SunLamp.comps.CompSchedule.offMessage>
+  <Table1x2c.label>стіл (1x2)</Table1x2c.label>
+  <Table1x2c.description>Люди їдять за столами, коли стільці стоять обличчям до них.</Table1x2c.description>
+  <Table2x2c.label>стіл (2x2)</Table2x2c.label>
+  <Table2x2c.description>Люди їдять за столами, коли стільці стоять обличчям до них.</Table2x2c.description>
+  <Table2x4c.label>стіл (2x4)</Table2x4c.label>
+  <Table2x4c.description>Люди їдять за столами, коли стільці стоять обличчям до них.</Table2x4c.description>
+  <Table3x3c.label>стіл (3x3)</Table3x3c.label>
+  <Table3x3c.description>Люди їдять за столами, коли стільці стоять обличчям до них.</Table3x3c.description>
+  <TorchLamp.label>факельна лампа</TorchLamp.label>
+  <TorchLamp.description>Дерев'яний факел для освітлення ділянки. Людям потрібне світло, щоб рухатися й працювати на повній швидкості. Можна автоматично заправляти деревиною. Виділяє невелику кількість тепла.</TorchLamp.description>
+  <TorchWallLamp.label>настінний факел</TorchWallLamp.label>
+  <TorchWallLamp.description>Настінний дерев'яний факел для освітлення ділянки. Він не такий яскравий, як звичайна факельна лампа, але його можна кріпити на стіни. Виділяє невелику кількість тепла.</TorchWallLamp.description>
+  <WallLamp.label>настінна лампа</WallLamp.label>
+  <WallLamp.description>Настінна лампа, що освітлює ділянку за допомогою електрики. Вона слабша за торшер, але її можна кріпити на стіни.</WallLamp.description>
+  <BilliardsTable.label>більярдний стіл</BilliardsTable.label>
+  <BilliardsTable.description>Стіл із м'яким бортом для гри в різні види більярду. Тренує навичку стрільби.</BilliardsTable.description>
+  <ChessTable.label>шаховий стіл</ChessTable.label>
+  <ChessTable.description>Стародавня гра королів. Цікава на кілька годин час від часу, навіть коли граєш сам. Тренує інтелектуальні навички.\n\nДля використання цій будівлі потрібні сусідні стільці або табурети.</ChessTable.description>
+  <FlatscreenTelevision.label>плоский телевізор</FlatscreenTelevision.label>
+  <FlatscreenTelevision.description>Високотехнологічний плоский телевізор із кришталево чітким зображенням і насиченими кольорами. Приймає передачі зі стародавніх супутників і всюдисущих карт даних.</FlatscreenTelevision.description>
+  <GameOfUrBoard.label>дошка для гри Ур</GameOfUrBoard.label>
+  <GameOfUrBoard.description>Ця захоплива, але й дратівлива настільна гра родом із 2500 року до н. е. У неї можуть грати одна або двоє людей. Тренує інтелектуальні навички.</GameOfUrBoard.description>
+  <HoopstoneRing.label>кільце для гри в обруч</HoopstoneRing.label>
+  <HoopstoneRing.description>Проста стародавня гра з камінцями та великим кільцем у землі. Гравці намагаються закинути камінці крізь кільце з відстані. Вона заспокійлива й тренує навички стрільби.</HoopstoneRing.description>
+  <HorseshoesPin.label>кіл для підкови</HorseshoesPin.label>
+  <HorseshoesPin.description>Проста стародавня гра з підковами та великим кілком у землі. Гравці кидають підкови й намагаються насадити їх на кіл. Вона заспокійлива й тренує навички стрільби.</HorseshoesPin.description>
+  <MegascreenTelevision.label>мегаекранний телевізор</MegascreenTelevision.label>
+  <MegascreenTelevision.description>Величезний високотехнологічний телевізор. Гігантські, гіперяскраві зображення майже вистрибують з екрана. Дуже розважальний. Приймає передачі зі стародавніх супутників і всюдисущих карт даних.</MegascreenTelevision.description>
+  <PokerTable.label>покерний стіл</PokerTable.label>
+  <PokerTable.description>Стіл, призначений для азартних карткових ігор, як-от покер. Чудовий спосіб перевірити стратегічні навички й трохи удачі.\n\nДля використання цій будівлі потрібні сусідні стільці або табурети.</PokerTable.description>
+  <Telescope.label>телескоп</Telescope.label>
+  <Telescope.description>Телескоп для аматорської астрономії. Заспокійливе хобі для певного типу людей. Можна використовувати лише надворі.</Telescope.description>
+  <TubeTelevision.label>ламповий телевізор</TubeTelevision.label>
+  <TubeTelevision.description>Екран на електронно-променевій трубці для показу рухомих зображень зі звуком. Навіть у крайсвітах часто є старий передавач, що показує щось хоч трохи цікаве.</TubeTelevision.description>
+  <Bullet_MiniSlug.label>міні-снаряд</Bullet_MiniSlug.label>
+  <BurningPowerCell.label>палаючий енергоосередок</BurningPowerCell.label>
+  <BurningPowerCell.description>Пошкоджений блок живлення механоїда. Осередок втратив стабільність через загибель механоїда й згорає за кілька секунд. За критичного ушкодження цей осередок вибухне.</BurningPowerCell.description>
+  <Gloomlight.label>вузол механоїдів</Gloomlight.label>
+  <Gloomlight.description>Автономний механоїдний вузол невідомої функції. Вузли механоїдів можна розібрати, щоб отримати цінні ресурси, — але лише якщо їх захоплено неушкодженими. Внутрішній мікроенергоосередок спалахне й зіпсує матеріали, якщо блок зазнає надто великих ушкоджень.</Gloomlight.description>
+  <Gloomlight.comps.CompInspectString.inspectString>Розібрати на цінні ресурси.</Gloomlight.comps.CompInspectString.inspectString>
+  <Gun_MiniTurretMech.label>міні-снарядник</Gun_MiniTurretMech.label>
+  <Gun_MiniTurretMech.description>Автоматична турель-снарядомет.</Gun_MiniTurretMech.description>
+  <Gun_MiniTurretMech.verbs.Verb_Shoot.label>міні-снарядник</Gun_MiniTurretMech.verbs.Verb_Shoot.label>
+  <Turret_AutoMiniTurret.label>турель із міні-снарядником</Turret_AutoMiniTurret.label>
+  <Turret_AutoMiniTurret.description>Автономна захисна турель, оснащена слабким, але далекобійним снарядометом. Може вибухнути ушкодженою.</Turret_AutoMiniTurret.description>
+  <Artillery_AutoMortar.label>автоматичний міномет</Artillery_AutoMortar.label>
+  <Artillery_AutoMortar.verbs.Verb_Shoot.label>автоматичний міномет</Artillery_AutoMortar.verbs.Verb_Shoot.label>
+  <Gun_ChargeBlasterHeavyTurret.label>легкий зарядний бластер</Gun_ChargeBlasterHeavyTurret.label>
+  <Gun_ChargeBlasterHeavyTurret.description>Імпульсно-зарядний скорострільний бластер для стрільби по площі.</Gun_ChargeBlasterHeavyTurret.description>
+  <Gun_ChargeBlasterHeavyTurret.tools.barrel.label>ствол</Gun_ChargeBlasterHeavyTurret.tools.barrel.label>
+  <Gun_ChargeBlasterHeavyTurret.verbs.Verb_Shoot.label>легкий зарядний бластер</Gun_ChargeBlasterHeavyTurret.verbs.Verb_Shoot.label>
+  <Gun_InfernoCannonTurret.label>пекельна гармата</Gun_InfernoCannonTurret.label>
+  <Gun_InfernoCannonTurret.description>Міні-артилерія із запалювальними пострілами. Стріляє великою запалювальною бойовою частиною.</Gun_InfernoCannonTurret.description>
+  <Gun_InfernoCannonTurret.tools.barrel.label>ствол</Gun_InfernoCannonTurret.tools.barrel.label>
+  <Gun_InfernoCannonTurret.verbs.Verb_Shoot.label>пекельна гармата</Gun_InfernoCannonTurret.verbs.Verb_Shoot.label>
+  <Turret_AutoChargeBlaster.label>автоматична зарядова турель</Turret_AutoChargeBlaster.label>
+  <Turret_AutoChargeBlaster.description>Автономна турель, оснащена зарядним бластером. Не бачить цілі на дуже коротких відстанях.</Turret_AutoChargeBlaster.description>
+  <Turret_AutoInferno.label>автоматична пекельна турель</Turret_AutoInferno.label>
+  <Turret_AutoInferno.description>Автономна турель, оснащена пекельною гарматою. Не бачить цілі на дуже коротких відстанях.</Turret_AutoInferno.description>
+  <Turret_AutoMortar.label>автоматичний міномет</Turret_AutoMortar.label>
+  <Turret_AutoMortar.description>Автономний, самозарядний автоматичний міномет. Може вражати цілі на будь-якій відстані, навіть через стіни, але він доволі неточний.</Turret_AutoMortar.description>
+  <AncientCryptosleepCasket.label>стародавня капсула кріосну</AncientCryptosleepCasket.label>
+  <AncientCryptosleepCasket.description>Ця капсула кріосну, схоже, стоїть тут дуже давно. Хтозна, що в ній може бути.</AncientCryptosleepCasket.description>
+  <CaravanPackingSpot.label>місце прив'язування каравану</CaravanPackingSpot.label>
+  <CaravanPackingSpot.description>Позначає місце для прив'язування тварин і формування караванів. Колоністи прив'язуватимуть тут тварин під час завантаження каравану. Також можна використовувати такі місця під час зустрічей поза домом, щоб тварини не блукали.</CaravanPackingSpot.description>
+  <CaveExit.label>вихід із печери</CaveExit.label>
+  <CaveExit.description>Мотузяна линва, що веде на поверхню.</CaveExit.description>
+  <CommsConsole.label>консоль зв'язку</CommsConsole.label>
+  <CommsConsole.description>Дозволяє радіозв'язок з іншими фракціями та орбітальними торговцями.</CommsConsole.description>
+  <CommsConsole.comps.CompUsable.useLabel>Викликати загрозу діаболуса</CommsConsole.comps.CompUsable.useLabel>
+  <CraterLarge.label>кратер</CraterLarge.label>
+  <CraterLarge.description>Невелика яма, утворена потужним ударом або вибухом.</CraterLarge.description>
+  <CraterMedium.label>кратер</CraterMedium.label>
+  <CraterMedium.description>Невелика яма, утворена потужним ударом або вибухом.</CraterMedium.description>
+  <CraterSmall.label>кратер</CraterSmall.label>
+  <CraterSmall.description>Невелика яма, утворена потужним ударом або вибухом.</CraterSmall.description>
+  <CryptosleepCasket.label>капсула кріосну</CryptosleepCasket.label>
+  <CryptosleepCasket.description>Автономний саркофаг, створений для того, щоб зберігати людину в стані призупиненої життєдіяльності багато років.</CryptosleepCasket.description>
+  <DelayedEffecterSpawner.label>відкладений генератор ефектів</DelayedEffecterSpawner.label>
+  <EggBox.label>ящик для яєць</EggBox.label>
+  <EggBox.description>Ящик із м'яким матеріалом для зберігання яєць. Тварини, що відкладають яйця, відкладатимуть їх у ящики для яєць, якщо мають таку можливість. Ваші носії вийматимуть усі яйця лише тоді, коли ящик заповниться, щоб зекономити час. Ящик також захищає яйця від псування надворі, хоча не захищає від температурних ушкоджень.</EggBox.description>
+  <FirefoamPopper.label>пожежогасник із піною</FirefoamPopper.label>
+  <FirefoamPopper.description>Коли цей пристрій безпеки виявляє вогонь, він спрацьовує й розпилює вогнегасну піну по колу навколо себе. Може також спрацьовувати вручну.</FirefoamPopper.description>
+  <FirefoamPopper.comps.CompUsable.useLabel>Активувати {0_label}</FirefoamPopper.comps.CompUsable.useLabel>
+  <Grave.label>могила</Grave.label>
+  <Grave.description>Гідне місце останнього спочинку. Колоністи відвідуватимуть заповнені могили, щоб отримати радість від споглядання.</Grave.description>
+  <GroundPenetratingScanner.label>георадар</GroundPenetratingScanner.label>
+  <GroundPenetratingScanner.description>Сенсорний пристрій, який дослідники використовують для пошуку похованих ресурсів. Шанс знайти ресурс залежить від дослідницьких здібностей оператора. Споживає багато електроенергії. Якщо знайдете похований ресурс, вам доведеться скористатися глибоким буром, щоб його видобути. Не працює під дахом.</GroundPenetratingScanner.description>
+  <LongRangeMineralScanner.label>далекобійний сканер мінералів</LongRangeMineralScanner.label>
+  <LongRangeMineralScanner.description>Бічний сенсорний пристрій, який дослідники використовують для виявлення певного типу мінералів по всій планеті. Шанс знайти ресурс залежить від дослідницьких здібностей оператора. Цей сканер можна налаштувати на певний тип ресурсу. Споживає багато електроенергії. Якщо знайдете ресурс, вам доведеться вирушити по нього.</LongRangeMineralScanner.description>
+  <MarriageSpot.label>місце весілля</MarriageSpot.label>
+  <MarriageSpot.description>Позначає місце, де відбуватимуться весільні церемонії. Гості можуть спостерігати з обох боків.</MarriageSpot.description>
+  <MoisturePump.label>вологовідкачувач</MoisturePump.label>
+  <MoisturePump.description>Дуже повільно вирівнює вологість навколишньої місцевості, перетворюючи болота або мілку воду на суху землю, а м'який пісок — на звичайний. Не впливає на глибоку воду.</MoisturePump.description>
+  <MultiAnalyzer.label>мультианалізатор</MultiAnalyzer.label>
+  <MultiAnalyzer.description>Підвищує швидкість досліджень, якщо розміщений поруч із високотехнологічним дослідницьким столом, і відкриває нові проєкти досліджень. Кожен дослідницький стіл може використовувати лише один мультианалізатор.</MultiAnalyzer.description>
+  <OrbitalTradeBeacon.label>орбітальний торговий маяк</OrbitalTradeBeacon.label>
+  <OrbitalTradeBeacon.description>Потрібний для орбітальної торгівлі. Ви можете продавати товари орбітальним торговцям, лише якщо вони розташовані поблизу орбітального торгового маяка. Можна розміщувати в приміщенні.</OrbitalTradeBeacon.description>
+  <PartySpot.label>місце для вечірок</PartySpot.label>
+  <PartySpot.description>Позначає місце для проведення вечірок.</PartySpot.description>
+  <PenMarker.label>маркер загону</PenMarker.label>
+  <PenMarker.description>Стовп із табличкою, що позначає загін для тварин. Його потрібно розмістити в ділянці, огородженій парканами, барикадами, стінами та дверима. Кожному маркеру загону можна призначити набір тварин, яких приймати, і доглядачі приводитимуть тварин у відповідний загін.</PenMarker.description>
+  <PodLauncher.label>пускова установка капсул</PodLauncher.label>
+  <PodLauncher.description>Паливний порт для запуску однієї транспортної капсули. Пускові установки можуть запускатися групою, але їх потрібно розмістити поруч одна з одною.</PodLauncher.description>
+  <Sarcophagus.label>саркофаг</Sarcophagus.label>
+  <Sarcophagus.description>Оздоблений поховальне вмістилище для шанованих небіжчиків.</Sarcophagus.description>
+  <SteleGrand.label>грандіозна стела</SteleGrand.label>
+  <SteleGrand.description>Височенна плита з численними гравіюваннями з боків. Стели використовували з давніх часів, щоб увічнити пам'ять про людей, битви та інші важливі події.</SteleGrand.description>
+  <SteleLarge.label>велика стела</SteleLarge.label>
+  <SteleLarge.description>Висока товста плита з гравіюваннями з боків. Стели використовували з давніх часів, щоб увічнити пам'ять про людей, битви та інші важливі події.</SteleLarge.description>
+  <ToolCabinet.label>шафа для інструментів</ToolCabinet.label>
+  <ToolCabinet.description>Підвищує швидкість роботи, якщо розміщена поруч із верстатом. Один верстат може використовувати до двох шаф для інструментів.</ToolCabinet.description>
+  <TransportPod.label>транспортна капсула</TransportPod.label>
+  <TransportPod.description>Запускна вантажна капсула, здатна перевозити людей, предмети чи тварин. Можна використовувати для надсилання подарунків, перевезення людей чи припасів, раптових атак або підкріплення в бою.</TransportPod.description>
+  <VitalsMonitor.label>монітор життєвих показників</VitalsMonitor.label>
+  <VitalsMonitor.description>Підвищує якість медичного догляду, шанс успіху операції та швидкість набуття імунітету, якщо розміщений безпосередньо поруч із лікарняним ліжком. Працює лише з лікарняними ліжками — звичайні ліжка не отримають користі. Приєднання більше одного монітора життєвих показників до одного ліжка не має ефекту.</VitalsMonitor.description>
+  <UnfinishedMusicalInstrument.label>незавершений музичний інструмент</UnfinishedMusicalInstrument.label>
+  <UnfinishedMusicalInstrument.description>Незавершений музичний інструмент.</UnfinishedMusicalInstrument.description>
+  <CocoonMegascarab.label>кокон мегаскараба</CocoonMegascarab.label>
+  <CocoonMegascarab.description>Кокон стазису, що містить мегаскараба.\n\nКоли умови негостинні, комахи іноді формують кокони стазису й зариваються під землю. Ці кокони захищають комах від вогню, екстремальних температур та інших загроз упродовж багатьох років.\n\nЗабруднювачі можуть стимулювати кокони й змушувати їх виходити на поверхню, а сильні забруднювачі можуть приваблювати кокони з великих відстаней.\n\nКокони нічого не роблять, якщо їх не турбувати. Якщо кокон потривожити чи знищити, комаха всередині прокинеться й атакуватиме, спричинивши пробудження інших сусідніх коконів.</CocoonMegascarab.description>
+  <CocoonMegaspider.label>кокон мегапавука</CocoonMegaspider.label>
+  <CocoonMegaspider.description>Кокон стазису, що містить мегапавука.\n\nКоли умови негостинні, комахи іноді формують кокони стазису й зариваються під землю. Ці кокони захищають комах від вогню, екстремальних температур та інших загроз упродовж багатьох років.\n\nЗабруднювачі можуть стимулювати кокони й змушувати їх виходити на поверхню, а сильні забруднювачі можуть приваблювати кокони з великих відстаней.\n\nКокони нічого не роблять, якщо їх не турбувати. Якщо кокон потривожити чи знищити, комаха всередині прокинеться й атакуватиме, спричинивши пробудження інших сусідніх коконів.</CocoonMegaspider.description>
+  <CocoonSpelopede.label>кокон спелопеда</CocoonSpelopede.label>
+  <CocoonSpelopede.description>Кокон стазису, що містить спелопеда.\n\nКоли умови негостинні, комахи іноді формують кокони стазису й зариваються під землю. Ці кокони захищають комах від вогню, екстремальних температур та інших загроз упродовж багатьох років.\n\nЗабруднювачі можуть стимулювати кокони й змушувати їх виходити на поверхню, а сильні забруднювачі можуть приваблювати кокони з великих відстаней.\n\nКокони нічого не роблять, якщо їх не турбувати. Якщо кокон потривожити чи знищити, комаха всередині прокинеться й атакуватиме, спричинивши пробудження інших сусідніх коконів.</CocoonSpelopede.description>
+  <CollapsedRocks.label>обвалені породи</CollapsedRocks.label>
+  <CollapsedRocks.description>Обвалені породи, щільно складені достатньо, щоб утримувати дах.</CollapsedRocks.description>
+  <GlowPod.label>світний стручок</GlowPod.label>
+  <GlowPod.description>Біолюмінесцентний стручок, що його виробляють гігантські комахи. Світиться власним світлом довго, потім гине.</GlowPod.description>
+  <Hive.label>вулик</Hive.label>
+  <Hive.description>Вулик гігантських комах. Якщо його активувати, з часом він породжуватиме додаткових комах і вулики, а також цінне комашине желе.</Hive.description>
+  <MineableComponentsIndustrial.label>ущільнені механізми</MineableComponentsIndustrial.label>
+  <MineableComponentsIndustrial.description>Стародавні механізми, ущільнені з часом. Можна видобути корисні компоненти.</MineableComponentsIndustrial.description>
+  <MineableGold.label>золота руда</MineableGold.label>
+  <MineableGold.description>Порода з крупинками золота.</MineableGold.description>
+  <MineableJade.label>нефрит</MineableJade.label>
+  <MineableJade.description>Порода з крупинками нефриту.</MineableJade.description>
+  <MineablePlasteel.label>ущільнена пласталь</MineablePlasteel.label>
+  <MineablePlasteel.description>Стародавнє ущільнене руйновище, багате на пласталь.</MineablePlasteel.description>
+  <MineableSilver.label>срібна руда</MineableSilver.label>
+  <MineableSilver.description>Порода з крупинками срібла.</MineableSilver.description>
+  <MineableSteel.label>ущільнена сталь</MineableSteel.label>
+  <MineableSteel.description>Залишки якоїсь стародавньої зруйнованої споруди. Багата на сталь.</MineableSteel.description>
+  <MineableUranium.label>уранова руда</MineableUranium.label>
+  <MineableUranium.description>Порода з крупинками урану.</MineableUranium.description>
+  <RaisedRocks.label>підняті породи</RaisedRocks.label>
+  <RaisedRocks.description>Крихка стіна з руїн. З часом вона обвалиться.</RaisedRocks.description>
+  <SteamGeyser.label>паровий гейзер</SteamGeyser.label>
+  <SteamGeyser.description>Природне джерело пари під високим тиском. Геотермальні генератори можуть використовувати енергію пари. Кімнати, збудовані над ним, швидко зваряться.</SteamGeyser.description>
+  <Battery.label>батарея</Battery.label>
+  <Battery.description>Зберігає електроенергію для подальшого використання. Заряджені батареї вибухають під дією дощу чи вогню.</Battery.description>
+  <ChemfuelPoweredGenerator.label>генератор на хімпаливі</ChemfuelPoweredGenerator.label>
+  <ChemfuelPoweredGenerator.description>Виробляє енергію, споживаючи хімпаливо. Потрібно періодично заправляти вручну.</ChemfuelPoweredGenerator.description>
+  <GeothermalGenerator.label>геотермальний генератор</GeothermalGenerator.label>
+  <GeothermalGenerator.description>Виробляє електроенергію з геотермальних парових гейзерів. Потрібно розмістити на паровому гейзері.</GeothermalGenerator.description>
+  <HiddenConduit.label>прихований провід</HiddenConduit.label>
+  <HiddenConduit.description>Приховані електричні кабелі для передавання енергії. Вони міцніші за звичайні проводи, але й повільніші в будівництві та дорожчі.</HiddenConduit.description>
+  <PowerConduit.label>провід живлення</PowerConduit.label>
+  <PowerConduit.description>Пучок електричних кабелів для передавання енергії. Можна прокладати під стінами та іншими будівлями.</PowerConduit.description>
+  <PowerSwitch.label>вимикач живлення</PowerSwitch.label>
+  <PowerSwitch.description>Вмикає й вимикає живлення.</PowerSwitch.description>
+  <SolarGenerator.label>сонячний генератор</SolarGenerator.label>
+  <SolarGenerator.description>Виробляє електроенергію зі сонячного світла. Не працює в темряві або під штучним світлом.</SolarGenerator.description>
+  <WatermillGenerator.label>водяний млин-генератор</WatermillGenerator.label>
+  <WatermillGenerator.description>Виробляє електроенергію з річки. Має бути розміщений колесом у рухомій воді. Якщо водяні млини стоять надто близько один до одного, турбулентність, яку вони створюють, заважатиме й зменшуватиме виробництво енергії.</WatermillGenerator.description>
+  <WaterproofConduit.label>водонепроникний провід</WaterproofConduit.label>
+  <WaterproofConduit.description>Ізольовані електричні кабелі для передавання енергії крізь мілку воду чи багно.</WaterproofConduit.description>
+  <WindTurbine.label>вітрогенератор</WindTurbine.label>
+  <WindTurbine.description>Вітровий електричний генератор. Потребує великого вільного простору спереду й позаду для оптимального потоку повітря.</WindTurbine.description>
+  <WoodFiredGenerator.label>генератор на деревині</WoodFiredGenerator.label>
+  <WoodFiredGenerator.description>Виробляє енергію, спалюючи деревину. Потрібно періодично завантажувати деревне паливо вручну.</WoodFiredGenerator.description>
+  <BiofuelRefinery.label>біопаливний завод</BiofuelRefinery.label>
+  <BiofuelRefinery.description>Переробляє біологічну речовину, як-от деревину чи рослинну масу, на хімпаливо.</BiofuelRefinery.description>
+  <Brewery.label>броварня</Brewery.label>
+  <Brewery.description>Робочий станок з усім обладнанням для змішування сусла для виробництва пива. Сусло має забродити, щоб остаточно стати пивом.</Brewery.description>
+  <ButcherSpot.label>місце для оброблення туш</ButcherSpot.label>
+  <ButcherSpot.description>Місце для оброблення туш тварин. Через брак обладнання оброблення тут дає лише 70% м'яса та шкіри кожної істоти.</ButcherSpot.description>
+  <CraftingSpot.label>місце для майстрування</CraftingSpot.label>
+  <CraftingSpot.description>Місце для виготовлення простих предметів, як-от ножів чи луків. Виробництво тут повільне через брак інструментів.</CraftingSpot.description>
+  <DeepDrill.label>глибокий бур</DeepDrill.label>
+  <DeepDrill.description>Бурова установка для видобутку мінералів з глибин під поверхнею. Використовуйте георадар, щоб знайти ресурси. Цей бур видобуватиме кам'яні уламки, якщо ресурсів немає. Можна вільно переставляти.</DeepDrill.description>
+  <DrugLab.label>нарколабораторія</DrugLab.label>
+  <DrugLab.description>Верстат, оснащений контейнерами, нагрівачами та вимірювальними пристроями для виробництва різних наркотиків.</DrugLab.description>
+  <ElectricCrematorium.label>електричний крематорій</ElectricCrematorium.label>
+  <ElectricCrematorium.description>Величезний кам'яний крематорій, що випаровує трупи надзвичайно високими температурами.</ElectricCrematorium.description>
+  <ElectricSmelter.label>електрична плавильня</ElectricSmelter.label>
+  <ElectricSmelter.description>Видобуває придатний метал зі шлакових уламків та інших змішаних металевих виробів. Споживає багато енергії.</ElectricSmelter.description>
+  <ElectricSmithy.label>електрична кузня</ElectricSmithy.label>
+  <ElectricSmithy.description>Станція на електриці для кування немеханічної зброї та інструментів.</ElectricSmithy.description>
+  <ElectricStove.label>електрична плита</ElectricStove.label>
+  <ElectricStove.description>Плита на електриці з прибудованою стільницею для приготування їжі.</ElectricStove.description>
+  <ElectricTailoringBench.label>електричний кравецький стіл</ElectricTailoringBench.label>
+  <ElectricTailoringBench.description>Верстат із швейною машиною для швидкого пошиття одягу. Може працювати без електрики на 50% звичайної швидкості.</ElectricTailoringBench.description>
+  <FabricationBench.label>виробничий верстат</FabricationBench.label>
+  <FabricationBench.description>Верстат, оснащений вдосконаленими інструментами для виготовлення технологічних див із простіших матеріалів.</FabricationBench.description>
+  <FermentingBarrel.label>бродильна бочка</FermentingBarrel.label>
+  <FermentingBarrel.description>Бочка для бродіння сирого сусла на пиво.</FermentingBarrel.description>
+  <FueledSmithy.label>паливна кузня</FueledSmithy.label>
+  <FueledSmithy.description>Станція на деревному паливі для кування немеханічної зброї та інструментів.</FueledSmithy.description>
+  <FueledStove.label>паливна плита</FueledStove.label>
+  <FueledStove.description>Плита на деревному паливі з прибудованою стільницею для приготування їжі.</FueledStove.description>
+  <HandTailoringBench.label>ручний кравецький стіл</HandTailoringBench.label>
+  <HandTailoringBench.description>Верстат для ручного пошиття одягу. Працює на 50% швидкості електричного кравецького столу.</HandTailoringBench.description>
+  <HiTechResearchBench.label>високотехнологічний дослідницький стіл</HiTechResearchBench.label>
+  <HiTechResearchBench.description>Високотехнологічний стіл із комп'ютерами та електронним вимірювальним обладнанням. Дозволяє швидше досліджувати й відкриває вдосконалені проєкти досліджень.</HiTechResearchBench.description>
+  <Hopper.label>бункер</Hopper.label>
+  <Hopper.description>Зберігає ресурси для використання машинами, як-от дозатор поживної пасти.</Hopper.description>
+  <HydroponicsBasin.label>гідропонна грядка</HydroponicsBasin.label>
+  <HydroponicsBasin.description>Штучна поживна ванна для вирощування рослин. Насоси поживних речовин мають працювати безперервно; рослини загинуть, якщо живлення зникне.</HydroponicsBasin.description>
+  <NutrientPasteDispenser.label>дозатор поживної пасти</NutrientPasteDispenser.label>
+  <NutrientPasteDispenser.description>Машина, що синтезує їстівну поживну пасту з органічної сировини, розміщеної в сусідніх бункерах. Вона витрачає менше інгредієнтів і часу, ніж будь-який інший спосіб приготування їжі, — але ніхто не любить їсти поживну пасту. Приймає сиру їжу, але не грубу рослинну масу, як-от сіно.</NutrientPasteDispenser.description>
+  <SimpleResearchBench.label>простий дослідницький стіл</SimpleResearchBench.label>
+  <SimpleResearchBench.description>Простий стіл із письмовим приладдям і простими вимірювальними пристроями. Дослідники працюють тут, щоб відкривати нове.</SimpleResearchBench.description>
+  <TableButcher.label>стіл для оброблення туш</TableButcher.label>
+  <TableButcher.description>Важкий стіл для оброблення туш мертвих істот на шматки сирого м'яса. Гнилі чи висохлі трупи обробляти не можна.</TableButcher.description>
+  <TableMachining.label>механічний верстат</TableMachining.label>
+  <TableMachining.description>Робочий станок для складання механізмів, як-от гармат і боєприпасів, або розбирання мертвих механоїдів.</TableMachining.description>
+  <TableSculpting.label>мистецький верстат</TableSculpting.label>
+  <TableSculpting.description>Верстат, оснащений для створення мистецтва.</TableSculpting.description>
+  <TableStonecutter.label>каменотесний стіл</TableStonecutter.label>
+  <TableStonecutter.description>Робочий стіл із пилками та долотами для розпилювання кам'яних уламків на придатні блоки.</TableStonecutter.description>
+  <Barricade.label>барикада</Barricade.label>
+  <Barricade.description>Перешкода до пояса для захисту від пострілів. Барикади потворні, але дають кращий захист, ніж інші низькі об'єкти. Барикади блокують певні види тварин так само, як паркани.</Barricade.description>
+  <Sandbags.label>мішки з піском</Sandbags.label>
+  <Sandbags.description>Мішки з місцевого ґрунту чи піску, складені для захисту. Мішки з піском потворні, але дають кращий захист, ніж інші низькі об'єкти.</Sandbags.description>
+  <TrapIED_AntigrainWarhead.label>саморобна пастка з антизерновою боєголовкою</TrapIED_AntigrainWarhead.label>
+  <TrapIED_AntigrainWarhead.description>Антиматеріальна антизернова боєголовка, з'єднана з детонатором, що спрацьовує від дотику чи влучення кулі. Оскільки вона прихована в навколишній місцевості, її не можна ставити поруч з іншими пастками. Тварини відчувають її, коли спокійні.</TrapIED_AntigrainWarhead.description>
+  <TrapIED_EMP.label>саморобна пастка з ЕМІ</TrapIED_EMP.label>
+  <TrapIED_EMP.description>Пара ЕМІ-снарядів, з'єднаних із детонатором, що спрацьовує від дотику чи влучення кулі. Вибух може паралізувати механоїдів на кілька секунд. Оскільки вона прихована в навколишній місцевості, її не можна ставити поруч з іншими пастками. Тварини відчувають її, коли спокійні.</TrapIED_EMP.description>
+  <TrapIED_Firefoam.label>саморобна пастка з вогнегасною піною</TrapIED_Firefoam.label>
+  <TrapIED_Firefoam.description>Пара снарядів із вогнегасною піною, з'єднаних із детонатором, що спрацьовує від дотику чи влучення кулі. Оскільки вона прихована в навколишній місцевості, її не можна ставити поруч з іншими пастками. Тварини відчувають її, коли спокійні.</TrapIED_Firefoam.description>
+  <TrapIED_HighExplosive.label>саморобна вибухова пастка</TrapIED_HighExplosive.label>
+  <TrapIED_HighExplosive.description>Пара потужних осколкових снарядів, з'єднаних із детонатором, що спрацьовує від дотику чи влучення кулі. Оскільки вона прихована в навколишній місцевості, її не можна ставити поруч з іншими пастками. Тварини відчувають її, коли спокійні.</TrapIED_HighExplosive.description>
+  <TrapIED_Incendiary.label>саморобна запалювальна пастка</TrapIED_Incendiary.label>
+  <TrapIED_Incendiary.description>Пара запалювальних снарядів, з'єднаних із детонатором, що спрацьовує від дотику чи влучення кулі. Оскільки вона прихована в навколишній місцевості, її не можна ставити поруч з іншими пастками. Тварини відчувають її, коли спокійні.</TrapIED_Incendiary.description>
+  <TrapIED_Smoke.label>саморобна димова пастка</TrapIED_Smoke.label>
+  <TrapIED_Smoke.description>Пара димових снарядів, з'єднаних із детонатором, що спрацьовує від дотику чи влучення кулі. Оскільки вона прихована в навколишній місцевості, її не можна ставити поруч з іншими пастками. Тварини відчувають її, коли спокійні.</TrapIED_Smoke.description>
+  <TrapSpike.label>пастка з шипами</TrapSpike.label>
+  <TrapSpike.description>П'ять шипів під напругою, з'єднаних із детонатором, що спрацьовує від дотику. Коли жертва зачіпає детонатор, шипи вистрілюють і вражають її. Оскільки пастка прихована в навколишній місцевості, її не можна ставити поруч з іншими пастками. Тварини відчувають її, коли спокійні.</TrapSpike.description>
+  <Artillery_Mortar.label>міномет</Artillery_Mortar.label>
+  <Artillery_Mortar.description>Мінометна установка. Кидає бомби через стіни. Дуже неточна, але далекобійна.</Artillery_Mortar.description>
+  <Artillery_Mortar.verbs.Verb_Shoot.label>міномет</Artillery_Mortar.verbs.Verb_Shoot.label>
+  <Bullet_AutocannonTurret.label>снаряд автогармати</Bullet_AutocannonTurret.label>
+  <Bullet_MiniTurret.label>куля міні-турелі</Bullet_MiniTurret.label>
+  <Bullet_TurretSniper.label>уранова куля</Bullet_TurretSniper.label>
+  <Gun_AutocannonTurret.label>автогармата</Gun_AutocannonTurret.label>
+  <Gun_AutocannonTurret.description>Самозарядна великокаліберна гармата, призначена для встановлення на турель.</Gun_AutocannonTurret.description>
+  <Gun_AutocannonTurret.verbs.Verb_Shoot.label>автогармата</Gun_AutocannonTurret.verbs.Verb_Shoot.label>
+  <Gun_MiniTurret.label>кулемет міні-турелі</Gun_MiniTurret.label>
+  <Gun_MiniTurret.description>Проста автоматична зброя для встановлення на турель.</Gun_MiniTurret.description>
+  <Gun_MiniTurret.verbs.Verb_Shoot.label>кулемет міні-турелі</Gun_MiniTurret.verbs.Verb_Shoot.label>
+  <Gun_RocketswarmLauncher.label>труба ракетного рою</Gun_RocketswarmLauncher.label>
+  <Gun_RocketswarmLauncher.description>Труба ракетного рою такого типу, що зазвичай встановлюється на пускову турель ракетного рою.</Gun_RocketswarmLauncher.description>
+  <Gun_RocketswarmLauncher.verbs.Verb_Shoot.label>труба ракетного рою</Gun_RocketswarmLauncher.verbs.Verb_Shoot.label>
+  <Gun_TurretFoam.label>піновий розпилювач</Gun_TurretFoam.label>
+  <Gun_TurretFoam.description>Високонапірний розпилювач вогнегасної піни, зазвичай встановлений на турелі.</Gun_TurretFoam.description>
+  <Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label>піновий розпилювач</Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label>
+  <Gun_TurretSniper.label>уранова гармата</Gun_TurretSniper.label>
+  <Gun_TurretSniper.description>Самозарядна гармата для уранових куль, призначена для встановлення на турель.</Gun_TurretSniper.description>
+  <Gun_TurretSniper.verbs.Verb_Shoot.label>уранова гармата</Gun_TurretSniper.verbs.Verb_Shoot.label>
+  <Proj_Foam.label>піна</Proj_Foam.label>
+  <Proj_Rocket.label>ракета</Proj_Rocket.label>
+  <Turret_Autocannon.label>турель автогармати</Turret_Autocannon.label>
+  <Turret_Autocannon.description>Важка автоматична турель. Її великокаліберні снаряди завдають важких ушкоджень на значних відстанях, але ствол потрібно періодично оновлювати після використання. Вона не може стріляти по цілях зблизька й може вибухнути ушкодженою.</Turret_Autocannon.description>
+  <Turret_Autocannon.comps.CompRefuelable.fuelGizmoLabel>Міцність ствола</Turret_Autocannon.comps.CompRefuelable.fuelGizmoLabel>
+  <Turret_Autocannon.comps.CompRefuelable.fuelLabel>Пострілів до заміни ствола</Turret_Autocannon.comps.CompRefuelable.fuelLabel>
+  <Turret_Autocannon.comps.CompRefuelable.outOfFuelMessage>Потрібен новий ствол</Turret_Autocannon.comps.CompRefuelable.outOfFuelMessage>
+  <Turret_FoamTurret.label>пінна турель</Turret_FoamTurret.label>
+  <Turret_FoamTurret.description>Активована турель для гасіння пожеж. Турель простоює, доки хтось не підійде й не активує її, після чого вона автоматично розпилюватиме велику кількість вогнегасної піни на будь-яке полум'я в полі зору.</Turret_FoamTurret.description>
+  <Turret_FoamTurret.comps.CompRefuelable.fuelGizmoLabel>Піна</Turret_FoamTurret.comps.CompRefuelable.fuelGizmoLabel>
+  <Turret_FoamTurret.comps.CompRefuelable.fuelLabel>Піна</Turret_FoamTurret.comps.CompRefuelable.fuelLabel>
+  <Turret_FoamTurret.comps.CompRefuelable.outOfFuelMessage>Закінчилася піна</Turret_FoamTurret.comps.CompRefuelable.outOfFuelMessage>
+  <Turret_FoamTurret.comps.CompInteractableFoamTurret.jobString>активувати</Turret_FoamTurret.comps.CompInteractableFoamTurret.jobString>
+  <Turret_FoamTurret.comps.CompInteractableFoamTurret.onCooldownString>відновлення тиску</Turret_FoamTurret.comps.CompInteractableFoamTurret.onCooldownString>
+  <Turret_MiniTurret.label>міні-турель</Turret_MiniTurret.label>
+  <Turret_MiniTurret.description>Переносна автоматична турель. Потребує сталі для відновлення ствола після інтенсивного використання. Може вибухнути ушкодженою. Її примітивний ШІ-мозок не можна керувати напряму, тож остерігайтеся вогню по своїх.</Turret_MiniTurret.description>
+  <Turret_MiniTurret.comps.CompRefuelable.fuelGizmoLabel>Міцність ствола</Turret_MiniTurret.comps.CompRefuelable.fuelGizmoLabel>
+  <Turret_MiniTurret.comps.CompRefuelable.fuelLabel>Пострілів до заміни ствола</Turret_MiniTurret.comps.CompRefuelable.fuelLabel>
+  <Turret_MiniTurret.comps.CompRefuelable.outOfFuelMessage>Потрібен новий ствол</Turret_MiniTurret.comps.CompRefuelable.outOfFuelMessage>
+  <Turret_Mortar.label>міномет</Turret_Mortar.label>
+  <Turret_Mortar.description>Міномет з обслугою, що запускає снаряди всіх видів. Хоча він може завдавати спустошливих ушкоджень, притаманна міномету неточність робить його кориснішим для атаки великих укріплень, ніж груп ворогів у полі.</Turret_Mortar.description>
+  <Turret_Mortar.comps.CompRefuelable.fuelGizmoLabel>Міцність ствола</Turret_Mortar.comps.CompRefuelable.fuelGizmoLabel>
+  <Turret_Mortar.comps.CompRefuelable.fuelLabel>Пострілів до заміни ствола</Turret_Mortar.comps.CompRefuelable.fuelLabel>
+  <Turret_Mortar.comps.CompRefuelable.outOfFuelMessage>Потрібен новий укріплений ствол</Turret_Mortar.comps.CompRefuelable.outOfFuelMessage>
+  <Turret_RocketswarmLauncher.label>пускова установка ракетного рою</Turret_RocketswarmLauncher.label>
+</LanguageData>
