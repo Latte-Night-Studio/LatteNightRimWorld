@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HumanLeatherApparelSad.stages.human_leather_2.description>Здається, на моєму одязі є обличчя. О ні... мій одяг *і є* обличчя.</HumanLeatherApparelSad.stages.human_leather_2.description>
+  <HumanLeatherApparelSad.stages.human_leather_etc.label>шкіра людини {0} тощо</HumanLeatherApparelSad.stages.human_leather_etc.label>
+  <HumanLeatherApparelSad.stages.human_leather_etc.description>Я виглядаю, як виродок із фільму жахів, і відчуваю, ніби живу в ньому.</HumanLeatherApparelSad.stages.human_leather_etc.description>
+  <LoveReading.stages.I_love_reading.label>я люблю читати</LoveReading.stages.I_love_reading.label>
+  <LoveReading.stages.I_love_reading.description>Читання справді захоплює мої інтелектуальні пристрасті.</LoveReading.stages.I_love_reading.description>
+  <LoveReading.stages.I_really_love_reading.label>я дуже люблю читати</LoveReading.stages.I_really_love_reading.label>
+  <LoveReading.stages.I_really_love_reading.description>Читання розпалює мої палкі інтелектуальні пристрасті! Я просто люблю вчитися так.</LoveReading.stages.I_really_love_reading.description>
+  <Sick.stages.sick.label>хворий(-а)</Sick.stages.sick.label>
+  <Sick.stages.sick.description>Я почуваюся не дуже добре.</Sick.stages.sick.description>
+  <SkillBookPassion.stages.interesting_textbook.label>цікавий підручник</SkillBookPassion.stages.interesting_textbook.label>
+  <SkillBookPassion.stages.interesting_textbook.description>Ця книжка охоплює тему, якою я захоплююся. Це цікаво.</SkillBookPassion.stages.interesting_textbook.description>
+  <SkillBookPassion.stages.amazing_textbook.label>дивовижний підручник</SkillBookPassion.stages.amazing_textbook.label>
+  <SkillBookPassion.stages.amazing_textbook.description>Ця книжка охоплює тему, якою я дуже захоплююся. Це заворожливо.</SkillBookPassion.stages.amazing_textbook.description>
+  <WrongApparelGender.stages.wearing_apparel.label>носить одяг для {0}</WrongApparelGender.stages.wearing_apparel.label>
+  <WrongApparelGender.stages.wearing_apparel.description>Я ношу одяг, який явно зроблений для {0}! Це соромно.</WrongApparelGender.stages.wearing_apparel.description>
+  <DrugDesireFascination.stages.chemical_want.label>хімічна жага</DrugDesireFascination.stages.chemical_want.label>
+  <DrugDesireFascination.stages.chemical_want.description>Мене зачаровують наркотики. Я хочу відчувати їх більше.</DrugDesireFascination.stages.chemical_want.description>
+  <DrugDesireFascination.stages.chemical_hunger.label>хімічний голод</DrugDesireFascination.stages.chemical_hunger.label>
+  <DrugDesireFascination.stages.chemical_hunger.description>Мене зачаровують наркотики. Я хочу відчути їх набагато сильніше.</DrugDesireFascination.stages.chemical_hunger.description>
+  <DrugDesireFascination.stages.chemical_starvation.label>хімічне голодування</DrugDesireFascination.stages.chemical_starvation.label>
+  <DrugDesireFascination.stages.chemical_starvation.description>Мене зачаровують наркотики. Я хочу їх! Більше інтенсивності!</DrugDesireFascination.stages.chemical_starvation.description>
+  <DrugDesireFascinationSatisfied.stages.chemical_comfort.label>хімічний комфорт</DrugDesireFascinationSatisfied.stages.chemical_comfort.label>
+  <DrugDesireFascinationSatisfied.stages.chemical_comfort.description>Мене зачаровують наркотики, і я люблю задовольняти свої бажання.</DrugDesireFascinationSatisfied.stages.chemical_comfort.description>
+  <DrugDesireFascinationSatisfied.stages.chemical_satisfaction.label>хімічне задоволення</DrugDesireFascinationSatisfied.stages.chemical_satisfaction.label>
+  <DrugDesireFascinationSatisfied.stages.chemical_satisfaction.description>Мене зачаровують наркотики, і я цілком задоволений(-а) своїм споживанням наркотиків.</DrugDesireFascinationSatisfied.stages.chemical_satisfaction.description>
+  <DrugDesireInterest.stages.chemical_want.label>хімічна жага</DrugDesireInterest.stages.chemical_want.label>
+  <DrugDesireInterest.stages.chemical_want.description>Мене цікавлять наркотики. Я хочу спробувати більше.</DrugDesireInterest.stages.chemical_want.description>
+  <DrugDesireInterest.stages.chemical_hunger.label>хімічний голод</DrugDesireInterest.stages.chemical_hunger.label>
+  <DrugDesireInterest.stages.chemical_hunger.description>Мене цікавлять наркотики. Я хочу відчути набагато більше.</DrugDesireInterest.stages.chemical_hunger.description>
+  <DrugDesireInterest.stages.chemical_starvation.label>хімічне голодування</DrugDesireInterest.stages.chemical_starvation.label>
+  <DrugDesireInterest.stages.chemical_starvation.description>Мене цікавлять наркотики. Я страшенно хочу вживати наркотики.</DrugDesireInterest.stages.chemical_starvation.description>
+  <DrugDesireInterestSatisfied.stages.chemical_comfort.label>хімічний комфорт</DrugDesireInterestSatisfied.stages.chemical_comfort.label>
+  <DrugDesireInterestSatisfied.stages.chemical_comfort.description>Мене цікавлять наркотики. Я отримав(-ла) задоволення, задовольнивши своє бажання.</DrugDesireInterestSatisfied.stages.chemical_comfort.description>
+  <DrugDesireInterestSatisfied.stages.chemical_satisfaction.label>хімічне задоволення</DrugDesireInterestSatisfied.stages.chemical_satisfaction.label>
+  <DrugDesireInterestSatisfied.stages.chemical_satisfaction.description>Мене цікавлять наркотики. Я вельми задоволений(-а) усіма наркотиками, які отримав(-ла) останнім часом.</DrugDesireInterestSatisfied.stages.chemical_satisfaction.description>
+  <NeedBeauty.stages.hideous_environment.label>жахливе середовище</NeedBeauty.stages.hideous_environment.label>
+  <NeedBeauty.stages.hideous_environment.description>Це місце нестерпно потворне. Я більше не можу на це дивитися.</NeedBeauty.stages.hideous_environment.description>
+  <NeedBeauty.stages.ugly_environment.label>потворне середовище</NeedBeauty.stages.ugly_environment.label>
+  <NeedBeauty.stages.ugly_environment.description>Це місце справді потворне. Шкода, що мені більше не треба на це дивитися.</NeedBeauty.stages.ugly_environment.description>
+  <NeedBeauty.stages.unsightly_environment.label>непривабливе середовище</NeedBeauty.stages.unsightly_environment.label>
+  <NeedBeauty.stages.unsightly_environment.description>Це місце якесь непривабливе. Шкода, що мені не треба всього цього бачити.</NeedBeauty.stages.unsightly_environment.description>
+  <NeedBeauty.stages.pretty_environment.label>гарне середовище</NeedBeauty.stages.pretty_environment.label>
+  <NeedBeauty.stages.pretty_environment.description>Це місце гарно виглядає.</NeedBeauty.stages.pretty_environment.description>
+  <NeedBeauty.stages.beautiful_environment.label>красиве середовище</NeedBeauty.stages.beautiful_environment.label>
+  <NeedBeauty.stages.beautiful_environment.description>Мені дуже подобається це місце. Воно красиве.</NeedBeauty.stages.beautiful_environment.description>
+  <NeedBeauty.stages.gorgeous_environment.label>розкішне середовище</NeedBeauty.stages.gorgeous_environment.label>
+  <NeedBeauty.stages.gorgeous_environment.description>Це місце прекрасне. Воно підносить мене й змушує любити життя.</NeedBeauty.stages.gorgeous_environment.description>
+  <NeedComfort.stages.uncomfortable.label>незручно</NeedComfort.stages.uncomfortable.label>
+  <NeedComfort.stages.uncomfortable.description>Останнім часом мені було трохи незручно. Нам треба роздобути щось м'яке, щоб сидіти.</NeedComfort.stages.uncomfortable.description>
+  <NeedComfort.stages.comfortable.label>зручно</NeedComfort.stages.comfortable.label>
+  <NeedComfort.stages.comfortable.description>Останнім часом мені було зручно.</NeedComfort.stages.comfortable.description>
+  <NeedComfort.stages.quite_comfortable.label>доволі зручно</NeedComfort.stages.quite_comfortable.label>
+  <NeedComfort.stages.quite_comfortable.description>Останнім часом мені було дуже зручно.</NeedComfort.stages.quite_comfortable.description>
+  <NeedComfort.stages.extremely_comfortable.label>надзвичайно зручно</NeedComfort.stages.extremely_comfortable.label>
+  <NeedComfort.stages.extremely_comfortable.description>Останнім часом мені було надзвичайно зручно. Це місце таке затишне!</NeedComfort.stages.extremely_comfortable.description>
+  <NeedComfort.stages.luxuriantly_comfortable.label>розкішно зручно</NeedComfort.stages.luxuriantly_comfortable.label>
+  <NeedComfort.stages.luxuriantly_comfortable.description>Я відпочиваю на небесних хмарах.</NeedComfort.stages.luxuriantly_comfortable.description>
+  <NeedFood.stages.hungry.label>голодний(-а)</NeedFood.stages.hungry.label>
+  <NeedFood.stages.hungry.description>Я дуже голодний(-а).</NeedFood.stages.hungry.description>
+  <NeedFood.stages.ravenously_hungry.label>вовчий голод</NeedFood.stages.ravenously_hungry.label>
+  <NeedFood.stages.ravenously_hungry.description>Ці напади голоду важко ігнорувати.</NeedFood.stages.ravenously_hungry.description>
+  <NeedFood.stages.malnourished.label>недоїдання</NeedFood.stages.malnourished.label>
+  <NeedFood.stages.malnourished.description>Минуло так багато часу з мого останнього прийому їжі. У мене все мутне, і важко зосередитися. Моє тіло починає виснажуватися.</NeedFood.stages.malnourished.description>
+  <NeedFood.stages.badly_malnourished.label>сильне недоїдання</NeedFood.stages.badly_malnourished.label>
+  <NeedFood.stages.badly_malnourished.description>Я відчуваю, як моє тіло виснажується. Шлунок болить, як ніколи раніше.</NeedFood.stages.badly_malnourished.description>
+  <NeedFood.stages.starving.label>голодування</NeedFood.stages.starving.label>
+  <NeedFood.stages.starving.description>Я ледве можу думати про щось інше, крім їжі. Шкіра натягується на кістках. Я що, помру?</NeedFood.stages.starving.description>
+  <NeedFood.stages.advanced_starvation.label>прогресуюче голодування</NeedFood.stages.advanced_starvation.label>
+  <NeedFood.stages.advanced_starvation.description>Я ледве можу рухатися чи думати про щось, крім їжі. Шлунок болить, як ніколи раніше. Мені здається, я ось-ось знепритомнію.</NeedFood.stages.advanced_starvation.description>
+  <NeedFood.stages.extreme_starvation.label>крайній ступінь голодування</NeedFood.stages.extreme_starvation.label>
+  <NeedFood.stages.extreme_starvation.description>Їжа... їжа... хоч щось... будь ласка...</NeedFood.stages.extreme_starvation.description>
+  <NeedIndoors.stages.just_outdoors.label>щойно надворі</NeedIndoors.stages.just_outdoors.label>
+  <NeedIndoors.stages.just_outdoors.description>Мені не варто бути надворі.</NeedIndoors.stages.just_outdoors.description>
+  <NeedIndoors.stages.outdoors.label>надворі</NeedIndoors.stages.outdoors.label>
+  <NeedIndoors.stages.outdoors.description>Останнім часом я занадто багато був(-ла) надворі.</NeedIndoors.stages.outdoors.description>
+  <NeedIndoors.stages.long_outdoors.label>довго надворі</NeedIndoors.stages.long_outdoors.label>
+  <NeedIndoors.stages.long_outdoors.description>Так багато часу надворі — це для мене неправильно.</NeedIndoors.stages.long_outdoors.description>
+  <NeedIndoors.stages.very_long_outdoors.label>дуже довго надворі</NeedIndoors.stages.very_long_outdoors.label>
+  <NeedIndoors.stages.very_long_outdoors.description>Останнім часом я занадто довго був(-ла) надворі. Цей відкритий простір такий тривожний.</NeedIndoors.stages.very_long_outdoors.description>
+  <NeedIndoors.stages.brutal_outdoors.label>нестерпно надворі</NeedIndoors.stages.brutal_outdoors.label>
+  <NeedIndoors.stages.brutal_outdoors.description>Ці відкриті простори зводять мене з розуму!</NeedIndoors.stages.brutal_outdoors.description>
+  <NeedJoy.stages.recreationstarved.label>спрага розваг</NeedJoy.stages.recreationstarved.label>
+  <NeedJoy.stages.recreationstarved.description>Минуло так багато часу з того, як я робив(-ла) щось для розваги у свій вільний час.</NeedJoy.stages.recreationstarved.description>
+  <NeedJoy.stages.recreationdeprived.label>позбавлений(-а) розваг</NeedJoy.stages.recreationdeprived.label>
+  <NeedJoy.stages.recreationdeprived.description>Нам потрібно більше різноманітних розваг, і мені потрібен час, щоб ними насолоджуватися. Це місце справді нудне.</NeedJoy.stages.recreationdeprived.description>
+  <NeedJoy.stages.recreation_unfulfilled.label>розваги не задоволені</NeedJoy.stages.recreation_unfulfilled.label>
+  <NeedJoy.stages.recreation_unfulfilled.description>Нам потрібно більше різноманітних розваг, і мені потрібен час, щоб ними насолоджуватися.</NeedJoy.stages.recreation_unfulfilled.description>
+  <NeedJoy.stages.recreation_satisfied.label>розваги задоволені</NeedJoy.stages.recreation_satisfied.label>
+  <NeedJoy.stages.recreation_satisfied.description>Я добре проводжу час, займаючись різними справами, які мені подобаються.</NeedJoy.stages.recreation_satisfied.description>
+  <NeedJoy.stages.recreation_fully_satisfied.label>розваги цілком задоволені</NeedJoy.stages.recreation_fully_satisfied.label>
+  <NeedJoy.stages.recreation_fully_satisfied.description>Я так добре розважаюся, мені це дуже подобається!</NeedJoy.stages.recreation_fully_satisfied.description>
+  <NeedOutdoors.stages.entombed_underground.label>похований(-а) під землею</NeedOutdoors.stages.entombed_underground.label>
+  <NeedOutdoors.stages.entombed_underground.description>Я занадто довго був(-ла) під землею. Здається, вага цієї гори розчавлює мене. Мені потрібно побачити небо й відчути вітер.</NeedOutdoors.stages.entombed_underground.description>
+  <NeedOutdoors.stages.trapped_underground.label>в пастці під землею</NeedOutdoors.stages.trapped_underground.label>
+  <NeedOutdoors.stages.trapped_underground.description>Скільки я вже під землею? Мені треба вибратися на свіже повітря й побути трохи під небом.</NeedOutdoors.stages.trapped_underground.description>
+  <NeedOutdoors.stages.cabin_fever.label>хатина-лихоманка</NeedOutdoors.stages.cabin_fever.label>
+  <NeedOutdoors.stages.cabin_fever.description>Я так довго був(-ла) в приміщенні, що здається, ніби дах тисне. Мені треба вийти й побачити небо.</NeedOutdoors.stages.cabin_fever.description>
+  <NeedOutdoors.stages.trapped_indoors.label>в пастці в приміщенні</NeedOutdoors.stages.trapped_indoors.label>
+  <NeedOutdoors.stages.trapped_indoors.description>Минуло занадто багато часу з того, як я бачив(-ла) небо.</NeedOutdoors.stages.trapped_indoors.description>
+  <NeedOutdoors.stages.stuck_indoors.label>застряг(-ла) в приміщенні</NeedOutdoors.stages.stuck_indoors.label>
+  <NeedOutdoors.stages.stuck_indoors.description>Я хотів(-ла) б вийти надвір і подихати свіжим повітрям.</NeedOutdoors.stages.stuck_indoors.description>
+  <NeedRest.stages.drowsy.label>сонний(-а)</NeedRest.stages.drowsy.label>
+  <NeedRest.stages.drowsy.description>Я вже деякий час не спав(-ла). Важко зберігати зосередженість.</NeedRest.stages.drowsy.description>
+  <NeedRest.stages.tired.label>втомлений(-а)</NeedRest.stages.tired.label>
+  <NeedRest.stages.tired.description>Я такий(-а) втомлений(-а). Хочу просто лягти й відпочити кілька хвилин...</NeedRest.stages.tired.description>
+  <NeedRest.stages.exhausted.label>виснажений(-а)</NeedRest.stages.exhausted.label>
+  <NeedRest.stages.exhausted.description>Я такий(-а) виснажений(-а), що ледве стою. На повіках немов свинець. Дайте поспати...</NeedRest.stages.exhausted.description>
+  <NeedRoomSize.stages.confined_interior.label>тісне приміщення</NeedRoomSize.stages.confined_interior.label>
+  <NeedRoomSize.stages.confined_interior.description>Цей простір такий крихітний. Я відчуваю себе щуром у клітці.</NeedRoomSize.stages.confined_interior.description>
+  <NeedRoomSize.stages.cramped_interior.label>затиснуте приміщення</NeedRoomSize.stages.cramped_interior.label>
+  <NeedRoomSize.stages.cramped_interior.description>Ця кімната замала. Хотілося б мати більше місця, щоб рухатися й дихати.</NeedRoomSize.stages.cramped_interior.description>
+  <NeedRoomSize.stages.spacious_interior.label>просторе приміщення</NeedRoomSize.stages.spacious_interior.label>
+  <NeedRoomSize.stages.spacious_interior.description>Ця кімната така простора, я відчуваю свободу.</NeedRoomSize.stages.spacious_interior.description>
+  <HospitalPatientRoomStats.stages.awful_hospital.label>жахлива лікарня</HospitalPatientRoomStats.stages.awful_hospital.label>
+  <HospitalPatientRoomStats.stages.awful_hospital.description>Ця лікарня жахлива.</HospitalPatientRoomStats.stages.awful_hospital.description>
+  <HospitalPatientRoomStats.stages.dull_hospital.label>нудна лікарня</HospitalPatientRoomStats.stages.dull_hospital.label>
+  <HospitalPatientRoomStats.stages.dull_hospital.description>Я застряг(-ла) в нудній лікарні.</HospitalPatientRoomStats.stages.dull_hospital.description>
+  <HospitalPatientRoomStats.stages.slightly_impressive_hospital.label>досить гарна лікарня</HospitalPatientRoomStats.stages.slightly_impressive_hospital.label>
+  <HospitalPatientRoomStats.stages.slightly_impressive_hospital.description>Моя лікарня досить гарна. Це трохи покращує мені самопочуття.</HospitalPatientRoomStats.stages.slightly_impressive_hospital.description>
+  <HospitalPatientRoomStats.stages.somewhat_impressive_hospital.label>вражаюча лікарня</HospitalPatientRoomStats.stages.somewhat_impressive_hospital.label>
+  <HospitalPatientRoomStats.stages.somewhat_impressive_hospital.description>Моя лікарня вражаюча. Це покращує мені самопочуття.</HospitalPatientRoomStats.stages.somewhat_impressive_hospital.description>
+  <HospitalPatientRoomStats.stages.very_impressive_hospital.label>дуже вражаюча лікарня</HospitalPatientRoomStats.stages.very_impressive_hospital.label>
+  <HospitalPatientRoomStats.stages.very_impressive_hospital.description>Моя лікарня дуже вражаюча. Це покращує мені самопочуття.</HospitalPatientRoomStats.stages.very_impressive_hospital.description>
+  <HospitalPatientRoomStats.stages.extremely_impressive_hospital.label>надзвичайно вражаюча лікарня</HospitalPatientRoomStats.stages.extremely_impressive_hospital.label>
+  <HospitalPatientRoomStats.stages.extremely_impressive_hospital.description>Моя лікарня надзвичайно вражаюча. Вона вже покращує мені самопочуття.</HospitalPatientRoomStats.stages.extremely_impressive_hospital.description>
+  <HospitalPatientRoomStats.stages.unbelievably_impressive_hospital.label>неймовірно вражаюча лікарня</HospitalPatientRoomStats.stages.unbelievably_impressive_hospital.label>
+  <HospitalPatientRoomStats.stages.unbelievably_impressive_hospital.description>Моя лікарня неймовірно вражаюча. Вона вже покращує мені самопочуття.</HospitalPatientRoomStats.stages.unbelievably_impressive_hospital.description>
+  <HospitalPatientRoomStats.stages.wondrously_impressive_hospital.label>дивовижно вражаюча лікарня</HospitalPatientRoomStats.stages.wondrously_impressive_hospital.label>
+  <HospitalPatientRoomStats.stages.wondrously_impressive_hospital.description>Моя лікарня чудова! Вона вже покращує мені самопочуття.</HospitalPatientRoomStats.stages.wondrously_impressive_hospital.description>
+  <PrisonBarracks.stages.awful_barracks.label>жахлива казарма</PrisonBarracks.stages.awful_barracks.label>
+  <PrisonBarracks.stages.awful_barracks.description>Моя тюремна казарма — жахливе місце.</PrisonBarracks.stages.awful_barracks.description>
+  <PrisonBarracks.stages.dull_barracks.label>нудна казарма</PrisonBarracks.stages.dull_barracks.label>
+  <PrisonBarracks.stages.dull_barracks.description>Я живу в нудній казармі.</PrisonBarracks.stages.dull_barracks.description>
+  <PrisonBarracks.stages.slightly_impressive_barracks.label>досить гарна казарма</PrisonBarracks.stages.slightly_impressive_barracks.label>
+  <PrisonBarracks.stages.slightly_impressive_barracks.description>Моя тюремна казарма досить гарна.</PrisonBarracks.stages.slightly_impressive_barracks.description>
+  <PrisonBarracks.stages.somewhat_impressive_barracks.label>вражаюча казарма</PrisonBarracks.stages.somewhat_impressive_barracks.label>
+  <PrisonBarracks.stages.somewhat_impressive_barracks.description>Моя тюремна казарма вражаюча. Мені подобається.</PrisonBarracks.stages.somewhat_impressive_barracks.description>
+  <PrisonBarracks.stages.very_impressive_barracks.label>дуже вражаюча казарма</PrisonBarracks.stages.very_impressive_barracks.label>
+  <PrisonBarracks.stages.very_impressive_barracks.description>Моя тюремна казарма дуже вражаюча. Мені подобається.</PrisonBarracks.stages.very_impressive_barracks.description>
+  <PrisonBarracks.stages.extremely_impressive_barracks.label>надзвичайно вражаюча казарма</PrisonBarracks.stages.extremely_impressive_barracks.label>
+  <PrisonBarracks.stages.extremely_impressive_barracks.description>Моя тюремна казарма надзвичайно вражаюча. Не можу повірити, що мене тримають у такому місці.</PrisonBarracks.stages.extremely_impressive_barracks.description>
+  <PrisonBarracks.stages.unbelievably_impressive_barracks.label>неймовірно вражаюча казарма</PrisonBarracks.stages.unbelievably_impressive_barracks.label>
+  <PrisonBarracks.stages.unbelievably_impressive_barracks.description>Моя тюремна казарма неймовірно вражаюча. Не можу повірити, що мене тримають у такому місці.</PrisonBarracks.stages.unbelievably_impressive_barracks.description>
+  <PrisonBarracks.stages.wondrously_impressive_barracks.label>дивовижно вражаюча казарма</PrisonBarracks.stages.wondrously_impressive_barracks.label>
+  <PrisonBarracks.stages.wondrously_impressive_barracks.description>Моя тюремна казарма чудова! Не можу повірити, що мене тримають у такому місці.</PrisonBarracks.stages.wondrously_impressive_barracks.description>
+  <PrisonCell.stages.awful_prison_cell.label>жахлива тюремна камера</PrisonCell.stages.awful_prison_cell.label>
+  <PrisonCell.stages.awful_prison_cell.description>Моя тюремна камера — жахливе місце.</PrisonCell.stages.awful_prison_cell.description>
+  <PrisonCell.stages.mediocre_prison_cell.label>посередня тюремна камера</PrisonCell.stages.mediocre_prison_cell.label>
+  <PrisonCell.stages.mediocre_prison_cell.description>Моя тюремна камера нудна. Але могло бути гірше.</PrisonCell.stages.mediocre_prison_cell.description>
+  <PrisonCell.stages.decent_prison_cell.label>пристойна тюремна камера</PrisonCell.stages.decent_prison_cell.label>
+  <PrisonCell.stages.decent_prison_cell.description>Моя тюремна камера доволі пристойна.</PrisonCell.stages.decent_prison_cell.description>
+  <PrisonCell.stages.slightly_impressive_prison_cell.label>досить гарна тюремна камера</PrisonCell.stages.slightly_impressive_prison_cell.label>
+  <PrisonCell.stages.slightly_impressive_prison_cell.description>Моя тюремна камера, здається, гарне місце.</PrisonCell.stages.slightly_impressive_prison_cell.description>
+  <PrisonCell.stages.impressive_prison_cell.label>вражаюча тюремна камера</PrisonCell.stages.impressive_prison_cell.label>
+  <PrisonCell.stages.impressive_prison_cell.description>Моя тюремна камера вражаюча. Не можу повірити, що мене тримають у такій кімнаті.</PrisonCell.stages.impressive_prison_cell.description>
+  <PrisonCell.stages.very_impressive_prison_cell.label>дуже вражаюча тюремна камера</PrisonCell.stages.very_impressive_prison_cell.label>
+  <PrisonCell.stages.very_impressive_prison_cell.description>Моя тюремна камера дуже вражаюча. Не можу повірити, що мене тримають у такій кімнаті. Мені подобається!</PrisonCell.stages.very_impressive_prison_cell.description>
+  <PrisonCell.stages.extremely_impressive_prison_cell.label>надзвичайно вражаюча тюремна камера</PrisonCell.stages.extremely_impressive_prison_cell.label>
+  <PrisonCell.stages.extremely_impressive_prison_cell.description>Моя тюремна камера надзвичайно вражаюча. Не можу повірити, що мене тримають у такій кімнаті. Мені подобається!</PrisonCell.stages.extremely_impressive_prison_cell.description>
+  <PrisonCell.stages.unbelievably_impressive_prison_cell.label>неймовірно вражаюча тюремна камера</PrisonCell.stages.unbelievably_impressive_prison_cell.label>
+  <PrisonCell.stages.unbelievably_impressive_prison_cell.description>Моя тюремна камера неймовірно вражаюча. Це найкраще місце на світі!</PrisonCell.stages.unbelievably_impressive_prison_cell.description>
+  <PrisonCell.stages.wondrously_impressive_prison_cell.label>дивовижно вражаюча тюремна камера</PrisonCell.stages.wondrously_impressive_prison_cell.label>
+  <PrisonCell.stages.wondrously_impressive_prison_cell.description>Моя тюремна камера — найкраще місце, яке тільки можна уявити. Я можу залишитися тут назавжди.</PrisonCell.stages.wondrously_impressive_prison_cell.description>
+  <Affair.stages.affair.label>зрада</Affair.stages.affair.label>
+  <AnnoyingVoice.stages.annoying_voice.label>дратівливий голос</AnnoyingVoice.stages.annoying_voice.label>
+  <AteRawHumanlikeMeat.stages.ate_raw_humanlike_meat.label>їв сире м'ясо людини</AteRawHumanlikeMeat.stages.ate_raw_humanlike_meat.label>
+  <BodyPuristDisgust.stages.body_purist_disgust-0.label>відраза пуриста тіла</BodyPuristDisgust.stages.body_purist_disgust-0.label>
+  <BodyPuristDisgust.stages.body_purist_disgust-1.label>відраза пуриста тіла</BodyPuristDisgust.stages.body_purist_disgust-1.label>
+  <BodyPuristDisgust.stages.body_purist_disgust-2.label>відраза пуриста тіла</BodyPuristDisgust.stages.body_purist_disgust-2.label>
+  <BodyPuristDisgust.stages.body_purist_disgust-3.label>відраза пуриста тіла</BodyPuristDisgust.stages.body_purist_disgust-3.label>
+  <BodyPuristDisgust.stages.body_purist_disgust-4.label>відраза пуриста тіла</BodyPuristDisgust.stages.body_purist_disgust-4.label>
+  <BondedAnimalMaster.stages.s_master.label>господар {0}</BondedAnimalMaster.stages.s_master.label>
+  <BondedAnimalMaster.stages.s_master.description>Коли я разом зі своєю улюбленою твариною, мені краще.</BondedAnimalMaster.stages.s_master.description>
+  <BondedAnimalMaster.stages.master_of.label>господар {0}</BondedAnimalMaster.stages.master_of.label>
+  <BondedAnimalMaster.stages.master_of.description>Коли я разом зі своїми улюбленими тваринами, мені краще.</BondedAnimalMaster.stages.master_of.description>
+  <ChemicalInterestVsTeetotaler.stages.chemical_interest_vs_teetotaler.label>хімічна цікавість проти непитущості</ChemicalInterestVsTeetotaler.stages.chemical_interest_vs_teetotaler.label>
+  <CreepyBreathing.stages.creepy_breathing.label>моторошне дихання</CreepyBreathing.stages.creepy_breathing.label>
+  <Disfigured.stages.disfigured.label>спотворений(-а)</Disfigured.stages.disfigured.label>
+  <Drunk.stages.drunk.label>п'яний(-а)</Drunk.stages.drunk.label>
+  <ExecutedPrisoner.stages.executed_prisoner.label>страчений полонений</ExecutedPrisoner.stages.executed_prisoner.label>
+  <HardWorkerVsLazy.stages.hard_worker_vs_lazy.label>завзятий працівник проти ледаря</HardWorkerVsLazy.stages.hard_worker_vs_lazy.label>
+  <HoldingMePrisoner.stages.holding_me_prisoner.label>тримають мене в полоні</HoldingMePrisoner.stages.holding_me_prisoner.label>
+  <Incestuous.stages.incestuous.label>інцест</Incestuous.stages.incestuous.label>
+  <KilledColonist.stages.killed_colonist.label>убив колоніста</KilledColonist.stages.killed_colonist.label>
+  <KilledColonyAnimal.stages.killed_colony_animal.label>убив тварину колонії</KilledColonyAnimal.stages.killed_colony_animal.label>
+  <Man.stages.man.label>чоловік</Man.stages.man.label>
+  <NotBondedAnimalMaster.stages.not_s_master.label>не господар {0}</NotBondedAnimalMaster.stages.not_s_master.label>
+  <NotBondedAnimalMaster.stages.not_s_master.description>Я мав(-ла) б бути разом зі своєю улюбленою твариною.</NotBondedAnimalMaster.stages.not_s_master.description>
+  <NotBondedAnimalMaster.stages.not_master_of.label>не господар {0}</NotBondedAnimalMaster.stages.not_master_of.label>
+  <NotBondedAnimalMaster.stages.not_master_of.description>Я мав(-ла) б бути разом зі своїми улюбленими тваринами.</NotBondedAnimalMaster.stages.not_master_of.description>
+  <OpinionOfMyLover.stages.opinion_of_my.label>думка про мого(-ю) {0} {1}</OpinionOfMyLover.stages.opinion_of_my.label>
+  <OpinionOfMyLover.stages.opinion_of_my.description>Коли я з ними, я почуваюся саме так.</OpinionOfMyLover.stages.opinion_of_my.description>
+  <Pretty.stages.physically_appealing.label>фізично привабливий(-а)</Pretty.stages.physically_appealing.label>
+  <Pretty.stages.physically_stunning.label>фізично приголомшливий(-а)</Pretty.stages.physically_stunning.label>
+  <SoldPrisoner.stages.sold_prisoner_to_slavery.label>продав полоненого в рабство</SoldPrisoner.stages.sold_prisoner_to_slavery.label>
+  <TeetotalerVsAddict.stages.teetotaler_vs_addict.label>непитущий проти залежного</TeetotalerVsAddict.stages.teetotaler_vs_addict.label>
+  <TeetotalerVsChemicalInterest.stages.teetotaler_vs_chemical_interest.label>непитущий проти хімічної цікавості</TeetotalerVsChemicalInterest.stages.teetotaler_vs_chemical_interest.label>
+  <TranshumanistAppreciation.stages.body_modder_appreciation-0.label>захоплення трансгуманіста</TranshumanistAppreciation.stages.body_modder_appreciation-0.label>
+  <TranshumanistAppreciation.stages.body_modder_appreciation-1.label>захоплення трансгуманіста</TranshumanistAppreciation.stages.body_modder_appreciation-1.label>
+  <TranshumanistAppreciation.stages.body_modder_appreciation-2.label>захоплення трансгуманіста</TranshumanistAppreciation.stages.body_modder_appreciation-2.label>
+  <TranshumanistAppreciation.stages.body_modder_appreciation-3.label>захоплення трансгуманіста</TranshumanistAppreciation.stages.body_modder_appreciation-3.label>
+  <TranshumanistAppreciation.stages.body_modder_appreciation-4.label>захоплення трансгуманіста</TranshumanistAppreciation.stages.body_modder_appreciation-4.label>
+  <Ugly.stages.physically_unsightly.label>фізично непривабливий(-а)</Ugly.stages.physically_unsightly.label>
+  <Ugly.stages.physically_hideous.label>фізично огидний(-а)</Ugly.stages.physically_hideous.label>
+  <WantToSleepWithSpouseOrLover.stages.sleeping_alone.label>спить окремо</WantToSleepWithSpouseOrLover.stages.sleeping_alone.label>
+  <WantToSleepWithSpouseOrLover.stages.sleeping_alone.description>Я мав(-ла) б спати з коханою людиною або подружжям.</WantToSleepWithSpouseOrLover.stages.sleeping_alone.description>
+  <Woman.stages.woman.label>жінка</Woman.stages.woman.label>
+  <Aurora.stages.beautiful_aurora.label>прекрасне сяйво</Aurora.stages.beautiful_aurora.label>
+  <Aurora.stages.beautiful_aurora.description>Вид дивовижний.</Aurora.stages.beautiful_aurora.description>
+  <ColonistLeftUnburied.stages.colonist_left_unburied.label>колоніста не поховано</ColonistLeftUnburied.stages.colonist_left_unburied.label>
+  <ColonistLeftUnburied.stages.colonist_left_unburied.description>Один з нас помер, а ми просто залишаємо їх лежати на відкритому повітрі. Нікого не можна так залишати. Люди заслуговують на гідне поховання.</ColonistLeftUnburied.stages.colonist_left_unburied.description>
+  <DoingPassionateWork.stages.minor_passion_for_my_work.label>невелика пристрасть до моєї роботи</DoingPassionateWork.stages.minor_passion_for_my_work.label>
+  <DoingPassionateWork.stages.minor_passion_for_my_work.description>Я задоволений(-а) своєю роботою.</DoingPassionateWork.stages.minor_passion_for_my_work.description>
+  <DoingPassionateWork.stages.burning_passion_for_my_work.label>палка пристрасть до моєї роботи</DoingPassionateWork.stages.burning_passion_for_my_work.label>
+  <DoingPassionateWork.stages.burning_passion_for_my_work.description>Я люблю свою роботу. Я міг(-ла) б займатися цим щодня, цілий день.</DoingPassionateWork.stages.burning_passion_for_my_work.description>
+  <Joywire.stages.joywire.label>джой-дріт</Joywire.stages.joywire.label>
+  <Joywire.stages.joywire.description>Це відчуття дивовижне.</Joywire.stages.joywire.description>
+  <MissingTongue.stages.missing_tongue.label>відсутній язик</MissingTongue.stages.missing_tongue.label>
+  <MissingTongue.stages.missing_tongue.description>У мене немає язика. Як же дратує не мати можливості говорити!</MissingTongue.stages.missing_tongue.description>
+  <Naked.stages.naked.label>голий(-а)</Naked.stages.naked.label>
+  <Naked.stages.naked.description>Я голий(-а). Це принизливо.</Naked.stages.naked.description>
+  <Pain.stages.minor_pain.label>легкий біль</Pain.stages.minor_pain.label>
+  <Pain.stages.minor_pain.description>Ой... Болить.</Pain.stages.minor_pain.description>
+  <Pain.stages.serious_pain.label>сильний біль</Pain.stages.serious_pain.label>
+  <Pain.stages.serious_pain.description>Ех... Коли це вже скінчиться?</Pain.stages.serious_pain.description>
+  <Pain.stages.intense_pain.label>нестерпний біль</Pain.stages.intense_pain.label>
+  <Pain.stages.intense_pain.description>Зупиніть це... зупиніть це... зупиніть це...</Pain.stages.intense_pain.description>
+  <Pain.stages.mindshattering_pain.label>біль, що розриває розум</Pain.stages.mindshattering_pain.label>
+  <Pain.stages.mindshattering_pain.description>АААААА!</Pain.stages.mindshattering_pain.description>
+  <PsychicDrone.stages.psychic_soothe.label>психічний спокій</PsychicDrone.stages.psychic_soothe.label>
+  <PsychicDrone.stages.psychic_soothe.description>Це наче заспокійливий голос у глибині свідомості, що заспокоює мене й приводить до ладу нерви.</PsychicDrone.stages.psychic_soothe.description>
+  <PsychicDrone.stages.low_psychic_drone.label>слабкий психічний дрон</PsychicDrone.stages.low_psychic_drone.label>
+  <PsychicDrone.stages.low_psychic_drone.description>Наче щось дряпає в глибині моєї свідомості. Голос, що шепоче. Я розрізняю лише кілька слів, і вони мені не подобаються.</PsychicDrone.stages.low_psychic_drone.description>
+  <PsychicDrone.stages.moderate_psychic_drone.label>помірний психічний дрон</PsychicDrone.stages.moderate_psychic_drone.label>
+  <PsychicDrone.stages.moderate_psychic_drone.description>Мені здається, ніби хтось весь час просто поза очима говорить до мене. Голос змінюється, але послання — ні. Я маю завдавати людям шкоди. Змусьте це зникнути!</PsychicDrone.stages.moderate_psychic_drone.description>
+  <PsychicDrone.stages.high_psychic_drone.label>сильний психічний дрон</PsychicDrone.stages.high_psychic_drone.label>
+  <PsychicDrone.stages.high_psychic_drone.description>Голос нестерпно гучний. Важко зосередитися. Я ловлю себе на тому, що відповідаю йому, кричу на нього. Але він лише продовжує горлати!</PsychicDrone.stages.high_psychic_drone.description>
+  <PsychicDrone.stages.extreme_psychic_drone.label>надзвичайний психічний дрон</PsychicDrone.stages.extreme_psychic_drone.label>
+  <PsychicDrone.stages.extreme_psychic_drone.description>Серце калатає, я пітнію. Я думаю лише про біль і страждання та про всіх цих ворогів довкола. Вони — мій кошмар, мій кошмар, мій кошмар...</PsychicDrone.stages.extreme_psychic_drone.description>
+  <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>спокій від психічного еманатора</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>
+  <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>Психічний еманатор змушує мене почуватися дивно, але водночас дуже розслаблено.</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>
+  <RotStink.stages.rot_stink.label>гнильний сморід</RotStink.stages.rot_stink.label>
+  <RotStink.stages.rot_stink.description>Гнильний сморід вривається в ніздрі й липне до шкіри. Мене нудить.</RotStink.stages.rot_stink.description>
+  <RotStink.stages.awful_rot_stink.label>жахливий гнильний сморід</RotStink.stages.awful_rot_stink.label>
+  <RotStink.stages.awful_rot_stink.description>Сморід гнилі такий густий, що я майже відчуваю, ніби плаваю в ньому. Я ледве можу дихати в цій мерзоті!</RotStink.stages.awful_rot_stink.description>
+  <RotStinkLingering.stages.rot_stink_lingering.label>залишковий гнильний сморід</RotStinkLingering.stages.rot_stink_lingering.label>
+  <RotStinkLingering.stages.rot_stink_lingering.description>Той гнильний сморід був жахливий — і здається, він досі липне до мене.</RotStinkLingering.stages.rot_stink_lingering.description>
+  <SharedBed.stages.sharing_bed.label>спить у спільному ліжку</SharedBed.stages.sharing_bed.label>
+  <SharedBed.stages.sharing_bed.description>Мені доводиться ділити ліжко з кимось, з ким я не особливо хочу.</SharedBed.stages.sharing_bed.description>
+  <ToxicFallout.stages.toxic_fallout.label>токсичні опади</ToxicFallout.stages.toxic_fallout.label>
+  <ToxicFallout.stages.toxic_fallout.description>Хворобливі жовті токсичні пластівці кружляють довкола мене, як сніг. Повітря пече мою шкіру, горло й легені скрізь, де торкається.</ToxicFallout.stages.toxic_fallout.description>
+  <Ascetic.stages.ascetic_has_awful_bedroom.label>аскет має жахливу спальню</Ascetic.stages.ascetic_has_awful_bedroom.label>
+  <Ascetic.stages.ascetic_has_awful_bedroom.description>Моя спальня саме така, як я хочу. Дуже скромна й проста.</Ascetic.stages.ascetic_has_awful_bedroom.description>
+  <Ascetic.stages.ascetic_has_dull_bedroom.label>аскет має нудну спальню</Ascetic.stages.ascetic_has_dull_bedroom.label>
+  <Ascetic.stages.ascetic_has_dull_bedroom.description>Моя спальня саме така, як я хочу. Дуже скромна й проста.</Ascetic.stages.ascetic_has_dull_bedroom.description>
+  <Ascetic.stages.ascetic_has_mediocre_bedroom.label>аскет має посередню спальню</Ascetic.stages.ascetic_has_mediocre_bedroom.label>
+  <Ascetic.stages.ascetic_has_mediocre_bedroom.description>Моя спальня дуже скромна й проста. Мені подобається.</Ascetic.stages.ascetic_has_mediocre_bedroom.description>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-0.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-0.label>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-0.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-0.description>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-1.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-1.label>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-1.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-1.description>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-2.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-2.label>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-2.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-2.description>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-3.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-3.label>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-3.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-3.description>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-4.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-4.label>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-4.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-4.description>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-5.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-5.label>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-5.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-5.description>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-6.label>аскет має вражаючу спальню</Ascetic.stages.ascetic_has_impressive_bedroom-6.label>
+  <Ascetic.stages.ascetic_has_impressive_bedroom-6.description>Мені не подобається мати вражаючу спальню.</Ascetic.stages.ascetic_has_impressive_bedroom-6.description>
+  <BrawlerUnhappy.stages.brawler_has_ranged_weapon.label>рукопашник має далекобійну зброю</BrawlerUnhappy.stages.brawler_has_ranged_weapon.label>
+  <BrawlerUnhappy.stages.brawler_has_ranged_weapon.description>Я ненавиджу стріляти здалеку. Я хочу битися впритул!</BrawlerUnhappy.stages.brawler_has_ranged_weapon.description>
+  <ClothedNudist.stages.constraining_clothes.label>одяг сковує</ClothedNudist.stages.constraining_clothes.label>
+  <ClothedNudist.stages.constraining_clothes.description>Я нудист(-ка), але мушу носити цей одяг. Це не нестерпно — але я все одно відчуваю себе скутим(-ою) й незручно.</ClothedNudist.stages.constraining_clothes.description>
+  <Greedy.stages.greedy_for_impressive_bedroom-0.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-0.label>
+  <Greedy.stages.greedy_for_impressive_bedroom-0.description>Я жадібний(-а). Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-0.description>
+  <Greedy.stages.greedy_for_impressive_bedroom-1.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-1.label>
+  <Greedy.stages.greedy_for_impressive_bedroom-1.description>Я жадібний(-а). Моя кімната жалюгідна! Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-1.description>
+  <Greedy.stages.greedy_for_impressive_bedroom-2.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-2.label>
+  <Greedy.stages.greedy_for_impressive_bedroom-2.description>Я жадібний(-а). Моя кімната зовсім не достатньо гарна. Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-2.description>
+  <Greedy.stages.greedy_for_impressive_bedroom-3.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-3.label>
+  <Greedy.stages.greedy_for_impressive_bedroom-3.description>Я жадібний(-а). Моя кімната не достатньо гарна. Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-3.description>
+  <Greedy.stages.greedy_for_impressive_bedroom-4.label>жадібний до вражаючої спальні</Greedy.stages.greedy_for_impressive_bedroom-4.label>
+  <Greedy.stages.greedy_for_impressive_bedroom-4.description>Я жадібний(-а). Моя кімната не зовсім достатньо гарна. Я хочу справді вражаючу спальню.</Greedy.stages.greedy_for_impressive_bedroom-4.description>
+  <HappyNude.stages.happily_nude.label>щасливо голий(-а)</HappyNude.stages.happily_nude.label>
+  <HappyNude.stages.happily_nude.description>Я голий(-а) і в захваті від цього! Я відчуваю себе таким(-ою) вільним(-ою), розкутим(-ою) і пов'язаним(-ою) з довкіллям!</HappyNude.stages.happily_nude.description>
+  <Jealous.stages.jealous_of_s_bedroom.label>заздрісний(-а) до спальні {0}</Jealous.stages.jealous_of_s_bedroom.label>
+  <Jealous.stages.jealous_of_s_bedroom.description>Мені треба мати найкращу!</Jealous.stages.jealous_of_s_bedroom.description>
+  <MasochistPain.stages.masochist_in_minor_pain.label>мазохіст у легкому болі</MasochistPain.stages.masochist_in_minor_pain.label>
+  <MasochistPain.stages.masochist_in_minor_pain.description>Ой... Хе-хе-хе... Я міг(-ла) б звикнути до цього!</MasochistPain.stages.masochist_in_minor_pain.description>
+  <MasochistPain.stages.masochist_in_serious_pain.label>мазохіст у сильному болі</MasochistPain.stages.masochist_in_serious_pain.label>
+  <MasochistPain.stages.masochist_in_serious_pain.description>Ех... Болить, але мені подобається! Давайте ще!</MasochistPain.stages.masochist_in_serious_pain.description>
+  <MasochistPain.stages.masochist_in_intense_pain.label>мазохіст у нестерпному болі</MasochistPain.stages.masochist_in_intense_pain.label>
+  <MasochistPain.stages.masochist_in_intense_pain.description>Ой... Здається, щось зламано... Але яке вишукане відчуття!</MasochistPain.stages.masochist_in_intense_pain.description>
+  <MasochistPain.stages.masochist_in_mindshattering_pain.label>мазохіст у болі, що розриває розум</MasochistPain.stages.masochist_in_mindshattering_pain.label>
+  <MasochistPain.stages.masochist_in_mindshattering_pain.description>Ах... Я в раю?</MasochistPain.stages.masochist_in_mindshattering_pain.description>
+  <NightOwlDuringTheDay.stages.night_owl_in_daytime.label>нічний птах удень</NightOwlDuringTheDay.stages.night_owl_in_daytime.label>
+  <NightOwlDuringTheDay.stages.night_owl_in_daytime.description>Мені не подобається працювати вдень.</NightOwlDuringTheDay.stages.night_owl_in_daytime.description>
+  <NightOwlDuringTheNight.stages.night_owl_at_night.label>нічний птах уночі</NightOwlDuringTheNight.stages.night_owl_at_night.label>
+  <NightOwlDuringTheNight.stages.night_owl_at_night.description>Уночі я почуваюся набагато краще.</NightOwlDuringTheNight.stages.night_owl_at_night.description>
+  <ProsthophileHappy.stages.body_modder_pleased.label>трансгуманіст задоволений</ProsthophileHappy.stages.body_modder_pleased.label>
+  <ProsthophileHappy.stages.body_modder_pleased.description>Це штучне вдосконалення класне. Я хочу більше.</ProsthophileHappy.stages.body_modder_pleased.description>
+  <ProsthophileHappy.stages.body_modder_quite_pleased.label>трансгуманіст вельми задоволений</ProsthophileHappy.stages.body_modder_quite_pleased.label>
+  <ProsthophileHappy.stages.body_modder_quite_pleased.description>Два штучні вдосконалення кращі за одне. Хотілося б мати більше.</ProsthophileHappy.stages.body_modder_quite_pleased.description>
+  <ProsthophileHappy.stages.body_modder_delighted.label>трансгуманіст у захваті</ProsthophileHappy.stages.body_modder_delighted.label>
+  <ProsthophileHappy.stages.body_modder_delighted.description>Три штучні вдосконалення, і моя слабка людська плоть відступає. Але я все ще хочу більше могутності машин.</ProsthophileHappy.stages.body_modder_delighted.description>
+  <ProsthophileHappy.stages.body_modder_enchanted.label>трансгуманіст зачарований</ProsthophileHappy.stages.body_modder_enchanted.label>
+  <ProsthophileHappy.stages.body_modder_enchanted.description>Чотири штучні вдосконалення, і я стаю більшим, ніж людина. Але ще дещо з плоті потребує заміни.</ProsthophileHappy.stages.body_modder_enchanted.description>
+  <ProsthophileHappy.stages.body_modder_overjoyed.label>трансгуманіст у нестямній радості</ProsthophileHappy.stages.body_modder_overjoyed.label>
+  <ProsthophileHappy.stages.body_modder_overjoyed.description>П'ять штучних вдосконалень! Як удосконалена істота, як я, може взагалі сумувати?</ProsthophileHappy.stages.body_modder_overjoyed.description>
+  <ProsthophileHappy.stages.machine_body_is_complete.label>машинне тіло завершене</ProsthophileHappy.stages.machine_body_is_complete.label>
+  <ProsthophileHappy.stages.machine_body_is_complete.description>Я сам(-а) про це просив(-ла).</ProsthophileHappy.stages.machine_body_is_complete.description>
+  <ProsthophileNoProsthetic.stages.body_modder_frustrated.label>трансгуманіст у розпачі</ProsthophileNoProsthetic.stages.body_modder_frustrated.label>
+  <ProsthophileNoProsthetic.stages.body_modder_frustrated.description>Плоть така обмежена. Хотілося б мати якусь штучну частину тіла.</ProsthophileNoProsthetic.stages.body_modder_frustrated.description>
+  <ProsthophobeUnhappy.stages.body_purist_squeamish.label>пуристу тіла моторошно</ProsthophobeUnhappy.stages.body_purist_squeamish.label>
+  <ProsthophobeUnhappy.stages.body_purist_squeamish.description>Я ненавиджу це неприродне вдосконалення. Я відчуваю себе брудним(-ою)!</ProsthophobeUnhappy.stages.body_purist_squeamish.description>
+  <ProsthophobeUnhappy.stages.body_purist_disgusted.label>пурист тіла обурений</ProsthophobeUnhappy.stages.body_purist_disgusted.label>
+  <ProsthophobeUnhappy.stages.body_purist_disgusted.description>Два штучні вдосконалення забруднюють моє природне, чисте тіло. Мені стає погано від самої думки про це.</ProsthophobeUnhappy.stages.body_purist_disgusted.description>
+  <ProsthophobeUnhappy.stages.body_purist_violated.label>пурист тіла осквернений</ProsthophobeUnhappy.stages.body_purist_violated.label>
+  <ProsthophobeUnhappy.stages.body_purist_violated.description>Три штучні вдосконалення оскверняють чисту плоть мого тіла. Я здригаюся від думки про це... і ці предмети здригаються разом зі мною.</ProsthophobeUnhappy.stages.body_purist_violated.description>
+  <ProsthophobeUnhappy.stages.body_purist_horrified.label>пурист тіла в жаху</ProsthophobeUnhappy.stages.body_purist_horrified.label>
+  <ProsthophobeUnhappy.stages.body_purist_horrified.description>У мене чотири штучні вдосконалення; це ніби я стаю роботом. Яке жахливе відчуття.</ProsthophobeUnhappy.stages.body_purist_horrified.description>
+  <ProsthophobeUnhappy.stages.body_purist_nightmare.label>кошмар пуриста тіла</ProsthophobeUnhappy.stages.body_purist_nightmare.label>
+  <ProsthophobeUnhappy.stages.body_purist_nightmare.description>П'ять штучних вдосконалень... Чи щось від мене взагалі залишилося? Чи я просто робот, що вважає себе людиною?</ProsthophobeUnhappy.stages.body_purist_nightmare.description>
+  <ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>я став(-ла) тим, що ненавиджу</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>
+  <ProsthophobeUnhappy.stages.I_have_become_what_I_hate.description>Я просив(-ла) точну протилежність цьому!</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.description>
+  <PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>піроман має запалювальну зброю</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>
+  <PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>Вона змушує мене думати про полум'я й вогонь. Не можу дочекатися, щоб скористатися нею.</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>
+  <PyromaniacNearFire.stages.beautiful_fire.label>прекрасний вогонь</PyromaniacNearFire.stages.beautiful_fire.label>
+  <PyromaniacNearFire.stages.beautiful_fire.description>Звивисте полум'я танцює, тепле, як кохання, яскраве, як свобода, всепоглинальне.</PyromaniacNearFire.stages.beautiful_fire.description>
+  <UndergrounderIndoors.stages.undergrounder_indoors.label>підземник у приміщенні</UndergrounderIndoors.stages.undergrounder_indoors.label>
+  <UndergrounderIndoors.stages.undergrounder_indoors.description>Мені подобається працювати або просто бути в приміщенні.</UndergrounderIndoors.stages.undergrounder_indoors.description>
+  <UndergrounderOutdoors.stages.undergrounder_outdoors.label>підземник надворі</UndergrounderOutdoors.stages.undergrounder_outdoors.label>
+  <UndergrounderOutdoors.stages.undergrounder_outdoors.description>Мені не подобається бути надворі. Я хочу повернутися під землю.</UndergrounderOutdoors.stages.undergrounder_outdoors.description>
+  <UndergrounderUnderground.stages.underground.label>під землею</UndergrounderUnderground.stages.underground.label>
+  <UndergrounderUnderground.stages.underground.description>Я люблю працювати або просто бути під землею.</UndergrounderUnderground.stages.underground.description>
+  <MoodOffsetDepressive.stages.depressive.label>депресивний</MoodOffsetDepressive.stages.depressive.label>
+  <MoodOffsetDepressive.stages.depressive.description>Природний штраф за рису "депресивний".</MoodOffsetDepressive.stages.depressive.description>
+  <MoodOffsetOptimist.stages.optimist.label>оптиміст</MoodOffsetOptimist.stages.optimist.label>
+  <MoodOffsetOptimist.stages.optimist.description>Природний бонус за рису "оптиміст".</MoodOffsetOptimist.stages.optimist.description>
+  <MoodOffsetPessimist.stages.pessimist.label>песиміст</MoodOffsetPessimist.stages.pessimist.label>
+  <MoodOffsetPessimist.stages.pessimist.description>Природний штраф за рису "песиміст".</MoodOffsetPessimist.stages.pessimist.description>
+  <MoodOffsetSanguine.stages.sanguine.label>сангвінік</MoodOffsetSanguine.stages.sanguine.label>
+  <MoodOffsetSanguine.stages.sanguine.description>Природний бонус за рису "сангвінік".</MoodOffsetSanguine.stages.sanguine.description>
+  <MoodOffsetTorturedArtist.stages.Tortured_artist.label>змучений митець</MoodOffsetTorturedArtist.stages.Tortured_artist.label>
+  <MoodOffsetTorturedArtist.stages.Tortured_artist.description>Природний штраф за рису "змучений митець".</MoodOffsetTorturedArtist.stages.Tortured_artist.description>
+  <WakeUpWithdrawal.stages.wakeup_withdrawal.label>абстиненція від бадьорину</WakeUpWithdrawal.stages.wakeup_withdrawal.label>
+  <WakeUpWithdrawal.stages.wakeup_withdrawal.description>У мене все мутне й неуважне. І я такий(-а) втомлений(-а).</WakeUpWithdrawal.stages.wakeup_withdrawal.description>
+</LanguageData>
