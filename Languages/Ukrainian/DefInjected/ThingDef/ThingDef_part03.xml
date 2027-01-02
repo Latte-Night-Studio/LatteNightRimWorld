@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Turret_RocketswarmLauncher.description>Аварійна пускова установка, що випускає один залп ракет, який покриває велику площу. Турель не стріляє, доки хтось її не активує. Вона дуже ефективна проти великих груп слабших бійців, але менш ефективна проти невеликої кількості броньованих цілей. Після пострілу їй потрібно остигати годинами й перезаряджатися, щоб стріляти знову.</Turret_RocketswarmLauncher.description>
+  <Turret_RocketswarmLauncher.comps.CompRefuelable.fuelGizmoLabel>Ракети</Turret_RocketswarmLauncher.comps.CompRefuelable.fuelGizmoLabel>
+  <Turret_RocketswarmLauncher.comps.CompRefuelable.fuelLabel>Ракети</Turret_RocketswarmLauncher.comps.CompRefuelable.fuelLabel>
+  <Turret_RocketswarmLauncher.comps.CompRefuelable.outOfFuelMessage>Бракує ракет</Turret_RocketswarmLauncher.comps.CompRefuelable.outOfFuelMessage>
+  <Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.jobString>активувати</Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.jobString>
+  <Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.onCooldownString>остигає</Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.onCooldownString>
+  <Turret_Sniper.label>уранова турель</Turret_Sniper.label>
+  <Turret_Sniper.description>Бронебійна турель. Її надщільні уранові снаряди пробивають важку броню, але після використання потрібно завантажити нові уранові кулі. Вона точніша на більших відстанях і взагалі не може стріляти зблизька. Може вибухнути ушкодженою.</Turret_Sniper.description>
+  <Turret_Sniper.comps.CompRefuelable.fuelGizmoLabel>Уранові кулі</Turret_Sniper.comps.CompRefuelable.fuelGizmoLabel>
+  <Turret_Sniper.comps.CompRefuelable.fuelLabel>Пострілів до перезарядки</Turret_Sniper.comps.CompRefuelable.fuelLabel>
+  <Turret_Sniper.comps.CompRefuelable.outOfFuelMessage>Немає куль</Turret_Sniper.comps.CompRefuelable.outOfFuelMessage>
+  <Ship_Beam.label>корабельна конструкційна балка</Ship_Beam.label>
+  <Ship_Beam.description>Конструкційна балка, навколо якої можна збудувати зореліт. Містить усі необхідні проводи й транзитні труби для зв'язку, живлення та транспортування матеріалів.</Ship_Beam.description>
+  <Ship_ComputerCore.label>корабельне обчислювальне ядро</Ship_ComputerCore.label>
+  <Ship_ComputerCore.description>Обчислювальне ядро з машинною особистістю, яка може вести зореліт крізь будь-які випробування під час багатодесятилітнього міжзоряного польоту.</Ship_ComputerCore.description>
+  <Ship_CryptosleepCasket.label>корабельна капсула кріосну</Ship_CryptosleepCasket.label>
+  <Ship_CryptosleepCasket.description>Капсула кріосну, захищена від небезпек космосу. Здатна підтримувати людину в кріосні століттями й витримувати вхід в атмосферу.</Ship_CryptosleepCasket.description>
+  <Ship_Engine.label>корабельний двигун</Ship_Engine.label>
+  <Ship_Engine.description>Безреактивний двигун Джонсона — Танаки, здатний вивести корабель на орбіту й повзти через величезні простори між зорями.</Ship_Engine.description>
+  <Ship_Reactor.label>корабельний реактор</Ship_Reactor.label>
+  <Ship_Reactor.description>Живить корабель під час його подорожі між зорями. Зліт потребує тривалого розігріву, що, ймовірно, привабить рейдерів.</Ship_Reactor.description>
+  <Ship_SensorCluster.label>сенсорний кластер</Ship_SensorCluster.label>
+  <Ship_SensorCluster.description>Багатофункціональний сенсорний модуль. Може сканувати й подавати сигнали крізь пустоту для зв'язку, виявлення загроз, обману, глушіння та інших цілей.</Ship_SensorCluster.description>
+  <InfiniteChemreactor.label>нескінченний хімреактор</InfiniteChemreactor.label>
+  <InfiniteChemreactor.description>Повільно генерує хімпаливо складною серією хімічних реакцій, використовуючи атоми, видобуті з повітря.</InfiniteChemreactor.description>
+  <PsychicEmanator.label>психічний еманатор</PsychicEmanator.label>
+  <PsychicEmanator.description>Стародавній пристрій, що проєктує заспокійливе психічне поле навколо себе. Це покращує настрій усіх поблизу. Діє крізь стіни.</PsychicEmanator.description>
+  <VanometricPowerCell.label>ванометричний енергоосередок</VanometricPowerCell.label>
+  <VanometricPowerCell.description>Генерує безкоштовну енергію вічно, без палива. Цю технологію розробили архотехи, і вона перевершує навіть більшість суспільств сяйносвіту. Хоча ніхто точно не знає, як вона працює, науковці вважають, що вона якимось чином видобуває енергію безпосередньо з флуктуацій квантової піни.</VanometricPowerCell.description>
+  <AnimalFlap.label>тваринний клапан</AnimalFlap.label>
+  <AnimalFlap.description>Дверний проріз, завішений товстими перекритими смугами тканини чи шкіри. Він дозволяє тваринам проходити, зберігаючи тепло. Тваринні клапани зазвичай використовують як двері для хліва, щоб дати загнаним тваринам захищене місце для сну.</AnimalFlap.description>
+  <Autodoor.label>автодвері</Autodoor.label>
+  <Autodoor.description>Розділяє кімнати. Автоматичне керування дозволяє людям проходити крізь двері без уповільнення.</Autodoor.description>
+  <Column.label>колона</Column.label>
+  <Column.description>Колона, здатна тримати дах. Не блокує огляд чи рух і виглядає досить гарно.</Column.description>
+  <Door.label>двері</Door.label>
+  <Door.description>Розділяє кімнати. Прості двері потрібно відчиняти вручну, що уповільнює людей. Ступінь уповільнення залежить від матеріалу дверей.</Door.description>
+  <Fence.label>паркан</Fence.label>
+  <Fence.description>Паркан зі стовпів, з'єднаних поперечками, для будівництва загонів для певних видів тварин. Деякі види тварин можуть долати паркани. Хижаки не полюють на істот з іншого боку паркану, але можуть заходити всередину.</Fence.description>
+  <FenceGate.label>хвіртка</FenceGate.label>
+  <FenceGate.description>Проста хвіртка зі стовпів і поперечок. Вона блокує деяких тварин так само, як паркан. Доглядачі можуть проводити тварин у загін і з нього крізь ці хвіртки.</FenceGate.description>
+  <OrnateDoor.label>орнаментовані двері</OrnateDoor.label>
+  <OrnateDoor.description>Розділяє кімнати. Різьблені двері, оздоблені золотом. Ці великі важкі двері потребують сусідніх стін для роботи.</OrnateDoor.description>
+  <Wall.label>стіна</Wall.label>
+  <Wall.description>Непрохідна стіна. Здатна тримати дах.</Wall.description>
+  <Campfire.label>багаття</Campfire.label>
+  <Campfire.description>Готує страви й виділяє тепло, а за кілька днів прогорає. Як і всі джерела тепла, його потрібно розміщувати в приміщенні, щоб був замкнений простір для обігріву. Можна заправляти.</Campfire.description>
+  <Cooler.label>охолоджувач</Cooler.label>
+  <Cooler.description>Машина для охолодження повітря, що вбудовується в стіну. Холодне повітря виходить з одного боку, гарячий вихлоп — з іншого. Можна використовувати для охолодження кімнат улітку або створення холодильної камери.</Cooler.description>
+  <Heater.label>обігрівач</Heater.label>
+  <Heater.description>Пристрій, що перетворює електрику на тепло. Він може автоматично вмикатися або вимикатися для досягнення заданої температури.</Heater.description>
+  <PassiveCooler.label>пасивний охолоджувач</PassiveCooler.label>
+  <PassiveCooler.description>Традиційний охолоджувач без живлення, що працює завдяки випаровуванню води. Потрібно регулярно поповнювати деревиною. Недостатньо ефективний для охолодження їжі.</PassiveCooler.description>
+  <Vent.label>вентиляційний отвір</Vent.label>
+  <Vent.description>Отвір для вирівнювання температури між двома кімнатами, який не дозволяє людям ходити між ними.</Vent.description>
+  <Cloth.stuffProps.stuffAdjective>тканинний</Cloth.stuffProps.stuffAdjective>
+  <DevilstrandCloth.stuffProps.stuffAdjective>диявольнонитковий</DevilstrandCloth.stuffProps.stuffAdjective>
+  <Hyperweave.stuffProps.stuffAdjective>гіпертканинний</Hyperweave.stuffProps.stuffAdjective>
+  <Jade.stuffProps.stuffAdjective>нефритовий</Jade.stuffProps.stuffAdjective>
+  <Plasteel.stuffProps.stuffAdjective>пласталевий</Plasteel.stuffProps.stuffAdjective>
+  <Silver.stuffProps.stuffAdjective>срібний</Silver.stuffProps.stuffAdjective>
+  <Steel.stuffProps.stuffAdjective>сталевий</Steel.stuffProps.stuffAdjective>
+  <Synthread.stuffProps.stuffAdjective>синтетичнонитковий</Synthread.stuffProps.stuffAdjective>
+  <Uranium.stuffProps.stuffAdjective>урановий</Uranium.stuffProps.stuffAdjective>
+  <WoolAlpaca.stuffProps.stuffAdjective>альпаковий</WoolAlpaca.stuffProps.stuffAdjective>
+  <WoolBison.stuffProps.stuffAdjective>бізонячий</WoolBison.stuffProps.stuffAdjective>
+  <WoolMegasloth.stuffProps.stuffAdjective>мегаледачий</WoolMegasloth.stuffProps.stuffAdjective>
+  <WoolMuffalo.stuffProps.stuffAdjective>муфалячий</WoolMuffalo.stuffProps.stuffAdjective>
+  <WoolSheep.stuffProps.stuffAdjective>овечий</WoolSheep.stuffProps.stuffAdjective>
+  <Leather_Bear.stuffProps.stuffAdjective>ведмежий</Leather_Bear.stuffProps.stuffAdjective>
+  <Leather_Bird.stuffProps.stuffAdjective>пташиний</Leather_Bird.stuffProps.stuffAdjective>
+  <Leather_Bluefur.stuffProps.stuffAdjective>синьошерстий</Leather_Bluefur.stuffProps.stuffAdjective>
+  <Leather_Camel.stuffProps.stuffAdjective>верблюжий</Leather_Camel.stuffProps.stuffAdjective>
+  <Leather_Chinchilla.stuffProps.stuffAdjective>шиншиловий</Leather_Chinchilla.stuffProps.stuffAdjective>
+  <Leather_Dog.stuffProps.stuffAdjective>собачий</Leather_Dog.stuffProps.stuffAdjective>
+  <Leather_Elephant.stuffProps.stuffAdjective>слонячий</Leather_Elephant.stuffProps.stuffAdjective>
+  <Leather_Fox.stuffProps.stuffAdjective>лисячий</Leather_Fox.stuffProps.stuffAdjective>
+  <Leather_GuineaPig.stuffProps.stuffAdjective>морськосвинковий</Leather_GuineaPig.stuffProps.stuffAdjective>
+  <Leather_Heavy.stuffProps.stuffAdjective>товстошерстий</Leather_Heavy.stuffProps.stuffAdjective>
+  <Leather_Human.stuffProps.stuffAdjective>людський</Leather_Human.stuffProps.stuffAdjective>
+  <Leather_Light.stuffProps.stuffAdjective>тонкошкірий</Leather_Light.stuffProps.stuffAdjective>
+  <Leather_Lizard.stuffProps.stuffAdjective>ящірковий</Leather_Lizard.stuffProps.stuffAdjective>
+  <Leather_Panthera.stuffProps.stuffAdjective>пантеровий</Leather_Panthera.stuffProps.stuffAdjective>
+  <Leather_Patch.stuffProps.stuffAdjective>клаптевий</Leather_Patch.stuffProps.stuffAdjective>
+  <Leather_Pig.stuffProps.stuffAdjective>свинячий</Leather_Pig.stuffProps.stuffAdjective>
+  <Leather_Plain.stuffProps.stuffAdjective>простошкірий</Leather_Plain.stuffProps.stuffAdjective>
+  <Leather_Rhinoceros.stuffProps.stuffAdjective>носорожий</Leather_Rhinoceros.stuffProps.stuffAdjective>
+  <Leather_Thrumbo.stuffProps.stuffAdjective>трамбохутровий</Leather_Thrumbo.stuffProps.stuffAdjective>
+  <Leather_Wolf.stuffProps.stuffAdjective>вовчий</Leather_Wolf.stuffProps.stuffAdjective>
+  <Mote_SparkThrown.label>іскра</Mote_SparkThrown.label>
+  <Mote_LongSparkThrown.label>іскра</Mote_LongSparkThrown.label>
+  <Mote_SparkThrownFast.label>іскра</Mote_SparkThrownFast.label>
+  <Mote_SparkThrownFastBlue.label>іскра</Mote_SparkThrownFastBlue.label>
+  <Mote_Splash.label>бризки</Mote_Splash.label>
+  <Mote_ToxicDamage.label>токсична частка</Mote_ToxicDamage.label>
+  <Mote_SmokeFlake.label>димка</Mote_SmokeFlake.label>
+  <Mote_SmokeJoint.label>димок</Mote_SmokeJoint.label>
+  <Mote_ExtinguisherPuff.label>клуб піни</Mote_ExtinguisherPuff.label>
+  <Bombardment.label>бомбардування</Bombardment.label>
+  <Mote_Bombardment_PreImpact.label>частка</Mote_Bombardment_PreImpact.label>
+  <PowerBeam.label>енергетичний промінь</PowerBeam.label>
+  <CrashedShipPartIncoming.label>уламок корабля (падає)</CrashedShipPartIncoming.label>
+  <DropPodIncoming.label>скидальна капсула (прибуває)</DropPodIncoming.label>
+  <DropPodIncomingMechanoidRapid.label>скидальна капсула (прибуває)</DropPodIncomingMechanoidRapid.label>
+  <DropPodLeaving.label>скидальна капсула (відлітає)</DropPodLeaving.label>
+  <FlyerArrival.label>літаюча істота</FlyerArrival.label>
+  <FlyerLeaving.label>літаюча істота</FlyerLeaving.label>
+  <MeteoriteCraterIncoming.label>метеорит (падає)</MeteoriteCraterIncoming.label>
+  <MeteoriteIncoming.label>метеорит (падає)</MeteoriteIncoming.label>
+  <ShipChunkIncoming.label>уламок корабля (падає)</ShipChunkIncoming.label>
+  <ShipChunkIncoming_SmallExplosion.label>уламок корабля (падає)</ShipChunkIncoming_SmallExplosion.label>
+  <ShuttleCrashing.label>шатл (падає)</ShuttleCrashing.label>
+  <Blight.label>фітофтора</Blight.label>
+  <Explosion.label>вибух</Explosion.label>
+  <PawnFlyer.label>політ</PawnFlyer.label>
+  <PawnFlyer_Stun.label>політ</PawnFlyer_Stun.label>
+  <PawnGroundSpawner.label>зруйнований ґрунт</PawnGroundSpawner.label>
+  <RadialTrigger.label>контактний тригер</RadialTrigger.label>
+  <RectTrigger.label>прямокутний тригер</RectTrigger.label>
+  <Tornado.label>торнадо</Tornado.label>
+  <TriggerContainerEmptied.label>тригер: контейнер спорожнено</TriggerContainerEmptied.label>
+  <TriggerUnfogged.label>тригер: туман знято</TriggerUnfogged.label>
+  <TunnelHiveSpawner.label>тунель</TunnelHiveSpawner.label>
+  <Filth_AmnioticFluid.label>амніотична рідина</Filth_AmnioticFluid.label>
+  <Filth_AnimalFilth.label>тваринний бруд</Filth_AnimalFilth.label>
+  <Filth_Ash.label>попіл</Filth_Ash.label>
+  <Filth_BlastMark.label>слід вибуху</Filth_BlastMark.label>
+  <Filth_Blood.label>кров</Filth_Blood.label>
+  <Filth_BloodInsect.label>кров комах</Filth_BloodInsect.label>
+  <Filth_BloodSmear.label>мазок крові</Filth_BloodSmear.label>
+  <Filth_CorpseBile.label>трупна жовч</Filth_CorpseBile.label>
+  <Filth_Dirt.label>бруд</Filth_Dirt.label>
+  <Filth_FireFoam.label>вогнегасна піна</Filth_FireFoam.label>
+  <Filth_Fuel.label>калюжа хімпалива</Filth_Fuel.label>
+  <Filth_Fuel.description>Калюжа легкозаймистого хімпалива.</Filth_Fuel.description>
+  <Filth_GestationFluid.label>рідина гестації</Filth_GestationFluid.label>
+  <Filth_Hair.label>волосся</Filth_Hair.label>
+  <Filth_LooseGround.label>пухкий ґрунт</Filth_LooseGround.label>
+  <Filth_MachineBits.label>уламки механізмів</Filth_MachineBits.label>
+  <Filth_MoldyUniform.label>пошарпана форма</Filth_MoldyUniform.label>
+  <Filth_OilSmear.label>масляна пляма</Filth_OilSmear.label>
+  <Filth_RubbleBuilding.label>будівельні руїни</Filth_RubbleBuilding.label>
+  <Filth_RubbleRock.label>кам'яні руїни</Filth_RubbleRock.label>
+  <Filth_Sand.label>пісок</Filth_Sand.label>
+  <Filth_ScatteredDocuments.label>розкидані документи</Filth_ScatteredDocuments.label>
+  <Filth_Slime.label>слиз</Filth_Slime.label>
+  <Filth_SpentAcid.label>відпрацьована кислота</Filth_SpentAcid.label>
+  <Filth_Trash.label>сміття</Filth_Trash.label>
+  <Filth_Vomit.label>блювотиння</Filth_Vomit.label>
+  <Filth_Water.label>калюжа води</Filth_Water.label>
+  <SandbagRubble.label>розкидані мішки з піском</SandbagRubble.label>
+  <SlagRubble.label>розкиданий шлак</SlagRubble.label>
+  <GoJuice.label>го-джус</GoJuice.label>
+  <GoJuice.description>Синтетичний препарат для підвищення працездатності, розроблений для космічних піхотинців на ранніх етапах міжпланетних воєн. Го-джус блокує біль, підвищує швидкість руху й покращує навички ближнього бою та стрільби в користувача.\n\nВійськові хіміки, які його створили, так і не змогли позбутися його здатності викликати залежність. Дехто вважав це недоліком; інші — перевагою.</GoJuice.description>
+  <GoJuice.ingestible.ingestCommandString>Вколоти {0}</GoJuice.ingestible.ingestCommandString>
+  <GoJuice.ingestible.ingestReportString>Коле {0}.</GoJuice.ingestible.ingestReportString>
+  <ArchotechArm.label>архотехнічна рука</ArchotechArm.label>
+  <ArchotechArm.description>Штучна рука, створена архотехом. Вона достатньо сильна, щоб розчавити товсту гілку твердої деревини в долоні, і достатньо точна, щоб написати сонет на зернині рису. Вона виглядає й відчувається як природна плоть, але її важче пошкодити, ніж пласталь. Навіть пошкоджена, вона з часом відновлюється. Її внутрішня будова — загадка для всіх людських умів.</ArchotechArm.description>
+  <ArchotechEye.label>архотехнічне око</ArchotechEye.label>
+  <ArchotechEye.description>Штучне око, створене архотехом. Воно сприймає всі види електромагнітного випромінювання, включно з радіохвилями, інфрачервоним, видимим світлом, рентгенівськими та гамма-променями. Його гострота зору достатня, щоб читати почерк з відстані двадцяти метрів. Воно може випромінювати різні довжини хвиль, як ліхтарик, і має внутрішній ШІ субособистості, який допомагає виділяти корисну візуальну інформацію. Його внутрішня будова — загадка для людських умів.</ArchotechEye.description>
+  <ArchotechLeg.label>архотехнічна нога</ArchotechLeg.label>
+  <ArchotechLeg.description>Штучна нога, створена архотехом. Вона виглядає й відчувається як природна плоть, але пара таких може рухати користувача так швидко, як пристойний автомобіль, і її важче пошкодити, ніж пласталь. Навіть пошкоджена, вона з часом відновлюється. Її внутрішня будова — загадка для всіх людських умів.</ArchotechLeg.description>
+  <BionicArm.label>біонічна рука</BionicArm.label>
+  <BionicArm.description>Вдосконалена штучна рука. Безшумні міні-сервоприводи дають велику силу, а біогелевий нервовий зв'язок — винятковий контроль. Система регенерації з ґратчастим пилом дозволяє їй відновлюватися після ушкоджень. Вона краща за біологічну руку майже в усьому.</BionicArm.description>
+  <BionicEar.label>біонічне вухо</BionicEar.label>
+  <BionicEar.description>Вдосконалений штучний вушний імплант. Набір невидимих підшкірних мікрофонів уловлює звук і передає його на біогелевий нервовий інтерфейс, з'єднаний безпосередньо зі слуховим нервом. Воно достатньо чутливе, щоб почути кота, перш ніж його побачиш, не пошкоджується гучним шумом і автоматично налаштовується, щоб виділяти значущі звуки в галасливому середовищі.</BionicEar.description>
+  <BionicEye.label>біонічне око</BionicEye.label>
+  <BionicEye.description>Вдосконалене штучне око. Завдяки біогелевому нервовому зв'язку, внутрішньому попередньому процесору сигналів і широкоспектральним сенсорам воно краще за біологічне око майже в усьому. Система регенерації з ґратчастим пилом дозволяє йому відновлюватися після ушкоджень.</BionicEye.description>
+  <BionicHeart.label>біонічне серце</BionicHeart.label>
+  <BionicHeart.description>Вдосконалене штучне серце. Воно має синтетичні м'язові волокна для реалістичного серцебиття й високопродуктивний насос для швидкого кровообігу під час сильного стресу. Воно краще за біологічне серце майже в усьому.</BionicHeart.description>
+  <BionicJaw.label>біонічна щелепа</BionicJaw.label>
+  <BionicJaw.description>Штучна заміна щелепи. Виготовлена з біосинтетичної кістки, із пласталевими замінниками зубів і набором мікросервомоторів для повного діапазону рухів.</BionicJaw.description>
+  <BionicLeg.label>біонічна нога</BionicLeg.label>
+  <BionicLeg.description>Вдосконалена штучна нога. Завдяки біогелевому нервовому зв'язку, потужним міні-сервоприводам і системі регенерації з ґратчастим пилом вона краща за біологічну ногу майже в усьому.</BionicLeg.description>
+  <BionicSpine.label>біонічний хребет</BionicSpine.label>
+  <BionicSpine.description>Вдосконалений штучний хребет. Біогелевий нервовий пучок проходить уздовж шарнірного пласталевого осердя, оточеного системою регенерації з ґратчастим пилом. Він відповідає можливостям біологічного хребта.</BionicSpine.description>
+  <BionicStomach.label>біонічний шлунок</BionicStomach.label>
+  <BionicStomach.description>Вдосконалений штучний шлунок із сенсорами та хімічними синтезаторами, що ефективно перетравлюють майже будь-яку енергетично цінну їжу. Людина з таким шлунком має набагато менший шанс харчового отруєння й імунна до деяких хвороб шлунка. Вбудована система регенерації з ґратчастим пилом автоматично лагодить будь-які ушкодження штучного органу. Він кращий за біологічний шлунок майже в усьому.</BionicStomach.description>
+  <BionicTongue.label>біонічний язик</BionicTongue.label>
+  <BionicTongue.description>Штучна заміна язика. Виготовлений із синтетичних гладких волокон і з'єднаний через нейрогелевий інтерфейс, він може відповідати можливостям природного язика в мовленні, їжі та смакуванні.</BionicTongue.description>
+  <DeathAcidifier.label>смертельний розчинник</DeathAcidifier.label>
+  <DeathAcidifier.description>Грудний імплант для запобігання використанню ворогом захопленого спорядження. Після смерті користувача він вивільняє потужні хімікати, що розчиняють спорядження в контакті з тілом користувача. Він не шкодить іншим.</DeathAcidifier.description>
+  <Heart.label>серце</Heart.label>
+  <Heart.description>Біологічне людське серце. Перекачує кров тілом.</Heart.description>
+  <Kidney.label>нирка</Kidney.label>
+  <Kidney.description>Біологічна людська нирка. Фільтрує та виводить продукти обміну з крові.</Kidney.description>
+  <Liver.label>печінка</Liver.label>
+  <Liver.description>Біологічна людська печінка. Відіграє важливу роль в обміні речовин.</Liver.description>
+  <Lung.label>легеня</Lung.label>
+  <Lung.description>Біологічна людська легеня. Пара таких становить основу дихальної системи людини.</Lung.description>
+  <CochlearImplant.label>кохлеарний імплант</CochlearImplant.label>
+  <CochlearImplant.description>Імплант, що замінює звичайний слух. Зовнішній мікрофон передає звуковий сигнал на електроди, обгорнуті навколо слухових нервів внутрішнього вуха. Електроди стимулюють нерви відповідно до звуку, створюючи відчуття слуху. Він не такий добрий, як природне вухо, але набагато кращий за глухоту.</CochlearImplant.description>
+  <Joywire.label>джой-дріт</Joywire.label>
+  <Joywire.description>Імплант у мозок, що стимулює центри задоволення. Хоча він різко покращує настрій користувача, ковдра щастя заважає зосередитися на чомусь справжньому. Джой-дроти незаконні на багатьох світах і відомі тим, що знищували цілі культури.</Joywire.description>
+  <Painstopper.label>блокатор болю</Painstopper.label>
+  <Painstopper.description>Імплант у мозок, що пригнічує ноцицепцію, тобто відчуття болю. Хоча він і дозволяє користувачеві робити більше, виявляється, біль має призначення. Коли ти його не відчуваєш, тебе можуть дуже сильно поранити дуже легко.</Painstopper.description>
+  <PowerClaw.label>силовий кіготь</PowerClaw.label>
+  <PowerClaw.description>Бойова заміна руки, що складається з механічної долоні з гачкуватим кігтем на кожному пальці. Він глибоко ріже й достатньо сильний, щоб розчавити череп, як долоня розчавлює яйце. Кігті можна втягувати, що робить його таким самим корисним, як природна рука, для небойових завдань, однак загальна незграбність трохи уповільнює рух.</PowerClaw.description>
+  <SimpleProstheticArm.label>протез руки</SimpleProstheticArm.label>
+  <SimpleProstheticArm.description>Протез руки. Хоча він не має нервового інтерфейсу, складна система внутрішніх суглобів дозволяє досить переконливо імітувати природний рух. Усе ж він поступається справжній руці.</SimpleProstheticArm.description>
+  <SimpleProstheticHeart.label>протез серця</SimpleProstheticHeart.label>
+  <SimpleProstheticHeart.description>Протез серця. Він містить електромотор, що плавно перекачує кров тілом. Користувачі часто повідомляють про втому, але це краще за альтернативу.</SimpleProstheticHeart.description>
+  <SimpleProstheticLeg.label>протез ноги</SimpleProstheticLeg.label>
+  <SimpleProstheticLeg.description>Протез ноги. Хоча він не має нервового інтерфейсу, складна система внутрішніх суглобів дозволяє досить переконливо імітувати природний рух. Усе ж він поступається справжній нозі.</SimpleProstheticLeg.description>
+  <PsychicAmplifier.label>нейроформер психозв'язку</PsychicAmplifier.label>
+  <PsychicAmplifier.description>Одноразовий пристрій, створений архотехами, що формує або покращує психозв'язок у свідомості користувача.\n\nКористувач притискає пристрій до очей, де він з'єднується безпосередньо з мозком і перебудовує частину його. Після цього пристрій розсипається на нікчемний попіл.</PsychicAmplifier.description>
+  <PsychicAmplifier.comps.CompUsableImplant.useLabel>Використати нейроформер, щоб сформувати психозв'язок</PsychicAmplifier.comps.CompUsableImplant.useLabel>
+  <PsychicAnimalPulser.label>психічний імпульсатор тварин</PsychicAnimalPulser.label>
+  <PsychicAnimalPulser.description>Одноразовий широкохвильовий психічний ефектор. Психічний імпульс наповнює нижчі розуми жахливими образами, доводячи всіх тварин у регіоні до люті полювання на людей. Тварини під вашим контролем не постраждають.</PsychicAnimalPulser.description>
+  <PsychicAnimalPulser.comps.CompUsable.useLabel>Активувати {0_label}</PsychicAnimalPulser.comps.CompUsable.useLabel>
+  <PsychicSoothePulser.label>психічний заспокійливий імпульсатор</PsychicSoothePulser.label>
+  <PsychicSoothePulser.description>Одноразовий широкохвильовий психічний ефектор. Психічний імпульс спричиняє самозаспокійливі спотворення сприйняття, тимчасово підвищуючи настрій усіх у регіоні.</PsychicSoothePulser.description>
+  <PsychicSoothePulser.comps.CompUsable.useLabel>Активувати {0_label}</PsychicSoothePulser.comps.CompUsable.useLabel>
+  <AIPersonaCore.label>ядро особистості</AIPersonaCore.label>
+  <AIPersonaCore.description>Надсучасне обчислювальне ядро, що вміщує машинну особистість, еквівалентну найкращій людській. В ізольованому стані ядро дрімає. Однак, встановлене в належну опорну структуру, воно може стати розумом великої могутності.</AIPersonaCore.description>
+  <ElephantTusk.label>слоновий бивень</ElephantTusk.label>
+  <ElephantTusk.description>Бивень слона. Дуже міцний і цінний. Хоча як зброя ближнього бою він дещо незручний, він усе одно може бути смертельним.</ElephantTusk.description>
+  <ElephantTusk.tools.point.label>вістря</ElephantTusk.tools.point.label>
+  <ElephantTusk.tools.base.label>основа</ElephantTusk.tools.base.label>
+  <MechSerumHealer.label>механоїдна сироватка лікування</MechSerumHealer.label>
+  <MechSerumHealer.description>Одноразова наддоза механітів, налаштованих лікувати хвороби. Механіти знайдуть і вилікують найгірший стан здоров'я, що турбує когось у цей момент. Працює навіть із хворобами, які зазвичай невиліковні. Механіти можуть навіть перетворитися на органічну речовину, формуючи нові кінцівки чи органи за потреби.</MechSerumHealer.description>
+  <MechSerumHealer.comps.CompUsable.useLabel>Використати {0_label}</MechSerumHealer.comps.CompUsable.useLabel>
+  <MechSerumResurrector.label>механоїдна сироватка воскресіння</MechSerumResurrector.label>
+  <MechSerumResurrector.description>Одноразова наддоза механітів, налаштованих воскрешати мертвих. Введені трупу, механіти відновлюють зруйновані тканини й запускають тіло знову до життя. На жаль, воскреслі іноді повертаються з ушкодженням мозку, сліпотою або прогресуючим психозом. Результати кращі, коли механітів вводять свіжішому тілу. Якщо тіло збережене, його можна воскресити навіть через багато часу після смерті.\n\nВоскреслі також відчувають обмежену ретроградну амнезію, забуваючи деякі нещодавні спогади та соціальні взаємодії.</MechSerumResurrector.description>
+  <MechSerumResurrector.comps.CompUsable.useLabel>Використати {0_label}</MechSerumResurrector.comps.CompUsable.useLabel>
+  <TechprofSubpersonaCore.label>ядро субособистості технолога</TechprofSubpersonaCore.label>
+  <TechprofSubpersonaCore.description>Невелике ШІ-ядро, що вміщує низькорангову субособистість, спеціалізовану на навчанні технологій. Під час використання ШІ миттєво й безкоштовно навчить вас технології, яку ви досліджуєте зараз. Можна використати лише один раз.</TechprofSubpersonaCore.description>
+  <TechprofSubpersonaCore.comps.CompUsable.useLabel>Використати {0_label}</TechprofSubpersonaCore.comps.CompUsable.useLabel>
+  <ThrumboHorn.label>ріг трамбо</ThrumboHorn.label>
+  <ThrumboHorn.description>Ріг трамбо. Гостріший за бритву, твердий як скеля й безцінний на більшості ринків. Це справжній трофей, а також смертельна зброя ближнього бою.</ThrumboHorn.description>
+  <ThrumboHorn.tools.point.label>вістря</ThrumboHorn.tools.point.label>
+  <ThrumboHorn.tools.base.label>основа</ThrumboHorn.tools.base.label>
+  <Kibble.label>корм для тварин</Kibble.label>
+  <Kibble.description>Корм для тварин, виготовлений із суміші м'яса та рослинних джерел. Люди можуть його їсти, але вони його дуже-дуже не люблять.</Kibble.description>
+  <MealFine.label>вишукана страва</MealFine.label>
+  <MealFine.description>Складна страва, ретельно приготована з різноманітних інгредієнтів.</MealFine.description>
+  <MealFine_Meat.label>вишукана м'ясна страва</MealFine_Meat.label>
+  <MealFine_Meat.description>Складна страва, ретельно приготована з м'ясних інгредієнтів.</MealFine_Meat.description>
+  <MealFine_Veg.label>вишукана вегетаріанська страва</MealFine_Veg.label>
+  <MealFine_Veg.description>Складна страва, ретельно приготована з вегетаріанських інгредієнтів.</MealFine_Veg.description>
+  <MealLavish.label>розкішна страва</MealLavish.label>
+  <MealLavish.description>Шедевр кулінарного мистецтва: ця страва живить тіло, розум і душу.</MealLavish.description>
+  <MealLavish_Meat.label>розкішна м'ясна страва</MealLavish_Meat.label>
+  <MealLavish_Meat.description>Шедевр кулінарного мистецтва: ця страва живить тіло, розум і душу.</MealLavish_Meat.description>
+  <MealLavish_Veg.label>розкішна вегетаріанська страва</MealLavish_Veg.label>
+  <MealLavish_Veg.description>Шедевр кулінарного мистецтва: ця страва живить тіло, розум і душу.</MealLavish_Veg.description>
+  <MealNutrientPaste.label>поживна паста</MealNutrientPaste.label>
+  <MealNutrientPaste.description>Синтетична суміш білків, вуглеводів, вітамінів, амінокислот і мінералів. Усе, що потрібно тілу, і цілковито огидно.</MealNutrientPaste.description>
+  <MealSimple.label>проста страва</MealSimple.label>
+  <MealSimple.description>Проста страва, швидко приготовлена з одного основного інгредієнта.</MealSimple.description>
+  <MealSurvivalPack.label>упакований сухий пайок</MealSurvivalPack.label>
+  <MealSurvivalPack.description>Високоякісна упакована страва, виготовлена для використання в екстремальних умовах. Вона ніколи не гниє, але все одно псується, якщо залишити її надворі. Чудово підходить для подорожей.</MealSurvivalPack.description>
+  <Pemmican.label>пемікан</Pemmican.label>
+  <Pemmican.description>Консервована товчена суміш жиру та рослинної їжі. Невиразна на смак, але не огидна. Зберігається дуже довго без охолодження. Чудово підходить для подорожей.</Pemmican.description>
+  <Chocolate.label>шоколад</Chocolate.label>
+  <Chocolate.description>Смачна суміш меленого какао-насіння з цукром і ваніллю. Задовольняє потребу в розвагах, але не дуже поживна.</Chocolate.description>
+  <EggCassowaryFertilized.label>яйце казуара (заплідн.)</EggCassowaryFertilized.label>
+  <EggCassowaryFertilized.description>Запліднене яйце казуара. Якщо все піде добре, з нього вилупиться маля казуара. Його можна їсти сирим, але набагато краще приготованим.</EggCassowaryFertilized.description>
+  <EggCassowaryUnfertilized.label>яйце казуара (незаплідн.)</EggCassowaryUnfertilized.label>
+  <EggCassowaryUnfertilized.description>Незапліднене яйце казуара. Його можна їсти сирим, але набагато краще приготованим.</EggCassowaryUnfertilized.description>
+  <EggChickenFertilized.label>куряче яйце (заплідн.)</EggChickenFertilized.label>
+  <EggChickenFertilized.description>Запліднене куряче яйце. Якщо все піде добре, з нього вилупиться курча. Його можна їсти сирим, але набагато краще приготованим.</EggChickenFertilized.description>
+  <EggChickenUnfertilized.label>куряче яйце (незаплідн.)</EggChickenUnfertilized.label>
+  <EggChickenUnfertilized.description>Незапліднене куряче яйце. Його можна їсти сирим, але набагато, набагато краще приготованим.</EggChickenUnfertilized.description>
+  <EggCobraFertilized.label>яйце кобри (заплідн.)</EggCobraFertilized.label>
+  <EggCobraFertilized.description>Запліднене яйце кобри. Якщо все піде добре, з нього вилупиться маля кобри. Його можна їсти сирим, але набагато краще приготованим.</EggCobraFertilized.description>
+  <EggCobraUnfertilized.label>яйце кобри (незаплідн.)</EggCobraUnfertilized.label>
+  <EggCobraUnfertilized.description>Незапліднене яйце кобри. Його можна їсти сирим, але набагато краще приготованим.</EggCobraUnfertilized.description>
+  <EggDuckFertilized.label>качине яйце (заплідн.)</EggDuckFertilized.label>
+  <EggDuckFertilized.description>Запліднене качине яйце. Якщо все піде добре, з нього вилупиться каченя. Його можна їсти сирим, але набагато краще приготованим.</EggDuckFertilized.description>
+  <EggDuckUnfertilized.label>качине яйце (незаплідн.)</EggDuckUnfertilized.label>
+  <EggDuckUnfertilized.description>Незапліднене качине яйце. Його можна їсти сирим, але набагато, набагато краще приготованим.</EggDuckUnfertilized.description>
+  <EggEmuFertilized.label>яйце ему (заплідн.)</EggEmuFertilized.label>
+  <EggEmuFertilized.description>Запліднене яйце ему. Якщо все піде добре, з нього вилупиться маля ему. Його можна їсти сирим, але набагато краще приготованим.</EggEmuFertilized.description>
+  <EggEmuUnfertilized.label>яйце ему (незаплідн.)</EggEmuUnfertilized.label>
+  <EggEmuUnfertilized.description>Незапліднене яйце ему. Його можна їсти сирим, але набагато краще приготованим.</EggEmuUnfertilized.description>
+  <EggGooseFertilized.label>гусяче яйце (заплідн.)</EggGooseFertilized.label>
+  <EggGooseFertilized.description>Запліднене гусяче яйце. Якщо все піде добре, з нього вилупиться гусеня. Його можна їсти сирим, але набагато краще приготованим.</EggGooseFertilized.description>
+  <EggGooseUnfertilized.label>гусяче яйце (незаплідн.)</EggGooseUnfertilized.label>
+  <EggGooseUnfertilized.description>Незапліднене гусяче яйце. Його можна їсти сирим, але набагато, набагато краще приготованим.</EggGooseUnfertilized.description>
+  <EggIguanaFertilized.label>яйце ігуани (заплідн.)</EggIguanaFertilized.label>
+  <EggIguanaFertilized.description>Запліднене яйце ігуани. Якщо все піде добре, з нього вилупиться маля ігуани. Його можна їсти сирим, але набагато краще приготованим.</EggIguanaFertilized.description>
+  <EggIguanaUnfertilized.label>яйце ігуани (незаплідн.)</EggIguanaUnfertilized.label>
+  <EggIguanaUnfertilized.description>Незапліднене яйце ігуани. Його можна їсти сирим, але набагато краще приготованим.</EggIguanaUnfertilized.description>
+  <EggOstrichFertilized.label>яйце страуса (заплідн.)</EggOstrichFertilized.label>
+  <EggOstrichFertilized.description>Запліднене яйце страуса. Якщо все піде добре, з нього вилупиться маля страуса. Його можна їсти сирим, але набагато краще приготованим.</EggOstrichFertilized.description>
+  <EggOstrichUnfertilized.label>яйце страуса (незаплідн.)</EggOstrichUnfertilized.label>
+  <EggOstrichUnfertilized.description>Незапліднене яйце страуса. Його можна їсти сирим, але набагато краще приготованим.</EggOstrichUnfertilized.description>
+  <EggTortoiseFertilized.label>яйце черепахи (заплідн.)</EggTortoiseFertilized.label>
+  <EggTortoiseFertilized.description>Запліднене яйце черепахи. Якщо все піде добре, з нього вилупиться маля черепахи. Його можна їсти сирим, але набагато краще приготованим.</EggTortoiseFertilized.description>
+  <EggTortoiseUnfertilized.label>яйце черепахи (незаплідн.)</EggTortoiseUnfertilized.label>
+  <EggTortoiseUnfertilized.description>Незапліднене яйце черепахи. Його можна їсти сирим, але набагато краще приготованим.</EggTortoiseUnfertilized.description>
+  <EggTurkeyFertilized.label>індиче яйце (заплідн.)</EggTurkeyFertilized.label>
+  <EggTurkeyFertilized.description>Запліднене індиче яйце. Якщо все піде добре, з нього вилупиться індича. Його можна їсти сирим, але набагато краще приготованим.</EggTurkeyFertilized.description>
+  <EggTurkeyUnfertilized.label>індиче яйце (незаплідн.)</EggTurkeyUnfertilized.label>
+  <EggTurkeyUnfertilized.description>Незапліднене індиче яйце. Його можна їсти сирим, але набагато краще приготованим.</EggTurkeyUnfertilized.description>
+  <InsectJelly.label>комашине желе</InsectJelly.label>
+  <InsectJelly.description>Желе, що зберігають і використовують як їжу гігантські комахи. Воно ніжне, насичене й задовольняє потребу в розвагах у тих, хто його споживає. Завдяки унікальним біологічним властивостям воно може живити майже будь-яку істоту й ніколи не псується.</InsectJelly.description>
+  <Milk.label>молоко</Milk.label>
+  <Milk.description>Молоко тварини.</Milk.description>
+  <Skull.label>череп</Skull.label>
+  <Skull.description>Людський череп.</Skull.description>
+  <Chemfuel.label>хімпаливо</Chemfuel.label>
+  <Chemfuel.description>Летюча рідка хімічна речовина. Використовується як паливо для двигунів і ракет або для перетворення на метальну речовину для снарядів, а також як запалювальна зброя.</Chemfuel.description>
+  <ComponentIndustrial.label>компонент</ComponentIndustrial.label>
+  <ComponentIndustrial.description>Різноманітні шестерні, конденсатори, плати, трубки, колеса, сенсори, дроти, чипи, процесори та інші електронні й промислові деталі. Необхідні для складання складних машин чи електроніки.</ComponentIndustrial.description>
+  <ComponentSpacer.label>вдосконалений компонент</ComponentSpacer.label>
+  <ComponentSpacer.description>Вдосконалені обчислювальні та енергонаправляючі машини, мініатюризовані й зміцнені для найвимогливіших застосувань.</ComponentSpacer.description>
+  <MedicineHerbal.label>трав'яні ліки</MedicineHerbal.label>
+  <MedicineHerbal.description>Пакет трав'яних настоїв, видобутих із рослини-лікаря. Вони слабші за промислові фармацевтичні препарати, але набагато кращі за нічого.</MedicineHerbal.description>
+  <MedicineIndustrial.label>ліки</MedicineIndustrial.label>
+  <MedicineIndustrial.description>Набір медичного обладнання промислової епохи. Містить базові ліки, інструменти для накладання швів і вправлення кісток, діагностичні пристрої та різні прокладки й рідини.</MedicineIndustrial.description>
+  <MedicineUltratech.label>ліки сяйносвіту</MedicineUltratech.label>
+  <MedicineUltratech.description>Набір вдосконалених ультратехнологічних медичних припасів, ймовірно виготовлених на далекому сяйносвіті. Містить удосконалені поліморфні ліки, нанороботів-діагностів і помічників лікування, міні-сканер і різні багаторазові інструменти.</MedicineUltratech.description>
+  <Neutroamine.label>нейтроамін</Neutroamine.label>
+  <Neutroamine.description>Синтетична хімічна речовина-прекурсор. Сама по собі вона непотрібна, але багато наркотиків потребують нейтроаміну як інгредієнт.</Neutroamine.description>
+  <ReinforcedBarrel.label>укріплений ствол</ReinforcedBarrel.label>
+  <ReinforcedBarrel.description>Великий ствол для зброї, що стріляє снарядами, як-от міномети. Щоб витримувати високий тиск запуску, він спеціально укріплений і не може бути виготовлений у малому масштабі.</ReinforcedBarrel.description>
+  <Hay.label>сіно</Hay.label>
+  <Hay.description>Багата на поживні речовини трава й пагони, зібрані й спресовані для зберігання. Сіно — добрий корм для тварин, але неїстівне для людей.</Hay.description>
+  <PsychoidLeaves.label>листя психоїда</PsychoidLeaves.label>
+  <PsychoidLeaves.description>Сире нарізане листя рослини психоїд. Можна переробити на різні форми стимулятора психіту.</PsychoidLeaves.description>
+  <RawAgave.label>плід агави</RawAgave.label>
+  <RawAgave.description>Сирий плід агави.</RawAgave.description>
+  <RawBerries.label>ягоди</RawBerries.label>
+  <RawBerries.description>Різні ягоди. Приємні на смак, навіть сирі.</RawBerries.description>
+  <RawCorn.label>кукурудза</RawCorn.label>
+  <RawCorn.description>Сира кукурудза.</RawCorn.description>
+  <RawFungus.label>сирий гриб</RawFungus.label>
+  <RawFungus.description>Сирий гриб.</RawFungus.description>
+  <RawHops.label>хміль</RawHops.label>
+  <RawHops.description>Сирий хміль. Смакова й консервувальна добавка, необхідна для виробництва пива.</RawHops.description>
+  <RawPotatoes.label>картопля</RawPotatoes.label>
+  <RawPotatoes.description>Сира картопля.</RawPotatoes.description>
+  <RawRice.label>рис</RawRice.label>
+  <RawRice.description>Сирий рис.</RawRice.description>
+  <SmokeleafLeaves.label>листя димолисту</SmokeleafLeaves.label>
+  <SmokeleafLeaves.description>Сире нарізане листя рослини димолист. Можна скрутити в косяки для куріння на місці для майстрування.</SmokeleafLeaves.description>
+  <Bullet_Shell_AntigrainWarhead.label>антизернова боєголовка</Bullet_Shell_AntigrainWarhead.label>
+  <Bullet_Shell_EMP.label>ЕМІ-снаряд</Bullet_Shell_EMP.label>
+  <Bullet_Shell_Firefoam.label>снаряд із вогнегасною піною</Bullet_Shell_Firefoam.label>
+  <Bullet_Shell_HighExplosive.label>фугасний снаряд</Bullet_Shell_HighExplosive.label>
+  <Bullet_Shell_Incendiary.label>запалювальний снаряд</Bullet_Shell_Incendiary.label>
+  <Bullet_Shell_Smoke.label>димовий снаряд</Bullet_Shell_Smoke.label>
+  <Shell_AntigrainWarhead.label>антизернова боєголовка</Shell_AntigrainWarhead.label>
+</LanguageData>
